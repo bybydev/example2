@@ -7,7 +7,8 @@ const loadedFontPromises = new Map<string, Promise<void>>();
 function loadSingleFont(font: FontSpec): Promise<void> {
   const weight = font.weight !== undefined ? String(font.weight) : "400";
   const style = font.style ?? "normal";
-  const cacheKey = `${font.family}|${weight}|${style}|${font.file}`;
+  const unicodeRange = font.unicodeRange;
+  const cacheKey = `${font.family}|${weight}|${style}|${unicodeRange ?? "*"}|${font.file}`;
 
   const existing = loadedFontPromises.get(cacheKey);
   if (existing) {
@@ -15,10 +16,16 @@ function loadSingleFont(font: FontSpec): Promise<void> {
   }
 
   const promise = (async () => {
-    const face = new FontFace(font.family, `url('${staticFile(font.file)}')`, {
+    const descriptors: FontFaceDescriptors = {
       weight,
       style,
-    });
+      ...(unicodeRange ? { unicodeRange } : {}),
+    };
+    const face = new FontFace(
+      font.family,
+      `url('${staticFile(font.file)}')`,
+      descriptors
+    );
     const loadedFace = await face.load();
     document.fonts.add(loadedFace);
   })();

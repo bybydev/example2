@@ -10,10 +10,13 @@ export type CanvasSize = {
 export type FontSpec = {
   /** CSS font-family name used in styles */
   family: string;
-  /** Path relative to public/, e.g. "apps/BYOKchat/fonts/Inter-Bold.woff2" */
+  /** Path relative to public/, e.g. "apps/BYOKchat/fonts/PlusJakartaSans-Variable-latin.woff2" */
   file: string;
+  /** Single weight (e.g. 700) or variable weight range (e.g. "200 800") */
   weight?: string | number;
   style?: "normal" | "italic" | "oblique";
+  /** Optional unicode-range subset descriptor for multi-subset WOFF2 fonts */
+  unicodeRange?: string;
 };
 
 export type ScreenshotMeta = {
