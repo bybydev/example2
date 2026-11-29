@@ -4,6 +4,8 @@ import process from "node:process";
 
 const VALID_PLATFORMS = new Set(["iOS", "macOS"]);
 const VALID_FORMATS = new Set(["png", "jpeg"]);
+const DEFAULT_VARIANT = "default";
+const ALL_VARIANTS = "all";
 const APPS_ROOT = path.resolve("src/apps");
 const INVALID_TAG_PATTERN = /[\s~^:?*[\]\\]|\.\./;
 
@@ -14,6 +16,7 @@ function parseArgs(argv) {
     app: "",
     platform: "",
     version: "",
+    variant: ALL_VARIANTS,
     format: "png",
     outDir: "out",
   };
@@ -30,6 +33,8 @@ function parseArgs(argv) {
       args.platform = argv[++i] ?? "";
     } else if (token === "--version") {
       args.version = argv[++i] ?? "";
+    } else if (token === "--variant") {
+      args.variant = (argv[++i] ?? "").trim() || ALL_VARIANTS;
     } else if (token === "--format") {
       args.format = argv[++i] ?? "";
     } else if (token === "--out-dir") {
@@ -48,8 +53,8 @@ function parseArgs(argv) {
 function printUsage() {
   console.log(`Usage:
   node scripts/render-screenshots.mjs --list
-  node scripts/render-screenshots.mjs --validate --app <App> --platform <iOS|macOS> --version <Version>
-  node scripts/render-screenshots.mjs --app <App> --platform <iOS|macOS> --version <Version> [--format png|jpeg] [--out-dir out]`);
+  node scripts/render-screenshots.mjs --validate --app <App> --platform <iOS|macOS> --version <Version> [--variant <name|all>] [--format png|jpeg]
+  node scripts/render-screenshots.mjs --app <App> --platform <iOS|macOS> --version <Version> [--variant <name|all>] [--format png|jpeg] [--out-dir out]`);
 }
 
 function isDirectory(dirPath) {
@@ -118,6 +123,13 @@ function discoverTargets() {
   return targets;
 }
 
+function computeOutputSlug(targetKey, variant) {
+  if (variant === ALL_VARIANTS || variant === DEFAULT_VARIANT) {
+    return targetKey;
+  }
+  return `${targetKey}_${variant}`;
+}
+
 function validateArgs(args, targets) {
   if (!args.app || !args.platform || !args.version) {
     throw new Error("Missing required flags: --app, --platform, and --version.");
@@ -137,10 +149,11 @@ function validateArgs(args, targets) {
 
   if (
     INVALID_TAG_PATTERN.test(args.app) ||
-    INVALID_TAG_PATTERN.test(args.version)
+    INVALID_TAG_PATTERN.test(args.version) ||
+    INVALID_TAG_PATTERN.test(args.variant)
   ) {
     throw new Error(
-      `Invalid characters in app ("${args.app}") or version ("${args.version}").`
+      `Invalid characters in app ("${args.app}"), version ("${args.version}"), or variant ("${args.variant}").`
     );
   }
 
@@ -155,7 +168,10 @@ function validateArgs(args, targets) {
     const available =
       targets.length > 0
         ? targets
-            .map((t) => `  - ${t.app} / ${t.platform} / ${t.version} (${t.targetKey})`)
+            .map(
+              (t) =>
+                `  - ${t.app} / ${t.platform} / ${t.version} (${t.targetKey})`
+            )
             .join("\n")
         : "  (none found under src/apps/<App>/<Platform>/<Version>/)";
 
@@ -167,7 +183,7 @@ function validateArgs(args, targets) {
   return match;
 }
 
-async function renderTarget(target, format, outDir) {
+async function renderTarget(target, variant, format, outDir) {
   const { bundle } = await import("@remotion/bundler");
   const { getCompositions, renderStill } = await import("@remotion/renderer");
 
@@ -180,45 +196,91 @@ async function renderTarget(target, format, outDir) {
     publicDir: isDirectory(publicDir) ? publicDir : null,
   });
 
-  console.log(`Loading registered stills for ${target.targetKey}...`);
+  console.log(
+    `Loading registered stills for ${target.targetKey} (variant=${variant})...`
+  );
   const compositions = await getCompositions(serveUrl);
 
-  const matching = compositions
-    .filter((comp) => {
-      const meta = comp.defaultProps?._screenshotMeta;
-      return (
-        meta &&
-        typeof meta === "object" &&
-        meta.app === target.app &&
-        meta.platform === target.platform &&
-        meta.version === target.version
-      );
-    })
-    .sort((a, b) => {
-      const indexA = Number(a.defaultProps?._screenshotMeta?.index ?? 0);
-      const indexB = Number(b.defaultProps?._screenshotMeta?.index ?? 0);
-      return indexA - indexB;
-    });
+  const versionMatches = compositions.filter((comp) => {
+    const meta = comp.defaultProps?._screenshotMeta;
+    return (
+      meta &&
+      typeof meta === "object" &&
+      meta.app === target.app &&
+      meta.platform === target.platform &&
+      meta.version === target.version
+    );
+  });
 
-  if (matching.length === 0) {
+  if (versionMatches.length === 0) {
     throw new Error(
       `Found folder src/apps/${target.app}/${target.platform}/${target.version}/, but no <Still>s were registered in src/apps/registry.ts.`
     );
   }
 
-  const targetOutDir = path.resolve(outDir, target.targetKey);
-  fs.rmSync(targetOutDir, { recursive: true, force: true });
-  fs.mkdirSync(targetOutDir, { recursive: true });
+  const availableVariants = [];
+  for (const comp of versionMatches) {
+    const v = String(
+      comp.defaultProps?._screenshotMeta?.variant ?? DEFAULT_VARIANT
+    );
+    if (!availableVariants.includes(v)) {
+      availableVariants.push(v);
+    }
+  }
+
+  const selected =
+    variant === ALL_VARIANTS
+      ? versionMatches
+      : versionMatches.filter(
+          (comp) =>
+            String(
+              comp.defaultProps?._screenshotMeta?.variant ?? DEFAULT_VARIANT
+            ) === variant
+        );
+
+  if (selected.length === 0) {
+    throw new Error(
+      `Variant "${variant}" not found for ${target.targetKey}. Available variants: ${availableVariants.join(", ")}`
+    );
+  }
+
+  selected.sort((a, b) => {
+    const metaA = a.defaultProps._screenshotMeta;
+    const metaB = b.defaultProps._screenshotMeta;
+    const varOrderA = availableVariants.indexOf(metaA.variant ?? DEFAULT_VARIANT);
+    const varOrderB = availableVariants.indexOf(metaB.variant ?? DEFAULT_VARIANT);
+    if (varOrderA !== varOrderB) {
+      return varOrderA - varOrderB;
+    }
+    return Number(metaA.index ?? 0) - Number(metaB.index ?? 0);
+  });
+
+  const outputSlug = computeOutputSlug(target.targetKey, variant);
+  const rootOutDir = path.resolve(outDir, outputSlug);
+  fs.rmSync(rootOutDir, { recursive: true, force: true });
+  fs.mkdirSync(rootOutDir, { recursive: true });
+
+  const useVariantSubdirs =
+    variant === ALL_VARIANTS &&
+    (availableVariants.length > 1 ||
+      (availableVariants.length === 1 &&
+        availableVariants[0] !== DEFAULT_VARIANT));
 
   const extension = format === "jpeg" ? "jpg" : "png";
   console.log(
-    `Rendering ${matching.length} screenshot(s) to ${targetOutDir} (${format})...`
+    `Rendering ${selected.length} screenshot(s) across ${variant === ALL_VARIANTS ? availableVariants.join(", ") : variant} to ${rootOutDir} (${format})...`
   );
 
-  for (const comp of matching) {
+  for (const comp of selected) {
     const meta = comp.defaultProps._screenshotMeta;
+    const stillVariant = String(meta.variant ?? DEFAULT_VARIANT);
+    const destDir = useVariantSubdirs
+      ? path.join(rootOutDir, stillVariant)
+      : rootOutDir;
+    fs.mkdirSync(destDir, { recursive: true });
+
     const fileName = `${meta.fileName}.${extension}`;
-    const outputPath = path.join(targetOutDir, fileName);
+    const outputPath = path.join(destDir, fileName);
 
     await renderStill({
       composition: comp,
@@ -228,13 +290,16 @@ async function renderTarget(target, format, outDir) {
       ...(format === "jpeg" ? { jpegQuality: 92 } : {}),
     });
 
+    const relDisplay = useVariantSubdirs
+      ? `${stillVariant}/${fileName}`
+      : fileName;
     console.log(
-      `  ✓ ${fileName} (${comp.width}x${comp.height}) [${comp.id}]`
+      `  ✓ ${relDisplay} (${comp.width}x${comp.height}) [${comp.id}]`
     );
   }
 
   console.log(
-    `Done. Rendered ${matching.length} screenshot(s) for ${target.targetKey}.`
+    `Done. Rendered ${selected.length} screenshot(s) for ${outputSlug}.`
   );
 }
 
@@ -258,14 +323,18 @@ async function main() {
   const target = validateArgs(args, targets);
 
   if (args.validate) {
-    console.log(`Valid target: ${target.targetKey}`);
+    console.log(
+      `Valid target: ${target.targetKey} (variant=${args.variant})`
+    );
     return;
   }
 
-  await renderTarget(target, args.format, args.outDir);
+  await renderTarget(target, args.variant, args.format, args.outDir);
 }
 
 main().catch((error) => {
-  console.error(`Error: ${error instanceof Error ? error.message : String(error)}`);
+  console.error(
+    `Error: ${error instanceof Error ? error.message : String(error)}`
+  );
   process.exit(1);
 });

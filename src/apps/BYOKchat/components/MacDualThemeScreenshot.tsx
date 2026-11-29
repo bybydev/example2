@@ -1,70 +1,194 @@
 import React from "react";
-import { AbsoluteFill, Img, staticFile } from "remotion";
+import { AbsoluteFill, Img } from "remotion";
+import { resolveVariantAsset } from "../../../shared/assets";
 import { useAppFonts } from "../../../shared/fonts";
 import { BYOKCHAT_FONTS, BYOKCHAT_THEME } from "../theme";
+import type { MacVisualVariant } from "./MacScreenshot";
 
 export type MacDualThemeScreenshotProps = {
+  variant: MacVisualVariant;
   eyebrow: string;
   headline: string;
   subtitle: string;
+  assetDir: string;
   leftLabel: string;
-  leftImage: string;
+  leftImageFile: string;
   rightLabel: string;
-  rightImage: string;
+  rightImageFile: string;
 };
 
 export const MacDualThemeScreenshot: React.FC<MacDualThemeScreenshotProps> = ({
+  variant,
   eyebrow,
   headline,
   subtitle,
+  assetDir,
   leftLabel,
-  leftImage,
+  leftImageFile,
   rightLabel,
-  rightImage,
+  rightImageFile,
 }) => {
   useAppFonts(BYOKCHAT_FONTS);
   const { colors, fontFamily } = BYOKCHAT_THEME;
 
+  const leftSrc = resolveVariantAsset(assetDir, leftImageFile, variant);
+  const rightSrc = resolveVariantAsset(assetDir, rightImageFile, variant);
+
+  const isLight = variant === "light";
+  const isFancy = variant === "fancy";
+
+  const canvasBackground = isLight
+    ? `linear-gradient(155deg, ${colors.sunriseStart} 0%, ${colors.sunriseMid} 54%, ${colors.sunriseEnd} 100%)`
+    : isFancy
+      ? "linear-gradient(135deg, #16102B 0%, #241545 48%, #3B1849 82%, #241336 100%)"
+      : colors.studioDark;
+
+  const headlineColor = isLight ? colors.warmInk : "#FFFFFF";
+  const subtitleColor = isLight
+    ? colors.warmSecondary
+    : isFancy
+      ? "rgba(241, 245, 249, 0.84)"
+      : "#94A3B8";
+
+  const renderWindowCard = (
+    src: string,
+    label: string,
+    pillStyle: React.CSSProperties,
+    borderColor: string
+  ) => (
+    <div
+      style={{
+        width: 1280,
+        display: "flex",
+        flexDirection: "column",
+        alignItems: "flex-start",
+      }}
+    >
+      <div
+        style={{
+          marginBottom: 20,
+          padding: "9px 22px",
+          borderRadius: 999,
+          fontSize: 23,
+          fontWeight: 700,
+          letterSpacing: 2,
+          textTransform: "uppercase",
+          ...pillStyle,
+        }}
+      >
+        {label}
+      </div>
+
+      {isFancy ? (
+        <div
+          style={{
+            boxSizing: "border-box",
+            width: 1280,
+            padding: 16,
+            borderRadius: 34,
+            background:
+              "linear-gradient(145deg, rgba(255, 255, 255, 0.28) 0%, rgba(255, 255, 255, 0.08) 100%)",
+            border: "2px solid rgba(255, 255, 255, 0.34)",
+            boxShadow: "0 44px 120px rgba(6, 3, 20, 0.62)",
+          }}
+        >
+          <div
+            style={{
+              width: "100%",
+              borderRadius: 20,
+              overflow: "hidden",
+            }}
+          >
+            <Img
+              src={src}
+              style={{
+                width: "100%",
+                height: "auto",
+                display: "block",
+              }}
+            />
+          </div>
+        </div>
+      ) : (
+        <div
+          style={{
+            width: 1280,
+            borderRadius: 24,
+            overflow: "hidden",
+            border: `1.5px solid ${borderColor}`,
+            boxShadow: isLight
+              ? "0 38px 100px rgba(48, 25, 10, 0.20), 0 10px 28px rgba(48, 25, 10, 0.12)"
+              : "0 40px 100px rgba(0, 0, 0, 0.55)",
+          }}
+        >
+          <Img
+            src={src}
+            style={{
+              width: "100%",
+              height: "auto",
+              display: "block",
+            }}
+          />
+        </div>
+      )}
+    </div>
+  );
+
   return (
     <AbsoluteFill
       style={{
-        backgroundColor: colors.studioDark,
+        boxSizing: "border-box",
+        background: canvasBackground,
         fontFamily,
-        color: colors.textPrimary,
+        color: headlineColor,
         overflow: "hidden",
-        padding: "108px 112px 0 112px",
+        padding: "104px 112px 0 112px",
         display: "flex",
         flexDirection: "column",
         alignItems: "center",
       }}
     >
-      {/* Left cool indigo/blue glow behind Dark Themes window */}
+      {/* Left cool indigo/blue halo behind Dark Themes window */}
       <div
         style={{
           position: "absolute",
           width: 1500,
           height: 1500,
           borderRadius: "50%",
-          background:
-            "radial-gradient(circle, rgba(99, 102, 241, 0.34) 0%, rgba(56, 189, 248, 0.12) 38%, transparent 70%)",
+          background: isLight
+            ? "radial-gradient(circle, rgba(79, 107, 255, 0.20) 0%, transparent 68%)"
+            : "radial-gradient(circle, rgba(99, 102, 241, 0.38) 0%, rgba(56, 189, 248, 0.14) 38%, transparent 70%)",
           bottom: -240,
           left: -120,
         }}
       />
 
-      {/* Right warm Blossom rose glow behind Light Theme window */}
+      {/* Right warm Blossom rose halo behind Light Theme window */}
       <div
         style={{
           position: "absolute",
           width: 1500,
           height: 1500,
           borderRadius: "50%",
-          background:
-            "radial-gradient(circle, rgba(236, 72, 153, 0.32) 0%, rgba(251, 146, 60, 0.12) 40%, transparent 70%)",
+          background: isLight
+            ? "radial-gradient(circle, rgba(236, 72, 153, 0.20) 0%, transparent 68%)"
+            : "radial-gradient(circle, rgba(236, 72, 153, 0.36) 0%, rgba(251, 146, 60, 0.14) 40%, transparent 70%)",
           bottom: -240,
           right: -120,
         }}
       />
+
+      {isFancy ? (
+        <div
+          style={{
+            position: "absolute",
+            inset: 0,
+            backgroundImage:
+              "linear-gradient(rgba(255, 255, 255, 0.045) 1px, transparent 1px), linear-gradient(90deg, rgba(255, 255, 255, 0.045) 1px, transparent 1px)",
+            backgroundSize: "72px 72px",
+          }}
+        />
+      ) : null}
 
       {/* Header */}
       <div
@@ -80,9 +204,13 @@ export const MacDualThemeScreenshot: React.FC<MacDualThemeScreenshotProps> = ({
             display: "inline-block",
             padding: "11px 28px",
             borderRadius: 999,
-            border: "1.5px solid rgba(255, 255, 255, 0.22)",
-            backgroundColor: "rgba(255, 255, 255, 0.08)",
-            color: "#E2E8F0",
+            border: isLight
+              ? `2px solid ${colors.coral}45`
+              : "1.5px solid rgba(255, 255, 255, 0.24)",
+            backgroundColor: isLight
+              ? `${colors.coral}14`
+              : "rgba(255, 255, 255, 0.10)",
+            color: isLight ? colors.coral : "#E2E8F0",
             fontSize: 26,
             fontWeight: 700,
             letterSpacing: 3,
@@ -100,7 +228,7 @@ export const MacDualThemeScreenshot: React.FC<MacDualThemeScreenshotProps> = ({
             lineHeight: 1.06,
             fontWeight: 800,
             letterSpacing: -3,
-            color: "#FFFFFF",
+            color: headlineColor,
           }}
         >
           {headline}
@@ -112,7 +240,7 @@ export const MacDualThemeScreenshot: React.FC<MacDualThemeScreenshotProps> = ({
             fontSize: 36,
             lineHeight: 1.35,
             fontWeight: 500,
-            color: "#94A3B8",
+            color: subtitleColor,
             maxWidth: 1860,
           }}
         >
@@ -120,109 +248,51 @@ export const MacDualThemeScreenshot: React.FC<MacDualThemeScreenshotProps> = ({
         </p>
       </div>
 
-      {/* Side-by-side native 1280x1040 Theme Windows */}
+      {/* Side-by-side 1280x1040 Theme Windows */}
       <div
         style={{
           position: "relative",
           zIndex: 1,
-          marginTop: 64,
+          marginTop: 58,
           display: "flex",
           justifyContent: "center",
           gap: 96,
           width: "100%",
         }}
       >
-        {/* Left: Dark Themes */}
-        <div
-          style={{
-            width: 1280,
-            display: "flex",
-            flexDirection: "column",
-            alignItems: "flex-start",
-          }}
-        >
-          <div
-            style={{
-              marginBottom: 20,
-              padding: "9px 22px",
-              borderRadius: 999,
-              backgroundColor: "rgba(99, 102, 241, 0.20)",
-              border: "1.5px solid rgba(129, 140, 248, 0.45)",
-              color: "#C7D2FE",
-              fontSize: 23,
-              fontWeight: 700,
-              letterSpacing: 2,
-              textTransform: "uppercase",
-            }}
-          >
-            {leftLabel}
-          </div>
+        {renderWindowCard(
+          leftSrc,
+          leftLabel,
+          isLight
+            ? {
+                backgroundColor: "rgba(79, 107, 255, 0.12)",
+                border: "1.5px solid rgba(79, 107, 255, 0.32)",
+                color: "#3730A3",
+              }
+            : {
+                backgroundColor: "rgba(99, 102, 241, 0.22)",
+                border: "1.5px solid rgba(129, 140, 248, 0.45)",
+                color: "#C7D2FE",
+              },
+          isLight ? "rgba(33, 25, 21, 0.18)" : "rgba(255, 255, 255, 0.16)"
+        )}
 
-          <div
-            style={{
-              width: 1280,
-              borderRadius: 24,
-              overflow: "hidden",
-              border: "1.5px solid rgba(255, 255, 255, 0.16)",
-              boxShadow: "0 40px 100px rgba(0, 0, 0, 0.55)",
-            }}
-          >
-            <Img
-              src={staticFile(leftImage)}
-              style={{
-                width: "100%",
-                height: "auto",
-                display: "block",
-              }}
-            />
-          </div>
-        </div>
-
-        {/* Right: Light & Live Preview */}
-        <div
-          style={{
-            width: 1280,
-            display: "flex",
-            flexDirection: "column",
-            alignItems: "flex-start",
-          }}
-        >
-          <div
-            style={{
-              marginBottom: 20,
-              padding: "9px 22px",
-              borderRadius: 999,
-              backgroundColor: "rgba(236, 72, 153, 0.20)",
-              border: "1.5px solid rgba(244, 114, 182, 0.50)",
-              color: "#FBCFE8",
-              fontSize: 23,
-              fontWeight: 700,
-              letterSpacing: 2,
-              textTransform: "uppercase",
-            }}
-          >
-            {rightLabel}
-          </div>
-
-          <div
-            style={{
-              width: 1280,
-              borderRadius: 24,
-              overflow: "hidden",
-              border: "1.5px solid rgba(255, 255, 255, 0.24)",
-              boxShadow: "0 40px 100px rgba(0, 0, 0, 0.50)",
-            }}
-          >
-            <Img
-              src={staticFile(rightImage)}
-              style={{
-                width: "100%",
-                height: "auto",
-                display: "block",
-              }}
-            />
-          </div>
-        </div>
+        {renderWindowCard(
+          rightSrc,
+          rightLabel,
+          isLight
+            ? {
+                backgroundColor: "rgba(236, 72, 153, 0.12)",
+                border: "1.5px solid rgba(236, 72, 153, 0.34)",
+                color: "#9D174D",
+              }
+            : {
+                backgroundColor: "rgba(236, 72, 153, 0.22)",
+                border: "1.5px solid rgba(244, 114, 182, 0.50)",
+                color: "#FBCFE8",
+              },
+          isLight ? "rgba(120, 74, 42, 0.18)" : "rgba(255, 255, 255, 0.24)"
+        )}
       </div>
     </AbsoluteFill>
   );

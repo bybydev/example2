@@ -1,32 +1,34 @@
 # Remotion App Screenshots
 
-Generate App Store and Mac App Store marketing screenshots with Remotion across multiple apps, platforms (`iOS` and `macOS`), and versions. Each app manages its own theme, components, fonts, and raw screen captures.
+Generate App Store and Mac App Store marketing screenshots with Remotion across multiple apps, platforms (`iOS` and `macOS`), versions, and visual variants (`light`, `dark`, `fancy`, etc.). Each app manages its own theme, components, bundled Google Fonts, and raw screen captures.
 
 ## Project Structure
 
 ```text
 public/apps/<App>/
-  fonts/                      # App-specific .woff2/.ttf/.otf fonts
+  fonts/                      # Bundled .woff2/.ttf/.otf fonts (renders identically in Linux CI)
   shared/                     # App icons and shared graphics
-  <Platform>/<Version>/       # Raw UI captures for that platform & version
+  <Platform>/<Version>/       # Default raw UI captures
+    <variant>/                # Optional per-variant raw captures (auto-falls back to default)
 
 src/
   shared/
     types.ts                  # Shared types & createSlide helper
     presets.ts                # Default canvas sizes per platform
     ids.ts                    # Canonical target keys & Remotion-safe Still IDs
+    assets.ts                 # resolveVariantAsset() with automatic fallback via getStaticFiles()
     fonts.ts                  # useAppFonts() FontFace + staticFile() loader
   apps/
     registry.ts               # Central registry of all screenshot targets
     BYOKchat/
-      theme.ts                # Brand colors, typography, and font specs
-      components/             # BYOKchat-specific macOS & iOS frames
-      macOS/1.0/index.ts      # BYOKchat_macOS_1.0 slides
-      iOS/1.4/index.ts        # BYOKchat_iOS_1.4 slides
+      theme.ts                # Brand colors, typography, and bundled Google Fonts
+      components/             # BYOKchat macOS (light/dark/fancy) & iOS layouts
+      macOS/1.0/index.ts      # BYOKchat_macOS_1.0 (variants: light, dark, fancy)
+      iOS/1.4/index.ts        # BYOKchat_iOS_1.4 (default variant)
   Root.tsx                    # Registers all <Still>s grouped into Studio <Folder>s
 
 scripts/
-  render-screenshots.mjs      # Target validation & multi-still render script
+  render-screenshots.mjs      # Target validation & single/all-variant render script
 
 .github/workflows/
   render.yml                  # Manual-only GitHub Actions render & prerelease workflow
@@ -41,34 +43,39 @@ Configured in `src/shared/presets.ts`:
 
 ## Current Targets
 
-- `BYOKchat_macOS_1.0` (`src/apps/BYOKchat/macOS/1.0/index.ts`)
-- `BYOKchat_iOS_1.4` (`src/apps/BYOKchat/iOS/1.4/index.ts`)
+- `BYOKchat_macOS_1.0` (`src/apps/BYOKchat/macOS/1.0/index.ts`) — variants: `light`, `dark`, `fancy` (5 slides each)
+- `BYOKchat_iOS_1.4` (`src/apps/BYOKchat/iOS/1.4/index.ts`) — default variant (3 slides)
+
+## Variant Raw-Image Fallback
+
+Components resolve raw images with `resolveVariantAsset(assetDir, imageFile, variant)`:
+
+1. If `public/<assetDir>/<variant>/<imageFile>` exists (e.g. `public/apps/BYOKchat/macOS/1.0/dark/01-chat-main.png`), that capture is used automatically.
+2. Otherwise it falls back cleanly to `public/<assetDir>/<imageFile>`.
 
 ## Rendering via GitHub Actions (Manual Only)
 
 The workflow in `.github/workflows/render.yml` runs **only on manual trigger** (`workflow_dispatch`):
 
 1. Open **Actions → Render App Screenshots → Run workflow**.
-2. Choose **App name** (e.g. `BYOKchat`), **Platform** (`macOS` or `iOS`), **Version** (e.g. `1.0` or `1.4`), and **Format** (`png` or `jpeg`).
-3. The workflow validates the target, renders every registered screenshot still, and creates a **new GitHub prerelease** tagged `<App>_<Platform>_<Version>-build-<run_id>-<attempt>` containing:
-   - All rendered screenshot image files (`<App>_<Platform>_<Version>_01_<slug>.png`, …)
-   - A `.zip` bundle (`<App>_<Platform>_<Version>_screenshots.zip`)
+2. Choose **App name** (`BYOKchat`), **Platform** (`macOS` or `iOS`), **Version** (`1.0` or `1.4`), **Variant** (`all`, `light`, `dark`, `fancy`, or `default`), and **Format** (`png` or `jpeg`).
+3. The workflow renders the selected variant(s) and publishes a **new GitHub prerelease** tagged `remotion-build-<OutputSlug>-<run_id>-<attempt>` containing:
+   - All individual screenshot files (`*.png` / `*.jpg`)
+   - A `.zip` bundle (`<OutputSlug>_screenshots.zip`)
 
-## Adding a New Version to an Existing App
+### Downloading Rendered Screenshots
 
-1. Add raw captures to `public/apps/<App>/<Platform>/<Version>/`.
-2. Create `src/apps/<App>/<Platform>/<Version>/index.ts` exporting a `ScreenshotTarget`.
-3. Import and add it to `SCREENSHOT_TARGETS` in `src/apps/registry.ts`.
-4. Trigger **Render App Screenshots** with the new version string.
+Release tags use the `remotion-build-` prefix so they work directly with `mycli`:
 
-## Adding a New App
+```bash
+mycli remotion download --all
+```
 
-1. Create `public/apps/<NewApp>/fonts/`, `shared/`, and `<Platform>/<Version>/`.
-2. Create `src/apps/<NewApp>/theme.ts`, custom components, and `<Platform>/<Version>/index.ts`.
-   - Load custom fonts by listing font files in your app's `FontSpec[]` and calling `useAppFonts(...)` in your components.
-   - Load images with Remotion's `<Img src={staticFile("apps/<NewApp>/...")} />`.
-3. Register the target in `src/apps/registry.ts`.
-4. Add `<NewApp>` under `on.workflow_dispatch.inputs.app.options` in `.github/workflows/render.yml`.
+Or download the zip bundle with GitHub CLI:
+
+```bash
+gh release download <tag> --pattern '*.zip'
+```
 
 ## CLI Usage
 
@@ -76,12 +83,12 @@ The workflow in `.github/workflows/render.yml` runs **only on manual trigger** (
 # List all discovered targets
 npm run list
 
-# Validate a target
-npm run render -- --validate --app BYOKchat --platform macOS --version 1.0
+# Render all variants for BYOKchat macOS 1.0
+npm run render -- --app BYOKchat --platform macOS --version 1.0 --variant all
 
-# Render all screenshots for a target
-npm run render -- --app BYOKchat --platform macOS --version 1.0 --format png
+# Render only the dark variant
+npm run render -- --app BYOKchat --platform macOS --version 1.0 --variant dark
 
-# Preview all apps/versions in Remotion Studio
+# Preview all apps/versions/variants in Remotion Studio
 npm run dev
 ```

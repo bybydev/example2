@@ -23,6 +23,11 @@ on:
         required: true
         type: string
         default: "1.0"
+      variant:
+        description: Variant name (e.g. light, dark, fancy) or 'all'
+        required: true
+        type: string
+        default: all
       format:
         description: Output image format
         required: true
@@ -36,7 +41,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: remotion-screenshots-${{ inputs.app }}-${{ inputs.platform }}-${{ inputs.version }}
+  group: remotion-screenshots-${{ inputs.app }}-${{ inputs.platform }}-${{ inputs.version }}-${{ inputs.variant }}
   cancel-in-progress: false
 
 jobs:
@@ -46,9 +51,8 @@ jobs:
       APP_NAME: ${{ inputs.app }}
       PLATFORM: ${{ inputs.platform }}
       APP_VERSION: ${{ inputs.version }}
+      VARIANT: ${{ inputs.variant }}
       IMAGE_FORMAT: ${{ inputs.format }}
-      TARGET_KEY: ${{ inputs.app }}_${{ inputs.platform }}_${{ inputs.version }}
-      RELEASE_TAG: ${{ inputs.app }}_${{ inputs.platform }}_${{ inputs.version }}-build-${{ github.run_id }}-${{ github.run_attempt }}
 
     steps:
       - name: Checkout
@@ -60,12 +64,34 @@ jobs:
           node-version: 22
           cache: npm
 
+      - name: Resolve target slug and release tag
+        run: |
+          set -euo pipefail
+          variant="${VARIANT:-all}"
+          base_key="${APP_NAME}_${PLATFORM}_${APP_VERSION}"
+          if [[ "$variant" == "all" || "$variant" == "default" ]]; then
+            output_slug="$base_key"
+          else
+            output_slug="${base_key}_${variant}"
+          fi
+          release_tag="remotion-build-${output_slug}-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}"
+
+          {
+            echo "VARIANT=${variant}"
+            echo "OUTPUT_SLUG=${output_slug}"
+            echo "RELEASE_TAG=${release_tag}"
+          } >> "$GITHUB_ENV"
+
+          echo "Output slug: $output_slug"
+          echo "Release tag: $release_tag"
+
       - name: Validate screenshot target
         run: |
           node scripts/render-screenshots.mjs --validate \
             --app "$APP_NAME" \
             --platform "$PLATFORM" \
             --version "$APP_VERSION" \
+            --variant "$VARIANT" \
             --format "$IMAGE_FORMAT"
 
       - name: Install dependencies
@@ -80,15 +106,15 @@ jobs:
             --app "$APP_NAME" \
             --platform "$PLATFORM" \
             --version "$APP_VERSION" \
+            --variant "$VARIANT" \
             --format "$IMAGE_FORMAT"
 
       - name: Package zip bundle and stage release assets
         run: |
           set -euo pipefail
-          shopt -s nullglob
 
-          out_dir="out/${TARGET_KEY}"
-          images=("$out_dir"/*.png "$out_dir"/*.jpg)
+          out_dir="out/${OUTPUT_SLUG}"
+          mapfile -t images < <(find "$out_dir" -type f \( -name '*.png' -o -name '*.jpg' \) | sort)
           if (( ${#images[@]} == 0 )); then
             echo "error: no rendered screenshots found in $out_dir" >&2
             exit 1
@@ -101,8 +127,8 @@ jobs:
             cp "$img" "artifacts/$(basename "$img")"
           done
 
-          zip_name="${TARGET_KEY}_screenshots.zip"
-          (cd out && zip -r "../artifacts/${zip_name}" "${TARGET_KEY}")
+          zip_name="${OUTPUT_SLUG}_screenshots.zip"
+          (cd out && zip -r "../artifacts/${zip_name}" "${OUTPUT_SLUG}")
 
       - name: Verify release assets
         run: |
@@ -137,8 +163,14 @@ jobs:
             echo "- **App:** ${APP_NAME}"
             echo "- **Platform:** ${PLATFORM}"
             echo "- **Version:** ${APP_VERSION}"
+            echo "- **Variant:** ${VARIANT}"
             echo "- **Format:** ${IMAGE_FORMAT}"
-            echo "- **Bundle:** \`${TARGET_KEY}_screenshots.zip\`"
+            echo "- **Bundle:** \`${OUTPUT_SLUG}_screenshots.zip\`"
+            echo ""
+            echo "### Download"
+            echo '```bash'
+            echo "mycli remotion download --all"
+            echo '```'
             echo ""
             echo "### Included Files"
             for asset in artifacts/*; do
@@ -148,6 +180,6 @@ jobs:
 
           gh release create "$RELEASE_TAG" artifacts/* \
             --target "$GITHUB_SHA" \
-            --title "${TARGET_KEY} Screenshots (#${GITHUB_RUN_NUMBER})" \
+            --title "${OUTPUT_SLUG} Screenshots (#${GITHUB_RUN_NUMBER})" \
             --prerelease \
             --notes-file release-notes.md

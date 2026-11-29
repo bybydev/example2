@@ -1,15 +1,39 @@
 import type { Platform } from "./types";
 
+export const DEFAULT_VARIANT = "default";
+
+export function normalizeVariant(variant?: string): string {
+  const trimmed = variant?.trim() ?? "";
+  return trimmed.length > 0 ? trimmed : DEFAULT_VARIANT;
+}
+
 /**
- * Canonical target key used for folder names, output filenames, and release tags.
+ * Base key without variant.
  * Example: "BYOKchat_macOS_1.0", "BYOKchat_iOS_1.4"
  */
-export function buildTargetKey(
+export function buildBaseTargetKey(
   app: string,
   platform: Platform,
   version: string
 ): string {
   return `${app}_${platform}_${version}`;
+}
+
+/**
+ * Canonical target key used for output folders, filenames, and release tags.
+ * Examples:
+ * - Default variant: "BYOKchat_iOS_1.4"
+ * - Named variant:   "BYOKchat_macOS_1.0_dark"
+ */
+export function buildTargetKey(
+  app: string,
+  platform: Platform,
+  version: string,
+  variant?: string
+): string {
+  const base = buildBaseTargetKey(app, platform, version);
+  const resolved = normalizeVariant(variant);
+  return resolved === DEFAULT_VARIANT ? base : `${base}_${resolved}`;
 }
 
 /**
@@ -32,11 +56,15 @@ export function buildStillId(
   platform: Platform,
   version: string,
   index: number,
-  slug: string
+  slug: string,
+  variant?: string
 ): string {
-  return toRemotionId(
-    `${app}-${platform}-${version}-${formatSlideIndex(index)}-${slug}`
-  );
+  const resolved = normalizeVariant(variant);
+  const parts =
+    resolved === DEFAULT_VARIANT
+      ? [app, platform, version, formatSlideIndex(index), slug]
+      : [app, platform, version, resolved, formatSlideIndex(index), slug];
+  return toRemotionId(parts.join("-"));
 }
 
 export function buildScreenshotBaseName(
@@ -44,9 +72,10 @@ export function buildScreenshotBaseName(
   platform: Platform,
   version: string,
   index: number,
-  slug: string
+  slug: string,
+  variant?: string
 ): string {
-  const targetKey = buildTargetKey(app, platform, version);
+  const targetKey = buildTargetKey(app, platform, version, variant);
   const safeSlug = toRemotionId(slug);
   return `${targetKey}_${formatSlideIndex(index)}_${safeSlug}`;
 }

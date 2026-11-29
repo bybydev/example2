@@ -1,58 +1,224 @@
 import React from "react";
-import { AbsoluteFill, Img, staticFile } from "remotion";
+import { AbsoluteFill, Img } from "remotion";
+import { resolveVariantAsset } from "../../../shared/assets";
 import { useAppFonts } from "../../../shared/fonts";
 import { BYOKCHAT_FONTS, BYOKCHAT_THEME } from "../theme";
 
 export type MacScreenshotLayout = "centered" | "split-left" | "split-right";
+export type MacVisualVariant = "light" | "dark" | "fancy";
 
 export type MacScreenshotProps = {
   layout: MacScreenshotLayout;
+  variant: MacVisualVariant;
   eyebrow: string;
   headline: string;
   subtitle: string;
   badges: string[];
   accentColor: string;
   secondaryGlowColor?: string;
-  /** Path relative to public/, e.g. "apps/BYOKchat/macOS/1.0/01-chat-main.png" */
-  screenshotImage: string;
+  /** Asset directory relative to public/, e.g. "apps/BYOKchat/macOS/1.0" */
+  assetDir: string;
+  /** File name inside assetDir (or assetDir/<variant>/), e.g. "01-chat-main.png" */
+  imageFile: string;
 };
 
-const WINDOW_SHADOW =
-  "0 44px 120px rgba(48, 25, 10, 0.22), 0 12px 32px rgba(48, 25, 10, 0.12)";
+type VariantStyleTokens = {
+  canvasBackground: string;
+  headlineColor: string;
+  subtitleColor: string;
+  eyebrowBg: string;
+  eyebrowBorder: string;
+  eyebrowText: string;
+  badgeBg: string;
+  badgeBorder: string;
+  badgeText: string;
+  badgeShadow: string;
+  windowBorder: string;
+  windowShadow: string;
+  windowSurfaceBg: string;
+  useGlassBezel: boolean;
+  useGridOverlay: boolean;
+  primaryGlowOpacity: string;
+  secondaryGlowOpacity: string;
+};
+
+function getVariantStyles(
+  variant: MacVisualVariant,
+  accentColor: string
+): VariantStyleTokens {
+  const { colors } = BYOKCHAT_THEME;
+
+  if (variant === "dark") {
+    return {
+      canvasBackground:
+        "linear-gradient(155deg, #0A0E19 0%, #111827 54%, #0D1424 100%)",
+      headlineColor: "#FFFFFF",
+      subtitleColor: "#94A3B8",
+      eyebrowBg: `${accentColor}24`,
+      eyebrowBorder: `${accentColor}66`,
+      eyebrowText: "#FDBA74",
+      badgeBg: "rgba(255, 255, 255, 0.07)",
+      badgeBorder: "rgba(255, 255, 255, 0.16)",
+      badgeText: "#F1F5F9",
+      badgeShadow: "0 8px 24px rgba(0, 0, 0, 0.28)",
+      windowBorder: "rgba(255, 255, 255, 0.18)",
+      windowShadow:
+        "0 48px 135px rgba(0, 0, 0, 0.65), 0 14px 36px rgba(0, 0, 0, 0.42)",
+      windowSurfaceBg: "#111622",
+      useGlassBezel: false,
+      useGridOverlay: false,
+      primaryGlowOpacity: "36",
+      secondaryGlowOpacity: "2C",
+    };
+  }
+
+  if (variant === "fancy") {
+    return {
+      canvasBackground:
+        "linear-gradient(135deg, #16102B 0%, #241545 45%, #3B1849 78%, #2B1538 100%)",
+      headlineColor: "#FFFFFF",
+      subtitleColor: "rgba(241, 245, 249, 0.84)",
+      eyebrowBg: "rgba(255, 255, 255, 0.14)",
+      eyebrowBorder: "rgba(255, 255, 255, 0.32)",
+      eyebrowText: "#FFE4D6",
+      badgeBg: "rgba(255, 255, 255, 0.13)",
+      badgeBorder: "rgba(255, 255, 255, 0.28)",
+      badgeText: "#FFFFFF",
+      badgeShadow: "0 10px 28px rgba(10, 6, 26, 0.34)",
+      windowBorder: "rgba(255, 255, 255, 0.36)",
+      windowShadow:
+        "0 54px 150px rgba(8, 4, 24, 0.68), 0 16px 40px rgba(8, 4, 24, 0.45)",
+      windowSurfaceBg: "#1A1330",
+      useGlassBezel: true,
+      useGridOverlay: true,
+      primaryGlowOpacity: "55",
+      secondaryGlowOpacity: "4C",
+    };
+  }
+
+  return {
+    canvasBackground: `linear-gradient(155deg, ${colors.sunriseStart} 0%, ${colors.sunriseMid} 54%, ${colors.sunriseEnd} 100%)`,
+    headlineColor: colors.warmInk,
+    subtitleColor: colors.warmSecondary,
+    eyebrowBg: `${accentColor}14`,
+    eyebrowBorder: `${accentColor}45`,
+    eyebrowText: accentColor,
+    badgeBg: colors.warmSurface,
+    badgeBorder: colors.warmBorder,
+    badgeText: colors.warmInk,
+    badgeShadow: "0 4px 16px rgba(48, 25, 10, 0.06)",
+    windowBorder: colors.warmBorder,
+    windowShadow:
+      "0 44px 120px rgba(48, 25, 10, 0.22), 0 12px 32px rgba(48, 25, 10, 0.12)",
+    windowSurfaceBg: "#FAF3EA",
+    useGlassBezel: false,
+    useGridOverlay: false,
+    primaryGlowOpacity: "26",
+    secondaryGlowOpacity: "1E",
+  };
+}
 
 export const MacScreenshot: React.FC<MacScreenshotProps> = ({
   layout,
+  variant,
   eyebrow,
   headline,
   subtitle,
   badges,
   accentColor,
   secondaryGlowColor = BYOKCHAT_THEME.colors.byokBlue,
-  screenshotImage,
+  assetDir,
+  imageFile,
 }) => {
   useAppFonts(BYOKCHAT_FONTS);
-  const { colors, fontFamily } = BYOKCHAT_THEME;
+  const { fontFamily } = BYOKCHAT_THEME;
+  const styles = getVariantStyles(variant, accentColor);
+  const imageSrc = resolveVariantAsset(assetDir, imageFile, variant);
 
   const isSplit = layout === "split-left" || layout === "split-right";
   const isSplitRight = layout === "split-right";
 
+  const renderFramedWindow = (
+    width: number,
+    extraStyle?: React.CSSProperties
+  ) => {
+    if (styles.useGlassBezel) {
+      return (
+        <div
+          style={{
+            boxSizing: "border-box",
+            width,
+            padding: 18,
+            borderRadius: 40,
+            background:
+              "linear-gradient(145deg, rgba(255, 255, 255, 0.30) 0%, rgba(255, 255, 255, 0.08) 100%)",
+            border: `2px solid ${styles.windowBorder}`,
+            boxShadow: styles.windowShadow,
+            ...extraStyle,
+          }}
+        >
+          <div
+            style={{
+              width: "100%",
+              borderRadius: 24,
+              overflow: "hidden",
+              backgroundColor: styles.windowSurfaceBg,
+            }}
+          >
+            <Img
+              src={imageSrc}
+              style={{
+                width: "100%",
+                height: "auto",
+                display: "block",
+              }}
+            />
+          </div>
+        </div>
+      );
+    }
+
+    return (
+      <div
+        style={{
+          width,
+          borderRadius: 28,
+          overflow: "hidden",
+          border: `1.5px solid ${styles.windowBorder}`,
+          boxShadow: styles.windowShadow,
+          backgroundColor: styles.windowSurfaceBg,
+          ...extraStyle,
+        }}
+      >
+        <Img
+          src={imageSrc}
+          style={{
+            width: "100%",
+            height: "auto",
+            display: "block",
+          }}
+        />
+      </div>
+    );
+  };
+
   return (
     <AbsoluteFill
       style={{
-        background: `linear-gradient(155deg, ${colors.sunriseStart} 0%, ${colors.sunriseMid} 54%, ${colors.sunriseEnd} 100%)`,
+        background: styles.canvasBackground,
         fontFamily,
-        color: colors.warmInk,
+        color: styles.headlineColor,
         overflow: "hidden",
       }}
     >
-      {/* Subtle warm editorial ambient glows */}
+      {/* Ambient glows */}
       <div
         style={{
           position: "absolute",
           width: 1450,
           height: 1450,
           borderRadius: "50%",
-          background: `radial-gradient(circle, ${accentColor}26 0%, transparent 66%)`,
+          background: `radial-gradient(circle, ${accentColor}${styles.primaryGlowOpacity} 0%, transparent 66%)`,
           top: -540,
           left: isSplitRight ? -320 : 140,
         }}
@@ -63,16 +229,43 @@ export const MacScreenshot: React.FC<MacScreenshotProps> = ({
           width: 1350,
           height: 1350,
           borderRadius: "50%",
-          background: `radial-gradient(circle, ${secondaryGlowColor}1E 0%, transparent 68%)`,
+          background: `radial-gradient(circle, ${secondaryGlowColor}${styles.secondaryGlowOpacity} 0%, transparent 68%)`,
           bottom: -520,
           right: isSplitRight ? 120 : -260,
         }}
       />
 
+      {styles.useGridOverlay ? (
+        <>
+          <div
+            style={{
+              position: "absolute",
+              width: 1100,
+              height: 1100,
+              borderRadius: "50%",
+              background:
+                "radial-gradient(circle, rgba(251, 191, 36, 0.24) 0%, transparent 68%)",
+              top: 260,
+              left: "34%",
+            }}
+          />
+          <div
+            style={{
+              position: "absolute",
+              inset: 0,
+              backgroundImage:
+                "linear-gradient(rgba(255, 255, 255, 0.045) 1px, transparent 1px), linear-gradient(90deg, rgba(255, 255, 255, 0.045) 1px, transparent 1px)",
+              backgroundSize: "72px 72px",
+            }}
+          />
+        </>
+      ) : null}
+
       {!isSplit ? (
         /* Centered Hero / Analytics Layout */
         <div
           style={{
+            boxSizing: "border-box",
             position: "relative",
             zIndex: 1,
             width: "100%",
@@ -83,16 +276,15 @@ export const MacScreenshot: React.FC<MacScreenshotProps> = ({
             alignItems: "center",
           }}
         >
-          {/* Header block */}
           <div style={{ textAlign: "center", maxWidth: 2240 }}>
             <div
               style={{
                 display: "inline-block",
                 padding: "11px 28px",
                 borderRadius: 999,
-                border: `2px solid ${accentColor}45`,
-                backgroundColor: `${accentColor}14`,
-                color: accentColor,
+                border: `2px solid ${styles.eyebrowBorder}`,
+                backgroundColor: styles.eyebrowBg,
+                color: styles.eyebrowText,
                 fontSize: 26,
                 fontWeight: 700,
                 letterSpacing: 3,
@@ -110,7 +302,7 @@ export const MacScreenshot: React.FC<MacScreenshotProps> = ({
                 lineHeight: 1.06,
                 fontWeight: 800,
                 letterSpacing: -3,
-                color: colors.warmInk,
+                color: styles.headlineColor,
               }}
             >
               {headline}
@@ -122,7 +314,7 @@ export const MacScreenshot: React.FC<MacScreenshotProps> = ({
                 fontSize: 36,
                 lineHeight: 1.35,
                 fontWeight: 500,
-                color: colors.warmSecondary,
+                color: styles.subtitleColor,
                 maxWidth: 1840,
               }}
             >
@@ -143,12 +335,12 @@ export const MacScreenshot: React.FC<MacScreenshotProps> = ({
                   style={{
                     padding: "11px 26px",
                     borderRadius: 999,
-                    backgroundColor: colors.warmSurface,
-                    border: `1.5px solid ${colors.warmBorder}`,
-                    boxShadow: "0 4px 16px rgba(48, 25, 10, 0.06)",
+                    backgroundColor: styles.badgeBg,
+                    border: `1.5px solid ${styles.badgeBorder}`,
+                    boxShadow: styles.badgeShadow,
                     fontSize: 25,
                     fontWeight: 600,
-                    color: colors.warmInk,
+                    color: styles.badgeText,
                   }}
                 >
                   {badge}
@@ -157,27 +349,7 @@ export const MacScreenshot: React.FC<MacScreenshotProps> = ({
             </div>
           </div>
 
-          {/* Native macOS window capture */}
-          <div
-            style={{
-              marginTop: 42,
-              width: 2060,
-              borderRadius: 28,
-              overflow: "hidden",
-              border: `1.5px solid ${colors.warmBorder}`,
-              boxShadow: WINDOW_SHADOW,
-              backgroundColor: "#FAF3EA",
-            }}
-          >
-            <Img
-              src={staticFile(screenshotImage)}
-              style={{
-                width: "100%",
-                height: "auto",
-                display: "block",
-              }}
-            />
-          </div>
+          {renderFramedWindow(2060, { marginTop: 42 })}
         </div>
       ) : (
         /* Asymmetric Split Layout (split-left or split-right) */
@@ -209,9 +381,9 @@ export const MacScreenshot: React.FC<MacScreenshotProps> = ({
                 display: "inline-block",
                 padding: "11px 26px",
                 borderRadius: 999,
-                border: `2px solid ${accentColor}45`,
-                backgroundColor: `${accentColor}14`,
-                color: accentColor,
+                border: `2px solid ${styles.eyebrowBorder}`,
+                backgroundColor: styles.eyebrowBg,
+                color: styles.eyebrowText,
                 fontSize: 25,
                 fontWeight: 700,
                 letterSpacing: 3,
@@ -229,7 +401,7 @@ export const MacScreenshot: React.FC<MacScreenshotProps> = ({
                 lineHeight: 1.07,
                 fontWeight: 800,
                 letterSpacing: -3,
-                color: colors.warmInk,
+                color: styles.headlineColor,
                 whiteSpace: "pre-line",
               }}
             >
@@ -242,7 +414,7 @@ export const MacScreenshot: React.FC<MacScreenshotProps> = ({
                 fontSize: 36,
                 lineHeight: 1.42,
                 fontWeight: 500,
-                color: colors.warmSecondary,
+                color: styles.subtitleColor,
               }}
             >
               {subtitle}
@@ -262,12 +434,12 @@ export const MacScreenshot: React.FC<MacScreenshotProps> = ({
                   style={{
                     padding: "13px 26px",
                     borderRadius: 18,
-                    backgroundColor: colors.warmSurface,
-                    border: `1.5px solid ${colors.warmBorder}`,
-                    boxShadow: "0 4px 16px rgba(48, 25, 10, 0.06)",
+                    backgroundColor: styles.badgeBg,
+                    border: `1.5px solid ${styles.badgeBorder}`,
+                    boxShadow: styles.badgeShadow,
                     fontSize: 26,
                     fontWeight: 600,
-                    color: colors.warmInk,
+                    color: styles.badgeText,
                   }}
                 >
                   {badge}
@@ -277,29 +449,14 @@ export const MacScreenshot: React.FC<MacScreenshotProps> = ({
           </div>
 
           {/* Anchored Native macOS Window (clean outer-edge bleed) */}
-          <div
-            style={{
-              position: "absolute",
-              top: "50%",
-              transform: "translateY(-50%)",
-              left: isSplitRight ? -190 : 1110,
-              width: 1960,
-              borderRadius: 28,
-              overflow: "hidden",
-              border: `1.5px solid ${colors.warmBorder}`,
-              boxShadow: WINDOW_SHADOW,
-              backgroundColor: "#FAF3EA",
-            }}
-          >
-            <Img
-              src={staticFile(screenshotImage)}
-              style={{
-                width: "100%",
-                height: "auto",
-                display: "block",
-              }}
-            />
-          </div>
+          {renderFramedWindow(1960, {
+            position: "absolute",
+            top: "50%",
+            left: isSplitRight ? -190 : 1110,
+            transform: styles.useGlassBezel
+              ? `translateY(-50%) rotate(${isSplitRight ? "1.1deg" : "-1.1deg"})`
+              : "translateY(-50%)",
+          })}
         </div>
       )}
     </AbsoluteFill>

@@ -5,6 +5,8 @@ import {
   buildScreenshotBaseName,
   buildStillId,
   buildTargetKey,
+  DEFAULT_VARIANT,
+  normalizeVariant,
   toRemotionId,
 } from "./shared/ids";
 import { PLATFORM_DEFAULT_SIZE } from "./shared/presets";
@@ -14,28 +16,90 @@ import type {
   ScreenshotTarget,
 } from "./shared/types";
 
-function groupTargets(
-  targets: readonly ScreenshotTarget[]
-): Map<string, Map<Platform, ScreenshotTarget[]>> {
-  const byApp = new Map<string, Map<Platform, ScreenshotTarget[]>>();
+type GroupedTargets = Map<
+  string,
+  Map<Platform, Map<string, ScreenshotTarget[]>>
+>;
+
+function groupTargets(targets: readonly ScreenshotTarget[]): GroupedTargets {
+  const byApp: GroupedTargets = new Map();
 
   for (const target of targets) {
     let byPlatform = byApp.get(target.app);
     if (!byPlatform) {
-      byPlatform = new Map<Platform, ScreenshotTarget[]>();
+      byPlatform = new Map();
       byApp.set(target.app, byPlatform);
     }
 
-    let versionTargets = byPlatform.get(target.platform);
+    let byVersion = byPlatform.get(target.platform);
+    if (!byVersion) {
+      byVersion = new Map();
+      byPlatform.set(target.platform, byVersion);
+    }
+
+    let versionTargets = byVersion.get(target.version);
     if (!versionTargets) {
       versionTargets = [];
-      byPlatform.set(target.platform, versionTargets);
+      byVersion.set(target.version, versionTargets);
     }
 
     versionTargets.push(target);
   }
 
   return byApp;
+}
+
+function renderTargetStills(target: ScreenshotTarget): React.ReactNode {
+  const resolvedVariant = normalizeVariant(target.variant);
+  const targetKey = buildTargetKey(
+    target.app,
+    target.platform,
+    target.version,
+    resolvedVariant
+  );
+  const defaultSize = target.size ?? PLATFORM_DEFAULT_SIZE[target.platform];
+
+  return target.slides.map((slide, index) => {
+    const stillId = buildStillId(
+      target.app,
+      target.platform,
+      target.version,
+      index,
+      slide.slug,
+      resolvedVariant
+    );
+    const meta: ScreenshotMeta = {
+      app: target.app,
+      platform: target.platform,
+      version: target.version,
+      variant: resolvedVariant,
+      targetKey,
+      slug: slide.slug,
+      fileName: buildScreenshotBaseName(
+        target.app,
+        target.platform,
+        target.version,
+        index,
+        slide.slug,
+        resolvedVariant
+      ),
+      index,
+    };
+
+    return (
+      <Still
+        key={stillId}
+        id={stillId}
+        component={slide.component}
+        width={slide.width ?? defaultSize.width}
+        height={slide.height ?? defaultSize.height}
+        defaultProps={{
+          ...slide.props,
+          _screenshotMeta: meta,
+        }}
+      />
+    );
+  });
 }
 
 export const RemotionRoot: React.FC = () => {
@@ -45,61 +109,36 @@ export const RemotionRoot: React.FC = () => {
     <>
       {Array.from(grouped.entries()).map(([app, platforms]) => (
         <Folder key={app} name={toRemotionId(app)}>
-          {Array.from(platforms.entries()).map(([platform, targets]) => (
+          {Array.from(platforms.entries()).map(([platform, versions]) => (
             <Folder key={`${app}-${platform}`} name={toRemotionId(platform)}>
-              {targets.map((target) => {
-                const targetKey = buildTargetKey(
-                  target.app,
-                  target.platform,
-                  target.version
-                );
-                const defaultSize =
-                  target.size ?? PLATFORM_DEFAULT_SIZE[target.platform];
-
-                const versionFolder = target.version.startsWith("v")
-                  ? toRemotionId(target.version)
-                  : toRemotionId(`v-${target.version}`);
+              {Array.from(versions.entries()).map(([version, targets]) => {
+                const versionFolder = version.startsWith("v")
+                  ? toRemotionId(version)
+                  : toRemotionId(`v-${version}`);
+                const hasOnlyDefault =
+                  targets.length === 1 &&
+                  normalizeVariant(targets[0].variant) === DEFAULT_VARIANT;
 
                 return (
-                  <Folder key={targetKey} name={versionFolder}>
-                    {target.slides.map((slide, index) => {
-                      const stillId = buildStillId(
-                        target.app,
-                        target.platform,
-                        target.version,
-                        index,
-                        slide.slug
-                      );
-                      const meta: ScreenshotMeta = {
-                        app: target.app,
-                        platform: target.platform,
-                        version: target.version,
-                        targetKey,
-                        slug: slide.slug,
-                        fileName: buildScreenshotBaseName(
-                          target.app,
-                          target.platform,
-                          target.version,
-                          index,
-                          slide.slug
-                        ),
-                        index,
-                      };
-
-                      return (
-                        <Still
-                          key={stillId}
-                          id={stillId}
-                          component={slide.component}
-                          width={slide.width ?? defaultSize.width}
-                          height={slide.height ?? defaultSize.height}
-                          defaultProps={{
-                            ...slide.props,
-                            _screenshotMeta: meta,
-                          }}
-                        />
-                      );
-                    })}
+                  <Folder
+                    key={`${app}-${platform}-${version}`}
+                    name={versionFolder}
+                  >
+                    {hasOnlyDefault
+                      ? renderTargetStills(targets[0])
+                      : targets.map((target) => {
+                          const resolvedVariant = normalizeVariant(
+                            target.variant
+                          );
+                          return (
+                            <Folder
+                              key={`${app}-${platform}-${version}-${resolvedVariant}`}
+                              name={toRemotionId(resolvedVariant)}
+                            >
+                              {renderTargetStills(target)}
+                            </Folder>
+                          );
+                        })}
                   </Folder>
                 );
               })}

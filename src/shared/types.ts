@@ -23,6 +23,7 @@ export type ScreenshotMeta = {
   app: string;
   platform: Platform;
   version: string;
+  variant: string;
   targetKey: string;
   slug: string;
   fileName: string;
@@ -30,7 +31,7 @@ export type ScreenshotMeta = {
 };
 
 export type SlideDefinition<P extends Record<string, unknown>> = {
-  /** URL/filename-safe slide identifier, e.g. "hero", "multi-provider" */
+  /** URL/filename-safe slide identifier, e.g. "hero", "providers" */
   slug: string;
   component: React.ComponentType<P>;
   props: P;
@@ -51,6 +52,8 @@ export type ScreenshotTarget = {
   app: string;
   platform: Platform;
   version: string;
+  /** Optional visual variant name (e.g. "light", "dark", "fancy"); defaults to "default" */
+  variant?: string;
   /** Optional target-level override; defaults to platform canvas size */
   size?: CanvasSize;
   slides: readonly AnySlideDefinition[];
