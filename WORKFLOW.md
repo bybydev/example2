@@ -6,8 +6,8 @@ Follow Steps 1 → 8 in order. Both human and AI can check off items (`- [x]`) a
 
 ## Progress Checklist
 
-- [ ] **Step 1:** Plan & write storyboard (`content/storyboard.md`) — *Both (AI must wait for human approval before Step 2)*
-- [ ] **Step 2:** Configure video (`video.config.json`) & write narration script (`content/voiceover.md`) — *Both*
+- [ ] **Step 1:** Plan & write storyboard with voiceover & ASCII wireframes (`content/storyboard.md`) — *Both (AI must wait for human approval before Step 2)*
+- [ ] **Step 2:** Configure video (`video.config.json`) & extract TTS-friendly narration (`content/voiceover.md`) — *Both*
 - [ ] **Step 3:** Sync voiceover, Whisper timings, timeline & SRT (`mycli remotion sync`) — *Both (AI must ask permission first)*
 - [ ] **Step 4:** Implement chapter visuals, diagrams & SFX (`src/chapters/`) — *AI (Human review)*
 - [ ] **Step 5:** Design YouTube thumbnail (`src/Thumbnail.tsx`) — *Both*
@@ -23,24 +23,24 @@ Follow Steps 1 → 8 in order. Both human and AI can check off items (`- [x]`) a
 - **Owner:** Both (AI + Human) — **AI must wait for explicit human permission before moving to Step 2 (`content/voiceover.md`)**
 - **Instruction:**
   - Draft and refine `content/storyboard.md` collaboratively across as many rounds as needed until satisfied.
-  - Define the video's target length, audience, chapter breakdown, visual layout per beat, semantic color coding (`cyan`, `amber`, `emerald`, `rose`), planned spoken cue words for `cueFrame()`, and intended SFX from `public/sfx/README.md`.
+  - Define the video's target length, audience, chapter breakdown, **drafted voiceover paragraph per beat** (so narration, pacing, and visuals are reviewed together as one source of truth), visual layout per beat (explicitly distinguishing **full-canvas busy illustration beats** with no top title chrome from **spacious thesis/checklist beats** with a concise single-line title), **16:9 ASCII layout wireframes** showing exact spatial composition for key scenes/archetypes, semantic color coding (`cyan`, `amber`, `emerald`, `rose`), planned single-word unhyphenated spoken cues for `cueFrame()`, and intended SFX from `public/sfx/README.md`.
 - **Input:** Video topic, research notes, target audience, and desired pacing.
 - **Output:** Approved `content/storyboard.md`.
 - **Pass condition:**
-  - [ ] Every chapter has clear goals, visual beats, and cue/SFX notes.
+  - [ ] Every chapter has clear goals, drafted voiceover text per beat, varied full-canvas visual beats (with 16:9 ASCII layout wireframes for key beats/archetypes, not repetitive slide decks), and cue/SFX notes.
   - [ ] Human explicitly approves `content/storyboard.md` to proceed to Step 2.
 
-### Step 2 — Configure Video & Write Narration Script
+### Step 2 — Configure Video & Extract TTS-Friendly Narration Script
 - **Owner:** Both (AI + Human)
 - **Instruction:**
   - Update `video.config.json` with your video's `slug`, `title`, and `chapters` list (`id`, `title`, and 1-based `paragraphs` mapping matching the approved storyboard).
-  - Write the full spoken script in `content/voiceover.md` with **one paragraph separated by a blank line** (each paragraph becomes one audio clip and one Whisper timing sidecar).
+  - **Derive and extract `content/voiceover.md` directly from the approved voiceover paragraphs in `content/storyboard.md`**, formatted with **one paragraph separated by a blank line** (each paragraph becomes one audio clip and one Whisper timing sidecar). Make light TTS-friendly adjustments during extraction as needed: keep sentences concise (~15–22 words), **never recite every item in a long on-screen list** (name 2–3 representative examples out loud and let the visuals display the rest), avoid raw file extensions, slashes, ALL-CAPS words, or math symbols in spoken prose (display exact code/filenames visually on screen instead), while preserving paragraph order and planned `cueFrame()` words.
   - Optionally add custom chapter images/SVGs under `public/assets/<chapter-id>/` or swap the background music track in `public/music/bg-ambient.mp3` (see `public/music/README.md`).
 - **Input:** Approved `content/storyboard.md` and optional custom media assets.
-- **Output:** Updated `video.config.json` and completed `content/voiceover.md` (plus optional files in `public/assets/` or `public/music/`).
+- **Output:** Updated `video.config.json` and extracted, TTS-ready `content/voiceover.md` (plus optional files in `public/assets/` or `public/music/`).
 - **Pass condition:**
   - [ ] Every chapter in `video.config.json` has a unique kebab-case `id` and contiguous 1-based `paragraphs` with no gaps or overlaps.
-  - [ ] Paragraph count in `content/voiceover.md` exactly matches the total paragraphs referenced in `video.config.json`.
+  - [ ] Paragraph count in `content/voiceover.md` exactly matches the total paragraphs referenced in `video.config.json`, stays aligned with `content/storyboard.md`, and contains all planned `cueFrame()` words in sequential order.
 
 ### Step 3 — Sync Voiceover, Whisper Timings, Timeline & SRT
 - **Owner:** Both (AI + Human) — **AI must ask the human for permission before running** *(uses a Colab GPU session)*
@@ -64,6 +64,7 @@ Follow Steps 1 → 8 in order. Both human and AI can check off items (`- [x]`) a
 ### Step 4 — Implement Chapter Visuals, Diagrams & SFX
 - **Owner:** AI (reviewed by Human)
 - **Instruction:**
+  - **Treat starter chapters and `src/ui/` primitives as a toolkit & minimal demo, NOT a fixed layout mold.** Never blindly clone the starter card/grid pattern across every beat — design bespoke SVGs, custom layouts, animations, and pacing tailored specifically to this video's topic and approved storyboard.
   - Implement one folder per chapter under `src/chapters/<id>/index.tsx` and register every chapter ID in `src/chapters/index.ts`.
   - Follow `content/storyboard.md` and reuse shared building blocks:
     - Tokens & bundled fonts: `src/theme/tokens.ts` (`TOKENS.fonts.sans/mono/display/handwritten`) and `public/fonts/README.md`
@@ -76,8 +77,9 @@ Follow Steps 1 → 8 in order. Both human and AI can check off items (`- [x]`) a
 - **Output:** Implemented `src/chapters/<id>/index.tsx` files and updated `src/chapters/index.ts` (plus `src/Video.tsx` / `src/Root.tsx` if adjusting `musicVolume` or `showCaptions`).
 - **Pass condition:**
   - [ ] Every chapter in `video.config.json` is mapped in `src/chapters/index.ts`.
-  - [ ] Key animations and `<Sfx>` triggers are anchored via `cueFrame()`/`wordFrame()` (not arbitrary magic frames).
-  - [ ] All referenced SFX/asset paths exist in `public/`, and layouts fit within `1920×1080` safe margins (`120px` X / `80px` Y).
+  - [ ] Key animations and `<Sfx>` triggers are anchored via `cueFrame()`/`wordFrame()` (not arbitrary magic frames), with primary framing cards revealed early (no long empty-screen delays) and `{ keepAtEnd: true }` on each chapter's final beat.
+  - [ ] Visuals use `<Stage>` transient chapter badges (no permanent header/legend chrome squeezing illustrations), omit `<SectionTitle>` on busy diagram beats, and fit cleanly within `1920×1080` safe margins.
+  - [ ] All referenced SFX/asset paths exist in `public/` and long SFX are trimmed/balanced.
 
 ### Step 5 — Design YouTube Thumbnail
 - **Owner:** Both (AI + Human)

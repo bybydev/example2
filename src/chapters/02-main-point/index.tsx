@@ -20,7 +20,6 @@ import {
   DataChip,
   MeterBar,
   SceneBeat,
-  SectionTitle,
 } from "../../ui/primitives";
 import { Stage } from "../../ui/Stage";
 import type { ChapterComponentProps } from "../index";
@@ -37,6 +36,11 @@ const SCRIPT_LINES: CodeLine[] = [
   { text: "your script into one paragraph per line.", tone: "emerald" },
 ];
 
+/**
+ * Example of a BUSY diagram beat:
+ * - No static SectionTitle or eyebrow chrome — the diagram owns the full 1920x1080 canvas.
+ * - Labels live cleanly inside the CodePanel, NodeBox, and CheckRow primitives.
+ */
 export const MainPointChapter: React.FC<ChapterComponentProps> = ({ chapter, clips }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
@@ -56,16 +60,7 @@ export const MainPointChapter: React.FC<ChapterComponentProps> = ({ chapter, cli
   const alignmentPercent = 100 * progressBetween(frame, whisperCue, whisperCue + 36);
 
   return (
-    <Stage
-      chapterIndex="02"
-      chapterTitle={chapter.title}
-      tone="amber"
-      legend={[
-        { label: "SCRIPT", tone: "cyan" },
-        { label: "VOICEOVER MP3", tone: "amber" },
-        { label: "WHISPER + SRT", tone: "emerald" },
-      ]}
-    >
+    <Stage chapterIndex="02" chapterTitle={chapter.title} tone="amber">
       <Sfx name="whoosh-fast" from={beat.start} volume={0.25} />
       <Sfx name="slide" from={splitCue} volume={0.24} />
       <Sfx name="magnetic-snap" from={mapsCue} volume={0.3} />
@@ -73,20 +68,10 @@ export const MainPointChapter: React.FC<ChapterComponentProps> = ({ chapter, cli
       <Sfx name="success-ding" from={whisperCue} volume={0.28} />
 
       <SceneBeat window={window}>
-        <SectionTitle
-          eyebrow="Sync Pipeline"
-          title="One Paragraph → Audio + Word Timings"
-          subtitle={
-            firstClip?.text ??
-            "Split your script into one paragraph per blank line to generate voiceover clips and Whisper timings."
-          }
-          tone="amber"
-        />
-
         <div
           style={{
             display: "grid",
-            gridTemplateColumns: "1.05fr 140px 1fr",
+            gridTemplateColumns: "1.05fr 160px 1fr",
             alignItems: "center",
           }}
         >
@@ -98,88 +83,90 @@ export const MainPointChapter: React.FC<ChapterComponentProps> = ({ chapter, cli
               tone="cyan"
               lines={SCRIPT_LINES}
               revealProgress={codeReveal}
-              fontSize={18}
+              fontSize={21}
             />
           </div>
 
           {/* Center: Animated SVG connectors & packets */}
           <svg
-            width={140}
-            height={320}
-            viewBox="0 0 140 320"
+            width={160}
+            height={380}
+            viewBox="0 0 160 380"
             style={{ overflow: "visible" }}
           >
             <SvgLink
               x1={8}
-              y1={148}
-              x2={132}
-              y2={76}
+              y1={174}
+              x2={152}
+              y2={92}
               progress={linkProgress}
               tone="amber"
+              strokeWidth={3.5}
               arrow
             />
             <SvgLink
               x1={8}
-              y1={172}
-              x2={132}
-              y2={244}
+              y1={206}
+              x2={152}
+              y2={288}
               progress={linkProgress}
               tone="emerald"
+              strokeWidth={3.5}
               arrow
             />
             <SvgPacket
               x1={8}
-              y1={148}
-              x2={132}
-              y2={76}
+              y1={174}
+              x2={152}
+              y2={92}
               progress={audioPacket}
               tone="amber"
+              radius={10}
               label="MP3"
             />
             <SvgPacket
               x1={8}
-              y1={172}
-              x2={132}
-              y2={244}
+              y1={206}
+              x2={152}
+              y2={288}
               progress={timingPacket}
               tone="emerald"
+              radius={10}
               label="JSON"
             />
           </svg>
 
           {/* Right: Generated audio & timing outputs */}
-          <div style={{ display: "flex", flexDirection: "column", gap: 18 }}>
-            <div style={slideUpStyle(frame, fps, splitCue, 20)}>
+          <div style={{ display: "flex", flexDirection: "column", gap: 24 }}>
+            <div style={slideUpStyle(frame, fps, beat.start + 18, 20)}>
               <NodeBox
                 tag="VOICEOVER CLIPS"
                 title="public/voiceover/*.mp3"
                 subtitle="Normalized narration clips sequenced by VoiceoverTrack"
                 tone="amber"
                 glow={frame >= voiceoverCue}
-                compact
               >
-                <div style={{ display: "flex", gap: 10, marginTop: 12 }}>
+                <div style={{ display: "flex", gap: 12, marginTop: 16 }}>
                   <DataChip label="001.mp3" sublabel="4.3s" tone="amber" />
                   <DataChip label="002.mp3" sublabel="9.1s" tone="amber" />
                 </div>
               </NodeBox>
             </div>
 
-            <div style={slideUpStyle(frame, fps, mapsCue, 20)}>
+            <div style={slideUpStyle(frame, fps, beat.start + 28, 20)}>
               <NodeBox
                 tag="WHISPER SIDECARS"
                 title="content/timings/*.json"
                 subtitle="Exact word frames compiled into src/generated/timeline.json"
                 tone="emerald"
                 glow={frame >= whisperCue}
-                compact
               >
-                <div style={{ marginTop: 12 }}>
+                <div style={{ marginTop: 16 }}>
                   <MeterBar
                     label="Word alignment"
                     percent={alignmentPercent}
                     tone="emerald"
-                    height={18}
+                    height={22}
                   />
                 </div>
               </NodeBox>
@@ -189,8 +176,8 @@ export const MainPointChapter: React.FC<ChapterComponentProps> = ({ chapter, cli
 
         <div
           style={{
-            marginTop: 22,
-            ...slideUpStyle(frame, fps, mapsCue, 16),
+            marginTop: 30,
+            ...slideUpStyle(frame, fps, beat.start + 36, 16),
           }}
         >
           <CheckRow

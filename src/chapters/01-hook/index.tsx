@@ -22,6 +22,11 @@ import {
 import { Stage } from "../../ui/Stage";
 import type { ChapterComponentProps } from "../index";
 
+/**
+ * Example of a SPACIOUS thesis beat:
+ * - Uses Stage's default transient chapter badge (fades out after ~2.5s, 0px layout cost).
+ * - Uses a concise single-line SectionTitle (no redundant narration subtitle).
+ */
 export const HookChapter: React.FC<ChapterComponentProps> = ({ chapter, clips }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
@@ -37,48 +42,33 @@ export const HookChapter: React.FC<ChapterComponentProps> = ({ chapter, clips })
   const noteOpacity = fadeIn(frame, narrationCue, 14);
 
   return (
-    <Stage
-      chapterIndex="01"
-      chapterTitle={chapter.title}
-      tone="cyan"
-      legend={[
-        { label: "BUNDLED FONTS", tone: "cyan" },
-        { label: "SFX + MUSIC", tone: "amber" },
-        { label: "WHISPER SYNC", tone: "emerald" },
-      ]}
-    >
+    <Stage chapterIndex="01" chapterTitle={chapter.title} tone="cyan">
       <Sfx name="whoosh-soft" from={beat.start} volume={0.28} />
       <Sfx name="pop-in" from={hookCue} volume={0.32} />
       <Sfx name="chime-positive" from={narrationCue} volume={0.26} />
 
       <SceneBeat window={window}>
         <div style={slideUpStyle(frame, fps, beat.start, 28)}>
-          <SectionTitle
-            eyebrow="Opening Hook"
-            title={timeline.title}
-            subtitle={firstClip?.text ?? "Replace this opening hook with your core premise."}
-            tone="cyan"
-          />
+          <SectionTitle title={timeline.title} tone="cyan" style={{ marginBottom: 32 }} />
         </div>
 
         <div style={slideUpStyle(frame, fps, replaceCue, 22)}>
           <Card
             tone="cyan"
             glow
-            padding={30}
+            padding={34}
             style={{
               display: "flex",
               alignItems: "center",
               justifyContent: "space-between",
               gap: 24,
-              opacity: fadeIn(frame, replaceCue, 12),
             }}
           >
             <div style={{ display: "flex", alignItems: "center", gap: 18 }}>
               <Pill tone="cyan" size="md">
                 KEY THESIS
               </Pill>
-              <span style={{ fontSize: 27, fontWeight: 700, color: TOKENS.colors.textPrimary }}>
+              <span style={{ fontSize: 30, fontWeight: 700, color: TOKENS.colors.textPrimary }}>
                 Anchor every visual &amp; SFX cue to speech via{" "}
                 <span style={{ fontFamily: TOKENS.fonts.mono, color: TOKENS.colors.accent }}>
                   cueFrame()
@@ -88,7 +78,7 @@ export const HookChapter: React.FC<ChapterComponentProps> = ({ chapter, clips })
             <span
               style={{
                 fontFamily: TOKENS.fonts.handwritten,
-                fontSize: 34,
+                fontSize: 38,
                 fontWeight: 700,
                 color: TOKENS.colors.accentWarm,
                 opacity: noteOpacity,
@@ -102,12 +92,11 @@ export const HookChapter: React.FC<ChapterComponentProps> = ({ chapter, clips })
 
         <div
           style={{
-            marginTop: 26,
+            marginTop: 30,
             display: "grid",
             gridTemplateColumns: "repeat(3, 1fr)",
-            gap: 24,
+            gap: 28,
             ...slideUpStyle(frame, fps, hookCue, 24),
-            opacity: fadeIn(frame, hookCue, 14),
           }}
         >
           <StatCallout
@@ -126,7 +115,7 @@ export const HookChapter: React.FC<ChapterComponentProps> = ({ chapter, clips })
                 progress={statsProgress}
                 suffix=" clips"
                 tone="amber"
-                size={48}
+                size={52}
               />
             }
             detail="Typed <Sfx /> helper + ambient music bed"
@@ -142,7 +131,7 @@ export const HookChapter: React.FC<ChapterComponentProps> = ({ chapter, clips })
                 decimals={1}
                 suffix="s"
                 tone="emerald"
-                size={48}
+                size={52}
               />
             }
             detail="Voiceover MP3s, word timings & YouTube SRT"
