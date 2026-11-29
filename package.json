@@ -4,7 +4,8 @@
   "private": true,
   "scripts": {
     "dev": "remotion studio src/index.ts",
-    "build": "remotion render src/index.ts Main out/main.mp4"
+    "list": "node scripts/render-screenshots.mjs --list",
+    "render": "node scripts/render-screenshots.mjs"
   },
   "dependencies": {
     "@remotion/cli": "^4.0.0",

@@ -1,99 +1,87 @@
-# Remotion Video Template
+# Remotion App Screenshots
 
-A minimal Remotion + TypeScript project with a GitHub Actions pipeline that
-renders videos and publishes them as GitHub pre-releases.
+Generate App Store and Mac App Store marketing screenshots with Remotion across multiple apps, platforms (`iOS` and `macOS`), and versions. Each app manages its own theme, components, fonts, and raw screen captures.
 
-## What the template provides
+## Project Structure
 
-- One Remotion composition with the stable ID `Main`
-- `npm run build` renders to `out/main.mp4`
-- A CI workflow that renders and uploads every `out/*.mp4` file
-- Release assets named `<repo-name>-<output-name>-<release-tag>.mp4`
-- Compatibility with `mycli remotion play`
+```text
+public/apps/<App>/
+  fonts/                      # App-specific .woff2/.ttf/.otf fonts
+  shared/                     # App icons and shared graphics
+  <Platform>/<Version>/       # Raw UI captures for that platform & version
 
-## Create a new video
+src/
+  shared/
+    types.ts                  # Shared types & createSlide helper
+    presets.ts                # Default canvas sizes per platform
+    ids.ts                    # Canonical target keys & Remotion-safe Still IDs
+    fonts.ts                  # useAppFonts() FontFace + staticFile() loader
+  apps/
+    registry.ts               # Central registry of all screenshot targets
+    BYOKchat/
+      theme.ts                # Brand colors, typography, and font specs
+      components/             # BYOKchat-specific macOS & iOS frames
+      macOS/1.0/index.ts      # BYOKchat_macOS_1.0 slides
+      iOS/1.4/index.ts        # BYOKchat_iOS_1.4 slides
+  Root.tsx                    # Registers all <Still>s grouped into Studio <Folder>s
 
-1. Create a repository from this template, or copy the project.
-2. Change the `name` in `package.json`.
-3. Replace the contents of `src/Video.tsx`.
-4. Keep the composition ID `Main`, unless you also update the build script.
-5. Run `npm install` to refresh `package-lock.json`.
-6. Push to `main` or `master`, or run the **Render Remotion Video** workflow
-   manually.
-7. Pull and play the rendered result:
+scripts/
+  render-screenshots.mjs      # Target validation & multi-still render script
 
-   ```bash
-   mycli remotion play
-   ```
+.github/workflows/
+  render.yml                  # Manual-only GitHub Actions render & prerelease workflow
+```
 
-## Run locally
+## Default Canvas Sizes
+
+Configured in `src/shared/presets.ts`:
+
+- **iOS**: `1320 × 2868` (6.9" iPhone App Store screenshot)
+- **macOS**: `2880 × 1800` (16:10 Retina Mac App Store screenshot)
+
+## Current Targets
+
+- `BYOKchat_macOS_1.0` (`src/apps/BYOKchat/macOS/1.0/index.ts`)
+- `BYOKchat_iOS_1.4` (`src/apps/BYOKchat/iOS/1.4/index.ts`)
+
+## Rendering via GitHub Actions (Manual Only)
+
+The workflow in `.github/workflows/render.yml` runs **only on manual trigger** (`workflow_dispatch`):
+
+1. Open **Actions → Render App Screenshots → Run workflow**.
+2. Choose **App name** (e.g. `BYOKchat`), **Platform** (`macOS` or `iOS`), **Version** (e.g. `1.0` or `1.4`), and **Format** (`png` or `jpeg`).
+3. The workflow validates the target, renders every registered screenshot still, and creates a **new GitHub prerelease** tagged `<App>_<Platform>_<Version>-build-<run_id>-<attempt>` containing:
+   - All rendered screenshot image files (`<App>_<Platform>_<Version>_01_<slug>.png`, …)
+   - A `.zip` bundle (`<App>_<Platform>_<Version>_screenshots.zip`)
+
+## Adding a New Version to an Existing App
+
+1. Add raw captures to `public/apps/<App>/<Platform>/<Version>/`.
+2. Create `src/apps/<App>/<Platform>/<Version>/index.ts` exporting a `ScreenshotTarget`.
+3. Import and add it to `SCREENSHOT_TARGETS` in `src/apps/registry.ts`.
+4. Trigger **Render App Screenshots** with the new version string.
+
+## Adding a New App
+
+1. Create `public/apps/<NewApp>/fonts/`, `shared/`, and `<Platform>/<Version>/`.
+2. Create `src/apps/<NewApp>/theme.ts`, custom components, and `<Platform>/<Version>/index.ts`.
+   - Load custom fonts by listing font files in your app's `FontSpec[]` and calling `useAppFonts(...)` in your components.
+   - Load images with Remotion's `<Img src={staticFile("apps/<NewApp>/...")} />`.
+3. Register the target in `src/apps/registry.ts`.
+4. Add `<NewApp>` under `on.workflow_dispatch.inputs.app.options` in `.github/workflows/render.yml`.
+
+## CLI Usage
 
 ```bash
-npm install
+# List all discovered targets
+npm run list
+
+# Validate a target
+npm run render -- --validate --app BYOKchat --platform macOS --version 1.0
+
+# Render all screenshots for a target
+npm run render -- --app BYOKchat --platform macOS --version 1.0 --format png
+
+# Preview all apps/versions in Remotion Studio
 npm run dev
 ```
-
-Open the Remotion Studio preview and select the `Main` composition.
-
-## Render an MP4
-
-```bash
-npm run build
-```
-
-The rendered video is written to `out/main.mp4`.
-
-## Multiple videos
-
-The workflow uploads every MP4 in `out/`. To render several compositions, add
-one build script per output and chain them from `build`:
-
-```json
-{
-  "scripts": {
-    "build": "npm run build:main && npm run build:teaser",
-    "build:main": "remotion render src/index.ts Main out/main.mp4",
-    "build:teaser": "remotion render src/index.ts Teaser out/teaser.mp4"
-  }
-}
-```
-
-Each file becomes a separate asset in the same GitHub release.
-
-## Release pipeline
-
-Pushing to `main`/`master` or running the workflow manually:
-
-1. Installs dependencies with `npm ci`.
-2. Renders the video(s) with `npm run build`.
-3. Stages every `out/*.mp4` as
-   `<repo-name>-<output-name>-remotion-build-<run-id>-<attempt>.mp4`.
-4. Verifies the assets exist and are below GitHub's 2 GiB asset limit.
-5. Creates a prerelease tagged `remotion-build-<run-id>-<attempt>` with all
-   videos attached.
-
-## Consuming a release
-
-With [mycli](https://github.com/hoangbkit/mycli):
-
-```bash
-mycli remotion play
-```
-
-`mycli remotion play` lets you choose a GitHub origin, one of the latest five
-`remotion-build-*` releases, and any video in that release. Videos are cached
-under `~/Developer/tmp/remotion/<owner>/<repo>/<tag>/` and reused on later runs.
-
-You can also download manually:
-
-```bash
-gh release download <tag> --pattern '*.mp4'
-```
-
-## Composition defaults
-
-- Resolution: 1920 × 1080
-- Frame rate: 30 FPS
-- Duration: 300 frames (10 seconds)
-
-Adjust these in `src/Root.tsx`.

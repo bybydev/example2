@@ -1,25 +1,54 @@
-name: Render Remotion Video
+name: Render App Screenshots
 
 on:
   workflow_dispatch:
-  push:
-    branches:
-      - main
-      - master
+    inputs:
+      app:
+        description: App name
+        required: true
+        type: choice
+        default: BYOKchat
+        options:
+          - BYOKchat
+      platform:
+        description: Target platform
+        required: true
+        type: choice
+        default: macOS
+        options:
+          - macOS
+          - iOS
+      version:
+        description: App version (e.g. 1.0, 1.4, v1.2)
+        required: true
+        type: string
+        default: "1.0"
+      format:
+        description: Output image format
+        required: true
+        type: choice
+        default: png
+        options:
+          - png
+          - jpeg
 
 permissions:
   contents: write
 
 concurrency:
-  group: remotion-release-${{ github.repository }}
+  group: remotion-screenshots-${{ inputs.app }}-${{ inputs.platform }}-${{ inputs.version }}
   cancel-in-progress: false
 
 jobs:
   render:
     runs-on: ubuntu-latest
     env:
-      RELEASE_TAG: remotion-build-${{ github.run_id }}-${{ github.run_attempt }}
-      PROJECT_SLUG: ${{ github.event.repository.name }}
+      APP_NAME: ${{ inputs.app }}
+      PLATFORM: ${{ inputs.platform }}
+      APP_VERSION: ${{ inputs.version }}
+      IMAGE_FORMAT: ${{ inputs.format }}
+      TARGET_KEY: ${{ inputs.app }}_${{ inputs.platform }}_${{ inputs.version }}
+      RELEASE_TAG: ${{ inputs.app }}_${{ inputs.platform }}_${{ inputs.version }}-build-${{ github.run_id }}-${{ github.run_attempt }}
 
     steps:
       - name: Checkout
@@ -31,38 +60,58 @@ jobs:
           node-version: 22
           cache: npm
 
+      - name: Validate screenshot target
+        run: |
+          node scripts/render-screenshots.mjs --validate \
+            --app "$APP_NAME" \
+            --platform "$PLATFORM" \
+            --version "$APP_VERSION" \
+            --format "$IMAGE_FORMAT"
+
       - name: Install dependencies
         run: npm ci
 
       - name: Install Remotion browser
         run: npx remotion browser ensure
 
-      - name: Render video
-        run: npm run build
+      - name: Render screenshots
+        run: |
+          node scripts/render-screenshots.mjs \
+            --app "$APP_NAME" \
+            --platform "$PLATFORM" \
+            --version "$APP_VERSION" \
+            --format "$IMAGE_FORMAT"
 
-      - name: Stage release assets
+      - name: Package zip bundle and stage release assets
         run: |
           set -euo pipefail
           shopt -s nullglob
-          videos=(out/*.mp4)
-          if (( ${#videos[@]} == 0 )); then
-            echo "error: npm run build produced no MP4 files in out/" >&2
+
+          out_dir="out/${TARGET_KEY}"
+          images=("$out_dir"/*.png "$out_dir"/*.jpg)
+          if (( ${#images[@]} == 0 )); then
+            echo "error: no rendered screenshots found in $out_dir" >&2
             exit 1
           fi
 
+          rm -rf artifacts
           mkdir -p artifacts
-          for video in "${videos[@]}"; do
-            name="$(basename "$video" .mp4)"
-            cp "$video" "artifacts/${PROJECT_SLUG}-${name}-${RELEASE_TAG}.mp4"
+
+          for img in "${images[@]}"; do
+            cp "$img" "artifacts/$(basename "$img")"
           done
+
+          zip_name="${TARGET_KEY}_screenshots.zip"
+          (cd out && zip -r "../artifacts/${zip_name}" "${TARGET_KEY}")
 
       - name: Verify release assets
         run: |
           set -euo pipefail
           shopt -s nullglob
-          assets=(artifacts/*.mp4)
+
+          assets=(artifacts/*)
           if (( ${#assets[@]} == 0 )); then
-            echo "error: no release videos staged" >&2
+            echo "error: no release assets staged" >&2
             exit 1
           fi
 
@@ -81,8 +130,24 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
-          gh release create "$RELEASE_TAG" artifacts/*.mp4 \
+
+          {
+            echo "## Screenshot Render"
+            echo ""
+            echo "- **App:** ${APP_NAME}"
+            echo "- **Platform:** ${PLATFORM}"
+            echo "- **Version:** ${APP_VERSION}"
+            echo "- **Format:** ${IMAGE_FORMAT}"
+            echo "- **Bundle:** \`${TARGET_KEY}_screenshots.zip\`"
+            echo ""
+            echo "### Included Files"
+            for asset in artifacts/*; do
+              echo "- \`$(basename "$asset")\`"
+            done
+          } > release-notes.md
+
+          gh release create "$RELEASE_TAG" artifacts/* \
             --target "$GITHUB_SHA" \
-            --title "$RELEASE_TAG" \
+            --title "${TARGET_KEY} Screenshots (#${GITHUB_RUN_NUMBER})" \
             --prerelease \
-            --generate-notes
+            --notes-file release-notes.md
