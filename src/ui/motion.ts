@@ -96,6 +96,18 @@ export const slideUpStyle = (
   };
 };
 
+/** Compute a staggered frame offset for sequential reveals (e.g., list items or badges). */
+export const stagger = (baseFrame: number, index: number, step = 6): number =>
+  baseFrame + index * step;
+
+/** Repeating 0→1 normalized pulse cycle starting at `start` (useful for radar rings and active glows). */
+export const pulse = (frame: number, start: number, period = 45): number => {
+  if (frame < start || period <= 0) {
+    return 0;
+  }
+  return ((frame - start) % period) / period;
+};
+
 export const sceneWindow = (
   frame: number,
   start: number,

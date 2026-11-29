@@ -441,3 +441,40 @@ export const SvgPacket: React.FC<{
     </g>
   );
 };
+
+/** Animated SVG path draw (curves, charts, curved feedback loops) using normalized pathLength={1}. */
+export const SvgPathDraw: React.FC<{
+  d: string;
+  progress?: number;
+  tone?: SemanticTone;
+  strokeWidth?: number;
+  opacity?: number;
+  fill?: string;
+}> = ({
+  d,
+  progress = 1,
+  tone = "cyan",
+  strokeWidth = 4,
+  opacity = 1,
+  fill = "none",
+}) => {
+  const clamped = Math.max(0, Math.min(1, progress));
+  if (clamped <= 0) {
+    return null;
+  }
+  const t = TONE_STYLES[tone];
+  return (
+    <path
+      d={d}
+      fill={fill}
+      stroke={t.main}
+      strokeWidth={strokeWidth}
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      pathLength={1}
+      strokeDasharray={1}
+      strokeDashoffset={1 - clamped}
+      opacity={opacity}
+    />
+  );
+};

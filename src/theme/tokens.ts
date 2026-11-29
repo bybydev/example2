@@ -30,6 +30,17 @@ export const TOKENS = {
   },
 } as const;
 
+/** Pixel-accurate YouTube overlay safe zones for 1280×720 thumbnails and 1920×1080 closing beats. */
+export const YOUTUBE_SAFE_ZONES = {
+  /** Bottom-right duration badge area on a 1280×720 YouTube thumbnail. */
+  thumbnailDurationBadge: { x: 1030, y: 610, width: 250, height: 110 },
+  /** Right-side 2-card end-screen overlay zones on a 1920×1080 closing scene. */
+  endScreenCards: [
+    { x: 1120, y: 140, width: 680, height: 360 },
+    { x: 1120, y: 540, width: 680, height: 360 },
+  ],
+} as const;
+
 export type SemanticTone = "cyan" | "amber" | "emerald" | "rose" | "neutral";
 
 export const TONE_STYLES: Record<

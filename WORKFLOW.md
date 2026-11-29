@@ -23,7 +23,8 @@ Follow Steps 1 → 8 in order. Both human and AI can check off items (`- [x]`) a
 - **Owner:** Both (AI + Human) — **AI must wait for explicit human permission before moving to Step 2 (`content/voiceover.md`)**
 - **Instruction:**
   - Draft and refine `content/storyboard.md` collaboratively across as many rounds as needed until satisfied.
-  - Define the video's target length, audience, chapter breakdown, **drafted voiceover paragraph per beat** (so narration, pacing, and visuals are reviewed together as one source of truth), visual layout per beat (explicitly distinguishing **full-canvas busy illustration beats** with no top title chrome from **spacious thesis/checklist beats** with a concise single-line title), **16:9 ASCII layout wireframes** showing exact spatial composition for key scenes/archetypes, semantic color coding (`cyan`, `amber`, `emerald`, `rose`), planned single-word unhyphenated spoken cues for `cueFrame()`, and intended SFX from `public/sfx/README.md`.
+  - Define the video's target length (rule of thumb: **~160 words per finished minute** including clip/chapter padding), audience, chapter breakdown, **drafted voiceover paragraph per beat** (so narration, pacing, and visuals are reviewed together as one source of truth), visual layout per beat (explicitly distinguishing **full-canvas busy illustration beats** with no top title chrome from **spacious thesis/checklist beats** with a concise single-line title), **16:9 ASCII layout wireframes** showing exact spatial composition for key scenes/archetypes, semantic color coding (`cyan`, `amber`, `emerald`, `rose`), planned **unique** single-word unhyphenated spoken cues for `cueFrame()`, and intended SFX from `public/sfx/README.md`.
+  - Optionally run `mycli remotion doctor --storyboard` to verify word budget and cue uniqueness before human review.
 - **Input:** Video topic, research notes, target audience, and desired pacing.
 - **Output:** Approved `content/storyboard.md`.
 - **Pass condition:**
@@ -34,7 +35,7 @@ Follow Steps 1 → 8 in order. Both human and AI can check off items (`- [x]`) a
 - **Owner:** Both (AI + Human)
 - **Instruction:**
   - Update `video.config.json` with your video's `slug`, `title`, and `chapters` list (`id`, `title`, and 1-based `paragraphs` mapping matching the approved storyboard).
-  - **Derive and extract `content/voiceover.md` directly from the approved voiceover paragraphs in `content/storyboard.md`**, formatted with **one paragraph separated by a blank line** (each paragraph becomes one audio clip and one Whisper timing sidecar). Make light TTS-friendly adjustments during extraction as needed: keep sentences concise (~15–22 words), **never recite every item in a long on-screen list** (name 2–3 representative examples out loud and let the visuals display the rest), avoid raw file extensions, slashes, ALL-CAPS words, or math symbols in spoken prose (display exact code/filenames visually on screen instead), while preserving paragraph order and planned `cueFrame()` words.
+  - **Derive and extract `content/voiceover.md` directly from the approved voiceover paragraphs in `content/storyboard.md`**, formatted with **one paragraph separated by a blank line** (each paragraph becomes one audio clip and one Whisper timing sidecar). Make light TTS-friendly adjustments during extraction as needed: keep sentences concise (~15–22 words), replace em-dashes (`—`) with commas/periods, **never recite every item in a long on-screen list** (name 2–3 representative examples out loud and let the visuals display the rest), avoid raw file extensions, slashes, ALL-CAPS words, awkward comparatives (e.g., `cleverer`), dense currency phrasing near cues, or math symbols in spoken prose (display exact code/filenames visually on screen instead), while preserving paragraph order and planned unique `cueFrame()` words.
   - Optionally add custom chapter images/SVGs under `public/assets/<chapter-id>/` or swap the background music track in `public/music/bg-ambient.mp3` (see `public/music/README.md`).
 - **Input:** Approved `content/storyboard.md` and optional custom media assets.
 - **Output:** Updated `video.config.json` and extracted, TTS-ready `content/voiceover.md` (plus optional files in `public/assets/` or `public/music/`).
@@ -65,12 +66,12 @@ Follow Steps 1 → 8 in order. Both human and AI can check off items (`- [x]`) a
 - **Owner:** AI (reviewed by Human)
 - **Instruction:**
   - **Treat starter chapters and `src/ui/` primitives as a toolkit & minimal demo, NOT a fixed layout mold.** Never blindly clone the starter card/grid pattern across every beat — design bespoke SVGs, custom layouts, animations, and pacing tailored specifically to this video's topic and approved storyboard.
-  - Implement one folder per chapter under `src/chapters/<id>/index.tsx` and register every chapter ID in `src/chapters/index.ts`.
+  - Implement one folder per chapter under `src/chapters/<id>/index.tsx`, register every chapter ID in `src/chapters/index.ts`, and delete any unused starter chapter folders (e.g. `src/chapters/02-main-point/`) once replaced.
   - Follow `content/storyboard.md` and reuse shared building blocks:
-    - Tokens & bundled fonts: `src/theme/tokens.ts` (`TOKENS.fonts.sans/mono/display/handwritten`) and `public/fonts/README.md`
+    - Tokens & bundled fonts: `src/theme/tokens.ts` (`TOKENS.fonts.sans/mono/display/handwritten`, `YOUTUBE_SAFE_ZONES`) and `public/fonts/README.md`
     - Layout & UI: `src/ui/Stage.tsx`, `src/ui/primitives.tsx` (`SceneBeat`, `Card`, `Pill`, `SectionTitle`, `DataChip`, `MeterBar`, `AnimatedNumber`, `StatCallout`)
-    - Diagrams: `src/ui/diagrams.tsx` (`NodeBox`, `CodePanel`, `CheckRow`, `SvgLink`, `SvgPacket`)
-    - Timing & motion: `src/ui/motion.ts` (`clipRange`, `cueFrame`, `sceneWindow`, `fadeIn`, `progressBetween`, `springAt`, `slideUpStyle`)
+    - Diagrams: `src/ui/diagrams.tsx` (`NodeBox`, `CodePanel`, `CheckRow`, `SvgLink`, `SvgPacket`, `SvgPathDraw`)
+    - Timing & motion: `src/ui/motion.ts` (`clipRange`, `cueFrame`, `sceneWindow`, `fadeIn`, `progressBetween`, `springAt`, `slideUpStyle`, `stagger`, `pulse`)
     - Audio & SFX: `src/lib/audio.tsx` (`<Sfx name="..." from={cueFrame(...)} />`, `<BackgroundMusic />`) and `public/sfx/README.md`
   - Keep `src/Video.tsx` wired with `<BackgroundMusic />`, `<VoiceoverTrack />`, and `<CaptionsOverlay />` (captions stay off by default in favor of `content/subtitles.srt`).
 - **Input:** `content/storyboard.md`, `src/generated/timeline.json`, `public/sfx/README.md`, `public/fonts/README.md`.
@@ -105,7 +106,7 @@ Follow Steps 1 → 8 in order. Both human and AI can check off items (`- [x]`) a
 ### Step 7 — Preflight Health Check (`doctor`)
 - **Owner:** Both (AI + Human)
 - **Instruction:**
-  - Validate that all scripts, voiceovers, timings, and timeline files are consistent:
+  - Validate that all scripts, voiceovers, timings, timeline files, `cueFrame()` targets, SFX trims, and imports are consistent:
     ```bash
     mycli remotion doctor
     ```
