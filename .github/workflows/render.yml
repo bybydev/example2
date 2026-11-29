@@ -26,7 +26,6 @@ jobs:
     runs-on: ubuntu-latest
     env:
       RELEASE_TAG: remotion-build-${{ github.run_id }}-${{ github.run_attempt }}
-      PROJECT_SLUG: ${{ github.event.repository.name }}
 
     steps:
       - name: Checkout
@@ -36,6 +35,21 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: 22
+
+      - name: Resolve video slug
+        env:
+          FALLBACK_SLUG: ${{ github.event.repository.name }}
+        run: |
+          set -euo pipefail
+          raw_slug="$(node -e "const fs = require('fs'); if (!fs.existsSync('video.config.json')) process.exit(0); const cfg = JSON.parse(fs.readFileSync('video.config.json', 'utf8')); console.log(typeof cfg.slug === 'string' ? cfg.slug.trim() : '');")"
+          raw_slug="${raw_slug:-$FALLBACK_SLUG}"
+          video_slug="$(printf '%s' "$raw_slug" | tr '[:upper:]' '[:lower:]' | sed -E 's/[^a-z0-9._-]+/-/g; s/^[-._]+|[-._]+$//g')"
+          if [ -z "$video_slug" ]; then
+            echo "error: could not resolve a valid video slug from video.config.json" >&2
+            exit 1
+          fi
+          echo "VIDEO_SLUG=${video_slug}" >> "$GITHUB_ENV"
+          echo "Resolved VIDEO_SLUG=${video_slug}"
 
       - name: Install dependencies
         run: |
@@ -88,15 +102,15 @@ jobs:
           mkdir -p artifacts
           for video in "${videos[@]}"; do
             name="$(basename "$video" .mp4)"
-            cp "$video" "artifacts/${PROJECT_SLUG}-${name}-${RELEASE_TAG}.mp4"
+            cp "$video" "artifacts/${VIDEO_SLUG}-${name}-${RELEASE_TAG}.mp4"
           done
 
           if [ -s out/thumbnail.png ]; then
-            cp out/thumbnail.png "artifacts/${PROJECT_SLUG}-thumbnail-${RELEASE_TAG}.png"
+            cp out/thumbnail.png "artifacts/${VIDEO_SLUG}-thumbnail-${RELEASE_TAG}.png"
           fi
 
           if [ -s content/subtitles.srt ]; then
-            cp content/subtitles.srt "artifacts/${PROJECT_SLUG}-${RELEASE_TAG}.srt"
+            cp content/subtitles.srt "artifacts/${VIDEO_SLUG}-${RELEASE_TAG}.srt"
           fi
 
       - name: Verify release assets
