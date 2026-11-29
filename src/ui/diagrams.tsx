@@ -314,7 +314,7 @@ export const CheckRow: React.FC<{
           fontWeight: 700,
           padding: "5px 12px",
           borderRadius: 999,
-          backgroundColor: active ? "rgba(11, 16, 32, 0.65)" : "transparent",
+          backgroundColor: active ? "rgba(19, 27, 46, 0.72)" : "transparent",
           border: `1px solid ${active ? t.border : TOKENS.colors.border}`,
           color: active ? t.main : TOKENS.colors.textMuted,
           whiteSpace: "nowrap",

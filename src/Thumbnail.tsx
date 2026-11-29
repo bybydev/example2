@@ -17,13 +17,14 @@ export const Thumbnail: React.FC = () => {
       <AbsoluteFill
         style={{
           backgroundImage: `
-            radial-gradient(circle at 14% 20%, rgba(56, 189, 248, 0.28), transparent 46%),
-            radial-gradient(circle at 86% 74%, rgba(245, 158, 11, 0.30), transparent 50%),
-            radial-gradient(circle at 74% 22%, rgba(251, 113, 133, 0.18), transparent 42%),
-            linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
-            linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px)
+            radial-gradient(circle at 14% 20%, rgba(56, 189, 248, 0.30), transparent 46%),
+            radial-gradient(circle at 86% 74%, rgba(245, 158, 11, 0.32), transparent 50%),
+            radial-gradient(circle at 74% 22%, rgba(251, 113, 133, 0.20), transparent 42%),
+            linear-gradient(rgba(255, 255, 255, 0.05) 1px, transparent 1px),
+            linear-gradient(90deg, rgba(255, 255, 255, 0.05) 1px, transparent 1px),
+            ${TOKENS.colors.backgroundGradient}
           `,
-          backgroundSize: "100% 100%, 100% 100%, 100% 100%, 48px 48px, 48px 48px",
+          backgroundSize: "100% 100%, 100% 100%, 100% 100%, 48px 48px, 48px 48px, 100% 100%",
         }}
       />
 

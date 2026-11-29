@@ -67,12 +67,13 @@ export const Stage: React.FC<{
       <AbsoluteFill
         style={{
           backgroundImage: `
-            radial-gradient(circle at 18% 15%, ${toneStyle.glow}, transparent 42%),
-            radial-gradient(circle at 84% 82%, rgba(245, 158, 11, 0.08), transparent 44%),
-            linear-gradient(rgba(255, 255, 255, 0.025) 1px, transparent 1px),
-            linear-gradient(90deg, rgba(255, 255, 255, 0.025) 1px, transparent 1px)
+            radial-gradient(circle at 18% 15%, ${toneStyle.glow}, transparent 44%),
+            radial-gradient(circle at 84% 82%, rgba(245, 158, 11, 0.12), transparent 46%),
+            linear-gradient(rgba(255, 255, 255, 0.045) 1px, transparent 1px),
+            linear-gradient(90deg, rgba(255, 255, 255, 0.045) 1px, transparent 1px),
+            ${TOKENS.colors.backgroundGradient}
           `,
-          backgroundSize: "100% 100%, 100% 100%, 64px 64px, 64px 64px",
+          backgroundSize: "100% 100%, 100% 100%, 64px 64px, 64px 64px, 100% 100%",
         }}
       />
 
@@ -89,7 +90,7 @@ export const Stage: React.FC<{
             gap: 12,
             padding: "7px 16px 7px 10px",
             borderRadius: 999,
-            backgroundColor: "rgba(11, 16, 32, 0.84)",
+            backgroundColor: "rgba(19, 27, 46, 0.86)",
             border: `1px solid ${toneStyle.border}`,
             opacity: transientOpacity,
             transform: `translateY(${interpolate(transientOpacity, [0, 1], [-8, 0])}px)`,
