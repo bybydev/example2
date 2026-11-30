@@ -19,4 +19,5 @@ Follow the step-by-step production SOP and live checklist in **[WORKFLOW.md](WOR
 - **Fonts (`public/fonts/`):** `Inter`, `JetBrains Mono`, `Space Grotesk`, `Caveat` — see [public/fonts/README.md](public/fonts/README.md)
 - **Sound Effects (`public/sfx/`):** 33 royalty-free SFX mapped to typed `<Sfx />` names — see [public/sfx/README.md](public/sfx/README.md)
 - **Background Music (`public/music/`):** Looping ambient bed wired to `<BackgroundMusic />` — see [public/music/README.md](public/music/README.md)
+- **Brand Logos & Icons (`public/assets/logos/` + `lucide-react`):** 37 curated AI/dev brand SVGs mapped to typed `<BrandLogo />` / `<BrandChip />` in `src/ui/logos.tsx`, plus `lucide-react` for UI/diagram icons — see [public/assets/logos/README.md](public/assets/logos/README.md)
 - **Agent Guidelines:** Architecture rules and conventions — see [AGENTS.md](AGENTS.md)
