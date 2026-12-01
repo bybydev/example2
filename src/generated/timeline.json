@@ -5,30 +5,41 @@
   "fps": 30,
   "width": 1920,
   "height": 1080,
-  "totalFrames": 533,
-  "totalSeconds": 17.767,
+  "totalFrames": 695,
+  "totalSeconds": 23.167,
   "chapters": [
     {
       "id": "01-hook",
       "compositionId": "Chapter01Hook",
       "title": "Hook",
       "startFrame": 0,
-      "durationInFrames": 255,
+      "durationInFrames": 177,
       "startSeconds": 0.0,
-      "durationSeconds": 8.5,
+      "durationSeconds": 5.9,
       "paragraphs": [
-        1,
-        2
+        1
       ]
     },
     {
       "id": "02-main-point",
       "compositionId": "Chapter02MainPoint",
       "title": "Main Point",
-      "startFrame": 255,
-      "durationInFrames": 278,
-      "startSeconds": 8.5,
-      "durationSeconds": 9.267,
+      "startFrame": 177,
+      "durationInFrames": 296,
+      "startSeconds": 5.9,
+      "durationSeconds": 9.867,
+      "paragraphs": [
+        2
+      ]
+    },
+    {
+      "id": "03-outro",
+      "compositionId": "Chapter03Outro",
+      "title": "Outro",
+      "startFrame": 473,
+      "durationInFrames": 222,
+      "startSeconds": 15.767,
+      "durationSeconds": 7.4,
       "paragraphs": [
         3
       ]
@@ -115,45 +126,12 @@
     },
     {
       "paragraph": 2,
-      "chapterId": "01-hook",
-      "startFrame": 159,
-      "durationInFrames": 78,
-      "leadFrames": 9,
-      "voiceFrames": 57,
-      "audioFile": "voiceover/002.this-is-spokio.mp3",
-      "timingSource": "whisper",
-      "text": "This is Spokio Studio.",
-      "words": [
-        {
-          "w": "This",
-          "s": 9,
-          "e": 21
-        },
-        {
-          "w": "is",
-          "s": 21,
-          "e": 30
-        },
-        {
-          "w": "Spokio",
-          "s": 30,
-          "e": 43
-        },
-        {
-          "w": "Studio.",
-          "s": 43,
-          "e": 48
-        }
-      ]
-    },
-    {
-      "paragraph": 3,
       "chapterId": "02-main-point",
-      "startFrame": 255,
+      "startFrame": 177,
       "durationInFrames": 278,
       "leadFrames": 9,
       "voiceFrames": 257,
-      "audioFile": "voiceover/003.here-is-the.mp3",
+      "audioFile": "voiceover/002.here-is-the.mp3",
       "timingSource": "whisper",
       "text": "Here is the main point. Split your script into one paragraph per blank line so each paragraph maps to one voiceover clip and one Whisper timing sidecar.",
       "words": [
@@ -291,6 +269,139 @@
           "w": "sidecar.",
           "s": 242,
           "e": 257
+        }
+      ]
+    },
+    {
+      "paragraph": 3,
+      "chapterId": "03-outro",
+      "startFrame": 473,
+      "durationInFrames": 222,
+      "leadFrames": 9,
+      "voiceFrames": 201,
+      "audioFile": "voiceover/003.if-this-helped.mp3",
+      "timingSource": "whisper",
+      "text": "If this helped, hit like, subscribe to Spokio Studio, and drop a comment below. Thanks for watching, and see you in the next one.",
+      "words": [
+        {
+          "w": "If",
+          "s": 9,
+          "e": 17
+        },
+        {
+          "w": "this",
+          "s": 17,
+          "e": 22
+        },
+        {
+          "w": "helped,",
+          "s": 22,
+          "e": 31
+        },
+        {
+          "w": "hit",
+          "s": 35,
+          "e": 49
+        },
+        {
+          "w": "like,",
+          "s": 49,
+          "e": 56
+        },
+        {
+          "w": "subscribe",
+          "s": 61,
+          "e": 72
+        },
+        {
+          "w": "to",
+          "s": 72,
+          "e": 79
+        },
+        {
+          "w": "Spokio",
+          "s": 79,
+          "e": 89
+        },
+        {
+          "w": "Studio,",
+          "s": 89,
+          "e": 94
+        },
+        {
+          "w": "and",
+          "s": 103,
+          "e": 112
+        },
+        {
+          "w": "drop",
+          "s": 112,
+          "e": 117
+        },
+        {
+          "w": "a",
+          "s": 117,
+          "e": 120
+        },
+        {
+          "w": "comment",
+          "s": 120,
+          "e": 126
+        },
+        {
+          "w": "below.",
+          "s": 126,
+          "e": 133
+        },
+        {
+          "w": "Thanks",
+          "s": 145,
+          "e": 155
+        },
+        {
+          "w": "for",
+          "s": 155,
+          "e": 158
+        },
+        {
+          "w": "watching,",
+          "s": 158,
+          "e": 167
+        },
+        {
+          "w": "and",
+          "s": 171,
+          "e": 180
+        },
+        {
+          "w": "see",
+          "s": 180,
+          "e": 183
+        },
+        {
+          "w": "you",
+          "s": 183,
+          "e": 187
+        },
+        {
+          "w": "in",
+          "s": 187,
+          "e": 190
+        },
+        {
+          "w": "the",
+          "s": 190,
+          "e": 192
+        },
+        {
+          "w": "next",
+          "s": 191,
+          "e": 195
+        },
+        {
+          "w": "one.",
+          "s": 195,
+          "e": 200
         }
       ]
     }
