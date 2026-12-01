@@ -44,6 +44,8 @@ All logos are sourced from [Lobe Icons](https://lobehub.com/icons) (`@lobehub/ic
 | `langgraph` | LangGraph | `langgraph.svg` |
 | `huggingface` | Hugging Face | `huggingface.svg` |
 | `ollama` | Ollama | `ollama.svg` |
+| `vllm` | vLLM | `vllm.svg` |
+| `pytorch` | PyTorch | `pytorch.svg` |
 | `vercel` | Vercel | `vercel.svg` |
 | `n8n` | n8n | `n8n.svg` |
 
@@ -52,6 +54,7 @@ All logos are sourced from [Lobe Icons](https://lobehub.com/icons) (`@lobehub/ic
 | Name (`BrandLogoName`) | Label | File |
 | --- | --- | --- |
 | `nvidia` | NVIDIA | `nvidia.svg` |
+| `apple` | Apple | `apple.svg` |
 | `aws` | AWS | `aws.svg` |
 | `bedrock` | AWS Bedrock | `bedrock.svg` |
 | `gcp` | Google Cloud | `gcp.svg` |

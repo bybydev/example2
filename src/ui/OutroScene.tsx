@@ -19,6 +19,8 @@ export type OutroSceneProps = {
   signoffWord?: string;
   headline?: string;
   signoff?: string;
+  /** Render subtle dashed YouTube end-screen card framing boxes on the right (defaults to true). */
+  showEndScreenGuides?: boolean;
 };
 
 /** Helper for a crisp button click dip (1 -> 0.91 -> 1.04 -> 1) anchored at `clickFrame`. */
@@ -58,6 +60,7 @@ export const OutroScene: React.FC<OutroSceneProps> = ({
   signoffWord = "next",
   headline = "Thanks for watching!",
   signoff = "See you in the next one!",
+  showEndScreenGuides = true,
 }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
@@ -487,33 +490,35 @@ export const OutroScene: React.FC<OutroSceneProps> = ({
           </div>
 
           {/* Right side: Reserved YouTube End-Screen Card Safe Zones (680x360 each) */}
-          <div style={{ display: "flex", flexDirection: "column", gap: 40 }}>
-            {["UP NEXT", "RECOMMENDED"].map((slotLabel) => (
-              <div
-                key={slotLabel}
-                style={{
-                  width: 680,
-                  height: 360,
-                  borderRadius: 24,
-                  border: "2px dashed rgba(255, 255, 255, 0.14)",
-                  backgroundColor: "rgba(255, 255, 255, 0.02)",
-                  display: "flex",
-                  alignItems: "center",
-                  justifyContent: "center",
-                }}
-              >
-                <span
-                  style={{
-                    fontFamily: TOKENS.fonts.mono,
-                    fontSize: 18,
-                    letterSpacing: "0.14em",
-                    color: "rgba(168, 184, 206, 0.35)",
-                  }}
-                >
-                  {slotLabel}
-                </span>
-              </div>
-            ))}
+          <div style={{ display: "flex", flexDirection: "column", gap: 40, width: 680 }}>
+            {showEndScreenGuides
+              ? ["UP NEXT", "RECOMMENDED"].map((slotLabel) => (
+                  <div
+                    key={slotLabel}
+                    style={{
+                      width: 680,
+                      height: 360,
+                      borderRadius: 24,
+                      border: "2px dashed rgba(255, 255, 255, 0.14)",
+                      backgroundColor: "rgba(255, 255, 255, 0.02)",
+                      display: "flex",
+                      alignItems: "center",
+                      justifyContent: "center",
+                    }}
+                  >
+                    <span
+                      style={{
+                        fontFamily: TOKENS.fonts.mono,
+                        fontSize: 18,
+                        letterSpacing: "0.14em",
+                        color: "rgba(168, 184, 206, 0.35)",
+                      }}
+                    >
+                      {slotLabel}
+                    </span>
+                  </div>
+                ))
+              : null}
           </div>
         </div>
       </SceneBeat>

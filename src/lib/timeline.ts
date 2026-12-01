@@ -82,7 +82,21 @@ export const wordFrame = (
   }
   const nth = options?.nth ?? 0;
   const chapterOffset = options?.chapterStartFrame ?? clip.startFrame;
+
+  // Prefer exact normalized word matches first so short cues like "smooth"
+  // never accidentally prefix-match compounds like "SmoothQuant".
   let seen = 0;
+  for (const token of clip.words) {
+    if (cleanWord(token.w) === target) {
+      if (seen === nth) {
+        return clip.startFrame - chapterOffset + token.s;
+      }
+      seen += 1;
+    }
+  }
+
+  // Fallback to prefix matching for inflections (e.g. "quantize" -> "quantized").
+  seen = 0;
   for (const token of clip.words) {
     if (cleanWord(token.w).startsWith(target)) {
       if (seen === nth) {

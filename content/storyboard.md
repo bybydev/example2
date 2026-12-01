@@ -1,6 +1,6 @@
 # Storyboard — <Video Title>
 
-- **Target length:** ~6–15+ minutes *(quick calibration rule: **~160 words per finished minute** including padding — `words / 170 * 60 + paragraphs * 0.7s + (chapters - 1) * 0.6s`; verify with `mycli remotion doctor --storyboard`)*
+- **Target length:** ~6–15+ minutes *(quick calibration rule: **~175 words per finished minute** including padding — `words / 180 * 60 + paragraphs * 0.7s + (chapters - 1) * 0.6s + 2.0s brand sting`; verify with `mycli remotion doctor --storyboard`)*
 - **Audience:** <Define your target viewer and depth>
 - **Canvas & visual system (`src/theme/tokens.ts`, `src/ui/Stage.tsx`):** 1920×1080, 30 fps, full-canvas compact safe padding (`80px` X / `54px` Y → `1760×972px` live visual area)
   - Background: `#0B1020` | Surface cards: `#141B30` | Subtle border: `rgba(255,255,255,0.12)`

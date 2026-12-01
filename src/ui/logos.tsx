@@ -39,11 +39,14 @@ export const BRAND_LOGOS = {
   langgraph: { label: "LangGraph", category: "frameworks" },
   huggingface: { label: "Hugging Face", category: "frameworks" },
   ollama: { label: "Ollama", category: "frameworks" },
+  vllm: { label: "vLLM", category: "frameworks" },
+  pytorch: { label: "PyTorch", category: "frameworks" },
   vercel: { label: "Vercel", category: "frameworks" },
   n8n: { label: "n8n", category: "frameworks" },
 
   // Hardware, Cloud & Infra
   nvidia: { label: "NVIDIA", category: "infra" },
+  apple: { label: "Apple", category: "infra" },
   aws: { label: "AWS", category: "infra" },
   bedrock: { label: "AWS Bedrock", category: "infra" },
   gcp: { label: "Google Cloud", category: "infra" },

@@ -375,3 +375,211 @@ export const StatCallout: React.FC<{
     </div>
   );
 };
+
+export const GaugeRing: React.FC<{
+  percent: number;
+  progress?: number;
+  tone?: SemanticTone;
+  size?: number;
+  strokeWidth?: number;
+  valueLabel?: string;
+  label?: string;
+  style?: React.CSSProperties;
+}> = ({
+  percent,
+  progress = 1,
+  tone = "emerald",
+  size = 172,
+  strokeWidth = 14,
+  valueLabel,
+  label,
+  style,
+}) => {
+  const t = TONE_STYLES[tone];
+  const clampedPct = Math.max(0, Math.min(100, percent));
+  const clampedProgress = Math.max(0, Math.min(1, progress));
+  const currentPct = clampedPct * clampedProgress;
+  const radius = Math.max(10, (size - strokeWidth) / 2 - 4);
+  const circumference = 2 * Math.PI * radius;
+  const dashOffset = circumference * (1 - currentPct / 100);
+  const center = size / 2;
+
+  return (
+    <div
+      style={{
+        display: "inline-flex",
+        flexDirection: "column",
+        alignItems: "center",
+        gap: 10,
+        ...style,
+      }}
+    >
+      <svg width={size} height={size} viewBox={`0 0 ${size} ${size}`} style={{ flexShrink: 0 }}>
+        <circle
+          cx={center}
+          cy={center}
+          r={radius}
+          fill="none"
+          stroke="rgba(255, 255, 255, 0.08)"
+          strokeWidth={strokeWidth}
+        />
+        <circle
+          cx={center}
+          cy={center}
+          r={radius}
+          fill="none"
+          stroke={t.main}
+          strokeWidth={strokeWidth}
+          strokeLinecap="round"
+          strokeDasharray={circumference}
+          strokeDashoffset={dashOffset}
+          transform={`rotate(-90 ${center} ${center})`}
+        />
+        <text
+          x={center}
+          y={center + Math.round(size * 0.07)}
+          textAnchor="middle"
+          fill={t.main}
+          fontFamily={TOKENS.fonts.mono}
+          fontSize={Math.round(size * 0.22)}
+          fontWeight={800}
+        >
+          {valueLabel ?? `${Math.round(currentPct)}%`}
+        </text>
+      </svg>
+      {label ? (
+        <span
+          style={{
+            fontFamily: TOKENS.fonts.mono,
+            fontSize: 16,
+            fontWeight: 700,
+            color: TOKENS.colors.textSecondary,
+            letterSpacing: "0.04em",
+          }}
+        >
+          {label}
+        </span>
+      ) : null}
+    </div>
+  );
+};
+
+export type StackedBarSegment = {
+  label: string;
+  sublabel?: string;
+  widthPct: number;
+  tone?: SemanticTone;
+  dashed?: boolean;
+};
+
+export const StackedBar: React.FC<{
+  segments: StackedBarSegment[];
+  height?: number;
+  borderTone?: SemanticTone;
+  headerLeft?: string;
+  headerRight?: string;
+  style?: React.CSSProperties;
+}> = ({
+  segments,
+  height = 128,
+  borderTone = "neutral",
+  headerLeft,
+  headerRight,
+  style,
+}) => {
+  const borderStyle =
+    borderTone === "neutral" ? TOKENS.colors.borderStrong : TONE_STYLES[borderTone].main;
+
+  return (
+    <div style={{ width: "100%", display: "flex", flexDirection: "column", gap: 12, ...style }}>
+      {headerLeft || headerRight ? (
+        <div
+          style={{
+            display: "flex",
+            justifyContent: "space-between",
+            alignItems: "center",
+            fontFamily: TOKENS.fonts.mono,
+            fontSize: 19,
+            fontWeight: 700,
+          }}
+        >
+          <span style={{ color: TOKENS.colors.textSecondary }}>{headerLeft}</span>
+          <span
+            style={{
+              color:
+                borderTone === "neutral"
+                  ? TOKENS.colors.textMuted
+                  : TONE_STYLES[borderTone].main,
+            }}
+          >
+            {headerRight}
+          </span>
+        </div>
+      ) : null}
+      <div
+        style={{
+          width: "100%",
+          height,
+          borderRadius: 20,
+          backgroundColor: TOKENS.colors.surfaceMuted,
+          border: `2px solid ${borderStyle}`,
+          padding: 10,
+          display: "flex",
+          gap: 10,
+          overflow: "hidden",
+        }}
+      >
+        {segments.map((seg, idx) => {
+          const t = TONE_STYLES[seg.tone ?? "cyan"];
+          const clampedWidth = Math.max(0, Math.min(100, seg.widthPct));
+          if (clampedWidth <= 0.5) {
+            return null;
+          }
+          return (
+            <div
+              key={`${seg.label}-${idx}`}
+              style={{
+                width: `${clampedWidth}%`,
+                height: "100%",
+                borderRadius: 13,
+                backgroundColor: seg.dashed ? "rgba(255, 255, 255, 0.03)" : t.bg,
+                border: `2px ${seg.dashed ? "dashed" : "solid"} ${seg.dashed ? t.border : t.main}`,
+                display: "flex",
+                flexDirection: "column",
+                alignItems: "center",
+                justifyContent: "center",
+                gap: 4,
+                padding: "0 10px",
+                overflow: "hidden",
+              }}
+            >
+              <span
+                style={{
+                  fontFamily: TOKENS.fonts.mono,
+                  fontSize: 20,
+                  fontWeight: 800,
+                  color: t.main,
+                  whiteSpace: "nowrap",
+                }}
+              >
+                {seg.label}
+              </span>
+              {seg.sublabel ? (
+                <span
+                  style={{
+                    fontFamily: TOKENS.fonts.mono,
+                    fontSize: 15,
+                    color: TOKENS.colors.textSecondary,
+                    whiteSpace: "nowrap",
+                  }}
+                >
+                  {seg.sublabel}
+                </span>
+              ) : null}
+            </div>
+          );
+        })}
+      </div>
+    </div>
+  );
+};
