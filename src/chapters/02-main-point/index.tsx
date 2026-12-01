@@ -30,10 +30,10 @@ const SCRIPT_LINES: CodeLine[] = [
   { text: "Welcome to this video. Replace this", tone: "cyan", highlight: true },
   { text: "hook paragraph with your real narration.", tone: "cyan" },
   { text: "" },
-  { text: "← blank line splits next clip", tone: "amber" },
+  { text: "This is Spokio Studio.", tone: "amber", highlight: true },
   { text: "" },
-  { text: "Here is the second paragraph. Split", tone: "emerald", highlight: true },
-  { text: "your script into one paragraph per line.", tone: "emerald" },
+  { text: "Here is the main point. Split your", tone: "emerald", highlight: true },
+  { text: "script into one paragraph per blank line.", tone: "emerald" },
 ];
 
 /**
@@ -79,7 +79,7 @@ export const MainPointChapter: React.FC<ChapterComponentProps> = ({ chapter, cli
           <div style={slideUpStyle(frame, fps, beat.start + 6, 22)}>
             <CodePanel
               title="content/voiceover.md"
-              badge="2 PARAGRAPHS"
+              badge="3 PARAGRAPHS"
               tone="cyan"
               lines={SCRIPT_LINES}
               revealProgress={codeReveal}
@@ -147,8 +147,9 @@ export const MainPointChapter: React.FC<ChapterComponentProps> = ({ chapter, cli
                 glow={frame >= voiceoverCue}
               >
                 <div style={{ display: "flex", gap: 12, marginTop: 16 }}>
-                  <DataChip label="001.mp3" sublabel="4.3s" tone="amber" />
-                  <DataChip label="002.mp3" sublabel="9.1s" tone="amber" />
+                  <DataChip label="001.mp3" sublabel="Hook" tone="amber" />
+                  <DataChip label="002.mp3" sublabel="Sting" tone="amber" />
+                  <DataChip label="003.mp3" sublabel="Main" tone="amber" />
                 </div>
               </NodeBox>
             </div>

@@ -1,6 +1,6 @@
 # Video Production Workflow
 
-Follow Steps 1 → 8 in order. Both human and AI can check off items (`- [x]`) as each pass condition is met.
+Follow Steps 1 → 7 in order. Both human and AI can check off items (`- [x]`) as each pass condition is met.
 
 ---
 
@@ -12,8 +12,7 @@ Follow Steps 1 → 8 in order. Both human and AI can check off items (`- [x]`) a
 - [ ] **Step 4:** Implement chapter visuals, diagrams & SFX (`src/chapters/`) — *AI (Human review)*
 - [ ] **Step 5:** Design YouTube thumbnail (`src/Thumbnail.tsx`) — *Both*
 - [ ] **Step 6:** Finalize YouTube publishing metadata (`content/youtube-metadata.md`) — *Both*
-- [ ] **Step 7:** Run preflight health check (`mycli remotion doctor`) — *Both*
-- [ ] **Step 8:** Commit, push, render in GitHub Actions, QA & publish — *Human*
+- [ ] **Step 7:** Run preflight health check (`mycli remotion doctor`) & commit — *Both*
 
 ---
 
@@ -24,6 +23,7 @@ Follow Steps 1 → 8 in order. Both human and AI can check off items (`- [x]`) a
 - **Instruction:**
   - Draft and refine `content/storyboard.md` collaboratively across as many rounds as needed until satisfied.
   - Define the video's target length (rule of thumb: **~160 words per finished minute** including clip/chapter padding), audience, chapter breakdown, **drafted voiceover paragraph per beat** (so narration, pacing, and visuals are reviewed together as one source of truth), visual layout per beat (explicitly distinguishing **full-canvas busy illustration beats** with no top title chrome from **spacious thesis/checklist beats** with a concise single-line title), **16:9 ASCII layout wireframes** showing exact spatial composition for key scenes/archetypes, semantic color coding (`cyan`, `amber`, `emerald`, `rose`), planned **unique** single-word unhyphenated spoken cues for `cueFrame()`, and intended SFX from `public/sfx/README.md`.
+  - Keep narration evergreen: never mention the video's length/runtime in the script (e.g., "in the next five minutes") and never tease or suggest a specific next video in a series at the end — both are dynamic and unstable. Instead, after the recap, close by asking viewers to like, subscribe, and leave a comment, thanking them for watching, and signing off with "see you in the next one."
   - Optionally run `mycli remotion doctor --storyboard` to verify word budget and cue uniqueness before human review.
 - **Input:** Video topic, research notes, target audience, and desired pacing.
 - **Output:** Approved `content/storyboard.md`.
@@ -103,36 +103,34 @@ Follow Steps 1 → 8 in order. Both human and AI can check off items (`- [x]`) a
   - [ ] No `<placeholder>` text remains.
   - [ ] Chapter timestamps match `content/youtube-chapters.txt` starting at `00:00`, and tags stay under 500 characters.
 
-### Step 7 — Preflight Health Check (`doctor`)
+### Step 7 — Preflight Health Check (`doctor`) & Commit
 - **Owner:** Both (AI + Human)
 - **Instruction:**
   - Validate that all scripts, voiceovers, timings, timeline files, `cueFrame()` targets, SFX trims, and imports are consistent:
     ```bash
     mycli remotion doctor
     ```
-  - Fix any reported alignment, missing-file, or config issues before moving to Step 8.
+  - Fix any reported alignment, missing-file, or config issues.
+  - Commit all source code and generated assets (`public/voiceover/*.mp3`, `content/timings/*.json`, `content/subtitles.srt`, `content/youtube-chapters.txt`, `src/generated/timeline.json`).
 - **Input:** Completed workspace files (`video.config.json`, `content/`, `public/`, `src/`).
-- **Output:** Clean `mycli remotion doctor` health report.
+- **Output:** Clean `mycli remotion doctor` health report and committed workspace.
 - **Pass condition:**
   - [ ] `mycli remotion doctor` exits with 0 errors and no unresolved warnings.
+  - [ ] All source code and required generated assets are committed.
 
-### Step 8 — Commit, Push, Render in GitHub Actions, QA & Publish
-- **Owner:** Human
-- **Instruction:**
-  - Commit all source code and generated assets (`public/voiceover/*.mp3`, `content/timings/*.json`, `content/subtitles.srt`, `content/youtube-chapters.txt`, `src/generated/timeline.json`) and push to GitHub.
-  - Trigger the **Render Remotion Video** workflow (`.github/workflows/render.yml`) via GitHub Actions `workflow_dispatch`:
-    - *Fast preview:* pass a single chapter composition (e.g., `Chapter01Hook`) or a `frames` range (e.g., `0-300`).
-    - *Final render:* leave defaults (`composition: Main`, `frames: ""`) to render `main.mp4`, `thumbnail.png`, and attach `content/subtitles.srt` to a GitHub pre-release.
-  - Review and download the rendered release artifacts locally:
-    ```bash
-    mycli remotion play
-    mycli remotion download
-    ```
-  - If visual pacing, layout, or audio balance needs tweaks, loop back to Step 4 or Step 5 and re-dispatch.
-  - Upload the final MP4, `thumbnail.png`, `content/subtitles.srt`, and metadata from `content/youtube-metadata.md` to YouTube Studio.
-- **Input:** Verified workspace from Step 7 and `.github/workflows/render.yml`.
-- **Output:** Pushed git commit, GitHub pre-release containing `.mp4`, `-thumbnail.png`, and `.srt`, followed by the published YouTube video.
-- **Pass condition:**
-  - [ ] All required assets are committed and pushed.
-  - [ ] CI steps (`Typecheck` → `Render video` → `Render thumbnail` → `Verify release assets`) all pass.
-  - [ ] Manual playback confirms bundled fonts render properly, narration/SFX/music levels are balanced, transitions stay synced to speech, and captions align cleanly.
+---
+
+## Post-Commit Reference: Push, Render in GitHub Actions, QA & Publish
+
+Handled by the human outside the checklist once Step 7 is done:
+
+- Push the commit to GitHub and trigger the **Render Remotion Video** workflow (`.github/workflows/render.yml`) via GitHub Actions `workflow_dispatch`:
+  - *Fast preview:* pass a single chapter composition (e.g., `Chapter01Hook`) or a `frames` range (e.g., `0-300`).
+  - *Final render:* leave defaults (`composition: Main`, `frames: ""`) to render `main.mp4`, `thumbnail.png`, and attach `content/subtitles.srt` to a GitHub pre-release.
+- Review and download the rendered release artifacts locally:
+  ```bash
+  mycli remotion play
+  mycli remotion download
+  ```
+- Confirm bundled fonts render properly, narration/SFX/music levels are balanced, transitions stay synced to speech, and captions align cleanly. If anything needs tweaks, loop back to Step 4 or Step 5 and re-dispatch.
+- Upload the final MP4, `thumbnail.png`, `content/subtitles.srt`, and metadata from `content/youtube-metadata.md` to YouTube Studio.

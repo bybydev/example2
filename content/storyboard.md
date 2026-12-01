@@ -22,9 +22,9 @@
 
 ---
 
-## Chapter 01 — Hook (`01-hook`, paragraphs: 1)
+## Chapter 01 — Hook (`01-hook`, paragraphs: 1–2)
 
-**Goal:** Open with a concrete hook or paradox, frame the core question, and establish the video's thesis.
+**Goal:** Open with a concrete hook or paradox, frame the core question, establish the video's thesis, and transition cleanly through the Spokio Studio brand sting.
 
 - **Paragraph 1 — Opening Hook *(Spacious Thesis Beat)*:**
   - **Voiceover:** *"Welcome to this video. Replace this hook paragraph with your real opening narration."*
@@ -32,14 +32,20 @@
   - **Visuals:** Clean single-line `SectionTitle` (no redundant subtitle) + glowing thesis `Card` with handwritten `Caveat` note + 3-column `StatCallout` & `AnimatedNumber` strip.
   - **Motion & `cueFrame` cues:** On `"Replace"` → slide in thesis banner; on `"hook"` → `pop-in` SFX + stat cards; on `"narration"` → `chime-positive` SFX + handwritten annotation.
 
+- **Paragraph 2 — Channel Brand Sting *(Full-Canvas Reusable `<BrandSting />`)*:**
+  - **Voiceover:** *"This is Spokio Studio."*
+  - **Beat:** Crisp ~2s MKBHD-style geometric wipe + Spokio Studio mascot & wordmark reveal between the hook and main content.
+  - **Visuals:** `<BrandSting />` (`src/ui/BrandSting.tsx`) using `spokio-mascot.svg`, `spokio-wordmark.svg`, and Spokio Studio's Cream/Peach/Teal/Mustard/Coral palette.
+  - **SFX:** Built-in trimmed `whoosh-fast`, `thud-low`, `bass-drop`, and `swish` (`sound="bass"`).
+
 ---
 
-## Chapter 02 — Main Point (`02-main-point`, paragraphs: 2)
+## Chapter 02 — Main Point (`02-main-point`, paragraphs: 3)
 
 **Goal:** Illustrate the script-to-timeline sync pipeline visually using full-canvas diagrams and SFX.
 
-- **Paragraph 2 — Sync Pipeline *(Full-Canvas Busy Diagram Beat — No `SectionTitle`)*:**
-  - **Voiceover:** *"Here is the second paragraph. Split your script into one paragraph per blank line so each paragraph maps to one voiceover clip and one Whisper timing sidecar."*
+- **Paragraph 3 — Sync Pipeline *(Full-Canvas Busy Diagram Beat — No `SectionTitle`)*:**
+  - **Voiceover:** *"Here is the main point. Split your script into one paragraph per blank line so each paragraph maps to one voiceover clip and one Whisper timing sidecar."*
   - **Beat:** Show `content/voiceover.md` splitting into `public/voiceover/*.mp3` and `content/timings/*.json` (+ `content/subtitles.srt`).
   - **Visuals:** Full-canvas 3-column diagram (`CodePanel` → `SvgLink` + `SvgPacket` → stacked `NodeBox`es with `DataChip` & `MeterBar`) + bottom `CheckRow` for `content/subtitles.srt`.
   - **ASCII Wireframe (16:9):**
