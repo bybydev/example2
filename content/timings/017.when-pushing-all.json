@@ -1,0 +1,667 @@
+{
+  "audio": "017.when-pushing-all.mp3",
+  "paragraph": 17,
+  "text": "When pushing all the way down to four bit weights, researchers developed even smarter algorithms. GPTQ quantizes a weight matrix column by column using a small calibration dataset. Whenever rounding one weight introduces a tiny error, GPTQ uses curvature information to nudge the remaining unquantized weights in that row, canceling out the mistake at the layer output.",
+  "transcript": "When pushing all the way down to 4-bit weights, researchers develop even smarter algorithms. GPT-Q quantizes a weight matrix column by column using a small calibration dataset. Whenever rounding one weight introduces a tiny error, GPT-Q uses curvature information to nudge the remaining unquantized weights in that row, canceling out the mistake at the layer output.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 1
+    }
+  ],
+  "duration": 19.04,
+  "failed_words": 1,
+  "failures": [
+    {
+      "index": 11,
+      "word": "developed",
+      "match": "approx",
+      "heard": "develop",
+      "start": 2.42
+    }
+  ],
+  "extra_heard": [],
+  "words": [
+    {
+      "word": "When",
+      "start": 0.0,
+      "end": 0.3,
+      "match": "exact"
+    },
+    {
+      "word": "pushing",
+      "start": 0.3,
+      "end": 0.52,
+      "match": "exact"
+    },
+    {
+      "word": "all",
+      "start": 0.52,
+      "end": 0.74,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 0.74,
+      "end": 0.84,
+      "match": "exact"
+    },
+    {
+      "word": "way",
+      "start": 0.84,
+      "end": 0.98,
+      "match": "exact"
+    },
+    {
+      "word": "down",
+      "start": 0.98,
+      "end": 1.18,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 1.18,
+      "end": 1.34,
+      "match": "exact"
+    },
+    {
+      "word": "four",
+      "start": 1.34,
+      "end": 1.54,
+      "match": "exact"
+    },
+    {
+      "word": "bit",
+      "start": 1.54,
+      "end": 1.68,
+      "match": "exact"
+    },
+    {
+      "word": "weights,",
+      "start": 1.68,
+      "end": 1.9,
+      "match": "exact"
+    },
+    {
+      "word": "researchers",
+      "start": 2.1,
+      "end": 2.42,
+      "match": "exact"
+    },
+    {
+      "word": "developed",
+      "start": 2.42,
+      "end": 2.82,
+      "match": "approx",
+      "heard": "develop"
+    },
+    {
+      "word": "even",
+      "start": 2.82,
+      "end": 3.14,
+      "match": "exact"
+    },
+    {
+      "word": "smarter",
+      "start": 3.14,
+      "end": 3.48,
+      "match": "exact"
+    },
+    {
+      "word": "algorithms.",
+      "start": 3.48,
+      "end": 3.98,
+      "match": "exact"
+    },
+    {
+      "word": "GPTQ",
+      "start": 4.68,
+      "end": 5.38,
+      "match": "exact"
+    },
+    {
+      "word": "quantizes",
+      "start": 5.38,
+      "end": 6.12,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 6.12,
+      "end": 6.24,
+      "match": "exact"
+    },
+    {
+      "word": "weight",
+      "start": 6.24,
+      "end": 6.42,
+      "match": "exact"
+    },
+    {
+      "word": "matrix",
+      "start": 6.42,
+      "end": 6.7,
+      "match": "exact"
+    },
+    {
+      "word": "column",
+      "start": 6.7,
+      "end": 7.06,
+      "match": "exact"
+    },
+    {
+      "word": "by",
+      "start": 7.06,
+      "end": 7.24,
+      "match": "exact"
+    },
+    {
+      "word": "column",
+      "start": 7.24,
+      "end": 7.54,
+      "match": "exact"
+    },
+    {
+      "word": "using",
+      "start": 7.54,
+      "end": 7.82,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 7.82,
+      "end": 7.98,
+      "match": "exact"
+    },
+    {
+      "word": "small",
+      "start": 7.98,
+      "end": 8.28,
+      "match": "exact"
+    },
+    {
+      "word": "calibration",
+      "start": 8.28,
+      "end": 8.66,
+      "match": "exact"
+    },
+    {
+      "word": "dataset.",
+      "start": 8.66,
+      "end": 9.16,
+      "match": "exact"
+    },
+    {
+      "word": "Whenever",
+      "start": 9.6,
+      "end": 10.12,
+      "match": "exact"
+    },
+    {
+      "word": "rounding",
+      "start": 10.12,
+      "end": 10.44,
+      "match": "exact"
+    },
+    {
+      "word": "one",
+      "start": 10.44,
+      "end": 10.66,
+      "match": "exact"
+    },
+    {
+      "word": "weight",
+      "start": 10.66,
+      "end": 10.92,
+      "match": "exact"
+    },
+    {
+      "word": "introduces",
+      "start": 10.92,
+      "end": 11.2,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 11.2,
+      "end": 11.52,
+      "match": "exact"
+    },
+    {
+      "word": "tiny",
+      "start": 11.52,
+      "end": 11.72,
+      "match": "exact"
+    },
+    {
+      "word": "error,",
+      "start": 11.72,
+      "end": 12.06,
+      "match": "exact"
+    },
+    {
+      "word": "GPTQ",
+      "start": 12.28,
+      "end": 12.92,
+      "match": "exact"
+    },
+    {
+      "word": "uses",
+      "start": 12.92,
+      "end": 13.16,
+      "match": "exact"
+    },
+    {
+      "word": "curvature",
+      "start": 13.16,
+      "end": 13.5,
+      "match": "exact"
+    },
+    {
+      "word": "information",
+      "start": 13.5,
+      "end": 13.84,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 13.84,
+      "end": 14.34,
+      "match": "exact"
+    },
+    {
+      "word": "nudge",
+      "start": 14.34,
+      "end": 14.64,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 14.64,
+      "end": 14.72,
+      "match": "exact"
+    },
+    {
+      "word": "remaining",
+      "start": 14.72,
+      "end": 14.98,
+      "match": "exact"
+    },
+    {
+      "word": "unquantized",
+      "start": 14.98,
+      "end": 15.76,
+      "match": "exact"
+    },
+    {
+      "word": "weights",
+      "start": 15.76,
+      "end": 16.02,
+      "match": "exact"
+    },
+    {
+      "word": "in",
+      "start": 16.02,
+      "end": 16.2,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 16.2,
+      "end": 16.3,
+      "match": "exact"
+    },
+    {
+      "word": "row,",
+      "start": 16.3,
+      "end": 16.52,
+      "match": "exact"
+    },
+    {
+      "word": "canceling",
+      "start": 16.7,
+      "end": 17.3,
+      "match": "exact"
+    },
+    {
+      "word": "out",
+      "start": 17.3,
+      "end": 17.38,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 17.38,
+      "end": 17.46,
+      "match": "exact"
+    },
+    {
+      "word": "mistake",
+      "start": 17.46,
+      "end": 17.72,
+      "match": "exact"
+    },
+    {
+      "word": "at",
+      "start": 17.72,
+      "end": 17.94,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 17.94,
+      "end": 18.02,
+      "match": "exact"
+    },
+    {
+      "word": "layer",
+      "start": 18.02,
+      "end": 18.2,
+      "match": "exact"
+    },
+    {
+      "word": "output.",
+      "start": 18.2,
+      "end": 18.46,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "When",
+      "start": 0.0,
+      "end": 0.3
+    },
+    {
+      "word": "pushing",
+      "start": 0.3,
+      "end": 0.52
+    },
+    {
+      "word": "all",
+      "start": 0.52,
+      "end": 0.74
+    },
+    {
+      "word": "the",
+      "start": 0.74,
+      "end": 0.84
+    },
+    {
+      "word": "way",
+      "start": 0.84,
+      "end": 0.98
+    },
+    {
+      "word": "down",
+      "start": 0.98,
+      "end": 1.18
+    },
+    {
+      "word": "to",
+      "start": 1.18,
+      "end": 1.34
+    },
+    {
+      "word": "4",
+      "start": 1.34,
+      "end": 1.54
+    },
+    {
+      "word": "-bit",
+      "start": 1.54,
+      "end": 1.68
+    },
+    {
+      "word": "weights,",
+      "start": 1.68,
+      "end": 1.9
+    },
+    {
+      "word": "researchers",
+      "start": 2.1,
+      "end": 2.42
+    },
+    {
+      "word": "develop",
+      "start": 2.42,
+      "end": 2.82
+    },
+    {
+      "word": "even",
+      "start": 2.82,
+      "end": 3.14
+    },
+    {
+      "word": "smarter",
+      "start": 3.14,
+      "end": 3.48
+    },
+    {
+      "word": "algorithms.",
+      "start": 3.48,
+      "end": 3.98
+    },
+    {
+      "word": "GPT",
+      "start": 4.68,
+      "end": 5.2
+    },
+    {
+      "word": "-Q",
+      "start": 5.2,
+      "end": 5.38
+    },
+    {
+      "word": "quantizes",
+      "start": 5.38,
+      "end": 6.12
+    },
+    {
+      "word": "a",
+      "start": 6.12,
+      "end": 6.24
+    },
+    {
+      "word": "weight",
+      "start": 6.24,
+      "end": 6.42
+    },
+    {
+      "word": "matrix",
+      "start": 6.42,
+      "end": 6.7
+    },
+    {
+      "word": "column",
+      "start": 6.7,
+      "end": 7.06
+    },
+    {
+      "word": "by",
+      "start": 7.06,
+      "end": 7.24
+    },
+    {
+      "word": "column",
+      "start": 7.24,
+      "end": 7.54
+    },
+    {
+      "word": "using",
+      "start": 7.54,
+      "end": 7.82
+    },
+    {
+      "word": "a",
+      "start": 7.82,
+      "end": 7.98
+    },
+    {
+      "word": "small",
+      "start": 7.98,
+      "end": 8.28
+    },
+    {
+      "word": "calibration",
+      "start": 8.28,
+      "end": 8.66
+    },
+    {
+      "word": "dataset.",
+      "start": 8.66,
+      "end": 9.16
+    },
+    {
+      "word": "Whenever",
+      "start": 9.6,
+      "end": 10.12
+    },
+    {
+      "word": "rounding",
+      "start": 10.12,
+      "end": 10.44
+    },
+    {
+      "word": "one",
+      "start": 10.44,
+      "end": 10.66
+    },
+    {
+      "word": "weight",
+      "start": 10.66,
+      "end": 10.92
+    },
+    {
+      "word": "introduces",
+      "start": 10.92,
+      "end": 11.2
+    },
+    {
+      "word": "a",
+      "start": 11.2,
+      "end": 11.52
+    },
+    {
+      "word": "tiny",
+      "start": 11.52,
+      "end": 11.72
+    },
+    {
+      "word": "error,",
+      "start": 11.72,
+      "end": 12.06
+    },
+    {
+      "word": "GPT",
+      "start": 12.28,
+      "end": 12.74
+    },
+    {
+      "word": "-Q",
+      "start": 12.74,
+      "end": 12.92
+    },
+    {
+      "word": "uses",
+      "start": 12.92,
+      "end": 13.16
+    },
+    {
+      "word": "curvature",
+      "start": 13.16,
+      "end": 13.5
+    },
+    {
+      "word": "information",
+      "start": 13.5,
+      "end": 13.84
+    },
+    {
+      "word": "to",
+      "start": 13.84,
+      "end": 14.34
+    },
+    {
+      "word": "nudge",
+      "start": 14.34,
+      "end": 14.64
+    },
+    {
+      "word": "the",
+      "start": 14.64,
+      "end": 14.72
+    },
+    {
+      "word": "remaining",
+      "start": 14.72,
+      "end": 14.98
+    },
+    {
+      "word": "unquantized",
+      "start": 14.98,
+      "end": 15.76
+    },
+    {
+      "word": "weights",
+      "start": 15.76,
+      "end": 16.02
+    },
+    {
+      "word": "in",
+      "start": 16.02,
+      "end": 16.2
+    },
+    {
+      "word": "that",
+      "start": 16.2,
+      "end": 16.3
+    },
+    {
+      "word": "row,",
+      "start": 16.3,
+      "end": 16.52
+    },
+    {
+      "word": "canceling",
+      "start": 16.7,
+      "end": 17.3
+    },
+    {
+      "word": "out",
+      "start": 17.3,
+      "end": 17.38
+    },
+    {
+      "word": "the",
+      "start": 17.38,
+      "end": 17.46
+    },
+    {
+      "word": "mistake",
+      "start": 17.46,
+      "end": 17.72
+    },
+    {
+      "word": "at",
+      "start": 17.72,
+      "end": 17.94
+    },
+    {
+      "word": "the",
+      "start": 17.94,
+      "end": 18.02
+    },
+    {
+      "word": "layer",
+      "start": 18.02,
+      "end": 18.2
+    },
+    {
+      "word": "output.",
+      "start": 18.2,
+      "end": 18.46
+    }
+  ]
+}

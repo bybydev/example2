@@ -1,0 +1,795 @@
+{
+  "audio": "024.plot-real-model.mp3",
+  "paragraph": 24,
+  "text": "Plot real model quality against file size and a clear knee appears in the curve. Dropping down to two bit formats falls straight off a cliff, causing repetition and broken logic. Four bit K medium sits right on the sweet spot, delivering roughly ninety eight to ninety nine percent of full quality at a quarter of the size, while six bit and eight bit offer near lossless polish.",
+  "transcript": "Plot real model quality against file size and a clear knee appears in the curve. Dropping down to 2-bit formats falls straight off a cliff, causing repetition and broken logic. 4-bit K-Medium sits right on the sweet spot, delivering roughly 98-99% of full quality at a quarter of the size, while 6-bit and 8-bit offer near lossless polish.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 5
+    }
+  ],
+  "duration": 18.8,
+  "failed_words": 5,
+  "failures": [
+    {
+      "index": 43,
+      "word": "ninety",
+      "match": "approx",
+      "heard": "98 -99",
+      "start": 12.42
+    },
+    {
+      "index": 44,
+      "word": "eight",
+      "match": "approx",
+      "heard": "98 -99",
+      "start": 12.685
+    },
+    {
+      "index": 45,
+      "word": "to",
+      "match": "approx",
+      "heard": "98 -99",
+      "start": 12.818
+    },
+    {
+      "index": 46,
+      "word": "ninety",
+      "match": "approx",
+      "heard": "98 -99",
+      "start": 13.082
+    },
+    {
+      "index": 47,
+      "word": "nine",
+      "match": "approx",
+      "heard": "98 -99",
+      "start": 13.348
+    }
+  ],
+  "extra_heard": [],
+  "words": [
+    {
+      "word": "Plot",
+      "start": 0.0,
+      "end": 0.46,
+      "match": "exact"
+    },
+    {
+      "word": "real",
+      "start": 0.46,
+      "end": 0.62,
+      "match": "exact"
+    },
+    {
+      "word": "model",
+      "start": 0.62,
+      "end": 0.94,
+      "match": "exact"
+    },
+    {
+      "word": "quality",
+      "start": 0.94,
+      "end": 1.28,
+      "match": "exact"
+    },
+    {
+      "word": "against",
+      "start": 1.28,
+      "end": 1.68,
+      "match": "exact"
+    },
+    {
+      "word": "file",
+      "start": 1.68,
+      "end": 1.96,
+      "match": "exact"
+    },
+    {
+      "word": "size",
+      "start": 1.96,
+      "end": 2.26,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 2.26,
+      "end": 2.58,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 2.58,
+      "end": 2.68,
+      "match": "exact"
+    },
+    {
+      "word": "clear",
+      "start": 2.68,
+      "end": 2.9,
+      "match": "exact"
+    },
+    {
+      "word": "knee",
+      "start": 2.9,
+      "end": 3.12,
+      "match": "exact"
+    },
+    {
+      "word": "appears",
+      "start": 3.12,
+      "end": 3.58,
+      "match": "exact"
+    },
+    {
+      "word": "in",
+      "start": 3.58,
+      "end": 3.78,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 3.78,
+      "end": 3.82,
+      "match": "exact"
+    },
+    {
+      "word": "curve.",
+      "start": 3.82,
+      "end": 4.04,
+      "match": "exact"
+    },
+    {
+      "word": "Dropping",
+      "start": 4.44,
+      "end": 4.88,
+      "match": "exact"
+    },
+    {
+      "word": "down",
+      "start": 4.88,
+      "end": 5.08,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 5.08,
+      "end": 5.24,
+      "match": "exact"
+    },
+    {
+      "word": "two",
+      "start": 5.24,
+      "end": 5.46,
+      "match": "exact"
+    },
+    {
+      "word": "bit",
+      "start": 5.46,
+      "end": 5.58,
+      "match": "exact"
+    },
+    {
+      "word": "formats",
+      "start": 5.58,
+      "end": 5.88,
+      "match": "exact"
+    },
+    {
+      "word": "falls",
+      "start": 5.88,
+      "end": 6.22,
+      "match": "exact"
+    },
+    {
+      "word": "straight",
+      "start": 6.22,
+      "end": 6.46,
+      "match": "exact"
+    },
+    {
+      "word": "off",
+      "start": 6.46,
+      "end": 6.66,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 6.66,
+      "end": 6.8,
+      "match": "exact"
+    },
+    {
+      "word": "cliff,",
+      "start": 6.8,
+      "end": 7.0,
+      "match": "exact"
+    },
+    {
+      "word": "causing",
+      "start": 7.16,
+      "end": 7.42,
+      "match": "exact"
+    },
+    {
+      "word": "repetition",
+      "start": 7.42,
+      "end": 7.8,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 7.8,
+      "end": 8.22,
+      "match": "exact"
+    },
+    {
+      "word": "broken",
+      "start": 8.22,
+      "end": 8.44,
+      "match": "exact"
+    },
+    {
+      "word": "logic.",
+      "start": 8.44,
+      "end": 8.76,
+      "match": "exact"
+    },
+    {
+      "word": "Four",
+      "start": 9.3,
+      "end": 9.7,
+      "match": "exact"
+    },
+    {
+      "word": "bit",
+      "start": 9.7,
+      "end": 9.9,
+      "match": "exact"
+    },
+    {
+      "word": "K",
+      "start": 9.9,
+      "end": 10.06,
+      "match": "exact"
+    },
+    {
+      "word": "medium",
+      "start": 10.06,
+      "end": 10.48,
+      "match": "exact"
+    },
+    {
+      "word": "sits",
+      "start": 10.48,
+      "end": 10.64,
+      "match": "exact"
+    },
+    {
+      "word": "right",
+      "start": 10.64,
+      "end": 10.96,
+      "match": "exact"
+    },
+    {
+      "word": "on",
+      "start": 10.96,
+      "end": 11.1,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 11.1,
+      "end": 11.2,
+      "match": "exact"
+    },
+    {
+      "word": "sweet",
+      "start": 11.2,
+      "end": 11.36,
+      "match": "exact"
+    },
+    {
+      "word": "spot,",
+      "start": 11.36,
+      "end": 11.54,
+      "match": "exact"
+    },
+    {
+      "word": "delivering",
+      "start": 11.74,
+      "end": 12.08,
+      "match": "exact"
+    },
+    {
+      "word": "roughly",
+      "start": 12.08,
+      "end": 12.42,
+      "match": "exact"
+    },
+    {
+      "word": "ninety",
+      "start": 12.42,
+      "end": 12.685,
+      "match": "approx",
+      "heard": "98 -99"
+    },
+    {
+      "word": "eight",
+      "start": 12.685,
+      "end": 12.818,
+      "match": "approx",
+      "heard": "98 -99"
+    },
+    {
+      "word": "to",
+      "start": 12.818,
+      "end": 13.082,
+      "match": "approx",
+      "heard": "98 -99"
+    },
+    {
+      "word": "ninety",
+      "start": 13.082,
+      "end": 13.348,
+      "match": "approx",
+      "heard": "98 -99"
+    },
+    {
+      "word": "nine",
+      "start": 13.348,
+      "end": 13.48,
+      "match": "approx",
+      "heard": "98 -99"
+    },
+    {
+      "word": "percent",
+      "start": 13.48,
+      "end": 13.82,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 13.82,
+      "end": 14.02,
+      "match": "exact"
+    },
+    {
+      "word": "full",
+      "start": 14.02,
+      "end": 14.22,
+      "match": "exact"
+    },
+    {
+      "word": "quality",
+      "start": 14.22,
+      "end": 14.62,
+      "match": "exact"
+    },
+    {
+      "word": "at",
+      "start": 14.62,
+      "end": 14.84,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 14.84,
+      "end": 14.9,
+      "match": "exact"
+    },
+    {
+      "word": "quarter",
+      "start": 14.9,
+      "end": 15.1,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 15.1,
+      "end": 15.28,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 15.28,
+      "end": 15.36,
+      "match": "exact"
+    },
+    {
+      "word": "size,",
+      "start": 15.36,
+      "end": 15.66,
+      "match": "exact"
+    },
+    {
+      "word": "while",
+      "start": 15.84,
+      "end": 16.16,
+      "match": "exact"
+    },
+    {
+      "word": "six",
+      "start": 16.16,
+      "end": 16.4,
+      "match": "exact"
+    },
+    {
+      "word": "bit",
+      "start": 16.4,
+      "end": 16.62,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 16.62,
+      "end": 16.74,
+      "match": "exact"
+    },
+    {
+      "word": "eight",
+      "start": 16.74,
+      "end": 16.94,
+      "match": "exact"
+    },
+    {
+      "word": "bit",
+      "start": 16.94,
+      "end": 17.14,
+      "match": "exact"
+    },
+    {
+      "word": "offer",
+      "start": 17.14,
+      "end": 17.42,
+      "match": "exact"
+    },
+    {
+      "word": "near",
+      "start": 17.42,
+      "end": 17.64,
+      "match": "exact"
+    },
+    {
+      "word": "lossless",
+      "start": 17.64,
+      "end": 18.08,
+      "match": "exact"
+    },
+    {
+      "word": "polish.",
+      "start": 18.08,
+      "end": 18.28,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "Plot",
+      "start": 0.0,
+      "end": 0.46
+    },
+    {
+      "word": "real",
+      "start": 0.46,
+      "end": 0.62
+    },
+    {
+      "word": "model",
+      "start": 0.62,
+      "end": 0.94
+    },
+    {
+      "word": "quality",
+      "start": 0.94,
+      "end": 1.28
+    },
+    {
+      "word": "against",
+      "start": 1.28,
+      "end": 1.68
+    },
+    {
+      "word": "file",
+      "start": 1.68,
+      "end": 1.96
+    },
+    {
+      "word": "size",
+      "start": 1.96,
+      "end": 2.26
+    },
+    {
+      "word": "and",
+      "start": 2.26,
+      "end": 2.58
+    },
+    {
+      "word": "a",
+      "start": 2.58,
+      "end": 2.68
+    },
+    {
+      "word": "clear",
+      "start": 2.68,
+      "end": 2.9
+    },
+    {
+      "word": "knee",
+      "start": 2.9,
+      "end": 3.12
+    },
+    {
+      "word": "appears",
+      "start": 3.12,
+      "end": 3.58
+    },
+    {
+      "word": "in",
+      "start": 3.58,
+      "end": 3.78
+    },
+    {
+      "word": "the",
+      "start": 3.78,
+      "end": 3.82
+    },
+    {
+      "word": "curve.",
+      "start": 3.82,
+      "end": 4.04
+    },
+    {
+      "word": "Dropping",
+      "start": 4.44,
+      "end": 4.88
+    },
+    {
+      "word": "down",
+      "start": 4.88,
+      "end": 5.08
+    },
+    {
+      "word": "to",
+      "start": 5.08,
+      "end": 5.24
+    },
+    {
+      "word": "2",
+      "start": 5.24,
+      "end": 5.46
+    },
+    {
+      "word": "-bit",
+      "start": 5.46,
+      "end": 5.58
+    },
+    {
+      "word": "formats",
+      "start": 5.58,
+      "end": 5.88
+    },
+    {
+      "word": "falls",
+      "start": 5.88,
+      "end": 6.22
+    },
+    {
+      "word": "straight",
+      "start": 6.22,
+      "end": 6.46
+    },
+    {
+      "word": "off",
+      "start": 6.46,
+      "end": 6.66
+    },
+    {
+      "word": "a",
+      "start": 6.66,
+      "end": 6.8
+    },
+    {
+      "word": "cliff,",
+      "start": 6.8,
+      "end": 7.0
+    },
+    {
+      "word": "causing",
+      "start": 7.16,
+      "end": 7.42
+    },
+    {
+      "word": "repetition",
+      "start": 7.42,
+      "end": 7.8
+    },
+    {
+      "word": "and",
+      "start": 7.8,
+      "end": 8.22
+    },
+    {
+      "word": "broken",
+      "start": 8.22,
+      "end": 8.44
+    },
+    {
+      "word": "logic.",
+      "start": 8.44,
+      "end": 8.76
+    },
+    {
+      "word": "4",
+      "start": 9.3,
+      "end": 9.7
+    },
+    {
+      "word": "-bit",
+      "start": 9.7,
+      "end": 9.9
+    },
+    {
+      "word": "K",
+      "start": 9.9,
+      "end": 10.06
+    },
+    {
+      "word": "-Medium",
+      "start": 10.06,
+      "end": 10.48
+    },
+    {
+      "word": "sits",
+      "start": 10.48,
+      "end": 10.64
+    },
+    {
+      "word": "right",
+      "start": 10.64,
+      "end": 10.96
+    },
+    {
+      "word": "on",
+      "start": 10.96,
+      "end": 11.1
+    },
+    {
+      "word": "the",
+      "start": 11.1,
+      "end": 11.2
+    },
+    {
+      "word": "sweet",
+      "start": 11.2,
+      "end": 11.36
+    },
+    {
+      "word": "spot,",
+      "start": 11.36,
+      "end": 11.54
+    },
+    {
+      "word": "delivering",
+      "start": 11.74,
+      "end": 12.08
+    },
+    {
+      "word": "roughly",
+      "start": 12.08,
+      "end": 12.42
+    },
+    {
+      "word": "98",
+      "start": 12.42,
+      "end": 12.9
+    },
+    {
+      "word": "-99",
+      "start": 12.9,
+      "end": 13.48
+    },
+    {
+      "word": "%",
+      "start": 13.48,
+      "end": 13.82
+    },
+    {
+      "word": "of",
+      "start": 13.82,
+      "end": 14.02
+    },
+    {
+      "word": "full",
+      "start": 14.02,
+      "end": 14.22
+    },
+    {
+      "word": "quality",
+      "start": 14.22,
+      "end": 14.62
+    },
+    {
+      "word": "at",
+      "start": 14.62,
+      "end": 14.84
+    },
+    {
+      "word": "a",
+      "start": 14.84,
+      "end": 14.9
+    },
+    {
+      "word": "quarter",
+      "start": 14.9,
+      "end": 15.1
+    },
+    {
+      "word": "of",
+      "start": 15.1,
+      "end": 15.28
+    },
+    {
+      "word": "the",
+      "start": 15.28,
+      "end": 15.36
+    },
+    {
+      "word": "size,",
+      "start": 15.36,
+      "end": 15.66
+    },
+    {
+      "word": "while",
+      "start": 15.84,
+      "end": 16.16
+    },
+    {
+      "word": "6",
+      "start": 16.16,
+      "end": 16.4
+    },
+    {
+      "word": "-bit",
+      "start": 16.4,
+      "end": 16.62
+    },
+    {
+      "word": "and",
+      "start": 16.62,
+      "end": 16.74
+    },
+    {
+      "word": "8",
+      "start": 16.74,
+      "end": 16.94
+    },
+    {
+      "word": "-bit",
+      "start": 16.94,
+      "end": 17.14
+    },
+    {
+      "word": "offer",
+      "start": 17.14,
+      "end": 17.42
+    },
+    {
+      "word": "near",
+      "start": 17.42,
+      "end": 17.64
+    },
+    {
+      "word": "lossless",
+      "start": 17.64,
+      "end": 18.08
+    },
+    {
+      "word": "polish.",
+      "start": 18.08,
+      "end": 18.28
+    }
+  ]
+}

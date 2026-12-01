@@ -1,0 +1,753 @@
+{
+  "audio": "010.when-the-model.mp3",
+  "paragraph": 10,
+  "text": "When the model later runs a calculation, it reverses the process by multiplying that stored integer by the same scale factor. Three times zero point two eight six brings us back to zero point eight six instead of the original zero point eight eight. That tiny gap is called quantization error, the unavoidable price of rounding continuous values onto a coarse grid.",
+  "transcript": "When the model later runs a calculation, it reverses the process by multiplying that stored integer by the same scale factor. Three times 0.286 brings us back to 0.86 instead of the original 0.88. That tiny gap is called quantization error, the unavoidable price of rounding continuous values onto a coarse grid.",
+  "model": "medium.en",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 11
+    },
+    {
+      "model": "medium.en",
+      "failed": 10
+    }
+  ],
+  "duration": 18.64,
+  "failed_words": 10,
+  "failures": [
+    {
+      "index": 24,
+      "word": "point",
+      "match": "approx",
+      "heard": ".286",
+      "start": 7.88
+    },
+    {
+      "index": 25,
+      "word": "two",
+      "match": "approx",
+      "heard": ".286",
+      "start": 8.355
+    },
+    {
+      "index": 26,
+      "word": "eight",
+      "match": "approx",
+      "heard": ".286",
+      "start": 8.45
+    },
+    {
+      "index": 27,
+      "word": "six",
+      "match": "approx",
+      "heard": ".286",
+      "start": 8.545
+    },
+    {
+      "index": 33,
+      "word": "point",
+      "match": "approx",
+      "heard": ".86",
+      "start": 9.8
+    },
+    {
+      "index": 34,
+      "word": "eight",
+      "match": "approx",
+      "heard": ".86",
+      "start": 10.214
+    },
+    {
+      "index": 35,
+      "word": "six",
+      "match": "approx",
+      "heard": ".86",
+      "start": 10.297
+    },
+    {
+      "index": 41,
+      "word": "point",
+      "match": "approx",
+      "heard": ".88.",
+      "start": 11.62
+    },
+    {
+      "index": 42,
+      "word": "eight",
+      "match": "approx",
+      "heard": ".88.",
+      "start": 11.977
+    },
+    {
+      "index": 43,
+      "word": "eight.",
+      "match": "approx",
+      "heard": ".88.",
+      "start": 12.049
+    }
+  ],
+  "extra_heard": [],
+  "words": [
+    {
+      "word": "When",
+      "start": 0.0,
+      "end": 0.32,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 0.32,
+      "end": 0.48,
+      "match": "exact"
+    },
+    {
+      "word": "model",
+      "start": 0.48,
+      "end": 0.68,
+      "match": "exact"
+    },
+    {
+      "word": "later",
+      "start": 0.68,
+      "end": 0.94,
+      "match": "exact"
+    },
+    {
+      "word": "runs",
+      "start": 0.94,
+      "end": 1.18,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 1.18,
+      "end": 1.32,
+      "match": "exact"
+    },
+    {
+      "word": "calculation,",
+      "start": 1.32,
+      "end": 1.84,
+      "match": "exact"
+    },
+    {
+      "word": "it",
+      "start": 2.32,
+      "end": 2.42,
+      "match": "exact"
+    },
+    {
+      "word": "reverses",
+      "start": 2.42,
+      "end": 2.9,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 2.9,
+      "end": 3.04,
+      "match": "exact"
+    },
+    {
+      "word": "process",
+      "start": 3.04,
+      "end": 3.46,
+      "match": "exact"
+    },
+    {
+      "word": "by",
+      "start": 3.46,
+      "end": 3.66,
+      "match": "exact"
+    },
+    {
+      "word": "multiplying",
+      "start": 3.66,
+      "end": 4.2,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 4.2,
+      "end": 4.48,
+      "match": "exact"
+    },
+    {
+      "word": "stored",
+      "start": 4.48,
+      "end": 4.76,
+      "match": "exact"
+    },
+    {
+      "word": "integer",
+      "start": 4.76,
+      "end": 5.04,
+      "match": "exact"
+    },
+    {
+      "word": "by",
+      "start": 5.04,
+      "end": 5.24,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 5.24,
+      "end": 5.44,
+      "match": "exact"
+    },
+    {
+      "word": "same",
+      "start": 5.44,
+      "end": 5.62,
+      "match": "exact"
+    },
+    {
+      "word": "scale",
+      "start": 5.62,
+      "end": 5.94,
+      "match": "exact"
+    },
+    {
+      "word": "factor.",
+      "start": 5.94,
+      "end": 6.42,
+      "match": "exact"
+    },
+    {
+      "word": "Three",
+      "start": 7.18,
+      "end": 7.26,
+      "match": "exact"
+    },
+    {
+      "word": "times",
+      "start": 7.26,
+      "end": 7.6,
+      "match": "exact"
+    },
+    {
+      "word": "zero",
+      "start": 7.6,
+      "end": 7.88,
+      "match": "exact"
+    },
+    {
+      "word": "point",
+      "start": 7.88,
+      "end": 8.355,
+      "match": "approx",
+      "heard": ".286"
+    },
+    {
+      "word": "two",
+      "start": 8.355,
+      "end": 8.45,
+      "match": "approx",
+      "heard": ".286"
+    },
+    {
+      "word": "eight",
+      "start": 8.45,
+      "end": 8.545,
+      "match": "approx",
+      "heard": ".286"
+    },
+    {
+      "word": "six",
+      "start": 8.545,
+      "end": 8.64,
+      "match": "approx",
+      "heard": ".286"
+    },
+    {
+      "word": "brings",
+      "start": 8.64,
+      "end": 9.04,
+      "match": "exact"
+    },
+    {
+      "word": "us",
+      "start": 9.04,
+      "end": 9.22,
+      "match": "exact"
+    },
+    {
+      "word": "back",
+      "start": 9.22,
+      "end": 9.4,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 9.4,
+      "end": 9.6,
+      "match": "exact"
+    },
+    {
+      "word": "zero",
+      "start": 9.6,
+      "end": 9.8,
+      "match": "exact"
+    },
+    {
+      "word": "point",
+      "start": 9.8,
+      "end": 10.214,
+      "match": "approx",
+      "heard": ".86"
+    },
+    {
+      "word": "eight",
+      "start": 10.214,
+      "end": 10.297,
+      "match": "approx",
+      "heard": ".86"
+    },
+    {
+      "word": "six",
+      "start": 10.297,
+      "end": 10.38,
+      "match": "approx",
+      "heard": ".86"
+    },
+    {
+      "word": "instead",
+      "start": 10.38,
+      "end": 10.74,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 10.74,
+      "end": 10.9,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 10.9,
+      "end": 11.04,
+      "match": "exact"
+    },
+    {
+      "word": "original",
+      "start": 11.04,
+      "end": 11.34,
+      "match": "exact"
+    },
+    {
+      "word": "zero",
+      "start": 11.34,
+      "end": 11.62,
+      "match": "exact"
+    },
+    {
+      "word": "point",
+      "start": 11.62,
+      "end": 11.977,
+      "match": "approx",
+      "heard": ".88."
+    },
+    {
+      "word": "eight",
+      "start": 11.977,
+      "end": 12.049,
+      "match": "approx",
+      "heard": ".88."
+    },
+    {
+      "word": "eight.",
+      "start": 12.049,
+      "end": 12.12,
+      "match": "approx",
+      "heard": ".88."
+    },
+    {
+      "word": "That",
+      "start": 12.62,
+      "end": 12.84,
+      "match": "exact"
+    },
+    {
+      "word": "tiny",
+      "start": 12.84,
+      "end": 13.14,
+      "match": "exact"
+    },
+    {
+      "word": "gap",
+      "start": 13.14,
+      "end": 13.4,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 13.4,
+      "end": 13.58,
+      "match": "exact"
+    },
+    {
+      "word": "called",
+      "start": 13.58,
+      "end": 13.76,
+      "match": "exact"
+    },
+    {
+      "word": "quantization",
+      "start": 13.76,
+      "end": 14.4,
+      "match": "exact"
+    },
+    {
+      "word": "error,",
+      "start": 14.4,
+      "end": 14.72,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 15.1,
+      "end": 15.22,
+      "match": "exact"
+    },
+    {
+      "word": "unavoidable",
+      "start": 15.22,
+      "end": 15.58,
+      "match": "exact"
+    },
+    {
+      "word": "price",
+      "start": 15.58,
+      "end": 16.02,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 16.02,
+      "end": 16.2,
+      "match": "exact"
+    },
+    {
+      "word": "rounding",
+      "start": 16.2,
+      "end": 16.52,
+      "match": "exact"
+    },
+    {
+      "word": "continuous",
+      "start": 16.52,
+      "end": 17.04,
+      "match": "exact"
+    },
+    {
+      "word": "values",
+      "start": 17.04,
+      "end": 17.46,
+      "match": "exact"
+    },
+    {
+      "word": "onto",
+      "start": 17.46,
+      "end": 17.7,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 17.7,
+      "end": 17.88,
+      "match": "exact"
+    },
+    {
+      "word": "coarse",
+      "start": 17.88,
+      "end": 18.12,
+      "match": "exact"
+    },
+    {
+      "word": "grid.",
+      "start": 18.12,
+      "end": 18.4,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "When",
+      "start": 0.0,
+      "end": 0.32
+    },
+    {
+      "word": "the",
+      "start": 0.32,
+      "end": 0.48
+    },
+    {
+      "word": "model",
+      "start": 0.48,
+      "end": 0.68
+    },
+    {
+      "word": "later",
+      "start": 0.68,
+      "end": 0.94
+    },
+    {
+      "word": "runs",
+      "start": 0.94,
+      "end": 1.18
+    },
+    {
+      "word": "a",
+      "start": 1.18,
+      "end": 1.32
+    },
+    {
+      "word": "calculation,",
+      "start": 1.32,
+      "end": 1.84
+    },
+    {
+      "word": "it",
+      "start": 2.32,
+      "end": 2.42
+    },
+    {
+      "word": "reverses",
+      "start": 2.42,
+      "end": 2.9
+    },
+    {
+      "word": "the",
+      "start": 2.9,
+      "end": 3.04
+    },
+    {
+      "word": "process",
+      "start": 3.04,
+      "end": 3.46
+    },
+    {
+      "word": "by",
+      "start": 3.46,
+      "end": 3.66
+    },
+    {
+      "word": "multiplying",
+      "start": 3.66,
+      "end": 4.2
+    },
+    {
+      "word": "that",
+      "start": 4.2,
+      "end": 4.48
+    },
+    {
+      "word": "stored",
+      "start": 4.48,
+      "end": 4.76
+    },
+    {
+      "word": "integer",
+      "start": 4.76,
+      "end": 5.04
+    },
+    {
+      "word": "by",
+      "start": 5.04,
+      "end": 5.24
+    },
+    {
+      "word": "the",
+      "start": 5.24,
+      "end": 5.44
+    },
+    {
+      "word": "same",
+      "start": 5.44,
+      "end": 5.62
+    },
+    {
+      "word": "scale",
+      "start": 5.62,
+      "end": 5.94
+    },
+    {
+      "word": "factor.",
+      "start": 5.94,
+      "end": 6.42
+    },
+    {
+      "word": "Three",
+      "start": 7.18,
+      "end": 7.26
+    },
+    {
+      "word": "times",
+      "start": 7.26,
+      "end": 7.6
+    },
+    {
+      "word": "0",
+      "start": 7.6,
+      "end": 7.88
+    },
+    {
+      "word": ".286",
+      "start": 7.88,
+      "end": 8.64
+    },
+    {
+      "word": "brings",
+      "start": 8.64,
+      "end": 9.04
+    },
+    {
+      "word": "us",
+      "start": 9.04,
+      "end": 9.22
+    },
+    {
+      "word": "back",
+      "start": 9.22,
+      "end": 9.4
+    },
+    {
+      "word": "to",
+      "start": 9.4,
+      "end": 9.6
+    },
+    {
+      "word": "0",
+      "start": 9.6,
+      "end": 9.8
+    },
+    {
+      "word": ".86",
+      "start": 9.8,
+      "end": 10.38
+    },
+    {
+      "word": "instead",
+      "start": 10.38,
+      "end": 10.74
+    },
+    {
+      "word": "of",
+      "start": 10.74,
+      "end": 10.9
+    },
+    {
+      "word": "the",
+      "start": 10.9,
+      "end": 11.04
+    },
+    {
+      "word": "original",
+      "start": 11.04,
+      "end": 11.34
+    },
+    {
+      "word": "0",
+      "start": 11.34,
+      "end": 11.62
+    },
+    {
+      "word": ".88.",
+      "start": 11.62,
+      "end": 12.12
+    },
+    {
+      "word": "That",
+      "start": 12.62,
+      "end": 12.84
+    },
+    {
+      "word": "tiny",
+      "start": 12.84,
+      "end": 13.14
+    },
+    {
+      "word": "gap",
+      "start": 13.14,
+      "end": 13.4
+    },
+    {
+      "word": "is",
+      "start": 13.4,
+      "end": 13.58
+    },
+    {
+      "word": "called",
+      "start": 13.58,
+      "end": 13.76
+    },
+    {
+      "word": "quantization",
+      "start": 13.76,
+      "end": 14.4
+    },
+    {
+      "word": "error,",
+      "start": 14.4,
+      "end": 14.72
+    },
+    {
+      "word": "the",
+      "start": 15.1,
+      "end": 15.22
+    },
+    {
+      "word": "unavoidable",
+      "start": 15.22,
+      "end": 15.58
+    },
+    {
+      "word": "price",
+      "start": 15.58,
+      "end": 16.02
+    },
+    {
+      "word": "of",
+      "start": 16.02,
+      "end": 16.2
+    },
+    {
+      "word": "rounding",
+      "start": 16.2,
+      "end": 16.52
+    },
+    {
+      "word": "continuous",
+      "start": 16.52,
+      "end": 17.04
+    },
+    {
+      "word": "values",
+      "start": 17.04,
+      "end": 17.46
+    },
+    {
+      "word": "onto",
+      "start": 17.46,
+      "end": 17.7
+    },
+    {
+      "word": "a",
+      "start": 17.7,
+      "end": 17.88
+    },
+    {
+      "word": "coarse",
+      "start": 17.88,
+      "end": 18.12
+    },
+    {
+      "word": "grid.",
+      "start": 18.12,
+      "end": 18.4
+    }
+  ]
+}

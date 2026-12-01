@@ -1,0 +1,703 @@
+{
+  "audio": "011.symmetric-mapping-works.mp3",
+  "paragraph": 11,
+  "text": "Symmetric mapping works great when weights are centered neatly around zero. But intermediate activations are often heavily skewed, sitting mostly on the positive side. If you force a symmetric grid onto positive only numbers, half of your integer buckets sit completely wasted. Asymmetric quantization fixes this by adding a zero point offset, shifting the grid so every single bucket covers active data.",
+  "transcript": "Symmetric mapping works great when weights are centered neatly around zero, but intermediate activations are often heavily skewed, sitting mostly on the positive side. If you force a symmetric grid onto positive-only numbers, half of your integer buckets sit completely wasted. Asymmetric quantization fixes this by adding a zero-point offset, shifting the grid so every single bucket covers active data.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 0
+    }
+  ],
+  "duration": 20.56,
+  "failed_words": 0,
+  "failures": [],
+  "extra_heard": [],
+  "words": [
+    {
+      "word": "Symmetric",
+      "start": 0.0,
+      "end": 0.58,
+      "match": "exact"
+    },
+    {
+      "word": "mapping",
+      "start": 0.58,
+      "end": 0.82,
+      "match": "exact"
+    },
+    {
+      "word": "works",
+      "start": 0.82,
+      "end": 1.1,
+      "match": "exact"
+    },
+    {
+      "word": "great",
+      "start": 1.1,
+      "end": 1.46,
+      "match": "exact"
+    },
+    {
+      "word": "when",
+      "start": 1.46,
+      "end": 1.62,
+      "match": "exact"
+    },
+    {
+      "word": "weights",
+      "start": 1.62,
+      "end": 1.86,
+      "match": "exact"
+    },
+    {
+      "word": "are",
+      "start": 1.86,
+      "end": 2.02,
+      "match": "exact"
+    },
+    {
+      "word": "centered",
+      "start": 2.02,
+      "end": 2.26,
+      "match": "exact"
+    },
+    {
+      "word": "neatly",
+      "start": 2.26,
+      "end": 2.54,
+      "match": "exact"
+    },
+    {
+      "word": "around",
+      "start": 2.54,
+      "end": 2.86,
+      "match": "exact"
+    },
+    {
+      "word": "zero.",
+      "start": 2.86,
+      "end": 3.18,
+      "match": "exact"
+    },
+    {
+      "word": "But",
+      "start": 3.4,
+      "end": 4.04,
+      "match": "exact"
+    },
+    {
+      "word": "intermediate",
+      "start": 4.04,
+      "end": 4.34,
+      "match": "exact"
+    },
+    {
+      "word": "activations",
+      "start": 4.34,
+      "end": 5.06,
+      "match": "exact"
+    },
+    {
+      "word": "are",
+      "start": 5.06,
+      "end": 5.24,
+      "match": "exact"
+    },
+    {
+      "word": "often",
+      "start": 5.24,
+      "end": 5.42,
+      "match": "exact"
+    },
+    {
+      "word": "heavily",
+      "start": 5.42,
+      "end": 5.7,
+      "match": "exact"
+    },
+    {
+      "word": "skewed,",
+      "start": 5.7,
+      "end": 6.28,
+      "match": "exact"
+    },
+    {
+      "word": "sitting",
+      "start": 6.3,
+      "end": 6.5,
+      "match": "exact"
+    },
+    {
+      "word": "mostly",
+      "start": 6.5,
+      "end": 6.82,
+      "match": "exact"
+    },
+    {
+      "word": "on",
+      "start": 6.82,
+      "end": 7.04,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 7.04,
+      "end": 7.12,
+      "match": "exact"
+    },
+    {
+      "word": "positive",
+      "start": 7.12,
+      "end": 7.42,
+      "match": "exact"
+    },
+    {
+      "word": "side.",
+      "start": 7.42,
+      "end": 7.76,
+      "match": "exact"
+    },
+    {
+      "word": "If",
+      "start": 8.08,
+      "end": 8.6,
+      "match": "exact"
+    },
+    {
+      "word": "you",
+      "start": 8.6,
+      "end": 8.7,
+      "match": "exact"
+    },
+    {
+      "word": "force",
+      "start": 8.7,
+      "end": 8.94,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 8.94,
+      "end": 9.04,
+      "match": "exact"
+    },
+    {
+      "word": "symmetric",
+      "start": 9.04,
+      "end": 9.3,
+      "match": "exact"
+    },
+    {
+      "word": "grid",
+      "start": 9.3,
+      "end": 9.6,
+      "match": "exact"
+    },
+    {
+      "word": "onto",
+      "start": 9.6,
+      "end": 9.84,
+      "match": "exact"
+    },
+    {
+      "word": "positive",
+      "start": 9.84,
+      "end": 10.24,
+      "match": "exact"
+    },
+    {
+      "word": "only",
+      "start": 10.24,
+      "end": 10.5,
+      "match": "exact"
+    },
+    {
+      "word": "numbers,",
+      "start": 10.5,
+      "end": 10.84,
+      "match": "exact"
+    },
+    {
+      "word": "half",
+      "start": 11.1,
+      "end": 11.46,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 11.46,
+      "end": 11.68,
+      "match": "exact"
+    },
+    {
+      "word": "your",
+      "start": 11.68,
+      "end": 11.76,
+      "match": "exact"
+    },
+    {
+      "word": "integer",
+      "start": 11.76,
+      "end": 12.0,
+      "match": "exact"
+    },
+    {
+      "word": "buckets",
+      "start": 12.0,
+      "end": 12.28,
+      "match": "exact"
+    },
+    {
+      "word": "sit",
+      "start": 12.28,
+      "end": 12.58,
+      "match": "exact"
+    },
+    {
+      "word": "completely",
+      "start": 12.58,
+      "end": 12.84,
+      "match": "exact"
+    },
+    {
+      "word": "wasted.",
+      "start": 12.84,
+      "end": 13.3,
+      "match": "exact"
+    },
+    {
+      "word": "Asymmetric",
+      "start": 14.22,
+      "end": 14.74,
+      "match": "exact"
+    },
+    {
+      "word": "quantization",
+      "start": 14.74,
+      "end": 15.22,
+      "match": "exact"
+    },
+    {
+      "word": "fixes",
+      "start": 15.22,
+      "end": 15.64,
+      "match": "exact"
+    },
+    {
+      "word": "this",
+      "start": 15.64,
+      "end": 15.9,
+      "match": "exact"
+    },
+    {
+      "word": "by",
+      "start": 15.9,
+      "end": 16.06,
+      "match": "exact"
+    },
+    {
+      "word": "adding",
+      "start": 16.06,
+      "end": 16.28,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 16.28,
+      "end": 16.46,
+      "match": "exact"
+    },
+    {
+      "word": "zero",
+      "start": 16.46,
+      "end": 16.68,
+      "match": "exact"
+    },
+    {
+      "word": "point",
+      "start": 16.68,
+      "end": 16.9,
+      "match": "exact"
+    },
+    {
+      "word": "offset,",
+      "start": 16.9,
+      "end": 17.22,
+      "match": "exact"
+    },
+    {
+      "word": "shifting",
+      "start": 17.46,
+      "end": 17.76,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 17.76,
+      "end": 17.94,
+      "match": "exact"
+    },
+    {
+      "word": "grid",
+      "start": 17.94,
+      "end": 18.12,
+      "match": "exact"
+    },
+    {
+      "word": "so",
+      "start": 18.12,
+      "end": 18.32,
+      "match": "exact"
+    },
+    {
+      "word": "every",
+      "start": 18.32,
+      "end": 18.56,
+      "match": "exact"
+    },
+    {
+      "word": "single",
+      "start": 18.56,
+      "end": 18.84,
+      "match": "exact"
+    },
+    {
+      "word": "bucket",
+      "start": 18.84,
+      "end": 19.16,
+      "match": "exact"
+    },
+    {
+      "word": "covers",
+      "start": 19.16,
+      "end": 19.52,
+      "match": "exact"
+    },
+    {
+      "word": "active",
+      "start": 19.52,
+      "end": 19.86,
+      "match": "exact"
+    },
+    {
+      "word": "data.",
+      "start": 19.86,
+      "end": 20.12,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "Symmetric",
+      "start": 0.0,
+      "end": 0.58
+    },
+    {
+      "word": "mapping",
+      "start": 0.58,
+      "end": 0.82
+    },
+    {
+      "word": "works",
+      "start": 0.82,
+      "end": 1.1
+    },
+    {
+      "word": "great",
+      "start": 1.1,
+      "end": 1.46
+    },
+    {
+      "word": "when",
+      "start": 1.46,
+      "end": 1.62
+    },
+    {
+      "word": "weights",
+      "start": 1.62,
+      "end": 1.86
+    },
+    {
+      "word": "are",
+      "start": 1.86,
+      "end": 2.02
+    },
+    {
+      "word": "centered",
+      "start": 2.02,
+      "end": 2.26
+    },
+    {
+      "word": "neatly",
+      "start": 2.26,
+      "end": 2.54
+    },
+    {
+      "word": "around",
+      "start": 2.54,
+      "end": 2.86
+    },
+    {
+      "word": "zero,",
+      "start": 2.86,
+      "end": 3.18
+    },
+    {
+      "word": "but",
+      "start": 3.4,
+      "end": 4.04
+    },
+    {
+      "word": "intermediate",
+      "start": 4.04,
+      "end": 4.34
+    },
+    {
+      "word": "activations",
+      "start": 4.34,
+      "end": 5.06
+    },
+    {
+      "word": "are",
+      "start": 5.06,
+      "end": 5.24
+    },
+    {
+      "word": "often",
+      "start": 5.24,
+      "end": 5.42
+    },
+    {
+      "word": "heavily",
+      "start": 5.42,
+      "end": 5.7
+    },
+    {
+      "word": "skewed,",
+      "start": 5.7,
+      "end": 6.28
+    },
+    {
+      "word": "sitting",
+      "start": 6.3,
+      "end": 6.5
+    },
+    {
+      "word": "mostly",
+      "start": 6.5,
+      "end": 6.82
+    },
+    {
+      "word": "on",
+      "start": 6.82,
+      "end": 7.04
+    },
+    {
+      "word": "the",
+      "start": 7.04,
+      "end": 7.12
+    },
+    {
+      "word": "positive",
+      "start": 7.12,
+      "end": 7.42
+    },
+    {
+      "word": "side.",
+      "start": 7.42,
+      "end": 7.76
+    },
+    {
+      "word": "If",
+      "start": 8.08,
+      "end": 8.6
+    },
+    {
+      "word": "you",
+      "start": 8.6,
+      "end": 8.7
+    },
+    {
+      "word": "force",
+      "start": 8.7,
+      "end": 8.94
+    },
+    {
+      "word": "a",
+      "start": 8.94,
+      "end": 9.04
+    },
+    {
+      "word": "symmetric",
+      "start": 9.04,
+      "end": 9.3
+    },
+    {
+      "word": "grid",
+      "start": 9.3,
+      "end": 9.6
+    },
+    {
+      "word": "onto",
+      "start": 9.6,
+      "end": 9.84
+    },
+    {
+      "word": "positive",
+      "start": 9.84,
+      "end": 10.24
+    },
+    {
+      "word": "-only",
+      "start": 10.24,
+      "end": 10.5
+    },
+    {
+      "word": "numbers,",
+      "start": 10.5,
+      "end": 10.84
+    },
+    {
+      "word": "half",
+      "start": 11.1,
+      "end": 11.46
+    },
+    {
+      "word": "of",
+      "start": 11.46,
+      "end": 11.68
+    },
+    {
+      "word": "your",
+      "start": 11.68,
+      "end": 11.76
+    },
+    {
+      "word": "integer",
+      "start": 11.76,
+      "end": 12.0
+    },
+    {
+      "word": "buckets",
+      "start": 12.0,
+      "end": 12.28
+    },
+    {
+      "word": "sit",
+      "start": 12.28,
+      "end": 12.58
+    },
+    {
+      "word": "completely",
+      "start": 12.58,
+      "end": 12.84
+    },
+    {
+      "word": "wasted.",
+      "start": 12.84,
+      "end": 13.3
+    },
+    {
+      "word": "Asymmetric",
+      "start": 14.22,
+      "end": 14.74
+    },
+    {
+      "word": "quantization",
+      "start": 14.74,
+      "end": 15.22
+    },
+    {
+      "word": "fixes",
+      "start": 15.22,
+      "end": 15.64
+    },
+    {
+      "word": "this",
+      "start": 15.64,
+      "end": 15.9
+    },
+    {
+      "word": "by",
+      "start": 15.9,
+      "end": 16.06
+    },
+    {
+      "word": "adding",
+      "start": 16.06,
+      "end": 16.28
+    },
+    {
+      "word": "a",
+      "start": 16.28,
+      "end": 16.46
+    },
+    {
+      "word": "zero",
+      "start": 16.46,
+      "end": 16.68
+    },
+    {
+      "word": "-point",
+      "start": 16.68,
+      "end": 16.9
+    },
+    {
+      "word": "offset,",
+      "start": 16.9,
+      "end": 17.22
+    },
+    {
+      "word": "shifting",
+      "start": 17.46,
+      "end": 17.76
+    },
+    {
+      "word": "the",
+      "start": 17.76,
+      "end": 17.94
+    },
+    {
+      "word": "grid",
+      "start": 17.94,
+      "end": 18.12
+    },
+    {
+      "word": "so",
+      "start": 18.12,
+      "end": 18.32
+    },
+    {
+      "word": "every",
+      "start": 18.32,
+      "end": 18.56
+    },
+    {
+      "word": "single",
+      "start": 18.56,
+      "end": 18.84
+    },
+    {
+      "word": "bucket",
+      "start": 18.84,
+      "end": 19.16
+    },
+    {
+      "word": "covers",
+      "start": 19.16,
+      "end": 19.52
+    },
+    {
+      "word": "active",
+      "start": 19.52,
+      "end": 19.86
+    },
+    {
+      "word": "data.",
+      "start": 19.86,
+      "end": 20.12
+    }
+  ]
+}

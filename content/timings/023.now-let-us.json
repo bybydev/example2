@@ -1,0 +1,763 @@
+{
+  "audio": "023.now-let-us.mp3",
+  "paragraph": 23,
+  "text": "Now let us translate all of this into the cryptic filenames you actually see on Hugging Face or in Ollama. Take a popular local file labeled Q four K M in the GGUF format. The four means four bit base weights, the K stands for K quants that use smart nested super blocks, and the M means medium, automatically keeping sensitive attention layers at higher six bit precision.",
+  "transcript": "Now let us translate all of this into the cryptic file names you actually see on Hugging Face or in Alama. Take a popular local file labeled q4km in the gguf format. The 4 means 4-bit base weights, the k stands for k-quants that use smart nested superblocks, and the m means medium, automatically keeping sensitive attention layers at higher 6-bit precision.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 1
+    }
+  ],
+  "duration": 18.16,
+  "failed_words": 1,
+  "failures": [
+    {
+      "index": 19,
+      "word": "Ollama.",
+      "match": "approx",
+      "heard": "Alama.",
+      "start": 4.18
+    }
+  ],
+  "extra_heard": [],
+  "words": [
+    {
+      "word": "Now",
+      "start": 0.0,
+      "end": 0.3,
+      "match": "exact"
+    },
+    {
+      "word": "let",
+      "start": 0.3,
+      "end": 0.38,
+      "match": "exact"
+    },
+    {
+      "word": "us",
+      "start": 0.38,
+      "end": 0.5,
+      "match": "exact"
+    },
+    {
+      "word": "translate",
+      "start": 0.5,
+      "end": 0.82,
+      "match": "exact"
+    },
+    {
+      "word": "all",
+      "start": 0.82,
+      "end": 0.98,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 0.98,
+      "end": 1.1,
+      "match": "exact"
+    },
+    {
+      "word": "this",
+      "start": 1.1,
+      "end": 1.26,
+      "match": "exact"
+    },
+    {
+      "word": "into",
+      "start": 1.26,
+      "end": 1.44,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 1.44,
+      "end": 1.56,
+      "match": "exact"
+    },
+    {
+      "word": "cryptic",
+      "start": 1.56,
+      "end": 1.96,
+      "match": "exact"
+    },
+    {
+      "word": "filenames",
+      "start": 1.96,
+      "end": 2.4,
+      "match": "exact"
+    },
+    {
+      "word": "you",
+      "start": 2.4,
+      "end": 2.62,
+      "match": "exact"
+    },
+    {
+      "word": "actually",
+      "start": 2.62,
+      "end": 2.9,
+      "match": "exact"
+    },
+    {
+      "word": "see",
+      "start": 2.9,
+      "end": 3.14,
+      "match": "exact"
+    },
+    {
+      "word": "on",
+      "start": 3.14,
+      "end": 3.26,
+      "match": "exact"
+    },
+    {
+      "word": "Hugging",
+      "start": 3.26,
+      "end": 3.54,
+      "match": "exact"
+    },
+    {
+      "word": "Face",
+      "start": 3.54,
+      "end": 3.68,
+      "match": "exact"
+    },
+    {
+      "word": "or",
+      "start": 3.68,
+      "end": 4.02,
+      "match": "exact"
+    },
+    {
+      "word": "in",
+      "start": 4.02,
+      "end": 4.18,
+      "match": "exact"
+    },
+    {
+      "word": "Ollama.",
+      "start": 4.18,
+      "end": 4.44,
+      "match": "approx",
+      "heard": "Alama."
+    },
+    {
+      "word": "Take",
+      "start": 4.66,
+      "end": 5.1,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 5.1,
+      "end": 5.24,
+      "match": "exact"
+    },
+    {
+      "word": "popular",
+      "start": 5.24,
+      "end": 5.54,
+      "match": "exact"
+    },
+    {
+      "word": "local",
+      "start": 5.54,
+      "end": 5.78,
+      "match": "exact"
+    },
+    {
+      "word": "file",
+      "start": 5.78,
+      "end": 6.04,
+      "match": "exact"
+    },
+    {
+      "word": "labeled",
+      "start": 6.04,
+      "end": 6.44,
+      "match": "exact"
+    },
+    {
+      "word": "Q",
+      "start": 6.44,
+      "end": 6.615,
+      "match": "exact"
+    },
+    {
+      "word": "four",
+      "start": 6.615,
+      "end": 6.79,
+      "match": "exact"
+    },
+    {
+      "word": "K",
+      "start": 6.79,
+      "end": 6.965,
+      "match": "exact"
+    },
+    {
+      "word": "M",
+      "start": 6.965,
+      "end": 7.14,
+      "match": "exact"
+    },
+    {
+      "word": "in",
+      "start": 7.14,
+      "end": 7.46,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 7.46,
+      "end": 7.58,
+      "match": "exact"
+    },
+    {
+      "word": "GGUF",
+      "start": 7.58,
+      "end": 8.04,
+      "match": "exact"
+    },
+    {
+      "word": "format.",
+      "start": 8.04,
+      "end": 8.3,
+      "match": "exact"
+    },
+    {
+      "word": "The",
+      "start": 8.52,
+      "end": 8.96,
+      "match": "exact"
+    },
+    {
+      "word": "four",
+      "start": 8.96,
+      "end": 9.16,
+      "match": "exact"
+    },
+    {
+      "word": "means",
+      "start": 9.16,
+      "end": 9.36,
+      "match": "exact"
+    },
+    {
+      "word": "four",
+      "start": 9.36,
+      "end": 9.64,
+      "match": "exact"
+    },
+    {
+      "word": "bit",
+      "start": 9.64,
+      "end": 9.8,
+      "match": "exact"
+    },
+    {
+      "word": "base",
+      "start": 9.8,
+      "end": 10.0,
+      "match": "exact"
+    },
+    {
+      "word": "weights,",
+      "start": 10.0,
+      "end": 10.26,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 10.44,
+      "end": 10.58,
+      "match": "exact"
+    },
+    {
+      "word": "K",
+      "start": 10.58,
+      "end": 10.7,
+      "match": "exact"
+    },
+    {
+      "word": "stands",
+      "start": 10.7,
+      "end": 10.92,
+      "match": "exact"
+    },
+    {
+      "word": "for",
+      "start": 10.92,
+      "end": 11.16,
+      "match": "exact"
+    },
+    {
+      "word": "K",
+      "start": 11.16,
+      "end": 11.34,
+      "match": "exact"
+    },
+    {
+      "word": "quants",
+      "start": 11.34,
+      "end": 11.7,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 11.7,
+      "end": 11.88,
+      "match": "exact"
+    },
+    {
+      "word": "use",
+      "start": 11.88,
+      "end": 12.04,
+      "match": "exact"
+    },
+    {
+      "word": "smart",
+      "start": 12.04,
+      "end": 12.28,
+      "match": "exact"
+    },
+    {
+      "word": "nested",
+      "start": 12.28,
+      "end": 12.66,
+      "match": "exact"
+    },
+    {
+      "word": "super",
+      "start": 12.66,
+      "end": 12.905,
+      "match": "exact"
+    },
+    {
+      "word": "blocks,",
+      "start": 12.905,
+      "end": 13.2,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 13.26,
+      "end": 13.62,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 13.62,
+      "end": 13.72,
+      "match": "exact"
+    },
+    {
+      "word": "M",
+      "start": 13.72,
+      "end": 13.92,
+      "match": "exact"
+    },
+    {
+      "word": "means",
+      "start": 13.92,
+      "end": 14.14,
+      "match": "exact"
+    },
+    {
+      "word": "medium,",
+      "start": 14.14,
+      "end": 14.5,
+      "match": "exact"
+    },
+    {
+      "word": "automatically",
+      "start": 14.68,
+      "end": 15.18,
+      "match": "exact"
+    },
+    {
+      "word": "keeping",
+      "start": 15.18,
+      "end": 15.54,
+      "match": "exact"
+    },
+    {
+      "word": "sensitive",
+      "start": 15.54,
+      "end": 15.98,
+      "match": "exact"
+    },
+    {
+      "word": "attention",
+      "start": 15.98,
+      "end": 16.22,
+      "match": "exact"
+    },
+    {
+      "word": "layers",
+      "start": 16.22,
+      "end": 16.58,
+      "match": "exact"
+    },
+    {
+      "word": "at",
+      "start": 16.58,
+      "end": 16.78,
+      "match": "exact"
+    },
+    {
+      "word": "higher",
+      "start": 16.78,
+      "end": 16.98,
+      "match": "exact"
+    },
+    {
+      "word": "six",
+      "start": 16.98,
+      "end": 17.2,
+      "match": "exact"
+    },
+    {
+      "word": "bit",
+      "start": 17.2,
+      "end": 17.4,
+      "match": "exact"
+    },
+    {
+      "word": "precision.",
+      "start": 17.4,
+      "end": 17.62,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "Now",
+      "start": 0.0,
+      "end": 0.3
+    },
+    {
+      "word": "let",
+      "start": 0.3,
+      "end": 0.38
+    },
+    {
+      "word": "us",
+      "start": 0.38,
+      "end": 0.5
+    },
+    {
+      "word": "translate",
+      "start": 0.5,
+      "end": 0.82
+    },
+    {
+      "word": "all",
+      "start": 0.82,
+      "end": 0.98
+    },
+    {
+      "word": "of",
+      "start": 0.98,
+      "end": 1.1
+    },
+    {
+      "word": "this",
+      "start": 1.1,
+      "end": 1.26
+    },
+    {
+      "word": "into",
+      "start": 1.26,
+      "end": 1.44
+    },
+    {
+      "word": "the",
+      "start": 1.44,
+      "end": 1.56
+    },
+    {
+      "word": "cryptic",
+      "start": 1.56,
+      "end": 1.96
+    },
+    {
+      "word": "file",
+      "start": 1.96,
+      "end": 2.14
+    },
+    {
+      "word": "names",
+      "start": 2.14,
+      "end": 2.4
+    },
+    {
+      "word": "you",
+      "start": 2.4,
+      "end": 2.62
+    },
+    {
+      "word": "actually",
+      "start": 2.62,
+      "end": 2.9
+    },
+    {
+      "word": "see",
+      "start": 2.9,
+      "end": 3.14
+    },
+    {
+      "word": "on",
+      "start": 3.14,
+      "end": 3.26
+    },
+    {
+      "word": "Hugging",
+      "start": 3.26,
+      "end": 3.54
+    },
+    {
+      "word": "Face",
+      "start": 3.54,
+      "end": 3.68
+    },
+    {
+      "word": "or",
+      "start": 3.68,
+      "end": 4.02
+    },
+    {
+      "word": "in",
+      "start": 4.02,
+      "end": 4.18
+    },
+    {
+      "word": "Alama.",
+      "start": 4.18,
+      "end": 4.44
+    },
+    {
+      "word": "Take",
+      "start": 4.66,
+      "end": 5.1
+    },
+    {
+      "word": "a",
+      "start": 5.1,
+      "end": 5.24
+    },
+    {
+      "word": "popular",
+      "start": 5.24,
+      "end": 5.54
+    },
+    {
+      "word": "local",
+      "start": 5.54,
+      "end": 5.78
+    },
+    {
+      "word": "file",
+      "start": 5.78,
+      "end": 6.04
+    },
+    {
+      "word": "labeled",
+      "start": 6.04,
+      "end": 6.44
+    },
+    {
+      "word": "q4km",
+      "start": 6.44,
+      "end": 7.14
+    },
+    {
+      "word": "in",
+      "start": 7.14,
+      "end": 7.46
+    },
+    {
+      "word": "the",
+      "start": 7.46,
+      "end": 7.58
+    },
+    {
+      "word": "gguf",
+      "start": 7.58,
+      "end": 8.04
+    },
+    {
+      "word": "format.",
+      "start": 8.04,
+      "end": 8.3
+    },
+    {
+      "word": "The",
+      "start": 8.52,
+      "end": 8.96
+    },
+    {
+      "word": "4",
+      "start": 8.96,
+      "end": 9.16
+    },
+    {
+      "word": "means",
+      "start": 9.16,
+      "end": 9.36
+    },
+    {
+      "word": "4",
+      "start": 9.36,
+      "end": 9.64
+    },
+    {
+      "word": "-bit",
+      "start": 9.64,
+      "end": 9.8
+    },
+    {
+      "word": "base",
+      "start": 9.8,
+      "end": 10.0
+    },
+    {
+      "word": "weights,",
+      "start": 10.0,
+      "end": 10.26
+    },
+    {
+      "word": "the",
+      "start": 10.44,
+      "end": 10.58
+    },
+    {
+      "word": "k",
+      "start": 10.58,
+      "end": 10.7
+    },
+    {
+      "word": "stands",
+      "start": 10.7,
+      "end": 10.92
+    },
+    {
+      "word": "for",
+      "start": 10.92,
+      "end": 11.16
+    },
+    {
+      "word": "k",
+      "start": 11.16,
+      "end": 11.34
+    },
+    {
+      "word": "-quants",
+      "start": 11.34,
+      "end": 11.7
+    },
+    {
+      "word": "that",
+      "start": 11.7,
+      "end": 11.88
+    },
+    {
+      "word": "use",
+      "start": 11.88,
+      "end": 12.04
+    },
+    {
+      "word": "smart",
+      "start": 12.04,
+      "end": 12.28
+    },
+    {
+      "word": "nested",
+      "start": 12.28,
+      "end": 12.66
+    },
+    {
+      "word": "superblocks,",
+      "start": 12.66,
+      "end": 13.2
+    },
+    {
+      "word": "and",
+      "start": 13.26,
+      "end": 13.62
+    },
+    {
+      "word": "the",
+      "start": 13.62,
+      "end": 13.72
+    },
+    {
+      "word": "m",
+      "start": 13.72,
+      "end": 13.92
+    },
+    {
+      "word": "means",
+      "start": 13.92,
+      "end": 14.14
+    },
+    {
+      "word": "medium,",
+      "start": 14.14,
+      "end": 14.5
+    },
+    {
+      "word": "automatically",
+      "start": 14.68,
+      "end": 15.18
+    },
+    {
+      "word": "keeping",
+      "start": 15.18,
+      "end": 15.54
+    },
+    {
+      "word": "sensitive",
+      "start": 15.54,
+      "end": 15.98
+    },
+    {
+      "word": "attention",
+      "start": 15.98,
+      "end": 16.22
+    },
+    {
+      "word": "layers",
+      "start": 16.22,
+      "end": 16.58
+    },
+    {
+      "word": "at",
+      "start": 16.58,
+      "end": 16.78
+    },
+    {
+      "word": "higher",
+      "start": 16.78,
+      "end": 16.98
+    },
+    {
+      "word": "6",
+      "start": 16.98,
+      "end": 17.2
+    },
+    {
+      "word": "-bit",
+      "start": 17.2,
+      "end": 17.4
+    },
+    {
+      "word": "precision.",
+      "start": 17.4,
+      "end": 17.62
+    }
+  ]
+}

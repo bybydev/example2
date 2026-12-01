@@ -1,0 +1,599 @@
+{
+  "audio": "012.so-why-does.mp3",
+  "paragraph": 12,
+  "text": "So why does this tiny rounding noise not break the entire model? Large neural networks are massively over parameterized, and their weights cluster tightly in smooth bell curves around zero. Because individual rounding errors average out across thousands of multiplied weights in every layer, the overall direction of the computation stays remarkably intact.",
+  "transcript": "So why does this tiny rounding noise not break the entire model? Large neural networks are massively overparameterized, and their weights cluster tightly in smooth bell curves around zero. Because individual rounding errors average out across thousands of multiplied weights in every layer, the overall direction of the computation stays remarkably intact.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 0
+    }
+  ],
+  "duration": 18.48,
+  "failed_words": 0,
+  "failures": [],
+  "extra_heard": [],
+  "words": [
+    {
+      "word": "So",
+      "start": 0.0,
+      "end": 0.34,
+      "match": "exact"
+    },
+    {
+      "word": "why",
+      "start": 0.34,
+      "end": 0.5,
+      "match": "exact"
+    },
+    {
+      "word": "does",
+      "start": 0.5,
+      "end": 0.72,
+      "match": "exact"
+    },
+    {
+      "word": "this",
+      "start": 0.72,
+      "end": 0.92,
+      "match": "exact"
+    },
+    {
+      "word": "tiny",
+      "start": 0.92,
+      "end": 1.18,
+      "match": "exact"
+    },
+    {
+      "word": "rounding",
+      "start": 1.18,
+      "end": 1.56,
+      "match": "exact"
+    },
+    {
+      "word": "noise",
+      "start": 1.56,
+      "end": 1.86,
+      "match": "exact"
+    },
+    {
+      "word": "not",
+      "start": 1.86,
+      "end": 2.36,
+      "match": "exact"
+    },
+    {
+      "word": "break",
+      "start": 2.36,
+      "end": 2.66,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 2.66,
+      "end": 2.84,
+      "match": "exact"
+    },
+    {
+      "word": "entire",
+      "start": 2.84,
+      "end": 3.08,
+      "match": "exact"
+    },
+    {
+      "word": "model?",
+      "start": 3.08,
+      "end": 3.46,
+      "match": "exact"
+    },
+    {
+      "word": "Large",
+      "start": 3.9,
+      "end": 4.5,
+      "match": "exact"
+    },
+    {
+      "word": "neural",
+      "start": 4.5,
+      "end": 4.7,
+      "match": "exact"
+    },
+    {
+      "word": "networks",
+      "start": 4.7,
+      "end": 5.06,
+      "match": "exact"
+    },
+    {
+      "word": "are",
+      "start": 5.06,
+      "end": 5.38,
+      "match": "exact"
+    },
+    {
+      "word": "massively",
+      "start": 5.38,
+      "end": 5.78,
+      "match": "exact"
+    },
+    {
+      "word": "over",
+      "start": 5.78,
+      "end": 6.025,
+      "match": "exact"
+    },
+    {
+      "word": "parameterized,",
+      "start": 6.025,
+      "end": 6.82,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 6.98,
+      "end": 7.32,
+      "match": "exact"
+    },
+    {
+      "word": "their",
+      "start": 7.32,
+      "end": 7.42,
+      "match": "exact"
+    },
+    {
+      "word": "weights",
+      "start": 7.42,
+      "end": 7.66,
+      "match": "exact"
+    },
+    {
+      "word": "cluster",
+      "start": 7.66,
+      "end": 7.92,
+      "match": "exact"
+    },
+    {
+      "word": "tightly",
+      "start": 7.92,
+      "end": 8.38,
+      "match": "exact"
+    },
+    {
+      "word": "in",
+      "start": 8.38,
+      "end": 8.68,
+      "match": "exact"
+    },
+    {
+      "word": "smooth",
+      "start": 8.68,
+      "end": 8.94,
+      "match": "exact"
+    },
+    {
+      "word": "bell",
+      "start": 8.94,
+      "end": 9.16,
+      "match": "exact"
+    },
+    {
+      "word": "curves",
+      "start": 9.16,
+      "end": 9.48,
+      "match": "exact"
+    },
+    {
+      "word": "around",
+      "start": 9.48,
+      "end": 9.7,
+      "match": "exact"
+    },
+    {
+      "word": "zero.",
+      "start": 9.7,
+      "end": 10.02,
+      "match": "exact"
+    },
+    {
+      "word": "Because",
+      "start": 10.28,
+      "end": 10.88,
+      "match": "exact"
+    },
+    {
+      "word": "individual",
+      "start": 10.88,
+      "end": 11.2,
+      "match": "exact"
+    },
+    {
+      "word": "rounding",
+      "start": 11.2,
+      "end": 11.66,
+      "match": "exact"
+    },
+    {
+      "word": "errors",
+      "start": 11.66,
+      "end": 12.02,
+      "match": "exact"
+    },
+    {
+      "word": "average",
+      "start": 12.02,
+      "end": 12.44,
+      "match": "exact"
+    },
+    {
+      "word": "out",
+      "start": 12.44,
+      "end": 12.64,
+      "match": "exact"
+    },
+    {
+      "word": "across",
+      "start": 12.64,
+      "end": 12.86,
+      "match": "exact"
+    },
+    {
+      "word": "thousands",
+      "start": 12.86,
+      "end": 13.3,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 13.3,
+      "end": 13.52,
+      "match": "exact"
+    },
+    {
+      "word": "multiplied",
+      "start": 13.52,
+      "end": 13.74,
+      "match": "exact"
+    },
+    {
+      "word": "weights",
+      "start": 13.74,
+      "end": 14.14,
+      "match": "exact"
+    },
+    {
+      "word": "in",
+      "start": 14.14,
+      "end": 14.3,
+      "match": "exact"
+    },
+    {
+      "word": "every",
+      "start": 14.3,
+      "end": 14.46,
+      "match": "exact"
+    },
+    {
+      "word": "layer,",
+      "start": 14.46,
+      "end": 14.74,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 14.94,
+      "end": 15.28,
+      "match": "exact"
+    },
+    {
+      "word": "overall",
+      "start": 15.28,
+      "end": 15.54,
+      "match": "exact"
+    },
+    {
+      "word": "direction",
+      "start": 15.54,
+      "end": 15.88,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 15.88,
+      "end": 16.16,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 16.16,
+      "end": 16.18,
+      "match": "exact"
+    },
+    {
+      "word": "computation",
+      "start": 16.18,
+      "end": 16.54,
+      "match": "exact"
+    },
+    {
+      "word": "stays",
+      "start": 16.54,
+      "end": 16.98,
+      "match": "exact"
+    },
+    {
+      "word": "remarkably",
+      "start": 16.98,
+      "end": 17.3,
+      "match": "exact"
+    },
+    {
+      "word": "intact.",
+      "start": 17.3,
+      "end": 17.74,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "So",
+      "start": 0.0,
+      "end": 0.34
+    },
+    {
+      "word": "why",
+      "start": 0.34,
+      "end": 0.5
+    },
+    {
+      "word": "does",
+      "start": 0.5,
+      "end": 0.72
+    },
+    {
+      "word": "this",
+      "start": 0.72,
+      "end": 0.92
+    },
+    {
+      "word": "tiny",
+      "start": 0.92,
+      "end": 1.18
+    },
+    {
+      "word": "rounding",
+      "start": 1.18,
+      "end": 1.56
+    },
+    {
+      "word": "noise",
+      "start": 1.56,
+      "end": 1.86
+    },
+    {
+      "word": "not",
+      "start": 1.86,
+      "end": 2.36
+    },
+    {
+      "word": "break",
+      "start": 2.36,
+      "end": 2.66
+    },
+    {
+      "word": "the",
+      "start": 2.66,
+      "end": 2.84
+    },
+    {
+      "word": "entire",
+      "start": 2.84,
+      "end": 3.08
+    },
+    {
+      "word": "model?",
+      "start": 3.08,
+      "end": 3.46
+    },
+    {
+      "word": "Large",
+      "start": 3.9,
+      "end": 4.5
+    },
+    {
+      "word": "neural",
+      "start": 4.5,
+      "end": 4.7
+    },
+    {
+      "word": "networks",
+      "start": 4.7,
+      "end": 5.06
+    },
+    {
+      "word": "are",
+      "start": 5.06,
+      "end": 5.38
+    },
+    {
+      "word": "massively",
+      "start": 5.38,
+      "end": 5.78
+    },
+    {
+      "word": "overparameterized,",
+      "start": 5.78,
+      "end": 6.82
+    },
+    {
+      "word": "and",
+      "start": 6.98,
+      "end": 7.32
+    },
+    {
+      "word": "their",
+      "start": 7.32,
+      "end": 7.42
+    },
+    {
+      "word": "weights",
+      "start": 7.42,
+      "end": 7.66
+    },
+    {
+      "word": "cluster",
+      "start": 7.66,
+      "end": 7.92
+    },
+    {
+      "word": "tightly",
+      "start": 7.92,
+      "end": 8.38
+    },
+    {
+      "word": "in",
+      "start": 8.38,
+      "end": 8.68
+    },
+    {
+      "word": "smooth",
+      "start": 8.68,
+      "end": 8.94
+    },
+    {
+      "word": "bell",
+      "start": 8.94,
+      "end": 9.16
+    },
+    {
+      "word": "curves",
+      "start": 9.16,
+      "end": 9.48
+    },
+    {
+      "word": "around",
+      "start": 9.48,
+      "end": 9.7
+    },
+    {
+      "word": "zero.",
+      "start": 9.7,
+      "end": 10.02
+    },
+    {
+      "word": "Because",
+      "start": 10.28,
+      "end": 10.88
+    },
+    {
+      "word": "individual",
+      "start": 10.88,
+      "end": 11.2
+    },
+    {
+      "word": "rounding",
+      "start": 11.2,
+      "end": 11.66
+    },
+    {
+      "word": "errors",
+      "start": 11.66,
+      "end": 12.02
+    },
+    {
+      "word": "average",
+      "start": 12.02,
+      "end": 12.44
+    },
+    {
+      "word": "out",
+      "start": 12.44,
+      "end": 12.64
+    },
+    {
+      "word": "across",
+      "start": 12.64,
+      "end": 12.86
+    },
+    {
+      "word": "thousands",
+      "start": 12.86,
+      "end": 13.3
+    },
+    {
+      "word": "of",
+      "start": 13.3,
+      "end": 13.52
+    },
+    {
+      "word": "multiplied",
+      "start": 13.52,
+      "end": 13.74
+    },
+    {
+      "word": "weights",
+      "start": 13.74,
+      "end": 14.14
+    },
+    {
+      "word": "in",
+      "start": 14.14,
+      "end": 14.3
+    },
+    {
+      "word": "every",
+      "start": 14.3,
+      "end": 14.46
+    },
+    {
+      "word": "layer,",
+      "start": 14.46,
+      "end": 14.74
+    },
+    {
+      "word": "the",
+      "start": 14.94,
+      "end": 15.28
+    },
+    {
+      "word": "overall",
+      "start": 15.28,
+      "end": 15.54
+    },
+    {
+      "word": "direction",
+      "start": 15.54,
+      "end": 15.88
+    },
+    {
+      "word": "of",
+      "start": 15.88,
+      "end": 16.16
+    },
+    {
+      "word": "the",
+      "start": 16.16,
+      "end": 16.18
+    },
+    {
+      "word": "computation",
+      "start": 16.18,
+      "end": 16.54
+    },
+    {
+      "word": "stays",
+      "start": 16.54,
+      "end": 16.98
+    },
+    {
+      "word": "remarkably",
+      "start": 16.98,
+      "end": 17.3
+    },
+    {
+      "word": "intact.",
+      "start": 17.3,
+      "end": 17.74
+    }
+  ]
+}

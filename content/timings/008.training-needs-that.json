@@ -1,0 +1,633 @@
+{
+  "audio": "008.training-needs-that.mp3",
+  "paragraph": 8,
+  "text": "Training needs that huge floating point range to track tiny gradient updates smoothly. Inference is different. Once weights are frozen, we can replace complex floating point representations with simple integers. An eight bit integer gives you two hundred fifty six discrete steps, while a four bit integer leaves you with just sixteen buckets to represent every weight.",
+  "transcript": "Training needs that huge floating point range to track tiny gradient updates smoothly. Inference is different. Once weights are frozen, we can replace complex floating point representations with simple integers. An 8-bit integer gives you 256 discrete steps, while a 4-bit integer leaves you with just 16 buckets to represent every weight.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 0
+    }
+  ],
+  "duration": 17.72,
+  "failed_words": 0,
+  "failures": [],
+  "extra_heard": [],
+  "words": [
+    {
+      "word": "Training",
+      "start": 0.0,
+      "end": 0.44,
+      "match": "exact"
+    },
+    {
+      "word": "needs",
+      "start": 0.44,
+      "end": 0.68,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 0.68,
+      "end": 0.92,
+      "match": "exact"
+    },
+    {
+      "word": "huge",
+      "start": 0.92,
+      "end": 1.22,
+      "match": "exact"
+    },
+    {
+      "word": "floating",
+      "start": 1.22,
+      "end": 1.56,
+      "match": "exact"
+    },
+    {
+      "word": "point",
+      "start": 1.56,
+      "end": 1.76,
+      "match": "exact"
+    },
+    {
+      "word": "range",
+      "start": 1.76,
+      "end": 2.04,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 2.04,
+      "end": 2.28,
+      "match": "exact"
+    },
+    {
+      "word": "track",
+      "start": 2.28,
+      "end": 2.52,
+      "match": "exact"
+    },
+    {
+      "word": "tiny",
+      "start": 2.52,
+      "end": 2.86,
+      "match": "exact"
+    },
+    {
+      "word": "gradient",
+      "start": 2.86,
+      "end": 3.28,
+      "match": "exact"
+    },
+    {
+      "word": "updates",
+      "start": 3.28,
+      "end": 3.66,
+      "match": "exact"
+    },
+    {
+      "word": "smoothly.",
+      "start": 3.66,
+      "end": 4.06,
+      "match": "exact"
+    },
+    {
+      "word": "Inference",
+      "start": 4.64,
+      "end": 5.2,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 5.2,
+      "end": 5.54,
+      "match": "exact"
+    },
+    {
+      "word": "different.",
+      "start": 5.54,
+      "end": 5.84,
+      "match": "exact"
+    },
+    {
+      "word": "Once",
+      "start": 6.36,
+      "end": 6.92,
+      "match": "exact"
+    },
+    {
+      "word": "weights",
+      "start": 6.92,
+      "end": 7.12,
+      "match": "exact"
+    },
+    {
+      "word": "are",
+      "start": 7.12,
+      "end": 7.22,
+      "match": "exact"
+    },
+    {
+      "word": "frozen,",
+      "start": 7.22,
+      "end": 7.5,
+      "match": "exact"
+    },
+    {
+      "word": "we",
+      "start": 7.66,
+      "end": 7.8,
+      "match": "exact"
+    },
+    {
+      "word": "can",
+      "start": 7.8,
+      "end": 7.94,
+      "match": "exact"
+    },
+    {
+      "word": "replace",
+      "start": 7.94,
+      "end": 8.22,
+      "match": "exact"
+    },
+    {
+      "word": "complex",
+      "start": 8.22,
+      "end": 8.68,
+      "match": "exact"
+    },
+    {
+      "word": "floating",
+      "start": 8.68,
+      "end": 9.02,
+      "match": "exact"
+    },
+    {
+      "word": "point",
+      "start": 9.02,
+      "end": 9.22,
+      "match": "exact"
+    },
+    {
+      "word": "representations",
+      "start": 9.22,
+      "end": 9.6,
+      "match": "exact"
+    },
+    {
+      "word": "with",
+      "start": 9.6,
+      "end": 10.1,
+      "match": "exact"
+    },
+    {
+      "word": "simple",
+      "start": 10.1,
+      "end": 10.32,
+      "match": "exact"
+    },
+    {
+      "word": "integers.",
+      "start": 10.32,
+      "end": 10.62,
+      "match": "exact"
+    },
+    {
+      "word": "An",
+      "start": 10.96,
+      "end": 11.44,
+      "match": "exact"
+    },
+    {
+      "word": "eight",
+      "start": 11.44,
+      "end": 11.64,
+      "match": "exact"
+    },
+    {
+      "word": "bit",
+      "start": 11.64,
+      "end": 11.78,
+      "match": "exact"
+    },
+    {
+      "word": "integer",
+      "start": 11.78,
+      "end": 12.04,
+      "match": "exact"
+    },
+    {
+      "word": "gives",
+      "start": 12.04,
+      "end": 12.32,
+      "match": "exact"
+    },
+    {
+      "word": "you",
+      "start": 12.32,
+      "end": 12.5,
+      "match": "exact"
+    },
+    {
+      "word": "two",
+      "start": 12.5,
+      "end": 12.545,
+      "match": "exact"
+    },
+    {
+      "word": "hundred",
+      "start": 12.545,
+      "end": 12.864,
+      "match": "exact"
+    },
+    {
+      "word": "fifty",
+      "start": 12.864,
+      "end": 12.955,
+      "match": "exact"
+    },
+    {
+      "word": "six",
+      "start": 12.955,
+      "end": 13.0,
+      "match": "exact"
+    },
+    {
+      "word": "discrete",
+      "start": 13.0,
+      "end": 13.52,
+      "match": "exact"
+    },
+    {
+      "word": "steps,",
+      "start": 13.52,
+      "end": 13.9,
+      "match": "exact"
+    },
+    {
+      "word": "while",
+      "start": 14.06,
+      "end": 14.32,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 14.32,
+      "end": 14.46,
+      "match": "exact"
+    },
+    {
+      "word": "four",
+      "start": 14.46,
+      "end": 14.64,
+      "match": "exact"
+    },
+    {
+      "word": "bit",
+      "start": 14.64,
+      "end": 14.74,
+      "match": "exact"
+    },
+    {
+      "word": "integer",
+      "start": 14.74,
+      "end": 15.0,
+      "match": "exact"
+    },
+    {
+      "word": "leaves",
+      "start": 15.0,
+      "end": 15.28,
+      "match": "exact"
+    },
+    {
+      "word": "you",
+      "start": 15.28,
+      "end": 15.42,
+      "match": "exact"
+    },
+    {
+      "word": "with",
+      "start": 15.42,
+      "end": 15.54,
+      "match": "exact"
+    },
+    {
+      "word": "just",
+      "start": 15.54,
+      "end": 15.68,
+      "match": "exact"
+    },
+    {
+      "word": "sixteen",
+      "start": 15.68,
+      "end": 16.02,
+      "match": "exact"
+    },
+    {
+      "word": "buckets",
+      "start": 16.02,
+      "end": 16.32,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 16.32,
+      "end": 16.6,
+      "match": "exact"
+    },
+    {
+      "word": "represent",
+      "start": 16.6,
+      "end": 16.84,
+      "match": "exact"
+    },
+    {
+      "word": "every",
+      "start": 16.84,
+      "end": 17.18,
+      "match": "exact"
+    },
+    {
+      "word": "weight.",
+      "start": 17.18,
+      "end": 17.38,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "Training",
+      "start": 0.0,
+      "end": 0.44
+    },
+    {
+      "word": "needs",
+      "start": 0.44,
+      "end": 0.68
+    },
+    {
+      "word": "that",
+      "start": 0.68,
+      "end": 0.92
+    },
+    {
+      "word": "huge",
+      "start": 0.92,
+      "end": 1.22
+    },
+    {
+      "word": "floating",
+      "start": 1.22,
+      "end": 1.56
+    },
+    {
+      "word": "point",
+      "start": 1.56,
+      "end": 1.76
+    },
+    {
+      "word": "range",
+      "start": 1.76,
+      "end": 2.04
+    },
+    {
+      "word": "to",
+      "start": 2.04,
+      "end": 2.28
+    },
+    {
+      "word": "track",
+      "start": 2.28,
+      "end": 2.52
+    },
+    {
+      "word": "tiny",
+      "start": 2.52,
+      "end": 2.86
+    },
+    {
+      "word": "gradient",
+      "start": 2.86,
+      "end": 3.28
+    },
+    {
+      "word": "updates",
+      "start": 3.28,
+      "end": 3.66
+    },
+    {
+      "word": "smoothly.",
+      "start": 3.66,
+      "end": 4.06
+    },
+    {
+      "word": "Inference",
+      "start": 4.64,
+      "end": 5.2
+    },
+    {
+      "word": "is",
+      "start": 5.2,
+      "end": 5.54
+    },
+    {
+      "word": "different.",
+      "start": 5.54,
+      "end": 5.84
+    },
+    {
+      "word": "Once",
+      "start": 6.36,
+      "end": 6.92
+    },
+    {
+      "word": "weights",
+      "start": 6.92,
+      "end": 7.12
+    },
+    {
+      "word": "are",
+      "start": 7.12,
+      "end": 7.22
+    },
+    {
+      "word": "frozen,",
+      "start": 7.22,
+      "end": 7.5
+    },
+    {
+      "word": "we",
+      "start": 7.66,
+      "end": 7.8
+    },
+    {
+      "word": "can",
+      "start": 7.8,
+      "end": 7.94
+    },
+    {
+      "word": "replace",
+      "start": 7.94,
+      "end": 8.22
+    },
+    {
+      "word": "complex",
+      "start": 8.22,
+      "end": 8.68
+    },
+    {
+      "word": "floating",
+      "start": 8.68,
+      "end": 9.02
+    },
+    {
+      "word": "point",
+      "start": 9.02,
+      "end": 9.22
+    },
+    {
+      "word": "representations",
+      "start": 9.22,
+      "end": 9.6
+    },
+    {
+      "word": "with",
+      "start": 9.6,
+      "end": 10.1
+    },
+    {
+      "word": "simple",
+      "start": 10.1,
+      "end": 10.32
+    },
+    {
+      "word": "integers.",
+      "start": 10.32,
+      "end": 10.62
+    },
+    {
+      "word": "An",
+      "start": 10.96,
+      "end": 11.44
+    },
+    {
+      "word": "8",
+      "start": 11.44,
+      "end": 11.64
+    },
+    {
+      "word": "-bit",
+      "start": 11.64,
+      "end": 11.78
+    },
+    {
+      "word": "integer",
+      "start": 11.78,
+      "end": 12.04
+    },
+    {
+      "word": "gives",
+      "start": 12.04,
+      "end": 12.32
+    },
+    {
+      "word": "you",
+      "start": 12.32,
+      "end": 12.5
+    },
+    {
+      "word": "256",
+      "start": 12.5,
+      "end": 13.0
+    },
+    {
+      "word": "discrete",
+      "start": 13.0,
+      "end": 13.52
+    },
+    {
+      "word": "steps,",
+      "start": 13.52,
+      "end": 13.9
+    },
+    {
+      "word": "while",
+      "start": 14.06,
+      "end": 14.32
+    },
+    {
+      "word": "a",
+      "start": 14.32,
+      "end": 14.46
+    },
+    {
+      "word": "4",
+      "start": 14.46,
+      "end": 14.64
+    },
+    {
+      "word": "-bit",
+      "start": 14.64,
+      "end": 14.74
+    },
+    {
+      "word": "integer",
+      "start": 14.74,
+      "end": 15.0
+    },
+    {
+      "word": "leaves",
+      "start": 15.0,
+      "end": 15.28
+    },
+    {
+      "word": "you",
+      "start": 15.28,
+      "end": 15.42
+    },
+    {
+      "word": "with",
+      "start": 15.42,
+      "end": 15.54
+    },
+    {
+      "word": "just",
+      "start": 15.54,
+      "end": 15.68
+    },
+    {
+      "word": "16",
+      "start": 15.68,
+      "end": 16.02
+    },
+    {
+      "word": "buckets",
+      "start": 16.02,
+      "end": 16.32
+    },
+    {
+      "word": "to",
+      "start": 16.32,
+      "end": 16.6
+    },
+    {
+      "word": "represent",
+      "start": 16.6,
+      "end": 16.84
+    },
+    {
+      "word": "every",
+      "start": 16.84,
+      "end": 17.18
+    },
+    {
+      "word": "weight.",
+      "start": 17.18,
+      "end": 17.38
+    }
+  ]
+}

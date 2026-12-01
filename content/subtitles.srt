@@ -1,39 +1,953 @@
 1
-00:00:00,300 --> 00:00:01,167
-Welcome to this video.
+00:00:00,300 --> 00:00:03,767
+A seventy billion parameter language model
+normally demands around one hundred forty
 
 2
-00:00:01,767 --> 00:00:04,333
-Replace this hook paragraph with
-your real opening narration.
+00:00:03,767 --> 00:00:07,567
+gigabytes of memory, enough to
+require multiple expensive datacenter
 
 3
-00:00:06,200 --> 00:00:07,167
-Here is the main point.
+00:00:07,567 --> 00:00:08,433
+GPUs.
 
 4
-00:00:07,433 --> 00:00:11,733
-Split your script into one paragraph
-per blank line so each paragraph maps to
+00:00:08,467 --> 00:00:10,600
+Yet with a single technique
+called quantization,
 
 5
-00:00:11,733 --> 00:00:14,467
-one voiceover clip and one
-Whisper timing sidecar.
+00:00:10,933 --> 00:00:15,333
+engineers compress that exact same model
+down to roughly thirty five gigabytes so
 
 6
-00:00:16,067 --> 00:00:17,633
-If this helped, hit like,
+00:00:15,333 --> 00:00:17,200
+it runs smoothly on a single workstation,
 
 7
-00:00:17,800 --> 00:00:18,900
-subscribe to Spokio Studio,
+00:00:17,433 --> 00:00:20,300
+while keeping nearly ninety nine
+percent of its original intelligence.
 
 8
-00:00:19,200 --> 00:00:20,200
-and drop a comment below.
+00:00:21,733 --> 00:00:25,100
+Usually, throwing away seventy five percent
+of the bits in your data destroys it
 
 9
-00:00:20,600 --> 00:00:22,433
+00:00:25,100 --> 00:00:25,367
+completely.
+
+10
+00:00:25,833 --> 00:00:28,800
+So why can modern neural networks
+survive such aggressive rounding,
+
+11
+00:00:29,067 --> 00:00:31,933
+and how do you pick the right format
+without silently wrecking accuracy?
+
+12
+00:00:32,667 --> 00:00:34,233
+Let us break down the memory wall,
+
+13
+00:00:34,400 --> 00:00:36,200
+the bit math, the outlier problem,
+
+14
+00:00:36,467 --> 00:00:39,500
+and the practical formats that power
+local and cloud inference today.
+
+15
+00:00:41,533 --> 00:00:42,833
+To see why quantization matters,
+
+16
+00:00:43,033 --> 00:00:45,267
+start with what a trained
+model actually is.
+
+17
+00:00:45,500 --> 00:00:49,267
+A seventy billion parameter model is
+essentially seventy billion decimal numbers
+
+18
+00:00:49,267 --> 00:00:50,467
+stored inside giant matrices.
+
+19
+00:00:51,033 --> 00:00:52,700
+At standard sixteen bit precision,
+
+20
+00:00:53,000 --> 00:00:54,833
+each parameter takes two bytes of memory,
+
+21
+00:00:55,000 --> 00:00:58,367
+which puts the weights alone at one hundred
+forty gigabytes before you even type a
+
+22
+00:00:58,367 --> 00:00:58,767
+single prompt.
+
+23
+00:01:00,033 --> 00:01:02,267
+Even if you buy enough hardware
+to hold all those weights,
+
+24
+00:01:02,433 --> 00:01:04,500
+you immediately slam into a second wall:
+
+25
+00:01:04,700 --> 00:01:05,400
+memory bandwidth.
+
+26
+00:01:05,833 --> 00:01:09,367
+Modern GPUs have astonishing compute
+power for multiplying numbers,
+
+27
+00:01:09,600 --> 00:01:10,767
+yet during text generation,
+
+28
+00:01:11,167 --> 00:01:12,833
+most of those math cores sit idle.
+
+29
+00:01:13,100 --> 00:01:16,967
+They spend almost all their time waiting
+for weights to travel from memory into the
+
+30
+00:01:16,967 --> 00:01:17,500
+compute unit.
+
+31
+00:01:18,633 --> 00:01:20,533
+Here is the catch with
+autoregressive generation.
+
+32
+00:01:20,967 --> 00:01:22,933
+To predict every single next token,
+
+33
+00:01:23,133 --> 00:01:26,967
+the GPU must stream every single model
+weight across that memory bus from start to
+
+34
+00:01:26,967 --> 00:01:27,267
+finish.
+
+35
+00:01:27,467 --> 00:01:29,867
+On a chip with one terabyte
+per second of bandwidth,
+
+36
+00:01:30,133 --> 00:01:33,600
+reading one hundred forty gigabytes
+caps you near seven tokens per second,
+
+37
+00:01:33,733 --> 00:01:37,300
+while a thirty five gigabyte four bit model
+immediately jumps close to twenty eight.
+
+38
+00:01:38,700 --> 00:01:42,400
+That is why quantization is not just a
+storage trick for squeezing models onto
+
+39
+00:01:42,400 --> 00:01:43,033
+smaller laptops.
+
+40
+00:01:43,333 --> 00:01:45,967
+By cutting each weight from
+sixteen bits down to four,
+
+41
+00:01:46,133 --> 00:01:48,467
+you transfer four times
+fewer bytes per token.
+
+42
+00:01:48,767 --> 00:01:50,833
+You fit bigger models on cheaper hardware,
+
+43
+00:01:51,033 --> 00:01:54,133
+and you unlock a dramatic speed
+boost at the exact same time.
+
+44
+00:01:56,000 --> 00:01:58,733
+So what are we actually throwing
+away when we quantize a number?
+
+45
+00:01:59,033 --> 00:02:02,967
+Inside a computer, a standard thirty
+two bit float splits into three pieces:
+
+46
+00:02:03,233 --> 00:02:07,267
+one sign bit, eight exponent bits that
+control how huge or tiny the number can be,
+
+47
+00:02:07,400 --> 00:02:10,333
+and twenty three mantissa bits that
+control fine decimal precision.
+
+48
+00:02:10,967 --> 00:02:12,967
+Sixteen bit formats shrink those fields,
+
+49
+00:02:13,133 --> 00:02:16,433
+with bfloat sixteen keeping the wide
+exponent range while trimming the mantissa.
+
+50
+00:02:17,833 --> 00:02:21,500
+Training needs that huge floating point
+range to track tiny gradient updates
+
+51
+00:02:21,500 --> 00:02:21,900
+smoothly.
+
+52
+00:02:22,467 --> 00:02:23,667
+Inference is different.
+
+53
+00:02:24,200 --> 00:02:27,933
+Once weights are frozen, we can replace
+complex floating point representations with
+
+54
+00:02:27,933 --> 00:02:28,467
+simple integers.
+
+55
+00:02:28,800 --> 00:02:31,733
+An eight bit integer gives you two
+hundred fifty six discrete steps,
+
+56
+00:02:31,900 --> 00:02:35,000
+while a four bit integer leaves you with
+just sixteen buckets to represent every
+
+57
+00:02:35,000 --> 00:02:35,200
+weight.
+
+58
+00:02:36,267 --> 00:02:38,900
+How do you map real decimal
+weights onto just sixteen integers?
+
+59
+00:02:39,200 --> 00:02:41,333
+The cleanest approach is
+symmetric quantization.
+
+60
+00:02:41,800 --> 00:02:44,000
+Take the largest absolute
+weight in your tensor,
+
+61
+00:02:44,167 --> 00:02:46,933
+say two point zero, and divide
+it by the maximum integer value,
+
+62
+00:02:47,200 --> 00:02:47,467
+seven.
+
+63
+00:02:47,733 --> 00:02:49,367
+That gives you a single scale factor.
+
+64
+00:02:49,833 --> 00:02:51,300
+Divide every weight by that scale,
+
+65
+00:02:51,500 --> 00:02:52,700
+round to the nearest whole number,
+
+66
+00:02:52,900 --> 00:02:55,033
+and your decimals become
+tiny four bit integers.
+
+67
+00:02:56,300 --> 00:02:58,133
+When the model later runs a calculation,
+
+68
+00:02:58,633 --> 00:03:02,733
+it reverses the process by multiplying that
+stored integer by the same scale factor.
+
+69
+00:03:03,467 --> 00:03:07,033
+Three times zero point two eight six brings
+us back to zero point eight six instead
+
+70
+00:03:07,033 --> 00:03:08,433
+of the original zero point eight eight.
+
+71
+00:03:08,933 --> 00:03:11,033
+That tiny gap is called
+quantization error,
+
+72
+00:03:11,400 --> 00:03:14,700
+the unavoidable price of rounding
+continuous values onto a coarse grid.
+
+73
+00:03:15,667 --> 00:03:18,833
+Symmetric mapping works great when
+weights are centered neatly around zero.
+
+74
+00:03:19,067 --> 00:03:21,933
+But intermediate activations
+are often heavily skewed,
+
+75
+00:03:21,967 --> 00:03:23,433
+sitting mostly on the positive side.
+
+76
+00:03:23,733 --> 00:03:26,500
+If you force a symmetric grid
+onto positive only numbers,
+
+77
+00:03:26,767 --> 00:03:28,967
+half of your integer buckets
+sit completely wasted.
+
+78
+00:03:29,900 --> 00:03:32,900
+Asymmetric quantization fixes this
+by adding a zero point offset,
+
+79
+00:03:33,133 --> 00:03:35,800
+shifting the grid so every
+single bucket covers active data.
+
+80
+00:03:36,933 --> 00:03:40,400
+So why does this tiny rounding
+noise not break the entire model?
+
+81
+00:03:40,833 --> 00:03:43,767
+Large neural networks are
+massively over parameterized,
+
+82
+00:03:43,900 --> 00:03:46,967
+and their weights cluster tightly
+in smooth bell curves around zero.
+
+83
+00:03:47,200 --> 00:03:50,667
+Because individual rounding errors
+average out across thousands of multiplied
+
+84
+00:03:50,667 --> 00:03:54,233
+weights in every layer, the overall
+direction of the computation stays remarkably
+
+85
+00:03:54,233 --> 00:03:54,667
+intact.
+
+86
+00:03:56,733 --> 00:04:00,067
+There is just one massive problem
+that ruins naive quantization:
+
+87
+00:04:00,400 --> 00:04:00,967
+outliers.
+
+88
+00:04:02,133 --> 00:04:05,867
+Imagine ninety nine percent of your weights
+sit gently between minus one and plus
+
+89
+00:04:05,867 --> 00:04:08,967
+one, except for a single rogue
+value sitting out at twenty four.
+
+90
+00:04:09,867 --> 00:04:11,867
+To avoid clipping that lone outlier,
+
+91
+00:04:12,033 --> 00:04:13,667
+the scale factor stretches wildly,
+
+92
+00:04:14,000 --> 00:04:17,500
+squashing all your normal weights into
+just two buckets and destroying output
+
+93
+00:04:17,500 --> 00:04:17,867
+quality.
+
+94
+00:04:19,000 --> 00:04:20,967
+The first major breakthrough
+is surprisingly simple:
+
+95
+00:04:21,100 --> 00:04:23,733
+stop sharing one scale across
+an entire giant matrix.
+
+96
+00:04:24,033 --> 00:04:26,933
+Instead, slice weights into
+tiny blocks of thirty two,
+
+97
+00:04:26,933 --> 00:04:29,100
+sixty four, or one hundred
+twenty eight values,
+
+98
+00:04:29,400 --> 00:04:31,500
+giving each group its
+own private scale factor.
+
+99
+00:04:31,767 --> 00:04:36,067
+If an outlier shows up, its damage stays
+trapped inside one tiny block while every
+
+100
+00:04:36,067 --> 00:04:37,267
+other block keeps crisp precision.
+
+101
+00:04:38,467 --> 00:04:40,400
+Block scaling works
+wonders for static weights,
+
+102
+00:04:40,533 --> 00:04:42,233
+which are smooth and
+fixed before deployment.
+
+103
+00:04:42,800 --> 00:04:43,933
+Activations are much trickier.
+
+104
+00:04:44,100 --> 00:04:45,933
+As text flows through a large model,
+
+105
+00:04:46,067 --> 00:04:49,200
+certain feature channels erupt into massive
+vertical spikes that can be a hundred
+
+106
+00:04:49,200 --> 00:04:50,733
+times larger than neighboring values,
+
+107
+00:04:51,000 --> 00:04:54,400
+making straightforward eight bit activation
+quantization painfully inaccurate.
+
+108
+00:04:55,733 --> 00:04:58,467
+SmoothQuant solves this with
+a clever algebraic trade.
+
+109
+00:04:58,700 --> 00:05:02,867
+Since matrix multiplication gives the exact
+same result if you divide an activation
+
+110
+00:05:02,867 --> 00:05:06,500
+channel by a factor and multiply the
+matching weight channel by that same factor,
+
+111
+00:05:06,733 --> 00:05:10,433
+SmoothQuant migrates the outlier
+difficulty from activations into weights.
+
+112
+00:05:10,667 --> 00:05:13,800
+Both matrices become smooth enough
+for fast eight bit integer math.
+
+113
+00:05:15,367 --> 00:05:17,267
+When pushing all the way
+down to four bit weights,
+
+114
+00:05:17,467 --> 00:05:19,333
+researchers developed
+even smarter algorithms.
+
+115
+00:05:20,033 --> 00:05:24,533
+GPTQ quantizes a weight matrix column by
+column using a small calibration dataset.
+
+116
+00:05:24,967 --> 00:05:27,433
+Whenever rounding one weight
+introduces a tiny error,
+
+117
+00:05:27,633 --> 00:05:31,667
+GPTQ uses curvature information to nudge
+the remaining unquantized weights in that
+
+118
+00:05:31,667 --> 00:05:33,833
+row, canceling out the
+mistake at the layer output.
+
+119
+00:05:35,133 --> 00:05:36,933
+Activation Aware Weight Quantization,
+
+120
+00:05:37,133 --> 00:05:39,833
+or AWQ, takes an even
+more intuitive angle.
+
+121
+00:05:40,000 --> 00:05:43,800
+It notices that roughly one percent of
+weights matter far more than the rest because
+
+122
+00:05:43,800 --> 00:05:45,833
+they multiply the largest
+activation channels.
+
+123
+00:05:46,100 --> 00:05:49,167
+Instead of keeping those weights
+in clunky mixed precision formats,
+
+124
+00:05:49,500 --> 00:05:53,767
+AWQ simply scales those vital channels
+up before rounding so they preserve high
+
+125
+00:05:53,767 --> 00:05:55,867
+fidelity inside pure four bit hardware.
+
+126
+00:05:57,833 --> 00:06:00,000
+Notice that SmoothQuant, GPTQ,
+
+127
+00:06:00,300 --> 00:06:02,867
+and AWQ all share one huge advantage:
+
+128
+00:06:03,167 --> 00:06:05,167
+they are post training
+quantization methods.
+
+129
+00:06:05,600 --> 00:06:07,533
+You start with an already trained model,
+
+130
+00:06:07,767 --> 00:06:10,833
+feed through a few hundred sample
+sentences to calibrate your scales,
+
+131
+00:06:10,967 --> 00:06:12,867
+and export a compressed model in minutes.
+
+132
+00:06:13,200 --> 00:06:15,233
+For eight bit and most four bit models,
+
+133
+00:06:15,567 --> 00:06:18,267
+post training quantization gets
+you almost everything you need.
+
+134
+00:06:19,300 --> 00:06:22,133
+Sometimes, though, rounding
+after the fact is not enough,
+
+135
+00:06:22,300 --> 00:06:25,333
+especially below four bits or
+on strict reasoning benchmarks.
+
+136
+00:06:25,833 --> 00:06:28,367
+That is where quantization
+aware training comes in.
+
+137
+00:06:29,200 --> 00:06:30,933
+During training or fine tuning,
+
+138
+00:06:31,100 --> 00:06:35,267
+engineers insert simulated rounding
+operations directly into the forward pass
+
+139
+00:06:35,267 --> 00:06:39,400
+so the model feels the quantization noise
+and adjusts its weights to work around it.
+
+140
+00:06:40,600 --> 00:06:43,267
+Even after you quantize every
+model weight down to four bits,
+
+141
+00:06:43,500 --> 00:06:46,067
+one silent memory consumer
+can still crash your GPU:
+
+142
+00:06:46,300 --> 00:06:47,033
+the key value cache.
+
+143
+00:06:47,533 --> 00:06:49,833
+To avoid recomputing
+attention for earlier words,
+
+144
+00:06:50,067 --> 00:06:53,100
+models store key and value vectors
+for every token in the conversation.
+
+145
+00:06:53,633 --> 00:06:56,933
+Stretch the context window to thirty
+two or one hundred twenty eight thousand
+
+146
+00:06:56,933 --> 00:06:58,700
+tokens, and that cache explodes.
+
+147
+00:06:59,967 --> 00:07:02,633
+Fortunately, you can quantize
+the key value cache too.
+
+148
+00:07:02,800 --> 00:07:06,900
+Compressing cached keys and values from
+sixteen bit floats down to eight bit or even
+
+149
+00:07:06,900 --> 00:07:09,900
+four bit cuts that growing context
+footprint in half or better,
+
+150
+00:07:10,000 --> 00:07:11,233
+with minimal accuracy loss.
+
+151
+00:07:11,600 --> 00:07:15,733
+In production serving, pairing quantized
+weights with a quantized cache unlocks far
+
+152
+00:07:15,733 --> 00:07:18,200
+longer conversations and
+much higher user concurrency.
+
+153
+00:07:19,833 --> 00:07:23,100
+Now let us translate all of this into
+the cryptic filenames you actually see on
+
+154
+00:07:23,100 --> 00:07:24,267
+Hugging Face or in Ollama.
+
+155
+00:07:24,500 --> 00:07:28,133
+Take a popular local file labeled
+Q four K M in the GGUF format.
+
+156
+00:07:28,367 --> 00:07:30,100
+The four means four bit base weights,
+
+157
+00:07:30,267 --> 00:07:33,033
+the K stands for K quants that
+use smart nested super blocks,
+
+158
+00:07:33,100 --> 00:07:36,800
+and the M means medium, automatically
+keeping sensitive attention layers at higher
+
+159
+00:07:36,800 --> 00:07:37,467
+six bit precision.
+
+160
+00:07:38,700 --> 00:07:42,733
+Plot real model quality against file size
+and a clear knee appears in the curve.
+
+161
+00:07:43,133 --> 00:07:45,700
+Dropping down to two bit formats
+falls straight off a cliff,
+
+162
+00:07:45,867 --> 00:07:47,467
+causing repetition and broken logic.
+
+163
+00:07:48,000 --> 00:07:50,233
+Four bit K medium sits
+right on the sweet spot,
+
+164
+00:07:50,433 --> 00:07:53,800
+delivering roughly ninety eight to ninety
+nine percent of full quality at a quarter
+
+165
+00:07:53,800 --> 00:07:56,967
+of the size, while six bit and eight
+bit offer near lossless polish.
+
+166
+00:07:58,200 --> 00:08:00,100
+Hardware also dictates which format wins.
+
+167
+00:08:00,400 --> 00:08:03,033
+On a single GPU or
+laptop serving one user,
+
+168
+00:08:03,233 --> 00:08:04,533
+decoding is memory bound,
+
+169
+00:08:04,733 --> 00:08:08,667
+so storing four bit weights and unpacking
+them to sixteen bit during math gives huge
+
+170
+00:08:08,667 --> 00:08:09,100
+speedups.
+
+171
+00:08:09,333 --> 00:08:12,033
+On datacenter servers handling
+dozens of users at once,
+
+172
+00:08:12,267 --> 00:08:13,767
+compute becomes the bottleneck again,
+
+173
+00:08:13,967 --> 00:08:18,033
+which is why modern NVIDIA GPUs accelerate
+native eight bit floating point for both
+
+174
+00:08:18,033 --> 00:08:19,067
+weights and activations.
+
+175
+00:08:20,167 --> 00:08:21,567
+One crucial engineering habit:
+
+176
+00:08:21,733 --> 00:08:24,400
+never judge a quantized model
+by perplexity scores alone.
+
+177
+00:08:24,700 --> 00:08:28,633
+A model can post nearly identical text
+prediction scores while quietly slipping on
+
+178
+00:08:28,633 --> 00:08:30,833
+strict JSON formatting,
+tricky coding bugs,
+
+179
+00:08:31,033 --> 00:08:31,833
+or multi step math.
+
+180
+00:08:32,167 --> 00:08:35,667
+Always validate a quantized checkpoint
+against a small suite of your real production
+
+181
+00:08:35,667 --> 00:08:36,800
+prompts before shipping it.
+
+182
+00:08:37,800 --> 00:08:39,933
+So here is the simple cheat
+sheet you can use tomorrow.
+
+183
+00:08:41,067 --> 00:08:43,467
+For local laptops and single GPUs,
+
+184
+00:08:43,467 --> 00:08:45,467
+start with GGUF Q four K medium,
+
+185
+00:08:45,633 --> 00:08:48,133
+or step up to five or six
+bit if you have spare memory.
+
+186
+00:08:48,700 --> 00:08:51,733
+For high traffic cloud
+APIs on modern GPUs,
+
+187
+00:08:51,733 --> 00:08:53,733
+reach for native eight bit float or AWQ,
+
+188
+00:08:53,967 --> 00:08:57,867
+and turn on eight bit key value cache
+whenever long contexts start crowding your
+
+189
+00:08:57,867 --> 00:08:58,067
+memory.
+
+190
+00:09:00,067 --> 00:09:04,000
+Pulling it all together, three mental models
+explain almost all of AI quantization.
+
+191
+00:09:04,633 --> 00:09:07,333
+First, text generation is
+throttled by memory bandwidth,
+
+192
+00:09:07,533 --> 00:09:09,833
+so smaller weights make models
+both lighter and faster.
+
+193
+00:09:10,233 --> 00:09:12,100
+Second, outliers are the true enemy,
+
+194
+00:09:12,267 --> 00:09:13,600
+and techniques like block scaling,
+
+195
+00:09:13,900 --> 00:09:16,667
+SmoothQuant, and AWQ exist
+specifically to tame them.
+
+196
+00:09:16,933 --> 00:09:20,400
+Third, match your format to your
+hardware and always test on real tasks.
+
+197
+00:09:21,733 --> 00:09:23,300
+Once you see how scale factors,
+
+198
+00:09:23,567 --> 00:09:26,667
+block groups, and smart precision
+mixing work under the hood,
+
+199
+00:09:26,800 --> 00:09:29,267
+quantization stops
+feeling like risky magic.
+
+200
+00:09:29,500 --> 00:09:33,933
+It is the engineering bridge turning massive
+datacenter research models into fast,
+
+201
+00:09:34,000 --> 00:09:37,033
+affordable intelligence that anyone
+can run right on their own machine.
+
+202
+00:09:38,800 --> 00:09:40,733
+If this helped clarify
+how quantization works,
+
+203
+00:09:40,967 --> 00:09:42,867
+hit like, subscribe to Spokio Studio,
+
+204
+00:09:43,200 --> 00:09:45,667
+and drop a comment below with
+the quantized models you run.
+
+205
+00:09:46,333 --> 00:09:48,267
 Thanks for watching, and
 see you in the next one.

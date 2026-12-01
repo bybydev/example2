@@ -1,0 +1,637 @@
+{
+  "audio": "020.sometimes-though-rounding.mp3",
+  "paragraph": 20,
+  "text": "Sometimes, though, rounding after the fact is not enough, especially below four bits or on strict reasoning benchmarks. That is where quantization aware training comes in. During training or fine tuning, engineers insert simulated rounding operations directly into the forward pass so the model feels the quantization noise and adjusts its weights to work around it.",
+  "transcript": "Sometimes, though, rounding after the fact is not enough, especially below 4 bits or on strict reasoning benchmarks. That is where quantization-aware training comes in. During training or fine-tuning, engineers insert simulated rounding operations directly into the forward pass so the model feels the quantization noise and adjusts its weights to work around it.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 0
+    }
+  ],
+  "duration": 20.6,
+  "failed_words": 0,
+  "failures": [],
+  "extra_heard": [],
+  "words": [
+    {
+      "word": "Sometimes,",
+      "start": 0.0,
+      "end": 0.5,
+      "match": "exact"
+    },
+    {
+      "word": "though,",
+      "start": 0.6,
+      "end": 0.86,
+      "match": "exact"
+    },
+    {
+      "word": "rounding",
+      "start": 0.98,
+      "end": 1.5,
+      "match": "exact"
+    },
+    {
+      "word": "after",
+      "start": 1.5,
+      "end": 1.78,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 1.78,
+      "end": 1.96,
+      "match": "exact"
+    },
+    {
+      "word": "fact",
+      "start": 1.96,
+      "end": 2.18,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 2.18,
+      "end": 2.38,
+      "match": "exact"
+    },
+    {
+      "word": "not",
+      "start": 2.38,
+      "end": 2.54,
+      "match": "exact"
+    },
+    {
+      "word": "enough,",
+      "start": 2.54,
+      "end": 2.82,
+      "match": "exact"
+    },
+    {
+      "word": "especially",
+      "start": 3.0,
+      "end": 3.58,
+      "match": "exact"
+    },
+    {
+      "word": "below",
+      "start": 3.58,
+      "end": 3.98,
+      "match": "exact"
+    },
+    {
+      "word": "four",
+      "start": 3.98,
+      "end": 4.32,
+      "match": "exact"
+    },
+    {
+      "word": "bits",
+      "start": 4.32,
+      "end": 4.58,
+      "match": "exact"
+    },
+    {
+      "word": "or",
+      "start": 4.58,
+      "end": 4.84,
+      "match": "exact"
+    },
+    {
+      "word": "on",
+      "start": 4.84,
+      "end": 5.0,
+      "match": "exact"
+    },
+    {
+      "word": "strict",
+      "start": 5.0,
+      "end": 5.24,
+      "match": "exact"
+    },
+    {
+      "word": "reasoning",
+      "start": 5.24,
+      "end": 5.58,
+      "match": "exact"
+    },
+    {
+      "word": "benchmarks.",
+      "start": 5.58,
+      "end": 6.02,
+      "match": "exact"
+    },
+    {
+      "word": "That",
+      "start": 6.54,
+      "end": 7.1,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 7.1,
+      "end": 7.26,
+      "match": "exact"
+    },
+    {
+      "word": "where",
+      "start": 7.26,
+      "end": 7.42,
+      "match": "exact"
+    },
+    {
+      "word": "quantization",
+      "start": 7.42,
+      "end": 8.0,
+      "match": "exact"
+    },
+    {
+      "word": "aware",
+      "start": 8.0,
+      "end": 8.22,
+      "match": "exact"
+    },
+    {
+      "word": "training",
+      "start": 8.22,
+      "end": 8.54,
+      "match": "exact"
+    },
+    {
+      "word": "comes",
+      "start": 8.54,
+      "end": 8.8,
+      "match": "exact"
+    },
+    {
+      "word": "in.",
+      "start": 8.8,
+      "end": 9.08,
+      "match": "exact"
+    },
+    {
+      "word": "During",
+      "start": 9.9,
+      "end": 10.46,
+      "match": "exact"
+    },
+    {
+      "word": "training",
+      "start": 10.46,
+      "end": 10.82,
+      "match": "exact"
+    },
+    {
+      "word": "or",
+      "start": 10.82,
+      "end": 11.04,
+      "match": "exact"
+    },
+    {
+      "word": "fine",
+      "start": 11.04,
+      "end": 11.32,
+      "match": "exact"
+    },
+    {
+      "word": "tuning,",
+      "start": 11.32,
+      "end": 11.62,
+      "match": "exact"
+    },
+    {
+      "word": "engineers",
+      "start": 11.8,
+      "end": 12.3,
+      "match": "exact"
+    },
+    {
+      "word": "insert",
+      "start": 12.3,
+      "end": 12.88,
+      "match": "exact"
+    },
+    {
+      "word": "simulated",
+      "start": 12.88,
+      "end": 13.32,
+      "match": "exact"
+    },
+    {
+      "word": "rounding",
+      "start": 13.32,
+      "end": 13.8,
+      "match": "exact"
+    },
+    {
+      "word": "operations",
+      "start": 13.8,
+      "end": 14.24,
+      "match": "exact"
+    },
+    {
+      "word": "directly",
+      "start": 14.24,
+      "end": 14.82,
+      "match": "exact"
+    },
+    {
+      "word": "into",
+      "start": 14.82,
+      "end": 15.3,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 15.3,
+      "end": 15.46,
+      "match": "exact"
+    },
+    {
+      "word": "forward",
+      "start": 15.46,
+      "end": 15.7,
+      "match": "exact"
+    },
+    {
+      "word": "pass",
+      "start": 15.7,
+      "end": 15.98,
+      "match": "exact"
+    },
+    {
+      "word": "so",
+      "start": 15.98,
+      "end": 16.48,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 16.48,
+      "end": 16.64,
+      "match": "exact"
+    },
+    {
+      "word": "model",
+      "start": 16.64,
+      "end": 16.86,
+      "match": "exact"
+    },
+    {
+      "word": "feels",
+      "start": 16.86,
+      "end": 17.18,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 17.18,
+      "end": 17.36,
+      "match": "exact"
+    },
+    {
+      "word": "quantization",
+      "start": 17.36,
+      "end": 17.82,
+      "match": "exact"
+    },
+    {
+      "word": "noise",
+      "start": 17.82,
+      "end": 18.16,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 18.16,
+      "end": 18.52,
+      "match": "exact"
+    },
+    {
+      "word": "adjusts",
+      "start": 18.52,
+      "end": 19.02,
+      "match": "exact"
+    },
+    {
+      "word": "its",
+      "start": 19.02,
+      "end": 19.06,
+      "match": "exact"
+    },
+    {
+      "word": "weights",
+      "start": 19.06,
+      "end": 19.34,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 19.34,
+      "end": 19.52,
+      "match": "exact"
+    },
+    {
+      "word": "work",
+      "start": 19.52,
+      "end": 19.66,
+      "match": "exact"
+    },
+    {
+      "word": "around",
+      "start": 19.66,
+      "end": 19.88,
+      "match": "exact"
+    },
+    {
+      "word": "it.",
+      "start": 19.88,
+      "end": 20.1,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "Sometimes,",
+      "start": 0.0,
+      "end": 0.5
+    },
+    {
+      "word": "though,",
+      "start": 0.6,
+      "end": 0.86
+    },
+    {
+      "word": "rounding",
+      "start": 0.98,
+      "end": 1.5
+    },
+    {
+      "word": "after",
+      "start": 1.5,
+      "end": 1.78
+    },
+    {
+      "word": "the",
+      "start": 1.78,
+      "end": 1.96
+    },
+    {
+      "word": "fact",
+      "start": 1.96,
+      "end": 2.18
+    },
+    {
+      "word": "is",
+      "start": 2.18,
+      "end": 2.38
+    },
+    {
+      "word": "not",
+      "start": 2.38,
+      "end": 2.54
+    },
+    {
+      "word": "enough,",
+      "start": 2.54,
+      "end": 2.82
+    },
+    {
+      "word": "especially",
+      "start": 3.0,
+      "end": 3.58
+    },
+    {
+      "word": "below",
+      "start": 3.58,
+      "end": 3.98
+    },
+    {
+      "word": "4",
+      "start": 3.98,
+      "end": 4.32
+    },
+    {
+      "word": "bits",
+      "start": 4.32,
+      "end": 4.58
+    },
+    {
+      "word": "or",
+      "start": 4.58,
+      "end": 4.84
+    },
+    {
+      "word": "on",
+      "start": 4.84,
+      "end": 5.0
+    },
+    {
+      "word": "strict",
+      "start": 5.0,
+      "end": 5.24
+    },
+    {
+      "word": "reasoning",
+      "start": 5.24,
+      "end": 5.58
+    },
+    {
+      "word": "benchmarks.",
+      "start": 5.58,
+      "end": 6.02
+    },
+    {
+      "word": "That",
+      "start": 6.54,
+      "end": 7.1
+    },
+    {
+      "word": "is",
+      "start": 7.1,
+      "end": 7.26
+    },
+    {
+      "word": "where",
+      "start": 7.26,
+      "end": 7.42
+    },
+    {
+      "word": "quantization",
+      "start": 7.42,
+      "end": 8.0
+    },
+    {
+      "word": "-aware",
+      "start": 8.0,
+      "end": 8.22
+    },
+    {
+      "word": "training",
+      "start": 8.22,
+      "end": 8.54
+    },
+    {
+      "word": "comes",
+      "start": 8.54,
+      "end": 8.8
+    },
+    {
+      "word": "in.",
+      "start": 8.8,
+      "end": 9.08
+    },
+    {
+      "word": "During",
+      "start": 9.9,
+      "end": 10.46
+    },
+    {
+      "word": "training",
+      "start": 10.46,
+      "end": 10.82
+    },
+    {
+      "word": "or",
+      "start": 10.82,
+      "end": 11.04
+    },
+    {
+      "word": "fine",
+      "start": 11.04,
+      "end": 11.32
+    },
+    {
+      "word": "-tuning,",
+      "start": 11.32,
+      "end": 11.62
+    },
+    {
+      "word": "engineers",
+      "start": 11.8,
+      "end": 12.3
+    },
+    {
+      "word": "insert",
+      "start": 12.3,
+      "end": 12.88
+    },
+    {
+      "word": "simulated",
+      "start": 12.88,
+      "end": 13.32
+    },
+    {
+      "word": "rounding",
+      "start": 13.32,
+      "end": 13.8
+    },
+    {
+      "word": "operations",
+      "start": 13.8,
+      "end": 14.24
+    },
+    {
+      "word": "directly",
+      "start": 14.24,
+      "end": 14.82
+    },
+    {
+      "word": "into",
+      "start": 14.82,
+      "end": 15.3
+    },
+    {
+      "word": "the",
+      "start": 15.3,
+      "end": 15.46
+    },
+    {
+      "word": "forward",
+      "start": 15.46,
+      "end": 15.7
+    },
+    {
+      "word": "pass",
+      "start": 15.7,
+      "end": 15.98
+    },
+    {
+      "word": "so",
+      "start": 15.98,
+      "end": 16.48
+    },
+    {
+      "word": "the",
+      "start": 16.48,
+      "end": 16.64
+    },
+    {
+      "word": "model",
+      "start": 16.64,
+      "end": 16.86
+    },
+    {
+      "word": "feels",
+      "start": 16.86,
+      "end": 17.18
+    },
+    {
+      "word": "the",
+      "start": 17.18,
+      "end": 17.36
+    },
+    {
+      "word": "quantization",
+      "start": 17.36,
+      "end": 17.82
+    },
+    {
+      "word": "noise",
+      "start": 17.82,
+      "end": 18.16
+    },
+    {
+      "word": "and",
+      "start": 18.16,
+      "end": 18.52
+    },
+    {
+      "word": "adjusts",
+      "start": 18.52,
+      "end": 19.02
+    },
+    {
+      "word": "its",
+      "start": 19.02,
+      "end": 19.06
+    },
+    {
+      "word": "weights",
+      "start": 19.06,
+      "end": 19.34
+    },
+    {
+      "word": "to",
+      "start": 19.34,
+      "end": 19.52
+    },
+    {
+      "word": "work",
+      "start": 19.52,
+      "end": 19.66
+    },
+    {
+      "word": "around",
+      "start": 19.66,
+      "end": 19.88
+    },
+    {
+      "word": "it.",
+      "start": 19.88,
+      "end": 20.1
+    }
+  ]
+}

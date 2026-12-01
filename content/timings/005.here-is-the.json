@@ -1,0 +1,701 @@
+{
+  "audio": "005.here-is-the.mp3",
+  "paragraph": 5,
+  "text": "Here is the catch with autoregressive generation. To predict every single next token, the GPU must stream every single model weight across that memory bus from start to finish. On a chip with one terabyte per second of bandwidth, reading one hundred forty gigabytes caps you near seven tokens per second, while a thirty five gigabyte four bit model immediately jumps close to twenty eight.",
+  "transcript": "Here is the catch with autoregressive generation. To predict every single NEXT token, the GPU must stream every single model weight across that memory bus from start to finish. On a chip with 1TB per second of bandwidth, reading 140GB caps you near 7 tokens per second, while a 35GB 4-bit model immediately jumps close to 28.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 0
+    }
+  ],
+  "duration": 19.36,
+  "failed_words": 0,
+  "failures": [],
+  "extra_heard": [],
+  "words": [
+    {
+      "word": "Here",
+      "start": 0.0,
+      "end": 0.32,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 0.32,
+      "end": 0.48,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 0.48,
+      "end": 0.6,
+      "match": "exact"
+    },
+    {
+      "word": "catch",
+      "start": 0.6,
+      "end": 0.86,
+      "match": "exact"
+    },
+    {
+      "word": "with",
+      "start": 0.86,
+      "end": 1.08,
+      "match": "exact"
+    },
+    {
+      "word": "autoregressive",
+      "start": 1.08,
+      "end": 1.68,
+      "match": "exact"
+    },
+    {
+      "word": "generation.",
+      "start": 1.68,
+      "end": 1.9,
+      "match": "exact"
+    },
+    {
+      "word": "To",
+      "start": 2.34,
+      "end": 2.86,
+      "match": "exact"
+    },
+    {
+      "word": "predict",
+      "start": 2.86,
+      "end": 3.12,
+      "match": "exact"
+    },
+    {
+      "word": "every",
+      "start": 3.12,
+      "end": 3.42,
+      "match": "exact"
+    },
+    {
+      "word": "single",
+      "start": 3.42,
+      "end": 3.76,
+      "match": "exact"
+    },
+    {
+      "word": "next",
+      "start": 3.76,
+      "end": 4.08,
+      "match": "exact"
+    },
+    {
+      "word": "token,",
+      "start": 4.08,
+      "end": 4.3,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 4.5,
+      "end": 4.64,
+      "match": "exact"
+    },
+    {
+      "word": "GPU",
+      "start": 4.64,
+      "end": 5.02,
+      "match": "exact"
+    },
+    {
+      "word": "must",
+      "start": 5.02,
+      "end": 5.24,
+      "match": "exact"
+    },
+    {
+      "word": "stream",
+      "start": 5.24,
+      "end": 5.54,
+      "match": "exact"
+    },
+    {
+      "word": "every",
+      "start": 5.54,
+      "end": 5.82,
+      "match": "exact"
+    },
+    {
+      "word": "single",
+      "start": 5.82,
+      "end": 6.14,
+      "match": "exact"
+    },
+    {
+      "word": "model",
+      "start": 6.14,
+      "end": 6.4,
+      "match": "exact"
+    },
+    {
+      "word": "weight",
+      "start": 6.4,
+      "end": 6.7,
+      "match": "exact"
+    },
+    {
+      "word": "across",
+      "start": 6.7,
+      "end": 6.98,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 6.98,
+      "end": 7.26,
+      "match": "exact"
+    },
+    {
+      "word": "memory",
+      "start": 7.26,
+      "end": 7.5,
+      "match": "exact"
+    },
+    {
+      "word": "bus",
+      "start": 7.5,
+      "end": 7.72,
+      "match": "exact"
+    },
+    {
+      "word": "from",
+      "start": 7.72,
+      "end": 7.96,
+      "match": "exact"
+    },
+    {
+      "word": "start",
+      "start": 7.96,
+      "end": 8.18,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 8.18,
+      "end": 8.34,
+      "match": "exact"
+    },
+    {
+      "word": "finish.",
+      "start": 8.34,
+      "end": 8.64,
+      "match": "exact"
+    },
+    {
+      "word": "On",
+      "start": 8.82,
+      "end": 9.18,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 9.18,
+      "end": 9.3,
+      "match": "exact"
+    },
+    {
+      "word": "chip",
+      "start": 9.3,
+      "end": 9.52,
+      "match": "exact"
+    },
+    {
+      "word": "with",
+      "start": 9.52,
+      "end": 9.7,
+      "match": "exact"
+    },
+    {
+      "word": "one",
+      "start": 9.7,
+      "end": 9.893,
+      "match": "exact"
+    },
+    {
+      "word": "terabyte",
+      "start": 9.893,
+      "end": 10.28,
+      "match": "exact"
+    },
+    {
+      "word": "per",
+      "start": 10.28,
+      "end": 10.5,
+      "match": "exact"
+    },
+    {
+      "word": "second",
+      "start": 10.5,
+      "end": 10.8,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 10.8,
+      "end": 10.94,
+      "match": "exact"
+    },
+    {
+      "word": "bandwidth,",
+      "start": 10.94,
+      "end": 11.22,
+      "match": "exact"
+    },
+    {
+      "word": "reading",
+      "start": 11.5,
+      "end": 11.92,
+      "match": "exact"
+    },
+    {
+      "word": "one",
+      "start": 11.92,
+      "end": 12.007,
+      "match": "exact"
+    },
+    {
+      "word": "hundred",
+      "start": 12.007,
+      "end": 12.613,
+      "match": "exact"
+    },
+    {
+      "word": "forty",
+      "start": 12.613,
+      "end": 12.787,
+      "match": "exact"
+    },
+    {
+      "word": "gigabytes",
+      "start": 12.787,
+      "end": 12.96,
+      "match": "exact"
+    },
+    {
+      "word": "caps",
+      "start": 12.96,
+      "end": 13.56,
+      "match": "exact"
+    },
+    {
+      "word": "you",
+      "start": 13.56,
+      "end": 13.76,
+      "match": "exact"
+    },
+    {
+      "word": "near",
+      "start": 13.76,
+      "end": 13.86,
+      "match": "exact"
+    },
+    {
+      "word": "seven",
+      "start": 13.86,
+      "end": 14.1,
+      "match": "exact"
+    },
+    {
+      "word": "tokens",
+      "start": 14.1,
+      "end": 14.4,
+      "match": "exact"
+    },
+    {
+      "word": "per",
+      "start": 14.4,
+      "end": 14.66,
+      "match": "exact"
+    },
+    {
+      "word": "second,",
+      "start": 14.66,
+      "end": 14.96,
+      "match": "exact"
+    },
+    {
+      "word": "while",
+      "start": 15.1,
+      "end": 15.46,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 15.46,
+      "end": 15.6,
+      "match": "exact"
+    },
+    {
+      "word": "thirty",
+      "start": 15.6,
+      "end": 15.84,
+      "match": "exact"
+    },
+    {
+      "word": "five",
+      "start": 15.84,
+      "end": 15.96,
+      "match": "exact"
+    },
+    {
+      "word": "gigabyte",
+      "start": 15.96,
+      "end": 16.2,
+      "match": "exact"
+    },
+    {
+      "word": "four",
+      "start": 16.2,
+      "end": 16.7,
+      "match": "exact"
+    },
+    {
+      "word": "bit",
+      "start": 16.7,
+      "end": 16.88,
+      "match": "exact"
+    },
+    {
+      "word": "model",
+      "start": 16.88,
+      "end": 17.12,
+      "match": "exact"
+    },
+    {
+      "word": "immediately",
+      "start": 17.12,
+      "end": 17.56,
+      "match": "exact"
+    },
+    {
+      "word": "jumps",
+      "start": 17.56,
+      "end": 17.98,
+      "match": "exact"
+    },
+    {
+      "word": "close",
+      "start": 17.98,
+      "end": 18.2,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 18.2,
+      "end": 18.4,
+      "match": "exact"
+    },
+    {
+      "word": "twenty",
+      "start": 18.4,
+      "end": 18.573,
+      "match": "exact"
+    },
+    {
+      "word": "eight.",
+      "start": 18.573,
+      "end": 18.66,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "Here",
+      "start": 0.0,
+      "end": 0.32
+    },
+    {
+      "word": "is",
+      "start": 0.32,
+      "end": 0.48
+    },
+    {
+      "word": "the",
+      "start": 0.48,
+      "end": 0.6
+    },
+    {
+      "word": "catch",
+      "start": 0.6,
+      "end": 0.86
+    },
+    {
+      "word": "with",
+      "start": 0.86,
+      "end": 1.08
+    },
+    {
+      "word": "autoregressive",
+      "start": 1.08,
+      "end": 1.68
+    },
+    {
+      "word": "generation.",
+      "start": 1.68,
+      "end": 1.9
+    },
+    {
+      "word": "To",
+      "start": 2.34,
+      "end": 2.86
+    },
+    {
+      "word": "predict",
+      "start": 2.86,
+      "end": 3.12
+    },
+    {
+      "word": "every",
+      "start": 3.12,
+      "end": 3.42
+    },
+    {
+      "word": "single",
+      "start": 3.42,
+      "end": 3.76
+    },
+    {
+      "word": "NEXT",
+      "start": 3.76,
+      "end": 4.08
+    },
+    {
+      "word": "token,",
+      "start": 4.08,
+      "end": 4.3
+    },
+    {
+      "word": "the",
+      "start": 4.5,
+      "end": 4.64
+    },
+    {
+      "word": "GPU",
+      "start": 4.64,
+      "end": 5.02
+    },
+    {
+      "word": "must",
+      "start": 5.02,
+      "end": 5.24
+    },
+    {
+      "word": "stream",
+      "start": 5.24,
+      "end": 5.54
+    },
+    {
+      "word": "every",
+      "start": 5.54,
+      "end": 5.82
+    },
+    {
+      "word": "single",
+      "start": 5.82,
+      "end": 6.14
+    },
+    {
+      "word": "model",
+      "start": 6.14,
+      "end": 6.4
+    },
+    {
+      "word": "weight",
+      "start": 6.4,
+      "end": 6.7
+    },
+    {
+      "word": "across",
+      "start": 6.7,
+      "end": 6.98
+    },
+    {
+      "word": "that",
+      "start": 6.98,
+      "end": 7.26
+    },
+    {
+      "word": "memory",
+      "start": 7.26,
+      "end": 7.5
+    },
+    {
+      "word": "bus",
+      "start": 7.5,
+      "end": 7.72
+    },
+    {
+      "word": "from",
+      "start": 7.72,
+      "end": 7.96
+    },
+    {
+      "word": "start",
+      "start": 7.96,
+      "end": 8.18
+    },
+    {
+      "word": "to",
+      "start": 8.18,
+      "end": 8.34
+    },
+    {
+      "word": "finish.",
+      "start": 8.34,
+      "end": 8.64
+    },
+    {
+      "word": "On",
+      "start": 8.82,
+      "end": 9.18
+    },
+    {
+      "word": "a",
+      "start": 9.18,
+      "end": 9.3
+    },
+    {
+      "word": "chip",
+      "start": 9.3,
+      "end": 9.52
+    },
+    {
+      "word": "with",
+      "start": 9.52,
+      "end": 9.7
+    },
+    {
+      "word": "1TB",
+      "start": 9.7,
+      "end": 10.28
+    },
+    {
+      "word": "per",
+      "start": 10.28,
+      "end": 10.5
+    },
+    {
+      "word": "second",
+      "start": 10.5,
+      "end": 10.8
+    },
+    {
+      "word": "of",
+      "start": 10.8,
+      "end": 10.94
+    },
+    {
+      "word": "bandwidth,",
+      "start": 10.94,
+      "end": 11.22
+    },
+    {
+      "word": "reading",
+      "start": 11.5,
+      "end": 11.92
+    },
+    {
+      "word": "140GB",
+      "start": 11.92,
+      "end": 12.96
+    },
+    {
+      "word": "caps",
+      "start": 12.96,
+      "end": 13.56
+    },
+    {
+      "word": "you",
+      "start": 13.56,
+      "end": 13.76
+    },
+    {
+      "word": "near",
+      "start": 13.76,
+      "end": 13.86
+    },
+    {
+      "word": "7",
+      "start": 13.86,
+      "end": 14.1
+    },
+    {
+      "word": "tokens",
+      "start": 14.1,
+      "end": 14.4
+    },
+    {
+      "word": "per",
+      "start": 14.4,
+      "end": 14.66
+    },
+    {
+      "word": "second,",
+      "start": 14.66,
+      "end": 14.96
+    },
+    {
+      "word": "while",
+      "start": 15.1,
+      "end": 15.46
+    },
+    {
+      "word": "a",
+      "start": 15.46,
+      "end": 15.6
+    },
+    {
+      "word": "35GB",
+      "start": 15.6,
+      "end": 16.2
+    },
+    {
+      "word": "4",
+      "start": 16.2,
+      "end": 16.7
+    },
+    {
+      "word": "-bit",
+      "start": 16.7,
+      "end": 16.88
+    },
+    {
+      "word": "model",
+      "start": 16.88,
+      "end": 17.12
+    },
+    {
+      "word": "immediately",
+      "start": 17.12,
+      "end": 17.56
+    },
+    {
+      "word": "jumps",
+      "start": 17.56,
+      "end": 17.98
+    },
+    {
+      "word": "close",
+      "start": 17.98,
+      "end": 18.2
+    },
+    {
+      "word": "to",
+      "start": 18.2,
+      "end": 18.4
+    },
+    {
+      "word": "28.",
+      "start": 18.4,
+      "end": 18.66
+    }
+  ]
+}

@@ -1,0 +1,747 @@
+{
+  "audio": "025.hardware-also-dictates.mp3",
+  "paragraph": 25,
+  "text": "Hardware also dictates which format wins. On a single GPU or laptop serving one user, decoding is memory bound, so storing four bit weights and unpacking them to sixteen bit during math gives huge speedups. On datacenter servers handling dozens of users at once, compute becomes the bottleneck again, which is why modern NVIDIA GPUs accelerate native eight bit floating point for both weights and activations.",
+  "transcript": "Hardware also dictates which format wins. On a single GPU or laptop serving one user, decoding is memory bound, so storing 4-bit weights and unpacking them to 16-bit during math gives huge speedups. On datacenter servers handling dozens of users at once, compute becomes the bottleneck again, which is why modern NVIDIA GPUs accelerate native 8-bit floating point for both weights and activations.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 0
+    }
+  ],
+  "duration": 21.24,
+  "failed_words": 0,
+  "failures": [],
+  "extra_heard": [],
+  "words": [
+    {
+      "word": "Hardware",
+      "start": 0.0,
+      "end": 0.44,
+      "match": "exact"
+    },
+    {
+      "word": "also",
+      "start": 0.44,
+      "end": 0.68,
+      "match": "exact"
+    },
+    {
+      "word": "dictates",
+      "start": 0.68,
+      "end": 1.2,
+      "match": "exact"
+    },
+    {
+      "word": "which",
+      "start": 1.2,
+      "end": 1.32,
+      "match": "exact"
+    },
+    {
+      "word": "format",
+      "start": 1.32,
+      "end": 1.66,
+      "match": "exact"
+    },
+    {
+      "word": "wins.",
+      "start": 1.66,
+      "end": 1.9,
+      "match": "exact"
+    },
+    {
+      "word": "On",
+      "start": 2.2,
+      "end": 2.6,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 2.6,
+      "end": 2.68,
+      "match": "exact"
+    },
+    {
+      "word": "single",
+      "start": 2.68,
+      "end": 2.9,
+      "match": "exact"
+    },
+    {
+      "word": "GPU",
+      "start": 2.9,
+      "end": 3.28,
+      "match": "exact"
+    },
+    {
+      "word": "or",
+      "start": 3.28,
+      "end": 3.6,
+      "match": "exact"
+    },
+    {
+      "word": "laptop",
+      "start": 3.6,
+      "end": 3.86,
+      "match": "exact"
+    },
+    {
+      "word": "serving",
+      "start": 3.86,
+      "end": 4.26,
+      "match": "exact"
+    },
+    {
+      "word": "one",
+      "start": 4.26,
+      "end": 4.5,
+      "match": "exact"
+    },
+    {
+      "word": "user,",
+      "start": 4.5,
+      "end": 4.82,
+      "match": "exact"
+    },
+    {
+      "word": "decoding",
+      "start": 5.02,
+      "end": 5.66,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 5.66,
+      "end": 5.8,
+      "match": "exact"
+    },
+    {
+      "word": "memory",
+      "start": 5.8,
+      "end": 6.06,
+      "match": "exact"
+    },
+    {
+      "word": "bound,",
+      "start": 6.06,
+      "end": 6.34,
+      "match": "exact"
+    },
+    {
+      "word": "so",
+      "start": 6.54,
+      "end": 6.74,
+      "match": "exact"
+    },
+    {
+      "word": "storing",
+      "start": 6.74,
+      "end": 7.06,
+      "match": "exact"
+    },
+    {
+      "word": "four",
+      "start": 7.06,
+      "end": 7.28,
+      "match": "exact"
+    },
+    {
+      "word": "bit",
+      "start": 7.28,
+      "end": 7.42,
+      "match": "exact"
+    },
+    {
+      "word": "weights",
+      "start": 7.42,
+      "end": 7.66,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 7.66,
+      "end": 7.88,
+      "match": "exact"
+    },
+    {
+      "word": "unpacking",
+      "start": 7.88,
+      "end": 8.34,
+      "match": "exact"
+    },
+    {
+      "word": "them",
+      "start": 8.34,
+      "end": 8.44,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 8.44,
+      "end": 8.64,
+      "match": "exact"
+    },
+    {
+      "word": "sixteen",
+      "start": 8.64,
+      "end": 8.96,
+      "match": "exact"
+    },
+    {
+      "word": "bit",
+      "start": 8.96,
+      "end": 9.26,
+      "match": "exact"
+    },
+    {
+      "word": "during",
+      "start": 9.26,
+      "end": 9.52,
+      "match": "exact"
+    },
+    {
+      "word": "math",
+      "start": 9.52,
+      "end": 9.82,
+      "match": "exact"
+    },
+    {
+      "word": "gives",
+      "start": 9.82,
+      "end": 10.06,
+      "match": "exact"
+    },
+    {
+      "word": "huge",
+      "start": 10.06,
+      "end": 10.46,
+      "match": "exact"
+    },
+    {
+      "word": "speedups.",
+      "start": 10.46,
+      "end": 10.9,
+      "match": "exact"
+    },
+    {
+      "word": "On",
+      "start": 11.12,
+      "end": 11.54,
+      "match": "exact"
+    },
+    {
+      "word": "datacenter",
+      "start": 11.54,
+      "end": 12.0,
+      "match": "exact"
+    },
+    {
+      "word": "servers",
+      "start": 12.0,
+      "end": 12.22,
+      "match": "exact"
+    },
+    {
+      "word": "handling",
+      "start": 12.22,
+      "end": 12.64,
+      "match": "exact"
+    },
+    {
+      "word": "dozens",
+      "start": 12.64,
+      "end": 12.96,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 12.96,
+      "end": 13.18,
+      "match": "exact"
+    },
+    {
+      "word": "users",
+      "start": 13.18,
+      "end": 13.4,
+      "match": "exact"
+    },
+    {
+      "word": "at",
+      "start": 13.4,
+      "end": 13.6,
+      "match": "exact"
+    },
+    {
+      "word": "once,",
+      "start": 13.6,
+      "end": 13.82,
+      "match": "exact"
+    },
+    {
+      "word": "compute",
+      "start": 14.08,
+      "end": 14.48,
+      "match": "exact"
+    },
+    {
+      "word": "becomes",
+      "start": 14.48,
+      "end": 14.76,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 14.76,
+      "end": 15.02,
+      "match": "exact"
+    },
+    {
+      "word": "bottleneck",
+      "start": 15.02,
+      "end": 15.44,
+      "match": "exact"
+    },
+    {
+      "word": "again,",
+      "start": 15.44,
+      "end": 15.58,
+      "match": "exact"
+    },
+    {
+      "word": "which",
+      "start": 15.76,
+      "end": 16.08,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 16.08,
+      "end": 16.18,
+      "match": "exact"
+    },
+    {
+      "word": "why",
+      "start": 16.18,
+      "end": 16.28,
+      "match": "exact"
+    },
+    {
+      "word": "modern",
+      "start": 16.28,
+      "end": 16.64,
+      "match": "exact"
+    },
+    {
+      "word": "NVIDIA",
+      "start": 16.64,
+      "end": 17.1,
+      "match": "exact"
+    },
+    {
+      "word": "GPUs",
+      "start": 17.1,
+      "end": 17.72,
+      "match": "exact"
+    },
+    {
+      "word": "accelerate",
+      "start": 17.72,
+      "end": 17.98,
+      "match": "exact"
+    },
+    {
+      "word": "native",
+      "start": 17.98,
+      "end": 18.38,
+      "match": "exact"
+    },
+    {
+      "word": "eight",
+      "start": 18.38,
+      "end": 18.7,
+      "match": "exact"
+    },
+    {
+      "word": "bit",
+      "start": 18.7,
+      "end": 18.86,
+      "match": "exact"
+    },
+    {
+      "word": "floating",
+      "start": 18.86,
+      "end": 19.14,
+      "match": "exact"
+    },
+    {
+      "word": "point",
+      "start": 19.14,
+      "end": 19.42,
+      "match": "exact"
+    },
+    {
+      "word": "for",
+      "start": 19.42,
+      "end": 19.64,
+      "match": "exact"
+    },
+    {
+      "word": "both",
+      "start": 19.64,
+      "end": 19.82,
+      "match": "exact"
+    },
+    {
+      "word": "weights",
+      "start": 19.82,
+      "end": 20.12,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 20.12,
+      "end": 20.26,
+      "match": "exact"
+    },
+    {
+      "word": "activations.",
+      "start": 20.26,
+      "end": 20.86,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "Hardware",
+      "start": 0.0,
+      "end": 0.44
+    },
+    {
+      "word": "also",
+      "start": 0.44,
+      "end": 0.68
+    },
+    {
+      "word": "dictates",
+      "start": 0.68,
+      "end": 1.2
+    },
+    {
+      "word": "which",
+      "start": 1.2,
+      "end": 1.32
+    },
+    {
+      "word": "format",
+      "start": 1.32,
+      "end": 1.66
+    },
+    {
+      "word": "wins.",
+      "start": 1.66,
+      "end": 1.9
+    },
+    {
+      "word": "On",
+      "start": 2.2,
+      "end": 2.6
+    },
+    {
+      "word": "a",
+      "start": 2.6,
+      "end": 2.68
+    },
+    {
+      "word": "single",
+      "start": 2.68,
+      "end": 2.9
+    },
+    {
+      "word": "GPU",
+      "start": 2.9,
+      "end": 3.28
+    },
+    {
+      "word": "or",
+      "start": 3.28,
+      "end": 3.6
+    },
+    {
+      "word": "laptop",
+      "start": 3.6,
+      "end": 3.86
+    },
+    {
+      "word": "serving",
+      "start": 3.86,
+      "end": 4.26
+    },
+    {
+      "word": "one",
+      "start": 4.26,
+      "end": 4.5
+    },
+    {
+      "word": "user,",
+      "start": 4.5,
+      "end": 4.82
+    },
+    {
+      "word": "decoding",
+      "start": 5.02,
+      "end": 5.66
+    },
+    {
+      "word": "is",
+      "start": 5.66,
+      "end": 5.8
+    },
+    {
+      "word": "memory",
+      "start": 5.8,
+      "end": 6.06
+    },
+    {
+      "word": "bound,",
+      "start": 6.06,
+      "end": 6.34
+    },
+    {
+      "word": "so",
+      "start": 6.54,
+      "end": 6.74
+    },
+    {
+      "word": "storing",
+      "start": 6.74,
+      "end": 7.06
+    },
+    {
+      "word": "4",
+      "start": 7.06,
+      "end": 7.28
+    },
+    {
+      "word": "-bit",
+      "start": 7.28,
+      "end": 7.42
+    },
+    {
+      "word": "weights",
+      "start": 7.42,
+      "end": 7.66
+    },
+    {
+      "word": "and",
+      "start": 7.66,
+      "end": 7.88
+    },
+    {
+      "word": "unpacking",
+      "start": 7.88,
+      "end": 8.34
+    },
+    {
+      "word": "them",
+      "start": 8.34,
+      "end": 8.44
+    },
+    {
+      "word": "to",
+      "start": 8.44,
+      "end": 8.64
+    },
+    {
+      "word": "16",
+      "start": 8.64,
+      "end": 8.96
+    },
+    {
+      "word": "-bit",
+      "start": 8.96,
+      "end": 9.26
+    },
+    {
+      "word": "during",
+      "start": 9.26,
+      "end": 9.52
+    },
+    {
+      "word": "math",
+      "start": 9.52,
+      "end": 9.82
+    },
+    {
+      "word": "gives",
+      "start": 9.82,
+      "end": 10.06
+    },
+    {
+      "word": "huge",
+      "start": 10.06,
+      "end": 10.46
+    },
+    {
+      "word": "speedups.",
+      "start": 10.46,
+      "end": 10.9
+    },
+    {
+      "word": "On",
+      "start": 11.12,
+      "end": 11.54
+    },
+    {
+      "word": "datacenter",
+      "start": 11.54,
+      "end": 12.0
+    },
+    {
+      "word": "servers",
+      "start": 12.0,
+      "end": 12.22
+    },
+    {
+      "word": "handling",
+      "start": 12.22,
+      "end": 12.64
+    },
+    {
+      "word": "dozens",
+      "start": 12.64,
+      "end": 12.96
+    },
+    {
+      "word": "of",
+      "start": 12.96,
+      "end": 13.18
+    },
+    {
+      "word": "users",
+      "start": 13.18,
+      "end": 13.4
+    },
+    {
+      "word": "at",
+      "start": 13.4,
+      "end": 13.6
+    },
+    {
+      "word": "once,",
+      "start": 13.6,
+      "end": 13.82
+    },
+    {
+      "word": "compute",
+      "start": 14.08,
+      "end": 14.48
+    },
+    {
+      "word": "becomes",
+      "start": 14.48,
+      "end": 14.76
+    },
+    {
+      "word": "the",
+      "start": 14.76,
+      "end": 15.02
+    },
+    {
+      "word": "bottleneck",
+      "start": 15.02,
+      "end": 15.44
+    },
+    {
+      "word": "again,",
+      "start": 15.44,
+      "end": 15.58
+    },
+    {
+      "word": "which",
+      "start": 15.76,
+      "end": 16.08
+    },
+    {
+      "word": "is",
+      "start": 16.08,
+      "end": 16.18
+    },
+    {
+      "word": "why",
+      "start": 16.18,
+      "end": 16.28
+    },
+    {
+      "word": "modern",
+      "start": 16.28,
+      "end": 16.64
+    },
+    {
+      "word": "NVIDIA",
+      "start": 16.64,
+      "end": 17.1
+    },
+    {
+      "word": "GPUs",
+      "start": 17.1,
+      "end": 17.72
+    },
+    {
+      "word": "accelerate",
+      "start": 17.72,
+      "end": 17.98
+    },
+    {
+      "word": "native",
+      "start": 17.98,
+      "end": 18.38
+    },
+    {
+      "word": "8",
+      "start": 18.38,
+      "end": 18.7
+    },
+    {
+      "word": "-bit",
+      "start": 18.7,
+      "end": 18.86
+    },
+    {
+      "word": "floating",
+      "start": 18.86,
+      "end": 19.14
+    },
+    {
+      "word": "point",
+      "start": 19.14,
+      "end": 19.42
+    },
+    {
+      "word": "for",
+      "start": 19.42,
+      "end": 19.64
+    },
+    {
+      "word": "both",
+      "start": 19.64,
+      "end": 19.82
+    },
+    {
+      "word": "weights",
+      "start": 19.82,
+      "end": 20.12
+    },
+    {
+      "word": "and",
+      "start": 20.12,
+      "end": 20.26
+    },
+    {
+      "word": "activations.",
+      "start": 20.26,
+      "end": 20.86
+    }
+  ]
+}

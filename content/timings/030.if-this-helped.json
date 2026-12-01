@@ -1,0 +1,404 @@
+{
+  "audio": "030.if-this-helped.mp3",
+  "paragraph": 30,
+  "text": "If this helped clarify how quantization works, hit like, subscribe to Spokio Studio, and drop a comment below with the quantized models you run. Thanks for watching, and see you in the next one.",
+  "transcript": "If this helped clarify how quantization works, hit like, subscribe to Spokeo Studio, and drop a comment below with the quantized models you run. Thanks for watching and see you in the next one.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 1
+    }
+  ],
+  "duration": 9.96,
+  "failed_words": 1,
+  "failures": [
+    {
+      "index": 11,
+      "word": "Spokio",
+      "match": "approx",
+      "heard": "Spokeo",
+      "start": 3.54
+    }
+  ],
+  "extra_heard": [],
+  "words": [
+    {
+      "word": "If",
+      "start": 0.0,
+      "end": 0.22,
+      "match": "exact"
+    },
+    {
+      "word": "this",
+      "start": 0.22,
+      "end": 0.32,
+      "match": "exact"
+    },
+    {
+      "word": "helped",
+      "start": 0.32,
+      "end": 0.52,
+      "match": "exact"
+    },
+    {
+      "word": "clarify",
+      "start": 0.52,
+      "end": 0.84,
+      "match": "exact"
+    },
+    {
+      "word": "how",
+      "start": 0.84,
+      "end": 1.16,
+      "match": "exact"
+    },
+    {
+      "word": "quantization",
+      "start": 1.16,
+      "end": 1.56,
+      "match": "exact"
+    },
+    {
+      "word": "works,",
+      "start": 1.56,
+      "end": 1.94,
+      "match": "exact"
+    },
+    {
+      "word": "hit",
+      "start": 2.18,
+      "end": 2.62,
+      "match": "exact"
+    },
+    {
+      "word": "like,",
+      "start": 2.62,
+      "end": 2.88,
+      "match": "exact"
+    },
+    {
+      "word": "subscribe",
+      "start": 3.0,
+      "end": 3.32,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 3.32,
+      "end": 3.54,
+      "match": "exact"
+    },
+    {
+      "word": "Spokio",
+      "start": 3.54,
+      "end": 3.92,
+      "match": "approx",
+      "heard": "Spokeo"
+    },
+    {
+      "word": "Studio,",
+      "start": 3.92,
+      "end": 4.06,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 4.4,
+      "end": 4.68,
+      "match": "exact"
+    },
+    {
+      "word": "drop",
+      "start": 4.68,
+      "end": 4.88,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 4.88,
+      "end": 5.02,
+      "match": "exact"
+    },
+    {
+      "word": "comment",
+      "start": 5.02,
+      "end": 5.28,
+      "match": "exact"
+    },
+    {
+      "word": "below",
+      "start": 5.28,
+      "end": 5.52,
+      "match": "exact"
+    },
+    {
+      "word": "with",
+      "start": 5.52,
+      "end": 5.74,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 5.74,
+      "end": 5.84,
+      "match": "exact"
+    },
+    {
+      "word": "quantized",
+      "start": 5.84,
+      "end": 6.22,
+      "match": "exact"
+    },
+    {
+      "word": "models",
+      "start": 6.22,
+      "end": 6.5,
+      "match": "exact"
+    },
+    {
+      "word": "you",
+      "start": 6.5,
+      "end": 6.68,
+      "match": "exact"
+    },
+    {
+      "word": "run.",
+      "start": 6.68,
+      "end": 6.88,
+      "match": "exact"
+    },
+    {
+      "word": "Thanks",
+      "start": 7.54,
+      "end": 7.98,
+      "match": "exact"
+    },
+    {
+      "word": "for",
+      "start": 7.98,
+      "end": 8.08,
+      "match": "exact"
+    },
+    {
+      "word": "watching,",
+      "start": 8.08,
+      "end": 8.38,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 8.38,
+      "end": 8.7,
+      "match": "exact"
+    },
+    {
+      "word": "see",
+      "start": 8.7,
+      "end": 8.9,
+      "match": "exact"
+    },
+    {
+      "word": "you",
+      "start": 8.9,
+      "end": 9.0,
+      "match": "exact"
+    },
+    {
+      "word": "in",
+      "start": 9.0,
+      "end": 9.1,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 9.1,
+      "end": 9.14,
+      "match": "exact"
+    },
+    {
+      "word": "next",
+      "start": 9.14,
+      "end": 9.3,
+      "match": "exact"
+    },
+    {
+      "word": "one.",
+      "start": 9.3,
+      "end": 9.46,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "If",
+      "start": 0.0,
+      "end": 0.22
+    },
+    {
+      "word": "this",
+      "start": 0.22,
+      "end": 0.32
+    },
+    {
+      "word": "helped",
+      "start": 0.32,
+      "end": 0.52
+    },
+    {
+      "word": "clarify",
+      "start": 0.52,
+      "end": 0.84
+    },
+    {
+      "word": "how",
+      "start": 0.84,
+      "end": 1.16
+    },
+    {
+      "word": "quantization",
+      "start": 1.16,
+      "end": 1.56
+    },
+    {
+      "word": "works,",
+      "start": 1.56,
+      "end": 1.94
+    },
+    {
+      "word": "hit",
+      "start": 2.18,
+      "end": 2.62
+    },
+    {
+      "word": "like,",
+      "start": 2.62,
+      "end": 2.88
+    },
+    {
+      "word": "subscribe",
+      "start": 3.0,
+      "end": 3.32
+    },
+    {
+      "word": "to",
+      "start": 3.32,
+      "end": 3.54
+    },
+    {
+      "word": "Spokeo",
+      "start": 3.54,
+      "end": 3.92
+    },
+    {
+      "word": "Studio,",
+      "start": 3.92,
+      "end": 4.06
+    },
+    {
+      "word": "and",
+      "start": 4.4,
+      "end": 4.68
+    },
+    {
+      "word": "drop",
+      "start": 4.68,
+      "end": 4.88
+    },
+    {
+      "word": "a",
+      "start": 4.88,
+      "end": 5.02
+    },
+    {
+      "word": "comment",
+      "start": 5.02,
+      "end": 5.28
+    },
+    {
+      "word": "below",
+      "start": 5.28,
+      "end": 5.52
+    },
+    {
+      "word": "with",
+      "start": 5.52,
+      "end": 5.74
+    },
+    {
+      "word": "the",
+      "start": 5.74,
+      "end": 5.84
+    },
+    {
+      "word": "quantized",
+      "start": 5.84,
+      "end": 6.22
+    },
+    {
+      "word": "models",
+      "start": 6.22,
+      "end": 6.5
+    },
+    {
+      "word": "you",
+      "start": 6.5,
+      "end": 6.68
+    },
+    {
+      "word": "run.",
+      "start": 6.68,
+      "end": 6.88
+    },
+    {
+      "word": "Thanks",
+      "start": 7.54,
+      "end": 7.98
+    },
+    {
+      "word": "for",
+      "start": 7.98,
+      "end": 8.08
+    },
+    {
+      "word": "watching",
+      "start": 8.08,
+      "end": 8.38
+    },
+    {
+      "word": "and",
+      "start": 8.38,
+      "end": 8.7
+    },
+    {
+      "word": "see",
+      "start": 8.7,
+      "end": 8.9
+    },
+    {
+      "word": "you",
+      "start": 8.9,
+      "end": 9.0
+    },
+    {
+      "word": "in",
+      "start": 9.0,
+      "end": 9.1
+    },
+    {
+      "word": "the",
+      "start": 9.1,
+      "end": 9.14
+    },
+    {
+      "word": "next",
+      "start": 9.14,
+      "end": 9.3
+    },
+    {
+      "word": "one.",
+      "start": 9.3,
+      "end": 9.46
+    }
+  ]
+}

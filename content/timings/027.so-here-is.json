@@ -1,0 +1,759 @@
+{
+  "audio": "027.so-here-is.mp3",
+  "paragraph": 27,
+  "text": "So here is the simple cheat sheet you can use tomorrow. For local laptops and single GPUs, start with GGUF Q four K medium, or step up to five or six bit if you have spare memory. For high traffic cloud APIs on modern GPUs, reach for native eight bit float or AWQ, and turn on eight bit key value cache whenever long contexts start crowding your memory.",
+  "transcript": "So here is the simple cheat sheet you can use tomorrow. For local laptops and single GPUs, start with GGUF-Q4K Medium, or step up to 5 or 6-bit if you have spare memory. For high traffic cloud APIs on modern GPUs, reach for native 8-bit float or AWQ, and turn on 8-bit key value cache whenever long contexts start crowding your memory.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 0
+    }
+  ],
+  "duration": 20.96,
+  "failed_words": 0,
+  "failures": [],
+  "extra_heard": [],
+  "words": [
+    {
+      "word": "So",
+      "start": 0.0,
+      "end": 0.34,
+      "match": "exact"
+    },
+    {
+      "word": "here",
+      "start": 0.34,
+      "end": 0.48,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 0.48,
+      "end": 0.64,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 0.64,
+      "end": 0.74,
+      "match": "exact"
+    },
+    {
+      "word": "simple",
+      "start": 0.74,
+      "end": 1.02,
+      "match": "exact"
+    },
+    {
+      "word": "cheat",
+      "start": 1.02,
+      "end": 1.24,
+      "match": "exact"
+    },
+    {
+      "word": "sheet",
+      "start": 1.24,
+      "end": 1.44,
+      "match": "exact"
+    },
+    {
+      "word": "you",
+      "start": 1.44,
+      "end": 1.62,
+      "match": "exact"
+    },
+    {
+      "word": "can",
+      "start": 1.62,
+      "end": 1.72,
+      "match": "exact"
+    },
+    {
+      "word": "use",
+      "start": 1.72,
+      "end": 1.88,
+      "match": "exact"
+    },
+    {
+      "word": "tomorrow.",
+      "start": 1.88,
+      "end": 2.14,
+      "match": "exact"
+    },
+    {
+      "word": "For",
+      "start": 3.26,
+      "end": 3.74,
+      "match": "exact"
+    },
+    {
+      "word": "local",
+      "start": 3.74,
+      "end": 4.02,
+      "match": "exact"
+    },
+    {
+      "word": "laptops",
+      "start": 4.02,
+      "end": 4.38,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 4.38,
+      "end": 4.68,
+      "match": "exact"
+    },
+    {
+      "word": "single",
+      "start": 4.68,
+      "end": 4.94,
+      "match": "exact"
+    },
+    {
+      "word": "GPUs,",
+      "start": 4.94,
+      "end": 5.66,
+      "match": "exact"
+    },
+    {
+      "word": "start",
+      "start": 5.68,
+      "end": 5.92,
+      "match": "exact"
+    },
+    {
+      "word": "with",
+      "start": 5.92,
+      "end": 6.16,
+      "match": "exact"
+    },
+    {
+      "word": "GGUF",
+      "start": 6.16,
+      "end": 6.78,
+      "match": "exact"
+    },
+    {
+      "word": "Q",
+      "start": 6.78,
+      "end": 6.967,
+      "match": "exact"
+    },
+    {
+      "word": "four",
+      "start": 6.967,
+      "end": 7.153,
+      "match": "exact"
+    },
+    {
+      "word": "K",
+      "start": 7.153,
+      "end": 7.34,
+      "match": "exact"
+    },
+    {
+      "word": "medium,",
+      "start": 7.34,
+      "end": 7.68,
+      "match": "exact"
+    },
+    {
+      "word": "or",
+      "start": 7.84,
+      "end": 8.18,
+      "match": "exact"
+    },
+    {
+      "word": "step",
+      "start": 8.18,
+      "end": 8.36,
+      "match": "exact"
+    },
+    {
+      "word": "up",
+      "start": 8.36,
+      "end": 8.54,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 8.54,
+      "end": 8.68,
+      "match": "exact"
+    },
+    {
+      "word": "five",
+      "start": 8.68,
+      "end": 8.82,
+      "match": "exact"
+    },
+    {
+      "word": "or",
+      "start": 8.82,
+      "end": 8.98,
+      "match": "exact"
+    },
+    {
+      "word": "six",
+      "start": 8.98,
+      "end": 9.18,
+      "match": "exact"
+    },
+    {
+      "word": "bit",
+      "start": 9.18,
+      "end": 9.42,
+      "match": "exact"
+    },
+    {
+      "word": "if",
+      "start": 9.42,
+      "end": 9.58,
+      "match": "exact"
+    },
+    {
+      "word": "you",
+      "start": 9.58,
+      "end": 9.68,
+      "match": "exact"
+    },
+    {
+      "word": "have",
+      "start": 9.68,
+      "end": 9.82,
+      "match": "exact"
+    },
+    {
+      "word": "spare",
+      "start": 9.82,
+      "end": 10.02,
+      "match": "exact"
+    },
+    {
+      "word": "memory.",
+      "start": 10.02,
+      "end": 10.34,
+      "match": "exact"
+    },
+    {
+      "word": "For",
+      "start": 10.9,
+      "end": 11.38,
+      "match": "exact"
+    },
+    {
+      "word": "high",
+      "start": 11.38,
+      "end": 11.52,
+      "match": "exact"
+    },
+    {
+      "word": "traffic",
+      "start": 11.52,
+      "end": 11.78,
+      "match": "exact"
+    },
+    {
+      "word": "cloud",
+      "start": 11.78,
+      "end": 12.08,
+      "match": "exact"
+    },
+    {
+      "word": "APIs",
+      "start": 12.08,
+      "end": 12.48,
+      "match": "exact"
+    },
+    {
+      "word": "on",
+      "start": 12.48,
+      "end": 12.92,
+      "match": "exact"
+    },
+    {
+      "word": "modern",
+      "start": 12.92,
+      "end": 13.2,
+      "match": "exact"
+    },
+    {
+      "word": "GPUs,",
+      "start": 13.2,
+      "end": 13.92,
+      "match": "exact"
+    },
+    {
+      "word": "reach",
+      "start": 13.94,
+      "end": 14.14,
+      "match": "exact"
+    },
+    {
+      "word": "for",
+      "start": 14.14,
+      "end": 14.3,
+      "match": "exact"
+    },
+    {
+      "word": "native",
+      "start": 14.3,
+      "end": 14.56,
+      "match": "exact"
+    },
+    {
+      "word": "eight",
+      "start": 14.56,
+      "end": 14.8,
+      "match": "exact"
+    },
+    {
+      "word": "bit",
+      "start": 14.8,
+      "end": 14.98,
+      "match": "exact"
+    },
+    {
+      "word": "float",
+      "start": 14.98,
+      "end": 15.22,
+      "match": "exact"
+    },
+    {
+      "word": "or",
+      "start": 15.22,
+      "end": 15.48,
+      "match": "exact"
+    },
+    {
+      "word": "AWQ,",
+      "start": 15.48,
+      "end": 15.92,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 16.16,
+      "end": 16.6,
+      "match": "exact"
+    },
+    {
+      "word": "turn",
+      "start": 16.6,
+      "end": 16.76,
+      "match": "exact"
+    },
+    {
+      "word": "on",
+      "start": 16.76,
+      "end": 16.96,
+      "match": "exact"
+    },
+    {
+      "word": "eight",
+      "start": 16.96,
+      "end": 17.18,
+      "match": "exact"
+    },
+    {
+      "word": "bit",
+      "start": 17.18,
+      "end": 17.38,
+      "match": "exact"
+    },
+    {
+      "word": "key",
+      "start": 17.38,
+      "end": 17.56,
+      "match": "exact"
+    },
+    {
+      "word": "value",
+      "start": 17.56,
+      "end": 17.78,
+      "match": "exact"
+    },
+    {
+      "word": "cache",
+      "start": 17.78,
+      "end": 18.12,
+      "match": "exact"
+    },
+    {
+      "word": "whenever",
+      "start": 18.12,
+      "end": 18.5,
+      "match": "exact"
+    },
+    {
+      "word": "long",
+      "start": 18.5,
+      "end": 18.8,
+      "match": "exact"
+    },
+    {
+      "word": "contexts",
+      "start": 18.8,
+      "end": 19.34,
+      "match": "exact"
+    },
+    {
+      "word": "start",
+      "start": 19.34,
+      "end": 19.6,
+      "match": "exact"
+    },
+    {
+      "word": "crowding",
+      "start": 19.6,
+      "end": 19.96,
+      "match": "exact"
+    },
+    {
+      "word": "your",
+      "start": 19.96,
+      "end": 20.06,
+      "match": "exact"
+    },
+    {
+      "word": "memory.",
+      "start": 20.06,
+      "end": 20.28,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "So",
+      "start": 0.0,
+      "end": 0.34
+    },
+    {
+      "word": "here",
+      "start": 0.34,
+      "end": 0.48
+    },
+    {
+      "word": "is",
+      "start": 0.48,
+      "end": 0.64
+    },
+    {
+      "word": "the",
+      "start": 0.64,
+      "end": 0.74
+    },
+    {
+      "word": "simple",
+      "start": 0.74,
+      "end": 1.02
+    },
+    {
+      "word": "cheat",
+      "start": 1.02,
+      "end": 1.24
+    },
+    {
+      "word": "sheet",
+      "start": 1.24,
+      "end": 1.44
+    },
+    {
+      "word": "you",
+      "start": 1.44,
+      "end": 1.62
+    },
+    {
+      "word": "can",
+      "start": 1.62,
+      "end": 1.72
+    },
+    {
+      "word": "use",
+      "start": 1.72,
+      "end": 1.88
+    },
+    {
+      "word": "tomorrow.",
+      "start": 1.88,
+      "end": 2.14
+    },
+    {
+      "word": "For",
+      "start": 3.26,
+      "end": 3.74
+    },
+    {
+      "word": "local",
+      "start": 3.74,
+      "end": 4.02
+    },
+    {
+      "word": "laptops",
+      "start": 4.02,
+      "end": 4.38
+    },
+    {
+      "word": "and",
+      "start": 4.38,
+      "end": 4.68
+    },
+    {
+      "word": "single",
+      "start": 4.68,
+      "end": 4.94
+    },
+    {
+      "word": "GPUs,",
+      "start": 4.94,
+      "end": 5.66
+    },
+    {
+      "word": "start",
+      "start": 5.68,
+      "end": 5.92
+    },
+    {
+      "word": "with",
+      "start": 5.92,
+      "end": 6.16
+    },
+    {
+      "word": "GGUF",
+      "start": 6.16,
+      "end": 6.78
+    },
+    {
+      "word": "-Q4K",
+      "start": 6.78,
+      "end": 7.34
+    },
+    {
+      "word": "Medium,",
+      "start": 7.34,
+      "end": 7.68
+    },
+    {
+      "word": "or",
+      "start": 7.84,
+      "end": 8.18
+    },
+    {
+      "word": "step",
+      "start": 8.18,
+      "end": 8.36
+    },
+    {
+      "word": "up",
+      "start": 8.36,
+      "end": 8.54
+    },
+    {
+      "word": "to",
+      "start": 8.54,
+      "end": 8.68
+    },
+    {
+      "word": "5",
+      "start": 8.68,
+      "end": 8.82
+    },
+    {
+      "word": "or",
+      "start": 8.82,
+      "end": 8.98
+    },
+    {
+      "word": "6",
+      "start": 8.98,
+      "end": 9.18
+    },
+    {
+      "word": "-bit",
+      "start": 9.18,
+      "end": 9.42
+    },
+    {
+      "word": "if",
+      "start": 9.42,
+      "end": 9.58
+    },
+    {
+      "word": "you",
+      "start": 9.58,
+      "end": 9.68
+    },
+    {
+      "word": "have",
+      "start": 9.68,
+      "end": 9.82
+    },
+    {
+      "word": "spare",
+      "start": 9.82,
+      "end": 10.02
+    },
+    {
+      "word": "memory.",
+      "start": 10.02,
+      "end": 10.34
+    },
+    {
+      "word": "For",
+      "start": 10.9,
+      "end": 11.38
+    },
+    {
+      "word": "high",
+      "start": 11.38,
+      "end": 11.52
+    },
+    {
+      "word": "traffic",
+      "start": 11.52,
+      "end": 11.78
+    },
+    {
+      "word": "cloud",
+      "start": 11.78,
+      "end": 12.08
+    },
+    {
+      "word": "APIs",
+      "start": 12.08,
+      "end": 12.48
+    },
+    {
+      "word": "on",
+      "start": 12.48,
+      "end": 12.92
+    },
+    {
+      "word": "modern",
+      "start": 12.92,
+      "end": 13.2
+    },
+    {
+      "word": "GPUs,",
+      "start": 13.2,
+      "end": 13.92
+    },
+    {
+      "word": "reach",
+      "start": 13.94,
+      "end": 14.14
+    },
+    {
+      "word": "for",
+      "start": 14.14,
+      "end": 14.3
+    },
+    {
+      "word": "native",
+      "start": 14.3,
+      "end": 14.56
+    },
+    {
+      "word": "8",
+      "start": 14.56,
+      "end": 14.8
+    },
+    {
+      "word": "-bit",
+      "start": 14.8,
+      "end": 14.98
+    },
+    {
+      "word": "float",
+      "start": 14.98,
+      "end": 15.22
+    },
+    {
+      "word": "or",
+      "start": 15.22,
+      "end": 15.48
+    },
+    {
+      "word": "AWQ,",
+      "start": 15.48,
+      "end": 15.92
+    },
+    {
+      "word": "and",
+      "start": 16.16,
+      "end": 16.6
+    },
+    {
+      "word": "turn",
+      "start": 16.6,
+      "end": 16.76
+    },
+    {
+      "word": "on",
+      "start": 16.76,
+      "end": 16.96
+    },
+    {
+      "word": "8",
+      "start": 16.96,
+      "end": 17.18
+    },
+    {
+      "word": "-bit",
+      "start": 17.18,
+      "end": 17.38
+    },
+    {
+      "word": "key",
+      "start": 17.38,
+      "end": 17.56
+    },
+    {
+      "word": "value",
+      "start": 17.56,
+      "end": 17.78
+    },
+    {
+      "word": "cache",
+      "start": 17.78,
+      "end": 18.12
+    },
+    {
+      "word": "whenever",
+      "start": 18.12,
+      "end": 18.5
+    },
+    {
+      "word": "long",
+      "start": 18.5,
+      "end": 18.8
+    },
+    {
+      "word": "contexts",
+      "start": 18.8,
+      "end": 19.34
+    },
+    {
+      "word": "start",
+      "start": 19.34,
+      "end": 19.6
+    },
+    {
+      "word": "crowding",
+      "start": 19.6,
+      "end": 19.96
+    },
+    {
+      "word": "your",
+      "start": 19.96,
+      "end": 20.06
+    },
+    {
+      "word": "memory.",
+      "start": 20.06,
+      "end": 20.28
+    }
+  ]
+}

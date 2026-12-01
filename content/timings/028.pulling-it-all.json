@@ -1,0 +1,708 @@
+{
+  "audio": "028.pulling-it-all.mp3",
+  "paragraph": 28,
+  "text": "Pulling it all together, three mental models explain almost all of AI quantization. First, text generation is throttled by memory bandwidth, so smaller weights make models both lighter and faster. Second, outliers are the true enemy, and techniques like block scaling, SmoothQuant, and AWQ exist specifically to tame them. Third, match your format to your hardware and always test on real tasks.",
+  "transcript": "Pulling it all together, three mental models explain almost all of AI quantization. First, text generation is throttled by memory bandwidth, so smaller weights make models both lighter and faster. Second, outliers are the true enemy, and techniques like block scaling, smooth quant, and AWQ exist specifically to tame them. Third, match your format to your hardware and always test on real tasks.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 0
+    }
+  ],
+  "duration": 20.96,
+  "failed_words": 0,
+  "failures": [],
+  "extra_heard": [],
+  "words": [
+    {
+      "word": "Pulling",
+      "start": 0.0,
+      "end": 0.44,
+      "match": "exact"
+    },
+    {
+      "word": "it",
+      "start": 0.44,
+      "end": 0.5,
+      "match": "exact"
+    },
+    {
+      "word": "all",
+      "start": 0.5,
+      "end": 0.58,
+      "match": "exact"
+    },
+    {
+      "word": "together,",
+      "start": 0.58,
+      "end": 0.84,
+      "match": "exact"
+    },
+    {
+      "word": "three",
+      "start": 1.14,
+      "end": 1.44,
+      "match": "exact"
+    },
+    {
+      "word": "mental",
+      "start": 1.44,
+      "end": 1.7,
+      "match": "exact"
+    },
+    {
+      "word": "models",
+      "start": 1.7,
+      "end": 2.0,
+      "match": "exact"
+    },
+    {
+      "word": "explain",
+      "start": 2.0,
+      "end": 2.36,
+      "match": "exact"
+    },
+    {
+      "word": "almost",
+      "start": 2.36,
+      "end": 2.66,
+      "match": "exact"
+    },
+    {
+      "word": "all",
+      "start": 2.66,
+      "end": 3.02,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 3.02,
+      "end": 3.28,
+      "match": "exact"
+    },
+    {
+      "word": "AI",
+      "start": 3.28,
+      "end": 3.44,
+      "match": "exact"
+    },
+    {
+      "word": "quantization.",
+      "start": 3.44,
+      "end": 3.94,
+      "match": "exact"
+    },
+    {
+      "word": "First,",
+      "start": 4.56,
+      "end": 5.08,
+      "match": "exact"
+    },
+    {
+      "word": "text",
+      "start": 5.32,
+      "end": 5.58,
+      "match": "exact"
+    },
+    {
+      "word": "generation",
+      "start": 5.58,
+      "end": 5.84,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 5.84,
+      "end": 6.18,
+      "match": "exact"
+    },
+    {
+      "word": "throttled",
+      "start": 6.18,
+      "end": 6.52,
+      "match": "exact"
+    },
+    {
+      "word": "by",
+      "start": 6.52,
+      "end": 6.66,
+      "match": "exact"
+    },
+    {
+      "word": "memory",
+      "start": 6.66,
+      "end": 6.9,
+      "match": "exact"
+    },
+    {
+      "word": "bandwidth,",
+      "start": 6.9,
+      "end": 7.26,
+      "match": "exact"
+    },
+    {
+      "word": "so",
+      "start": 7.48,
+      "end": 7.7,
+      "match": "exact"
+    },
+    {
+      "word": "smaller",
+      "start": 7.7,
+      "end": 8.02,
+      "match": "exact"
+    },
+    {
+      "word": "weights",
+      "start": 8.02,
+      "end": 8.3,
+      "match": "exact"
+    },
+    {
+      "word": "make",
+      "start": 8.3,
+      "end": 8.5,
+      "match": "exact"
+    },
+    {
+      "word": "models",
+      "start": 8.5,
+      "end": 8.84,
+      "match": "exact"
+    },
+    {
+      "word": "both",
+      "start": 8.84,
+      "end": 9.08,
+      "match": "exact"
+    },
+    {
+      "word": "lighter",
+      "start": 9.08,
+      "end": 9.38,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 9.38,
+      "end": 9.48,
+      "match": "exact"
+    },
+    {
+      "word": "faster.",
+      "start": 9.48,
+      "end": 9.78,
+      "match": "exact"
+    },
+    {
+      "word": "Second,",
+      "start": 10.16,
+      "end": 10.68,
+      "match": "exact"
+    },
+    {
+      "word": "outliers",
+      "start": 10.9,
+      "end": 11.4,
+      "match": "exact"
+    },
+    {
+      "word": "are",
+      "start": 11.4,
+      "end": 11.54,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 11.54,
+      "end": 11.6,
+      "match": "exact"
+    },
+    {
+      "word": "true",
+      "start": 11.6,
+      "end": 11.76,
+      "match": "exact"
+    },
+    {
+      "word": "enemy,",
+      "start": 11.76,
+      "end": 12.04,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 12.2,
+      "end": 12.48,
+      "match": "exact"
+    },
+    {
+      "word": "techniques",
+      "start": 12.48,
+      "end": 12.8,
+      "match": "exact"
+    },
+    {
+      "word": "like",
+      "start": 12.8,
+      "end": 13.04,
+      "match": "exact"
+    },
+    {
+      "word": "block",
+      "start": 13.04,
+      "end": 13.26,
+      "match": "exact"
+    },
+    {
+      "word": "scaling,",
+      "start": 13.26,
+      "end": 13.52,
+      "match": "exact"
+    },
+    {
+      "word": "SmoothQuant,",
+      "start": 13.82,
+      "end": 14.32,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 14.52,
+      "end": 14.66,
+      "match": "exact"
+    },
+    {
+      "word": "AWQ",
+      "start": 14.66,
+      "end": 15.12,
+      "match": "exact"
+    },
+    {
+      "word": "exist",
+      "start": 15.12,
+      "end": 15.5,
+      "match": "exact"
+    },
+    {
+      "word": "specifically",
+      "start": 15.5,
+      "end": 15.98,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 15.98,
+      "end": 16.22,
+      "match": "exact"
+    },
+    {
+      "word": "tame",
+      "start": 16.22,
+      "end": 16.42,
+      "match": "exact"
+    },
+    {
+      "word": "them.",
+      "start": 16.42,
+      "end": 16.6,
+      "match": "exact"
+    },
+    {
+      "word": "Third,",
+      "start": 16.88,
+      "end": 17.32,
+      "match": "exact"
+    },
+    {
+      "word": "match",
+      "start": 17.5,
+      "end": 17.92,
+      "match": "exact"
+    },
+    {
+      "word": "your",
+      "start": 17.92,
+      "end": 18.06,
+      "match": "exact"
+    },
+    {
+      "word": "format",
+      "start": 18.06,
+      "end": 18.36,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 18.36,
+      "end": 18.5,
+      "match": "exact"
+    },
+    {
+      "word": "your",
+      "start": 18.5,
+      "end": 18.58,
+      "match": "exact"
+    },
+    {
+      "word": "hardware",
+      "start": 18.58,
+      "end": 18.94,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 18.94,
+      "end": 19.2,
+      "match": "exact"
+    },
+    {
+      "word": "always",
+      "start": 19.2,
+      "end": 19.44,
+      "match": "exact"
+    },
+    {
+      "word": "test",
+      "start": 19.44,
+      "end": 19.74,
+      "match": "exact"
+    },
+    {
+      "word": "on",
+      "start": 19.74,
+      "end": 19.96,
+      "match": "exact"
+    },
+    {
+      "word": "real",
+      "start": 19.96,
+      "end": 20.08,
+      "match": "exact"
+    },
+    {
+      "word": "tasks.",
+      "start": 20.08,
+      "end": 20.32,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "Pulling",
+      "start": 0.0,
+      "end": 0.44
+    },
+    {
+      "word": "it",
+      "start": 0.44,
+      "end": 0.5
+    },
+    {
+      "word": "all",
+      "start": 0.5,
+      "end": 0.58
+    },
+    {
+      "word": "together,",
+      "start": 0.58,
+      "end": 0.84
+    },
+    {
+      "word": "three",
+      "start": 1.14,
+      "end": 1.44
+    },
+    {
+      "word": "mental",
+      "start": 1.44,
+      "end": 1.7
+    },
+    {
+      "word": "models",
+      "start": 1.7,
+      "end": 2.0
+    },
+    {
+      "word": "explain",
+      "start": 2.0,
+      "end": 2.36
+    },
+    {
+      "word": "almost",
+      "start": 2.36,
+      "end": 2.66
+    },
+    {
+      "word": "all",
+      "start": 2.66,
+      "end": 3.02
+    },
+    {
+      "word": "of",
+      "start": 3.02,
+      "end": 3.28
+    },
+    {
+      "word": "AI",
+      "start": 3.28,
+      "end": 3.44
+    },
+    {
+      "word": "quantization.",
+      "start": 3.44,
+      "end": 3.94
+    },
+    {
+      "word": "First,",
+      "start": 4.56,
+      "end": 5.08
+    },
+    {
+      "word": "text",
+      "start": 5.32,
+      "end": 5.58
+    },
+    {
+      "word": "generation",
+      "start": 5.58,
+      "end": 5.84
+    },
+    {
+      "word": "is",
+      "start": 5.84,
+      "end": 6.18
+    },
+    {
+      "word": "throttled",
+      "start": 6.18,
+      "end": 6.52
+    },
+    {
+      "word": "by",
+      "start": 6.52,
+      "end": 6.66
+    },
+    {
+      "word": "memory",
+      "start": 6.66,
+      "end": 6.9
+    },
+    {
+      "word": "bandwidth,",
+      "start": 6.9,
+      "end": 7.26
+    },
+    {
+      "word": "so",
+      "start": 7.48,
+      "end": 7.7
+    },
+    {
+      "word": "smaller",
+      "start": 7.7,
+      "end": 8.02
+    },
+    {
+      "word": "weights",
+      "start": 8.02,
+      "end": 8.3
+    },
+    {
+      "word": "make",
+      "start": 8.3,
+      "end": 8.5
+    },
+    {
+      "word": "models",
+      "start": 8.5,
+      "end": 8.84
+    },
+    {
+      "word": "both",
+      "start": 8.84,
+      "end": 9.08
+    },
+    {
+      "word": "lighter",
+      "start": 9.08,
+      "end": 9.38
+    },
+    {
+      "word": "and",
+      "start": 9.38,
+      "end": 9.48
+    },
+    {
+      "word": "faster.",
+      "start": 9.48,
+      "end": 9.78
+    },
+    {
+      "word": "Second,",
+      "start": 10.16,
+      "end": 10.68
+    },
+    {
+      "word": "outliers",
+      "start": 10.9,
+      "end": 11.4
+    },
+    {
+      "word": "are",
+      "start": 11.4,
+      "end": 11.54
+    },
+    {
+      "word": "the",
+      "start": 11.54,
+      "end": 11.6
+    },
+    {
+      "word": "true",
+      "start": 11.6,
+      "end": 11.76
+    },
+    {
+      "word": "enemy,",
+      "start": 11.76,
+      "end": 12.04
+    },
+    {
+      "word": "and",
+      "start": 12.2,
+      "end": 12.48
+    },
+    {
+      "word": "techniques",
+      "start": 12.48,
+      "end": 12.8
+    },
+    {
+      "word": "like",
+      "start": 12.8,
+      "end": 13.04
+    },
+    {
+      "word": "block",
+      "start": 13.04,
+      "end": 13.26
+    },
+    {
+      "word": "scaling,",
+      "start": 13.26,
+      "end": 13.52
+    },
+    {
+      "word": "smooth",
+      "start": 13.82,
+      "end": 14.06
+    },
+    {
+      "word": "quant,",
+      "start": 14.06,
+      "end": 14.32
+    },
+    {
+      "word": "and",
+      "start": 14.52,
+      "end": 14.66
+    },
+    {
+      "word": "AWQ",
+      "start": 14.66,
+      "end": 15.12
+    },
+    {
+      "word": "exist",
+      "start": 15.12,
+      "end": 15.5
+    },
+    {
+      "word": "specifically",
+      "start": 15.5,
+      "end": 15.98
+    },
+    {
+      "word": "to",
+      "start": 15.98,
+      "end": 16.22
+    },
+    {
+      "word": "tame",
+      "start": 16.22,
+      "end": 16.42
+    },
+    {
+      "word": "them.",
+      "start": 16.42,
+      "end": 16.6
+    },
+    {
+      "word": "Third,",
+      "start": 16.88,
+      "end": 17.32
+    },
+    {
+      "word": "match",
+      "start": 17.5,
+      "end": 17.92
+    },
+    {
+      "word": "your",
+      "start": 17.92,
+      "end": 18.06
+    },
+    {
+      "word": "format",
+      "start": 18.06,
+      "end": 18.36
+    },
+    {
+      "word": "to",
+      "start": 18.36,
+      "end": 18.5
+    },
+    {
+      "word": "your",
+      "start": 18.5,
+      "end": 18.58
+    },
+    {
+      "word": "hardware",
+      "start": 18.58,
+      "end": 18.94
+    },
+    {
+      "word": "and",
+      "start": 18.94,
+      "end": 19.2
+    },
+    {
+      "word": "always",
+      "start": 19.2,
+      "end": 19.44
+    },
+    {
+      "word": "test",
+      "start": 19.44,
+      "end": 19.74
+    },
+    {
+      "word": "on",
+      "start": 19.74,
+      "end": 19.96
+    },
+    {
+      "word": "real",
+      "start": 19.96,
+      "end": 20.08
+    },
+    {
+      "word": "tasks.",
+      "start": 20.08,
+      "end": 20.32
+    }
+  ]
+}

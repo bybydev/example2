@@ -1,0 +1,676 @@
+{
+  "audio": "022.fortunately-you-can.mp3",
+  "paragraph": 22,
+  "text": "Fortunately, you can quantize the key value cache too. Compressing cached keys and values from sixteen bit floats down to eight bit or even four bit cuts that growing context footprint in half or better, with minimal accuracy loss. In production serving, pairing quantized weights with a quantized cache unlocks far longer conversations and much higher user concurrency.",
+  "transcript": "Fortunately, you can quantize the key value cache too, compressing cache keys and values from 16-bit floats down to 8-bit or even 4-bit cuts, the growing context footprint in half or better, with minimal accuracy loss. In production serving, pairing quantized weights with a quantized cache unlocks far longer conversations and much higher user concurrency.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 2
+    }
+  ],
+  "duration": 18.56,
+  "failed_words": 2,
+  "failures": [
+    {
+      "index": 10,
+      "word": "cached",
+      "match": "approx",
+      "heard": "cache",
+      "start": 3.74
+    },
+    {
+      "index": 27,
+      "word": "that",
+      "match": "approx",
+      "heard": "the",
+      "start": 7.84
+    }
+  ],
+  "extra_heard": [],
+  "words": [
+    {
+      "word": "Fortunately,",
+      "start": 0.0,
+      "end": 0.58,
+      "match": "exact"
+    },
+    {
+      "word": "you",
+      "start": 0.72,
+      "end": 1.02,
+      "match": "exact"
+    },
+    {
+      "word": "can",
+      "start": 1.02,
+      "end": 1.14,
+      "match": "exact"
+    },
+    {
+      "word": "quantize",
+      "start": 1.14,
+      "end": 1.64,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 1.64,
+      "end": 1.74,
+      "match": "exact"
+    },
+    {
+      "word": "key",
+      "start": 1.74,
+      "end": 1.86,
+      "match": "exact"
+    },
+    {
+      "word": "value",
+      "start": 1.86,
+      "end": 2.08,
+      "match": "exact"
+    },
+    {
+      "word": "cache",
+      "start": 2.08,
+      "end": 2.36,
+      "match": "exact"
+    },
+    {
+      "word": "too.",
+      "start": 2.36,
+      "end": 2.66,
+      "match": "exact"
+    },
+    {
+      "word": "Compressing",
+      "start": 2.82,
+      "end": 3.74,
+      "match": "exact"
+    },
+    {
+      "word": "cached",
+      "start": 3.74,
+      "end": 3.86,
+      "match": "approx",
+      "heard": "cache"
+    },
+    {
+      "word": "keys",
+      "start": 3.86,
+      "end": 4.22,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 4.22,
+      "end": 4.4,
+      "match": "exact"
+    },
+    {
+      "word": "values",
+      "start": 4.4,
+      "end": 4.74,
+      "match": "exact"
+    },
+    {
+      "word": "from",
+      "start": 4.74,
+      "end": 4.96,
+      "match": "exact"
+    },
+    {
+      "word": "sixteen",
+      "start": 4.96,
+      "end": 5.3,
+      "match": "exact"
+    },
+    {
+      "word": "bit",
+      "start": 5.3,
+      "end": 5.56,
+      "match": "exact"
+    },
+    {
+      "word": "floats",
+      "start": 5.56,
+      "end": 5.76,
+      "match": "exact"
+    },
+    {
+      "word": "down",
+      "start": 5.76,
+      "end": 6.1,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 6.1,
+      "end": 6.28,
+      "match": "exact"
+    },
+    {
+      "word": "eight",
+      "start": 6.28,
+      "end": 6.44,
+      "match": "exact"
+    },
+    {
+      "word": "bit",
+      "start": 6.44,
+      "end": 6.74,
+      "match": "exact"
+    },
+    {
+      "word": "or",
+      "start": 6.74,
+      "end": 6.8,
+      "match": "exact"
+    },
+    {
+      "word": "even",
+      "start": 6.8,
+      "end": 6.94,
+      "match": "exact"
+    },
+    {
+      "word": "four",
+      "start": 6.94,
+      "end": 7.22,
+      "match": "exact"
+    },
+    {
+      "word": "bit",
+      "start": 7.22,
+      "end": 7.38,
+      "match": "exact"
+    },
+    {
+      "word": "cuts",
+      "start": 7.38,
+      "end": 7.7,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 7.84,
+      "end": 8.16,
+      "match": "approx",
+      "heard": "the"
+    },
+    {
+      "word": "growing",
+      "start": 8.16,
+      "end": 8.38,
+      "match": "exact"
+    },
+    {
+      "word": "context",
+      "start": 8.38,
+      "end": 8.78,
+      "match": "exact"
+    },
+    {
+      "word": "footprint",
+      "start": 8.78,
+      "end": 9.16,
+      "match": "exact"
+    },
+    {
+      "word": "in",
+      "start": 9.16,
+      "end": 9.4,
+      "match": "exact"
+    },
+    {
+      "word": "half",
+      "start": 9.4,
+      "end": 9.54,
+      "match": "exact"
+    },
+    {
+      "word": "or",
+      "start": 9.54,
+      "end": 9.7,
+      "match": "exact"
+    },
+    {
+      "word": "better,",
+      "start": 9.7,
+      "end": 9.92,
+      "match": "exact"
+    },
+    {
+      "word": "with",
+      "start": 10.02,
+      "end": 10.32,
+      "match": "exact"
+    },
+    {
+      "word": "minimal",
+      "start": 10.32,
+      "end": 10.56,
+      "match": "exact"
+    },
+    {
+      "word": "accuracy",
+      "start": 10.56,
+      "end": 10.9,
+      "match": "exact"
+    },
+    {
+      "word": "loss.",
+      "start": 10.9,
+      "end": 11.26,
+      "match": "exact"
+    },
+    {
+      "word": "In",
+      "start": 11.62,
+      "end": 12.14,
+      "match": "exact"
+    },
+    {
+      "word": "production",
+      "start": 12.14,
+      "end": 12.44,
+      "match": "exact"
+    },
+    {
+      "word": "serving,",
+      "start": 12.44,
+      "end": 12.76,
+      "match": "exact"
+    },
+    {
+      "word": "pairing",
+      "start": 12.98,
+      "end": 13.38,
+      "match": "exact"
+    },
+    {
+      "word": "quantized",
+      "start": 13.38,
+      "end": 13.88,
+      "match": "exact"
+    },
+    {
+      "word": "weights",
+      "start": 13.88,
+      "end": 14.1,
+      "match": "exact"
+    },
+    {
+      "word": "with",
+      "start": 14.1,
+      "end": 14.3,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 14.3,
+      "end": 14.34,
+      "match": "exact"
+    },
+    {
+      "word": "quantized",
+      "start": 14.34,
+      "end": 14.78,
+      "match": "exact"
+    },
+    {
+      "word": "cache",
+      "start": 14.78,
+      "end": 15.0,
+      "match": "exact"
+    },
+    {
+      "word": "unlocks",
+      "start": 15.0,
+      "end": 15.58,
+      "match": "exact"
+    },
+    {
+      "word": "far",
+      "start": 15.58,
+      "end": 15.76,
+      "match": "exact"
+    },
+    {
+      "word": "longer",
+      "start": 15.76,
+      "end": 16.08,
+      "match": "exact"
+    },
+    {
+      "word": "conversations",
+      "start": 16.08,
+      "end": 16.52,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 16.52,
+      "end": 16.98,
+      "match": "exact"
+    },
+    {
+      "word": "much",
+      "start": 16.98,
+      "end": 17.16,
+      "match": "exact"
+    },
+    {
+      "word": "higher",
+      "start": 17.16,
+      "end": 17.38,
+      "match": "exact"
+    },
+    {
+      "word": "user",
+      "start": 17.38,
+      "end": 17.64,
+      "match": "exact"
+    },
+    {
+      "word": "concurrency.",
+      "start": 17.64,
+      "end": 18.24,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "Fortunately,",
+      "start": 0.0,
+      "end": 0.58
+    },
+    {
+      "word": "you",
+      "start": 0.72,
+      "end": 1.02
+    },
+    {
+      "word": "can",
+      "start": 1.02,
+      "end": 1.14
+    },
+    {
+      "word": "quantize",
+      "start": 1.14,
+      "end": 1.64
+    },
+    {
+      "word": "the",
+      "start": 1.64,
+      "end": 1.74
+    },
+    {
+      "word": "key",
+      "start": 1.74,
+      "end": 1.86
+    },
+    {
+      "word": "value",
+      "start": 1.86,
+      "end": 2.08
+    },
+    {
+      "word": "cache",
+      "start": 2.08,
+      "end": 2.36
+    },
+    {
+      "word": "too,",
+      "start": 2.36,
+      "end": 2.66
+    },
+    {
+      "word": "compressing",
+      "start": 2.82,
+      "end": 3.74
+    },
+    {
+      "word": "cache",
+      "start": 3.74,
+      "end": 3.86
+    },
+    {
+      "word": "keys",
+      "start": 3.86,
+      "end": 4.22
+    },
+    {
+      "word": "and",
+      "start": 4.22,
+      "end": 4.4
+    },
+    {
+      "word": "values",
+      "start": 4.4,
+      "end": 4.74
+    },
+    {
+      "word": "from",
+      "start": 4.74,
+      "end": 4.96
+    },
+    {
+      "word": "16",
+      "start": 4.96,
+      "end": 5.3
+    },
+    {
+      "word": "-bit",
+      "start": 5.3,
+      "end": 5.56
+    },
+    {
+      "word": "floats",
+      "start": 5.56,
+      "end": 5.76
+    },
+    {
+      "word": "down",
+      "start": 5.76,
+      "end": 6.1
+    },
+    {
+      "word": "to",
+      "start": 6.1,
+      "end": 6.28
+    },
+    {
+      "word": "8",
+      "start": 6.28,
+      "end": 6.44
+    },
+    {
+      "word": "-bit",
+      "start": 6.44,
+      "end": 6.74
+    },
+    {
+      "word": "or",
+      "start": 6.74,
+      "end": 6.8
+    },
+    {
+      "word": "even",
+      "start": 6.8,
+      "end": 6.94
+    },
+    {
+      "word": "4",
+      "start": 6.94,
+      "end": 7.22
+    },
+    {
+      "word": "-bit",
+      "start": 7.22,
+      "end": 7.38
+    },
+    {
+      "word": "cuts,",
+      "start": 7.38,
+      "end": 7.7
+    },
+    {
+      "word": "the",
+      "start": 7.84,
+      "end": 8.16
+    },
+    {
+      "word": "growing",
+      "start": 8.16,
+      "end": 8.38
+    },
+    {
+      "word": "context",
+      "start": 8.38,
+      "end": 8.78
+    },
+    {
+      "word": "footprint",
+      "start": 8.78,
+      "end": 9.16
+    },
+    {
+      "word": "in",
+      "start": 9.16,
+      "end": 9.4
+    },
+    {
+      "word": "half",
+      "start": 9.4,
+      "end": 9.54
+    },
+    {
+      "word": "or",
+      "start": 9.54,
+      "end": 9.7
+    },
+    {
+      "word": "better,",
+      "start": 9.7,
+      "end": 9.92
+    },
+    {
+      "word": "with",
+      "start": 10.02,
+      "end": 10.32
+    },
+    {
+      "word": "minimal",
+      "start": 10.32,
+      "end": 10.56
+    },
+    {
+      "word": "accuracy",
+      "start": 10.56,
+      "end": 10.9
+    },
+    {
+      "word": "loss.",
+      "start": 10.9,
+      "end": 11.26
+    },
+    {
+      "word": "In",
+      "start": 11.62,
+      "end": 12.14
+    },
+    {
+      "word": "production",
+      "start": 12.14,
+      "end": 12.44
+    },
+    {
+      "word": "serving,",
+      "start": 12.44,
+      "end": 12.76
+    },
+    {
+      "word": "pairing",
+      "start": 12.98,
+      "end": 13.38
+    },
+    {
+      "word": "quantized",
+      "start": 13.38,
+      "end": 13.88
+    },
+    {
+      "word": "weights",
+      "start": 13.88,
+      "end": 14.1
+    },
+    {
+      "word": "with",
+      "start": 14.1,
+      "end": 14.3
+    },
+    {
+      "word": "a",
+      "start": 14.3,
+      "end": 14.34
+    },
+    {
+      "word": "quantized",
+      "start": 14.34,
+      "end": 14.78
+    },
+    {
+      "word": "cache",
+      "start": 14.78,
+      "end": 15.0
+    },
+    {
+      "word": "unlocks",
+      "start": 15.0,
+      "end": 15.58
+    },
+    {
+      "word": "far",
+      "start": 15.58,
+      "end": 15.76
+    },
+    {
+      "word": "longer",
+      "start": 15.76,
+      "end": 16.08
+    },
+    {
+      "word": "conversations",
+      "start": 16.08,
+      "end": 16.52
+    },
+    {
+      "word": "and",
+      "start": 16.52,
+      "end": 16.98
+    },
+    {
+      "word": "much",
+      "start": 16.98,
+      "end": 17.16
+    },
+    {
+      "word": "higher",
+      "start": 17.16,
+      "end": 17.38
+    },
+    {
+      "word": "user",
+      "start": 17.38,
+      "end": 17.64
+    },
+    {
+      "word": "concurrency.",
+      "start": 17.64,
+      "end": 18.24
+    }
+  ]
+}

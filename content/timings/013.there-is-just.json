@@ -1,0 +1,682 @@
+{
+  "audio": "013.there-is-just.mp3",
+  "paragraph": 13,
+  "text": "There is just one massive problem that ruins naive quantization: outliers. Imagine ninety nine percent of your weights sit gently between minus one and plus one, except for a single rogue value sitting out at twenty four. To avoid clipping that lone outlier, the scale factor stretches wildly, squashing all your normal weights into just two buckets and destroying output quality.",
+  "transcript": "There is just one massive problem that ruins naive quantization, outliers. Imagine 99% of your weights sit gently between minus 1 and plus 1, except for a single rogue value sitting out at 24. To avoid clipping that lone outlier, the scale factor stretches wildly, squashing all your normal weights into just two buckets and destroying output quality.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 0
+    }
+  ],
+  "duration": 21.56,
+  "failed_words": 0,
+  "failures": [],
+  "extra_heard": [],
+  "words": [
+    {
+      "word": "There",
+      "start": 0.0,
+      "end": 0.3,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 0.3,
+      "end": 0.4,
+      "match": "exact"
+    },
+    {
+      "word": "just",
+      "start": 0.4,
+      "end": 0.54,
+      "match": "exact"
+    },
+    {
+      "word": "one",
+      "start": 0.54,
+      "end": 0.78,
+      "match": "exact"
+    },
+    {
+      "word": "massive",
+      "start": 0.78,
+      "end": 1.22,
+      "match": "exact"
+    },
+    {
+      "word": "problem",
+      "start": 1.22,
+      "end": 1.54,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 1.54,
+      "end": 2.02,
+      "match": "exact"
+    },
+    {
+      "word": "ruins",
+      "start": 2.02,
+      "end": 2.36,
+      "match": "exact"
+    },
+    {
+      "word": "naive",
+      "start": 2.36,
+      "end": 2.7,
+      "match": "exact"
+    },
+    {
+      "word": "quantization:",
+      "start": 2.7,
+      "end": 3.34,
+      "match": "exact"
+    },
+    {
+      "word": "outliers.",
+      "start": 3.66,
+      "end": 4.24,
+      "match": "exact"
+    },
+    {
+      "word": "Imagine",
+      "start": 5.4,
+      "end": 5.96,
+      "match": "exact"
+    },
+    {
+      "word": "ninety",
+      "start": 5.96,
+      "end": 6.227,
+      "match": "exact"
+    },
+    {
+      "word": "nine",
+      "start": 6.227,
+      "end": 6.36,
+      "match": "exact"
+    },
+    {
+      "word": "percent",
+      "start": 6.36,
+      "end": 6.7,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 6.7,
+      "end": 6.94,
+      "match": "exact"
+    },
+    {
+      "word": "your",
+      "start": 6.94,
+      "end": 7.04,
+      "match": "exact"
+    },
+    {
+      "word": "weights",
+      "start": 7.04,
+      "end": 7.32,
+      "match": "exact"
+    },
+    {
+      "word": "sit",
+      "start": 7.32,
+      "end": 7.48,
+      "match": "exact"
+    },
+    {
+      "word": "gently",
+      "start": 7.48,
+      "end": 7.84,
+      "match": "exact"
+    },
+    {
+      "word": "between",
+      "start": 7.84,
+      "end": 8.12,
+      "match": "exact"
+    },
+    {
+      "word": "minus",
+      "start": 8.12,
+      "end": 8.48,
+      "match": "exact"
+    },
+    {
+      "word": "one",
+      "start": 8.48,
+      "end": 8.68,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 8.68,
+      "end": 8.96,
+      "match": "exact"
+    },
+    {
+      "word": "plus",
+      "start": 8.96,
+      "end": 9.14,
+      "match": "exact"
+    },
+    {
+      "word": "one,",
+      "start": 9.14,
+      "end": 9.4,
+      "match": "exact"
+    },
+    {
+      "word": "except",
+      "start": 9.54,
+      "end": 10.0,
+      "match": "exact"
+    },
+    {
+      "word": "for",
+      "start": 10.0,
+      "end": 10.2,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 10.2,
+      "end": 10.32,
+      "match": "exact"
+    },
+    {
+      "word": "single",
+      "start": 10.32,
+      "end": 10.54,
+      "match": "exact"
+    },
+    {
+      "word": "rogue",
+      "start": 10.54,
+      "end": 10.9,
+      "match": "exact"
+    },
+    {
+      "word": "value",
+      "start": 10.9,
+      "end": 11.16,
+      "match": "exact"
+    },
+    {
+      "word": "sitting",
+      "start": 11.16,
+      "end": 11.6,
+      "match": "exact"
+    },
+    {
+      "word": "out",
+      "start": 11.6,
+      "end": 11.84,
+      "match": "exact"
+    },
+    {
+      "word": "at",
+      "start": 11.84,
+      "end": 11.98,
+      "match": "exact"
+    },
+    {
+      "word": "twenty",
+      "start": 11.98,
+      "end": 12.153,
+      "match": "exact"
+    },
+    {
+      "word": "four.",
+      "start": 12.153,
+      "end": 12.24,
+      "match": "exact"
+    },
+    {
+      "word": "To",
+      "start": 13.12,
+      "end": 13.68,
+      "match": "exact"
+    },
+    {
+      "word": "avoid",
+      "start": 13.68,
+      "end": 13.92,
+      "match": "exact"
+    },
+    {
+      "word": "clipping",
+      "start": 13.92,
+      "end": 14.2,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 14.2,
+      "end": 14.44,
+      "match": "exact"
+    },
+    {
+      "word": "lone",
+      "start": 14.44,
+      "end": 14.66,
+      "match": "exact"
+    },
+    {
+      "word": "outlier,",
+      "start": 14.66,
+      "end": 15.12,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 15.3,
+      "end": 15.54,
+      "match": "exact"
+    },
+    {
+      "word": "scale",
+      "start": 15.54,
+      "end": 15.78,
+      "match": "exact"
+    },
+    {
+      "word": "factor",
+      "start": 15.78,
+      "end": 16.06,
+      "match": "exact"
+    },
+    {
+      "word": "stretches",
+      "start": 16.06,
+      "end": 16.46,
+      "match": "exact"
+    },
+    {
+      "word": "wildly,",
+      "start": 16.46,
+      "end": 16.94,
+      "match": "exact"
+    },
+    {
+      "word": "squashing",
+      "start": 17.26,
+      "end": 17.88,
+      "match": "exact"
+    },
+    {
+      "word": "all",
+      "start": 17.88,
+      "end": 18.04,
+      "match": "exact"
+    },
+    {
+      "word": "your",
+      "start": 18.04,
+      "end": 18.22,
+      "match": "exact"
+    },
+    {
+      "word": "normal",
+      "start": 18.22,
+      "end": 18.46,
+      "match": "exact"
+    },
+    {
+      "word": "weights",
+      "start": 18.46,
+      "end": 18.76,
+      "match": "exact"
+    },
+    {
+      "word": "into",
+      "start": 18.76,
+      "end": 18.98,
+      "match": "exact"
+    },
+    {
+      "word": "just",
+      "start": 18.98,
+      "end": 19.18,
+      "match": "exact"
+    },
+    {
+      "word": "two",
+      "start": 19.18,
+      "end": 19.36,
+      "match": "exact"
+    },
+    {
+      "word": "buckets",
+      "start": 19.36,
+      "end": 19.74,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 19.74,
+      "end": 20.1,
+      "match": "exact"
+    },
+    {
+      "word": "destroying",
+      "start": 20.1,
+      "end": 20.38,
+      "match": "exact"
+    },
+    {
+      "word": "output",
+      "start": 20.38,
+      "end": 20.76,
+      "match": "exact"
+    },
+    {
+      "word": "quality.",
+      "start": 20.76,
+      "end": 21.12,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "There",
+      "start": 0.0,
+      "end": 0.3
+    },
+    {
+      "word": "is",
+      "start": 0.3,
+      "end": 0.4
+    },
+    {
+      "word": "just",
+      "start": 0.4,
+      "end": 0.54
+    },
+    {
+      "word": "one",
+      "start": 0.54,
+      "end": 0.78
+    },
+    {
+      "word": "massive",
+      "start": 0.78,
+      "end": 1.22
+    },
+    {
+      "word": "problem",
+      "start": 1.22,
+      "end": 1.54
+    },
+    {
+      "word": "that",
+      "start": 1.54,
+      "end": 2.02
+    },
+    {
+      "word": "ruins",
+      "start": 2.02,
+      "end": 2.36
+    },
+    {
+      "word": "naive",
+      "start": 2.36,
+      "end": 2.7
+    },
+    {
+      "word": "quantization,",
+      "start": 2.7,
+      "end": 3.34
+    },
+    {
+      "word": "outliers.",
+      "start": 3.66,
+      "end": 4.24
+    },
+    {
+      "word": "Imagine",
+      "start": 5.4,
+      "end": 5.96
+    },
+    {
+      "word": "99",
+      "start": 5.96,
+      "end": 6.36
+    },
+    {
+      "word": "%",
+      "start": 6.36,
+      "end": 6.7
+    },
+    {
+      "word": "of",
+      "start": 6.7,
+      "end": 6.94
+    },
+    {
+      "word": "your",
+      "start": 6.94,
+      "end": 7.04
+    },
+    {
+      "word": "weights",
+      "start": 7.04,
+      "end": 7.32
+    },
+    {
+      "word": "sit",
+      "start": 7.32,
+      "end": 7.48
+    },
+    {
+      "word": "gently",
+      "start": 7.48,
+      "end": 7.84
+    },
+    {
+      "word": "between",
+      "start": 7.84,
+      "end": 8.12
+    },
+    {
+      "word": "minus",
+      "start": 8.12,
+      "end": 8.48
+    },
+    {
+      "word": "1",
+      "start": 8.48,
+      "end": 8.68
+    },
+    {
+      "word": "and",
+      "start": 8.68,
+      "end": 8.96
+    },
+    {
+      "word": "plus",
+      "start": 8.96,
+      "end": 9.14
+    },
+    {
+      "word": "1,",
+      "start": 9.14,
+      "end": 9.4
+    },
+    {
+      "word": "except",
+      "start": 9.54,
+      "end": 10.0
+    },
+    {
+      "word": "for",
+      "start": 10.0,
+      "end": 10.2
+    },
+    {
+      "word": "a",
+      "start": 10.2,
+      "end": 10.32
+    },
+    {
+      "word": "single",
+      "start": 10.32,
+      "end": 10.54
+    },
+    {
+      "word": "rogue",
+      "start": 10.54,
+      "end": 10.9
+    },
+    {
+      "word": "value",
+      "start": 10.9,
+      "end": 11.16
+    },
+    {
+      "word": "sitting",
+      "start": 11.16,
+      "end": 11.6
+    },
+    {
+      "word": "out",
+      "start": 11.6,
+      "end": 11.84
+    },
+    {
+      "word": "at",
+      "start": 11.84,
+      "end": 11.98
+    },
+    {
+      "word": "24.",
+      "start": 11.98,
+      "end": 12.24
+    },
+    {
+      "word": "To",
+      "start": 13.12,
+      "end": 13.68
+    },
+    {
+      "word": "avoid",
+      "start": 13.68,
+      "end": 13.92
+    },
+    {
+      "word": "clipping",
+      "start": 13.92,
+      "end": 14.2
+    },
+    {
+      "word": "that",
+      "start": 14.2,
+      "end": 14.44
+    },
+    {
+      "word": "lone",
+      "start": 14.44,
+      "end": 14.66
+    },
+    {
+      "word": "outlier,",
+      "start": 14.66,
+      "end": 15.12
+    },
+    {
+      "word": "the",
+      "start": 15.3,
+      "end": 15.54
+    },
+    {
+      "word": "scale",
+      "start": 15.54,
+      "end": 15.78
+    },
+    {
+      "word": "factor",
+      "start": 15.78,
+      "end": 16.06
+    },
+    {
+      "word": "stretches",
+      "start": 16.06,
+      "end": 16.46
+    },
+    {
+      "word": "wildly,",
+      "start": 16.46,
+      "end": 16.94
+    },
+    {
+      "word": "squashing",
+      "start": 17.26,
+      "end": 17.88
+    },
+    {
+      "word": "all",
+      "start": 17.88,
+      "end": 18.04
+    },
+    {
+      "word": "your",
+      "start": 18.04,
+      "end": 18.22
+    },
+    {
+      "word": "normal",
+      "start": 18.22,
+      "end": 18.46
+    },
+    {
+      "word": "weights",
+      "start": 18.46,
+      "end": 18.76
+    },
+    {
+      "word": "into",
+      "start": 18.76,
+      "end": 18.98
+    },
+    {
+      "word": "just",
+      "start": 18.98,
+      "end": 19.18
+    },
+    {
+      "word": "two",
+      "start": 19.18,
+      "end": 19.36
+    },
+    {
+      "word": "buckets",
+      "start": 19.36,
+      "end": 19.74
+    },
+    {
+      "word": "and",
+      "start": 19.74,
+      "end": 20.1
+    },
+    {
+      "word": "destroying",
+      "start": 20.1,
+      "end": 20.38
+    },
+    {
+      "word": "output",
+      "start": 20.38,
+      "end": 20.76
+    },
+    {
+      "word": "quality.",
+      "start": 20.76,
+      "end": 21.12
+    }
+  ]
+}

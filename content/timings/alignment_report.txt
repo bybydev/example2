@@ -1,7 +1,44 @@
 RESULT: PASS
-Words: 64   Failed: 1 (1.56%)   Limit: 40 total, 25% per file
+Words: 1765   Failed: 22 (1.25%)   Limit: 40 total, 25% per file
 
-001.welcome-to-this.mp3: 0/13 failed   [large-v3 (0 failed)]
-002.here-is-the.mp3: 0/27 failed   [large-v3 (0 failed)]
-003.if-this-helped.mp3: 1/24 failed   [large-v3 (1 failed)]
-    word #7 "Spokio" @ 2.32s: heard "Spokeo"
+001.a-seventy-billion.mp3: 0/59 failed   [large-v3 (0 failed)]
+002.usually-throwing-away.mp3: 0/61 failed   [large-v3 (0 failed)]
+003.to-see-why.mp3: 0/57 failed   [large-v3 (0 failed)]
+004.even-if-you.mp3: 0/57 failed   [large-v3 (0 failed)]
+005.here-is-the.mp3: 0/65 failed   [large-v3 (0 failed)]
+006.that-is-why.mp3: 0/53 failed   [large-v3 (0 failed)]
+007.so-what-are.mp3: 1/69 failed   [large-v3 (1 failed)]
+    word #26 "sign" @ 7.52s: heard "sine"
+008.training-needs-that.mp3: 0/57 failed   [large-v3 (0 failed)]
+009.how-do-you.mp3: 1/65 failed   [large-v3 (1 failed)]
+    word #27 "point" @ 8.32s: not heard (timing estimated)
+010.when-the-model.mp3: 10/62 failed   [large-v3 (11 failed) -> medium.en (10 failed)]
+    words #24-27 (4) "point two eight six" @ 7.88s: heard ".286"
+    words #33-35 (3) "point eight six" @ 9.80s: heard ".86"
+    words #41-43 (3) "point eight eight." @ 11.62s: heard ".88."
+011.symmetric-mapping-works.mp3: 0/62 failed   [large-v3 (0 failed)]
+012.so-why-does.mp3: 0/53 failed   [large-v3 (0 failed)]
+013.there-is-just.mp3: 0/61 failed   [large-v3 (0 failed)]
+014.the-first-major.mp3: 0/61 failed   [large-v3 (0 failed)]
+015.block-scaling-works.mp3: 0/51 failed   [large-v3 (0 failed)]
+016.smoothquant-solves-this.mp3: 0/55 failed   [large-v3 (0 failed)]
+017.when-pushing-all.mp3: 1/57 failed   [large-v3 (1 failed)]
+    word #11 "developed" @ 2.42s: heard "develop"
+018.activation-aware-weight.mp3: 0/62 failed   [large-v3 (0 failed)]
+019.notice-that-smoothquant.mp3: 0/59 failed   [large-v3 (0 failed)]
+020.sometimes-though-rounding.mp3: 0/56 failed   [large-v3 (0 failed)]
+021.even-after-you.mp3: 0/61 failed   [large-v3 (0 failed)]
+022.fortunately-you-can.mp3: 2/58 failed   [large-v3 (2 failed)]
+    word #10 "cached" @ 3.74s: heard "cache"
+    word #27 "that" @ 7.84s: heard "the"
+023.now-let-us.mp3: 1/68 failed   [large-v3 (1 failed)]
+    word #19 "Ollama." @ 4.18s: heard "Alama."
+024.plot-real-model.mp3: 5/68 failed   [large-v3 (5 failed)]
+    words #43-47 (5) "ninety eight to ninety nine" @ 12.42s: heard "98 -99"
+025.hardware-also-dictates.mp3: 0/66 failed   [large-v3 (0 failed)]
+026.one-crucial-engineering.mp3: 0/53 failed   [large-v3 (0 failed)]
+027.so-here-is.mp3: 0/68 failed   [large-v3 (0 failed)]
+028.pulling-it-all.mp3: 0/62 failed   [large-v3 (0 failed)]
+029.once-you-see.mp3: 0/45 failed   [large-v3 (0 failed)]
+030.if-this-helped.mp3: 1/34 failed   [large-v3 (1 failed)]
+    word #11 "Spokio" @ 3.54s: heard "Spokeo"

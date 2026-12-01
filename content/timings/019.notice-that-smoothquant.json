@@ -1,0 +1,670 @@
+{
+  "audio": "019.notice-that-smoothquant.mp3",
+  "paragraph": 19,
+  "text": "Notice that SmoothQuant, GPTQ, and AWQ all share one huge advantage: they are post training quantization methods. You start with an already trained model, feed through a few hundred sample sentences to calibrate your scales, and export a compressed model in minutes. For eight bit and most four bit models, post training quantization gets you almost everything you need.",
+  "transcript": "Notice that SmoothQuant, GPTQ, and AWQ all share one huge advantage. They are post-training quantization methods. You start with an already trained model, feed through a few hundred sample sentences to calibrate your scales, and export a compressed model in minutes. For 8-bit and most 4-bit models, post-training quantization gets you almost everything you need.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 0
+    }
+  ],
+  "duration": 20.76,
+  "failed_words": 0,
+  "failures": [],
+  "extra_heard": [],
+  "words": [
+    {
+      "word": "Notice",
+      "start": 0.0,
+      "end": 0.42,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 0.42,
+      "end": 0.64,
+      "match": "exact"
+    },
+    {
+      "word": "SmoothQuant,",
+      "start": 0.64,
+      "end": 1.34,
+      "match": "exact"
+    },
+    {
+      "word": "GPTQ,",
+      "start": 1.46,
+      "end": 2.16,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 2.48,
+      "end": 2.7,
+      "match": "exact"
+    },
+    {
+      "word": "AWQ",
+      "start": 2.7,
+      "end": 3.3,
+      "match": "exact"
+    },
+    {
+      "word": "all",
+      "start": 3.3,
+      "end": 3.72,
+      "match": "exact"
+    },
+    {
+      "word": "share",
+      "start": 3.72,
+      "end": 4.06,
+      "match": "exact"
+    },
+    {
+      "word": "one",
+      "start": 4.06,
+      "end": 4.28,
+      "match": "exact"
+    },
+    {
+      "word": "huge",
+      "start": 4.28,
+      "end": 4.6,
+      "match": "exact"
+    },
+    {
+      "word": "advantage:",
+      "start": 4.6,
+      "end": 5.02,
+      "match": "exact"
+    },
+    {
+      "word": "they",
+      "start": 5.34,
+      "end": 5.72,
+      "match": "exact"
+    },
+    {
+      "word": "are",
+      "start": 5.72,
+      "end": 5.8,
+      "match": "exact"
+    },
+    {
+      "word": "post",
+      "start": 5.8,
+      "end": 6.08,
+      "match": "exact"
+    },
+    {
+      "word": "training",
+      "start": 6.08,
+      "end": 6.46,
+      "match": "exact"
+    },
+    {
+      "word": "quantization",
+      "start": 6.46,
+      "end": 6.9,
+      "match": "exact"
+    },
+    {
+      "word": "methods.",
+      "start": 6.9,
+      "end": 7.32,
+      "match": "exact"
+    },
+    {
+      "word": "You",
+      "start": 7.78,
+      "end": 8.34,
+      "match": "exact"
+    },
+    {
+      "word": "start",
+      "start": 8.34,
+      "end": 8.54,
+      "match": "exact"
+    },
+    {
+      "word": "with",
+      "start": 8.54,
+      "end": 8.74,
+      "match": "exact"
+    },
+    {
+      "word": "an",
+      "start": 8.74,
+      "end": 8.86,
+      "match": "exact"
+    },
+    {
+      "word": "already",
+      "start": 8.86,
+      "end": 9.1,
+      "match": "exact"
+    },
+    {
+      "word": "trained",
+      "start": 9.1,
+      "end": 9.38,
+      "match": "exact"
+    },
+    {
+      "word": "model,",
+      "start": 9.38,
+      "end": 9.7,
+      "match": "exact"
+    },
+    {
+      "word": "feed",
+      "start": 9.94,
+      "end": 10.38,
+      "match": "exact"
+    },
+    {
+      "word": "through",
+      "start": 10.38,
+      "end": 10.58,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 10.58,
+      "end": 10.7,
+      "match": "exact"
+    },
+    {
+      "word": "few",
+      "start": 10.7,
+      "end": 10.84,
+      "match": "exact"
+    },
+    {
+      "word": "hundred",
+      "start": 10.84,
+      "end": 11.06,
+      "match": "exact"
+    },
+    {
+      "word": "sample",
+      "start": 11.06,
+      "end": 11.34,
+      "match": "exact"
+    },
+    {
+      "word": "sentences",
+      "start": 11.34,
+      "end": 11.76,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 11.76,
+      "end": 12.06,
+      "match": "exact"
+    },
+    {
+      "word": "calibrate",
+      "start": 12.06,
+      "end": 12.5,
+      "match": "exact"
+    },
+    {
+      "word": "your",
+      "start": 12.5,
+      "end": 12.6,
+      "match": "exact"
+    },
+    {
+      "word": "scales,",
+      "start": 12.6,
+      "end": 13.0,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 13.14,
+      "end": 13.46,
+      "match": "exact"
+    },
+    {
+      "word": "export",
+      "start": 13.46,
+      "end": 13.78,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 13.78,
+      "end": 13.96,
+      "match": "exact"
+    },
+    {
+      "word": "compressed",
+      "start": 13.96,
+      "end": 14.2,
+      "match": "exact"
+    },
+    {
+      "word": "model",
+      "start": 14.2,
+      "end": 14.56,
+      "match": "exact"
+    },
+    {
+      "word": "in",
+      "start": 14.56,
+      "end": 14.78,
+      "match": "exact"
+    },
+    {
+      "word": "minutes.",
+      "start": 14.78,
+      "end": 15.04,
+      "match": "exact"
+    },
+    {
+      "word": "For",
+      "start": 15.36,
+      "end": 15.92,
+      "match": "exact"
+    },
+    {
+      "word": "eight",
+      "start": 15.92,
+      "end": 16.14,
+      "match": "exact"
+    },
+    {
+      "word": "bit",
+      "start": 16.14,
+      "end": 16.38,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 16.38,
+      "end": 16.5,
+      "match": "exact"
+    },
+    {
+      "word": "most",
+      "start": 16.5,
+      "end": 16.72,
+      "match": "exact"
+    },
+    {
+      "word": "four",
+      "start": 16.72,
+      "end": 17.0,
+      "match": "exact"
+    },
+    {
+      "word": "bit",
+      "start": 17.0,
+      "end": 17.14,
+      "match": "exact"
+    },
+    {
+      "word": "models,",
+      "start": 17.14,
+      "end": 17.4,
+      "match": "exact"
+    },
+    {
+      "word": "post",
+      "start": 17.72,
+      "end": 18.02,
+      "match": "exact"
+    },
+    {
+      "word": "training",
+      "start": 18.02,
+      "end": 18.42,
+      "match": "exact"
+    },
+    {
+      "word": "quantization",
+      "start": 18.42,
+      "end": 18.86,
+      "match": "exact"
+    },
+    {
+      "word": "gets",
+      "start": 18.86,
+      "end": 19.24,
+      "match": "exact"
+    },
+    {
+      "word": "you",
+      "start": 19.24,
+      "end": 19.36,
+      "match": "exact"
+    },
+    {
+      "word": "almost",
+      "start": 19.36,
+      "end": 19.6,
+      "match": "exact"
+    },
+    {
+      "word": "everything",
+      "start": 19.6,
+      "end": 19.94,
+      "match": "exact"
+    },
+    {
+      "word": "you",
+      "start": 19.94,
+      "end": 20.2,
+      "match": "exact"
+    },
+    {
+      "word": "need.",
+      "start": 20.2,
+      "end": 20.42,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "Notice",
+      "start": 0.0,
+      "end": 0.42
+    },
+    {
+      "word": "that",
+      "start": 0.42,
+      "end": 0.64
+    },
+    {
+      "word": "SmoothQuant,",
+      "start": 0.64,
+      "end": 1.34
+    },
+    {
+      "word": "GPTQ,",
+      "start": 1.46,
+      "end": 2.16
+    },
+    {
+      "word": "and",
+      "start": 2.48,
+      "end": 2.7
+    },
+    {
+      "word": "AWQ",
+      "start": 2.7,
+      "end": 3.3
+    },
+    {
+      "word": "all",
+      "start": 3.3,
+      "end": 3.72
+    },
+    {
+      "word": "share",
+      "start": 3.72,
+      "end": 4.06
+    },
+    {
+      "word": "one",
+      "start": 4.06,
+      "end": 4.28
+    },
+    {
+      "word": "huge",
+      "start": 4.28,
+      "end": 4.6
+    },
+    {
+      "word": "advantage.",
+      "start": 4.6,
+      "end": 5.02
+    },
+    {
+      "word": "They",
+      "start": 5.34,
+      "end": 5.72
+    },
+    {
+      "word": "are",
+      "start": 5.72,
+      "end": 5.8
+    },
+    {
+      "word": "post",
+      "start": 5.8,
+      "end": 6.08
+    },
+    {
+      "word": "-training",
+      "start": 6.08,
+      "end": 6.46
+    },
+    {
+      "word": "quantization",
+      "start": 6.46,
+      "end": 6.9
+    },
+    {
+      "word": "methods.",
+      "start": 6.9,
+      "end": 7.32
+    },
+    {
+      "word": "You",
+      "start": 7.78,
+      "end": 8.34
+    },
+    {
+      "word": "start",
+      "start": 8.34,
+      "end": 8.54
+    },
+    {
+      "word": "with",
+      "start": 8.54,
+      "end": 8.74
+    },
+    {
+      "word": "an",
+      "start": 8.74,
+      "end": 8.86
+    },
+    {
+      "word": "already",
+      "start": 8.86,
+      "end": 9.1
+    },
+    {
+      "word": "trained",
+      "start": 9.1,
+      "end": 9.38
+    },
+    {
+      "word": "model,",
+      "start": 9.38,
+      "end": 9.7
+    },
+    {
+      "word": "feed",
+      "start": 9.94,
+      "end": 10.38
+    },
+    {
+      "word": "through",
+      "start": 10.38,
+      "end": 10.58
+    },
+    {
+      "word": "a",
+      "start": 10.58,
+      "end": 10.7
+    },
+    {
+      "word": "few",
+      "start": 10.7,
+      "end": 10.84
+    },
+    {
+      "word": "hundred",
+      "start": 10.84,
+      "end": 11.06
+    },
+    {
+      "word": "sample",
+      "start": 11.06,
+      "end": 11.34
+    },
+    {
+      "word": "sentences",
+      "start": 11.34,
+      "end": 11.76
+    },
+    {
+      "word": "to",
+      "start": 11.76,
+      "end": 12.06
+    },
+    {
+      "word": "calibrate",
+      "start": 12.06,
+      "end": 12.5
+    },
+    {
+      "word": "your",
+      "start": 12.5,
+      "end": 12.6
+    },
+    {
+      "word": "scales,",
+      "start": 12.6,
+      "end": 13.0
+    },
+    {
+      "word": "and",
+      "start": 13.14,
+      "end": 13.46
+    },
+    {
+      "word": "export",
+      "start": 13.46,
+      "end": 13.78
+    },
+    {
+      "word": "a",
+      "start": 13.78,
+      "end": 13.96
+    },
+    {
+      "word": "compressed",
+      "start": 13.96,
+      "end": 14.2
+    },
+    {
+      "word": "model",
+      "start": 14.2,
+      "end": 14.56
+    },
+    {
+      "word": "in",
+      "start": 14.56,
+      "end": 14.78
+    },
+    {
+      "word": "minutes.",
+      "start": 14.78,
+      "end": 15.04
+    },
+    {
+      "word": "For",
+      "start": 15.36,
+      "end": 15.92
+    },
+    {
+      "word": "8",
+      "start": 15.92,
+      "end": 16.14
+    },
+    {
+      "word": "-bit",
+      "start": 16.14,
+      "end": 16.38
+    },
+    {
+      "word": "and",
+      "start": 16.38,
+      "end": 16.5
+    },
+    {
+      "word": "most",
+      "start": 16.5,
+      "end": 16.72
+    },
+    {
+      "word": "4",
+      "start": 16.72,
+      "end": 17.0
+    },
+    {
+      "word": "-bit",
+      "start": 17.0,
+      "end": 17.14
+    },
+    {
+      "word": "models,",
+      "start": 17.14,
+      "end": 17.4
+    },
+    {
+      "word": "post",
+      "start": 17.72,
+      "end": 18.02
+    },
+    {
+      "word": "-training",
+      "start": 18.02,
+      "end": 18.42
+    },
+    {
+      "word": "quantization",
+      "start": 18.42,
+      "end": 18.86
+    },
+    {
+      "word": "gets",
+      "start": 18.86,
+      "end": 19.24
+    },
+    {
+      "word": "you",
+      "start": 19.24,
+      "end": 19.36
+    },
+    {
+      "word": "almost",
+      "start": 19.36,
+      "end": 19.6
+    },
+    {
+      "word": "everything",
+      "start": 19.6,
+      "end": 19.94
+    },
+    {
+      "word": "you",
+      "start": 19.94,
+      "end": 20.2
+    },
+    {
+      "word": "need.",
+      "start": 20.2,
+      "end": 20.42
+    }
+  ]
+}
