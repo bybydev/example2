@@ -30,10 +30,10 @@ const SCRIPT_LINES: CodeLine[] = [
   { text: "Welcome to this video. Replace this", tone: "cyan", highlight: true },
   { text: "hook paragraph with your real narration.", tone: "cyan" },
   { text: "" },
-  { text: "This is Spokio Studio.", tone: "amber", highlight: true },
+  { text: "Here is the main point. Split your", tone: "amber", highlight: true },
+  { text: "script into one paragraph per blank line.", tone: "amber" },
   { text: "" },
-  { text: "Here is the main point. Split your", tone: "emerald", highlight: true },
-  { text: "script into one paragraph per blank line.", tone: "emerald" },
+  { text: "If this helped, hit like, subscribe...", tone: "emerald", highlight: true },
 ];
 
 /**
@@ -148,8 +148,8 @@ export const MainPointChapter: React.FC<ChapterComponentProps> = ({ chapter, cli
               >
                 <div style={{ display: "flex", gap: 12, marginTop: 16 }}>
                   <DataChip label="001.mp3" sublabel="Hook" tone="amber" />
-                  <DataChip label="002.mp3" sublabel="Sting" tone="amber" />
-                  <DataChip label="003.mp3" sublabel="Main" tone="amber" />
+                  <DataChip label="002.mp3" sublabel="Main" tone="amber" />
+                  <DataChip label="003.mp3" sublabel="Outro" tone="amber" />
                 </div>
               </NodeBox>
             </div>

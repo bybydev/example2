@@ -1,9 +1,8 @@
 import React from "react";
-import { AbsoluteFill, Sequence, useCurrentFrame, useVideoConfig } from "remotion";
+import { useCurrentFrame, useVideoConfig } from "remotion";
 import { Sfx } from "../../lib/audio";
 import { timeline } from "../../lib/timeline";
 import { TOKENS } from "../../theme/tokens";
-import { BrandSting } from "../../ui/BrandSting";
 import {
   clipRange,
   cueFrame,
@@ -33,31 +32,20 @@ export const HookChapter: React.FC<ChapterComponentProps> = ({ chapter, clips })
   const { fps } = useVideoConfig();
 
   const firstClip = clips[0];
-  const stingClip = clips[1];
   const beat = clipRange(firstClip, chapter.startFrame, 0, chapter.durationInFrames);
-  const stingStart = stingClip ? Math.max(0, stingClip.startFrame - chapter.startFrame) : null;
-  const stingDuration =
-    stingStart !== null ? Math.max(36, chapter.durationInFrames - stingStart) : 0;
-
   const replaceCue = cueFrame(firstClip, "Replace", 42, chapter.startFrame);
   const hookCue = cueFrame(firstClip, "hook", 60, chapter.startFrame);
   const narrationCue = cueFrame(firstClip, "narration", 105, chapter.startFrame);
 
-  const window = sceneWindow(
-    frame,
-    beat.start,
-    stingStart !== null ? stingStart + 10 : beat.end,
-    stingStart !== null ? { fadeOutFrames: 6 } : { keepAtEnd: true }
-  );
+  const window = sceneWindow(frame, beat.start, beat.end, { keepAtEnd: true });
   const statsProgress = progressBetween(frame, hookCue, hookCue + 36);
   const noteOpacity = fadeIn(frame, narrationCue, 14);
 
   return (
-    <AbsoluteFill>
-      <Stage chapterIndex="01" chapterTitle={chapter.title} tone="cyan">
-        <Sfx name="whoosh-soft" from={beat.start} durationInFrames={36} volume={0.28} />
-        <Sfx name="pop-in" from={hookCue} volume={0.32} />
-        <Sfx name="chime-positive" from={narrationCue} durationInFrames={36} volume={0.26} />
+    <Stage chapterIndex="01" chapterTitle={chapter.title} tone="cyan">
+      <Sfx name="whoosh-soft" from={beat.start} durationInFrames={36} volume={0.28} />
+      <Sfx name="pop-in" from={hookCue} volume={0.32} />
+      <Sfx name="chime-positive" from={narrationCue} durationInFrames={36} volume={0.26} />
 
       <SceneBeat window={window}>
         <div style={slideUpStyle(frame, fps, beat.start, 28)}>
@@ -152,17 +140,6 @@ export const HookChapter: React.FC<ChapterComponentProps> = ({ chapter, clips })
           />
         </div>
       </SceneBeat>
-      </Stage>
-
-      {stingStart !== null && stingDuration > 0 ? (
-        <Sequence
-          from={stingStart}
-          durationInFrames={stingDuration}
-          name="Spokio Studio Brand Sting"
-        >
-          <BrandSting durationInFrames={stingDuration} sound="bass" volume={0.3} />
-        </Sequence>
-      ) : null}
-    </AbsoluteFill>
+    </Stage>
   );
 };

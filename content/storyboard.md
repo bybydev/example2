@@ -22,9 +22,9 @@
 
 ---
 
-## Chapter 01 — Hook (`01-hook`, paragraphs: 1–2)
+## Chapter 01 — Hook (`01-hook`, paragraphs: 1)
 
-**Goal:** Open with a concrete hook or paradox, frame the core question, establish the video's thesis, and transition cleanly through the Spokio Studio brand sting.
+**Goal:** Open with a concrete hook or paradox, frame the core question, and establish the video's thesis before transitioning through the silent 2-second Spokio Studio brand sting (`src/ui/BrandSting.tsx` mounted automatically in `src/Video.tsx`).
 
 - **Paragraph 1 — Opening Hook *(Spacious Thesis Beat)*:**
   - **Voiceover:** *"Welcome to this video. Replace this hook paragraph with your real opening narration."*
@@ -32,19 +32,17 @@
   - **Visuals:** Clean single-line `SectionTitle` (no redundant subtitle) + glowing thesis `Card` with handwritten `Caveat` note + 3-column `StatCallout` & `AnimatedNumber` strip.
   - **Motion & `cueFrame` cues:** On `"Replace"` → slide in thesis banner; on `"hook"` → `pop-in` SFX + stat cards; on `"narration"` → `chime-positive` SFX + handwritten annotation.
 
-- **Paragraph 2 — Channel Brand Sting *(Full-Canvas Reusable `<BrandSting />`)*:**
-  - **Voiceover:** *"This is Spokio Studio."*
-  - **Beat:** Crisp ~2s MKBHD-style geometric wipe + Spokio Studio mascot & wordmark reveal between the hook and main content.
-  - **Visuals:** `<BrandSting />` (`src/ui/BrandSting.tsx`) using `spokio-mascot.svg`, `spokio-wordmark.svg`, and Spokio Studio's Cream/Peach/Teal/Mustard/Coral palette.
+- **Post-Hook Bumper — Silent Channel Brand Sting (`<BrandSting />`, 2.0s / 60 frames, no voiceover):**
+  - **Visuals:** Full-bleed Spokio Studio geometric wipe + mascot & wordmark lockup (`src/ui/BrandSting.tsx`).
   - **SFX:** Built-in trimmed `whoosh-fast`, `thud-low`, `bass-drop`, and `swish` (`sound="bass"`).
 
 ---
 
-## Chapter 02 — Main Point (`02-main-point`, paragraphs: 3)
+## Chapter 02 — Main Point (`02-main-point`, paragraphs: 2)
 
 **Goal:** Illustrate the script-to-timeline sync pipeline visually using full-canvas diagrams and SFX.
 
-- **Paragraph 3 — Sync Pipeline *(Full-Canvas Busy Diagram Beat — No `SectionTitle`)*:**
+- **Paragraph 2 — Sync Pipeline *(Full-Canvas Busy Diagram Beat — No `SectionTitle`)*:**
   - **Voiceover:** *"Here is the main point. Split your script into one paragraph per blank line so each paragraph maps to one voiceover clip and one Whisper timing sidecar."*
   - **Beat:** Show `content/voiceover.md` splitting into `public/voiceover/*.mp3` and `content/timings/*.json` (+ `content/subtitles.srt`).
   - **Visuals:** Full-canvas 3-column diagram (`CodePanel` → `SvgLink` + `SvgPacket` → stacked `NodeBox`es with `DataChip` & `MeterBar`) + bottom `CheckRow` for `content/subtitles.srt`.
@@ -68,7 +66,11 @@
 
 ---
 
-## Outro & End-Screen Notes (when adding your final chapter)
+## Chapter 03 — Outro (`03-outro`, paragraphs: 3)
 
-- Mirror the opening contrast in one clean synthesis card so viewers leave with a single mental model.
-- Reserve clean visual space in the final ~15–20 seconds for YouTube end-screen cards.
+**Goal:** Close with a clean Spokio Studio CTA (like, subscribe, comment, thanks for watching, see you in the next one) while leaving YouTube's right-hand end-screen card zone unobstructed.
+
+- **Paragraph 3 — Spokio Studio Outro *(Reusable `<OutroScene />`)*:**
+  - **Voiceover:** *"If this helped, hit like, subscribe to Spokio Studio, and drop a comment below. Thanks for watching, and see you in the next one."*
+  - **Visuals:** `<OutroScene />` (`src/ui/OutroScene.tsx`) with Spokio Studio lockup + animated YouTube-style cursor clicking `Like`, `Subscribe → Subscribed` (with ringing bell), and `Comment` on the left, plus 2 subtle `680×360` end-screen card safe-zone frames on the right.
+  - **Motion & `cueFrame` cues:** On `"like"` → `mouse-click` + `pop-in` + Like ripple; on `"subscribe"` → `mouse-click` + `success-ding` + Subscribed flip & bell wiggle; on `"comment"` → `mouse-click` + `bubble-pop` + comment toast; on `"next"` → `chime-positive` + brighten handwritten sign-off.
