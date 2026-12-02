@@ -10,7 +10,7 @@ import {
   Wrench,
   XCircle,
 } from "lucide-react";
-import { Sequence, interpolate, useCurrentFrame, useVideoConfig } from "remotion";
+import { AbsoluteFill, Sequence, interpolate, useCurrentFrame, useVideoConfig } from "remotion";
 import { Sfx } from "../../lib/audio";
 import type { ChapterComponentProps } from "../index";
 import { TOKENS, TONE_STYLES } from "../../theme/tokens";
@@ -48,13 +48,14 @@ export const HookChapter: React.FC<ChapterComponentProps> = ({ chapter, clips })
   const c2 = clips[1];
   const c3 = clips[2];
 
-  const b1 = clipRange(c1, chapter.startFrame, 0, 840);
-  const b2 = clipRange(c2, chapter.startFrame, b1.end, 840);
-  const b3 = clipRange(c3, chapter.startFrame, b2.end, 78);
+  const b1 = clipRange(c1, chapter.startFrame, 0, 773);
+  const b2 = clipRange(c2, chapter.startFrame, b1.end, 92);
+  const b3 = clipRange(c3, chapter.startFrame, b2.end, 926);
 
-  const w1 = sceneWindow(frame, b1.start, b1.end);
-  const w2 = sceneWindow(frame, b2.start, b2.end, { keepAtEnd: true });
-  const b2CoveredBySting = frame >= b3.start + Math.round(b3.duration * 0.45);
+  // Beat 1 stays visible underneath BrandSting's wipe-in, then clears behind the opaque curtain.
+  const w1 = sceneWindow(frame, b1.start, b2.start + 18, { fadeOutFrames: 2 });
+  // Beat 3 appears right as BrandSting sweeps off so the curtain wipes directly into Beat 3.
+  const w3 = sceneWindow(frame, b2.end - 12, b3.end, { fadeInFrames: 4, keepAtEnd: true });
 
   // Beat 1 cues
   const b1Loops = cueFrame(c1, "loops", 160, chapter.startFrame);
@@ -62,12 +63,12 @@ export const HookChapter: React.FC<ChapterComponentProps> = ({ chapter, clips })
   const b1Weights = cueFrame(c1, "weights", 480, chapter.startFrame);
   const b1Harness = cueFrame(c1, "harness", 700, chapter.startFrame);
 
-  // Beat 2 cues
-  const b2Stateless = cueFrame(c2, "stateless", 60, chapter.startFrame);
-  const b2Prompt = cueFrame(c2, "prompt", 280, chapter.startFrame);
-  const b2Context = cueFrame(c2, "context", 430, chapter.startFrame);
-  const b2Harness = cueFrame(c2, "harness", 580, chapter.startFrame);
-  const b2Dependable = cueFrame(c2, "dependable", 760, chapter.startFrame);
+  // Beat 3 cues (Prompt -> Context -> Harness thesis)
+  const b3Stateless = cueFrame(c3, "stateless", 60, chapter.startFrame);
+  const b3Prompt = cueFrame(c3, "prompt", 280, chapter.startFrame);
+  const b3Context = cueFrame(c3, "context", 430, chapter.startFrame);
+  const b3Harness = cueFrame(c3, "harness", 580, chapter.startFrame);
+  const b3Dependable = cueFrame(c3, "dependable", 760, chapter.startFrame);
 
   // Beat 1 animation progresses
   const splitDraw = progressBetween(frame, b1.start + 6, b1.start + 34);
@@ -77,13 +78,13 @@ export const HookChapter: React.FC<ChapterComponentProps> = ({ chapter, clips })
   const harnessHalo = springAt(frame, fps, b1Harness, { damping: 16, stiffness: 130 });
   const loopSpinDeg = frame >= b1Loops ? ((frame - b1Loops) * 9) % 360 : 0;
 
-  // Beat 2 animation progresses
-  const statelessActive = fadeIn(frame, b2Stateless, 14);
-  const promptActive = fadeIn(frame, b2Prompt, 12);
-  const contextActive = fadeIn(frame, b2Context, 12);
-  const harnessEngActive = fadeIn(frame, b2Harness, 14);
-  const orbitRingDraw = progressBetween(frame, b2Harness, b2Harness + 32);
-  const dependableActive = fadeIn(frame, b2Dependable, 14);
+  // Beat 3 animation progresses
+  const statelessActive = fadeIn(frame, b3Stateless, 14);
+  const promptActive = fadeIn(frame, b3Prompt, 12);
+  const contextActive = fadeIn(frame, b3Context, 12);
+  const harnessEngActive = fadeIn(frame, b3Harness, 14);
+  const orbitRingDraw = progressBetween(frame, b3Harness, b3Harness + 32);
+  const dependableActive = fadeIn(frame, b3Dependable, 14);
 
   const rightChecks = [
     "Explore unfamiliar repository",
@@ -93,19 +94,20 @@ export const HookChapter: React.FC<ChapterComponentProps> = ({ chapter, clips })
   ];
 
   return (
-    <Stage chapterIndex="01" chapterTitle={chapter.title} tone="cyan">
-      {/* Beat 1 SFX */}
-      <Sfx name="glitch-short" from={b1Loops} volume={0.28} />
-      <Sfx name="scale-up" from={b1Navigates} durationInFrames={44} volume={0.26} />
-      <Sfx name="click-subtle" from={b1Weights} volume={0.24} />
-      <Sfx name="chime-positive" from={b1Harness} durationInFrames={44} volume={0.28} />
+    <AbsoluteFill>
+      <Stage chapterIndex="01" chapterTitle={chapter.title} tone="cyan">
+        {/* Beat 1 SFX */}
+        <Sfx name="glitch-short" from={b1Loops} volume={0.28} />
+        <Sfx name="scale-up" from={b1Navigates} durationInFrames={44} volume={0.26} />
+        <Sfx name="click-subtle" from={b1Weights} volume={0.24} />
+        <Sfx name="chime-positive" from={b1Harness} durationInFrames={44} volume={0.28} />
 
-      {/* Beat 2 SFX */}
-      <Sfx name="pop-in" from={b2Stateless} volume={0.26} />
-      <Sfx name="click-subtle" from={b2Prompt} volume={0.22} />
-      <Sfx name="click-subtle" from={b2Context} volume={0.24} />
-      <Sfx name="magnetic-snap" from={b2Harness} volume={0.3} />
-      <Sfx name="success-ding" from={b2Dependable} durationInFrames={36} volume={0.28} />
+        {/* Beat 3 SFX */}
+        <Sfx name="pop-in" from={b3Stateless} volume={0.26} />
+        <Sfx name="click-subtle" from={b3Prompt} volume={0.22} />
+        <Sfx name="click-subtle" from={b3Context} volume={0.24} />
+        <Sfx name="magnetic-snap" from={b3Harness} volume={0.3} />
+        <Sfx name="success-ding" from={b3Dependable} durationInFrames={36} volume={0.28} />
 
       {/* BEAT 1: Same Model, Massive Gap (Full-Canvas Split Comparison — No SectionTitle) */}
       <SceneBeat window={w1}>
@@ -437,16 +439,8 @@ export const HookChapter: React.FC<ChapterComponentProps> = ({ chapter, clips })
         </div>
       </SceneBeat>
 
-      {/* BEAT 2: From Prompts to Harness Engineering (Spacious Thesis Beat) */}
-      <SceneBeat window={w2}>
-        <div
-          style={{
-            display: "flex",
-            flexDirection: "column",
-            flex: 1,
-            opacity: b2CoveredBySting ? 0 : 1,
-          }}
-        >
+      {/* BEAT 3: From Prompts to Harness Engineering (Spacious Thesis Beat, keepAtEnd) */}
+      <SceneBeat window={w3}>
         <SectionTitle title="What Is an AI Agent Harness?" tone="cyan" />
 
         <div
@@ -634,7 +628,7 @@ export const HookChapter: React.FC<ChapterComponentProps> = ({ chapter, clips })
               const cx = 410 + Math.cos(rad) * 246;
               const cy = 320 + Math.sin(rad) * 228;
               const t = TONE_STYLES[p.tone];
-              const lit = frame >= stagger(b2Harness, idx, 6);
+              const lit = frame >= stagger(b3Harness, idx, 6);
               const bright = dependableActive > 0.25;
               return (
                 <div
@@ -676,7 +670,7 @@ export const HookChapter: React.FC<ChapterComponentProps> = ({ chapter, clips })
                 left: 0,
                 right: 0,
                 textAlign: "center",
-                ...slideUpStyle(frame, fps, b2Dependable, 14),
+                ...slideUpStyle(frame, fps, b3Dependable, 14),
               }}
             >
               <Pill tone="emerald" size="md">
@@ -685,13 +679,13 @@ export const HookChapter: React.FC<ChapterComponentProps> = ({ chapter, clips })
             </div>
           </div>
         </div>
-        </div>
       </SceneBeat>
+      </Stage>
 
-      {/* BEAT 3: Spokio Studio Brand Sting (Regular Beat — Zero Timeline Offset) */}
-      <Sequence from={b3.start} durationInFrames={b3.duration} name="BrandSting">
-        <BrandSting durationInFrames={b3.duration} sound="bass" tagline="AI SYSTEMS" />
+      {/* BEAT 2: Full-bleed 1920x1080 Spokio Studio Brand Sting (outside Stage, zero dark frame) */}
+      <Sequence from={b2.start} durationInFrames={b2.duration} name="BrandSting">
+        <BrandSting durationInFrames={b2.duration} sound="bass" tagline="AI SYSTEMS" />
       </Sequence>
-    </Stage>
+    </AbsoluteFill>
   );
 };

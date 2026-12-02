@@ -132,11 +132,12 @@ export const BackgroundMusic: React.FC<{
 export const VoiceoverTrack: React.FC<{
   clips: ClipInfo[];
   offsetFrame?: number;
-}> = ({ clips, offsetFrame = 0 }) => {
+  muteParagraphs?: number[];
+}> = ({ clips, offsetFrame = 0, muteParagraphs = [] }) => {
   return (
     <>
       {clips.map((clip) => {
-        if (!clip.audioFile) {
+        if (!clip.audioFile || muteParagraphs.includes(clip.paragraph)) {
           return null;
         }
         const from = clip.startFrame - offsetFrame + clip.leadFrames;

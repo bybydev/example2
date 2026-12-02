@@ -540,10 +540,68 @@
       "paragraph": 2,
       "chapterId": "01-hook",
       "startFrame": 773,
+      "durationInFrames": 92,
+      "leadFrames": 9,
+      "voiceFrames": 71,
+      "audioFile": "voiceover/002.let-us-open.mp3",
+      "timingSource": "whisper",
+      "text": "Let us open the hood and trace every layer.",
+      "words": [
+        {
+          "w": "Let",
+          "s": 9,
+          "e": 17
+        },
+        {
+          "w": "us",
+          "s": 17,
+          "e": 22
+        },
+        {
+          "w": "open",
+          "s": 22,
+          "e": 29
+        },
+        {
+          "w": "the",
+          "s": 29,
+          "e": 32
+        },
+        {
+          "w": "hood",
+          "s": 32,
+          "e": 37
+        },
+        {
+          "w": "and",
+          "s": 37,
+          "e": 43
+        },
+        {
+          "w": "trace",
+          "s": 43,
+          "e": 50
+        },
+        {
+          "w": "every",
+          "s": 50,
+          "e": 59
+        },
+        {
+          "w": "layer.",
+          "s": 59,
+          "e": 68
+        }
+      ]
+    },
+    {
+      "paragraph": 3,
+      "chapterId": "01-hook",
+      "startFrame": 865,
       "durationInFrames": 926,
       "leadFrames": 9,
       "voiceFrames": 905,
-      "audioFile": "voiceover/002.on-its-own.mp3",
+      "audioFile": "voiceover/003.on-its-own.mp3",
       "timingSource": "whisper",
       "text": "On its own, a large language model is a stateless text predictor sitting behind an endpoint. It cannot read your files, execute commands, or remember what failed three turns ago. Early builders focused on prompt engineering, crafting clever wording for a single turn. Then came context engineering, carefully curating what fits inside the token window. Today, reliable autonomy depends on harness engineering. That means building the control loop, tool layer, memory strategy, verification signals, and safety boundaries that turn raw predictions into dependable work.",
       "words": [
@@ -966,64 +1024,6 @@
           "w": "work.",
           "s": 890,
           "e": 896
-        }
-      ]
-    },
-    {
-      "paragraph": 3,
-      "chapterId": "01-hook",
-      "startFrame": 1699,
-      "durationInFrames": 92,
-      "leadFrames": 9,
-      "voiceFrames": 71,
-      "audioFile": "voiceover/003.let-us-open.mp3",
-      "timingSource": "whisper",
-      "text": "Let us open the hood and trace every layer.",
-      "words": [
-        {
-          "w": "Let",
-          "s": 9,
-          "e": 17
-        },
-        {
-          "w": "us",
-          "s": 17,
-          "e": 22
-        },
-        {
-          "w": "open",
-          "s": 22,
-          "e": 29
-        },
-        {
-          "w": "the",
-          "s": 29,
-          "e": 32
-        },
-        {
-          "w": "hood",
-          "s": 32,
-          "e": 37
-        },
-        {
-          "w": "and",
-          "s": 37,
-          "e": 43
-        },
-        {
-          "w": "trace",
-          "s": 43,
-          "e": 50
-        },
-        {
-          "w": "every",
-          "s": 50,
-          "e": 59
-        },
-        {
-          "w": "layer.",
-          "s": 59,
-          "e": 68
         }
       ]
     },

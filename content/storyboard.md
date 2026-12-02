@@ -61,7 +61,13 @@
     ```
   - **Motion & `cueFrame` cues:** Framing LLM node + split paths visible immediately at beat start; on `"loops"` → `glitch-short` SFX + left path spins red and fails; on `"navigates"` → `scale-up` SFX + right checklist ticks green and bar climbs; on `"weights"` → `click-subtle` SFX + subtle pulse on top LLM node; on `"harness"` → `chime-positive` SFX + glowing cyan halo wraps around Wrapper B with handwritten `Caveat` callout `"The real differentiator"`.
 
-- **Paragraph 2 — From Prompts to Harness Engineering *(Spacious Thesis Beat — Single-line `SectionTitle`)*:**
+- **Paragraph 2 — Spokio Studio Brand Sting *(`<BrandSting />` Full-Bleed Silent Beat)*:**
+  - **Voiceover:** *"Let us open the hood and trace every layer."* *(muted in `VoiceoverTrack` and stripped from `content/subtitles.srt` so the full-bleed `1920×1080` sting plays cleanly right after the `26s` cold-open hook with only its bass/whoosh SFX)*
+  - **Beat:** Crisp full-bleed Spokio Studio geometric ribbon wipe directly bridging the cold-open hook into the thesis.
+  - **Visuals:** Mount `<BrandSting durationInFrames={b2.duration} sound="bass" tagline="AI SYSTEMS" />` as a full-bleed sibling **outside `<Stage>`** inside `<Sequence from={b2.start} durationInFrames={b2.duration}>`.
+  - **Motion & `cueFrame` cues:** Triggered directly on Beat 2 window (`b2.start` to `b2.end`); wipes cleanly over Beat 1 and sweeps out to reveal Beat 3 underneath.
+
+- **Paragraph 3 — From Prompts to Harness Engineering *(Spacious Thesis Beat — Single-line `SectionTitle`, `{ keepAtEnd: true }`)*:**
   - **Voiceover:** *"On its own, a large language model is a stateless text predictor sitting behind an endpoint. It cannot read your files, execute commands, or remember what failed three turns ago. Early builders focused on prompt engineering, crafting clever wording for a single turn. Then came context engineering, carefully curating what fits inside the token window. Today, reliable autonomy depends on harness engineering. That means building the control loop, tool layer, memory strategy, verification signals, and safety boundaries that turn raw predictions into dependable work."*
   - **Beat:** Establish the historical progression (`Prompt → Context → Harness Engineering`) and preview the 6 runtime pillars orbiting the stateless model.
   - **Visuals:** Clean single-line `SectionTitle` (`"What Is an AI Agent Harness?"`, no subtitle). Left half (open canvas): 3-step vertical timeline stepping from `Prompt Engineering` (dimmed) → `Context Engineering` (`Amber`) → `Harness Engineering` (`Cyan` active glow). Right half: open-canvas concentric architecture diagram — small muted `Stateless LLM` core in the center, surrounded by 6 crisp glowing orbital nodes (`Loop & Tools`, `Context & Cache`, `Verifiers`, `Sandbox`, `Sub-Agents`, `Thin Design`) activating in sequence.
@@ -78,12 +84,6 @@
     +--------------------------------------------------------------------+
     ```
   - **Motion & `cueFrame` cues:** On `"stateless"` → `pop-in` SFX + center LLM core pulses dimmed; on `"prompt"` → `click-subtle` SFX + Step 1 lights up; on `"context"` → `click-subtle` SFX + Step 2 lights up amber; on `"harness"` → `magnetic-snap` SFX + Step 3 glows cyan and orbital ring draws; on `"dependable"` → `success-ding` SFX + all 6 pillar nodes glow emerald/cyan.
-
-- **Paragraph 3 — Spokio Studio Brand Sting *(`<BrandSting />` Beat)*:**
-  - **Voiceover:** *"Let us open the hood and trace every layer."*
-  - **Beat:** Crisp ~2.5-second spoken bridge overlaid with the warm Spokio Studio geometric ribbon wipe.
-  - **Visuals:** Mount `<BrandSting durationInFrames={beat3.duration} sound="bass" tagline="AI SYSTEMS" />` inside `<Sequence from={beat3.start} durationInFrames={beat3.duration}>`. Because it occupies a regular storyboard paragraph beat, `timeline.json`, `subtitles.srt`, and `youtube-chapters.txt` stay 100% synchronized with zero timeline offsets.
-  - **Motion & `cueFrame` cues:** Triggered directly on Beat 3 window (`beat3.start` to `beat3.end`); internal `<BrandSting />` wipe and trimmed sonic sting handle entry/exit cleanly into Chapter 02.
 
 ---
 

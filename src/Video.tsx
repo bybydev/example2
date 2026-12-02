@@ -11,6 +11,9 @@ export type VideoProps = {
   musicVolume?: number;
 };
 
+/** Paragraph indices reserved for silent full-bleed transitions (e.g. BrandSting). */
+const SILENT_VOICEOVER_PARAGRAPHS = [2];
+
 export const Video: React.FC<VideoProps> = ({
   showCaptions = false,
   musicVolume = 0.08,
@@ -34,7 +37,7 @@ export const Video: React.FC<VideoProps> = ({
           </Sequence>
         );
       })}
-      <VoiceoverTrack clips={timeline.clips} />
+      <VoiceoverTrack clips={timeline.clips} muteParagraphs={SILENT_VOICEOVER_PARAGRAPHS} />
       <CaptionsOverlay clips={timeline.clips} enabled={showCaptions} />
     </AbsoluteFill>
   );
@@ -59,7 +62,11 @@ export const ChapterPreview: React.FC<ChapterPreviewProps> = ({
     <AbsoluteFill style={{ backgroundColor: TOKENS.colors.background }}>
       <BackgroundMusic volume={musicVolume} startFrom={chapter.startFrame} />
       {Component ? <Component chapter={chapter} clips={clips} /> : null}
-      <VoiceoverTrack clips={clips} offsetFrame={chapter.startFrame} />
+      <VoiceoverTrack
+        clips={clips}
+        offsetFrame={chapter.startFrame}
+        muteParagraphs={SILENT_VOICEOVER_PARAGRAPHS}
+      />
       <CaptionsOverlay
         clips={clips}
         offsetFrame={chapter.startFrame}
