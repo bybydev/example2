@@ -26,6 +26,8 @@ import type { ChapterComponentProps } from "../index";
  * Example of a SPACIOUS thesis beat:
  * - Uses Stage's default transient chapter badge (fades out after ~2.5s, 0px layout cost).
  * - Uses a concise single-line SectionTitle (no redundant narration subtitle).
+ * - Optional channel wipe: mount `<BrandSting />` inside a normal `<Sequence>` beat here
+ *   (e.g., over a short spoken bridge line) — never shift global timeline offsets in `Video.tsx`.
  */
 export const HookChapter: React.FC<ChapterComponentProps> = ({ chapter, clips }) => {
   const frame = useCurrentFrame();

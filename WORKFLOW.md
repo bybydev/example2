@@ -20,9 +20,11 @@ Follow Steps 1 → 7 in order. Both human and AI can check off items (`- [x]`) a
 
 ### Step 1 — Plan & Write Storyboard
 - **Owner:** Both (AI + Human) — **AI must wait for explicit human permission before moving to Step 2 (`content/voiceover.md`)**
+- **Pre-Step-1 Brief (align first if not already provided):** Default video length is **10–15 minutes** (~1,750–2,625 words — no need to ask unless the user wants something different). Focus clarifying questions on audience/depth, must-cover pillars vs. what to keep brief, and the opening hook angle.
 - **Instruction:**
   - Draft and refine `content/storyboard.md` collaboratively across as many rounds as needed until satisfied.
-  - Define the video's target length (rule of thumb: **~175 words per finished minute** including clip/chapter padding & 2s brand sting), audience, chapter breakdown, **drafted voiceover paragraph per beat** (so narration, pacing, and visuals are reviewed together as one source of truth), visual layout per beat (explicitly distinguishing **full-canvas busy illustration beats** with no top title chrome from **spacious thesis/checklist beats** with a concise single-line title), **16:9 ASCII layout wireframes** showing exact spatial composition for key scenes/archetypes, semantic color coding (`cyan`, `amber`, `emerald`, `rose`), planned **unique** single-word unhyphenated spoken cues for `cueFrame()` (avoiding spelled-out decimals, number ranges, or homophones like `sign`/`sine`), and intended SFX from `public/sfx/README.md`.
+  - Define the video's target length (rule of thumb: **~175 words per finished minute** including clip/chapter padding) with a **Per-Chapter Word Budget Summary** table, audience, chapter breakdown, **drafted voiceover paragraph per beat** (so narration, pacing, and visuals are reviewed together as one source of truth), visual layout per beat (explicitly distinguishing **full-canvas busy illustration beats** with no top title chrome from **spacious thesis/checklist beats** with a concise single-line title), **16:9 ASCII layout wireframes** showing exact spatial composition for key scenes/archetypes, semantic color coding (`cyan`, `amber`, `emerald`, `rose`), planned **unique** single-word unhyphenated spoken cues for `cueFrame()` (avoiding spelled-out decimals, number ranges, or homophones like `sign`/`sine`), and intended SFX from `public/sfx/README.md`.
+  - If using `<BrandSting />` (`src/ui/BrandSting.tsx`), plan it as a **regular beat inside `01-hook`** (e.g., over a short spoken bridge line) rather than splicing a silent offset between chapters — keeping `timeline.json`, `subtitles.srt`, and `youtube-chapters.txt` 100% aligned.
   - Keep narration evergreen: never mention the video's length/runtime in the script (e.g., "in the next five minutes") and never tease or suggest a specific next video in a series at the end — both are dynamic and unstable. Instead, after the recap, close by asking viewers to like, subscribe, and leave a comment, thanking them for watching, and signing off with "see you in the next one."
   - Optionally run `mycli remotion doctor --storyboard` to verify word budget and cue uniqueness before human review.
 - **Input:** Video topic, research notes, target audience, and desired pacing.
@@ -35,7 +37,7 @@ Follow Steps 1 → 7 in order. Both human and AI can check off items (`- [x]`) a
 - **Owner:** Both (AI + Human)
 - **Instruction:**
   - Update `video.config.json` with your video's `slug`, `title`, and `chapters` list (`id`, `title`, and 1-based `paragraphs` mapping matching the approved storyboard).
-  - **Derive and extract `content/voiceover.md` directly from the approved voiceover paragraphs in `content/storyboard.md`**, formatted with **one paragraph separated by a blank line** (each paragraph becomes one audio clip and one Whisper timing sidecar). Make light TTS-friendly adjustments during extraction as needed: keep sentences concise (~15–22 words), replace em-dashes (`—`) with commas/periods, **never recite every item in a long on-screen list** (name 2–3 representative examples out loud and let the visuals display the rest), avoid raw file extensions, slashes, ALL-CAPS words, awkward comparatives (e.g., `cleverer`), dense currency phrasing near cues, or math symbols in spoken prose (display exact code/filenames visually on screen instead), while preserving paragraph order and planned unique `cueFrame()` words.
+  - **Derive and extract `content/voiceover.md` directly from the approved voiceover paragraphs in `content/storyboard.md`**, formatted with **one paragraph separated by a blank line** (each paragraph becomes one audio clip and one Whisper timing sidecar). Make light Chatterbox/TTS-friendly adjustments during extraction as needed: keep sentences concise (~15–22 words) and paragraphs ~80–100 words, replace em-dashes (`—`) and semicolons (`;`) with commas/periods, avoid **doubled hyphenated words** (`matrix-matrix`, `back-to-back`) and echoed phrases inside one paragraph (Chatterbox can stutter/loop on them), space PascalCase terms (`PagedAttention` → `Paged Attention`), **never recite every item in a long on-screen list** (name 2–3 representative examples out loud and let the visuals display the rest), avoid raw file extensions, slashes, ALL-CAPS words, awkward comparatives (e.g., `cleverer`), dense currency phrasing near cues, or math symbols in spoken prose (display exact code/filenames visually on screen instead), while preserving paragraph order and planned unique `cueFrame()` words.
   - Optionally add custom chapter images/SVGs under `public/assets/<chapter-id>/` or swap the background music track in `public/music/bg-ambient.mp3` (see `public/music/README.md`).
 - **Input:** Approved `content/storyboard.md` and optional custom media assets.
 - **Output:** Updated `video.config.json` and extracted, TTS-ready `content/voiceover.md` (plus optional files in `public/assets/` or `public/music/`).
@@ -59,13 +61,14 @@ Follow Steps 1 → 7 in order. Both human and AI can check off items (`- [x]`) a
   - Publishing tracks `content/subtitles.srt` and `content/youtube-chapters.txt`
 - **Pass condition:**
   - [ ] Every paragraph in `content/voiceover.md` has a non-empty MP3 and JSON sidecar.
-  - [ ] `content/timings/alignment_report.txt` reports clean alignment and `src/generated/timeline.json` has `timingSource: "whisper"` for all clips with non-zero `totalFrames`.
+  - [ ] `content/timings/alignment_report.txt` reports `RESULT: PASS` with **no `extra words heard` TTS stutter loops**, and `src/generated/timeline.json` has `timingSource: "whisper"` for all clips with non-zero `totalFrames`.
   - [ ] `content/subtitles.srt` and `content/youtube-chapters.txt` are populated.
 
 ### Step 4 — Implement Chapter Visuals, Diagrams & SFX
 - **Owner:** AI (reviewed by Human)
 - **Instruction:**
   - **Treat starter chapters and `src/ui/` primitives as a toolkit & minimal demo, NOT a fixed layout mold.** Never blindly clone the starter card/grid pattern across every beat — design bespoke SVGs, custom layouts, animations, and pacing tailored specifically to this video's topic and approved storyboard.
+  - **Use boxes sparingly & leave breathing room:** Feel free to lay diagrams, SVGs, equations, charts, and hero numbers directly on `<Stage>`'s open canvas rather than wrapping every section in a `<Card>` or trying to fill all empty space. Use cards where grouping helps, and keep each beat airy and easy to scan.
   - Implement one folder per chapter under `src/chapters/<id>/index.tsx`, register every chapter ID in `src/chapters/index.ts`, and delete any unused starter chapter folders (e.g. `src/chapters/02-main-point/`) once replaced.
   - Follow `content/storyboard.md` and reuse shared building blocks:
     - Tokens & bundled fonts: `src/theme/tokens.ts` (`TOKENS.fonts.sans/mono/display/handwritten`, `YOUTUBE_SAFE_ZONES`) and `public/fonts/README.md`
@@ -79,7 +82,7 @@ Follow Steps 1 → 7 in order. Both human and AI can check off items (`- [x]`) a
 - **Pass condition:**
   - [ ] Every chapter in `video.config.json` is mapped in `src/chapters/index.ts`.
   - [ ] Key animations and `<Sfx>` triggers are anchored via `cueFrame()`/`wordFrame()` (not arbitrary magic frames), with primary framing cards revealed early (no long empty-screen delays) and `{ keepAtEnd: true }` on each chapter's final beat.
-  - [ ] Visuals use `<Stage>` transient chapter badges (no permanent header/legend chrome squeezing illustrations), omit `<SectionTitle>` on busy diagram beats, and fit cleanly within `1920×1080` safe margins.
+  - [ ] Visuals use `<Stage>` transient chapter badges (no permanent header/legend chrome squeezing illustrations), omit `<SectionTitle>` on busy diagram beats, leave comfortable breathing room (using boxes selectively rather than boxing everything), and fit cleanly within `1920×1080` safe margins.
   - [ ] All referenced SFX/asset paths exist in `public/` and long SFX are trimmed/balanced.
 
 ### Step 5 — Design YouTube Thumbnail

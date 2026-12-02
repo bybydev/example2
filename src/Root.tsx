@@ -9,21 +9,18 @@ import { BRAND_STING_DEFAULT_FRAMES, BrandSting } from "./ui/BrandSting";
 loadFonts();
 
 export const RemotionRoot: React.FC = () => {
-  const mainBrandStingFrames = timeline.chapters.length > 1 ? BRAND_STING_DEFAULT_FRAMES : 0;
-
   return (
     <>
       <Composition
         id="Main"
         component={Video}
-        durationInFrames={Math.max(1, timeline.totalFrames + mainBrandStingFrames)}
+        durationInFrames={Math.max(1, timeline.totalFrames)}
         fps={timeline.fps}
         width={timeline.width}
         height={timeline.height}
         defaultProps={{
           showCaptions: false,
           musicVolume: 0.08,
-          brandStingFrames: mainBrandStingFrames,
         }}
       />
       <Still id="Thumbnail" component={Thumbnail} width={1280} height={720} />

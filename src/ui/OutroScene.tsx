@@ -19,7 +19,7 @@ export type OutroSceneProps = {
   signoffWord?: string;
   headline?: string;
   signoff?: string;
-  /** Render subtle dashed YouTube end-screen card framing boxes on the right (defaults to true). */
+  /** Render optional dashed YouTube end-screen layout guides on the right (defaults to false). */
   showEndScreenGuides?: boolean;
 };
 
@@ -60,7 +60,7 @@ export const OutroScene: React.FC<OutroSceneProps> = ({
   signoffWord = "next",
   headline = "Thanks for watching!",
   signoff = "See you in the next one!",
-  showEndScreenGuides = true,
+  showEndScreenGuides = false,
 }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
