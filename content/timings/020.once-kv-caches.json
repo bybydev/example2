@@ -1,0 +1,1326 @@
+{
+  "audio": "020.once-kv-caches.mp3",
+  "paragraph": 20,
+  "text": "Once KV caches live in reusable paged blocks, an even bigger unlock emerges: prefix caching, often exposed to developers as prompt caching. Think about multi-turn chat, coding agents, or system prompts packed with tool definitions and reference documents. Request after request begins with the exact same thousands of opening tokens, staying warm across back-to-back turns. Instead of repeating prefill over and over, the server hashes each block of that shared opening and links new requests directly to the already-computed KV blocks sitting in memory. Prefill compute drops near zero, time to first token plummets, and that reused compute is exactly how modern model providers offer steep API discounts on cached input tokens.",
+  "transcript": "Once KV caches live in reusable page blocks, an even bigger unlock emerges, prefix caching, often exposed to developers as prompt caching. Think about multi-turn chat, coding agents, or system prompts packed with tool definitions and reference documents. Request after request begins with the exact same thousands of opening tokens, staying warm across back-to-back turns. returns. Instead of repeating pre-fill over and over, the server hashes each block of that shared opening and links new requests directly to the already computed KV block sitting in memory. Pre-fill compute drops near zero, time to first token plummets, and that reused compute is exactly how modern model providers offer steep API discounts on cache data.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 5
+    }
+  ],
+  "duration": 40.0,
+  "failed_words": 5,
+  "failures": [
+    {
+      "index": 6,
+      "word": "paged",
+      "match": "approx",
+      "heard": "page",
+      "start": 2.0
+    },
+    {
+      "index": 80,
+      "word": "blocks",
+      "match": "approx",
+      "heard": "block",
+      "start": 29.4
+    },
+    {
+      "index": 109,
+      "word": "cached",
+      "match": "approx",
+      "heard": "cache data.",
+      "start": 39.52
+    },
+    {
+      "index": 110,
+      "word": "input",
+      "match": "approx",
+      "heard": "cache data.",
+      "start": 39.661
+    },
+    {
+      "index": 111,
+      "word": "tokens.",
+      "match": "approx",
+      "heard": "cache data.",
+      "start": 39.779
+    }
+  ],
+  "extra_heard": [
+    "returns."
+  ],
+  "words": [
+    {
+      "word": "Once",
+      "start": 0.0,
+      "end": 0.54,
+      "match": "exact"
+    },
+    {
+      "word": "KV",
+      "start": 0.54,
+      "end": 0.9,
+      "match": "exact"
+    },
+    {
+      "word": "caches",
+      "start": 0.9,
+      "end": 1.24,
+      "match": "exact"
+    },
+    {
+      "word": "live",
+      "start": 1.24,
+      "end": 1.48,
+      "match": "exact"
+    },
+    {
+      "word": "in",
+      "start": 1.48,
+      "end": 1.66,
+      "match": "exact"
+    },
+    {
+      "word": "reusable",
+      "start": 1.66,
+      "end": 2.0,
+      "match": "exact"
+    },
+    {
+      "word": "paged",
+      "start": 2.0,
+      "end": 2.32,
+      "match": "approx",
+      "heard": "page"
+    },
+    {
+      "word": "blocks,",
+      "start": 2.32,
+      "end": 2.6,
+      "match": "exact"
+    },
+    {
+      "word": "an",
+      "start": 2.96,
+      "end": 3.34,
+      "match": "exact"
+    },
+    {
+      "word": "even",
+      "start": 3.34,
+      "end": 3.54,
+      "match": "exact"
+    },
+    {
+      "word": "bigger",
+      "start": 3.54,
+      "end": 3.84,
+      "match": "exact"
+    },
+    {
+      "word": "unlock",
+      "start": 3.84,
+      "end": 4.12,
+      "match": "exact"
+    },
+    {
+      "word": "emerges:",
+      "start": 4.12,
+      "end": 4.54,
+      "match": "exact"
+    },
+    {
+      "word": "prefix",
+      "start": 4.88,
+      "end": 5.26,
+      "match": "exact"
+    },
+    {
+      "word": "caching,",
+      "start": 5.26,
+      "end": 5.82,
+      "match": "exact"
+    },
+    {
+      "word": "often",
+      "start": 6.0,
+      "end": 6.48,
+      "match": "exact"
+    },
+    {
+      "word": "exposed",
+      "start": 6.48,
+      "end": 6.86,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 6.86,
+      "end": 7.06,
+      "match": "exact"
+    },
+    {
+      "word": "developers",
+      "start": 7.06,
+      "end": 7.44,
+      "match": "exact"
+    },
+    {
+      "word": "as",
+      "start": 7.44,
+      "end": 7.78,
+      "match": "exact"
+    },
+    {
+      "word": "prompt",
+      "start": 7.78,
+      "end": 8.0,
+      "match": "exact"
+    },
+    {
+      "word": "caching.",
+      "start": 8.0,
+      "end": 8.4,
+      "match": "exact"
+    },
+    {
+      "word": "Think",
+      "start": 8.9,
+      "end": 9.5,
+      "match": "exact"
+    },
+    {
+      "word": "about",
+      "start": 9.5,
+      "end": 9.68,
+      "match": "exact"
+    },
+    {
+      "word": "multi-turn",
+      "start": 9.68,
+      "end": 10.22,
+      "match": "exact"
+    },
+    {
+      "word": "chat,",
+      "start": 10.22,
+      "end": 10.48,
+      "match": "exact"
+    },
+    {
+      "word": "coding",
+      "start": 10.74,
+      "end": 11.02,
+      "match": "exact"
+    },
+    {
+      "word": "agents,",
+      "start": 11.02,
+      "end": 11.38,
+      "match": "exact"
+    },
+    {
+      "word": "or",
+      "start": 11.56,
+      "end": 11.72,
+      "match": "exact"
+    },
+    {
+      "word": "system",
+      "start": 11.72,
+      "end": 11.98,
+      "match": "exact"
+    },
+    {
+      "word": "prompts",
+      "start": 11.98,
+      "end": 12.32,
+      "match": "exact"
+    },
+    {
+      "word": "packed",
+      "start": 12.32,
+      "end": 12.62,
+      "match": "exact"
+    },
+    {
+      "word": "with",
+      "start": 12.62,
+      "end": 12.84,
+      "match": "exact"
+    },
+    {
+      "word": "tool",
+      "start": 12.84,
+      "end": 13.04,
+      "match": "exact"
+    },
+    {
+      "word": "definitions",
+      "start": 13.04,
+      "end": 13.42,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 13.42,
+      "end": 13.82,
+      "match": "exact"
+    },
+    {
+      "word": "reference",
+      "start": 13.82,
+      "end": 14.06,
+      "match": "exact"
+    },
+    {
+      "word": "documents.",
+      "start": 14.06,
+      "end": 14.48,
+      "match": "exact"
+    },
+    {
+      "word": "Request",
+      "start": 15.24,
+      "end": 15.84,
+      "match": "exact"
+    },
+    {
+      "word": "after",
+      "start": 15.84,
+      "end": 16.06,
+      "match": "exact"
+    },
+    {
+      "word": "request",
+      "start": 16.06,
+      "end": 16.34,
+      "match": "exact"
+    },
+    {
+      "word": "begins",
+      "start": 16.34,
+      "end": 16.72,
+      "match": "exact"
+    },
+    {
+      "word": "with",
+      "start": 16.72,
+      "end": 17.02,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 17.02,
+      "end": 17.12,
+      "match": "exact"
+    },
+    {
+      "word": "exact",
+      "start": 17.12,
+      "end": 17.36,
+      "match": "exact"
+    },
+    {
+      "word": "same",
+      "start": 17.36,
+      "end": 17.64,
+      "match": "exact"
+    },
+    {
+      "word": "thousands",
+      "start": 17.64,
+      "end": 18.08,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 18.08,
+      "end": 18.28,
+      "match": "exact"
+    },
+    {
+      "word": "opening",
+      "start": 18.28,
+      "end": 18.5,
+      "match": "exact"
+    },
+    {
+      "word": "tokens,",
+      "start": 18.5,
+      "end": 18.8,
+      "match": "exact"
+    },
+    {
+      "word": "staying",
+      "start": 19.16,
+      "end": 19.64,
+      "match": "exact"
+    },
+    {
+      "word": "warm",
+      "start": 19.64,
+      "end": 19.92,
+      "match": "exact"
+    },
+    {
+      "word": "across",
+      "start": 19.92,
+      "end": 20.16,
+      "match": "exact"
+    },
+    {
+      "word": "back-to-back",
+      "start": 20.16,
+      "end": 20.74,
+      "match": "exact"
+    },
+    {
+      "word": "turns.",
+      "start": 20.74,
+      "end": 21.02,
+      "match": "exact"
+    },
+    {
+      "word": "Instead",
+      "start": 21.82,
+      "end": 22.38,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 22.38,
+      "end": 22.58,
+      "match": "exact"
+    },
+    {
+      "word": "repeating",
+      "start": 22.58,
+      "end": 22.78,
+      "match": "exact"
+    },
+    {
+      "word": "prefill",
+      "start": 22.78,
+      "end": 23.28,
+      "match": "exact"
+    },
+    {
+      "word": "over",
+      "start": 23.28,
+      "end": 23.5,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 23.5,
+      "end": 23.7,
+      "match": "exact"
+    },
+    {
+      "word": "over,",
+      "start": 23.7,
+      "end": 23.92,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 24.12,
+      "end": 24.42,
+      "match": "exact"
+    },
+    {
+      "word": "server",
+      "start": 24.42,
+      "end": 24.7,
+      "match": "exact"
+    },
+    {
+      "word": "hashes",
+      "start": 24.7,
+      "end": 25.14,
+      "match": "exact"
+    },
+    {
+      "word": "each",
+      "start": 25.14,
+      "end": 25.3,
+      "match": "exact"
+    },
+    {
+      "word": "block",
+      "start": 25.3,
+      "end": 25.62,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 25.62,
+      "end": 25.8,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 25.8,
+      "end": 25.9,
+      "match": "exact"
+    },
+    {
+      "word": "shared",
+      "start": 25.9,
+      "end": 26.14,
+      "match": "exact"
+    },
+    {
+      "word": "opening",
+      "start": 26.14,
+      "end": 26.46,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 26.46,
+      "end": 26.9,
+      "match": "exact"
+    },
+    {
+      "word": "links",
+      "start": 26.9,
+      "end": 27.14,
+      "match": "exact"
+    },
+    {
+      "word": "new",
+      "start": 27.14,
+      "end": 27.3,
+      "match": "exact"
+    },
+    {
+      "word": "requests",
+      "start": 27.3,
+      "end": 27.66,
+      "match": "exact"
+    },
+    {
+      "word": "directly",
+      "start": 27.66,
+      "end": 28.02,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 28.02,
+      "end": 28.3,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 28.3,
+      "end": 28.38,
+      "match": "exact"
+    },
+    {
+      "word": "already-computed",
+      "start": 28.38,
+      "end": 28.98,
+      "match": "exact"
+    },
+    {
+      "word": "KV",
+      "start": 28.98,
+      "end": 29.4,
+      "match": "exact"
+    },
+    {
+      "word": "blocks",
+      "start": 29.4,
+      "end": 29.72,
+      "match": "approx",
+      "heard": "block"
+    },
+    {
+      "word": "sitting",
+      "start": 29.72,
+      "end": 29.96,
+      "match": "exact"
+    },
+    {
+      "word": "in",
+      "start": 29.96,
+      "end": 30.18,
+      "match": "exact"
+    },
+    {
+      "word": "memory.",
+      "start": 30.18,
+      "end": 30.4,
+      "match": "exact"
+    },
+    {
+      "word": "Prefill",
+      "start": 31.1,
+      "end": 31.86,
+      "match": "exact"
+    },
+    {
+      "word": "compute",
+      "start": 31.86,
+      "end": 32.08,
+      "match": "exact"
+    },
+    {
+      "word": "drops",
+      "start": 32.08,
+      "end": 32.42,
+      "match": "exact"
+    },
+    {
+      "word": "near",
+      "start": 32.42,
+      "end": 32.68,
+      "match": "exact"
+    },
+    {
+      "word": "zero,",
+      "start": 32.68,
+      "end": 33.02,
+      "match": "exact"
+    },
+    {
+      "word": "time",
+      "start": 33.24,
+      "end": 33.56,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 33.56,
+      "end": 33.68,
+      "match": "exact"
+    },
+    {
+      "word": "first",
+      "start": 33.68,
+      "end": 33.82,
+      "match": "exact"
+    },
+    {
+      "word": "token",
+      "start": 33.82,
+      "end": 34.12,
+      "match": "exact"
+    },
+    {
+      "word": "plummets,",
+      "start": 34.12,
+      "end": 34.66,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 34.72,
+      "end": 35.08,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 35.08,
+      "end": 35.18,
+      "match": "exact"
+    },
+    {
+      "word": "reused",
+      "start": 35.18,
+      "end": 35.52,
+      "match": "exact"
+    },
+    {
+      "word": "compute",
+      "start": 35.52,
+      "end": 35.84,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 35.84,
+      "end": 36.14,
+      "match": "exact"
+    },
+    {
+      "word": "exactly",
+      "start": 36.14,
+      "end": 36.4,
+      "match": "exact"
+    },
+    {
+      "word": "how",
+      "start": 36.4,
+      "end": 36.7,
+      "match": "exact"
+    },
+    {
+      "word": "modern",
+      "start": 36.7,
+      "end": 37.04,
+      "match": "exact"
+    },
+    {
+      "word": "model",
+      "start": 37.04,
+      "end": 37.2,
+      "match": "exact"
+    },
+    {
+      "word": "providers",
+      "start": 37.2,
+      "end": 37.64,
+      "match": "exact"
+    },
+    {
+      "word": "offer",
+      "start": 37.64,
+      "end": 38.0,
+      "match": "exact"
+    },
+    {
+      "word": "steep",
+      "start": 38.0,
+      "end": 38.28,
+      "match": "exact"
+    },
+    {
+      "word": "API",
+      "start": 38.28,
+      "end": 38.64,
+      "match": "exact"
+    },
+    {
+      "word": "discounts",
+      "start": 38.64,
+      "end": 39.14,
+      "match": "exact"
+    },
+    {
+      "word": "on",
+      "start": 39.14,
+      "end": 39.52,
+      "match": "exact"
+    },
+    {
+      "word": "cached",
+      "start": 39.52,
+      "end": 39.661,
+      "match": "approx",
+      "heard": "cache data."
+    },
+    {
+      "word": "input",
+      "start": 39.661,
+      "end": 39.779,
+      "match": "approx",
+      "heard": "cache data."
+    },
+    {
+      "word": "tokens.",
+      "start": 39.779,
+      "end": 39.92,
+      "match": "approx",
+      "heard": "cache data."
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "Once",
+      "start": 0.0,
+      "end": 0.54
+    },
+    {
+      "word": "KV",
+      "start": 0.54,
+      "end": 0.9
+    },
+    {
+      "word": "caches",
+      "start": 0.9,
+      "end": 1.24
+    },
+    {
+      "word": "live",
+      "start": 1.24,
+      "end": 1.48
+    },
+    {
+      "word": "in",
+      "start": 1.48,
+      "end": 1.66
+    },
+    {
+      "word": "reusable",
+      "start": 1.66,
+      "end": 2.0
+    },
+    {
+      "word": "page",
+      "start": 2.0,
+      "end": 2.32
+    },
+    {
+      "word": "blocks,",
+      "start": 2.32,
+      "end": 2.6
+    },
+    {
+      "word": "an",
+      "start": 2.96,
+      "end": 3.34
+    },
+    {
+      "word": "even",
+      "start": 3.34,
+      "end": 3.54
+    },
+    {
+      "word": "bigger",
+      "start": 3.54,
+      "end": 3.84
+    },
+    {
+      "word": "unlock",
+      "start": 3.84,
+      "end": 4.12
+    },
+    {
+      "word": "emerges,",
+      "start": 4.12,
+      "end": 4.54
+    },
+    {
+      "word": "prefix",
+      "start": 4.88,
+      "end": 5.26
+    },
+    {
+      "word": "caching,",
+      "start": 5.26,
+      "end": 5.82
+    },
+    {
+      "word": "often",
+      "start": 6.0,
+      "end": 6.48
+    },
+    {
+      "word": "exposed",
+      "start": 6.48,
+      "end": 6.86
+    },
+    {
+      "word": "to",
+      "start": 6.86,
+      "end": 7.06
+    },
+    {
+      "word": "developers",
+      "start": 7.06,
+      "end": 7.44
+    },
+    {
+      "word": "as",
+      "start": 7.44,
+      "end": 7.78
+    },
+    {
+      "word": "prompt",
+      "start": 7.78,
+      "end": 8.0
+    },
+    {
+      "word": "caching.",
+      "start": 8.0,
+      "end": 8.4
+    },
+    {
+      "word": "Think",
+      "start": 8.9,
+      "end": 9.5
+    },
+    {
+      "word": "about",
+      "start": 9.5,
+      "end": 9.68
+    },
+    {
+      "word": "multi",
+      "start": 9.68,
+      "end": 9.98
+    },
+    {
+      "word": "-turn",
+      "start": 9.98,
+      "end": 10.22
+    },
+    {
+      "word": "chat,",
+      "start": 10.22,
+      "end": 10.48
+    },
+    {
+      "word": "coding",
+      "start": 10.74,
+      "end": 11.02
+    },
+    {
+      "word": "agents,",
+      "start": 11.02,
+      "end": 11.38
+    },
+    {
+      "word": "or",
+      "start": 11.56,
+      "end": 11.72
+    },
+    {
+      "word": "system",
+      "start": 11.72,
+      "end": 11.98
+    },
+    {
+      "word": "prompts",
+      "start": 11.98,
+      "end": 12.32
+    },
+    {
+      "word": "packed",
+      "start": 12.32,
+      "end": 12.62
+    },
+    {
+      "word": "with",
+      "start": 12.62,
+      "end": 12.84
+    },
+    {
+      "word": "tool",
+      "start": 12.84,
+      "end": 13.04
+    },
+    {
+      "word": "definitions",
+      "start": 13.04,
+      "end": 13.42
+    },
+    {
+      "word": "and",
+      "start": 13.42,
+      "end": 13.82
+    },
+    {
+      "word": "reference",
+      "start": 13.82,
+      "end": 14.06
+    },
+    {
+      "word": "documents.",
+      "start": 14.06,
+      "end": 14.48
+    },
+    {
+      "word": "Request",
+      "start": 15.24,
+      "end": 15.84
+    },
+    {
+      "word": "after",
+      "start": 15.84,
+      "end": 16.06
+    },
+    {
+      "word": "request",
+      "start": 16.06,
+      "end": 16.34
+    },
+    {
+      "word": "begins",
+      "start": 16.34,
+      "end": 16.72
+    },
+    {
+      "word": "with",
+      "start": 16.72,
+      "end": 17.02
+    },
+    {
+      "word": "the",
+      "start": 17.02,
+      "end": 17.12
+    },
+    {
+      "word": "exact",
+      "start": 17.12,
+      "end": 17.36
+    },
+    {
+      "word": "same",
+      "start": 17.36,
+      "end": 17.64
+    },
+    {
+      "word": "thousands",
+      "start": 17.64,
+      "end": 18.08
+    },
+    {
+      "word": "of",
+      "start": 18.08,
+      "end": 18.28
+    },
+    {
+      "word": "opening",
+      "start": 18.28,
+      "end": 18.5
+    },
+    {
+      "word": "tokens,",
+      "start": 18.5,
+      "end": 18.8
+    },
+    {
+      "word": "staying",
+      "start": 19.16,
+      "end": 19.64
+    },
+    {
+      "word": "warm",
+      "start": 19.64,
+      "end": 19.92
+    },
+    {
+      "word": "across",
+      "start": 19.92,
+      "end": 20.16
+    },
+    {
+      "word": "back",
+      "start": 20.16,
+      "end": 20.48
+    },
+    {
+      "word": "-to",
+      "start": 20.48,
+      "end": 20.64
+    },
+    {
+      "word": "-back",
+      "start": 20.64,
+      "end": 20.74
+    },
+    {
+      "word": "turns.",
+      "start": 20.74,
+      "end": 21.02
+    },
+    {
+      "word": "returns.",
+      "start": 21.02,
+      "end": 21.26
+    },
+    {
+      "word": "Instead",
+      "start": 21.82,
+      "end": 22.38
+    },
+    {
+      "word": "of",
+      "start": 22.38,
+      "end": 22.58
+    },
+    {
+      "word": "repeating",
+      "start": 22.58,
+      "end": 22.78
+    },
+    {
+      "word": "pre",
+      "start": 22.78,
+      "end": 23.08
+    },
+    {
+      "word": "-fill",
+      "start": 23.08,
+      "end": 23.28
+    },
+    {
+      "word": "over",
+      "start": 23.28,
+      "end": 23.5
+    },
+    {
+      "word": "and",
+      "start": 23.5,
+      "end": 23.7
+    },
+    {
+      "word": "over,",
+      "start": 23.7,
+      "end": 23.92
+    },
+    {
+      "word": "the",
+      "start": 24.12,
+      "end": 24.42
+    },
+    {
+      "word": "server",
+      "start": 24.42,
+      "end": 24.7
+    },
+    {
+      "word": "hashes",
+      "start": 24.7,
+      "end": 25.14
+    },
+    {
+      "word": "each",
+      "start": 25.14,
+      "end": 25.3
+    },
+    {
+      "word": "block",
+      "start": 25.3,
+      "end": 25.62
+    },
+    {
+      "word": "of",
+      "start": 25.62,
+      "end": 25.8
+    },
+    {
+      "word": "that",
+      "start": 25.8,
+      "end": 25.9
+    },
+    {
+      "word": "shared",
+      "start": 25.9,
+      "end": 26.14
+    },
+    {
+      "word": "opening",
+      "start": 26.14,
+      "end": 26.46
+    },
+    {
+      "word": "and",
+      "start": 26.46,
+      "end": 26.9
+    },
+    {
+      "word": "links",
+      "start": 26.9,
+      "end": 27.14
+    },
+    {
+      "word": "new",
+      "start": 27.14,
+      "end": 27.3
+    },
+    {
+      "word": "requests",
+      "start": 27.3,
+      "end": 27.66
+    },
+    {
+      "word": "directly",
+      "start": 27.66,
+      "end": 28.02
+    },
+    {
+      "word": "to",
+      "start": 28.02,
+      "end": 28.3
+    },
+    {
+      "word": "the",
+      "start": 28.3,
+      "end": 28.38
+    },
+    {
+      "word": "already",
+      "start": 28.38,
+      "end": 28.66
+    },
+    {
+      "word": "computed",
+      "start": 28.66,
+      "end": 28.98
+    },
+    {
+      "word": "KV",
+      "start": 28.98,
+      "end": 29.4
+    },
+    {
+      "word": "block",
+      "start": 29.4,
+      "end": 29.72
+    },
+    {
+      "word": "sitting",
+      "start": 29.72,
+      "end": 29.96
+    },
+    {
+      "word": "in",
+      "start": 29.96,
+      "end": 30.18
+    },
+    {
+      "word": "memory.",
+      "start": 30.18,
+      "end": 30.4
+    },
+    {
+      "word": "Pre",
+      "start": 31.1,
+      "end": 31.66
+    },
+    {
+      "word": "-fill",
+      "start": 31.66,
+      "end": 31.86
+    },
+    {
+      "word": "compute",
+      "start": 31.86,
+      "end": 32.08
+    },
+    {
+      "word": "drops",
+      "start": 32.08,
+      "end": 32.42
+    },
+    {
+      "word": "near",
+      "start": 32.42,
+      "end": 32.68
+    },
+    {
+      "word": "zero,",
+      "start": 32.68,
+      "end": 33.02
+    },
+    {
+      "word": "time",
+      "start": 33.24,
+      "end": 33.56
+    },
+    {
+      "word": "to",
+      "start": 33.56,
+      "end": 33.68
+    },
+    {
+      "word": "first",
+      "start": 33.68,
+      "end": 33.82
+    },
+    {
+      "word": "token",
+      "start": 33.82,
+      "end": 34.12
+    },
+    {
+      "word": "plummets,",
+      "start": 34.12,
+      "end": 34.66
+    },
+    {
+      "word": "and",
+      "start": 34.72,
+      "end": 35.08
+    },
+    {
+      "word": "that",
+      "start": 35.08,
+      "end": 35.18
+    },
+    {
+      "word": "reused",
+      "start": 35.18,
+      "end": 35.52
+    },
+    {
+      "word": "compute",
+      "start": 35.52,
+      "end": 35.84
+    },
+    {
+      "word": "is",
+      "start": 35.84,
+      "end": 36.14
+    },
+    {
+      "word": "exactly",
+      "start": 36.14,
+      "end": 36.4
+    },
+    {
+      "word": "how",
+      "start": 36.4,
+      "end": 36.7
+    },
+    {
+      "word": "modern",
+      "start": 36.7,
+      "end": 37.04
+    },
+    {
+      "word": "model",
+      "start": 37.04,
+      "end": 37.2
+    },
+    {
+      "word": "providers",
+      "start": 37.2,
+      "end": 37.64
+    },
+    {
+      "word": "offer",
+      "start": 37.64,
+      "end": 38.0
+    },
+    {
+      "word": "steep",
+      "start": 38.0,
+      "end": 38.28
+    },
+    {
+      "word": "API",
+      "start": 38.28,
+      "end": 38.64
+    },
+    {
+      "word": "discounts",
+      "start": 38.64,
+      "end": 39.14
+    },
+    {
+      "word": "on",
+      "start": 39.14,
+      "end": 39.52
+    },
+    {
+      "word": "cache",
+      "start": 39.52,
+      "end": 39.7
+    },
+    {
+      "word": "data.",
+      "start": 39.7,
+      "end": 39.92
+    }
+  ]
+}

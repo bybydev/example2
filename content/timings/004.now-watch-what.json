@@ -1,0 +1,980 @@
+{
+  "audio": "004.now-watch-what.mp3",
+  "paragraph": 4,
+  "text": "Now watch what happens inside attention without a cache. On the first pass, you compute attention projections for token one. On the second pass, you project token two, yet you also recompute token one completely from scratch. By the thousandth token, you have recalculated the opening token a thousand separate times, and every token after it nearly as often. Total compute explodes quadratically with sequence length, burning enormous GPU cycles over and over just to rediscover identical numbers you already finished calculating moments ago.",
+  "transcript": "Now watch what happens inside a tension without a cache. On the first pass, you compute a tension projection for token 1. On the second pass, you project token 2, yet you also recompute token 1 completely from scratch. By the thousandth token, you have recalculated the opening token a thousand separate times, and every token after it nearly as often. Total compute explodes quadratically with sequence length, burning enormous GPU cycles over and over, just to rediscover identical numbers you already finished calculating moments ago.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 3
+    }
+  ],
+  "duration": 27.88,
+  "failed_words": 3,
+  "failures": [
+    {
+      "index": 5,
+      "word": "attention",
+      "match": "approx",
+      "heard": "a tension",
+      "start": 1.36
+    },
+    {
+      "index": 15,
+      "word": "attention",
+      "match": "approx",
+      "heard": "a tension projection",
+      "start": 4.48
+    },
+    {
+      "index": 16,
+      "word": "projections",
+      "match": "approx",
+      "heard": "a tension projection",
+      "start": 4.804
+    }
+  ],
+  "extra_heard": [],
+  "words": [
+    {
+      "word": "Now",
+      "start": 0.0,
+      "end": 0.34,
+      "match": "exact"
+    },
+    {
+      "word": "watch",
+      "start": 0.34,
+      "end": 0.54,
+      "match": "exact"
+    },
+    {
+      "word": "what",
+      "start": 0.54,
+      "end": 0.72,
+      "match": "exact"
+    },
+    {
+      "word": "happens",
+      "start": 0.72,
+      "end": 1.06,
+      "match": "exact"
+    },
+    {
+      "word": "inside",
+      "start": 1.06,
+      "end": 1.36,
+      "match": "exact"
+    },
+    {
+      "word": "attention",
+      "start": 1.36,
+      "end": 1.76,
+      "match": "approx",
+      "heard": "a tension"
+    },
+    {
+      "word": "without",
+      "start": 1.76,
+      "end": 2.06,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 2.06,
+      "end": 2.28,
+      "match": "exact"
+    },
+    {
+      "word": "cache.",
+      "start": 2.28,
+      "end": 2.52,
+      "match": "exact"
+    },
+    {
+      "word": "On",
+      "start": 2.82,
+      "end": 3.28,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 3.28,
+      "end": 3.4,
+      "match": "exact"
+    },
+    {
+      "word": "first",
+      "start": 3.4,
+      "end": 3.62,
+      "match": "exact"
+    },
+    {
+      "word": "pass,",
+      "start": 3.62,
+      "end": 3.88,
+      "match": "exact"
+    },
+    {
+      "word": "you",
+      "start": 4.12,
+      "end": 4.24,
+      "match": "exact"
+    },
+    {
+      "word": "compute",
+      "start": 4.24,
+      "end": 4.48,
+      "match": "exact"
+    },
+    {
+      "word": "attention",
+      "start": 4.48,
+      "end": 4.804,
+      "match": "approx",
+      "heard": "a tension projection"
+    },
+    {
+      "word": "projections",
+      "start": 4.804,
+      "end": 5.2,
+      "match": "approx",
+      "heard": "a tension projection"
+    },
+    {
+      "word": "for",
+      "start": 5.2,
+      "end": 5.58,
+      "match": "exact"
+    },
+    {
+      "word": "token",
+      "start": 5.58,
+      "end": 5.8,
+      "match": "exact"
+    },
+    {
+      "word": "one.",
+      "start": 5.8,
+      "end": 6.04,
+      "match": "exact"
+    },
+    {
+      "word": "On",
+      "start": 6.32,
+      "end": 6.84,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 6.84,
+      "end": 6.94,
+      "match": "exact"
+    },
+    {
+      "word": "second",
+      "start": 6.94,
+      "end": 7.18,
+      "match": "exact"
+    },
+    {
+      "word": "pass,",
+      "start": 7.18,
+      "end": 7.44,
+      "match": "exact"
+    },
+    {
+      "word": "you",
+      "start": 7.56,
+      "end": 7.66,
+      "match": "exact"
+    },
+    {
+      "word": "project",
+      "start": 7.66,
+      "end": 7.86,
+      "match": "exact"
+    },
+    {
+      "word": "token",
+      "start": 7.86,
+      "end": 8.14,
+      "match": "exact"
+    },
+    {
+      "word": "two,",
+      "start": 8.14,
+      "end": 8.44,
+      "match": "exact"
+    },
+    {
+      "word": "yet",
+      "start": 8.58,
+      "end": 9.0,
+      "match": "exact"
+    },
+    {
+      "word": "you",
+      "start": 9.0,
+      "end": 9.08,
+      "match": "exact"
+    },
+    {
+      "word": "also",
+      "start": 9.08,
+      "end": 9.38,
+      "match": "exact"
+    },
+    {
+      "word": "recompute",
+      "start": 9.38,
+      "end": 9.94,
+      "match": "exact"
+    },
+    {
+      "word": "token",
+      "start": 9.94,
+      "end": 10.1,
+      "match": "exact"
+    },
+    {
+      "word": "one",
+      "start": 10.1,
+      "end": 10.34,
+      "match": "exact"
+    },
+    {
+      "word": "completely",
+      "start": 10.34,
+      "end": 10.66,
+      "match": "exact"
+    },
+    {
+      "word": "from",
+      "start": 10.66,
+      "end": 10.94,
+      "match": "exact"
+    },
+    {
+      "word": "scratch.",
+      "start": 10.94,
+      "end": 11.2,
+      "match": "exact"
+    },
+    {
+      "word": "By",
+      "start": 11.74,
+      "end": 12.26,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 12.26,
+      "end": 12.42,
+      "match": "exact"
+    },
+    {
+      "word": "thousandth",
+      "start": 12.42,
+      "end": 12.86,
+      "match": "exact"
+    },
+    {
+      "word": "token,",
+      "start": 12.86,
+      "end": 13.0,
+      "match": "exact"
+    },
+    {
+      "word": "you",
+      "start": 13.28,
+      "end": 13.44,
+      "match": "exact"
+    },
+    {
+      "word": "have",
+      "start": 13.44,
+      "end": 13.56,
+      "match": "exact"
+    },
+    {
+      "word": "recalculated",
+      "start": 13.56,
+      "end": 14.22,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 14.22,
+      "end": 14.32,
+      "match": "exact"
+    },
+    {
+      "word": "opening",
+      "start": 14.32,
+      "end": 14.56,
+      "match": "exact"
+    },
+    {
+      "word": "token",
+      "start": 14.56,
+      "end": 14.9,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 14.9,
+      "end": 15.06,
+      "match": "exact"
+    },
+    {
+      "word": "thousand",
+      "start": 15.06,
+      "end": 15.26,
+      "match": "exact"
+    },
+    {
+      "word": "separate",
+      "start": 15.26,
+      "end": 15.52,
+      "match": "exact"
+    },
+    {
+      "word": "times,",
+      "start": 15.52,
+      "end": 15.94,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 16.08,
+      "end": 16.24,
+      "match": "exact"
+    },
+    {
+      "word": "every",
+      "start": 16.24,
+      "end": 16.42,
+      "match": "exact"
+    },
+    {
+      "word": "token",
+      "start": 16.42,
+      "end": 16.68,
+      "match": "exact"
+    },
+    {
+      "word": "after",
+      "start": 16.68,
+      "end": 16.96,
+      "match": "exact"
+    },
+    {
+      "word": "it",
+      "start": 16.96,
+      "end": 17.16,
+      "match": "exact"
+    },
+    {
+      "word": "nearly",
+      "start": 17.16,
+      "end": 17.32,
+      "match": "exact"
+    },
+    {
+      "word": "as",
+      "start": 17.32,
+      "end": 17.54,
+      "match": "exact"
+    },
+    {
+      "word": "often.",
+      "start": 17.54,
+      "end": 17.84,
+      "match": "exact"
+    },
+    {
+      "word": "Total",
+      "start": 18.32,
+      "end": 18.72,
+      "match": "exact"
+    },
+    {
+      "word": "compute",
+      "start": 18.72,
+      "end": 19.06,
+      "match": "exact"
+    },
+    {
+      "word": "explodes",
+      "start": 19.06,
+      "end": 19.44,
+      "match": "exact"
+    },
+    {
+      "word": "quadratically",
+      "start": 19.44,
+      "end": 20.24,
+      "match": "exact"
+    },
+    {
+      "word": "with",
+      "start": 20.24,
+      "end": 20.44,
+      "match": "exact"
+    },
+    {
+      "word": "sequence",
+      "start": 20.44,
+      "end": 20.72,
+      "match": "exact"
+    },
+    {
+      "word": "length,",
+      "start": 20.72,
+      "end": 21.06,
+      "match": "exact"
+    },
+    {
+      "word": "burning",
+      "start": 21.2,
+      "end": 21.5,
+      "match": "exact"
+    },
+    {
+      "word": "enormous",
+      "start": 21.5,
+      "end": 22.0,
+      "match": "exact"
+    },
+    {
+      "word": "GPU",
+      "start": 22.0,
+      "end": 22.32,
+      "match": "exact"
+    },
+    {
+      "word": "cycles",
+      "start": 22.32,
+      "end": 22.7,
+      "match": "exact"
+    },
+    {
+      "word": "over",
+      "start": 22.7,
+      "end": 23.14,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 23.14,
+      "end": 23.32,
+      "match": "exact"
+    },
+    {
+      "word": "over",
+      "start": 23.32,
+      "end": 23.54,
+      "match": "exact"
+    },
+    {
+      "word": "just",
+      "start": 23.66,
+      "end": 23.9,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 23.9,
+      "end": 24.08,
+      "match": "exact"
+    },
+    {
+      "word": "rediscover",
+      "start": 24.08,
+      "end": 24.46,
+      "match": "exact"
+    },
+    {
+      "word": "identical",
+      "start": 24.46,
+      "end": 24.8,
+      "match": "exact"
+    },
+    {
+      "word": "numbers",
+      "start": 24.8,
+      "end": 25.28,
+      "match": "exact"
+    },
+    {
+      "word": "you",
+      "start": 25.28,
+      "end": 25.48,
+      "match": "exact"
+    },
+    {
+      "word": "already",
+      "start": 25.48,
+      "end": 25.74,
+      "match": "exact"
+    },
+    {
+      "word": "finished",
+      "start": 25.74,
+      "end": 26.08,
+      "match": "exact"
+    },
+    {
+      "word": "calculating",
+      "start": 26.08,
+      "end": 26.34,
+      "match": "exact"
+    },
+    {
+      "word": "moments",
+      "start": 26.34,
+      "end": 26.82,
+      "match": "exact"
+    },
+    {
+      "word": "ago.",
+      "start": 26.82,
+      "end": 27.14,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "Now",
+      "start": 0.0,
+      "end": 0.34
+    },
+    {
+      "word": "watch",
+      "start": 0.34,
+      "end": 0.54
+    },
+    {
+      "word": "what",
+      "start": 0.54,
+      "end": 0.72
+    },
+    {
+      "word": "happens",
+      "start": 0.72,
+      "end": 1.06
+    },
+    {
+      "word": "inside",
+      "start": 1.06,
+      "end": 1.36
+    },
+    {
+      "word": "a",
+      "start": 1.36,
+      "end": 1.56
+    },
+    {
+      "word": "tension",
+      "start": 1.56,
+      "end": 1.76
+    },
+    {
+      "word": "without",
+      "start": 1.76,
+      "end": 2.06
+    },
+    {
+      "word": "a",
+      "start": 2.06,
+      "end": 2.28
+    },
+    {
+      "word": "cache.",
+      "start": 2.28,
+      "end": 2.52
+    },
+    {
+      "word": "On",
+      "start": 2.82,
+      "end": 3.28
+    },
+    {
+      "word": "the",
+      "start": 3.28,
+      "end": 3.4
+    },
+    {
+      "word": "first",
+      "start": 3.4,
+      "end": 3.62
+    },
+    {
+      "word": "pass,",
+      "start": 3.62,
+      "end": 3.88
+    },
+    {
+      "word": "you",
+      "start": 4.12,
+      "end": 4.24
+    },
+    {
+      "word": "compute",
+      "start": 4.24,
+      "end": 4.48
+    },
+    {
+      "word": "a",
+      "start": 4.48,
+      "end": 4.68
+    },
+    {
+      "word": "tension",
+      "start": 4.68,
+      "end": 4.88
+    },
+    {
+      "word": "projection",
+      "start": 4.88,
+      "end": 5.2
+    },
+    {
+      "word": "for",
+      "start": 5.2,
+      "end": 5.58
+    },
+    {
+      "word": "token",
+      "start": 5.58,
+      "end": 5.8
+    },
+    {
+      "word": "1.",
+      "start": 5.8,
+      "end": 6.04
+    },
+    {
+      "word": "On",
+      "start": 6.32,
+      "end": 6.84
+    },
+    {
+      "word": "the",
+      "start": 6.84,
+      "end": 6.94
+    },
+    {
+      "word": "second",
+      "start": 6.94,
+      "end": 7.18
+    },
+    {
+      "word": "pass,",
+      "start": 7.18,
+      "end": 7.44
+    },
+    {
+      "word": "you",
+      "start": 7.56,
+      "end": 7.66
+    },
+    {
+      "word": "project",
+      "start": 7.66,
+      "end": 7.86
+    },
+    {
+      "word": "token",
+      "start": 7.86,
+      "end": 8.14
+    },
+    {
+      "word": "2,",
+      "start": 8.14,
+      "end": 8.44
+    },
+    {
+      "word": "yet",
+      "start": 8.58,
+      "end": 9.0
+    },
+    {
+      "word": "you",
+      "start": 9.0,
+      "end": 9.08
+    },
+    {
+      "word": "also",
+      "start": 9.08,
+      "end": 9.38
+    },
+    {
+      "word": "recompute",
+      "start": 9.38,
+      "end": 9.94
+    },
+    {
+      "word": "token",
+      "start": 9.94,
+      "end": 10.1
+    },
+    {
+      "word": "1",
+      "start": 10.1,
+      "end": 10.34
+    },
+    {
+      "word": "completely",
+      "start": 10.34,
+      "end": 10.66
+    },
+    {
+      "word": "from",
+      "start": 10.66,
+      "end": 10.94
+    },
+    {
+      "word": "scratch.",
+      "start": 10.94,
+      "end": 11.2
+    },
+    {
+      "word": "By",
+      "start": 11.74,
+      "end": 12.26
+    },
+    {
+      "word": "the",
+      "start": 12.26,
+      "end": 12.42
+    },
+    {
+      "word": "thousandth",
+      "start": 12.42,
+      "end": 12.86
+    },
+    {
+      "word": "token,",
+      "start": 12.86,
+      "end": 13.0
+    },
+    {
+      "word": "you",
+      "start": 13.28,
+      "end": 13.44
+    },
+    {
+      "word": "have",
+      "start": 13.44,
+      "end": 13.56
+    },
+    {
+      "word": "recalculated",
+      "start": 13.56,
+      "end": 14.22
+    },
+    {
+      "word": "the",
+      "start": 14.22,
+      "end": 14.32
+    },
+    {
+      "word": "opening",
+      "start": 14.32,
+      "end": 14.56
+    },
+    {
+      "word": "token",
+      "start": 14.56,
+      "end": 14.9
+    },
+    {
+      "word": "a",
+      "start": 14.9,
+      "end": 15.06
+    },
+    {
+      "word": "thousand",
+      "start": 15.06,
+      "end": 15.26
+    },
+    {
+      "word": "separate",
+      "start": 15.26,
+      "end": 15.52
+    },
+    {
+      "word": "times,",
+      "start": 15.52,
+      "end": 15.94
+    },
+    {
+      "word": "and",
+      "start": 16.08,
+      "end": 16.24
+    },
+    {
+      "word": "every",
+      "start": 16.24,
+      "end": 16.42
+    },
+    {
+      "word": "token",
+      "start": 16.42,
+      "end": 16.68
+    },
+    {
+      "word": "after",
+      "start": 16.68,
+      "end": 16.96
+    },
+    {
+      "word": "it",
+      "start": 16.96,
+      "end": 17.16
+    },
+    {
+      "word": "nearly",
+      "start": 17.16,
+      "end": 17.32
+    },
+    {
+      "word": "as",
+      "start": 17.32,
+      "end": 17.54
+    },
+    {
+      "word": "often.",
+      "start": 17.54,
+      "end": 17.84
+    },
+    {
+      "word": "Total",
+      "start": 18.32,
+      "end": 18.72
+    },
+    {
+      "word": "compute",
+      "start": 18.72,
+      "end": 19.06
+    },
+    {
+      "word": "explodes",
+      "start": 19.06,
+      "end": 19.44
+    },
+    {
+      "word": "quadratically",
+      "start": 19.44,
+      "end": 20.24
+    },
+    {
+      "word": "with",
+      "start": 20.24,
+      "end": 20.44
+    },
+    {
+      "word": "sequence",
+      "start": 20.44,
+      "end": 20.72
+    },
+    {
+      "word": "length,",
+      "start": 20.72,
+      "end": 21.06
+    },
+    {
+      "word": "burning",
+      "start": 21.2,
+      "end": 21.5
+    },
+    {
+      "word": "enormous",
+      "start": 21.5,
+      "end": 22.0
+    },
+    {
+      "word": "GPU",
+      "start": 22.0,
+      "end": 22.32
+    },
+    {
+      "word": "cycles",
+      "start": 22.32,
+      "end": 22.7
+    },
+    {
+      "word": "over",
+      "start": 22.7,
+      "end": 23.14
+    },
+    {
+      "word": "and",
+      "start": 23.14,
+      "end": 23.32
+    },
+    {
+      "word": "over,",
+      "start": 23.32,
+      "end": 23.54
+    },
+    {
+      "word": "just",
+      "start": 23.66,
+      "end": 23.9
+    },
+    {
+      "word": "to",
+      "start": 23.9,
+      "end": 24.08
+    },
+    {
+      "word": "rediscover",
+      "start": 24.08,
+      "end": 24.46
+    },
+    {
+      "word": "identical",
+      "start": 24.46,
+      "end": 24.8
+    },
+    {
+      "word": "numbers",
+      "start": 24.8,
+      "end": 25.28
+    },
+    {
+      "word": "you",
+      "start": 25.28,
+      "end": 25.48
+    },
+    {
+      "word": "already",
+      "start": 25.48,
+      "end": 25.74
+    },
+    {
+      "word": "finished",
+      "start": 25.74,
+      "end": 26.08
+    },
+    {
+      "word": "calculating",
+      "start": 26.08,
+      "end": 26.34
+    },
+    {
+      "word": "moments",
+      "start": 26.34,
+      "end": 26.82
+    },
+    {
+      "word": "ago.",
+      "start": 26.82,
+      "end": 27.14
+    }
+  ]
+}

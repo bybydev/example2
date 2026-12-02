@@ -1,0 +1,1062 @@
+{
+  "audio": "015.when-the-kv.mp3",
+  "paragraph": 15,
+  "text": "When the KV cache starts crushing GPU capacity, the first place researchers attack is inside the attention block itself. Standard multi-head attention assigns every single query head its own dedicated Key and Value head, duplicating memory across the entire layer. Multi-query attention pushed that idea to the extreme, forcing all query heads to share just one single Key and Value head, which slashes memory dramatically but can degrade output quality on complex reasoning tasks. Grouped-query attention finds the ideal balance, clustering query heads into small teams that share one KV head each.",
+  "transcript": "When the KV cache starts crushing GPU capacity, the first place researchers attack is inside the attention block itself. Standard multi-head attention assigns every single query head its own dedicated key and value head, duplicating memory across the entire layer. Multi-query attention pushed that idea to the extreme, forcing all query heads to share just one single key and value head, which slashes memory dramatically but can degrade output quality on complex reasoning tasks. tasks. Grouped query attention finds the ideal balance, clustering query heads into small teams that share one KV head each.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 1
+    }
+  ],
+  "duration": 31.88,
+  "failed_words": 1,
+  "failures": [
+    {
+      "index": 74,
+      "word": "Grouped-query",
+      "match": "approx",
+      "heard": "tasks. Grouped query",
+      "start": 24.94
+    }
+  ],
+  "extra_heard": [],
+  "words": [
+    {
+      "word": "When",
+      "start": 0.0,
+      "end": 0.48,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 0.48,
+      "end": 0.6,
+      "match": "exact"
+    },
+    {
+      "word": "KV",
+      "start": 0.6,
+      "end": 0.84,
+      "match": "exact"
+    },
+    {
+      "word": "cache",
+      "start": 0.84,
+      "end": 1.12,
+      "match": "exact"
+    },
+    {
+      "word": "starts",
+      "start": 1.12,
+      "end": 1.46,
+      "match": "exact"
+    },
+    {
+      "word": "crushing",
+      "start": 1.46,
+      "end": 1.9,
+      "match": "exact"
+    },
+    {
+      "word": "GPU",
+      "start": 1.9,
+      "end": 2.24,
+      "match": "exact"
+    },
+    {
+      "word": "capacity,",
+      "start": 2.24,
+      "end": 2.74,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 3.14,
+      "end": 3.44,
+      "match": "exact"
+    },
+    {
+      "word": "first",
+      "start": 3.44,
+      "end": 3.66,
+      "match": "exact"
+    },
+    {
+      "word": "place",
+      "start": 3.66,
+      "end": 3.9,
+      "match": "exact"
+    },
+    {
+      "word": "researchers",
+      "start": 3.9,
+      "end": 4.34,
+      "match": "exact"
+    },
+    {
+      "word": "attack",
+      "start": 4.34,
+      "end": 4.64,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 4.64,
+      "end": 5.0,
+      "match": "exact"
+    },
+    {
+      "word": "inside",
+      "start": 5.0,
+      "end": 5.32,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 5.32,
+      "end": 5.56,
+      "match": "exact"
+    },
+    {
+      "word": "attention",
+      "start": 5.56,
+      "end": 5.76,
+      "match": "exact"
+    },
+    {
+      "word": "block",
+      "start": 5.76,
+      "end": 6.02,
+      "match": "exact"
+    },
+    {
+      "word": "itself.",
+      "start": 6.02,
+      "end": 6.32,
+      "match": "exact"
+    },
+    {
+      "word": "Standard",
+      "start": 6.94,
+      "end": 7.44,
+      "match": "exact"
+    },
+    {
+      "word": "multi-head",
+      "start": 7.44,
+      "end": 7.96,
+      "match": "exact"
+    },
+    {
+      "word": "attention",
+      "start": 7.96,
+      "end": 8.18,
+      "match": "exact"
+    },
+    {
+      "word": "assigns",
+      "start": 8.18,
+      "end": 8.86,
+      "match": "exact"
+    },
+    {
+      "word": "every",
+      "start": 8.86,
+      "end": 9.04,
+      "match": "exact"
+    },
+    {
+      "word": "single",
+      "start": 9.04,
+      "end": 9.38,
+      "match": "exact"
+    },
+    {
+      "word": "query",
+      "start": 9.38,
+      "end": 9.66,
+      "match": "exact"
+    },
+    {
+      "word": "head",
+      "start": 9.66,
+      "end": 9.94,
+      "match": "exact"
+    },
+    {
+      "word": "its",
+      "start": 9.94,
+      "end": 10.2,
+      "match": "exact"
+    },
+    {
+      "word": "own",
+      "start": 10.2,
+      "end": 10.38,
+      "match": "exact"
+    },
+    {
+      "word": "dedicated",
+      "start": 10.38,
+      "end": 10.76,
+      "match": "exact"
+    },
+    {
+      "word": "Key",
+      "start": 10.76,
+      "end": 11.12,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 11.12,
+      "end": 11.26,
+      "match": "exact"
+    },
+    {
+      "word": "Value",
+      "start": 11.26,
+      "end": 11.46,
+      "match": "exact"
+    },
+    {
+      "word": "head,",
+      "start": 11.46,
+      "end": 11.72,
+      "match": "exact"
+    },
+    {
+      "word": "duplicating",
+      "start": 11.88,
+      "end": 12.68,
+      "match": "exact"
+    },
+    {
+      "word": "memory",
+      "start": 12.68,
+      "end": 12.9,
+      "match": "exact"
+    },
+    {
+      "word": "across",
+      "start": 12.9,
+      "end": 13.2,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 13.2,
+      "end": 13.44,
+      "match": "exact"
+    },
+    {
+      "word": "entire",
+      "start": 13.44,
+      "end": 13.64,
+      "match": "exact"
+    },
+    {
+      "word": "layer.",
+      "start": 13.64,
+      "end": 14.04,
+      "match": "exact"
+    },
+    {
+      "word": "Multi-query",
+      "start": 14.62,
+      "end": 15.26,
+      "match": "exact"
+    },
+    {
+      "word": "attention",
+      "start": 15.26,
+      "end": 15.5,
+      "match": "exact"
+    },
+    {
+      "word": "pushed",
+      "start": 15.5,
+      "end": 15.96,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 15.96,
+      "end": 16.14,
+      "match": "exact"
+    },
+    {
+      "word": "idea",
+      "start": 16.14,
+      "end": 16.4,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 16.4,
+      "end": 16.56,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 16.56,
+      "end": 16.64,
+      "match": "exact"
+    },
+    {
+      "word": "extreme,",
+      "start": 16.64,
+      "end": 17.02,
+      "match": "exact"
+    },
+    {
+      "word": "forcing",
+      "start": 17.28,
+      "end": 17.66,
+      "match": "exact"
+    },
+    {
+      "word": "all",
+      "start": 17.66,
+      "end": 17.9,
+      "match": "exact"
+    },
+    {
+      "word": "query",
+      "start": 17.9,
+      "end": 18.18,
+      "match": "exact"
+    },
+    {
+      "word": "heads",
+      "start": 18.18,
+      "end": 18.44,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 18.44,
+      "end": 18.68,
+      "match": "exact"
+    },
+    {
+      "word": "share",
+      "start": 18.68,
+      "end": 18.84,
+      "match": "exact"
+    },
+    {
+      "word": "just",
+      "start": 18.84,
+      "end": 19.0,
+      "match": "exact"
+    },
+    {
+      "word": "one",
+      "start": 19.0,
+      "end": 19.24,
+      "match": "exact"
+    },
+    {
+      "word": "single",
+      "start": 19.24,
+      "end": 19.58,
+      "match": "exact"
+    },
+    {
+      "word": "Key",
+      "start": 19.58,
+      "end": 19.82,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 19.82,
+      "end": 19.98,
+      "match": "exact"
+    },
+    {
+      "word": "Value",
+      "start": 19.98,
+      "end": 20.16,
+      "match": "exact"
+    },
+    {
+      "word": "head,",
+      "start": 20.16,
+      "end": 20.48,
+      "match": "exact"
+    },
+    {
+      "word": "which",
+      "start": 20.68,
+      "end": 21.02,
+      "match": "exact"
+    },
+    {
+      "word": "slashes",
+      "start": 21.02,
+      "end": 21.38,
+      "match": "exact"
+    },
+    {
+      "word": "memory",
+      "start": 21.38,
+      "end": 21.58,
+      "match": "exact"
+    },
+    {
+      "word": "dramatically",
+      "start": 21.58,
+      "end": 22.12,
+      "match": "exact"
+    },
+    {
+      "word": "but",
+      "start": 22.12,
+      "end": 22.52,
+      "match": "exact"
+    },
+    {
+      "word": "can",
+      "start": 22.52,
+      "end": 22.64,
+      "match": "exact"
+    },
+    {
+      "word": "degrade",
+      "start": 22.64,
+      "end": 22.92,
+      "match": "exact"
+    },
+    {
+      "word": "output",
+      "start": 22.92,
+      "end": 23.2,
+      "match": "exact"
+    },
+    {
+      "word": "quality",
+      "start": 23.2,
+      "end": 23.58,
+      "match": "exact"
+    },
+    {
+      "word": "on",
+      "start": 23.58,
+      "end": 23.86,
+      "match": "exact"
+    },
+    {
+      "word": "complex",
+      "start": 23.86,
+      "end": 24.24,
+      "match": "exact"
+    },
+    {
+      "word": "reasoning",
+      "start": 24.24,
+      "end": 24.6,
+      "match": "exact"
+    },
+    {
+      "word": "tasks.",
+      "start": 24.6,
+      "end": 24.94,
+      "match": "exact"
+    },
+    {
+      "word": "Grouped-query",
+      "start": 24.94,
+      "end": 26.34,
+      "match": "approx",
+      "heard": "tasks. Grouped query"
+    },
+    {
+      "word": "attention",
+      "start": 26.34,
+      "end": 26.62,
+      "match": "exact"
+    },
+    {
+      "word": "finds",
+      "start": 26.62,
+      "end": 27.12,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 27.12,
+      "end": 27.3,
+      "match": "exact"
+    },
+    {
+      "word": "ideal",
+      "start": 27.3,
+      "end": 27.62,
+      "match": "exact"
+    },
+    {
+      "word": "balance,",
+      "start": 27.62,
+      "end": 28.02,
+      "match": "exact"
+    },
+    {
+      "word": "clustering",
+      "start": 28.24,
+      "end": 28.72,
+      "match": "exact"
+    },
+    {
+      "word": "query",
+      "start": 28.72,
+      "end": 28.96,
+      "match": "exact"
+    },
+    {
+      "word": "heads",
+      "start": 28.96,
+      "end": 29.26,
+      "match": "exact"
+    },
+    {
+      "word": "into",
+      "start": 29.26,
+      "end": 29.5,
+      "match": "exact"
+    },
+    {
+      "word": "small",
+      "start": 29.5,
+      "end": 29.76,
+      "match": "exact"
+    },
+    {
+      "word": "teams",
+      "start": 29.76,
+      "end": 30.12,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 30.12,
+      "end": 30.32,
+      "match": "exact"
+    },
+    {
+      "word": "share",
+      "start": 30.32,
+      "end": 30.52,
+      "match": "exact"
+    },
+    {
+      "word": "one",
+      "start": 30.52,
+      "end": 30.76,
+      "match": "exact"
+    },
+    {
+      "word": "KV",
+      "start": 30.76,
+      "end": 31.06,
+      "match": "exact"
+    },
+    {
+      "word": "head",
+      "start": 31.06,
+      "end": 31.3,
+      "match": "exact"
+    },
+    {
+      "word": "each.",
+      "start": 31.3,
+      "end": 31.52,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "When",
+      "start": 0.0,
+      "end": 0.48
+    },
+    {
+      "word": "the",
+      "start": 0.48,
+      "end": 0.6
+    },
+    {
+      "word": "KV",
+      "start": 0.6,
+      "end": 0.84
+    },
+    {
+      "word": "cache",
+      "start": 0.84,
+      "end": 1.12
+    },
+    {
+      "word": "starts",
+      "start": 1.12,
+      "end": 1.46
+    },
+    {
+      "word": "crushing",
+      "start": 1.46,
+      "end": 1.9
+    },
+    {
+      "word": "GPU",
+      "start": 1.9,
+      "end": 2.24
+    },
+    {
+      "word": "capacity,",
+      "start": 2.24,
+      "end": 2.74
+    },
+    {
+      "word": "the",
+      "start": 3.14,
+      "end": 3.44
+    },
+    {
+      "word": "first",
+      "start": 3.44,
+      "end": 3.66
+    },
+    {
+      "word": "place",
+      "start": 3.66,
+      "end": 3.9
+    },
+    {
+      "word": "researchers",
+      "start": 3.9,
+      "end": 4.34
+    },
+    {
+      "word": "attack",
+      "start": 4.34,
+      "end": 4.64
+    },
+    {
+      "word": "is",
+      "start": 4.64,
+      "end": 5.0
+    },
+    {
+      "word": "inside",
+      "start": 5.0,
+      "end": 5.32
+    },
+    {
+      "word": "the",
+      "start": 5.32,
+      "end": 5.56
+    },
+    {
+      "word": "attention",
+      "start": 5.56,
+      "end": 5.76
+    },
+    {
+      "word": "block",
+      "start": 5.76,
+      "end": 6.02
+    },
+    {
+      "word": "itself.",
+      "start": 6.02,
+      "end": 6.32
+    },
+    {
+      "word": "Standard",
+      "start": 6.94,
+      "end": 7.44
+    },
+    {
+      "word": "multi",
+      "start": 7.44,
+      "end": 7.76
+    },
+    {
+      "word": "-head",
+      "start": 7.76,
+      "end": 7.96
+    },
+    {
+      "word": "attention",
+      "start": 7.96,
+      "end": 8.18
+    },
+    {
+      "word": "assigns",
+      "start": 8.18,
+      "end": 8.86
+    },
+    {
+      "word": "every",
+      "start": 8.86,
+      "end": 9.04
+    },
+    {
+      "word": "single",
+      "start": 9.04,
+      "end": 9.38
+    },
+    {
+      "word": "query",
+      "start": 9.38,
+      "end": 9.66
+    },
+    {
+      "word": "head",
+      "start": 9.66,
+      "end": 9.94
+    },
+    {
+      "word": "its",
+      "start": 9.94,
+      "end": 10.2
+    },
+    {
+      "word": "own",
+      "start": 10.2,
+      "end": 10.38
+    },
+    {
+      "word": "dedicated",
+      "start": 10.38,
+      "end": 10.76
+    },
+    {
+      "word": "key",
+      "start": 10.76,
+      "end": 11.12
+    },
+    {
+      "word": "and",
+      "start": 11.12,
+      "end": 11.26
+    },
+    {
+      "word": "value",
+      "start": 11.26,
+      "end": 11.46
+    },
+    {
+      "word": "head,",
+      "start": 11.46,
+      "end": 11.72
+    },
+    {
+      "word": "duplicating",
+      "start": 11.88,
+      "end": 12.68
+    },
+    {
+      "word": "memory",
+      "start": 12.68,
+      "end": 12.9
+    },
+    {
+      "word": "across",
+      "start": 12.9,
+      "end": 13.2
+    },
+    {
+      "word": "the",
+      "start": 13.2,
+      "end": 13.44
+    },
+    {
+      "word": "entire",
+      "start": 13.44,
+      "end": 13.64
+    },
+    {
+      "word": "layer.",
+      "start": 13.64,
+      "end": 14.04
+    },
+    {
+      "word": "Multi",
+      "start": 14.62,
+      "end": 15.0
+    },
+    {
+      "word": "-query",
+      "start": 15.0,
+      "end": 15.26
+    },
+    {
+      "word": "attention",
+      "start": 15.26,
+      "end": 15.5
+    },
+    {
+      "word": "pushed",
+      "start": 15.5,
+      "end": 15.96
+    },
+    {
+      "word": "that",
+      "start": 15.96,
+      "end": 16.14
+    },
+    {
+      "word": "idea",
+      "start": 16.14,
+      "end": 16.4
+    },
+    {
+      "word": "to",
+      "start": 16.4,
+      "end": 16.56
+    },
+    {
+      "word": "the",
+      "start": 16.56,
+      "end": 16.64
+    },
+    {
+      "word": "extreme,",
+      "start": 16.64,
+      "end": 17.02
+    },
+    {
+      "word": "forcing",
+      "start": 17.28,
+      "end": 17.66
+    },
+    {
+      "word": "all",
+      "start": 17.66,
+      "end": 17.9
+    },
+    {
+      "word": "query",
+      "start": 17.9,
+      "end": 18.18
+    },
+    {
+      "word": "heads",
+      "start": 18.18,
+      "end": 18.44
+    },
+    {
+      "word": "to",
+      "start": 18.44,
+      "end": 18.68
+    },
+    {
+      "word": "share",
+      "start": 18.68,
+      "end": 18.84
+    },
+    {
+      "word": "just",
+      "start": 18.84,
+      "end": 19.0
+    },
+    {
+      "word": "one",
+      "start": 19.0,
+      "end": 19.24
+    },
+    {
+      "word": "single",
+      "start": 19.24,
+      "end": 19.58
+    },
+    {
+      "word": "key",
+      "start": 19.58,
+      "end": 19.82
+    },
+    {
+      "word": "and",
+      "start": 19.82,
+      "end": 19.98
+    },
+    {
+      "word": "value",
+      "start": 19.98,
+      "end": 20.16
+    },
+    {
+      "word": "head,",
+      "start": 20.16,
+      "end": 20.48
+    },
+    {
+      "word": "which",
+      "start": 20.68,
+      "end": 21.02
+    },
+    {
+      "word": "slashes",
+      "start": 21.02,
+      "end": 21.38
+    },
+    {
+      "word": "memory",
+      "start": 21.38,
+      "end": 21.58
+    },
+    {
+      "word": "dramatically",
+      "start": 21.58,
+      "end": 22.12
+    },
+    {
+      "word": "but",
+      "start": 22.12,
+      "end": 22.52
+    },
+    {
+      "word": "can",
+      "start": 22.52,
+      "end": 22.64
+    },
+    {
+      "word": "degrade",
+      "start": 22.64,
+      "end": 22.92
+    },
+    {
+      "word": "output",
+      "start": 22.92,
+      "end": 23.2
+    },
+    {
+      "word": "quality",
+      "start": 23.2,
+      "end": 23.58
+    },
+    {
+      "word": "on",
+      "start": 23.58,
+      "end": 23.86
+    },
+    {
+      "word": "complex",
+      "start": 23.86,
+      "end": 24.24
+    },
+    {
+      "word": "reasoning",
+      "start": 24.24,
+      "end": 24.6
+    },
+    {
+      "word": "tasks.",
+      "start": 24.6,
+      "end": 24.94
+    },
+    {
+      "word": "tasks.",
+      "start": 24.94,
+      "end": 25.18
+    },
+    {
+      "word": "Grouped",
+      "start": 25.72,
+      "end": 26.2
+    },
+    {
+      "word": "query",
+      "start": 26.2,
+      "end": 26.34
+    },
+    {
+      "word": "attention",
+      "start": 26.34,
+      "end": 26.62
+    },
+    {
+      "word": "finds",
+      "start": 26.62,
+      "end": 27.12
+    },
+    {
+      "word": "the",
+      "start": 27.12,
+      "end": 27.3
+    },
+    {
+      "word": "ideal",
+      "start": 27.3,
+      "end": 27.62
+    },
+    {
+      "word": "balance,",
+      "start": 27.62,
+      "end": 28.02
+    },
+    {
+      "word": "clustering",
+      "start": 28.24,
+      "end": 28.72
+    },
+    {
+      "word": "query",
+      "start": 28.72,
+      "end": 28.96
+    },
+    {
+      "word": "heads",
+      "start": 28.96,
+      "end": 29.26
+    },
+    {
+      "word": "into",
+      "start": 29.26,
+      "end": 29.5
+    },
+    {
+      "word": "small",
+      "start": 29.5,
+      "end": 29.76
+    },
+    {
+      "word": "teams",
+      "start": 29.76,
+      "end": 30.12
+    },
+    {
+      "word": "that",
+      "start": 30.12,
+      "end": 30.32
+    },
+    {
+      "word": "share",
+      "start": 30.32,
+      "end": 30.52
+    },
+    {
+      "word": "one",
+      "start": 30.52,
+      "end": 30.76
+    },
+    {
+      "word": "KV",
+      "start": 30.76,
+      "end": 31.06
+    },
+    {
+      "word": "head",
+      "start": 31.06,
+      "end": 31.3
+    },
+    {
+      "word": "each.",
+      "start": 31.3,
+      "end": 31.52
+    }
+  ]
+}

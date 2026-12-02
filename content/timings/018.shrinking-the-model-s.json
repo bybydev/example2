@@ -1,0 +1,1131 @@
+{
+  "audio": "018.shrinking-the-model-s.mp3",
+  "paragraph": 18,
+  "text": "Shrinking the model's cache only solves half the engineering battle. In production, naive serving engines pre-allocate one massive contiguous slab of GPU memory for every request up to the maximum context length, even when a user only types fifty words. Over half of your expensive VRAM can sit completely empty due to internal and external fragmentation. Paged Attention, pioneered by vLLM, borrows virtual memory straight from operating systems. It splits each KV cache into small fixed-size blocks placed anywhere in physical GPU memory, mapped through a lightweight block table, reclaiming almost all wasted VRAM and dramatically multiplying concurrent batch capacity.",
+  "transcript": "Shrinking the model's cache only solves half the engineering battle. In production, naive serving engines pre-allocate one massive contiguous slab of GPU memory for every request up to the maximum context length, even when a user only types 50 words. Over half of your expensive VRAM can sit completely empty due to internal and external fragmentation. Paged Attention, pioneered by VLLM, borrows virtual memory straight from operating systems. It splits each KV cache into small, fixed-size blocks placed anywhere in physical GPU memory, mapped through a lightweight block table, reclaiming almost all wasted VRAM and dramatically multiplying concurrent batch capacity.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 0
+    }
+  ],
+  "duration": 36.0,
+  "failed_words": 0,
+  "failures": [],
+  "extra_heard": [],
+  "words": [
+    {
+      "word": "Shrinking",
+      "start": 0.0,
+      "end": 0.46,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 0.46,
+      "end": 0.62,
+      "match": "exact"
+    },
+    {
+      "word": "model's",
+      "start": 0.62,
+      "end": 0.9,
+      "match": "exact"
+    },
+    {
+      "word": "cache",
+      "start": 0.9,
+      "end": 1.02,
+      "match": "exact"
+    },
+    {
+      "word": "only",
+      "start": 1.02,
+      "end": 1.44,
+      "match": "exact"
+    },
+    {
+      "word": "solves",
+      "start": 1.44,
+      "end": 1.74,
+      "match": "exact"
+    },
+    {
+      "word": "half",
+      "start": 1.74,
+      "end": 2.06,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 2.06,
+      "end": 2.24,
+      "match": "exact"
+    },
+    {
+      "word": "engineering",
+      "start": 2.24,
+      "end": 2.5,
+      "match": "exact"
+    },
+    {
+      "word": "battle.",
+      "start": 2.5,
+      "end": 2.9,
+      "match": "exact"
+    },
+    {
+      "word": "In",
+      "start": 3.26,
+      "end": 3.72,
+      "match": "exact"
+    },
+    {
+      "word": "production,",
+      "start": 3.72,
+      "end": 4.0,
+      "match": "exact"
+    },
+    {
+      "word": "naive",
+      "start": 4.3,
+      "end": 4.56,
+      "match": "exact"
+    },
+    {
+      "word": "serving",
+      "start": 4.56,
+      "end": 4.88,
+      "match": "exact"
+    },
+    {
+      "word": "engines",
+      "start": 4.88,
+      "end": 5.24,
+      "match": "exact"
+    },
+    {
+      "word": "pre-allocate",
+      "start": 5.24,
+      "end": 5.96,
+      "match": "exact"
+    },
+    {
+      "word": "one",
+      "start": 5.96,
+      "end": 6.22,
+      "match": "exact"
+    },
+    {
+      "word": "massive",
+      "start": 6.22,
+      "end": 6.72,
+      "match": "exact"
+    },
+    {
+      "word": "contiguous",
+      "start": 6.72,
+      "end": 7.24,
+      "match": "exact"
+    },
+    {
+      "word": "slab",
+      "start": 7.24,
+      "end": 7.54,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 7.54,
+      "end": 7.82,
+      "match": "exact"
+    },
+    {
+      "word": "GPU",
+      "start": 7.82,
+      "end": 8.0,
+      "match": "exact"
+    },
+    {
+      "word": "memory",
+      "start": 8.0,
+      "end": 8.36,
+      "match": "exact"
+    },
+    {
+      "word": "for",
+      "start": 8.36,
+      "end": 8.86,
+      "match": "exact"
+    },
+    {
+      "word": "every",
+      "start": 8.86,
+      "end": 9.1,
+      "match": "exact"
+    },
+    {
+      "word": "request",
+      "start": 9.1,
+      "end": 9.48,
+      "match": "exact"
+    },
+    {
+      "word": "up",
+      "start": 9.48,
+      "end": 9.78,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 9.78,
+      "end": 9.84,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 9.84,
+      "end": 9.96,
+      "match": "exact"
+    },
+    {
+      "word": "maximum",
+      "start": 9.96,
+      "end": 10.28,
+      "match": "exact"
+    },
+    {
+      "word": "context",
+      "start": 10.28,
+      "end": 10.7,
+      "match": "exact"
+    },
+    {
+      "word": "length,",
+      "start": 10.7,
+      "end": 11.04,
+      "match": "exact"
+    },
+    {
+      "word": "even",
+      "start": 11.18,
+      "end": 11.52,
+      "match": "exact"
+    },
+    {
+      "word": "when",
+      "start": 11.52,
+      "end": 11.68,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 11.68,
+      "end": 11.76,
+      "match": "exact"
+    },
+    {
+      "word": "user",
+      "start": 11.76,
+      "end": 12.0,
+      "match": "exact"
+    },
+    {
+      "word": "only",
+      "start": 12.0,
+      "end": 12.2,
+      "match": "exact"
+    },
+    {
+      "word": "types",
+      "start": 12.2,
+      "end": 12.5,
+      "match": "exact"
+    },
+    {
+      "word": "fifty",
+      "start": 12.5,
+      "end": 12.72,
+      "match": "exact"
+    },
+    {
+      "word": "words.",
+      "start": 12.72,
+      "end": 13.08,
+      "match": "exact"
+    },
+    {
+      "word": "Over",
+      "start": 13.54,
+      "end": 14.14,
+      "match": "exact"
+    },
+    {
+      "word": "half",
+      "start": 14.14,
+      "end": 14.42,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 14.42,
+      "end": 14.62,
+      "match": "exact"
+    },
+    {
+      "word": "your",
+      "start": 14.62,
+      "end": 14.74,
+      "match": "exact"
+    },
+    {
+      "word": "expensive",
+      "start": 14.74,
+      "end": 15.04,
+      "match": "exact"
+    },
+    {
+      "word": "VRAM",
+      "start": 15.04,
+      "end": 15.52,
+      "match": "exact"
+    },
+    {
+      "word": "can",
+      "start": 15.52,
+      "end": 15.74,
+      "match": "exact"
+    },
+    {
+      "word": "sit",
+      "start": 15.74,
+      "end": 15.94,
+      "match": "exact"
+    },
+    {
+      "word": "completely",
+      "start": 15.94,
+      "end": 16.22,
+      "match": "exact"
+    },
+    {
+      "word": "empty",
+      "start": 16.22,
+      "end": 16.6,
+      "match": "exact"
+    },
+    {
+      "word": "due",
+      "start": 16.6,
+      "end": 16.82,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 16.82,
+      "end": 16.96,
+      "match": "exact"
+    },
+    {
+      "word": "internal",
+      "start": 16.96,
+      "end": 17.26,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 17.26,
+      "end": 17.52,
+      "match": "exact"
+    },
+    {
+      "word": "external",
+      "start": 17.52,
+      "end": 17.82,
+      "match": "exact"
+    },
+    {
+      "word": "fragmentation.",
+      "start": 17.82,
+      "end": 18.36,
+      "match": "exact"
+    },
+    {
+      "word": "Paged",
+      "start": 19.34,
+      "end": 19.94,
+      "match": "exact"
+    },
+    {
+      "word": "Attention,",
+      "start": 19.94,
+      "end": 20.08,
+      "match": "exact"
+    },
+    {
+      "word": "pioneered",
+      "start": 20.46,
+      "end": 21.06,
+      "match": "exact"
+    },
+    {
+      "word": "by",
+      "start": 21.06,
+      "end": 21.22,
+      "match": "exact"
+    },
+    {
+      "word": "vLLM,",
+      "start": 21.22,
+      "end": 21.86,
+      "match": "exact"
+    },
+    {
+      "word": "borrows",
+      "start": 21.96,
+      "end": 22.34,
+      "match": "exact"
+    },
+    {
+      "word": "virtual",
+      "start": 22.34,
+      "end": 22.58,
+      "match": "exact"
+    },
+    {
+      "word": "memory",
+      "start": 22.58,
+      "end": 22.94,
+      "match": "exact"
+    },
+    {
+      "word": "straight",
+      "start": 22.94,
+      "end": 23.26,
+      "match": "exact"
+    },
+    {
+      "word": "from",
+      "start": 23.26,
+      "end": 23.46,
+      "match": "exact"
+    },
+    {
+      "word": "operating",
+      "start": 23.46,
+      "end": 23.78,
+      "match": "exact"
+    },
+    {
+      "word": "systems.",
+      "start": 23.78,
+      "end": 24.22,
+      "match": "exact"
+    },
+    {
+      "word": "It",
+      "start": 24.52,
+      "end": 25.06,
+      "match": "exact"
+    },
+    {
+      "word": "splits",
+      "start": 25.06,
+      "end": 25.28,
+      "match": "exact"
+    },
+    {
+      "word": "each",
+      "start": 25.28,
+      "end": 25.54,
+      "match": "exact"
+    },
+    {
+      "word": "KV",
+      "start": 25.54,
+      "end": 25.82,
+      "match": "exact"
+    },
+    {
+      "word": "cache",
+      "start": 25.82,
+      "end": 26.1,
+      "match": "exact"
+    },
+    {
+      "word": "into",
+      "start": 26.1,
+      "end": 26.42,
+      "match": "exact"
+    },
+    {
+      "word": "small",
+      "start": 26.42,
+      "end": 26.66,
+      "match": "exact"
+    },
+    {
+      "word": "fixed-size",
+      "start": 26.78,
+      "end": 27.24,
+      "match": "exact"
+    },
+    {
+      "word": "blocks",
+      "start": 27.24,
+      "end": 27.58,
+      "match": "exact"
+    },
+    {
+      "word": "placed",
+      "start": 27.58,
+      "end": 27.92,
+      "match": "exact"
+    },
+    {
+      "word": "anywhere",
+      "start": 27.92,
+      "end": 28.26,
+      "match": "exact"
+    },
+    {
+      "word": "in",
+      "start": 28.26,
+      "end": 28.48,
+      "match": "exact"
+    },
+    {
+      "word": "physical",
+      "start": 28.48,
+      "end": 28.7,
+      "match": "exact"
+    },
+    {
+      "word": "GPU",
+      "start": 28.7,
+      "end": 29.0,
+      "match": "exact"
+    },
+    {
+      "word": "memory,",
+      "start": 29.0,
+      "end": 29.46,
+      "match": "exact"
+    },
+    {
+      "word": "mapped",
+      "start": 29.46,
+      "end": 29.96,
+      "match": "exact"
+    },
+    {
+      "word": "through",
+      "start": 29.96,
+      "end": 30.26,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 30.26,
+      "end": 30.36,
+      "match": "exact"
+    },
+    {
+      "word": "lightweight",
+      "start": 30.36,
+      "end": 30.58,
+      "match": "exact"
+    },
+    {
+      "word": "block",
+      "start": 30.58,
+      "end": 30.82,
+      "match": "exact"
+    },
+    {
+      "word": "table,",
+      "start": 30.82,
+      "end": 31.1,
+      "match": "exact"
+    },
+    {
+      "word": "reclaiming",
+      "start": 31.28,
+      "end": 31.9,
+      "match": "exact"
+    },
+    {
+      "word": "almost",
+      "start": 31.9,
+      "end": 32.04,
+      "match": "exact"
+    },
+    {
+      "word": "all",
+      "start": 32.04,
+      "end": 32.32,
+      "match": "exact"
+    },
+    {
+      "word": "wasted",
+      "start": 32.32,
+      "end": 32.68,
+      "match": "exact"
+    },
+    {
+      "word": "VRAM",
+      "start": 32.68,
+      "end": 33.22,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 33.22,
+      "end": 33.42,
+      "match": "exact"
+    },
+    {
+      "word": "dramatically",
+      "start": 33.42,
+      "end": 33.7,
+      "match": "exact"
+    },
+    {
+      "word": "multiplying",
+      "start": 33.7,
+      "end": 34.26,
+      "match": "exact"
+    },
+    {
+      "word": "concurrent",
+      "start": 34.26,
+      "end": 34.6,
+      "match": "exact"
+    },
+    {
+      "word": "batch",
+      "start": 34.6,
+      "end": 35.02,
+      "match": "exact"
+    },
+    {
+      "word": "capacity.",
+      "start": 35.02,
+      "end": 35.38,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "Shrinking",
+      "start": 0.0,
+      "end": 0.46
+    },
+    {
+      "word": "the",
+      "start": 0.46,
+      "end": 0.62
+    },
+    {
+      "word": "model's",
+      "start": 0.62,
+      "end": 0.9
+    },
+    {
+      "word": "cache",
+      "start": 0.9,
+      "end": 1.02
+    },
+    {
+      "word": "only",
+      "start": 1.02,
+      "end": 1.44
+    },
+    {
+      "word": "solves",
+      "start": 1.44,
+      "end": 1.74
+    },
+    {
+      "word": "half",
+      "start": 1.74,
+      "end": 2.06
+    },
+    {
+      "word": "the",
+      "start": 2.06,
+      "end": 2.24
+    },
+    {
+      "word": "engineering",
+      "start": 2.24,
+      "end": 2.5
+    },
+    {
+      "word": "battle.",
+      "start": 2.5,
+      "end": 2.9
+    },
+    {
+      "word": "In",
+      "start": 3.26,
+      "end": 3.72
+    },
+    {
+      "word": "production,",
+      "start": 3.72,
+      "end": 4.0
+    },
+    {
+      "word": "naive",
+      "start": 4.3,
+      "end": 4.56
+    },
+    {
+      "word": "serving",
+      "start": 4.56,
+      "end": 4.88
+    },
+    {
+      "word": "engines",
+      "start": 4.88,
+      "end": 5.24
+    },
+    {
+      "word": "pre",
+      "start": 5.24,
+      "end": 5.58
+    },
+    {
+      "word": "-allocate",
+      "start": 5.58,
+      "end": 5.96
+    },
+    {
+      "word": "one",
+      "start": 5.96,
+      "end": 6.22
+    },
+    {
+      "word": "massive",
+      "start": 6.22,
+      "end": 6.72
+    },
+    {
+      "word": "contiguous",
+      "start": 6.72,
+      "end": 7.24
+    },
+    {
+      "word": "slab",
+      "start": 7.24,
+      "end": 7.54
+    },
+    {
+      "word": "of",
+      "start": 7.54,
+      "end": 7.82
+    },
+    {
+      "word": "GPU",
+      "start": 7.82,
+      "end": 8.0
+    },
+    {
+      "word": "memory",
+      "start": 8.0,
+      "end": 8.36
+    },
+    {
+      "word": "for",
+      "start": 8.36,
+      "end": 8.86
+    },
+    {
+      "word": "every",
+      "start": 8.86,
+      "end": 9.1
+    },
+    {
+      "word": "request",
+      "start": 9.1,
+      "end": 9.48
+    },
+    {
+      "word": "up",
+      "start": 9.48,
+      "end": 9.78
+    },
+    {
+      "word": "to",
+      "start": 9.78,
+      "end": 9.84
+    },
+    {
+      "word": "the",
+      "start": 9.84,
+      "end": 9.96
+    },
+    {
+      "word": "maximum",
+      "start": 9.96,
+      "end": 10.28
+    },
+    {
+      "word": "context",
+      "start": 10.28,
+      "end": 10.7
+    },
+    {
+      "word": "length,",
+      "start": 10.7,
+      "end": 11.04
+    },
+    {
+      "word": "even",
+      "start": 11.18,
+      "end": 11.52
+    },
+    {
+      "word": "when",
+      "start": 11.52,
+      "end": 11.68
+    },
+    {
+      "word": "a",
+      "start": 11.68,
+      "end": 11.76
+    },
+    {
+      "word": "user",
+      "start": 11.76,
+      "end": 12.0
+    },
+    {
+      "word": "only",
+      "start": 12.0,
+      "end": 12.2
+    },
+    {
+      "word": "types",
+      "start": 12.2,
+      "end": 12.5
+    },
+    {
+      "word": "50",
+      "start": 12.5,
+      "end": 12.72
+    },
+    {
+      "word": "words.",
+      "start": 12.72,
+      "end": 13.08
+    },
+    {
+      "word": "Over",
+      "start": 13.54,
+      "end": 14.14
+    },
+    {
+      "word": "half",
+      "start": 14.14,
+      "end": 14.42
+    },
+    {
+      "word": "of",
+      "start": 14.42,
+      "end": 14.62
+    },
+    {
+      "word": "your",
+      "start": 14.62,
+      "end": 14.74
+    },
+    {
+      "word": "expensive",
+      "start": 14.74,
+      "end": 15.04
+    },
+    {
+      "word": "VRAM",
+      "start": 15.04,
+      "end": 15.52
+    },
+    {
+      "word": "can",
+      "start": 15.52,
+      "end": 15.74
+    },
+    {
+      "word": "sit",
+      "start": 15.74,
+      "end": 15.94
+    },
+    {
+      "word": "completely",
+      "start": 15.94,
+      "end": 16.22
+    },
+    {
+      "word": "empty",
+      "start": 16.22,
+      "end": 16.6
+    },
+    {
+      "word": "due",
+      "start": 16.6,
+      "end": 16.82
+    },
+    {
+      "word": "to",
+      "start": 16.82,
+      "end": 16.96
+    },
+    {
+      "word": "internal",
+      "start": 16.96,
+      "end": 17.26
+    },
+    {
+      "word": "and",
+      "start": 17.26,
+      "end": 17.52
+    },
+    {
+      "word": "external",
+      "start": 17.52,
+      "end": 17.82
+    },
+    {
+      "word": "fragmentation.",
+      "start": 17.82,
+      "end": 18.36
+    },
+    {
+      "word": "Paged",
+      "start": 19.34,
+      "end": 19.94
+    },
+    {
+      "word": "Attention,",
+      "start": 19.94,
+      "end": 20.08
+    },
+    {
+      "word": "pioneered",
+      "start": 20.46,
+      "end": 21.06
+    },
+    {
+      "word": "by",
+      "start": 21.06,
+      "end": 21.22
+    },
+    {
+      "word": "VLLM,",
+      "start": 21.22,
+      "end": 21.86
+    },
+    {
+      "word": "borrows",
+      "start": 21.96,
+      "end": 22.34
+    },
+    {
+      "word": "virtual",
+      "start": 22.34,
+      "end": 22.58
+    },
+    {
+      "word": "memory",
+      "start": 22.58,
+      "end": 22.94
+    },
+    {
+      "word": "straight",
+      "start": 22.94,
+      "end": 23.26
+    },
+    {
+      "word": "from",
+      "start": 23.26,
+      "end": 23.46
+    },
+    {
+      "word": "operating",
+      "start": 23.46,
+      "end": 23.78
+    },
+    {
+      "word": "systems.",
+      "start": 23.78,
+      "end": 24.22
+    },
+    {
+      "word": "It",
+      "start": 24.52,
+      "end": 25.06
+    },
+    {
+      "word": "splits",
+      "start": 25.06,
+      "end": 25.28
+    },
+    {
+      "word": "each",
+      "start": 25.28,
+      "end": 25.54
+    },
+    {
+      "word": "KV",
+      "start": 25.54,
+      "end": 25.82
+    },
+    {
+      "word": "cache",
+      "start": 25.82,
+      "end": 26.1
+    },
+    {
+      "word": "into",
+      "start": 26.1,
+      "end": 26.42
+    },
+    {
+      "word": "small,",
+      "start": 26.42,
+      "end": 26.66
+    },
+    {
+      "word": "fixed",
+      "start": 26.78,
+      "end": 27.02
+    },
+    {
+      "word": "-size",
+      "start": 27.02,
+      "end": 27.24
+    },
+    {
+      "word": "blocks",
+      "start": 27.24,
+      "end": 27.58
+    },
+    {
+      "word": "placed",
+      "start": 27.58,
+      "end": 27.92
+    },
+    {
+      "word": "anywhere",
+      "start": 27.92,
+      "end": 28.26
+    },
+    {
+      "word": "in",
+      "start": 28.26,
+      "end": 28.48
+    },
+    {
+      "word": "physical",
+      "start": 28.48,
+      "end": 28.7
+    },
+    {
+      "word": "GPU",
+      "start": 28.7,
+      "end": 29.0
+    },
+    {
+      "word": "memory,",
+      "start": 29.0,
+      "end": 29.46
+    },
+    {
+      "word": "mapped",
+      "start": 29.46,
+      "end": 29.96
+    },
+    {
+      "word": "through",
+      "start": 29.96,
+      "end": 30.26
+    },
+    {
+      "word": "a",
+      "start": 30.26,
+      "end": 30.36
+    },
+    {
+      "word": "lightweight",
+      "start": 30.36,
+      "end": 30.58
+    },
+    {
+      "word": "block",
+      "start": 30.58,
+      "end": 30.82
+    },
+    {
+      "word": "table,",
+      "start": 30.82,
+      "end": 31.1
+    },
+    {
+      "word": "reclaiming",
+      "start": 31.28,
+      "end": 31.9
+    },
+    {
+      "word": "almost",
+      "start": 31.9,
+      "end": 32.04
+    },
+    {
+      "word": "all",
+      "start": 32.04,
+      "end": 32.32
+    },
+    {
+      "word": "wasted",
+      "start": 32.32,
+      "end": 32.68
+    },
+    {
+      "word": "VRAM",
+      "start": 32.68,
+      "end": 33.22
+    },
+    {
+      "word": "and",
+      "start": 33.22,
+      "end": 33.42
+    },
+    {
+      "word": "dramatically",
+      "start": 33.42,
+      "end": 33.7
+    },
+    {
+      "word": "multiplying",
+      "start": 33.7,
+      "end": 34.26
+    },
+    {
+      "word": "concurrent",
+      "start": 34.26,
+      "end": 34.6
+    },
+    {
+      "word": "batch",
+      "start": 34.6,
+      "end": 35.02
+    },
+    {
+      "word": "capacity.",
+      "start": 35.02,
+      "end": 35.38
+    }
+  ]
+}

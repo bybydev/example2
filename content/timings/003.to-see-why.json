@@ -1,0 +1,934 @@
+{
+  "audio": "003.to-see-why.mp3",
+  "paragraph": 3,
+  "text": "To see why caching matters, start with how a decoder Transformer actually writes. It does not generate a full paragraph in a single burst. Instead, it predicts one next token, appends that new token to the end of the prompt, and feeds the entire growing sequence back into the network all over again. Every word you watch appear on screen represents another complete forward pass through dozens of transformer layers, marching from the very first token all the way to the newest one.",
+  "transcript": "To see why caching matters, start with how a decoder transformer actually writes. It does not generate a full paragraph in a single burst. Instead, it predicts one next token, appends that new token to the end of the prompt, and feeds the entire growing sequence back into the network all over again. Every word you watch appear on screen represents another complete forward pass through dozens of transformer layers, marching from the very first token all the way to the newest one.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 0
+    }
+  ],
+  "duration": 22.72,
+  "failed_words": 0,
+  "failures": [],
+  "extra_heard": [],
+  "words": [
+    {
+      "word": "To",
+      "start": 0.0,
+      "end": 0.26,
+      "match": "exact"
+    },
+    {
+      "word": "see",
+      "start": 0.26,
+      "end": 0.42,
+      "match": "exact"
+    },
+    {
+      "word": "why",
+      "start": 0.42,
+      "end": 0.56,
+      "match": "exact"
+    },
+    {
+      "word": "caching",
+      "start": 0.56,
+      "end": 0.88,
+      "match": "exact"
+    },
+    {
+      "word": "matters,",
+      "start": 0.88,
+      "end": 1.16,
+      "match": "exact"
+    },
+    {
+      "word": "start",
+      "start": 1.38,
+      "end": 1.72,
+      "match": "exact"
+    },
+    {
+      "word": "with",
+      "start": 1.72,
+      "end": 1.9,
+      "match": "exact"
+    },
+    {
+      "word": "how",
+      "start": 1.9,
+      "end": 2.04,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 2.04,
+      "end": 2.14,
+      "match": "exact"
+    },
+    {
+      "word": "decoder",
+      "start": 2.14,
+      "end": 2.48,
+      "match": "exact"
+    },
+    {
+      "word": "Transformer",
+      "start": 2.48,
+      "end": 2.72,
+      "match": "exact"
+    },
+    {
+      "word": "actually",
+      "start": 2.72,
+      "end": 3.24,
+      "match": "exact"
+    },
+    {
+      "word": "writes.",
+      "start": 3.24,
+      "end": 3.64,
+      "match": "exact"
+    },
+    {
+      "word": "It",
+      "start": 3.88,
+      "end": 4.36,
+      "match": "exact"
+    },
+    {
+      "word": "does",
+      "start": 4.36,
+      "end": 4.46,
+      "match": "exact"
+    },
+    {
+      "word": "not",
+      "start": 4.46,
+      "end": 4.6,
+      "match": "exact"
+    },
+    {
+      "word": "generate",
+      "start": 4.6,
+      "end": 4.92,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 4.92,
+      "end": 5.06,
+      "match": "exact"
+    },
+    {
+      "word": "full",
+      "start": 5.06,
+      "end": 5.18,
+      "match": "exact"
+    },
+    {
+      "word": "paragraph",
+      "start": 5.18,
+      "end": 5.54,
+      "match": "exact"
+    },
+    {
+      "word": "in",
+      "start": 5.54,
+      "end": 5.84,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 5.84,
+      "end": 5.92,
+      "match": "exact"
+    },
+    {
+      "word": "single",
+      "start": 5.92,
+      "end": 6.16,
+      "match": "exact"
+    },
+    {
+      "word": "burst.",
+      "start": 6.16,
+      "end": 6.46,
+      "match": "exact"
+    },
+    {
+      "word": "Instead,",
+      "start": 6.66,
+      "end": 7.1,
+      "match": "exact"
+    },
+    {
+      "word": "it",
+      "start": 7.36,
+      "end": 7.52,
+      "match": "exact"
+    },
+    {
+      "word": "predicts",
+      "start": 7.52,
+      "end": 7.88,
+      "match": "exact"
+    },
+    {
+      "word": "one",
+      "start": 7.88,
+      "end": 8.0,
+      "match": "exact"
+    },
+    {
+      "word": "next",
+      "start": 8.0,
+      "end": 8.2,
+      "match": "exact"
+    },
+    {
+      "word": "token,",
+      "start": 8.2,
+      "end": 8.52,
+      "match": "exact"
+    },
+    {
+      "word": "appends",
+      "start": 8.72,
+      "end": 9.18,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 9.18,
+      "end": 9.3,
+      "match": "exact"
+    },
+    {
+      "word": "new",
+      "start": 9.3,
+      "end": 9.42,
+      "match": "exact"
+    },
+    {
+      "word": "token",
+      "start": 9.42,
+      "end": 9.72,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 9.72,
+      "end": 9.86,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 9.86,
+      "end": 9.94,
+      "match": "exact"
+    },
+    {
+      "word": "end",
+      "start": 9.94,
+      "end": 10.1,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 10.1,
+      "end": 10.2,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 10.2,
+      "end": 10.22,
+      "match": "exact"
+    },
+    {
+      "word": "prompt,",
+      "start": 10.22,
+      "end": 10.54,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 10.66,
+      "end": 10.92,
+      "match": "exact"
+    },
+    {
+      "word": "feeds",
+      "start": 10.92,
+      "end": 11.22,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 11.22,
+      "end": 11.38,
+      "match": "exact"
+    },
+    {
+      "word": "entire",
+      "start": 11.38,
+      "end": 11.6,
+      "match": "exact"
+    },
+    {
+      "word": "growing",
+      "start": 11.6,
+      "end": 11.94,
+      "match": "exact"
+    },
+    {
+      "word": "sequence",
+      "start": 11.94,
+      "end": 12.24,
+      "match": "exact"
+    },
+    {
+      "word": "back",
+      "start": 12.24,
+      "end": 12.56,
+      "match": "exact"
+    },
+    {
+      "word": "into",
+      "start": 12.56,
+      "end": 12.78,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 12.78,
+      "end": 12.9,
+      "match": "exact"
+    },
+    {
+      "word": "network",
+      "start": 12.9,
+      "end": 13.14,
+      "match": "exact"
+    },
+    {
+      "word": "all",
+      "start": 13.14,
+      "end": 13.42,
+      "match": "exact"
+    },
+    {
+      "word": "over",
+      "start": 13.42,
+      "end": 13.64,
+      "match": "exact"
+    },
+    {
+      "word": "again.",
+      "start": 13.64,
+      "end": 13.92,
+      "match": "exact"
+    },
+    {
+      "word": "Every",
+      "start": 14.34,
+      "end": 14.82,
+      "match": "exact"
+    },
+    {
+      "word": "word",
+      "start": 14.82,
+      "end": 15.04,
+      "match": "exact"
+    },
+    {
+      "word": "you",
+      "start": 15.04,
+      "end": 15.18,
+      "match": "exact"
+    },
+    {
+      "word": "watch",
+      "start": 15.18,
+      "end": 15.38,
+      "match": "exact"
+    },
+    {
+      "word": "appear",
+      "start": 15.38,
+      "end": 15.62,
+      "match": "exact"
+    },
+    {
+      "word": "on",
+      "start": 15.62,
+      "end": 15.78,
+      "match": "exact"
+    },
+    {
+      "word": "screen",
+      "start": 15.78,
+      "end": 16.0,
+      "match": "exact"
+    },
+    {
+      "word": "represents",
+      "start": 16.0,
+      "end": 16.4,
+      "match": "exact"
+    },
+    {
+      "word": "another",
+      "start": 16.4,
+      "end": 16.86,
+      "match": "exact"
+    },
+    {
+      "word": "complete",
+      "start": 16.86,
+      "end": 17.18,
+      "match": "exact"
+    },
+    {
+      "word": "forward",
+      "start": 17.18,
+      "end": 17.58,
+      "match": "exact"
+    },
+    {
+      "word": "pass",
+      "start": 17.58,
+      "end": 17.84,
+      "match": "exact"
+    },
+    {
+      "word": "through",
+      "start": 17.84,
+      "end": 18.12,
+      "match": "exact"
+    },
+    {
+      "word": "dozens",
+      "start": 18.12,
+      "end": 18.42,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 18.42,
+      "end": 18.64,
+      "match": "exact"
+    },
+    {
+      "word": "transformer",
+      "start": 18.64,
+      "end": 18.96,
+      "match": "exact"
+    },
+    {
+      "word": "layers,",
+      "start": 18.96,
+      "end": 19.32,
+      "match": "exact"
+    },
+    {
+      "word": "marching",
+      "start": 19.62,
+      "end": 20.08,
+      "match": "exact"
+    },
+    {
+      "word": "from",
+      "start": 20.08,
+      "end": 20.32,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 20.32,
+      "end": 20.46,
+      "match": "exact"
+    },
+    {
+      "word": "very",
+      "start": 20.46,
+      "end": 20.6,
+      "match": "exact"
+    },
+    {
+      "word": "first",
+      "start": 20.6,
+      "end": 20.86,
+      "match": "exact"
+    },
+    {
+      "word": "token",
+      "start": 20.86,
+      "end": 21.22,
+      "match": "exact"
+    },
+    {
+      "word": "all",
+      "start": 21.22,
+      "end": 21.48,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 21.48,
+      "end": 21.68,
+      "match": "exact"
+    },
+    {
+      "word": "way",
+      "start": 21.68,
+      "end": 21.76,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 21.76,
+      "end": 21.86,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 21.86,
+      "end": 21.96,
+      "match": "exact"
+    },
+    {
+      "word": "newest",
+      "start": 21.96,
+      "end": 22.16,
+      "match": "exact"
+    },
+    {
+      "word": "one.",
+      "start": 22.16,
+      "end": 22.4,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "To",
+      "start": 0.0,
+      "end": 0.26
+    },
+    {
+      "word": "see",
+      "start": 0.26,
+      "end": 0.42
+    },
+    {
+      "word": "why",
+      "start": 0.42,
+      "end": 0.56
+    },
+    {
+      "word": "caching",
+      "start": 0.56,
+      "end": 0.88
+    },
+    {
+      "word": "matters,",
+      "start": 0.88,
+      "end": 1.16
+    },
+    {
+      "word": "start",
+      "start": 1.38,
+      "end": 1.72
+    },
+    {
+      "word": "with",
+      "start": 1.72,
+      "end": 1.9
+    },
+    {
+      "word": "how",
+      "start": 1.9,
+      "end": 2.04
+    },
+    {
+      "word": "a",
+      "start": 2.04,
+      "end": 2.14
+    },
+    {
+      "word": "decoder",
+      "start": 2.14,
+      "end": 2.48
+    },
+    {
+      "word": "transformer",
+      "start": 2.48,
+      "end": 2.72
+    },
+    {
+      "word": "actually",
+      "start": 2.72,
+      "end": 3.24
+    },
+    {
+      "word": "writes.",
+      "start": 3.24,
+      "end": 3.64
+    },
+    {
+      "word": "It",
+      "start": 3.88,
+      "end": 4.36
+    },
+    {
+      "word": "does",
+      "start": 4.36,
+      "end": 4.46
+    },
+    {
+      "word": "not",
+      "start": 4.46,
+      "end": 4.6
+    },
+    {
+      "word": "generate",
+      "start": 4.6,
+      "end": 4.92
+    },
+    {
+      "word": "a",
+      "start": 4.92,
+      "end": 5.06
+    },
+    {
+      "word": "full",
+      "start": 5.06,
+      "end": 5.18
+    },
+    {
+      "word": "paragraph",
+      "start": 5.18,
+      "end": 5.54
+    },
+    {
+      "word": "in",
+      "start": 5.54,
+      "end": 5.84
+    },
+    {
+      "word": "a",
+      "start": 5.84,
+      "end": 5.92
+    },
+    {
+      "word": "single",
+      "start": 5.92,
+      "end": 6.16
+    },
+    {
+      "word": "burst.",
+      "start": 6.16,
+      "end": 6.46
+    },
+    {
+      "word": "Instead,",
+      "start": 6.66,
+      "end": 7.1
+    },
+    {
+      "word": "it",
+      "start": 7.36,
+      "end": 7.52
+    },
+    {
+      "word": "predicts",
+      "start": 7.52,
+      "end": 7.88
+    },
+    {
+      "word": "one",
+      "start": 7.88,
+      "end": 8.0
+    },
+    {
+      "word": "next",
+      "start": 8.0,
+      "end": 8.2
+    },
+    {
+      "word": "token,",
+      "start": 8.2,
+      "end": 8.52
+    },
+    {
+      "word": "appends",
+      "start": 8.72,
+      "end": 9.18
+    },
+    {
+      "word": "that",
+      "start": 9.18,
+      "end": 9.3
+    },
+    {
+      "word": "new",
+      "start": 9.3,
+      "end": 9.42
+    },
+    {
+      "word": "token",
+      "start": 9.42,
+      "end": 9.72
+    },
+    {
+      "word": "to",
+      "start": 9.72,
+      "end": 9.86
+    },
+    {
+      "word": "the",
+      "start": 9.86,
+      "end": 9.94
+    },
+    {
+      "word": "end",
+      "start": 9.94,
+      "end": 10.1
+    },
+    {
+      "word": "of",
+      "start": 10.1,
+      "end": 10.2
+    },
+    {
+      "word": "the",
+      "start": 10.2,
+      "end": 10.22
+    },
+    {
+      "word": "prompt,",
+      "start": 10.22,
+      "end": 10.54
+    },
+    {
+      "word": "and",
+      "start": 10.66,
+      "end": 10.92
+    },
+    {
+      "word": "feeds",
+      "start": 10.92,
+      "end": 11.22
+    },
+    {
+      "word": "the",
+      "start": 11.22,
+      "end": 11.38
+    },
+    {
+      "word": "entire",
+      "start": 11.38,
+      "end": 11.6
+    },
+    {
+      "word": "growing",
+      "start": 11.6,
+      "end": 11.94
+    },
+    {
+      "word": "sequence",
+      "start": 11.94,
+      "end": 12.24
+    },
+    {
+      "word": "back",
+      "start": 12.24,
+      "end": 12.56
+    },
+    {
+      "word": "into",
+      "start": 12.56,
+      "end": 12.78
+    },
+    {
+      "word": "the",
+      "start": 12.78,
+      "end": 12.9
+    },
+    {
+      "word": "network",
+      "start": 12.9,
+      "end": 13.14
+    },
+    {
+      "word": "all",
+      "start": 13.14,
+      "end": 13.42
+    },
+    {
+      "word": "over",
+      "start": 13.42,
+      "end": 13.64
+    },
+    {
+      "word": "again.",
+      "start": 13.64,
+      "end": 13.92
+    },
+    {
+      "word": "Every",
+      "start": 14.34,
+      "end": 14.82
+    },
+    {
+      "word": "word",
+      "start": 14.82,
+      "end": 15.04
+    },
+    {
+      "word": "you",
+      "start": 15.04,
+      "end": 15.18
+    },
+    {
+      "word": "watch",
+      "start": 15.18,
+      "end": 15.38
+    },
+    {
+      "word": "appear",
+      "start": 15.38,
+      "end": 15.62
+    },
+    {
+      "word": "on",
+      "start": 15.62,
+      "end": 15.78
+    },
+    {
+      "word": "screen",
+      "start": 15.78,
+      "end": 16.0
+    },
+    {
+      "word": "represents",
+      "start": 16.0,
+      "end": 16.4
+    },
+    {
+      "word": "another",
+      "start": 16.4,
+      "end": 16.86
+    },
+    {
+      "word": "complete",
+      "start": 16.86,
+      "end": 17.18
+    },
+    {
+      "word": "forward",
+      "start": 17.18,
+      "end": 17.58
+    },
+    {
+      "word": "pass",
+      "start": 17.58,
+      "end": 17.84
+    },
+    {
+      "word": "through",
+      "start": 17.84,
+      "end": 18.12
+    },
+    {
+      "word": "dozens",
+      "start": 18.12,
+      "end": 18.42
+    },
+    {
+      "word": "of",
+      "start": 18.42,
+      "end": 18.64
+    },
+    {
+      "word": "transformer",
+      "start": 18.64,
+      "end": 18.96
+    },
+    {
+      "word": "layers,",
+      "start": 18.96,
+      "end": 19.32
+    },
+    {
+      "word": "marching",
+      "start": 19.62,
+      "end": 20.08
+    },
+    {
+      "word": "from",
+      "start": 20.08,
+      "end": 20.32
+    },
+    {
+      "word": "the",
+      "start": 20.32,
+      "end": 20.46
+    },
+    {
+      "word": "very",
+      "start": 20.46,
+      "end": 20.6
+    },
+    {
+      "word": "first",
+      "start": 20.6,
+      "end": 20.86
+    },
+    {
+      "word": "token",
+      "start": 20.86,
+      "end": 21.22
+    },
+    {
+      "word": "all",
+      "start": 21.22,
+      "end": 21.48
+    },
+    {
+      "word": "the",
+      "start": 21.48,
+      "end": 21.68
+    },
+    {
+      "word": "way",
+      "start": 21.68,
+      "end": 21.76
+    },
+    {
+      "word": "to",
+      "start": 21.76,
+      "end": 21.86
+    },
+    {
+      "word": "the",
+      "start": 21.86,
+      "end": 21.96
+    },
+    {
+      "word": "newest",
+      "start": 21.96,
+      "end": 22.16
+    },
+    {
+      "word": "one.",
+      "start": 22.16,
+      "end": 22.4
+    }
+  ]
+}

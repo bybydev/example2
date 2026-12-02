@@ -1,7 +1,49 @@
 RESULT: PASS
-Words: 64   Failed: 1 (1.56%)   Limit: 40 total, 25% per file
+Words: 1875   Failed: 25 (1.33%)   Limit: 40 total, 25% per file
 
-001.welcome-to-this.mp3: 0/13 failed   [large-v3 (0 failed)]
-002.here-is-the.mp3: 0/27 failed   [large-v3 (0 failed)]
-003.if-this-helped.mp3: 1/24 failed   [large-v3 (1 failed)]
-    word #7 "Spokio" @ 2.32s: heard "Spokeo"
+001.paste-a-massive.mp3: 1/99 failed   [large-v3 (1 failed)]
+    word #87 "weights." @ 24.10s: heard "waits."
+    extra words heard, not in script: structure running behind every
+002.that-hidden-structure.mp3: 1/80 failed   [large-v3 (1 failed)]
+    word #5 "KV" @ 1.16s: heard "KB"
+003.to-see-why.mp3: 0/83 failed   [large-v3 (0 failed)]
+004.now-watch-what.mp3: 3/84 failed   [large-v3 (3 failed)]
+    word #5 "attention" @ 1.36s: heard "a tension"
+    words #15-16 (2) "attention projections" @ 4.48s: heard "a tension projection"
+005.here-is-the.mp3: 0/82 failed   [large-v3 (0 failed)]
+006.to-see-exactly.mp3: 0/86 failed   [large-v3 (0 failed)]
+    extra words heard, not in script: query against every key, then blends the
+007.now-flip-the.mp3: 0/97 failed   [large-v3 (0 failed)]
+008.engineers-frequently-ask.mp3: 3/87 failed   [large-v3 (3 failed)]
+    word #11 "KV" @ 3.84s: heard "KB"
+    word #16 "QKV" @ 5.10s: heard "QKB"
+    word #26 "three's" @ 8.90s: heard "3's"
+009.with-the-kv.mp3: 1/87 failed   [large-v3 (1 failed)]
+    word #39 "matrix-matrix" @ 13.46s: heard "matrix matrix matrix"
+010.phase-two-is.mp3: 1/96 failed   [large-v3 (1 failed)]
+    word #86 "chip" @ 29.70s: heard "chips"
+011.that-sharp-split.mp3: 0/95 failed   [large-v3 (0 failed)]
+012.memory-bandwidth-is.mp3: 1/86 failed   [large-v3 (1 failed)]
+    word #24 "seventy-billion-parameter" @ 8.16s: heard "70 billion parameter"
+013.two-and-a.mp3: 1/96 failed   [large-v3 (1 failed)]
+    word #82 "long" @ 26.24s: heard "Wong"
+014.now-add-real.mp3: 0/82 failed   [large-v3 (0 failed)]
+015.when-the-kv.mp3: 1/92 failed   [large-v3 (1 failed)]
+    word #74 "Grouped-query" @ 24.94s: heard "tasks. Grouped query"
+016.watch-what-grouped-query.mp3: 1/89 failed   [large-v3 (1 failed)]
+    word #8 "seventy-billion-parameter" @ 2.64s: heard "70 billion parameter"
+017.can-architectures-compress.mp3: 2/82 failed   [large-v3 (2 failed)]
+    word #16 "DeepSeek," @ 6.60s: heard "DeepSeq,"
+    word #49 "and" @ 18.82s: heard "in"
+018.shrinking-the-model-s.mp3: 0/100 failed   [large-v3 (0 failed)]
+019.on-top-of.mp3: 0/43 failed   [large-v3 (0 failed)]
+020.once-kv-caches.mp3: 5/112 failed   [large-v3 (5 failed)]
+    word #6 "paged" @ 2.00s: heard "page"
+    word #80 "blocks" @ 29.40s: heard "block"
+    words #109-111 (3) "cached input tokens." @ 39.52s: heard "cache data."
+    extra words heard, not in script: returns.
+021.step-back-and.mp3: 3/85 failed   [large-v3 (3 failed)]
+    words #58-59 (2) "Paged Attention," @ 24.14s: heard "page detention,"
+    word #74 "KV" @ 31.28s: heard "KB"
+022.if-this-breakdown.mp3: 1/32 failed   [large-v3 (1 failed)]
+    word #15 "Spokio" @ 4.46s: heard "Spokeo"

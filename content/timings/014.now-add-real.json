@@ -1,0 +1,933 @@
+{
+  "audio": "014.now-add-real.mp3",
+  "paragraph": 14,
+  "text": "Now add real production traffic. Serving engines rely on batching dozens of users together so the GPU amortizes the bandwidth cost of reading model weights. Those weights are shared cleanly across everyone in the batch. The KV cache is not. Every active conversation requires its own private slice of GPU memory. Multiply a massive cache across twenty or fifty concurrent sessions and total VRAM explodes into multiple terabytes, forcing servers to throttle concurrency, shrink context windows, or crash outright with out-of-memory errors.",
+  "transcript": "Now add real production traffic. Serving engines rely on batching dozens of users together, so the GPU amortizes the bandwidth cost of reading model weights. Those weights are shared cleanly across everyone in the batch. The KV cache is not. Every active conversation requires its own private slice of GPU memory. Multiply a massive cache across 20 or 50 concurrent sessions, and total VRAM explodes into multiple terabytes, forcing servers to throttle concurrency, shrink context windows, or crash outright with out-of-memory errors.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 0
+    }
+  ],
+  "duration": 27.84,
+  "failed_words": 0,
+  "failures": [],
+  "extra_heard": [],
+  "words": [
+    {
+      "word": "Now",
+      "start": 0.0,
+      "end": 0.36,
+      "match": "exact"
+    },
+    {
+      "word": "add",
+      "start": 0.36,
+      "end": 0.6,
+      "match": "exact"
+    },
+    {
+      "word": "real",
+      "start": 0.6,
+      "end": 0.82,
+      "match": "exact"
+    },
+    {
+      "word": "production",
+      "start": 0.82,
+      "end": 1.18,
+      "match": "exact"
+    },
+    {
+      "word": "traffic.",
+      "start": 1.18,
+      "end": 1.62,
+      "match": "exact"
+    },
+    {
+      "word": "Serving",
+      "start": 2.0,
+      "end": 2.56,
+      "match": "exact"
+    },
+    {
+      "word": "engines",
+      "start": 2.56,
+      "end": 2.82,
+      "match": "exact"
+    },
+    {
+      "word": "rely",
+      "start": 2.82,
+      "end": 3.08,
+      "match": "exact"
+    },
+    {
+      "word": "on",
+      "start": 3.08,
+      "end": 3.32,
+      "match": "exact"
+    },
+    {
+      "word": "batching",
+      "start": 3.32,
+      "end": 3.7,
+      "match": "exact"
+    },
+    {
+      "word": "dozens",
+      "start": 3.7,
+      "end": 3.94,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 3.94,
+      "end": 4.18,
+      "match": "exact"
+    },
+    {
+      "word": "users",
+      "start": 4.18,
+      "end": 4.38,
+      "match": "exact"
+    },
+    {
+      "word": "together",
+      "start": 4.38,
+      "end": 4.74,
+      "match": "exact"
+    },
+    {
+      "word": "so",
+      "start": 4.86,
+      "end": 5.02,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 5.02,
+      "end": 5.14,
+      "match": "exact"
+    },
+    {
+      "word": "GPU",
+      "start": 5.14,
+      "end": 5.42,
+      "match": "exact"
+    },
+    {
+      "word": "amortizes",
+      "start": 5.42,
+      "end": 6.14,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 6.14,
+      "end": 6.3,
+      "match": "exact"
+    },
+    {
+      "word": "bandwidth",
+      "start": 6.3,
+      "end": 6.58,
+      "match": "exact"
+    },
+    {
+      "word": "cost",
+      "start": 6.58,
+      "end": 6.9,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 6.9,
+      "end": 7.08,
+      "match": "exact"
+    },
+    {
+      "word": "reading",
+      "start": 7.08,
+      "end": 7.2,
+      "match": "exact"
+    },
+    {
+      "word": "model",
+      "start": 7.2,
+      "end": 7.46,
+      "match": "exact"
+    },
+    {
+      "word": "weights.",
+      "start": 7.46,
+      "end": 7.74,
+      "match": "exact"
+    },
+    {
+      "word": "Those",
+      "start": 8.0,
+      "end": 8.36,
+      "match": "exact"
+    },
+    {
+      "word": "weights",
+      "start": 8.36,
+      "end": 8.62,
+      "match": "exact"
+    },
+    {
+      "word": "are",
+      "start": 8.62,
+      "end": 8.78,
+      "match": "exact"
+    },
+    {
+      "word": "shared",
+      "start": 8.78,
+      "end": 8.94,
+      "match": "exact"
+    },
+    {
+      "word": "cleanly",
+      "start": 8.94,
+      "end": 9.4,
+      "match": "exact"
+    },
+    {
+      "word": "across",
+      "start": 9.4,
+      "end": 9.54,
+      "match": "exact"
+    },
+    {
+      "word": "everyone",
+      "start": 9.54,
+      "end": 9.94,
+      "match": "exact"
+    },
+    {
+      "word": "in",
+      "start": 9.94,
+      "end": 10.14,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 10.14,
+      "end": 10.2,
+      "match": "exact"
+    },
+    {
+      "word": "batch.",
+      "start": 10.2,
+      "end": 10.42,
+      "match": "exact"
+    },
+    {
+      "word": "The",
+      "start": 10.7,
+      "end": 11.06,
+      "match": "exact"
+    },
+    {
+      "word": "KV",
+      "start": 11.06,
+      "end": 11.36,
+      "match": "exact"
+    },
+    {
+      "word": "cache",
+      "start": 11.36,
+      "end": 11.56,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 11.56,
+      "end": 11.9,
+      "match": "exact"
+    },
+    {
+      "word": "not.",
+      "start": 11.9,
+      "end": 12.1,
+      "match": "exact"
+    },
+    {
+      "word": "Every",
+      "start": 12.56,
+      "end": 13.12,
+      "match": "exact"
+    },
+    {
+      "word": "active",
+      "start": 13.12,
+      "end": 13.42,
+      "match": "exact"
+    },
+    {
+      "word": "conversation",
+      "start": 13.42,
+      "end": 13.82,
+      "match": "exact"
+    },
+    {
+      "word": "requires",
+      "start": 13.82,
+      "end": 14.2,
+      "match": "exact"
+    },
+    {
+      "word": "its",
+      "start": 14.2,
+      "end": 14.48,
+      "match": "exact"
+    },
+    {
+      "word": "own",
+      "start": 14.48,
+      "end": 14.7,
+      "match": "exact"
+    },
+    {
+      "word": "private",
+      "start": 14.7,
+      "end": 15.0,
+      "match": "exact"
+    },
+    {
+      "word": "slice",
+      "start": 15.0,
+      "end": 15.22,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 15.22,
+      "end": 15.46,
+      "match": "exact"
+    },
+    {
+      "word": "GPU",
+      "start": 15.46,
+      "end": 15.68,
+      "match": "exact"
+    },
+    {
+      "word": "memory.",
+      "start": 15.68,
+      "end": 16.06,
+      "match": "exact"
+    },
+    {
+      "word": "Multiply",
+      "start": 16.48,
+      "end": 17.04,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 17.04,
+      "end": 17.1,
+      "match": "exact"
+    },
+    {
+      "word": "massive",
+      "start": 17.1,
+      "end": 17.42,
+      "match": "exact"
+    },
+    {
+      "word": "cache",
+      "start": 17.42,
+      "end": 17.7,
+      "match": "exact"
+    },
+    {
+      "word": "across",
+      "start": 17.7,
+      "end": 18.0,
+      "match": "exact"
+    },
+    {
+      "word": "twenty",
+      "start": 18.0,
+      "end": 18.34,
+      "match": "exact"
+    },
+    {
+      "word": "or",
+      "start": 18.34,
+      "end": 18.48,
+      "match": "exact"
+    },
+    {
+      "word": "fifty",
+      "start": 18.48,
+      "end": 18.66,
+      "match": "exact"
+    },
+    {
+      "word": "concurrent",
+      "start": 18.66,
+      "end": 19.02,
+      "match": "exact"
+    },
+    {
+      "word": "sessions",
+      "start": 19.02,
+      "end": 19.44,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 19.64,
+      "end": 19.98,
+      "match": "exact"
+    },
+    {
+      "word": "total",
+      "start": 19.98,
+      "end": 20.22,
+      "match": "exact"
+    },
+    {
+      "word": "VRAM",
+      "start": 20.22,
+      "end": 20.58,
+      "match": "exact"
+    },
+    {
+      "word": "explodes",
+      "start": 20.58,
+      "end": 20.92,
+      "match": "exact"
+    },
+    {
+      "word": "into",
+      "start": 20.92,
+      "end": 21.2,
+      "match": "exact"
+    },
+    {
+      "word": "multiple",
+      "start": 21.2,
+      "end": 21.5,
+      "match": "exact"
+    },
+    {
+      "word": "terabytes,",
+      "start": 21.5,
+      "end": 21.92,
+      "match": "exact"
+    },
+    {
+      "word": "forcing",
+      "start": 22.16,
+      "end": 22.58,
+      "match": "exact"
+    },
+    {
+      "word": "servers",
+      "start": 22.58,
+      "end": 22.98,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 22.98,
+      "end": 23.16,
+      "match": "exact"
+    },
+    {
+      "word": "throttle",
+      "start": 23.16,
+      "end": 23.44,
+      "match": "exact"
+    },
+    {
+      "word": "concurrency,",
+      "start": 23.44,
+      "end": 24.04,
+      "match": "exact"
+    },
+    {
+      "word": "shrink",
+      "start": 24.22,
+      "end": 24.62,
+      "match": "exact"
+    },
+    {
+      "word": "context",
+      "start": 24.62,
+      "end": 25.02,
+      "match": "exact"
+    },
+    {
+      "word": "windows,",
+      "start": 25.02,
+      "end": 25.26,
+      "match": "exact"
+    },
+    {
+      "word": "or",
+      "start": 25.62,
+      "end": 25.94,
+      "match": "exact"
+    },
+    {
+      "word": "crash",
+      "start": 25.94,
+      "end": 26.16,
+      "match": "exact"
+    },
+    {
+      "word": "outright",
+      "start": 26.16,
+      "end": 26.48,
+      "match": "exact"
+    },
+    {
+      "word": "with",
+      "start": 26.48,
+      "end": 26.68,
+      "match": "exact"
+    },
+    {
+      "word": "out-of-memory",
+      "start": 26.68,
+      "end": 27.14,
+      "match": "exact"
+    },
+    {
+      "word": "errors.",
+      "start": 27.14,
+      "end": 27.4,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "Now",
+      "start": 0.0,
+      "end": 0.36
+    },
+    {
+      "word": "add",
+      "start": 0.36,
+      "end": 0.6
+    },
+    {
+      "word": "real",
+      "start": 0.6,
+      "end": 0.82
+    },
+    {
+      "word": "production",
+      "start": 0.82,
+      "end": 1.18
+    },
+    {
+      "word": "traffic.",
+      "start": 1.18,
+      "end": 1.62
+    },
+    {
+      "word": "Serving",
+      "start": 2.0,
+      "end": 2.56
+    },
+    {
+      "word": "engines",
+      "start": 2.56,
+      "end": 2.82
+    },
+    {
+      "word": "rely",
+      "start": 2.82,
+      "end": 3.08
+    },
+    {
+      "word": "on",
+      "start": 3.08,
+      "end": 3.32
+    },
+    {
+      "word": "batching",
+      "start": 3.32,
+      "end": 3.7
+    },
+    {
+      "word": "dozens",
+      "start": 3.7,
+      "end": 3.94
+    },
+    {
+      "word": "of",
+      "start": 3.94,
+      "end": 4.18
+    },
+    {
+      "word": "users",
+      "start": 4.18,
+      "end": 4.38
+    },
+    {
+      "word": "together,",
+      "start": 4.38,
+      "end": 4.74
+    },
+    {
+      "word": "so",
+      "start": 4.86,
+      "end": 5.02
+    },
+    {
+      "word": "the",
+      "start": 5.02,
+      "end": 5.14
+    },
+    {
+      "word": "GPU",
+      "start": 5.14,
+      "end": 5.42
+    },
+    {
+      "word": "amortizes",
+      "start": 5.42,
+      "end": 6.14
+    },
+    {
+      "word": "the",
+      "start": 6.14,
+      "end": 6.3
+    },
+    {
+      "word": "bandwidth",
+      "start": 6.3,
+      "end": 6.58
+    },
+    {
+      "word": "cost",
+      "start": 6.58,
+      "end": 6.9
+    },
+    {
+      "word": "of",
+      "start": 6.9,
+      "end": 7.08
+    },
+    {
+      "word": "reading",
+      "start": 7.08,
+      "end": 7.2
+    },
+    {
+      "word": "model",
+      "start": 7.2,
+      "end": 7.46
+    },
+    {
+      "word": "weights.",
+      "start": 7.46,
+      "end": 7.74
+    },
+    {
+      "word": "Those",
+      "start": 8.0,
+      "end": 8.36
+    },
+    {
+      "word": "weights",
+      "start": 8.36,
+      "end": 8.62
+    },
+    {
+      "word": "are",
+      "start": 8.62,
+      "end": 8.78
+    },
+    {
+      "word": "shared",
+      "start": 8.78,
+      "end": 8.94
+    },
+    {
+      "word": "cleanly",
+      "start": 8.94,
+      "end": 9.4
+    },
+    {
+      "word": "across",
+      "start": 9.4,
+      "end": 9.54
+    },
+    {
+      "word": "everyone",
+      "start": 9.54,
+      "end": 9.94
+    },
+    {
+      "word": "in",
+      "start": 9.94,
+      "end": 10.14
+    },
+    {
+      "word": "the",
+      "start": 10.14,
+      "end": 10.2
+    },
+    {
+      "word": "batch.",
+      "start": 10.2,
+      "end": 10.42
+    },
+    {
+      "word": "The",
+      "start": 10.7,
+      "end": 11.06
+    },
+    {
+      "word": "KV",
+      "start": 11.06,
+      "end": 11.36
+    },
+    {
+      "word": "cache",
+      "start": 11.36,
+      "end": 11.56
+    },
+    {
+      "word": "is",
+      "start": 11.56,
+      "end": 11.9
+    },
+    {
+      "word": "not.",
+      "start": 11.9,
+      "end": 12.1
+    },
+    {
+      "word": "Every",
+      "start": 12.56,
+      "end": 13.12
+    },
+    {
+      "word": "active",
+      "start": 13.12,
+      "end": 13.42
+    },
+    {
+      "word": "conversation",
+      "start": 13.42,
+      "end": 13.82
+    },
+    {
+      "word": "requires",
+      "start": 13.82,
+      "end": 14.2
+    },
+    {
+      "word": "its",
+      "start": 14.2,
+      "end": 14.48
+    },
+    {
+      "word": "own",
+      "start": 14.48,
+      "end": 14.7
+    },
+    {
+      "word": "private",
+      "start": 14.7,
+      "end": 15.0
+    },
+    {
+      "word": "slice",
+      "start": 15.0,
+      "end": 15.22
+    },
+    {
+      "word": "of",
+      "start": 15.22,
+      "end": 15.46
+    },
+    {
+      "word": "GPU",
+      "start": 15.46,
+      "end": 15.68
+    },
+    {
+      "word": "memory.",
+      "start": 15.68,
+      "end": 16.06
+    },
+    {
+      "word": "Multiply",
+      "start": 16.48,
+      "end": 17.04
+    },
+    {
+      "word": "a",
+      "start": 17.04,
+      "end": 17.1
+    },
+    {
+      "word": "massive",
+      "start": 17.1,
+      "end": 17.42
+    },
+    {
+      "word": "cache",
+      "start": 17.42,
+      "end": 17.7
+    },
+    {
+      "word": "across",
+      "start": 17.7,
+      "end": 18.0
+    },
+    {
+      "word": "20",
+      "start": 18.0,
+      "end": 18.34
+    },
+    {
+      "word": "or",
+      "start": 18.34,
+      "end": 18.48
+    },
+    {
+      "word": "50",
+      "start": 18.48,
+      "end": 18.66
+    },
+    {
+      "word": "concurrent",
+      "start": 18.66,
+      "end": 19.02
+    },
+    {
+      "word": "sessions,",
+      "start": 19.02,
+      "end": 19.44
+    },
+    {
+      "word": "and",
+      "start": 19.64,
+      "end": 19.98
+    },
+    {
+      "word": "total",
+      "start": 19.98,
+      "end": 20.22
+    },
+    {
+      "word": "VRAM",
+      "start": 20.22,
+      "end": 20.58
+    },
+    {
+      "word": "explodes",
+      "start": 20.58,
+      "end": 20.92
+    },
+    {
+      "word": "into",
+      "start": 20.92,
+      "end": 21.2
+    },
+    {
+      "word": "multiple",
+      "start": 21.2,
+      "end": 21.5
+    },
+    {
+      "word": "terabytes,",
+      "start": 21.5,
+      "end": 21.92
+    },
+    {
+      "word": "forcing",
+      "start": 22.16,
+      "end": 22.58
+    },
+    {
+      "word": "servers",
+      "start": 22.58,
+      "end": 22.98
+    },
+    {
+      "word": "to",
+      "start": 22.98,
+      "end": 23.16
+    },
+    {
+      "word": "throttle",
+      "start": 23.16,
+      "end": 23.44
+    },
+    {
+      "word": "concurrency,",
+      "start": 23.44,
+      "end": 24.04
+    },
+    {
+      "word": "shrink",
+      "start": 24.22,
+      "end": 24.62
+    },
+    {
+      "word": "context",
+      "start": 24.62,
+      "end": 25.02
+    },
+    {
+      "word": "windows,",
+      "start": 25.02,
+      "end": 25.26
+    },
+    {
+      "word": "or",
+      "start": 25.62,
+      "end": 25.94
+    },
+    {
+      "word": "crash",
+      "start": 25.94,
+      "end": 26.16
+    },
+    {
+      "word": "outright",
+      "start": 26.16,
+      "end": 26.48
+    },
+    {
+      "word": "with",
+      "start": 26.48,
+      "end": 26.68
+    },
+    {
+      "word": "out",
+      "start": 26.68,
+      "end": 26.8
+    },
+    {
+      "word": "-of",
+      "start": 26.8,
+      "end": 26.94
+    },
+    {
+      "word": "-memory",
+      "start": 26.94,
+      "end": 27.14
+    },
+    {
+      "word": "errors.",
+      "start": 27.14,
+      "end": 27.4
+    }
+  ]
+}

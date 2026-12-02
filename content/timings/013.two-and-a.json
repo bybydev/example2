@@ -1,0 +1,1076 @@
+{
+  "audio": "013.two-and-a.mp3",
+  "paragraph": 13,
+  "text": "Two and a half megabytes sounds modest until you stretch a modern context window out to one hundred twenty-eight thousand tokens. Multiply it out, and the KV cache for one single conversation explodes to roughly three hundred twenty gigabytes. That alone would fill four entire eighty-gigabyte datacenter GPUs for just one user. Stop and compare that number against the model itself. Stored in sixteen-bit precision, all seventy billion model weights occupy about one hundred forty gigabytes. Under standard multi-head attention, a single long prompt demands more than twice the GPU memory of the entire neural network.",
+  "transcript": "Two and a half megabytes sounds modest until you stretch a modern context window out to 128,000 tokens. Multiply it out, and the KV cache for one single conversation explodes to roughly 320 gigabytes. That alone would fill four entire 80-gigabyte data center GPUs for just one user. Stop and compare that number against the model itself. Stored in 16-bit precision, all 70 billion model weights occupy about 140 gigabytes. Under standard multi-head attention, a single Wong prompt demands more than twice the GPU memory of the entire neural network.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 1
+    }
+  ],
+  "duration": 29.96,
+  "failed_words": 1,
+  "failures": [
+    {
+      "index": 82,
+      "word": "long",
+      "match": "approx",
+      "heard": "Wong",
+      "start": 26.24
+    }
+  ],
+  "extra_heard": [],
+  "words": [
+    {
+      "word": "Two",
+      "start": 0.0,
+      "end": 0.28,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 0.28,
+      "end": 0.38,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 0.38,
+      "end": 0.42,
+      "match": "exact"
+    },
+    {
+      "word": "half",
+      "start": 0.42,
+      "end": 0.5,
+      "match": "exact"
+    },
+    {
+      "word": "megabytes",
+      "start": 0.5,
+      "end": 0.9,
+      "match": "exact"
+    },
+    {
+      "word": "sounds",
+      "start": 0.9,
+      "end": 1.22,
+      "match": "exact"
+    },
+    {
+      "word": "modest",
+      "start": 1.22,
+      "end": 1.58,
+      "match": "exact"
+    },
+    {
+      "word": "until",
+      "start": 1.58,
+      "end": 1.9,
+      "match": "exact"
+    },
+    {
+      "word": "you",
+      "start": 1.9,
+      "end": 2.02,
+      "match": "exact"
+    },
+    {
+      "word": "stretch",
+      "start": 2.02,
+      "end": 2.26,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 2.26,
+      "end": 2.4,
+      "match": "exact"
+    },
+    {
+      "word": "modern",
+      "start": 2.4,
+      "end": 2.68,
+      "match": "exact"
+    },
+    {
+      "word": "context",
+      "start": 2.68,
+      "end": 3.04,
+      "match": "exact"
+    },
+    {
+      "word": "window",
+      "start": 3.04,
+      "end": 3.34,
+      "match": "exact"
+    },
+    {
+      "word": "out",
+      "start": 3.34,
+      "end": 3.64,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 3.64,
+      "end": 3.76,
+      "match": "exact"
+    },
+    {
+      "word": "one",
+      "start": 3.76,
+      "end": 3.82,
+      "match": "exact"
+    },
+    {
+      "word": "hundred",
+      "start": 3.82,
+      "end": 4.24,
+      "match": "exact"
+    },
+    {
+      "word": "twenty-eight",
+      "start": 4.24,
+      "end": 4.36,
+      "match": "exact"
+    },
+    {
+      "word": "thousand",
+      "start": 4.36,
+      "end": 4.84,
+      "match": "exact"
+    },
+    {
+      "word": "tokens.",
+      "start": 4.84,
+      "end": 5.16,
+      "match": "exact"
+    },
+    {
+      "word": "Multiply",
+      "start": 5.74,
+      "end": 6.3,
+      "match": "exact"
+    },
+    {
+      "word": "it",
+      "start": 6.3,
+      "end": 6.4,
+      "match": "exact"
+    },
+    {
+      "word": "out,",
+      "start": 6.4,
+      "end": 6.6,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 6.68,
+      "end": 6.94,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 6.94,
+      "end": 7.02,
+      "match": "exact"
+    },
+    {
+      "word": "KV",
+      "start": 7.02,
+      "end": 7.34,
+      "match": "exact"
+    },
+    {
+      "word": "cache",
+      "start": 7.34,
+      "end": 7.58,
+      "match": "exact"
+    },
+    {
+      "word": "for",
+      "start": 7.58,
+      "end": 7.84,
+      "match": "exact"
+    },
+    {
+      "word": "one",
+      "start": 7.84,
+      "end": 8.02,
+      "match": "exact"
+    },
+    {
+      "word": "single",
+      "start": 8.02,
+      "end": 8.34,
+      "match": "exact"
+    },
+    {
+      "word": "conversation",
+      "start": 8.34,
+      "end": 8.74,
+      "match": "exact"
+    },
+    {
+      "word": "explodes",
+      "start": 8.74,
+      "end": 9.32,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 9.32,
+      "end": 9.6,
+      "match": "exact"
+    },
+    {
+      "word": "roughly",
+      "start": 9.6,
+      "end": 9.76,
+      "match": "exact"
+    },
+    {
+      "word": "three",
+      "start": 9.76,
+      "end": 9.824,
+      "match": "exact"
+    },
+    {
+      "word": "hundred",
+      "start": 9.824,
+      "end": 10.272,
+      "match": "exact"
+    },
+    {
+      "word": "twenty",
+      "start": 10.272,
+      "end": 10.4,
+      "match": "exact"
+    },
+    {
+      "word": "gigabytes.",
+      "start": 10.4,
+      "end": 10.9,
+      "match": "exact"
+    },
+    {
+      "word": "That",
+      "start": 11.4,
+      "end": 11.96,
+      "match": "exact"
+    },
+    {
+      "word": "alone",
+      "start": 11.96,
+      "end": 12.18,
+      "match": "exact"
+    },
+    {
+      "word": "would",
+      "start": 12.18,
+      "end": 12.46,
+      "match": "exact"
+    },
+    {
+      "word": "fill",
+      "start": 12.46,
+      "end": 12.66,
+      "match": "exact"
+    },
+    {
+      "word": "four",
+      "start": 12.66,
+      "end": 12.94,
+      "match": "exact"
+    },
+    {
+      "word": "entire",
+      "start": 12.94,
+      "end": 13.38,
+      "match": "exact"
+    },
+    {
+      "word": "eighty-gigabyte",
+      "start": 13.38,
+      "end": 13.723,
+      "match": "exact"
+    },
+    {
+      "word": "datacenter",
+      "start": 13.723,
+      "end": 14.58,
+      "match": "exact"
+    },
+    {
+      "word": "GPUs",
+      "start": 14.58,
+      "end": 15.24,
+      "match": "exact"
+    },
+    {
+      "word": "for",
+      "start": 15.24,
+      "end": 15.36,
+      "match": "exact"
+    },
+    {
+      "word": "just",
+      "start": 15.36,
+      "end": 15.5,
+      "match": "exact"
+    },
+    {
+      "word": "one",
+      "start": 15.5,
+      "end": 15.72,
+      "match": "exact"
+    },
+    {
+      "word": "user.",
+      "start": 15.72,
+      "end": 16.04,
+      "match": "exact"
+    },
+    {
+      "word": "Stop",
+      "start": 16.26,
+      "end": 16.76,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 16.76,
+      "end": 16.88,
+      "match": "exact"
+    },
+    {
+      "word": "compare",
+      "start": 16.88,
+      "end": 17.12,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 17.12,
+      "end": 17.32,
+      "match": "exact"
+    },
+    {
+      "word": "number",
+      "start": 17.32,
+      "end": 17.54,
+      "match": "exact"
+    },
+    {
+      "word": "against",
+      "start": 17.54,
+      "end": 17.76,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 17.76,
+      "end": 17.92,
+      "match": "exact"
+    },
+    {
+      "word": "model",
+      "start": 17.92,
+      "end": 18.08,
+      "match": "exact"
+    },
+    {
+      "word": "itself.",
+      "start": 18.08,
+      "end": 18.34,
+      "match": "exact"
+    },
+    {
+      "word": "Stored",
+      "start": 18.98,
+      "end": 19.36,
+      "match": "exact"
+    },
+    {
+      "word": "in",
+      "start": 19.36,
+      "end": 19.5,
+      "match": "exact"
+    },
+    {
+      "word": "sixteen-bit",
+      "start": 19.5,
+      "end": 20.08,
+      "match": "exact"
+    },
+    {
+      "word": "precision,",
+      "start": 20.08,
+      "end": 20.4,
+      "match": "exact"
+    },
+    {
+      "word": "all",
+      "start": 20.66,
+      "end": 20.86,
+      "match": "exact"
+    },
+    {
+      "word": "seventy",
+      "start": 20.86,
+      "end": 21.2,
+      "match": "exact"
+    },
+    {
+      "word": "billion",
+      "start": 21.2,
+      "end": 21.52,
+      "match": "exact"
+    },
+    {
+      "word": "model",
+      "start": 21.52,
+      "end": 21.86,
+      "match": "exact"
+    },
+    {
+      "word": "weights",
+      "start": 21.86,
+      "end": 22.16,
+      "match": "exact"
+    },
+    {
+      "word": "occupy",
+      "start": 22.16,
+      "end": 22.48,
+      "match": "exact"
+    },
+    {
+      "word": "about",
+      "start": 22.48,
+      "end": 22.84,
+      "match": "exact"
+    },
+    {
+      "word": "one",
+      "start": 22.84,
+      "end": 22.88,
+      "match": "exact"
+    },
+    {
+      "word": "hundred",
+      "start": 22.88,
+      "end": 23.16,
+      "match": "exact"
+    },
+    {
+      "word": "forty",
+      "start": 23.16,
+      "end": 23.24,
+      "match": "exact"
+    },
+    {
+      "word": "gigabytes.",
+      "start": 23.24,
+      "end": 23.78,
+      "match": "exact"
+    },
+    {
+      "word": "Under",
+      "start": 24.2,
+      "end": 24.5,
+      "match": "exact"
+    },
+    {
+      "word": "standard",
+      "start": 24.5,
+      "end": 24.9,
+      "match": "exact"
+    },
+    {
+      "word": "multi-head",
+      "start": 24.9,
+      "end": 25.3,
+      "match": "exact"
+    },
+    {
+      "word": "attention,",
+      "start": 25.3,
+      "end": 25.46,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 25.86,
+      "end": 26.0,
+      "match": "exact"
+    },
+    {
+      "word": "single",
+      "start": 26.0,
+      "end": 26.24,
+      "match": "exact"
+    },
+    {
+      "word": "long",
+      "start": 26.24,
+      "end": 26.44,
+      "match": "approx",
+      "heard": "Wong"
+    },
+    {
+      "word": "prompt",
+      "start": 26.44,
+      "end": 26.68,
+      "match": "exact"
+    },
+    {
+      "word": "demands",
+      "start": 26.68,
+      "end": 26.9,
+      "match": "exact"
+    },
+    {
+      "word": "more",
+      "start": 26.9,
+      "end": 27.2,
+      "match": "exact"
+    },
+    {
+      "word": "than",
+      "start": 27.2,
+      "end": 27.34,
+      "match": "exact"
+    },
+    {
+      "word": "twice",
+      "start": 27.34,
+      "end": 27.6,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 27.6,
+      "end": 27.8,
+      "match": "exact"
+    },
+    {
+      "word": "GPU",
+      "start": 27.8,
+      "end": 28.0,
+      "match": "exact"
+    },
+    {
+      "word": "memory",
+      "start": 28.0,
+      "end": 28.38,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 28.38,
+      "end": 28.56,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 28.56,
+      "end": 28.64,
+      "match": "exact"
+    },
+    {
+      "word": "entire",
+      "start": 28.64,
+      "end": 28.94,
+      "match": "exact"
+    },
+    {
+      "word": "neural",
+      "start": 28.94,
+      "end": 29.3,
+      "match": "exact"
+    },
+    {
+      "word": "network.",
+      "start": 29.3,
+      "end": 29.64,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "Two",
+      "start": 0.0,
+      "end": 0.28
+    },
+    {
+      "word": "and",
+      "start": 0.28,
+      "end": 0.38
+    },
+    {
+      "word": "a",
+      "start": 0.38,
+      "end": 0.42
+    },
+    {
+      "word": "half",
+      "start": 0.42,
+      "end": 0.5
+    },
+    {
+      "word": "megabytes",
+      "start": 0.5,
+      "end": 0.9
+    },
+    {
+      "word": "sounds",
+      "start": 0.9,
+      "end": 1.22
+    },
+    {
+      "word": "modest",
+      "start": 1.22,
+      "end": 1.58
+    },
+    {
+      "word": "until",
+      "start": 1.58,
+      "end": 1.9
+    },
+    {
+      "word": "you",
+      "start": 1.9,
+      "end": 2.02
+    },
+    {
+      "word": "stretch",
+      "start": 2.02,
+      "end": 2.26
+    },
+    {
+      "word": "a",
+      "start": 2.26,
+      "end": 2.4
+    },
+    {
+      "word": "modern",
+      "start": 2.4,
+      "end": 2.68
+    },
+    {
+      "word": "context",
+      "start": 2.68,
+      "end": 3.04
+    },
+    {
+      "word": "window",
+      "start": 3.04,
+      "end": 3.34
+    },
+    {
+      "word": "out",
+      "start": 3.34,
+      "end": 3.64
+    },
+    {
+      "word": "to",
+      "start": 3.64,
+      "end": 3.76
+    },
+    {
+      "word": "128",
+      "start": 3.76,
+      "end": 4.28
+    },
+    {
+      "word": ",000",
+      "start": 4.28,
+      "end": 4.84
+    },
+    {
+      "word": "tokens.",
+      "start": 4.84,
+      "end": 5.16
+    },
+    {
+      "word": "Multiply",
+      "start": 5.74,
+      "end": 6.3
+    },
+    {
+      "word": "it",
+      "start": 6.3,
+      "end": 6.4
+    },
+    {
+      "word": "out,",
+      "start": 6.4,
+      "end": 6.6
+    },
+    {
+      "word": "and",
+      "start": 6.68,
+      "end": 6.94
+    },
+    {
+      "word": "the",
+      "start": 6.94,
+      "end": 7.02
+    },
+    {
+      "word": "KV",
+      "start": 7.02,
+      "end": 7.34
+    },
+    {
+      "word": "cache",
+      "start": 7.34,
+      "end": 7.58
+    },
+    {
+      "word": "for",
+      "start": 7.58,
+      "end": 7.84
+    },
+    {
+      "word": "one",
+      "start": 7.84,
+      "end": 8.02
+    },
+    {
+      "word": "single",
+      "start": 8.02,
+      "end": 8.34
+    },
+    {
+      "word": "conversation",
+      "start": 8.34,
+      "end": 8.74
+    },
+    {
+      "word": "explodes",
+      "start": 8.74,
+      "end": 9.32
+    },
+    {
+      "word": "to",
+      "start": 9.32,
+      "end": 9.6
+    },
+    {
+      "word": "roughly",
+      "start": 9.6,
+      "end": 9.76
+    },
+    {
+      "word": "320",
+      "start": 9.76,
+      "end": 10.4
+    },
+    {
+      "word": "gigabytes.",
+      "start": 10.4,
+      "end": 10.9
+    },
+    {
+      "word": "That",
+      "start": 11.4,
+      "end": 11.96
+    },
+    {
+      "word": "alone",
+      "start": 11.96,
+      "end": 12.18
+    },
+    {
+      "word": "would",
+      "start": 12.18,
+      "end": 12.46
+    },
+    {
+      "word": "fill",
+      "start": 12.46,
+      "end": 12.66
+    },
+    {
+      "word": "four",
+      "start": 12.66,
+      "end": 12.94
+    },
+    {
+      "word": "entire",
+      "start": 12.94,
+      "end": 13.38
+    },
+    {
+      "word": "80",
+      "start": 13.38,
+      "end": 13.76
+    },
+    {
+      "word": "-gigabyte",
+      "start": 13.76,
+      "end": 14.1
+    },
+    {
+      "word": "data",
+      "start": 14.1,
+      "end": 14.32
+    },
+    {
+      "word": "center",
+      "start": 14.32,
+      "end": 14.58
+    },
+    {
+      "word": "GPUs",
+      "start": 14.58,
+      "end": 15.24
+    },
+    {
+      "word": "for",
+      "start": 15.24,
+      "end": 15.36
+    },
+    {
+      "word": "just",
+      "start": 15.36,
+      "end": 15.5
+    },
+    {
+      "word": "one",
+      "start": 15.5,
+      "end": 15.72
+    },
+    {
+      "word": "user.",
+      "start": 15.72,
+      "end": 16.04
+    },
+    {
+      "word": "Stop",
+      "start": 16.26,
+      "end": 16.76
+    },
+    {
+      "word": "and",
+      "start": 16.76,
+      "end": 16.88
+    },
+    {
+      "word": "compare",
+      "start": 16.88,
+      "end": 17.12
+    },
+    {
+      "word": "that",
+      "start": 17.12,
+      "end": 17.32
+    },
+    {
+      "word": "number",
+      "start": 17.32,
+      "end": 17.54
+    },
+    {
+      "word": "against",
+      "start": 17.54,
+      "end": 17.76
+    },
+    {
+      "word": "the",
+      "start": 17.76,
+      "end": 17.92
+    },
+    {
+      "word": "model",
+      "start": 17.92,
+      "end": 18.08
+    },
+    {
+      "word": "itself.",
+      "start": 18.08,
+      "end": 18.34
+    },
+    {
+      "word": "Stored",
+      "start": 18.98,
+      "end": 19.36
+    },
+    {
+      "word": "in",
+      "start": 19.36,
+      "end": 19.5
+    },
+    {
+      "word": "16",
+      "start": 19.5,
+      "end": 19.78
+    },
+    {
+      "word": "-bit",
+      "start": 19.78,
+      "end": 20.08
+    },
+    {
+      "word": "precision,",
+      "start": 20.08,
+      "end": 20.4
+    },
+    {
+      "word": "all",
+      "start": 20.66,
+      "end": 20.86
+    },
+    {
+      "word": "70",
+      "start": 20.86,
+      "end": 21.2
+    },
+    {
+      "word": "billion",
+      "start": 21.2,
+      "end": 21.52
+    },
+    {
+      "word": "model",
+      "start": 21.52,
+      "end": 21.86
+    },
+    {
+      "word": "weights",
+      "start": 21.86,
+      "end": 22.16
+    },
+    {
+      "word": "occupy",
+      "start": 22.16,
+      "end": 22.48
+    },
+    {
+      "word": "about",
+      "start": 22.48,
+      "end": 22.84
+    },
+    {
+      "word": "140",
+      "start": 22.84,
+      "end": 23.24
+    },
+    {
+      "word": "gigabytes.",
+      "start": 23.24,
+      "end": 23.78
+    },
+    {
+      "word": "Under",
+      "start": 24.2,
+      "end": 24.5
+    },
+    {
+      "word": "standard",
+      "start": 24.5,
+      "end": 24.9
+    },
+    {
+      "word": "multi",
+      "start": 24.9,
+      "end": 25.14
+    },
+    {
+      "word": "-head",
+      "start": 25.14,
+      "end": 25.3
+    },
+    {
+      "word": "attention,",
+      "start": 25.3,
+      "end": 25.46
+    },
+    {
+      "word": "a",
+      "start": 25.86,
+      "end": 26.0
+    },
+    {
+      "word": "single",
+      "start": 26.0,
+      "end": 26.24
+    },
+    {
+      "word": "Wong",
+      "start": 26.24,
+      "end": 26.44
+    },
+    {
+      "word": "prompt",
+      "start": 26.44,
+      "end": 26.68
+    },
+    {
+      "word": "demands",
+      "start": 26.68,
+      "end": 26.9
+    },
+    {
+      "word": "more",
+      "start": 26.9,
+      "end": 27.2
+    },
+    {
+      "word": "than",
+      "start": 27.2,
+      "end": 27.34
+    },
+    {
+      "word": "twice",
+      "start": 27.34,
+      "end": 27.6
+    },
+    {
+      "word": "the",
+      "start": 27.6,
+      "end": 27.8
+    },
+    {
+      "word": "GPU",
+      "start": 27.8,
+      "end": 28.0
+    },
+    {
+      "word": "memory",
+      "start": 28.0,
+      "end": 28.38
+    },
+    {
+      "word": "of",
+      "start": 28.38,
+      "end": 28.56
+    },
+    {
+      "word": "the",
+      "start": 28.56,
+      "end": 28.64
+    },
+    {
+      "word": "entire",
+      "start": 28.64,
+      "end": 28.94
+    },
+    {
+      "word": "neural",
+      "start": 28.94,
+      "end": 29.3
+    },
+    {
+      "word": "network.",
+      "start": 29.3,
+      "end": 29.64
+    }
+  ]
+}

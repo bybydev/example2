@@ -1,0 +1,1001 @@
+{
+  "audio": "021.step-back-and.mp3",
+  "paragraph": 21,
+  "text": "Step back and the entire mental model clicks cleanly together. First, the KV cache trades GPU memory for speed by saving frozen past Keys and Values so decode never repeats old math. Second, prefill is compute-bound while decode is memory-bandwidth-bound. Third, architectures like GQA and MLA shrink the cache right inside the model. And finally, serving engines combine Paged Attention, quantization, and prefix caching to eliminate waste and reuse work across requests. Master the KV cache, and you understand the true physics of LLM inference.",
+  "transcript": "Step back, and the entire mental model clicks cleanly together. First, the KV cache trades GPU memory for speed by saving frozen past, keys, and values, so decode never repeats old math. Second, pre-fill is compute-bound, while decode is memory. Bandwidth bound. Third, architectures like GQA and MLA shrink the cache right inside the model. And finally, serving engines combine page detention, quantization, and prefix caching to eliminate waste and reuse work across requests. Master the KB cache, and you understand the true physics of LLM inference.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 3
+    }
+  ],
+  "duration": 35.08,
+  "failed_words": 3,
+  "failures": [
+    {
+      "index": 58,
+      "word": "Paged",
+      "match": "approx",
+      "heard": "page detention,",
+      "start": 24.14
+    },
+    {
+      "index": 59,
+      "word": "Attention,",
+      "match": "approx",
+      "heard": "page detention,",
+      "start": 24.376
+    },
+    {
+      "index": 74,
+      "word": "KV",
+      "match": "approx",
+      "heard": "KB",
+      "start": 31.28
+    }
+  ],
+  "extra_heard": [],
+  "words": [
+    {
+      "word": "Step",
+      "start": 0.0,
+      "end": 0.32,
+      "match": "exact"
+    },
+    {
+      "word": "back",
+      "start": 0.32,
+      "end": 0.74,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 0.76,
+      "end": 0.98,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 0.98,
+      "end": 1.06,
+      "match": "exact"
+    },
+    {
+      "word": "entire",
+      "start": 1.06,
+      "end": 1.34,
+      "match": "exact"
+    },
+    {
+      "word": "mental",
+      "start": 1.34,
+      "end": 1.6,
+      "match": "exact"
+    },
+    {
+      "word": "model",
+      "start": 1.6,
+      "end": 1.94,
+      "match": "exact"
+    },
+    {
+      "word": "clicks",
+      "start": 1.94,
+      "end": 2.24,
+      "match": "exact"
+    },
+    {
+      "word": "cleanly",
+      "start": 2.24,
+      "end": 2.74,
+      "match": "exact"
+    },
+    {
+      "word": "together.",
+      "start": 2.74,
+      "end": 2.92,
+      "match": "exact"
+    },
+    {
+      "word": "First,",
+      "start": 3.5,
+      "end": 4.1,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 4.36,
+      "end": 4.64,
+      "match": "exact"
+    },
+    {
+      "word": "KV",
+      "start": 4.64,
+      "end": 4.94,
+      "match": "exact"
+    },
+    {
+      "word": "cache",
+      "start": 4.94,
+      "end": 5.2,
+      "match": "exact"
+    },
+    {
+      "word": "trades",
+      "start": 5.2,
+      "end": 5.56,
+      "match": "exact"
+    },
+    {
+      "word": "GPU",
+      "start": 5.56,
+      "end": 5.9,
+      "match": "exact"
+    },
+    {
+      "word": "memory",
+      "start": 5.9,
+      "end": 6.3,
+      "match": "exact"
+    },
+    {
+      "word": "for",
+      "start": 6.3,
+      "end": 6.64,
+      "match": "exact"
+    },
+    {
+      "word": "speed",
+      "start": 6.64,
+      "end": 6.9,
+      "match": "exact"
+    },
+    {
+      "word": "by",
+      "start": 6.9,
+      "end": 7.34,
+      "match": "exact"
+    },
+    {
+      "word": "saving",
+      "start": 7.34,
+      "end": 7.62,
+      "match": "exact"
+    },
+    {
+      "word": "frozen",
+      "start": 7.62,
+      "end": 7.92,
+      "match": "exact"
+    },
+    {
+      "word": "past",
+      "start": 7.92,
+      "end": 8.28,
+      "match": "exact"
+    },
+    {
+      "word": "Keys",
+      "start": 8.54,
+      "end": 8.94,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 9.02,
+      "end": 9.16,
+      "match": "exact"
+    },
+    {
+      "word": "Values",
+      "start": 9.16,
+      "end": 9.46,
+      "match": "exact"
+    },
+    {
+      "word": "so",
+      "start": 9.68,
+      "end": 10.0,
+      "match": "exact"
+    },
+    {
+      "word": "decode",
+      "start": 10.0,
+      "end": 10.52,
+      "match": "exact"
+    },
+    {
+      "word": "never",
+      "start": 10.52,
+      "end": 10.78,
+      "match": "exact"
+    },
+    {
+      "word": "repeats",
+      "start": 10.78,
+      "end": 11.16,
+      "match": "exact"
+    },
+    {
+      "word": "old",
+      "start": 11.16,
+      "end": 11.42,
+      "match": "exact"
+    },
+    {
+      "word": "math.",
+      "start": 11.42,
+      "end": 11.64,
+      "match": "exact"
+    },
+    {
+      "word": "Second,",
+      "start": 12.04,
+      "end": 12.64,
+      "match": "exact"
+    },
+    {
+      "word": "prefill",
+      "start": 12.94,
+      "end": 13.52,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 13.52,
+      "end": 13.72,
+      "match": "exact"
+    },
+    {
+      "word": "compute-bound",
+      "start": 13.72,
+      "end": 14.32,
+      "match": "exact"
+    },
+    {
+      "word": "while",
+      "start": 14.5,
+      "end": 14.9,
+      "match": "exact"
+    },
+    {
+      "word": "decode",
+      "start": 14.9,
+      "end": 15.38,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 15.38,
+      "end": 15.54,
+      "match": "exact"
+    },
+    {
+      "word": "memory-bandwidth-bound.",
+      "start": 15.54,
+      "end": 17.08,
+      "match": "exact"
+    },
+    {
+      "word": "Third,",
+      "start": 17.44,
+      "end": 18.04,
+      "match": "exact"
+    },
+    {
+      "word": "architectures",
+      "start": 18.24,
+      "end": 18.98,
+      "match": "exact"
+    },
+    {
+      "word": "like",
+      "start": 18.98,
+      "end": 19.12,
+      "match": "exact"
+    },
+    {
+      "word": "GQA",
+      "start": 19.12,
+      "end": 19.6,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 19.6,
+      "end": 19.88,
+      "match": "exact"
+    },
+    {
+      "word": "MLA",
+      "start": 19.88,
+      "end": 20.24,
+      "match": "exact"
+    },
+    {
+      "word": "shrink",
+      "start": 20.24,
+      "end": 20.62,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 20.62,
+      "end": 20.82,
+      "match": "exact"
+    },
+    {
+      "word": "cache",
+      "start": 20.82,
+      "end": 21.02,
+      "match": "exact"
+    },
+    {
+      "word": "right",
+      "start": 21.02,
+      "end": 21.32,
+      "match": "exact"
+    },
+    {
+      "word": "inside",
+      "start": 21.32,
+      "end": 21.54,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 21.54,
+      "end": 21.76,
+      "match": "exact"
+    },
+    {
+      "word": "model.",
+      "start": 21.76,
+      "end": 21.98,
+      "match": "exact"
+    },
+    {
+      "word": "And",
+      "start": 22.26,
+      "end": 22.7,
+      "match": "exact"
+    },
+    {
+      "word": "finally,",
+      "start": 22.7,
+      "end": 23.06,
+      "match": "exact"
+    },
+    {
+      "word": "serving",
+      "start": 23.2,
+      "end": 23.5,
+      "match": "exact"
+    },
+    {
+      "word": "engines",
+      "start": 23.5,
+      "end": 23.84,
+      "match": "exact"
+    },
+    {
+      "word": "combine",
+      "start": 23.84,
+      "end": 24.14,
+      "match": "exact"
+    },
+    {
+      "word": "Paged",
+      "start": 24.14,
+      "end": 24.376,
+      "match": "approx",
+      "heard": "page detention,"
+    },
+    {
+      "word": "Attention,",
+      "start": 24.376,
+      "end": 24.8,
+      "match": "approx",
+      "heard": "page detention,"
+    },
+    {
+      "word": "quantization,",
+      "start": 25.24,
+      "end": 25.84,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 26.2,
+      "end": 26.46,
+      "match": "exact"
+    },
+    {
+      "word": "prefix",
+      "start": 26.46,
+      "end": 26.68,
+      "match": "exact"
+    },
+    {
+      "word": "caching",
+      "start": 26.68,
+      "end": 27.2,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 27.2,
+      "end": 27.7,
+      "match": "exact"
+    },
+    {
+      "word": "eliminate",
+      "start": 27.7,
+      "end": 28.0,
+      "match": "exact"
+    },
+    {
+      "word": "waste",
+      "start": 28.0,
+      "end": 28.36,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 28.36,
+      "end": 28.72,
+      "match": "exact"
+    },
+    {
+      "word": "reuse",
+      "start": 28.72,
+      "end": 29.0,
+      "match": "exact"
+    },
+    {
+      "word": "work",
+      "start": 29.0,
+      "end": 29.26,
+      "match": "exact"
+    },
+    {
+      "word": "across",
+      "start": 29.26,
+      "end": 29.56,
+      "match": "exact"
+    },
+    {
+      "word": "requests.",
+      "start": 29.56,
+      "end": 29.94,
+      "match": "exact"
+    },
+    {
+      "word": "Master",
+      "start": 30.52,
+      "end": 31.12,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 31.12,
+      "end": 31.28,
+      "match": "exact"
+    },
+    {
+      "word": "KV",
+      "start": 31.28,
+      "end": 31.54,
+      "match": "approx",
+      "heard": "KB"
+    },
+    {
+      "word": "cache,",
+      "start": 31.54,
+      "end": 31.82,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 32.06,
+      "end": 32.26,
+      "match": "exact"
+    },
+    {
+      "word": "you",
+      "start": 32.26,
+      "end": 32.36,
+      "match": "exact"
+    },
+    {
+      "word": "understand",
+      "start": 32.36,
+      "end": 32.68,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 32.68,
+      "end": 32.98,
+      "match": "exact"
+    },
+    {
+      "word": "true",
+      "start": 32.98,
+      "end": 33.16,
+      "match": "exact"
+    },
+    {
+      "word": "physics",
+      "start": 33.16,
+      "end": 33.48,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 33.48,
+      "end": 33.68,
+      "match": "exact"
+    },
+    {
+      "word": "LLM",
+      "start": 33.68,
+      "end": 34.1,
+      "match": "exact"
+    },
+    {
+      "word": "inference.",
+      "start": 34.1,
+      "end": 34.32,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "Step",
+      "start": 0.0,
+      "end": 0.32
+    },
+    {
+      "word": "back,",
+      "start": 0.32,
+      "end": 0.74
+    },
+    {
+      "word": "and",
+      "start": 0.76,
+      "end": 0.98
+    },
+    {
+      "word": "the",
+      "start": 0.98,
+      "end": 1.06
+    },
+    {
+      "word": "entire",
+      "start": 1.06,
+      "end": 1.34
+    },
+    {
+      "word": "mental",
+      "start": 1.34,
+      "end": 1.6
+    },
+    {
+      "word": "model",
+      "start": 1.6,
+      "end": 1.94
+    },
+    {
+      "word": "clicks",
+      "start": 1.94,
+      "end": 2.24
+    },
+    {
+      "word": "cleanly",
+      "start": 2.24,
+      "end": 2.74
+    },
+    {
+      "word": "together.",
+      "start": 2.74,
+      "end": 2.92
+    },
+    {
+      "word": "First,",
+      "start": 3.5,
+      "end": 4.1
+    },
+    {
+      "word": "the",
+      "start": 4.36,
+      "end": 4.64
+    },
+    {
+      "word": "KV",
+      "start": 4.64,
+      "end": 4.94
+    },
+    {
+      "word": "cache",
+      "start": 4.94,
+      "end": 5.2
+    },
+    {
+      "word": "trades",
+      "start": 5.2,
+      "end": 5.56
+    },
+    {
+      "word": "GPU",
+      "start": 5.56,
+      "end": 5.9
+    },
+    {
+      "word": "memory",
+      "start": 5.9,
+      "end": 6.3
+    },
+    {
+      "word": "for",
+      "start": 6.3,
+      "end": 6.64
+    },
+    {
+      "word": "speed",
+      "start": 6.64,
+      "end": 6.9
+    },
+    {
+      "word": "by",
+      "start": 6.9,
+      "end": 7.34
+    },
+    {
+      "word": "saving",
+      "start": 7.34,
+      "end": 7.62
+    },
+    {
+      "word": "frozen",
+      "start": 7.62,
+      "end": 7.92
+    },
+    {
+      "word": "past,",
+      "start": 7.92,
+      "end": 8.28
+    },
+    {
+      "word": "keys,",
+      "start": 8.54,
+      "end": 8.94
+    },
+    {
+      "word": "and",
+      "start": 9.02,
+      "end": 9.16
+    },
+    {
+      "word": "values,",
+      "start": 9.16,
+      "end": 9.46
+    },
+    {
+      "word": "so",
+      "start": 9.68,
+      "end": 10.0
+    },
+    {
+      "word": "decode",
+      "start": 10.0,
+      "end": 10.52
+    },
+    {
+      "word": "never",
+      "start": 10.52,
+      "end": 10.78
+    },
+    {
+      "word": "repeats",
+      "start": 10.78,
+      "end": 11.16
+    },
+    {
+      "word": "old",
+      "start": 11.16,
+      "end": 11.42
+    },
+    {
+      "word": "math.",
+      "start": 11.42,
+      "end": 11.64
+    },
+    {
+      "word": "Second,",
+      "start": 12.04,
+      "end": 12.64
+    },
+    {
+      "word": "pre",
+      "start": 12.94,
+      "end": 13.3
+    },
+    {
+      "word": "-fill",
+      "start": 13.3,
+      "end": 13.52
+    },
+    {
+      "word": "is",
+      "start": 13.52,
+      "end": 13.72
+    },
+    {
+      "word": "compute",
+      "start": 13.72,
+      "end": 14.02
+    },
+    {
+      "word": "-bound,",
+      "start": 14.02,
+      "end": 14.32
+    },
+    {
+      "word": "while",
+      "start": 14.5,
+      "end": 14.9
+    },
+    {
+      "word": "decode",
+      "start": 14.9,
+      "end": 15.38
+    },
+    {
+      "word": "is",
+      "start": 15.38,
+      "end": 15.54
+    },
+    {
+      "word": "memory.",
+      "start": 15.54,
+      "end": 15.76
+    },
+    {
+      "word": "Bandwidth",
+      "start": 16.24,
+      "end": 16.84
+    },
+    {
+      "word": "bound.",
+      "start": 16.84,
+      "end": 17.08
+    },
+    {
+      "word": "Third,",
+      "start": 17.44,
+      "end": 18.04
+    },
+    {
+      "word": "architectures",
+      "start": 18.24,
+      "end": 18.98
+    },
+    {
+      "word": "like",
+      "start": 18.98,
+      "end": 19.12
+    },
+    {
+      "word": "GQA",
+      "start": 19.12,
+      "end": 19.6
+    },
+    {
+      "word": "and",
+      "start": 19.6,
+      "end": 19.88
+    },
+    {
+      "word": "MLA",
+      "start": 19.88,
+      "end": 20.24
+    },
+    {
+      "word": "shrink",
+      "start": 20.24,
+      "end": 20.62
+    },
+    {
+      "word": "the",
+      "start": 20.62,
+      "end": 20.82
+    },
+    {
+      "word": "cache",
+      "start": 20.82,
+      "end": 21.02
+    },
+    {
+      "word": "right",
+      "start": 21.02,
+      "end": 21.32
+    },
+    {
+      "word": "inside",
+      "start": 21.32,
+      "end": 21.54
+    },
+    {
+      "word": "the",
+      "start": 21.54,
+      "end": 21.76
+    },
+    {
+      "word": "model.",
+      "start": 21.76,
+      "end": 21.98
+    },
+    {
+      "word": "And",
+      "start": 22.26,
+      "end": 22.7
+    },
+    {
+      "word": "finally,",
+      "start": 22.7,
+      "end": 23.06
+    },
+    {
+      "word": "serving",
+      "start": 23.2,
+      "end": 23.5
+    },
+    {
+      "word": "engines",
+      "start": 23.5,
+      "end": 23.84
+    },
+    {
+      "word": "combine",
+      "start": 23.84,
+      "end": 24.14
+    },
+    {
+      "word": "page",
+      "start": 24.14,
+      "end": 24.56
+    },
+    {
+      "word": "detention,",
+      "start": 24.56,
+      "end": 24.8
+    },
+    {
+      "word": "quantization,",
+      "start": 25.24,
+      "end": 25.84
+    },
+    {
+      "word": "and",
+      "start": 26.2,
+      "end": 26.46
+    },
+    {
+      "word": "prefix",
+      "start": 26.46,
+      "end": 26.68
+    },
+    {
+      "word": "caching",
+      "start": 26.68,
+      "end": 27.2
+    },
+    {
+      "word": "to",
+      "start": 27.2,
+      "end": 27.7
+    },
+    {
+      "word": "eliminate",
+      "start": 27.7,
+      "end": 28.0
+    },
+    {
+      "word": "waste",
+      "start": 28.0,
+      "end": 28.36
+    },
+    {
+      "word": "and",
+      "start": 28.36,
+      "end": 28.72
+    },
+    {
+      "word": "reuse",
+      "start": 28.72,
+      "end": 29.0
+    },
+    {
+      "word": "work",
+      "start": 29.0,
+      "end": 29.26
+    },
+    {
+      "word": "across",
+      "start": 29.26,
+      "end": 29.56
+    },
+    {
+      "word": "requests.",
+      "start": 29.56,
+      "end": 29.94
+    },
+    {
+      "word": "Master",
+      "start": 30.52,
+      "end": 31.12
+    },
+    {
+      "word": "the",
+      "start": 31.12,
+      "end": 31.28
+    },
+    {
+      "word": "KB",
+      "start": 31.28,
+      "end": 31.54
+    },
+    {
+      "word": "cache,",
+      "start": 31.54,
+      "end": 31.82
+    },
+    {
+      "word": "and",
+      "start": 32.06,
+      "end": 32.26
+    },
+    {
+      "word": "you",
+      "start": 32.26,
+      "end": 32.36
+    },
+    {
+      "word": "understand",
+      "start": 32.36,
+      "end": 32.68
+    },
+    {
+      "word": "the",
+      "start": 32.68,
+      "end": 32.98
+    },
+    {
+      "word": "true",
+      "start": 32.98,
+      "end": 33.16
+    },
+    {
+      "word": "physics",
+      "start": 33.16,
+      "end": 33.48
+    },
+    {
+      "word": "of",
+      "start": 33.48,
+      "end": 33.68
+    },
+    {
+      "word": "LLM",
+      "start": 33.68,
+      "end": 34.1
+    },
+    {
+      "word": "inference.",
+      "start": 34.1,
+      "end": 34.32
+    }
+  ]
+}

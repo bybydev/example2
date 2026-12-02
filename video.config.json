@@ -23,23 +23,72 @@
   "chapters": [
     {
       "id": "01-hook",
-      "title": "Hook",
+      "title": "The Latency Paradox",
       "paragraphs": [
-        1
-      ]
-    },
-    {
-      "id": "02-main-point",
-      "title": "Main Point",
-      "paragraphs": [
+        1,
         2
       ]
     },
     {
-      "id": "03-outro",
-      "title": "Outro",
+      "id": "02-redundant-math",
+      "title": "The Redundant Math Problem",
       "paragraphs": [
-        3
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "03-inside-kv-cache",
+      "title": "Inside the KV Cache",
+      "paragraphs": [
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "id": "04-prefill-vs-decode",
+      "title": "Prefill vs. Decode",
+      "paragraphs": [
+        9,
+        10,
+        11
+      ]
+    },
+    {
+      "id": "05-memory-wall",
+      "title": "The Memory Wall",
+      "paragraphs": [
+        12,
+        13,
+        14
+      ]
+    },
+    {
+      "id": "06-model-compression",
+      "title": "Shrinking the Cache in the Model",
+      "paragraphs": [
+        15,
+        16,
+        17
+      ]
+    },
+    {
+      "id": "07-serving-at-scale",
+      "title": "Serving at Scale",
+      "paragraphs": [
+        18,
+        19,
+        20
+      ]
+    },
+    {
+      "id": "08-outro",
+      "title": "Recap & Outro",
+      "paragraphs": [
+        21,
+        22
       ]
     }
   ]

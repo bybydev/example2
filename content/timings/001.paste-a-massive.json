@@ -1,0 +1,1144 @@
+{
+  "audio": "001.paste-a-massive.mp3",
+  "paragraph": 1,
+  "text": "Paste a massive codebase into a large language model and hit enter. For several agonizing seconds, nothing happens at all. Then suddenly, words begin streaming across your screen with effortless speed. Yet keep that conversation going long enough, or put fifty active users on the same server, and the entire system slows to a crawl or crashes outright. Why does the exact same neural network stall on the very first word, fly smoothly through the middle, and choke violently at scale? The answer is not the model weights. It is a hidden memory structure running behind every single token.",
+  "transcript": "Paste a massive codebase into a large language model and hit enter. For several agonizing seconds, nothing happens at all. Then suddenly, words begin streaming across your screen with effortless speed. Yet keep that conversation going long enough or put 50 active users on the same server and the entire system slows to a crawl or crashes outright. Why does the exact same neural network stall on the very first word fly smoothly through the middle and choke violently at scale? The answer is not the model waits. It is a hidden memory structure running behind. Every structure running behind every single token.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 1
+    }
+  ],
+  "duration": 29.16,
+  "failed_words": 1,
+  "failures": [
+    {
+      "index": 87,
+      "word": "weights.",
+      "match": "approx",
+      "heard": "waits.",
+      "start": 24.1
+    }
+  ],
+  "extra_heard": [
+    "structure",
+    "running",
+    "behind",
+    "every"
+  ],
+  "words": [
+    {
+      "word": "Paste",
+      "start": 0.0,
+      "end": 0.34,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 0.34,
+      "end": 0.5,
+      "match": "exact"
+    },
+    {
+      "word": "massive",
+      "start": 0.5,
+      "end": 0.82,
+      "match": "exact"
+    },
+    {
+      "word": "codebase",
+      "start": 0.82,
+      "end": 1.24,
+      "match": "exact"
+    },
+    {
+      "word": "into",
+      "start": 1.24,
+      "end": 1.5,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 1.5,
+      "end": 1.64,
+      "match": "exact"
+    },
+    {
+      "word": "large",
+      "start": 1.64,
+      "end": 1.86,
+      "match": "exact"
+    },
+    {
+      "word": "language",
+      "start": 1.86,
+      "end": 2.16,
+      "match": "exact"
+    },
+    {
+      "word": "model",
+      "start": 2.16,
+      "end": 2.44,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 2.44,
+      "end": 2.66,
+      "match": "exact"
+    },
+    {
+      "word": "hit",
+      "start": 2.66,
+      "end": 2.76,
+      "match": "exact"
+    },
+    {
+      "word": "enter.",
+      "start": 2.76,
+      "end": 3.04,
+      "match": "exact"
+    },
+    {
+      "word": "For",
+      "start": 3.32,
+      "end": 3.8,
+      "match": "exact"
+    },
+    {
+      "word": "several",
+      "start": 3.8,
+      "end": 4.12,
+      "match": "exact"
+    },
+    {
+      "word": "agonizing",
+      "start": 4.12,
+      "end": 4.56,
+      "match": "exact"
+    },
+    {
+      "word": "seconds,",
+      "start": 4.56,
+      "end": 4.82,
+      "match": "exact"
+    },
+    {
+      "word": "nothing",
+      "start": 5.08,
+      "end": 5.3,
+      "match": "exact"
+    },
+    {
+      "word": "happens",
+      "start": 5.3,
+      "end": 5.76,
+      "match": "exact"
+    },
+    {
+      "word": "at",
+      "start": 5.76,
+      "end": 5.9,
+      "match": "exact"
+    },
+    {
+      "word": "all.",
+      "start": 5.9,
+      "end": 6.08,
+      "match": "exact"
+    },
+    {
+      "word": "Then",
+      "start": 6.28,
+      "end": 6.7,
+      "match": "exact"
+    },
+    {
+      "word": "suddenly,",
+      "start": 6.7,
+      "end": 7.08,
+      "match": "exact"
+    },
+    {
+      "word": "words",
+      "start": 7.22,
+      "end": 7.6,
+      "match": "exact"
+    },
+    {
+      "word": "begin",
+      "start": 7.6,
+      "end": 7.8,
+      "match": "exact"
+    },
+    {
+      "word": "streaming",
+      "start": 7.8,
+      "end": 8.18,
+      "match": "exact"
+    },
+    {
+      "word": "across",
+      "start": 8.18,
+      "end": 8.4,
+      "match": "exact"
+    },
+    {
+      "word": "your",
+      "start": 8.4,
+      "end": 8.62,
+      "match": "exact"
+    },
+    {
+      "word": "screen",
+      "start": 8.62,
+      "end": 8.94,
+      "match": "exact"
+    },
+    {
+      "word": "with",
+      "start": 8.94,
+      "end": 9.14,
+      "match": "exact"
+    },
+    {
+      "word": "effortless",
+      "start": 9.14,
+      "end": 9.5,
+      "match": "exact"
+    },
+    {
+      "word": "speed.",
+      "start": 9.5,
+      "end": 9.72,
+      "match": "exact"
+    },
+    {
+      "word": "Yet",
+      "start": 9.94,
+      "end": 10.28,
+      "match": "exact"
+    },
+    {
+      "word": "keep",
+      "start": 10.28,
+      "end": 10.46,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 10.46,
+      "end": 10.64,
+      "match": "exact"
+    },
+    {
+      "word": "conversation",
+      "start": 10.64,
+      "end": 11.02,
+      "match": "exact"
+    },
+    {
+      "word": "going",
+      "start": 11.02,
+      "end": 11.38,
+      "match": "exact"
+    },
+    {
+      "word": "long",
+      "start": 11.38,
+      "end": 11.68,
+      "match": "exact"
+    },
+    {
+      "word": "enough,",
+      "start": 11.68,
+      "end": 11.92,
+      "match": "exact"
+    },
+    {
+      "word": "or",
+      "start": 11.92,
+      "end": 12.14,
+      "match": "exact"
+    },
+    {
+      "word": "put",
+      "start": 12.14,
+      "end": 12.32,
+      "match": "exact"
+    },
+    {
+      "word": "fifty",
+      "start": 12.32,
+      "end": 12.6,
+      "match": "exact"
+    },
+    {
+      "word": "active",
+      "start": 12.6,
+      "end": 12.9,
+      "match": "exact"
+    },
+    {
+      "word": "users",
+      "start": 12.9,
+      "end": 13.22,
+      "match": "exact"
+    },
+    {
+      "word": "on",
+      "start": 13.22,
+      "end": 13.44,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 13.44,
+      "end": 13.52,
+      "match": "exact"
+    },
+    {
+      "word": "same",
+      "start": 13.52,
+      "end": 13.64,
+      "match": "exact"
+    },
+    {
+      "word": "server,",
+      "start": 13.64,
+      "end": 14.0,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 14.0,
+      "end": 14.32,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 14.32,
+      "end": 14.46,
+      "match": "exact"
+    },
+    {
+      "word": "entire",
+      "start": 14.46,
+      "end": 14.68,
+      "match": "exact"
+    },
+    {
+      "word": "system",
+      "start": 14.68,
+      "end": 15.08,
+      "match": "exact"
+    },
+    {
+      "word": "slows",
+      "start": 15.08,
+      "end": 15.38,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 15.38,
+      "end": 15.58,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 15.58,
+      "end": 15.7,
+      "match": "exact"
+    },
+    {
+      "word": "crawl",
+      "start": 15.7,
+      "end": 15.92,
+      "match": "exact"
+    },
+    {
+      "word": "or",
+      "start": 15.92,
+      "end": 16.12,
+      "match": "exact"
+    },
+    {
+      "word": "crashes",
+      "start": 16.12,
+      "end": 16.44,
+      "match": "exact"
+    },
+    {
+      "word": "outright.",
+      "start": 16.44,
+      "end": 16.72,
+      "match": "exact"
+    },
+    {
+      "word": "Why",
+      "start": 17.02,
+      "end": 17.3,
+      "match": "exact"
+    },
+    {
+      "word": "does",
+      "start": 17.3,
+      "end": 17.42,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 17.42,
+      "end": 17.54,
+      "match": "exact"
+    },
+    {
+      "word": "exact",
+      "start": 17.54,
+      "end": 17.76,
+      "match": "exact"
+    },
+    {
+      "word": "same",
+      "start": 17.76,
+      "end": 18.02,
+      "match": "exact"
+    },
+    {
+      "word": "neural",
+      "start": 18.02,
+      "end": 18.28,
+      "match": "exact"
+    },
+    {
+      "word": "network",
+      "start": 18.28,
+      "end": 18.6,
+      "match": "exact"
+    },
+    {
+      "word": "stall",
+      "start": 18.6,
+      "end": 18.88,
+      "match": "exact"
+    },
+    {
+      "word": "on",
+      "start": 18.88,
+      "end": 19.12,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 19.12,
+      "end": 19.2,
+      "match": "exact"
+    },
+    {
+      "word": "very",
+      "start": 19.2,
+      "end": 19.34,
+      "match": "exact"
+    },
+    {
+      "word": "first",
+      "start": 19.34,
+      "end": 19.56,
+      "match": "exact"
+    },
+    {
+      "word": "word,",
+      "start": 19.56,
+      "end": 19.86,
+      "match": "exact"
+    },
+    {
+      "word": "fly",
+      "start": 19.86,
+      "end": 20.26,
+      "match": "exact"
+    },
+    {
+      "word": "smoothly",
+      "start": 20.26,
+      "end": 20.72,
+      "match": "exact"
+    },
+    {
+      "word": "through",
+      "start": 20.72,
+      "end": 20.96,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 20.96,
+      "end": 21.06,
+      "match": "exact"
+    },
+    {
+      "word": "middle,",
+      "start": 21.06,
+      "end": 21.28,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 21.28,
+      "end": 21.52,
+      "match": "exact"
+    },
+    {
+      "word": "choke",
+      "start": 21.52,
+      "end": 21.7,
+      "match": "exact"
+    },
+    {
+      "word": "violently",
+      "start": 21.7,
+      "end": 22.06,
+      "match": "exact"
+    },
+    {
+      "word": "at",
+      "start": 22.06,
+      "end": 22.24,
+      "match": "exact"
+    },
+    {
+      "word": "scale?",
+      "start": 22.24,
+      "end": 22.46,
+      "match": "exact"
+    },
+    {
+      "word": "The",
+      "start": 22.7,
+      "end": 23.12,
+      "match": "exact"
+    },
+    {
+      "word": "answer",
+      "start": 23.12,
+      "end": 23.4,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 23.4,
+      "end": 23.6,
+      "match": "exact"
+    },
+    {
+      "word": "not",
+      "start": 23.6,
+      "end": 23.78,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 23.78,
+      "end": 23.92,
+      "match": "exact"
+    },
+    {
+      "word": "model",
+      "start": 23.92,
+      "end": 24.1,
+      "match": "exact"
+    },
+    {
+      "word": "weights.",
+      "start": 24.1,
+      "end": 24.4,
+      "match": "approx",
+      "heard": "waits."
+    },
+    {
+      "word": "It",
+      "start": 24.58,
+      "end": 24.74,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 24.74,
+      "end": 24.82,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 24.82,
+      "end": 24.88,
+      "match": "exact"
+    },
+    {
+      "word": "hidden",
+      "start": 24.88,
+      "end": 25.06,
+      "match": "exact"
+    },
+    {
+      "word": "memory",
+      "start": 25.06,
+      "end": 25.3,
+      "match": "exact"
+    },
+    {
+      "word": "structure",
+      "start": 25.3,
+      "end": 25.6,
+      "match": "exact"
+    },
+    {
+      "word": "running",
+      "start": 25.6,
+      "end": 25.92,
+      "match": "exact"
+    },
+    {
+      "word": "behind",
+      "start": 25.92,
+      "end": 26.22,
+      "match": "exact"
+    },
+    {
+      "word": "every",
+      "start": 26.42,
+      "end": 26.66,
+      "match": "exact"
+    },
+    {
+      "word": "single",
+      "start": 28.18,
+      "end": 28.44,
+      "match": "exact"
+    },
+    {
+      "word": "token.",
+      "start": 28.44,
+      "end": 28.76,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "Paste",
+      "start": 0.0,
+      "end": 0.34
+    },
+    {
+      "word": "a",
+      "start": 0.34,
+      "end": 0.5
+    },
+    {
+      "word": "massive",
+      "start": 0.5,
+      "end": 0.82
+    },
+    {
+      "word": "codebase",
+      "start": 0.82,
+      "end": 1.24
+    },
+    {
+      "word": "into",
+      "start": 1.24,
+      "end": 1.5
+    },
+    {
+      "word": "a",
+      "start": 1.5,
+      "end": 1.64
+    },
+    {
+      "word": "large",
+      "start": 1.64,
+      "end": 1.86
+    },
+    {
+      "word": "language",
+      "start": 1.86,
+      "end": 2.16
+    },
+    {
+      "word": "model",
+      "start": 2.16,
+      "end": 2.44
+    },
+    {
+      "word": "and",
+      "start": 2.44,
+      "end": 2.66
+    },
+    {
+      "word": "hit",
+      "start": 2.66,
+      "end": 2.76
+    },
+    {
+      "word": "enter.",
+      "start": 2.76,
+      "end": 3.04
+    },
+    {
+      "word": "For",
+      "start": 3.32,
+      "end": 3.8
+    },
+    {
+      "word": "several",
+      "start": 3.8,
+      "end": 4.12
+    },
+    {
+      "word": "agonizing",
+      "start": 4.12,
+      "end": 4.56
+    },
+    {
+      "word": "seconds,",
+      "start": 4.56,
+      "end": 4.82
+    },
+    {
+      "word": "nothing",
+      "start": 5.08,
+      "end": 5.3
+    },
+    {
+      "word": "happens",
+      "start": 5.3,
+      "end": 5.76
+    },
+    {
+      "word": "at",
+      "start": 5.76,
+      "end": 5.9
+    },
+    {
+      "word": "all.",
+      "start": 5.9,
+      "end": 6.08
+    },
+    {
+      "word": "Then",
+      "start": 6.28,
+      "end": 6.7
+    },
+    {
+      "word": "suddenly,",
+      "start": 6.7,
+      "end": 7.08
+    },
+    {
+      "word": "words",
+      "start": 7.22,
+      "end": 7.6
+    },
+    {
+      "word": "begin",
+      "start": 7.6,
+      "end": 7.8
+    },
+    {
+      "word": "streaming",
+      "start": 7.8,
+      "end": 8.18
+    },
+    {
+      "word": "across",
+      "start": 8.18,
+      "end": 8.4
+    },
+    {
+      "word": "your",
+      "start": 8.4,
+      "end": 8.62
+    },
+    {
+      "word": "screen",
+      "start": 8.62,
+      "end": 8.94
+    },
+    {
+      "word": "with",
+      "start": 8.94,
+      "end": 9.14
+    },
+    {
+      "word": "effortless",
+      "start": 9.14,
+      "end": 9.5
+    },
+    {
+      "word": "speed.",
+      "start": 9.5,
+      "end": 9.72
+    },
+    {
+      "word": "Yet",
+      "start": 9.94,
+      "end": 10.28
+    },
+    {
+      "word": "keep",
+      "start": 10.28,
+      "end": 10.46
+    },
+    {
+      "word": "that",
+      "start": 10.46,
+      "end": 10.64
+    },
+    {
+      "word": "conversation",
+      "start": 10.64,
+      "end": 11.02
+    },
+    {
+      "word": "going",
+      "start": 11.02,
+      "end": 11.38
+    },
+    {
+      "word": "long",
+      "start": 11.38,
+      "end": 11.68
+    },
+    {
+      "word": "enough",
+      "start": 11.68,
+      "end": 11.92
+    },
+    {
+      "word": "or",
+      "start": 11.92,
+      "end": 12.14
+    },
+    {
+      "word": "put",
+      "start": 12.14,
+      "end": 12.32
+    },
+    {
+      "word": "50",
+      "start": 12.32,
+      "end": 12.6
+    },
+    {
+      "word": "active",
+      "start": 12.6,
+      "end": 12.9
+    },
+    {
+      "word": "users",
+      "start": 12.9,
+      "end": 13.22
+    },
+    {
+      "word": "on",
+      "start": 13.22,
+      "end": 13.44
+    },
+    {
+      "word": "the",
+      "start": 13.44,
+      "end": 13.52
+    },
+    {
+      "word": "same",
+      "start": 13.52,
+      "end": 13.64
+    },
+    {
+      "word": "server",
+      "start": 13.64,
+      "end": 14.0
+    },
+    {
+      "word": "and",
+      "start": 14.0,
+      "end": 14.32
+    },
+    {
+      "word": "the",
+      "start": 14.32,
+      "end": 14.46
+    },
+    {
+      "word": "entire",
+      "start": 14.46,
+      "end": 14.68
+    },
+    {
+      "word": "system",
+      "start": 14.68,
+      "end": 15.08
+    },
+    {
+      "word": "slows",
+      "start": 15.08,
+      "end": 15.38
+    },
+    {
+      "word": "to",
+      "start": 15.38,
+      "end": 15.58
+    },
+    {
+      "word": "a",
+      "start": 15.58,
+      "end": 15.7
+    },
+    {
+      "word": "crawl",
+      "start": 15.7,
+      "end": 15.92
+    },
+    {
+      "word": "or",
+      "start": 15.92,
+      "end": 16.12
+    },
+    {
+      "word": "crashes",
+      "start": 16.12,
+      "end": 16.44
+    },
+    {
+      "word": "outright.",
+      "start": 16.44,
+      "end": 16.72
+    },
+    {
+      "word": "Why",
+      "start": 17.02,
+      "end": 17.3
+    },
+    {
+      "word": "does",
+      "start": 17.3,
+      "end": 17.42
+    },
+    {
+      "word": "the",
+      "start": 17.42,
+      "end": 17.54
+    },
+    {
+      "word": "exact",
+      "start": 17.54,
+      "end": 17.76
+    },
+    {
+      "word": "same",
+      "start": 17.76,
+      "end": 18.02
+    },
+    {
+      "word": "neural",
+      "start": 18.02,
+      "end": 18.28
+    },
+    {
+      "word": "network",
+      "start": 18.28,
+      "end": 18.6
+    },
+    {
+      "word": "stall",
+      "start": 18.6,
+      "end": 18.88
+    },
+    {
+      "word": "on",
+      "start": 18.88,
+      "end": 19.12
+    },
+    {
+      "word": "the",
+      "start": 19.12,
+      "end": 19.2
+    },
+    {
+      "word": "very",
+      "start": 19.2,
+      "end": 19.34
+    },
+    {
+      "word": "first",
+      "start": 19.34,
+      "end": 19.56
+    },
+    {
+      "word": "word",
+      "start": 19.56,
+      "end": 19.86
+    },
+    {
+      "word": "fly",
+      "start": 19.86,
+      "end": 20.26
+    },
+    {
+      "word": "smoothly",
+      "start": 20.26,
+      "end": 20.72
+    },
+    {
+      "word": "through",
+      "start": 20.72,
+      "end": 20.96
+    },
+    {
+      "word": "the",
+      "start": 20.96,
+      "end": 21.06
+    },
+    {
+      "word": "middle",
+      "start": 21.06,
+      "end": 21.28
+    },
+    {
+      "word": "and",
+      "start": 21.28,
+      "end": 21.52
+    },
+    {
+      "word": "choke",
+      "start": 21.52,
+      "end": 21.7
+    },
+    {
+      "word": "violently",
+      "start": 21.7,
+      "end": 22.06
+    },
+    {
+      "word": "at",
+      "start": 22.06,
+      "end": 22.24
+    },
+    {
+      "word": "scale?",
+      "start": 22.24,
+      "end": 22.46
+    },
+    {
+      "word": "The",
+      "start": 22.7,
+      "end": 23.12
+    },
+    {
+      "word": "answer",
+      "start": 23.12,
+      "end": 23.4
+    },
+    {
+      "word": "is",
+      "start": 23.4,
+      "end": 23.6
+    },
+    {
+      "word": "not",
+      "start": 23.6,
+      "end": 23.78
+    },
+    {
+      "word": "the",
+      "start": 23.78,
+      "end": 23.92
+    },
+    {
+      "word": "model",
+      "start": 23.92,
+      "end": 24.1
+    },
+    {
+      "word": "waits.",
+      "start": 24.1,
+      "end": 24.4
+    },
+    {
+      "word": "It",
+      "start": 24.58,
+      "end": 24.74
+    },
+    {
+      "word": "is",
+      "start": 24.74,
+      "end": 24.82
+    },
+    {
+      "word": "a",
+      "start": 24.82,
+      "end": 24.88
+    },
+    {
+      "word": "hidden",
+      "start": 24.88,
+      "end": 25.06
+    },
+    {
+      "word": "memory",
+      "start": 25.06,
+      "end": 25.3
+    },
+    {
+      "word": "structure",
+      "start": 25.3,
+      "end": 25.6
+    },
+    {
+      "word": "running",
+      "start": 25.6,
+      "end": 25.92
+    },
+    {
+      "word": "behind.",
+      "start": 25.92,
+      "end": 26.22
+    },
+    {
+      "word": "Every",
+      "start": 26.42,
+      "end": 26.66
+    },
+    {
+      "word": "structure",
+      "start": 26.66,
+      "end": 27.0
+    },
+    {
+      "word": "running",
+      "start": 27.0,
+      "end": 27.52
+    },
+    {
+      "word": "behind",
+      "start": 27.52,
+      "end": 27.84
+    },
+    {
+      "word": "every",
+      "start": 27.84,
+      "end": 28.18
+    },
+    {
+      "word": "single",
+      "start": 28.18,
+      "end": 28.44
+    },
+    {
+      "word": "token.",
+      "start": 28.44,
+      "end": 28.76
+    }
+  ]
+}

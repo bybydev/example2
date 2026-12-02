@@ -1,0 +1,1014 @@
+{
+  "audio": "016.watch-what-grouped-query.mp3",
+  "paragraph": 16,
+  "text": "Watch what grouped-query attention does to the exact seventy-billion-parameter example we just measured. Keep all sixty-four query heads intact for rich reasoning, while trimming the Key and Value heads from sixty-four down to eight, so every team of eight queries shares one KV pair. That single design change cuts our cache size by an exact factor of eight. That monstrous three hundred twenty gigabyte cache at long context drops straight down to forty gigabytes, fitting easily inside a fraction of the hardware with virtually no measurable drop in accuracy.",
+  "transcript": "Watch what grouped query attention does to the exact 70 billion parameter example we just measured. Keep all 64 query heads intact for rich reasoning, while trimming the key and value heads from 64 down to 8, so every team of 8 queries shares one kv pair. That single design change cuts our cache size by an exact factor of 8. That monstrous 320 GB cache at long context drops straight down to 40 GB, fitting easily inside a fraction of the hardware with virtually no measurable drop in accuracy.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 1
+    }
+  ],
+  "duration": 28.04,
+  "failed_words": 1,
+  "failures": [
+    {
+      "index": 8,
+      "word": "seventy-billion-parameter",
+      "match": "approx",
+      "heard": "70 billion parameter",
+      "start": 2.64
+    }
+  ],
+  "extra_heard": [],
+  "words": [
+    {
+      "word": "Watch",
+      "start": 0.0,
+      "end": 0.56,
+      "match": "exact"
+    },
+    {
+      "word": "what",
+      "start": 0.56,
+      "end": 0.74,
+      "match": "exact"
+    },
+    {
+      "word": "grouped-query",
+      "start": 0.74,
+      "end": 1.28,
+      "match": "exact"
+    },
+    {
+      "word": "attention",
+      "start": 1.28,
+      "end": 1.52,
+      "match": "exact"
+    },
+    {
+      "word": "does",
+      "start": 1.52,
+      "end": 1.94,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 1.94,
+      "end": 2.2,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 2.2,
+      "end": 2.32,
+      "match": "exact"
+    },
+    {
+      "word": "exact",
+      "start": 2.32,
+      "end": 2.64,
+      "match": "exact"
+    },
+    {
+      "word": "seventy-billion-parameter",
+      "start": 2.64,
+      "end": 3.78,
+      "match": "approx",
+      "heard": "70 billion parameter"
+    },
+    {
+      "word": "example",
+      "start": 3.78,
+      "end": 4.3,
+      "match": "exact"
+    },
+    {
+      "word": "we",
+      "start": 4.3,
+      "end": 4.54,
+      "match": "exact"
+    },
+    {
+      "word": "just",
+      "start": 4.54,
+      "end": 4.68,
+      "match": "exact"
+    },
+    {
+      "word": "measured.",
+      "start": 4.68,
+      "end": 5.02,
+      "match": "exact"
+    },
+    {
+      "word": "Keep",
+      "start": 5.24,
+      "end": 5.74,
+      "match": "exact"
+    },
+    {
+      "word": "all",
+      "start": 5.74,
+      "end": 5.96,
+      "match": "exact"
+    },
+    {
+      "word": "sixty-four",
+      "start": 5.96,
+      "end": 6.38,
+      "match": "exact"
+    },
+    {
+      "word": "query",
+      "start": 6.38,
+      "end": 6.74,
+      "match": "exact"
+    },
+    {
+      "word": "heads",
+      "start": 6.74,
+      "end": 7.0,
+      "match": "exact"
+    },
+    {
+      "word": "intact",
+      "start": 7.0,
+      "end": 7.38,
+      "match": "exact"
+    },
+    {
+      "word": "for",
+      "start": 7.38,
+      "end": 7.74,
+      "match": "exact"
+    },
+    {
+      "word": "rich",
+      "start": 7.74,
+      "end": 7.9,
+      "match": "exact"
+    },
+    {
+      "word": "reasoning,",
+      "start": 7.9,
+      "end": 8.28,
+      "match": "exact"
+    },
+    {
+      "word": "while",
+      "start": 8.44,
+      "end": 8.76,
+      "match": "exact"
+    },
+    {
+      "word": "trimming",
+      "start": 8.76,
+      "end": 8.98,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 8.98,
+      "end": 9.16,
+      "match": "exact"
+    },
+    {
+      "word": "Key",
+      "start": 9.16,
+      "end": 9.34,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 9.34,
+      "end": 9.48,
+      "match": "exact"
+    },
+    {
+      "word": "Value",
+      "start": 9.48,
+      "end": 9.7,
+      "match": "exact"
+    },
+    {
+      "word": "heads",
+      "start": 9.7,
+      "end": 9.92,
+      "match": "exact"
+    },
+    {
+      "word": "from",
+      "start": 9.92,
+      "end": 10.12,
+      "match": "exact"
+    },
+    {
+      "word": "sixty-four",
+      "start": 10.12,
+      "end": 10.5,
+      "match": "exact"
+    },
+    {
+      "word": "down",
+      "start": 10.5,
+      "end": 10.9,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 10.9,
+      "end": 11.14,
+      "match": "exact"
+    },
+    {
+      "word": "eight,",
+      "start": 11.14,
+      "end": 11.36,
+      "match": "exact"
+    },
+    {
+      "word": "so",
+      "start": 11.48,
+      "end": 11.8,
+      "match": "exact"
+    },
+    {
+      "word": "every",
+      "start": 11.8,
+      "end": 11.98,
+      "match": "exact"
+    },
+    {
+      "word": "team",
+      "start": 11.98,
+      "end": 12.24,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 12.24,
+      "end": 12.38,
+      "match": "exact"
+    },
+    {
+      "word": "eight",
+      "start": 12.38,
+      "end": 12.5,
+      "match": "exact"
+    },
+    {
+      "word": "queries",
+      "start": 12.5,
+      "end": 12.82,
+      "match": "exact"
+    },
+    {
+      "word": "shares",
+      "start": 12.82,
+      "end": 13.12,
+      "match": "exact"
+    },
+    {
+      "word": "one",
+      "start": 13.12,
+      "end": 13.42,
+      "match": "exact"
+    },
+    {
+      "word": "KV",
+      "start": 13.42,
+      "end": 13.78,
+      "match": "exact"
+    },
+    {
+      "word": "pair.",
+      "start": 13.78,
+      "end": 14.04,
+      "match": "exact"
+    },
+    {
+      "word": "That",
+      "start": 14.38,
+      "end": 14.92,
+      "match": "exact"
+    },
+    {
+      "word": "single",
+      "start": 14.92,
+      "end": 15.2,
+      "match": "exact"
+    },
+    {
+      "word": "design",
+      "start": 15.2,
+      "end": 15.48,
+      "match": "exact"
+    },
+    {
+      "word": "change",
+      "start": 15.48,
+      "end": 15.8,
+      "match": "exact"
+    },
+    {
+      "word": "cuts",
+      "start": 15.8,
+      "end": 16.12,
+      "match": "exact"
+    },
+    {
+      "word": "our",
+      "start": 16.12,
+      "end": 16.28,
+      "match": "exact"
+    },
+    {
+      "word": "cache",
+      "start": 16.28,
+      "end": 16.46,
+      "match": "exact"
+    },
+    {
+      "word": "size",
+      "start": 16.46,
+      "end": 16.74,
+      "match": "exact"
+    },
+    {
+      "word": "by",
+      "start": 16.74,
+      "end": 16.96,
+      "match": "exact"
+    },
+    {
+      "word": "an",
+      "start": 16.96,
+      "end": 17.06,
+      "match": "exact"
+    },
+    {
+      "word": "exact",
+      "start": 17.06,
+      "end": 17.34,
+      "match": "exact"
+    },
+    {
+      "word": "factor",
+      "start": 17.34,
+      "end": 17.66,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 17.66,
+      "end": 17.9,
+      "match": "exact"
+    },
+    {
+      "word": "eight.",
+      "start": 17.9,
+      "end": 18.06,
+      "match": "exact"
+    },
+    {
+      "word": "That",
+      "start": 18.26,
+      "end": 18.78,
+      "match": "exact"
+    },
+    {
+      "word": "monstrous",
+      "start": 18.78,
+      "end": 19.38,
+      "match": "exact"
+    },
+    {
+      "word": "three",
+      "start": 19.38,
+      "end": 19.412,
+      "match": "exact"
+    },
+    {
+      "word": "hundred",
+      "start": 19.412,
+      "end": 19.636,
+      "match": "exact"
+    },
+    {
+      "word": "twenty",
+      "start": 19.636,
+      "end": 19.7,
+      "match": "exact"
+    },
+    {
+      "word": "gigabyte",
+      "start": 19.7,
+      "end": 20.16,
+      "match": "exact"
+    },
+    {
+      "word": "cache",
+      "start": 20.16,
+      "end": 20.62,
+      "match": "exact"
+    },
+    {
+      "word": "at",
+      "start": 20.62,
+      "end": 20.8,
+      "match": "exact"
+    },
+    {
+      "word": "long",
+      "start": 20.8,
+      "end": 20.94,
+      "match": "exact"
+    },
+    {
+      "word": "context",
+      "start": 20.94,
+      "end": 21.38,
+      "match": "exact"
+    },
+    {
+      "word": "drops",
+      "start": 21.38,
+      "end": 21.74,
+      "match": "exact"
+    },
+    {
+      "word": "straight",
+      "start": 21.74,
+      "end": 21.98,
+      "match": "exact"
+    },
+    {
+      "word": "down",
+      "start": 21.98,
+      "end": 22.28,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 22.28,
+      "end": 22.5,
+      "match": "exact"
+    },
+    {
+      "word": "forty",
+      "start": 22.5,
+      "end": 22.76,
+      "match": "exact"
+    },
+    {
+      "word": "gigabytes,",
+      "start": 22.76,
+      "end": 23.02,
+      "match": "exact"
+    },
+    {
+      "word": "fitting",
+      "start": 23.38,
+      "end": 23.82,
+      "match": "exact"
+    },
+    {
+      "word": "easily",
+      "start": 23.82,
+      "end": 24.14,
+      "match": "exact"
+    },
+    {
+      "word": "inside",
+      "start": 24.14,
+      "end": 24.46,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 24.46,
+      "end": 24.66,
+      "match": "exact"
+    },
+    {
+      "word": "fraction",
+      "start": 24.66,
+      "end": 24.94,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 24.94,
+      "end": 25.14,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 25.14,
+      "end": 25.18,
+      "match": "exact"
+    },
+    {
+      "word": "hardware",
+      "start": 25.18,
+      "end": 25.48,
+      "match": "exact"
+    },
+    {
+      "word": "with",
+      "start": 25.48,
+      "end": 25.74,
+      "match": "exact"
+    },
+    {
+      "word": "virtually",
+      "start": 25.74,
+      "end": 26.04,
+      "match": "exact"
+    },
+    {
+      "word": "no",
+      "start": 26.04,
+      "end": 26.28,
+      "match": "exact"
+    },
+    {
+      "word": "measurable",
+      "start": 26.28,
+      "end": 26.68,
+      "match": "exact"
+    },
+    {
+      "word": "drop",
+      "start": 26.68,
+      "end": 26.98,
+      "match": "exact"
+    },
+    {
+      "word": "in",
+      "start": 26.98,
+      "end": 27.16,
+      "match": "exact"
+    },
+    {
+      "word": "accuracy.",
+      "start": 27.16,
+      "end": 27.46,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "Watch",
+      "start": 0.0,
+      "end": 0.56
+    },
+    {
+      "word": "what",
+      "start": 0.56,
+      "end": 0.74
+    },
+    {
+      "word": "grouped",
+      "start": 0.74,
+      "end": 1.08
+    },
+    {
+      "word": "query",
+      "start": 1.08,
+      "end": 1.28
+    },
+    {
+      "word": "attention",
+      "start": 1.28,
+      "end": 1.52
+    },
+    {
+      "word": "does",
+      "start": 1.52,
+      "end": 1.94
+    },
+    {
+      "word": "to",
+      "start": 1.94,
+      "end": 2.2
+    },
+    {
+      "word": "the",
+      "start": 2.2,
+      "end": 2.32
+    },
+    {
+      "word": "exact",
+      "start": 2.32,
+      "end": 2.64
+    },
+    {
+      "word": "70",
+      "start": 2.64,
+      "end": 3.12
+    },
+    {
+      "word": "billion",
+      "start": 3.12,
+      "end": 3.46
+    },
+    {
+      "word": "parameter",
+      "start": 3.46,
+      "end": 3.78
+    },
+    {
+      "word": "example",
+      "start": 3.78,
+      "end": 4.3
+    },
+    {
+      "word": "we",
+      "start": 4.3,
+      "end": 4.54
+    },
+    {
+      "word": "just",
+      "start": 4.54,
+      "end": 4.68
+    },
+    {
+      "word": "measured.",
+      "start": 4.68,
+      "end": 5.02
+    },
+    {
+      "word": "Keep",
+      "start": 5.24,
+      "end": 5.74
+    },
+    {
+      "word": "all",
+      "start": 5.74,
+      "end": 5.96
+    },
+    {
+      "word": "64",
+      "start": 5.96,
+      "end": 6.38
+    },
+    {
+      "word": "query",
+      "start": 6.38,
+      "end": 6.74
+    },
+    {
+      "word": "heads",
+      "start": 6.74,
+      "end": 7.0
+    },
+    {
+      "word": "intact",
+      "start": 7.0,
+      "end": 7.38
+    },
+    {
+      "word": "for",
+      "start": 7.38,
+      "end": 7.74
+    },
+    {
+      "word": "rich",
+      "start": 7.74,
+      "end": 7.9
+    },
+    {
+      "word": "reasoning,",
+      "start": 7.9,
+      "end": 8.28
+    },
+    {
+      "word": "while",
+      "start": 8.44,
+      "end": 8.76
+    },
+    {
+      "word": "trimming",
+      "start": 8.76,
+      "end": 8.98
+    },
+    {
+      "word": "the",
+      "start": 8.98,
+      "end": 9.16
+    },
+    {
+      "word": "key",
+      "start": 9.16,
+      "end": 9.34
+    },
+    {
+      "word": "and",
+      "start": 9.34,
+      "end": 9.48
+    },
+    {
+      "word": "value",
+      "start": 9.48,
+      "end": 9.7
+    },
+    {
+      "word": "heads",
+      "start": 9.7,
+      "end": 9.92
+    },
+    {
+      "word": "from",
+      "start": 9.92,
+      "end": 10.12
+    },
+    {
+      "word": "64",
+      "start": 10.12,
+      "end": 10.5
+    },
+    {
+      "word": "down",
+      "start": 10.5,
+      "end": 10.9
+    },
+    {
+      "word": "to",
+      "start": 10.9,
+      "end": 11.14
+    },
+    {
+      "word": "8,",
+      "start": 11.14,
+      "end": 11.36
+    },
+    {
+      "word": "so",
+      "start": 11.48,
+      "end": 11.8
+    },
+    {
+      "word": "every",
+      "start": 11.8,
+      "end": 11.98
+    },
+    {
+      "word": "team",
+      "start": 11.98,
+      "end": 12.24
+    },
+    {
+      "word": "of",
+      "start": 12.24,
+      "end": 12.38
+    },
+    {
+      "word": "8",
+      "start": 12.38,
+      "end": 12.5
+    },
+    {
+      "word": "queries",
+      "start": 12.5,
+      "end": 12.82
+    },
+    {
+      "word": "shares",
+      "start": 12.82,
+      "end": 13.12
+    },
+    {
+      "word": "one",
+      "start": 13.12,
+      "end": 13.42
+    },
+    {
+      "word": "kv",
+      "start": 13.42,
+      "end": 13.78
+    },
+    {
+      "word": "pair.",
+      "start": 13.78,
+      "end": 14.04
+    },
+    {
+      "word": "That",
+      "start": 14.38,
+      "end": 14.92
+    },
+    {
+      "word": "single",
+      "start": 14.92,
+      "end": 15.2
+    },
+    {
+      "word": "design",
+      "start": 15.2,
+      "end": 15.48
+    },
+    {
+      "word": "change",
+      "start": 15.48,
+      "end": 15.8
+    },
+    {
+      "word": "cuts",
+      "start": 15.8,
+      "end": 16.12
+    },
+    {
+      "word": "our",
+      "start": 16.12,
+      "end": 16.28
+    },
+    {
+      "word": "cache",
+      "start": 16.28,
+      "end": 16.46
+    },
+    {
+      "word": "size",
+      "start": 16.46,
+      "end": 16.74
+    },
+    {
+      "word": "by",
+      "start": 16.74,
+      "end": 16.96
+    },
+    {
+      "word": "an",
+      "start": 16.96,
+      "end": 17.06
+    },
+    {
+      "word": "exact",
+      "start": 17.06,
+      "end": 17.34
+    },
+    {
+      "word": "factor",
+      "start": 17.34,
+      "end": 17.66
+    },
+    {
+      "word": "of",
+      "start": 17.66,
+      "end": 17.9
+    },
+    {
+      "word": "8.",
+      "start": 17.9,
+      "end": 18.06
+    },
+    {
+      "word": "That",
+      "start": 18.26,
+      "end": 18.78
+    },
+    {
+      "word": "monstrous",
+      "start": 18.78,
+      "end": 19.38
+    },
+    {
+      "word": "320",
+      "start": 19.38,
+      "end": 19.7
+    },
+    {
+      "word": "GB",
+      "start": 19.7,
+      "end": 20.16
+    },
+    {
+      "word": "cache",
+      "start": 20.16,
+      "end": 20.62
+    },
+    {
+      "word": "at",
+      "start": 20.62,
+      "end": 20.8
+    },
+    {
+      "word": "long",
+      "start": 20.8,
+      "end": 20.94
+    },
+    {
+      "word": "context",
+      "start": 20.94,
+      "end": 21.38
+    },
+    {
+      "word": "drops",
+      "start": 21.38,
+      "end": 21.74
+    },
+    {
+      "word": "straight",
+      "start": 21.74,
+      "end": 21.98
+    },
+    {
+      "word": "down",
+      "start": 21.98,
+      "end": 22.28
+    },
+    {
+      "word": "to",
+      "start": 22.28,
+      "end": 22.5
+    },
+    {
+      "word": "40",
+      "start": 22.5,
+      "end": 22.76
+    },
+    {
+      "word": "GB,",
+      "start": 22.76,
+      "end": 23.02
+    },
+    {
+      "word": "fitting",
+      "start": 23.38,
+      "end": 23.82
+    },
+    {
+      "word": "easily",
+      "start": 23.82,
+      "end": 24.14
+    },
+    {
+      "word": "inside",
+      "start": 24.14,
+      "end": 24.46
+    },
+    {
+      "word": "a",
+      "start": 24.46,
+      "end": 24.66
+    },
+    {
+      "word": "fraction",
+      "start": 24.66,
+      "end": 24.94
+    },
+    {
+      "word": "of",
+      "start": 24.94,
+      "end": 25.14
+    },
+    {
+      "word": "the",
+      "start": 25.14,
+      "end": 25.18
+    },
+    {
+      "word": "hardware",
+      "start": 25.18,
+      "end": 25.48
+    },
+    {
+      "word": "with",
+      "start": 25.48,
+      "end": 25.74
+    },
+    {
+      "word": "virtually",
+      "start": 25.74,
+      "end": 26.04
+    },
+    {
+      "word": "no",
+      "start": 26.04,
+      "end": 26.28
+    },
+    {
+      "word": "measurable",
+      "start": 26.28,
+      "end": 26.68
+    },
+    {
+      "word": "drop",
+      "start": 26.68,
+      "end": 26.98
+    },
+    {
+      "word": "in",
+      "start": 26.98,
+      "end": 27.16
+    },
+    {
+      "word": "accuracy.",
+      "start": 27.16,
+      "end": 27.46
+    }
+  ]
+}

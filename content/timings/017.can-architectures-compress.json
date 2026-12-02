@@ -1,0 +1,970 @@
+{
+  "audio": "017.can-architectures-compress.mp3",
+  "paragraph": 17,
+  "text": "Can architectures compress the KV cache even further? Frontier designs like Multi-Head Latent Attention, popularized by DeepSeek, exploit a clever linear-algebra shortcut. Instead of storing separate full-size Key and Value vectors for every head, MLA projects the token's hidden state jointly down into one tiny, shared low-rank latent vector and caches only that compact bottleneck code in VRAM. During attention, lightweight up-projection matrices reconstruct full Keys and Values on the fly, shrinking both memory capacity and decode bandwidth far beyond grouped-query attention.",
+  "transcript": "Can architectures compress the KV cache even further? Frontier designs like multi-head latent attention, popularized by DeepSeq, exploit a clever linear algebra shortcut. Instead of storing separate full-size key and value vectors for every head, MLA projects the token's hidden state jointly down into one tiny, shared, low-rank latent vector in caches, only that compact bottleneck code in VRAM. During attention, lightweight up-projection matrices reconstruct full keys and values on the fly, shrinking both memory capacity and decode bandwidth far beyond grouped query attention.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 2
+    }
+  ],
+  "duration": 31.96,
+  "failed_words": 2,
+  "failures": [
+    {
+      "index": 16,
+      "word": "DeepSeek,",
+      "match": "approx",
+      "heard": "DeepSeq,",
+      "start": 6.6
+    },
+    {
+      "index": 49,
+      "word": "and",
+      "match": "approx",
+      "heard": "in",
+      "start": 18.82
+    }
+  ],
+  "extra_heard": [],
+  "words": [
+    {
+      "word": "Can",
+      "start": 0.0,
+      "end": 0.22,
+      "match": "exact"
+    },
+    {
+      "word": "architectures",
+      "start": 0.22,
+      "end": 0.78,
+      "match": "exact"
+    },
+    {
+      "word": "compress",
+      "start": 0.78,
+      "end": 1.0,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 1.0,
+      "end": 1.32,
+      "match": "exact"
+    },
+    {
+      "word": "KV",
+      "start": 1.32,
+      "end": 1.56,
+      "match": "exact"
+    },
+    {
+      "word": "cache",
+      "start": 1.56,
+      "end": 1.8,
+      "match": "exact"
+    },
+    {
+      "word": "even",
+      "start": 1.8,
+      "end": 2.12,
+      "match": "exact"
+    },
+    {
+      "word": "further?",
+      "start": 2.12,
+      "end": 2.42,
+      "match": "exact"
+    },
+    {
+      "word": "Frontier",
+      "start": 3.02,
+      "end": 3.62,
+      "match": "exact"
+    },
+    {
+      "word": "designs",
+      "start": 3.62,
+      "end": 3.82,
+      "match": "exact"
+    },
+    {
+      "word": "like",
+      "start": 3.82,
+      "end": 4.22,
+      "match": "exact"
+    },
+    {
+      "word": "Multi-Head",
+      "start": 4.22,
+      "end": 4.72,
+      "match": "exact"
+    },
+    {
+      "word": "Latent",
+      "start": 4.72,
+      "end": 5.04,
+      "match": "exact"
+    },
+    {
+      "word": "Attention,",
+      "start": 5.04,
+      "end": 5.36,
+      "match": "exact"
+    },
+    {
+      "word": "popularized",
+      "start": 5.68,
+      "end": 6.42,
+      "match": "exact"
+    },
+    {
+      "word": "by",
+      "start": 6.42,
+      "end": 6.6,
+      "match": "exact"
+    },
+    {
+      "word": "DeepSeek,",
+      "start": 6.6,
+      "end": 7.06,
+      "match": "approx",
+      "heard": "DeepSeq,"
+    },
+    {
+      "word": "exploit",
+      "start": 7.26,
+      "end": 7.7,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 7.7,
+      "end": 8.02,
+      "match": "exact"
+    },
+    {
+      "word": "clever",
+      "start": 8.02,
+      "end": 8.24,
+      "match": "exact"
+    },
+    {
+      "word": "linear-algebra",
+      "start": 8.24,
+      "end": 8.92,
+      "match": "exact"
+    },
+    {
+      "word": "shortcut.",
+      "start": 8.92,
+      "end": 9.32,
+      "match": "exact"
+    },
+    {
+      "word": "Instead",
+      "start": 9.78,
+      "end": 10.36,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 10.36,
+      "end": 10.58,
+      "match": "exact"
+    },
+    {
+      "word": "storing",
+      "start": 10.58,
+      "end": 10.88,
+      "match": "exact"
+    },
+    {
+      "word": "separate",
+      "start": 10.88,
+      "end": 11.2,
+      "match": "exact"
+    },
+    {
+      "word": "full-size",
+      "start": 11.2,
+      "end": 11.76,
+      "match": "exact"
+    },
+    {
+      "word": "Key",
+      "start": 11.76,
+      "end": 12.02,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 12.02,
+      "end": 12.18,
+      "match": "exact"
+    },
+    {
+      "word": "Value",
+      "start": 12.18,
+      "end": 12.42,
+      "match": "exact"
+    },
+    {
+      "word": "vectors",
+      "start": 12.42,
+      "end": 12.7,
+      "match": "exact"
+    },
+    {
+      "word": "for",
+      "start": 12.7,
+      "end": 12.98,
+      "match": "exact"
+    },
+    {
+      "word": "every",
+      "start": 12.98,
+      "end": 13.18,
+      "match": "exact"
+    },
+    {
+      "word": "head,",
+      "start": 13.18,
+      "end": 13.44,
+      "match": "exact"
+    },
+    {
+      "word": "MLA",
+      "start": 13.8,
+      "end": 14.14,
+      "match": "exact"
+    },
+    {
+      "word": "projects",
+      "start": 14.14,
+      "end": 14.42,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 14.42,
+      "end": 14.66,
+      "match": "exact"
+    },
+    {
+      "word": "token's",
+      "start": 14.66,
+      "end": 15.06,
+      "match": "exact"
+    },
+    {
+      "word": "hidden",
+      "start": 15.06,
+      "end": 15.24,
+      "match": "exact"
+    },
+    {
+      "word": "state",
+      "start": 15.24,
+      "end": 15.52,
+      "match": "exact"
+    },
+    {
+      "word": "jointly",
+      "start": 15.52,
+      "end": 15.88,
+      "match": "exact"
+    },
+    {
+      "word": "down",
+      "start": 15.88,
+      "end": 16.22,
+      "match": "exact"
+    },
+    {
+      "word": "into",
+      "start": 16.22,
+      "end": 16.48,
+      "match": "exact"
+    },
+    {
+      "word": "one",
+      "start": 16.48,
+      "end": 16.72,
+      "match": "exact"
+    },
+    {
+      "word": "tiny,",
+      "start": 16.72,
+      "end": 17.06,
+      "match": "exact"
+    },
+    {
+      "word": "shared",
+      "start": 17.28,
+      "end": 17.58,
+      "match": "exact"
+    },
+    {
+      "word": "low-rank",
+      "start": 17.7,
+      "end": 18.12,
+      "match": "exact"
+    },
+    {
+      "word": "latent",
+      "start": 18.12,
+      "end": 18.38,
+      "match": "exact"
+    },
+    {
+      "word": "vector",
+      "start": 18.38,
+      "end": 18.82,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 18.82,
+      "end": 18.96,
+      "match": "approx",
+      "heard": "in"
+    },
+    {
+      "word": "caches",
+      "start": 18.96,
+      "end": 19.32,
+      "match": "exact"
+    },
+    {
+      "word": "only",
+      "start": 19.52,
+      "end": 19.92,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 19.92,
+      "end": 20.12,
+      "match": "exact"
+    },
+    {
+      "word": "compact",
+      "start": 20.12,
+      "end": 20.54,
+      "match": "exact"
+    },
+    {
+      "word": "bottleneck",
+      "start": 20.54,
+      "end": 21.14,
+      "match": "exact"
+    },
+    {
+      "word": "code",
+      "start": 21.14,
+      "end": 21.38,
+      "match": "exact"
+    },
+    {
+      "word": "in",
+      "start": 21.38,
+      "end": 21.6,
+      "match": "exact"
+    },
+    {
+      "word": "VRAM.",
+      "start": 21.6,
+      "end": 21.94,
+      "match": "exact"
+    },
+    {
+      "word": "During",
+      "start": 22.36,
+      "end": 22.96,
+      "match": "exact"
+    },
+    {
+      "word": "attention,",
+      "start": 22.96,
+      "end": 23.16,
+      "match": "exact"
+    },
+    {
+      "word": "lightweight",
+      "start": 23.56,
+      "end": 23.88,
+      "match": "exact"
+    },
+    {
+      "word": "up-projection",
+      "start": 23.88,
+      "end": 24.54,
+      "match": "exact"
+    },
+    {
+      "word": "matrices",
+      "start": 24.54,
+      "end": 24.8,
+      "match": "exact"
+    },
+    {
+      "word": "reconstruct",
+      "start": 24.8,
+      "end": 25.36,
+      "match": "exact"
+    },
+    {
+      "word": "full",
+      "start": 25.36,
+      "end": 25.86,
+      "match": "exact"
+    },
+    {
+      "word": "Keys",
+      "start": 25.86,
+      "end": 26.12,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 26.12,
+      "end": 26.28,
+      "match": "exact"
+    },
+    {
+      "word": "Values",
+      "start": 26.28,
+      "end": 26.58,
+      "match": "exact"
+    },
+    {
+      "word": "on",
+      "start": 26.58,
+      "end": 26.76,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 26.76,
+      "end": 26.84,
+      "match": "exact"
+    },
+    {
+      "word": "fly,",
+      "start": 26.84,
+      "end": 27.02,
+      "match": "exact"
+    },
+    {
+      "word": "shrinking",
+      "start": 27.26,
+      "end": 27.7,
+      "match": "exact"
+    },
+    {
+      "word": "both",
+      "start": 27.7,
+      "end": 27.96,
+      "match": "exact"
+    },
+    {
+      "word": "memory",
+      "start": 27.96,
+      "end": 28.26,
+      "match": "exact"
+    },
+    {
+      "word": "capacity",
+      "start": 28.26,
+      "end": 28.6,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 28.6,
+      "end": 29.1,
+      "match": "exact"
+    },
+    {
+      "word": "decode",
+      "start": 29.1,
+      "end": 29.48,
+      "match": "exact"
+    },
+    {
+      "word": "bandwidth",
+      "start": 29.48,
+      "end": 29.78,
+      "match": "exact"
+    },
+    {
+      "word": "far",
+      "start": 29.78,
+      "end": 30.16,
+      "match": "exact"
+    },
+    {
+      "word": "beyond",
+      "start": 30.16,
+      "end": 30.46,
+      "match": "exact"
+    },
+    {
+      "word": "grouped-query",
+      "start": 30.46,
+      "end": 31.02,
+      "match": "exact"
+    },
+    {
+      "word": "attention.",
+      "start": 31.02,
+      "end": 31.32,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "Can",
+      "start": 0.0,
+      "end": 0.22
+    },
+    {
+      "word": "architectures",
+      "start": 0.22,
+      "end": 0.78
+    },
+    {
+      "word": "compress",
+      "start": 0.78,
+      "end": 1.0
+    },
+    {
+      "word": "the",
+      "start": 1.0,
+      "end": 1.32
+    },
+    {
+      "word": "KV",
+      "start": 1.32,
+      "end": 1.56
+    },
+    {
+      "word": "cache",
+      "start": 1.56,
+      "end": 1.8
+    },
+    {
+      "word": "even",
+      "start": 1.8,
+      "end": 2.12
+    },
+    {
+      "word": "further?",
+      "start": 2.12,
+      "end": 2.42
+    },
+    {
+      "word": "Frontier",
+      "start": 3.02,
+      "end": 3.62
+    },
+    {
+      "word": "designs",
+      "start": 3.62,
+      "end": 3.82
+    },
+    {
+      "word": "like",
+      "start": 3.82,
+      "end": 4.22
+    },
+    {
+      "word": "multi",
+      "start": 4.22,
+      "end": 4.52
+    },
+    {
+      "word": "-head",
+      "start": 4.52,
+      "end": 4.72
+    },
+    {
+      "word": "latent",
+      "start": 4.72,
+      "end": 5.04
+    },
+    {
+      "word": "attention,",
+      "start": 5.04,
+      "end": 5.36
+    },
+    {
+      "word": "popularized",
+      "start": 5.68,
+      "end": 6.42
+    },
+    {
+      "word": "by",
+      "start": 6.42,
+      "end": 6.6
+    },
+    {
+      "word": "DeepSeq,",
+      "start": 6.6,
+      "end": 7.06
+    },
+    {
+      "word": "exploit",
+      "start": 7.26,
+      "end": 7.7
+    },
+    {
+      "word": "a",
+      "start": 7.7,
+      "end": 8.02
+    },
+    {
+      "word": "clever",
+      "start": 8.02,
+      "end": 8.24
+    },
+    {
+      "word": "linear",
+      "start": 8.24,
+      "end": 8.52
+    },
+    {
+      "word": "algebra",
+      "start": 8.52,
+      "end": 8.92
+    },
+    {
+      "word": "shortcut.",
+      "start": 8.92,
+      "end": 9.32
+    },
+    {
+      "word": "Instead",
+      "start": 9.78,
+      "end": 10.36
+    },
+    {
+      "word": "of",
+      "start": 10.36,
+      "end": 10.58
+    },
+    {
+      "word": "storing",
+      "start": 10.58,
+      "end": 10.88
+    },
+    {
+      "word": "separate",
+      "start": 10.88,
+      "end": 11.2
+    },
+    {
+      "word": "full",
+      "start": 11.2,
+      "end": 11.52
+    },
+    {
+      "word": "-size",
+      "start": 11.52,
+      "end": 11.76
+    },
+    {
+      "word": "key",
+      "start": 11.76,
+      "end": 12.02
+    },
+    {
+      "word": "and",
+      "start": 12.02,
+      "end": 12.18
+    },
+    {
+      "word": "value",
+      "start": 12.18,
+      "end": 12.42
+    },
+    {
+      "word": "vectors",
+      "start": 12.42,
+      "end": 12.7
+    },
+    {
+      "word": "for",
+      "start": 12.7,
+      "end": 12.98
+    },
+    {
+      "word": "every",
+      "start": 12.98,
+      "end": 13.18
+    },
+    {
+      "word": "head,",
+      "start": 13.18,
+      "end": 13.44
+    },
+    {
+      "word": "MLA",
+      "start": 13.8,
+      "end": 14.14
+    },
+    {
+      "word": "projects",
+      "start": 14.14,
+      "end": 14.42
+    },
+    {
+      "word": "the",
+      "start": 14.42,
+      "end": 14.66
+    },
+    {
+      "word": "token's",
+      "start": 14.66,
+      "end": 15.06
+    },
+    {
+      "word": "hidden",
+      "start": 15.06,
+      "end": 15.24
+    },
+    {
+      "word": "state",
+      "start": 15.24,
+      "end": 15.52
+    },
+    {
+      "word": "jointly",
+      "start": 15.52,
+      "end": 15.88
+    },
+    {
+      "word": "down",
+      "start": 15.88,
+      "end": 16.22
+    },
+    {
+      "word": "into",
+      "start": 16.22,
+      "end": 16.48
+    },
+    {
+      "word": "one",
+      "start": 16.48,
+      "end": 16.72
+    },
+    {
+      "word": "tiny,",
+      "start": 16.72,
+      "end": 17.06
+    },
+    {
+      "word": "shared,",
+      "start": 17.28,
+      "end": 17.58
+    },
+    {
+      "word": "low",
+      "start": 17.7,
+      "end": 17.92
+    },
+    {
+      "word": "-rank",
+      "start": 17.92,
+      "end": 18.12
+    },
+    {
+      "word": "latent",
+      "start": 18.12,
+      "end": 18.38
+    },
+    {
+      "word": "vector",
+      "start": 18.38,
+      "end": 18.82
+    },
+    {
+      "word": "in",
+      "start": 18.82,
+      "end": 18.96
+    },
+    {
+      "word": "caches,",
+      "start": 18.96,
+      "end": 19.32
+    },
+    {
+      "word": "only",
+      "start": 19.52,
+      "end": 19.92
+    },
+    {
+      "word": "that",
+      "start": 19.92,
+      "end": 20.12
+    },
+    {
+      "word": "compact",
+      "start": 20.12,
+      "end": 20.54
+    },
+    {
+      "word": "bottleneck",
+      "start": 20.54,
+      "end": 21.14
+    },
+    {
+      "word": "code",
+      "start": 21.14,
+      "end": 21.38
+    },
+    {
+      "word": "in",
+      "start": 21.38,
+      "end": 21.6
+    },
+    {
+      "word": "VRAM.",
+      "start": 21.6,
+      "end": 21.94
+    },
+    {
+      "word": "During",
+      "start": 22.36,
+      "end": 22.96
+    },
+    {
+      "word": "attention,",
+      "start": 22.96,
+      "end": 23.16
+    },
+    {
+      "word": "lightweight",
+      "start": 23.56,
+      "end": 23.88
+    },
+    {
+      "word": "up",
+      "start": 23.88,
+      "end": 24.16
+    },
+    {
+      "word": "-projection",
+      "start": 24.16,
+      "end": 24.54
+    },
+    {
+      "word": "matrices",
+      "start": 24.54,
+      "end": 24.8
+    },
+    {
+      "word": "reconstruct",
+      "start": 24.8,
+      "end": 25.36
+    },
+    {
+      "word": "full",
+      "start": 25.36,
+      "end": 25.86
+    },
+    {
+      "word": "keys",
+      "start": 25.86,
+      "end": 26.12
+    },
+    {
+      "word": "and",
+      "start": 26.12,
+      "end": 26.28
+    },
+    {
+      "word": "values",
+      "start": 26.28,
+      "end": 26.58
+    },
+    {
+      "word": "on",
+      "start": 26.58,
+      "end": 26.76
+    },
+    {
+      "word": "the",
+      "start": 26.76,
+      "end": 26.84
+    },
+    {
+      "word": "fly,",
+      "start": 26.84,
+      "end": 27.02
+    },
+    {
+      "word": "shrinking",
+      "start": 27.26,
+      "end": 27.7
+    },
+    {
+      "word": "both",
+      "start": 27.7,
+      "end": 27.96
+    },
+    {
+      "word": "memory",
+      "start": 27.96,
+      "end": 28.26
+    },
+    {
+      "word": "capacity",
+      "start": 28.26,
+      "end": 28.6
+    },
+    {
+      "word": "and",
+      "start": 28.6,
+      "end": 29.1
+    },
+    {
+      "word": "decode",
+      "start": 29.1,
+      "end": 29.48
+    },
+    {
+      "word": "bandwidth",
+      "start": 29.48,
+      "end": 29.78
+    },
+    {
+      "word": "far",
+      "start": 29.78,
+      "end": 30.16
+    },
+    {
+      "word": "beyond",
+      "start": 30.16,
+      "end": 30.46
+    },
+    {
+      "word": "grouped",
+      "start": 30.46,
+      "end": 30.78
+    },
+    {
+      "word": "query",
+      "start": 30.78,
+      "end": 31.02
+    },
+    {
+      "word": "attention.",
+      "start": 31.02,
+      "end": 31.32
+    }
+  ]
+}

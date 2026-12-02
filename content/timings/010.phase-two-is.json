@@ -1,0 +1,1101 @@
+{
+  "audio": "010.phase-two-is.mp3",
+  "paragraph": 10,
+  "text": "Phase two is decode, and the hardware physics flips completely upside down. Now the model generates strictly one token per step, collapsing wide matrix-matrix math down into thin matrix-vector products with very low arithmetic intensity. For every single output token, the GPU must haul all of the model weights plus the entire growing KV cache out of high-bandwidth memory, across the memory bus, and into the compute cores just to perform a tiny burst of arithmetic. The actual math finishes in microseconds, leaving most of the chip sitting completely idle and starving for bytes from memory.",
+  "transcript": "Phase 2 is decode, and the hardware physics flips completely upside down. Now the model generates strictly one token per step, collapsing wide matrix-matrix math down into thin matrix vector products with very low arithmetic intensity. For every single output token, the GPU must haul all of the model weights, plus the entire growing KV cache out of high bandwidth memory, across the memory bus, and into the compute cores just to perform a tiny burst of arithmetic. The actual math finishes in microseconds, leaving most of the chips sitting completely idle and starving for bytes from memory.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 1
+    }
+  ],
+  "duration": 33.16,
+  "failed_words": 1,
+  "failures": [
+    {
+      "index": 86,
+      "word": "chip",
+      "match": "approx",
+      "heard": "chips",
+      "start": 29.7
+    }
+  ],
+  "extra_heard": [],
+  "words": [
+    {
+      "word": "Phase",
+      "start": 0.0,
+      "end": 0.28,
+      "match": "exact"
+    },
+    {
+      "word": "two",
+      "start": 0.28,
+      "end": 0.54,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 0.54,
+      "end": 0.86,
+      "match": "exact"
+    },
+    {
+      "word": "decode,",
+      "start": 0.86,
+      "end": 1.46,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 1.56,
+      "end": 1.86,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 1.86,
+      "end": 1.94,
+      "match": "exact"
+    },
+    {
+      "word": "hardware",
+      "start": 1.94,
+      "end": 2.18,
+      "match": "exact"
+    },
+    {
+      "word": "physics",
+      "start": 2.18,
+      "end": 2.46,
+      "match": "exact"
+    },
+    {
+      "word": "flips",
+      "start": 2.46,
+      "end": 2.8,
+      "match": "exact"
+    },
+    {
+      "word": "completely",
+      "start": 2.8,
+      "end": 3.24,
+      "match": "exact"
+    },
+    {
+      "word": "upside",
+      "start": 3.24,
+      "end": 3.62,
+      "match": "exact"
+    },
+    {
+      "word": "down.",
+      "start": 3.62,
+      "end": 4.02,
+      "match": "exact"
+    },
+    {
+      "word": "Now",
+      "start": 4.42,
+      "end": 4.98,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 4.98,
+      "end": 5.14,
+      "match": "exact"
+    },
+    {
+      "word": "model",
+      "start": 5.14,
+      "end": 5.4,
+      "match": "exact"
+    },
+    {
+      "word": "generates",
+      "start": 5.4,
+      "end": 5.78,
+      "match": "exact"
+    },
+    {
+      "word": "strictly",
+      "start": 5.78,
+      "end": 6.08,
+      "match": "exact"
+    },
+    {
+      "word": "one",
+      "start": 6.08,
+      "end": 6.42,
+      "match": "exact"
+    },
+    {
+      "word": "token",
+      "start": 6.42,
+      "end": 6.76,
+      "match": "exact"
+    },
+    {
+      "word": "per",
+      "start": 6.76,
+      "end": 6.98,
+      "match": "exact"
+    },
+    {
+      "word": "step,",
+      "start": 6.98,
+      "end": 7.26,
+      "match": "exact"
+    },
+    {
+      "word": "collapsing",
+      "start": 7.5,
+      "end": 7.96,
+      "match": "exact"
+    },
+    {
+      "word": "wide",
+      "start": 7.96,
+      "end": 8.36,
+      "match": "exact"
+    },
+    {
+      "word": "matrix-matrix",
+      "start": 8.36,
+      "end": 9.3,
+      "match": "exact"
+    },
+    {
+      "word": "math",
+      "start": 9.3,
+      "end": 9.56,
+      "match": "exact"
+    },
+    {
+      "word": "down",
+      "start": 9.56,
+      "end": 10.0,
+      "match": "exact"
+    },
+    {
+      "word": "into",
+      "start": 10.0,
+      "end": 10.32,
+      "match": "exact"
+    },
+    {
+      "word": "thin",
+      "start": 10.32,
+      "end": 10.62,
+      "match": "exact"
+    },
+    {
+      "word": "matrix-vector",
+      "start": 10.62,
+      "end": 11.26,
+      "match": "exact"
+    },
+    {
+      "word": "products",
+      "start": 11.26,
+      "end": 11.7,
+      "match": "exact"
+    },
+    {
+      "word": "with",
+      "start": 11.7,
+      "end": 11.98,
+      "match": "exact"
+    },
+    {
+      "word": "very",
+      "start": 11.98,
+      "end": 12.2,
+      "match": "exact"
+    },
+    {
+      "word": "low",
+      "start": 12.2,
+      "end": 12.44,
+      "match": "exact"
+    },
+    {
+      "word": "arithmetic",
+      "start": 12.44,
+      "end": 12.76,
+      "match": "exact"
+    },
+    {
+      "word": "intensity.",
+      "start": 12.76,
+      "end": 13.32,
+      "match": "exact"
+    },
+    {
+      "word": "For",
+      "start": 13.64,
+      "end": 14.2,
+      "match": "exact"
+    },
+    {
+      "word": "every",
+      "start": 14.2,
+      "end": 14.42,
+      "match": "exact"
+    },
+    {
+      "word": "single",
+      "start": 14.42,
+      "end": 14.74,
+      "match": "exact"
+    },
+    {
+      "word": "output",
+      "start": 14.74,
+      "end": 15.04,
+      "match": "exact"
+    },
+    {
+      "word": "token,",
+      "start": 15.04,
+      "end": 15.42,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 15.64,
+      "end": 15.94,
+      "match": "exact"
+    },
+    {
+      "word": "GPU",
+      "start": 15.94,
+      "end": 16.32,
+      "match": "exact"
+    },
+    {
+      "word": "must",
+      "start": 16.32,
+      "end": 16.64,
+      "match": "exact"
+    },
+    {
+      "word": "haul",
+      "start": 16.64,
+      "end": 16.86,
+      "match": "exact"
+    },
+    {
+      "word": "all",
+      "start": 16.86,
+      "end": 17.12,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 17.12,
+      "end": 17.22,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 17.22,
+      "end": 17.34,
+      "match": "exact"
+    },
+    {
+      "word": "model",
+      "start": 17.34,
+      "end": 17.52,
+      "match": "exact"
+    },
+    {
+      "word": "weights",
+      "start": 17.52,
+      "end": 17.84,
+      "match": "exact"
+    },
+    {
+      "word": "plus",
+      "start": 18.02,
+      "end": 18.32,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 18.32,
+      "end": 18.48,
+      "match": "exact"
+    },
+    {
+      "word": "entire",
+      "start": 18.48,
+      "end": 18.76,
+      "match": "exact"
+    },
+    {
+      "word": "growing",
+      "start": 18.76,
+      "end": 19.24,
+      "match": "exact"
+    },
+    {
+      "word": "KV",
+      "start": 19.24,
+      "end": 19.6,
+      "match": "exact"
+    },
+    {
+      "word": "cache",
+      "start": 19.6,
+      "end": 19.92,
+      "match": "exact"
+    },
+    {
+      "word": "out",
+      "start": 19.92,
+      "end": 20.22,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 20.22,
+      "end": 20.4,
+      "match": "exact"
+    },
+    {
+      "word": "high-bandwidth",
+      "start": 20.4,
+      "end": 20.9,
+      "match": "exact"
+    },
+    {
+      "word": "memory,",
+      "start": 20.9,
+      "end": 21.26,
+      "match": "exact"
+    },
+    {
+      "word": "across",
+      "start": 21.48,
+      "end": 21.84,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 21.84,
+      "end": 22.1,
+      "match": "exact"
+    },
+    {
+      "word": "memory",
+      "start": 22.1,
+      "end": 22.26,
+      "match": "exact"
+    },
+    {
+      "word": "bus,",
+      "start": 22.26,
+      "end": 22.54,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 22.76,
+      "end": 23.12,
+      "match": "exact"
+    },
+    {
+      "word": "into",
+      "start": 23.12,
+      "end": 23.28,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 23.28,
+      "end": 23.42,
+      "match": "exact"
+    },
+    {
+      "word": "compute",
+      "start": 23.42,
+      "end": 23.64,
+      "match": "exact"
+    },
+    {
+      "word": "cores",
+      "start": 23.64,
+      "end": 23.98,
+      "match": "exact"
+    },
+    {
+      "word": "just",
+      "start": 23.98,
+      "end": 24.26,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 24.26,
+      "end": 24.44,
+      "match": "exact"
+    },
+    {
+      "word": "perform",
+      "start": 24.44,
+      "end": 24.72,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 24.72,
+      "end": 24.92,
+      "match": "exact"
+    },
+    {
+      "word": "tiny",
+      "start": 24.92,
+      "end": 25.14,
+      "match": "exact"
+    },
+    {
+      "word": "burst",
+      "start": 25.14,
+      "end": 25.44,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 25.44,
+      "end": 25.62,
+      "match": "exact"
+    },
+    {
+      "word": "arithmetic.",
+      "start": 25.62,
+      "end": 25.9,
+      "match": "exact"
+    },
+    {
+      "word": "The",
+      "start": 25.9,
+      "end": 26.84,
+      "match": "exact"
+    },
+    {
+      "word": "actual",
+      "start": 26.84,
+      "end": 27.2,
+      "match": "exact"
+    },
+    {
+      "word": "math",
+      "start": 27.2,
+      "end": 27.44,
+      "match": "exact"
+    },
+    {
+      "word": "finishes",
+      "start": 27.44,
+      "end": 27.82,
+      "match": "exact"
+    },
+    {
+      "word": "in",
+      "start": 27.82,
+      "end": 28.06,
+      "match": "exact"
+    },
+    {
+      "word": "microseconds,",
+      "start": 28.06,
+      "end": 28.68,
+      "match": "exact"
+    },
+    {
+      "word": "leaving",
+      "start": 28.82,
+      "end": 29.16,
+      "match": "exact"
+    },
+    {
+      "word": "most",
+      "start": 29.16,
+      "end": 29.48,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 29.48,
+      "end": 29.62,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 29.62,
+      "end": 29.7,
+      "match": "exact"
+    },
+    {
+      "word": "chip",
+      "start": 29.7,
+      "end": 29.96,
+      "match": "approx",
+      "heard": "chips"
+    },
+    {
+      "word": "sitting",
+      "start": 29.96,
+      "end": 30.18,
+      "match": "exact"
+    },
+    {
+      "word": "completely",
+      "start": 30.18,
+      "end": 30.48,
+      "match": "exact"
+    },
+    {
+      "word": "idle",
+      "start": 30.48,
+      "end": 30.98,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 30.98,
+      "end": 31.26,
+      "match": "exact"
+    },
+    {
+      "word": "starving",
+      "start": 31.26,
+      "end": 31.72,
+      "match": "exact"
+    },
+    {
+      "word": "for",
+      "start": 31.72,
+      "end": 31.88,
+      "match": "exact"
+    },
+    {
+      "word": "bytes",
+      "start": 31.88,
+      "end": 32.12,
+      "match": "exact"
+    },
+    {
+      "word": "from",
+      "start": 32.12,
+      "end": 32.36,
+      "match": "exact"
+    },
+    {
+      "word": "memory.",
+      "start": 32.36,
+      "end": 32.58,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "Phase",
+      "start": 0.0,
+      "end": 0.28
+    },
+    {
+      "word": "2",
+      "start": 0.28,
+      "end": 0.54
+    },
+    {
+      "word": "is",
+      "start": 0.54,
+      "end": 0.86
+    },
+    {
+      "word": "decode,",
+      "start": 0.86,
+      "end": 1.46
+    },
+    {
+      "word": "and",
+      "start": 1.56,
+      "end": 1.86
+    },
+    {
+      "word": "the",
+      "start": 1.86,
+      "end": 1.94
+    },
+    {
+      "word": "hardware",
+      "start": 1.94,
+      "end": 2.18
+    },
+    {
+      "word": "physics",
+      "start": 2.18,
+      "end": 2.46
+    },
+    {
+      "word": "flips",
+      "start": 2.46,
+      "end": 2.8
+    },
+    {
+      "word": "completely",
+      "start": 2.8,
+      "end": 3.24
+    },
+    {
+      "word": "upside",
+      "start": 3.24,
+      "end": 3.62
+    },
+    {
+      "word": "down.",
+      "start": 3.62,
+      "end": 4.02
+    },
+    {
+      "word": "Now",
+      "start": 4.42,
+      "end": 4.98
+    },
+    {
+      "word": "the",
+      "start": 4.98,
+      "end": 5.14
+    },
+    {
+      "word": "model",
+      "start": 5.14,
+      "end": 5.4
+    },
+    {
+      "word": "generates",
+      "start": 5.4,
+      "end": 5.78
+    },
+    {
+      "word": "strictly",
+      "start": 5.78,
+      "end": 6.08
+    },
+    {
+      "word": "one",
+      "start": 6.08,
+      "end": 6.42
+    },
+    {
+      "word": "token",
+      "start": 6.42,
+      "end": 6.76
+    },
+    {
+      "word": "per",
+      "start": 6.76,
+      "end": 6.98
+    },
+    {
+      "word": "step,",
+      "start": 6.98,
+      "end": 7.26
+    },
+    {
+      "word": "collapsing",
+      "start": 7.5,
+      "end": 7.96
+    },
+    {
+      "word": "wide",
+      "start": 7.96,
+      "end": 8.36
+    },
+    {
+      "word": "matrix",
+      "start": 8.36,
+      "end": 8.84
+    },
+    {
+      "word": "-matrix",
+      "start": 8.84,
+      "end": 9.3
+    },
+    {
+      "word": "math",
+      "start": 9.3,
+      "end": 9.56
+    },
+    {
+      "word": "down",
+      "start": 9.56,
+      "end": 10.0
+    },
+    {
+      "word": "into",
+      "start": 10.0,
+      "end": 10.32
+    },
+    {
+      "word": "thin",
+      "start": 10.32,
+      "end": 10.62
+    },
+    {
+      "word": "matrix",
+      "start": 10.62,
+      "end": 10.98
+    },
+    {
+      "word": "vector",
+      "start": 10.98,
+      "end": 11.26
+    },
+    {
+      "word": "products",
+      "start": 11.26,
+      "end": 11.7
+    },
+    {
+      "word": "with",
+      "start": 11.7,
+      "end": 11.98
+    },
+    {
+      "word": "very",
+      "start": 11.98,
+      "end": 12.2
+    },
+    {
+      "word": "low",
+      "start": 12.2,
+      "end": 12.44
+    },
+    {
+      "word": "arithmetic",
+      "start": 12.44,
+      "end": 12.76
+    },
+    {
+      "word": "intensity.",
+      "start": 12.76,
+      "end": 13.32
+    },
+    {
+      "word": "For",
+      "start": 13.64,
+      "end": 14.2
+    },
+    {
+      "word": "every",
+      "start": 14.2,
+      "end": 14.42
+    },
+    {
+      "word": "single",
+      "start": 14.42,
+      "end": 14.74
+    },
+    {
+      "word": "output",
+      "start": 14.74,
+      "end": 15.04
+    },
+    {
+      "word": "token,",
+      "start": 15.04,
+      "end": 15.42
+    },
+    {
+      "word": "the",
+      "start": 15.64,
+      "end": 15.94
+    },
+    {
+      "word": "GPU",
+      "start": 15.94,
+      "end": 16.32
+    },
+    {
+      "word": "must",
+      "start": 16.32,
+      "end": 16.64
+    },
+    {
+      "word": "haul",
+      "start": 16.64,
+      "end": 16.86
+    },
+    {
+      "word": "all",
+      "start": 16.86,
+      "end": 17.12
+    },
+    {
+      "word": "of",
+      "start": 17.12,
+      "end": 17.22
+    },
+    {
+      "word": "the",
+      "start": 17.22,
+      "end": 17.34
+    },
+    {
+      "word": "model",
+      "start": 17.34,
+      "end": 17.52
+    },
+    {
+      "word": "weights,",
+      "start": 17.52,
+      "end": 17.84
+    },
+    {
+      "word": "plus",
+      "start": 18.02,
+      "end": 18.32
+    },
+    {
+      "word": "the",
+      "start": 18.32,
+      "end": 18.48
+    },
+    {
+      "word": "entire",
+      "start": 18.48,
+      "end": 18.76
+    },
+    {
+      "word": "growing",
+      "start": 18.76,
+      "end": 19.24
+    },
+    {
+      "word": "KV",
+      "start": 19.24,
+      "end": 19.6
+    },
+    {
+      "word": "cache",
+      "start": 19.6,
+      "end": 19.92
+    },
+    {
+      "word": "out",
+      "start": 19.92,
+      "end": 20.22
+    },
+    {
+      "word": "of",
+      "start": 20.22,
+      "end": 20.4
+    },
+    {
+      "word": "high",
+      "start": 20.4,
+      "end": 20.54
+    },
+    {
+      "word": "bandwidth",
+      "start": 20.54,
+      "end": 20.9
+    },
+    {
+      "word": "memory,",
+      "start": 20.9,
+      "end": 21.26
+    },
+    {
+      "word": "across",
+      "start": 21.48,
+      "end": 21.84
+    },
+    {
+      "word": "the",
+      "start": 21.84,
+      "end": 22.1
+    },
+    {
+      "word": "memory",
+      "start": 22.1,
+      "end": 22.26
+    },
+    {
+      "word": "bus,",
+      "start": 22.26,
+      "end": 22.54
+    },
+    {
+      "word": "and",
+      "start": 22.76,
+      "end": 23.12
+    },
+    {
+      "word": "into",
+      "start": 23.12,
+      "end": 23.28
+    },
+    {
+      "word": "the",
+      "start": 23.28,
+      "end": 23.42
+    },
+    {
+      "word": "compute",
+      "start": 23.42,
+      "end": 23.64
+    },
+    {
+      "word": "cores",
+      "start": 23.64,
+      "end": 23.98
+    },
+    {
+      "word": "just",
+      "start": 23.98,
+      "end": 24.26
+    },
+    {
+      "word": "to",
+      "start": 24.26,
+      "end": 24.44
+    },
+    {
+      "word": "perform",
+      "start": 24.44,
+      "end": 24.72
+    },
+    {
+      "word": "a",
+      "start": 24.72,
+      "end": 24.92
+    },
+    {
+      "word": "tiny",
+      "start": 24.92,
+      "end": 25.14
+    },
+    {
+      "word": "burst",
+      "start": 25.14,
+      "end": 25.44
+    },
+    {
+      "word": "of",
+      "start": 25.44,
+      "end": 25.62
+    },
+    {
+      "word": "arithmetic.",
+      "start": 25.62,
+      "end": 25.9
+    },
+    {
+      "word": "The",
+      "start": 25.9,
+      "end": 26.84
+    },
+    {
+      "word": "actual",
+      "start": 26.84,
+      "end": 27.2
+    },
+    {
+      "word": "math",
+      "start": 27.2,
+      "end": 27.44
+    },
+    {
+      "word": "finishes",
+      "start": 27.44,
+      "end": 27.82
+    },
+    {
+      "word": "in",
+      "start": 27.82,
+      "end": 28.06
+    },
+    {
+      "word": "microseconds,",
+      "start": 28.06,
+      "end": 28.68
+    },
+    {
+      "word": "leaving",
+      "start": 28.82,
+      "end": 29.16
+    },
+    {
+      "word": "most",
+      "start": 29.16,
+      "end": 29.48
+    },
+    {
+      "word": "of",
+      "start": 29.48,
+      "end": 29.62
+    },
+    {
+      "word": "the",
+      "start": 29.62,
+      "end": 29.7
+    },
+    {
+      "word": "chips",
+      "start": 29.7,
+      "end": 29.96
+    },
+    {
+      "word": "sitting",
+      "start": 29.96,
+      "end": 30.18
+    },
+    {
+      "word": "completely",
+      "start": 30.18,
+      "end": 30.48
+    },
+    {
+      "word": "idle",
+      "start": 30.48,
+      "end": 30.98
+    },
+    {
+      "word": "and",
+      "start": 30.98,
+      "end": 31.26
+    },
+    {
+      "word": "starving",
+      "start": 31.26,
+      "end": 31.72
+    },
+    {
+      "word": "for",
+      "start": 31.72,
+      "end": 31.88
+    },
+    {
+      "word": "bytes",
+      "start": 31.88,
+      "end": 32.12
+    },
+    {
+      "word": "from",
+      "start": 32.12,
+      "end": 32.36
+    },
+    {
+      "word": "memory.",
+      "start": 32.36,
+      "end": 32.58
+    }
+  ]
+}

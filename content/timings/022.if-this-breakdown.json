@@ -1,0 +1,382 @@
+{
+  "audio": "022.if-this-breakdown.mp3",
+  "paragraph": 22,
+  "text": "If this breakdown helped you see how LLM inference really works, hit like, subscribe to Spokio Studio, and leave a comment below. Thanks for watching, and see you in the next one.",
+  "transcript": "If this breakdown helped you see how LLM inference really works, hit like, subscribe to Spokeo Studio, and leave a comment below. Thanks for watching, and see you in the next one.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 1
+    }
+  ],
+  "duration": 9.08,
+  "failed_words": 1,
+  "failures": [
+    {
+      "index": 15,
+      "word": "Spokio",
+      "match": "approx",
+      "heard": "Spokeo",
+      "start": 4.46
+    }
+  ],
+  "extra_heard": [],
+  "words": [
+    {
+      "word": "If",
+      "start": 0.0,
+      "end": 0.34,
+      "match": "exact"
+    },
+    {
+      "word": "this",
+      "start": 0.34,
+      "end": 0.44,
+      "match": "exact"
+    },
+    {
+      "word": "breakdown",
+      "start": 0.44,
+      "end": 0.74,
+      "match": "exact"
+    },
+    {
+      "word": "helped",
+      "start": 0.74,
+      "end": 1.08,
+      "match": "exact"
+    },
+    {
+      "word": "you",
+      "start": 1.08,
+      "end": 1.24,
+      "match": "exact"
+    },
+    {
+      "word": "see",
+      "start": 1.24,
+      "end": 1.4,
+      "match": "exact"
+    },
+    {
+      "word": "how",
+      "start": 1.4,
+      "end": 1.6,
+      "match": "exact"
+    },
+    {
+      "word": "LLM",
+      "start": 1.6,
+      "end": 2.0,
+      "match": "exact"
+    },
+    {
+      "word": "inference",
+      "start": 2.0,
+      "end": 2.22,
+      "match": "exact"
+    },
+    {
+      "word": "really",
+      "start": 2.22,
+      "end": 2.52,
+      "match": "exact"
+    },
+    {
+      "word": "works,",
+      "start": 2.52,
+      "end": 2.88,
+      "match": "exact"
+    },
+    {
+      "word": "hit",
+      "start": 3.04,
+      "end": 3.34,
+      "match": "exact"
+    },
+    {
+      "word": "like,",
+      "start": 3.34,
+      "end": 3.56,
+      "match": "exact"
+    },
+    {
+      "word": "subscribe",
+      "start": 3.74,
+      "end": 4.18,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 4.18,
+      "end": 4.46,
+      "match": "exact"
+    },
+    {
+      "word": "Spokio",
+      "start": 4.46,
+      "end": 4.84,
+      "match": "approx",
+      "heard": "Spokeo"
+    },
+    {
+      "word": "Studio,",
+      "start": 4.84,
+      "end": 4.96,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 5.34,
+      "end": 5.62,
+      "match": "exact"
+    },
+    {
+      "word": "leave",
+      "start": 5.62,
+      "end": 5.76,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 5.76,
+      "end": 5.86,
+      "match": "exact"
+    },
+    {
+      "word": "comment",
+      "start": 5.86,
+      "end": 6.08,
+      "match": "exact"
+    },
+    {
+      "word": "below.",
+      "start": 6.08,
+      "end": 6.34,
+      "match": "exact"
+    },
+    {
+      "word": "Thanks",
+      "start": 6.78,
+      "end": 7.2,
+      "match": "exact"
+    },
+    {
+      "word": "for",
+      "start": 7.2,
+      "end": 7.32,
+      "match": "exact"
+    },
+    {
+      "word": "watching,",
+      "start": 7.32,
+      "end": 7.62,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 7.74,
+      "end": 7.98,
+      "match": "exact"
+    },
+    {
+      "word": "see",
+      "start": 7.98,
+      "end": 8.08,
+      "match": "exact"
+    },
+    {
+      "word": "you",
+      "start": 8.08,
+      "end": 8.18,
+      "match": "exact"
+    },
+    {
+      "word": "in",
+      "start": 8.18,
+      "end": 8.28,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 8.28,
+      "end": 8.34,
+      "match": "exact"
+    },
+    {
+      "word": "next",
+      "start": 8.34,
+      "end": 8.48,
+      "match": "exact"
+    },
+    {
+      "word": "one.",
+      "start": 8.48,
+      "end": 8.64,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "If",
+      "start": 0.0,
+      "end": 0.34
+    },
+    {
+      "word": "this",
+      "start": 0.34,
+      "end": 0.44
+    },
+    {
+      "word": "breakdown",
+      "start": 0.44,
+      "end": 0.74
+    },
+    {
+      "word": "helped",
+      "start": 0.74,
+      "end": 1.08
+    },
+    {
+      "word": "you",
+      "start": 1.08,
+      "end": 1.24
+    },
+    {
+      "word": "see",
+      "start": 1.24,
+      "end": 1.4
+    },
+    {
+      "word": "how",
+      "start": 1.4,
+      "end": 1.6
+    },
+    {
+      "word": "LLM",
+      "start": 1.6,
+      "end": 2.0
+    },
+    {
+      "word": "inference",
+      "start": 2.0,
+      "end": 2.22
+    },
+    {
+      "word": "really",
+      "start": 2.22,
+      "end": 2.52
+    },
+    {
+      "word": "works,",
+      "start": 2.52,
+      "end": 2.88
+    },
+    {
+      "word": "hit",
+      "start": 3.04,
+      "end": 3.34
+    },
+    {
+      "word": "like,",
+      "start": 3.34,
+      "end": 3.56
+    },
+    {
+      "word": "subscribe",
+      "start": 3.74,
+      "end": 4.18
+    },
+    {
+      "word": "to",
+      "start": 4.18,
+      "end": 4.46
+    },
+    {
+      "word": "Spokeo",
+      "start": 4.46,
+      "end": 4.84
+    },
+    {
+      "word": "Studio,",
+      "start": 4.84,
+      "end": 4.96
+    },
+    {
+      "word": "and",
+      "start": 5.34,
+      "end": 5.62
+    },
+    {
+      "word": "leave",
+      "start": 5.62,
+      "end": 5.76
+    },
+    {
+      "word": "a",
+      "start": 5.76,
+      "end": 5.86
+    },
+    {
+      "word": "comment",
+      "start": 5.86,
+      "end": 6.08
+    },
+    {
+      "word": "below.",
+      "start": 6.08,
+      "end": 6.34
+    },
+    {
+      "word": "Thanks",
+      "start": 6.78,
+      "end": 7.2
+    },
+    {
+      "word": "for",
+      "start": 7.2,
+      "end": 7.32
+    },
+    {
+      "word": "watching,",
+      "start": 7.32,
+      "end": 7.62
+    },
+    {
+      "word": "and",
+      "start": 7.74,
+      "end": 7.98
+    },
+    {
+      "word": "see",
+      "start": 7.98,
+      "end": 8.08
+    },
+    {
+      "word": "you",
+      "start": 8.08,
+      "end": 8.18
+    },
+    {
+      "word": "in",
+      "start": 8.18,
+      "end": 8.28
+    },
+    {
+      "word": "the",
+      "start": 8.28,
+      "end": 8.34
+    },
+    {
+      "word": "next",
+      "start": 8.34,
+      "end": 8.48
+    },
+    {
+      "word": "one.",
+      "start": 8.48,
+      "end": 8.64
+    }
+  ]
+}
