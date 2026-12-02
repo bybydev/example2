@@ -1,0 +1,1154 @@
+{
+  "audio": "002.when-engineers-need.mp3",
+  "paragraph": 2,
+  "text": "When engineers need a smaller, faster model, three techniques dominate the toolkit. Quantization lowers numerical precision, compressing sixteen bit floating point numbers down to eight or four bits so the same network occupies less memory. Pruning takes virtual scissors to the neural graph, slicing away redundant connections or entire attention heads. Both methods modify an existing giant. Knowledge distillation plays a completely different game. You start with a brand new, much smaller architecture and train it using the giant as a mentor. Because the student is an independent network, you can change layer counts, shrink hidden widths, or even switch model families entirely.",
+  "transcript": "When engineers need a smaller, faster model, three techniques dominate the toolkit. Quantization lowers numerical precision, compressing 16-bit floating point numbers down to 8 or 4 bits so the same network occupies less memory. Pruning takes virtual scissors to the neural graph, slicing away redundant connections or entire attention heads. Both methods modify an existing giant. Knowledge distillation plays a completely different game. You start with a brand new, much smaller architecture and train it using the giant as a mentor. Because the student is an independent network, you can change layer counts, shrink hidden widths, or even switch model families entirely.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 0
+    }
+  ],
+  "duration": 34.8,
+  "failed_words": 0,
+  "failures": [],
+  "extra_heard": [],
+  "words": [
+    {
+      "word": "When",
+      "start": 0.0,
+      "end": 0.38,
+      "match": "exact"
+    },
+    {
+      "word": "engineers",
+      "start": 0.38,
+      "end": 0.72,
+      "match": "exact"
+    },
+    {
+      "word": "need",
+      "start": 0.72,
+      "end": 1.0,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 1.0,
+      "end": 1.1,
+      "match": "exact"
+    },
+    {
+      "word": "smaller,",
+      "start": 1.1,
+      "end": 1.5,
+      "match": "exact"
+    },
+    {
+      "word": "faster",
+      "start": 1.64,
+      "end": 2.04,
+      "match": "exact"
+    },
+    {
+      "word": "model,",
+      "start": 2.04,
+      "end": 2.42,
+      "match": "exact"
+    },
+    {
+      "word": "three",
+      "start": 2.76,
+      "end": 3.1,
+      "match": "exact"
+    },
+    {
+      "word": "techniques",
+      "start": 3.1,
+      "end": 3.44,
+      "match": "exact"
+    },
+    {
+      "word": "dominate",
+      "start": 3.44,
+      "end": 3.9,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 3.9,
+      "end": 4.14,
+      "match": "exact"
+    },
+    {
+      "word": "toolkit.",
+      "start": 4.14,
+      "end": 4.36,
+      "match": "exact"
+    },
+    {
+      "word": "Quantization",
+      "start": 5.08,
+      "end": 5.64,
+      "match": "exact"
+    },
+    {
+      "word": "lowers",
+      "start": 5.64,
+      "end": 6.14,
+      "match": "exact"
+    },
+    {
+      "word": "numerical",
+      "start": 6.14,
+      "end": 6.52,
+      "match": "exact"
+    },
+    {
+      "word": "precision,",
+      "start": 6.52,
+      "end": 7.06,
+      "match": "exact"
+    },
+    {
+      "word": "compressing",
+      "start": 7.32,
+      "end": 7.92,
+      "match": "exact"
+    },
+    {
+      "word": "sixteen",
+      "start": 7.92,
+      "end": 8.22,
+      "match": "exact"
+    },
+    {
+      "word": "bit",
+      "start": 8.22,
+      "end": 8.54,
+      "match": "exact"
+    },
+    {
+      "word": "floating",
+      "start": 8.54,
+      "end": 8.8,
+      "match": "exact"
+    },
+    {
+      "word": "point",
+      "start": 8.8,
+      "end": 9.0,
+      "match": "exact"
+    },
+    {
+      "word": "numbers",
+      "start": 9.0,
+      "end": 9.36,
+      "match": "exact"
+    },
+    {
+      "word": "down",
+      "start": 9.36,
+      "end": 9.64,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 9.64,
+      "end": 9.8,
+      "match": "exact"
+    },
+    {
+      "word": "eight",
+      "start": 9.8,
+      "end": 9.96,
+      "match": "exact"
+    },
+    {
+      "word": "or",
+      "start": 9.96,
+      "end": 10.06,
+      "match": "exact"
+    },
+    {
+      "word": "four",
+      "start": 10.06,
+      "end": 10.24,
+      "match": "exact"
+    },
+    {
+      "word": "bits",
+      "start": 10.24,
+      "end": 10.5,
+      "match": "exact"
+    },
+    {
+      "word": "so",
+      "start": 10.5,
+      "end": 10.7,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 10.7,
+      "end": 10.82,
+      "match": "exact"
+    },
+    {
+      "word": "same",
+      "start": 10.82,
+      "end": 11.02,
+      "match": "exact"
+    },
+    {
+      "word": "network",
+      "start": 11.02,
+      "end": 11.34,
+      "match": "exact"
+    },
+    {
+      "word": "occupies",
+      "start": 11.34,
+      "end": 11.82,
+      "match": "exact"
+    },
+    {
+      "word": "less",
+      "start": 11.82,
+      "end": 11.96,
+      "match": "exact"
+    },
+    {
+      "word": "memory.",
+      "start": 11.96,
+      "end": 12.26,
+      "match": "exact"
+    },
+    {
+      "word": "Pruning",
+      "start": 12.92,
+      "end": 13.48,
+      "match": "exact"
+    },
+    {
+      "word": "takes",
+      "start": 13.48,
+      "end": 13.64,
+      "match": "exact"
+    },
+    {
+      "word": "virtual",
+      "start": 13.64,
+      "end": 13.98,
+      "match": "exact"
+    },
+    {
+      "word": "scissors",
+      "start": 13.98,
+      "end": 14.34,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 14.34,
+      "end": 14.56,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 14.56,
+      "end": 14.64,
+      "match": "exact"
+    },
+    {
+      "word": "neural",
+      "start": 14.64,
+      "end": 14.78,
+      "match": "exact"
+    },
+    {
+      "word": "graph,",
+      "start": 14.78,
+      "end": 15.04,
+      "match": "exact"
+    },
+    {
+      "word": "slicing",
+      "start": 15.3,
+      "end": 15.7,
+      "match": "exact"
+    },
+    {
+      "word": "away",
+      "start": 15.7,
+      "end": 16.0,
+      "match": "exact"
+    },
+    {
+      "word": "redundant",
+      "start": 16.0,
+      "end": 16.28,
+      "match": "exact"
+    },
+    {
+      "word": "connections",
+      "start": 16.28,
+      "end": 16.84,
+      "match": "exact"
+    },
+    {
+      "word": "or",
+      "start": 16.84,
+      "end": 17.14,
+      "match": "exact"
+    },
+    {
+      "word": "entire",
+      "start": 17.14,
+      "end": 17.4,
+      "match": "exact"
+    },
+    {
+      "word": "attention",
+      "start": 17.4,
+      "end": 17.76,
+      "match": "exact"
+    },
+    {
+      "word": "heads.",
+      "start": 17.76,
+      "end": 18.12,
+      "match": "exact"
+    },
+    {
+      "word": "Both",
+      "start": 18.44,
+      "end": 18.98,
+      "match": "exact"
+    },
+    {
+      "word": "methods",
+      "start": 18.98,
+      "end": 19.32,
+      "match": "exact"
+    },
+    {
+      "word": "modify",
+      "start": 19.32,
+      "end": 19.68,
+      "match": "exact"
+    },
+    {
+      "word": "an",
+      "start": 19.68,
+      "end": 19.94,
+      "match": "exact"
+    },
+    {
+      "word": "existing",
+      "start": 19.94,
+      "end": 20.18,
+      "match": "exact"
+    },
+    {
+      "word": "giant.",
+      "start": 20.18,
+      "end": 20.52,
+      "match": "exact"
+    },
+    {
+      "word": "Knowledge",
+      "start": 20.96,
+      "end": 21.44,
+      "match": "exact"
+    },
+    {
+      "word": "distillation",
+      "start": 21.44,
+      "end": 21.98,
+      "match": "exact"
+    },
+    {
+      "word": "plays",
+      "start": 21.98,
+      "end": 22.26,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 22.26,
+      "end": 22.42,
+      "match": "exact"
+    },
+    {
+      "word": "completely",
+      "start": 22.42,
+      "end": 22.64,
+      "match": "exact"
+    },
+    {
+      "word": "different",
+      "start": 22.64,
+      "end": 22.96,
+      "match": "exact"
+    },
+    {
+      "word": "game.",
+      "start": 22.96,
+      "end": 23.28,
+      "match": "exact"
+    },
+    {
+      "word": "You",
+      "start": 23.52,
+      "end": 23.84,
+      "match": "exact"
+    },
+    {
+      "word": "start",
+      "start": 23.84,
+      "end": 24.0,
+      "match": "exact"
+    },
+    {
+      "word": "with",
+      "start": 24.0,
+      "end": 24.18,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 24.18,
+      "end": 24.26,
+      "match": "exact"
+    },
+    {
+      "word": "brand",
+      "start": 24.26,
+      "end": 24.42,
+      "match": "exact"
+    },
+    {
+      "word": "new,",
+      "start": 24.42,
+      "end": 24.7,
+      "match": "exact"
+    },
+    {
+      "word": "much",
+      "start": 24.82,
+      "end": 25.06,
+      "match": "exact"
+    },
+    {
+      "word": "smaller",
+      "start": 25.06,
+      "end": 25.34,
+      "match": "exact"
+    },
+    {
+      "word": "architecture",
+      "start": 25.34,
+      "end": 25.72,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 25.72,
+      "end": 26.14,
+      "match": "exact"
+    },
+    {
+      "word": "train",
+      "start": 26.14,
+      "end": 26.36,
+      "match": "exact"
+    },
+    {
+      "word": "it",
+      "start": 26.36,
+      "end": 26.5,
+      "match": "exact"
+    },
+    {
+      "word": "using",
+      "start": 26.5,
+      "end": 26.68,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 26.68,
+      "end": 26.84,
+      "match": "exact"
+    },
+    {
+      "word": "giant",
+      "start": 26.84,
+      "end": 27.06,
+      "match": "exact"
+    },
+    {
+      "word": "as",
+      "start": 27.06,
+      "end": 27.26,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 27.26,
+      "end": 27.36,
+      "match": "exact"
+    },
+    {
+      "word": "mentor.",
+      "start": 27.36,
+      "end": 27.62,
+      "match": "exact"
+    },
+    {
+      "word": "Because",
+      "start": 28.14,
+      "end": 28.62,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 28.62,
+      "end": 28.92,
+      "match": "exact"
+    },
+    {
+      "word": "student",
+      "start": 28.92,
+      "end": 29.16,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 29.16,
+      "end": 29.3,
+      "match": "exact"
+    },
+    {
+      "word": "an",
+      "start": 29.3,
+      "end": 29.42,
+      "match": "exact"
+    },
+    {
+      "word": "independent",
+      "start": 29.42,
+      "end": 29.68,
+      "match": "exact"
+    },
+    {
+      "word": "network,",
+      "start": 29.68,
+      "end": 30.08,
+      "match": "exact"
+    },
+    {
+      "word": "you",
+      "start": 30.28,
+      "end": 30.52,
+      "match": "exact"
+    },
+    {
+      "word": "can",
+      "start": 30.52,
+      "end": 30.66,
+      "match": "exact"
+    },
+    {
+      "word": "change",
+      "start": 30.66,
+      "end": 30.94,
+      "match": "exact"
+    },
+    {
+      "word": "layer",
+      "start": 30.94,
+      "end": 31.18,
+      "match": "exact"
+    },
+    {
+      "word": "counts,",
+      "start": 31.18,
+      "end": 31.44,
+      "match": "exact"
+    },
+    {
+      "word": "shrink",
+      "start": 31.68,
+      "end": 31.92,
+      "match": "exact"
+    },
+    {
+      "word": "hidden",
+      "start": 31.92,
+      "end": 32.14,
+      "match": "exact"
+    },
+    {
+      "word": "widths,",
+      "start": 32.14,
+      "end": 32.56,
+      "match": "exact"
+    },
+    {
+      "word": "or",
+      "start": 32.56,
+      "end": 32.68,
+      "match": "exact"
+    },
+    {
+      "word": "even",
+      "start": 32.68,
+      "end": 32.84,
+      "match": "exact"
+    },
+    {
+      "word": "switch",
+      "start": 32.84,
+      "end": 33.08,
+      "match": "exact"
+    },
+    {
+      "word": "model",
+      "start": 33.08,
+      "end": 33.34,
+      "match": "exact"
+    },
+    {
+      "word": "families",
+      "start": 33.34,
+      "end": 33.68,
+      "match": "exact"
+    },
+    {
+      "word": "entirely.",
+      "start": 33.68,
+      "end": 33.96,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "When",
+      "start": 0.0,
+      "end": 0.38
+    },
+    {
+      "word": "engineers",
+      "start": 0.38,
+      "end": 0.72
+    },
+    {
+      "word": "need",
+      "start": 0.72,
+      "end": 1.0
+    },
+    {
+      "word": "a",
+      "start": 1.0,
+      "end": 1.1
+    },
+    {
+      "word": "smaller,",
+      "start": 1.1,
+      "end": 1.5
+    },
+    {
+      "word": "faster",
+      "start": 1.64,
+      "end": 2.04
+    },
+    {
+      "word": "model,",
+      "start": 2.04,
+      "end": 2.42
+    },
+    {
+      "word": "three",
+      "start": 2.76,
+      "end": 3.1
+    },
+    {
+      "word": "techniques",
+      "start": 3.1,
+      "end": 3.44
+    },
+    {
+      "word": "dominate",
+      "start": 3.44,
+      "end": 3.9
+    },
+    {
+      "word": "the",
+      "start": 3.9,
+      "end": 4.14
+    },
+    {
+      "word": "toolkit.",
+      "start": 4.14,
+      "end": 4.36
+    },
+    {
+      "word": "Quantization",
+      "start": 5.08,
+      "end": 5.64
+    },
+    {
+      "word": "lowers",
+      "start": 5.64,
+      "end": 6.14
+    },
+    {
+      "word": "numerical",
+      "start": 6.14,
+      "end": 6.52
+    },
+    {
+      "word": "precision,",
+      "start": 6.52,
+      "end": 7.06
+    },
+    {
+      "word": "compressing",
+      "start": 7.32,
+      "end": 7.92
+    },
+    {
+      "word": "16",
+      "start": 7.92,
+      "end": 8.22
+    },
+    {
+      "word": "-bit",
+      "start": 8.22,
+      "end": 8.54
+    },
+    {
+      "word": "floating",
+      "start": 8.54,
+      "end": 8.8
+    },
+    {
+      "word": "point",
+      "start": 8.8,
+      "end": 9.0
+    },
+    {
+      "word": "numbers",
+      "start": 9.0,
+      "end": 9.36
+    },
+    {
+      "word": "down",
+      "start": 9.36,
+      "end": 9.64
+    },
+    {
+      "word": "to",
+      "start": 9.64,
+      "end": 9.8
+    },
+    {
+      "word": "8",
+      "start": 9.8,
+      "end": 9.96
+    },
+    {
+      "word": "or",
+      "start": 9.96,
+      "end": 10.06
+    },
+    {
+      "word": "4",
+      "start": 10.06,
+      "end": 10.24
+    },
+    {
+      "word": "bits",
+      "start": 10.24,
+      "end": 10.5
+    },
+    {
+      "word": "so",
+      "start": 10.5,
+      "end": 10.7
+    },
+    {
+      "word": "the",
+      "start": 10.7,
+      "end": 10.82
+    },
+    {
+      "word": "same",
+      "start": 10.82,
+      "end": 11.02
+    },
+    {
+      "word": "network",
+      "start": 11.02,
+      "end": 11.34
+    },
+    {
+      "word": "occupies",
+      "start": 11.34,
+      "end": 11.82
+    },
+    {
+      "word": "less",
+      "start": 11.82,
+      "end": 11.96
+    },
+    {
+      "word": "memory.",
+      "start": 11.96,
+      "end": 12.26
+    },
+    {
+      "word": "Pruning",
+      "start": 12.92,
+      "end": 13.48
+    },
+    {
+      "word": "takes",
+      "start": 13.48,
+      "end": 13.64
+    },
+    {
+      "word": "virtual",
+      "start": 13.64,
+      "end": 13.98
+    },
+    {
+      "word": "scissors",
+      "start": 13.98,
+      "end": 14.34
+    },
+    {
+      "word": "to",
+      "start": 14.34,
+      "end": 14.56
+    },
+    {
+      "word": "the",
+      "start": 14.56,
+      "end": 14.64
+    },
+    {
+      "word": "neural",
+      "start": 14.64,
+      "end": 14.78
+    },
+    {
+      "word": "graph,",
+      "start": 14.78,
+      "end": 15.04
+    },
+    {
+      "word": "slicing",
+      "start": 15.3,
+      "end": 15.7
+    },
+    {
+      "word": "away",
+      "start": 15.7,
+      "end": 16.0
+    },
+    {
+      "word": "redundant",
+      "start": 16.0,
+      "end": 16.28
+    },
+    {
+      "word": "connections",
+      "start": 16.28,
+      "end": 16.84
+    },
+    {
+      "word": "or",
+      "start": 16.84,
+      "end": 17.14
+    },
+    {
+      "word": "entire",
+      "start": 17.14,
+      "end": 17.4
+    },
+    {
+      "word": "attention",
+      "start": 17.4,
+      "end": 17.76
+    },
+    {
+      "word": "heads.",
+      "start": 17.76,
+      "end": 18.12
+    },
+    {
+      "word": "Both",
+      "start": 18.44,
+      "end": 18.98
+    },
+    {
+      "word": "methods",
+      "start": 18.98,
+      "end": 19.32
+    },
+    {
+      "word": "modify",
+      "start": 19.32,
+      "end": 19.68
+    },
+    {
+      "word": "an",
+      "start": 19.68,
+      "end": 19.94
+    },
+    {
+      "word": "existing",
+      "start": 19.94,
+      "end": 20.18
+    },
+    {
+      "word": "giant.",
+      "start": 20.18,
+      "end": 20.52
+    },
+    {
+      "word": "Knowledge",
+      "start": 20.96,
+      "end": 21.44
+    },
+    {
+      "word": "distillation",
+      "start": 21.44,
+      "end": 21.98
+    },
+    {
+      "word": "plays",
+      "start": 21.98,
+      "end": 22.26
+    },
+    {
+      "word": "a",
+      "start": 22.26,
+      "end": 22.42
+    },
+    {
+      "word": "completely",
+      "start": 22.42,
+      "end": 22.64
+    },
+    {
+      "word": "different",
+      "start": 22.64,
+      "end": 22.96
+    },
+    {
+      "word": "game.",
+      "start": 22.96,
+      "end": 23.28
+    },
+    {
+      "word": "You",
+      "start": 23.52,
+      "end": 23.84
+    },
+    {
+      "word": "start",
+      "start": 23.84,
+      "end": 24.0
+    },
+    {
+      "word": "with",
+      "start": 24.0,
+      "end": 24.18
+    },
+    {
+      "word": "a",
+      "start": 24.18,
+      "end": 24.26
+    },
+    {
+      "word": "brand",
+      "start": 24.26,
+      "end": 24.42
+    },
+    {
+      "word": "new,",
+      "start": 24.42,
+      "end": 24.7
+    },
+    {
+      "word": "much",
+      "start": 24.82,
+      "end": 25.06
+    },
+    {
+      "word": "smaller",
+      "start": 25.06,
+      "end": 25.34
+    },
+    {
+      "word": "architecture",
+      "start": 25.34,
+      "end": 25.72
+    },
+    {
+      "word": "and",
+      "start": 25.72,
+      "end": 26.14
+    },
+    {
+      "word": "train",
+      "start": 26.14,
+      "end": 26.36
+    },
+    {
+      "word": "it",
+      "start": 26.36,
+      "end": 26.5
+    },
+    {
+      "word": "using",
+      "start": 26.5,
+      "end": 26.68
+    },
+    {
+      "word": "the",
+      "start": 26.68,
+      "end": 26.84
+    },
+    {
+      "word": "giant",
+      "start": 26.84,
+      "end": 27.06
+    },
+    {
+      "word": "as",
+      "start": 27.06,
+      "end": 27.26
+    },
+    {
+      "word": "a",
+      "start": 27.26,
+      "end": 27.36
+    },
+    {
+      "word": "mentor.",
+      "start": 27.36,
+      "end": 27.62
+    },
+    {
+      "word": "Because",
+      "start": 28.14,
+      "end": 28.62
+    },
+    {
+      "word": "the",
+      "start": 28.62,
+      "end": 28.92
+    },
+    {
+      "word": "student",
+      "start": 28.92,
+      "end": 29.16
+    },
+    {
+      "word": "is",
+      "start": 29.16,
+      "end": 29.3
+    },
+    {
+      "word": "an",
+      "start": 29.3,
+      "end": 29.42
+    },
+    {
+      "word": "independent",
+      "start": 29.42,
+      "end": 29.68
+    },
+    {
+      "word": "network,",
+      "start": 29.68,
+      "end": 30.08
+    },
+    {
+      "word": "you",
+      "start": 30.28,
+      "end": 30.52
+    },
+    {
+      "word": "can",
+      "start": 30.52,
+      "end": 30.66
+    },
+    {
+      "word": "change",
+      "start": 30.66,
+      "end": 30.94
+    },
+    {
+      "word": "layer",
+      "start": 30.94,
+      "end": 31.18
+    },
+    {
+      "word": "counts,",
+      "start": 31.18,
+      "end": 31.44
+    },
+    {
+      "word": "shrink",
+      "start": 31.68,
+      "end": 31.92
+    },
+    {
+      "word": "hidden",
+      "start": 31.92,
+      "end": 32.14
+    },
+    {
+      "word": "widths,",
+      "start": 32.14,
+      "end": 32.56
+    },
+    {
+      "word": "or",
+      "start": 32.56,
+      "end": 32.68
+    },
+    {
+      "word": "even",
+      "start": 32.68,
+      "end": 32.84
+    },
+    {
+      "word": "switch",
+      "start": 32.84,
+      "end": 33.08
+    },
+    {
+      "word": "model",
+      "start": 33.08,
+      "end": 33.34
+    },
+    {
+      "word": "families",
+      "start": 33.34,
+      "end": 33.68
+    },
+    {
+      "word": "entirely.",
+      "start": 33.68,
+      "end": 33.96
+    }
+  ]
+}

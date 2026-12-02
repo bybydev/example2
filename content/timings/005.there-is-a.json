@@ -1,0 +1,1221 @@
+{
+  "audio": "005.there-is-a.mp3",
+  "paragraph": 5,
+  "text": "There is a catch, though. Well trained neural networks are wildly overconfident. On an easy example, the raw logits before softmax might produce ninety nine point nine nine percent for dog, squashing wolf and fox down into rounding noise. To rescue that signal, distillation introduces a scaling knob called temperature. Before running softmax, you divide every raw logit by a number greater than one, typically between two and five. Raising the temperature softens the curve, lowering the dominant peak and lifting those buried runner up classes back into view. Think of it like turning up contrast in a dim photograph so faint background textures become legible.",
+  "transcript": "There is a catch, though. Well-trained neural networks are wildly overconfident. On an easy example, the raw logits before softmax might produce 99.99% for dog, squashing wolf and fox down into rounding noise. To rescue that signal, distillation introduces a scaling knob called temperature. Before running softmax, you divide every raw logit by a number greater than one, typically between 2 and 5. Raising the temperature softens the curve, lowering the dominant peak and lifting those buried runner-up classes back into view. Think of it like turning of contrast in a dim photograph so faint background textures become legible.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 6
+    }
+  ],
+  "duration": 33.28,
+  "failed_words": 6,
+  "failures": [
+    {
+      "index": 23,
+      "word": "ninety",
+      "match": "approx",
+      "heard": "99 .99",
+      "start": 7.4
+    },
+    {
+      "index": 24,
+      "word": "nine",
+      "match": "approx",
+      "heard": "99 .99",
+      "start": 7.6
+    },
+    {
+      "index": 25,
+      "word": "point",
+      "match": "approx",
+      "heard": "99 .99",
+      "start": 7.7
+    },
+    {
+      "index": 26,
+      "word": "nine",
+      "match": "approx",
+      "heard": "99 .99",
+      "start": 8.2
+    },
+    {
+      "index": 27,
+      "word": "nine",
+      "match": "approx",
+      "heard": "99 .99",
+      "start": 8.3
+    },
+    {
+      "index": 94,
+      "word": "up",
+      "match": "approx",
+      "heard": "of",
+      "start": 29.12
+    }
+  ],
+  "extra_heard": [],
+  "words": [
+    {
+      "word": "There",
+      "start": 0.0,
+      "end": 0.26,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 0.26,
+      "end": 0.34,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 0.34,
+      "end": 0.42,
+      "match": "exact"
+    },
+    {
+      "word": "catch,",
+      "start": 0.42,
+      "end": 0.62,
+      "match": "exact"
+    },
+    {
+      "word": "though.",
+      "start": 0.68,
+      "end": 0.84,
+      "match": "exact"
+    },
+    {
+      "word": "Well",
+      "start": 0.98,
+      "end": 1.46,
+      "match": "exact"
+    },
+    {
+      "word": "trained",
+      "start": 1.46,
+      "end": 1.7,
+      "match": "exact"
+    },
+    {
+      "word": "neural",
+      "start": 1.7,
+      "end": 1.86,
+      "match": "exact"
+    },
+    {
+      "word": "networks",
+      "start": 1.86,
+      "end": 2.22,
+      "match": "exact"
+    },
+    {
+      "word": "are",
+      "start": 2.22,
+      "end": 2.46,
+      "match": "exact"
+    },
+    {
+      "word": "wildly",
+      "start": 2.46,
+      "end": 2.82,
+      "match": "exact"
+    },
+    {
+      "word": "overconfident.",
+      "start": 2.82,
+      "end": 3.52,
+      "match": "exact"
+    },
+    {
+      "word": "On",
+      "start": 3.68,
+      "end": 4.16,
+      "match": "exact"
+    },
+    {
+      "word": "an",
+      "start": 4.16,
+      "end": 4.28,
+      "match": "exact"
+    },
+    {
+      "word": "easy",
+      "start": 4.28,
+      "end": 4.48,
+      "match": "exact"
+    },
+    {
+      "word": "example,",
+      "start": 4.48,
+      "end": 4.86,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 5.08,
+      "end": 5.22,
+      "match": "exact"
+    },
+    {
+      "word": "raw",
+      "start": 5.22,
+      "end": 5.44,
+      "match": "exact"
+    },
+    {
+      "word": "logits",
+      "start": 5.44,
+      "end": 5.8,
+      "match": "exact"
+    },
+    {
+      "word": "before",
+      "start": 5.8,
+      "end": 6.0,
+      "match": "exact"
+    },
+    {
+      "word": "softmax",
+      "start": 6.0,
+      "end": 6.56,
+      "match": "exact"
+    },
+    {
+      "word": "might",
+      "start": 6.56,
+      "end": 7.08,
+      "match": "exact"
+    },
+    {
+      "word": "produce",
+      "start": 7.08,
+      "end": 7.4,
+      "match": "exact"
+    },
+    {
+      "word": "ninety",
+      "start": 7.4,
+      "end": 7.6,
+      "match": "approx",
+      "heard": "99 .99"
+    },
+    {
+      "word": "nine",
+      "start": 7.6,
+      "end": 7.7,
+      "match": "approx",
+      "heard": "99 .99"
+    },
+    {
+      "word": "point",
+      "start": 7.7,
+      "end": 8.2,
+      "match": "approx",
+      "heard": "99 .99"
+    },
+    {
+      "word": "nine",
+      "start": 8.2,
+      "end": 8.3,
+      "match": "approx",
+      "heard": "99 .99"
+    },
+    {
+      "word": "nine",
+      "start": 8.3,
+      "end": 8.4,
+      "match": "approx",
+      "heard": "99 .99"
+    },
+    {
+      "word": "percent",
+      "start": 8.4,
+      "end": 8.68,
+      "match": "exact"
+    },
+    {
+      "word": "for",
+      "start": 8.68,
+      "end": 8.94,
+      "match": "exact"
+    },
+    {
+      "word": "dog,",
+      "start": 8.94,
+      "end": 9.14,
+      "match": "exact"
+    },
+    {
+      "word": "squashing",
+      "start": 9.3,
+      "end": 9.88,
+      "match": "exact"
+    },
+    {
+      "word": "wolf",
+      "start": 9.88,
+      "end": 10.06,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 10.06,
+      "end": 10.2,
+      "match": "exact"
+    },
+    {
+      "word": "fox",
+      "start": 10.2,
+      "end": 10.4,
+      "match": "exact"
+    },
+    {
+      "word": "down",
+      "start": 10.4,
+      "end": 10.7,
+      "match": "exact"
+    },
+    {
+      "word": "into",
+      "start": 10.7,
+      "end": 10.92,
+      "match": "exact"
+    },
+    {
+      "word": "rounding",
+      "start": 10.92,
+      "end": 11.2,
+      "match": "exact"
+    },
+    {
+      "word": "noise.",
+      "start": 11.2,
+      "end": 11.46,
+      "match": "exact"
+    },
+    {
+      "word": "To",
+      "start": 11.8,
+      "end": 12.28,
+      "match": "exact"
+    },
+    {
+      "word": "rescue",
+      "start": 12.28,
+      "end": 12.54,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 12.54,
+      "end": 12.68,
+      "match": "exact"
+    },
+    {
+      "word": "signal,",
+      "start": 12.68,
+      "end": 12.96,
+      "match": "exact"
+    },
+    {
+      "word": "distillation",
+      "start": 13.16,
+      "end": 13.74,
+      "match": "exact"
+    },
+    {
+      "word": "introduces",
+      "start": 13.74,
+      "end": 14.08,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 14.08,
+      "end": 14.38,
+      "match": "exact"
+    },
+    {
+      "word": "scaling",
+      "start": 14.38,
+      "end": 14.74,
+      "match": "exact"
+    },
+    {
+      "word": "knob",
+      "start": 14.74,
+      "end": 14.96,
+      "match": "exact"
+    },
+    {
+      "word": "called",
+      "start": 14.96,
+      "end": 15.3,
+      "match": "exact"
+    },
+    {
+      "word": "temperature.",
+      "start": 15.3,
+      "end": 15.66,
+      "match": "exact"
+    },
+    {
+      "word": "Before",
+      "start": 16.18,
+      "end": 16.66,
+      "match": "exact"
+    },
+    {
+      "word": "running",
+      "start": 16.66,
+      "end": 16.9,
+      "match": "exact"
+    },
+    {
+      "word": "softmax,",
+      "start": 16.9,
+      "end": 17.42,
+      "match": "exact"
+    },
+    {
+      "word": "you",
+      "start": 17.64,
+      "end": 17.92,
+      "match": "exact"
+    },
+    {
+      "word": "divide",
+      "start": 17.92,
+      "end": 18.1,
+      "match": "exact"
+    },
+    {
+      "word": "every",
+      "start": 18.1,
+      "end": 18.44,
+      "match": "exact"
+    },
+    {
+      "word": "raw",
+      "start": 18.44,
+      "end": 18.66,
+      "match": "exact"
+    },
+    {
+      "word": "logit",
+      "start": 18.66,
+      "end": 19.1,
+      "match": "exact"
+    },
+    {
+      "word": "by",
+      "start": 19.1,
+      "end": 19.22,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 19.22,
+      "end": 19.36,
+      "match": "exact"
+    },
+    {
+      "word": "number",
+      "start": 19.36,
+      "end": 19.6,
+      "match": "exact"
+    },
+    {
+      "word": "greater",
+      "start": 19.6,
+      "end": 19.84,
+      "match": "exact"
+    },
+    {
+      "word": "than",
+      "start": 19.84,
+      "end": 20.08,
+      "match": "exact"
+    },
+    {
+      "word": "one,",
+      "start": 20.08,
+      "end": 20.3,
+      "match": "exact"
+    },
+    {
+      "word": "typically",
+      "start": 20.44,
+      "end": 20.84,
+      "match": "exact"
+    },
+    {
+      "word": "between",
+      "start": 20.84,
+      "end": 21.12,
+      "match": "exact"
+    },
+    {
+      "word": "two",
+      "start": 21.12,
+      "end": 21.46,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 21.46,
+      "end": 21.64,
+      "match": "exact"
+    },
+    {
+      "word": "five.",
+      "start": 21.64,
+      "end": 21.86,
+      "match": "exact"
+    },
+    {
+      "word": "Raising",
+      "start": 22.32,
+      "end": 22.8,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 22.8,
+      "end": 22.88,
+      "match": "exact"
+    },
+    {
+      "word": "temperature",
+      "start": 22.88,
+      "end": 23.14,
+      "match": "exact"
+    },
+    {
+      "word": "softens",
+      "start": 23.14,
+      "end": 23.64,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 23.64,
+      "end": 23.72,
+      "match": "exact"
+    },
+    {
+      "word": "curve,",
+      "start": 23.72,
+      "end": 23.94,
+      "match": "exact"
+    },
+    {
+      "word": "lowering",
+      "start": 24.16,
+      "end": 24.58,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 24.58,
+      "end": 24.78,
+      "match": "exact"
+    },
+    {
+      "word": "dominant",
+      "start": 24.78,
+      "end": 25.04,
+      "match": "exact"
+    },
+    {
+      "word": "peak",
+      "start": 25.04,
+      "end": 25.3,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 25.3,
+      "end": 25.56,
+      "match": "exact"
+    },
+    {
+      "word": "lifting",
+      "start": 25.56,
+      "end": 25.8,
+      "match": "exact"
+    },
+    {
+      "word": "those",
+      "start": 25.8,
+      "end": 25.98,
+      "match": "exact"
+    },
+    {
+      "word": "buried",
+      "start": 25.98,
+      "end": 26.28,
+      "match": "exact"
+    },
+    {
+      "word": "runner",
+      "start": 26.28,
+      "end": 26.54,
+      "match": "exact"
+    },
+    {
+      "word": "up",
+      "start": 26.54,
+      "end": 26.74,
+      "match": "exact"
+    },
+    {
+      "word": "classes",
+      "start": 26.74,
+      "end": 27.02,
+      "match": "exact"
+    },
+    {
+      "word": "back",
+      "start": 27.02,
+      "end": 27.28,
+      "match": "exact"
+    },
+    {
+      "word": "into",
+      "start": 27.28,
+      "end": 27.48,
+      "match": "exact"
+    },
+    {
+      "word": "view.",
+      "start": 27.48,
+      "end": 27.68,
+      "match": "exact"
+    },
+    {
+      "word": "Think",
+      "start": 28.12,
+      "end": 28.6,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 28.6,
+      "end": 28.7,
+      "match": "exact"
+    },
+    {
+      "word": "it",
+      "start": 28.7,
+      "end": 28.78,
+      "match": "exact"
+    },
+    {
+      "word": "like",
+      "start": 28.78,
+      "end": 28.9,
+      "match": "exact"
+    },
+    {
+      "word": "turning",
+      "start": 28.9,
+      "end": 29.12,
+      "match": "exact"
+    },
+    {
+      "word": "up",
+      "start": 29.12,
+      "end": 29.26,
+      "match": "approx",
+      "heard": "of"
+    },
+    {
+      "word": "contrast",
+      "start": 29.26,
+      "end": 29.64,
+      "match": "exact"
+    },
+    {
+      "word": "in",
+      "start": 29.64,
+      "end": 29.92,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 29.92,
+      "end": 29.96,
+      "match": "exact"
+    },
+    {
+      "word": "dim",
+      "start": 29.96,
+      "end": 30.12,
+      "match": "exact"
+    },
+    {
+      "word": "photograph",
+      "start": 30.12,
+      "end": 30.46,
+      "match": "exact"
+    },
+    {
+      "word": "so",
+      "start": 30.46,
+      "end": 30.86,
+      "match": "exact"
+    },
+    {
+      "word": "faint",
+      "start": 30.86,
+      "end": 31.16,
+      "match": "exact"
+    },
+    {
+      "word": "background",
+      "start": 31.16,
+      "end": 31.46,
+      "match": "exact"
+    },
+    {
+      "word": "textures",
+      "start": 31.46,
+      "end": 31.94,
+      "match": "exact"
+    },
+    {
+      "word": "become",
+      "start": 31.94,
+      "end": 32.22,
+      "match": "exact"
+    },
+    {
+      "word": "legible.",
+      "start": 32.22,
+      "end": 32.6,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "There",
+      "start": 0.0,
+      "end": 0.26
+    },
+    {
+      "word": "is",
+      "start": 0.26,
+      "end": 0.34
+    },
+    {
+      "word": "a",
+      "start": 0.34,
+      "end": 0.42
+    },
+    {
+      "word": "catch,",
+      "start": 0.42,
+      "end": 0.62
+    },
+    {
+      "word": "though.",
+      "start": 0.68,
+      "end": 0.84
+    },
+    {
+      "word": "Well",
+      "start": 0.98,
+      "end": 1.46
+    },
+    {
+      "word": "-trained",
+      "start": 1.46,
+      "end": 1.7
+    },
+    {
+      "word": "neural",
+      "start": 1.7,
+      "end": 1.86
+    },
+    {
+      "word": "networks",
+      "start": 1.86,
+      "end": 2.22
+    },
+    {
+      "word": "are",
+      "start": 2.22,
+      "end": 2.46
+    },
+    {
+      "word": "wildly",
+      "start": 2.46,
+      "end": 2.82
+    },
+    {
+      "word": "overconfident.",
+      "start": 2.82,
+      "end": 3.52
+    },
+    {
+      "word": "On",
+      "start": 3.68,
+      "end": 4.16
+    },
+    {
+      "word": "an",
+      "start": 4.16,
+      "end": 4.28
+    },
+    {
+      "word": "easy",
+      "start": 4.28,
+      "end": 4.48
+    },
+    {
+      "word": "example,",
+      "start": 4.48,
+      "end": 4.86
+    },
+    {
+      "word": "the",
+      "start": 5.08,
+      "end": 5.22
+    },
+    {
+      "word": "raw",
+      "start": 5.22,
+      "end": 5.44
+    },
+    {
+      "word": "logits",
+      "start": 5.44,
+      "end": 5.8
+    },
+    {
+      "word": "before",
+      "start": 5.8,
+      "end": 6.0
+    },
+    {
+      "word": "softmax",
+      "start": 6.0,
+      "end": 6.56
+    },
+    {
+      "word": "might",
+      "start": 6.56,
+      "end": 7.08
+    },
+    {
+      "word": "produce",
+      "start": 7.08,
+      "end": 7.4
+    },
+    {
+      "word": "99",
+      "start": 7.4,
+      "end": 7.76
+    },
+    {
+      "word": ".99",
+      "start": 7.76,
+      "end": 8.4
+    },
+    {
+      "word": "%",
+      "start": 8.4,
+      "end": 8.68
+    },
+    {
+      "word": "for",
+      "start": 8.68,
+      "end": 8.94
+    },
+    {
+      "word": "dog,",
+      "start": 8.94,
+      "end": 9.14
+    },
+    {
+      "word": "squashing",
+      "start": 9.3,
+      "end": 9.88
+    },
+    {
+      "word": "wolf",
+      "start": 9.88,
+      "end": 10.06
+    },
+    {
+      "word": "and",
+      "start": 10.06,
+      "end": 10.2
+    },
+    {
+      "word": "fox",
+      "start": 10.2,
+      "end": 10.4
+    },
+    {
+      "word": "down",
+      "start": 10.4,
+      "end": 10.7
+    },
+    {
+      "word": "into",
+      "start": 10.7,
+      "end": 10.92
+    },
+    {
+      "word": "rounding",
+      "start": 10.92,
+      "end": 11.2
+    },
+    {
+      "word": "noise.",
+      "start": 11.2,
+      "end": 11.46
+    },
+    {
+      "word": "To",
+      "start": 11.8,
+      "end": 12.28
+    },
+    {
+      "word": "rescue",
+      "start": 12.28,
+      "end": 12.54
+    },
+    {
+      "word": "that",
+      "start": 12.54,
+      "end": 12.68
+    },
+    {
+      "word": "signal,",
+      "start": 12.68,
+      "end": 12.96
+    },
+    {
+      "word": "distillation",
+      "start": 13.16,
+      "end": 13.74
+    },
+    {
+      "word": "introduces",
+      "start": 13.74,
+      "end": 14.08
+    },
+    {
+      "word": "a",
+      "start": 14.08,
+      "end": 14.38
+    },
+    {
+      "word": "scaling",
+      "start": 14.38,
+      "end": 14.74
+    },
+    {
+      "word": "knob",
+      "start": 14.74,
+      "end": 14.96
+    },
+    {
+      "word": "called",
+      "start": 14.96,
+      "end": 15.3
+    },
+    {
+      "word": "temperature.",
+      "start": 15.3,
+      "end": 15.66
+    },
+    {
+      "word": "Before",
+      "start": 16.18,
+      "end": 16.66
+    },
+    {
+      "word": "running",
+      "start": 16.66,
+      "end": 16.9
+    },
+    {
+      "word": "softmax,",
+      "start": 16.9,
+      "end": 17.42
+    },
+    {
+      "word": "you",
+      "start": 17.64,
+      "end": 17.92
+    },
+    {
+      "word": "divide",
+      "start": 17.92,
+      "end": 18.1
+    },
+    {
+      "word": "every",
+      "start": 18.1,
+      "end": 18.44
+    },
+    {
+      "word": "raw",
+      "start": 18.44,
+      "end": 18.66
+    },
+    {
+      "word": "logit",
+      "start": 18.66,
+      "end": 19.1
+    },
+    {
+      "word": "by",
+      "start": 19.1,
+      "end": 19.22
+    },
+    {
+      "word": "a",
+      "start": 19.22,
+      "end": 19.36
+    },
+    {
+      "word": "number",
+      "start": 19.36,
+      "end": 19.6
+    },
+    {
+      "word": "greater",
+      "start": 19.6,
+      "end": 19.84
+    },
+    {
+      "word": "than",
+      "start": 19.84,
+      "end": 20.08
+    },
+    {
+      "word": "one,",
+      "start": 20.08,
+      "end": 20.3
+    },
+    {
+      "word": "typically",
+      "start": 20.44,
+      "end": 20.84
+    },
+    {
+      "word": "between",
+      "start": 20.84,
+      "end": 21.12
+    },
+    {
+      "word": "2",
+      "start": 21.12,
+      "end": 21.46
+    },
+    {
+      "word": "and",
+      "start": 21.46,
+      "end": 21.64
+    },
+    {
+      "word": "5.",
+      "start": 21.64,
+      "end": 21.86
+    },
+    {
+      "word": "Raising",
+      "start": 22.32,
+      "end": 22.8
+    },
+    {
+      "word": "the",
+      "start": 22.8,
+      "end": 22.88
+    },
+    {
+      "word": "temperature",
+      "start": 22.88,
+      "end": 23.14
+    },
+    {
+      "word": "softens",
+      "start": 23.14,
+      "end": 23.64
+    },
+    {
+      "word": "the",
+      "start": 23.64,
+      "end": 23.72
+    },
+    {
+      "word": "curve,",
+      "start": 23.72,
+      "end": 23.94
+    },
+    {
+      "word": "lowering",
+      "start": 24.16,
+      "end": 24.58
+    },
+    {
+      "word": "the",
+      "start": 24.58,
+      "end": 24.78
+    },
+    {
+      "word": "dominant",
+      "start": 24.78,
+      "end": 25.04
+    },
+    {
+      "word": "peak",
+      "start": 25.04,
+      "end": 25.3
+    },
+    {
+      "word": "and",
+      "start": 25.3,
+      "end": 25.56
+    },
+    {
+      "word": "lifting",
+      "start": 25.56,
+      "end": 25.8
+    },
+    {
+      "word": "those",
+      "start": 25.8,
+      "end": 25.98
+    },
+    {
+      "word": "buried",
+      "start": 25.98,
+      "end": 26.28
+    },
+    {
+      "word": "runner",
+      "start": 26.28,
+      "end": 26.54
+    },
+    {
+      "word": "-up",
+      "start": 26.54,
+      "end": 26.74
+    },
+    {
+      "word": "classes",
+      "start": 26.74,
+      "end": 27.02
+    },
+    {
+      "word": "back",
+      "start": 27.02,
+      "end": 27.28
+    },
+    {
+      "word": "into",
+      "start": 27.28,
+      "end": 27.48
+    },
+    {
+      "word": "view.",
+      "start": 27.48,
+      "end": 27.68
+    },
+    {
+      "word": "Think",
+      "start": 28.12,
+      "end": 28.6
+    },
+    {
+      "word": "of",
+      "start": 28.6,
+      "end": 28.7
+    },
+    {
+      "word": "it",
+      "start": 28.7,
+      "end": 28.78
+    },
+    {
+      "word": "like",
+      "start": 28.78,
+      "end": 28.9
+    },
+    {
+      "word": "turning",
+      "start": 28.9,
+      "end": 29.12
+    },
+    {
+      "word": "of",
+      "start": 29.12,
+      "end": 29.26
+    },
+    {
+      "word": "contrast",
+      "start": 29.26,
+      "end": 29.64
+    },
+    {
+      "word": "in",
+      "start": 29.64,
+      "end": 29.92
+    },
+    {
+      "word": "a",
+      "start": 29.92,
+      "end": 29.96
+    },
+    {
+      "word": "dim",
+      "start": 29.96,
+      "end": 30.12
+    },
+    {
+      "word": "photograph",
+      "start": 30.12,
+      "end": 30.46
+    },
+    {
+      "word": "so",
+      "start": 30.46,
+      "end": 30.86
+    },
+    {
+      "word": "faint",
+      "start": 30.86,
+      "end": 31.16
+    },
+    {
+      "word": "background",
+      "start": 31.16,
+      "end": 31.46
+    },
+    {
+      "word": "textures",
+      "start": 31.46,
+      "end": 31.94
+    },
+    {
+      "word": "become",
+      "start": 31.94,
+      "end": 32.22
+    },
+    {
+      "word": "legible.",
+      "start": 32.22,
+      "end": 32.6
+    }
+  ]
+}

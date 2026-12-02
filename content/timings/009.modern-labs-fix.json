@@ -1,0 +1,1244 @@
+{
+  "audio": "009.modern-labs-fix.mp3",
+  "paragraph": 9,
+  "text": "Modern labs fix exposure bias with two powerful upgrades: on policy distillation and reverse K L divergence. In on policy training, popularized by methods like Generalized Knowledge Distillation, the student generates its own candidate completions first. Then the teacher steps in as a live grader, scoring the student's actual trajectories so mistakes are corrected exactly where they happen. Pairing that with reverse K L changes the geometry of imitation. Standard forward K L forces a tiny student to cover every possible teacher mode, smearing probability mass across mediocre compromises. Reverse K L is mode seeking. It lets the student lock tightly onto one high quality teacher answer instead of averaging several conflicting styles.",
+  "transcript": "Modern labs fix exposure bias with two powerful upgrades, on-policy distillation and reverse KL divergence. In on-policy training, popularized by methods like generalized knowledge distillation, the student generates its own candidate completions first. Then the teacher steps in as a live grader, scoring the student's actual trajectories so mistakes are corrected exactly where they happen. Pairing that with reverse KL changes the geometry of imitation. Standard forward KL forces a tiny student to cover every possible teacher mode, smearing probability mass across mediocre compromises. Reverse KL is mode-seeking. It lets the student lock tightly onto one high-quality teacher answer instead of averaging several conflicting styles.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 0
+    }
+  ],
+  "duration": 37.56,
+  "failed_words": 0,
+  "failures": [],
+  "extra_heard": [],
+  "words": [
+    {
+      "word": "Modern",
+      "start": 0.0,
+      "end": 0.38,
+      "match": "exact"
+    },
+    {
+      "word": "labs",
+      "start": 0.38,
+      "end": 0.64,
+      "match": "exact"
+    },
+    {
+      "word": "fix",
+      "start": 0.64,
+      "end": 0.92,
+      "match": "exact"
+    },
+    {
+      "word": "exposure",
+      "start": 0.92,
+      "end": 1.3,
+      "match": "exact"
+    },
+    {
+      "word": "bias",
+      "start": 1.3,
+      "end": 1.62,
+      "match": "exact"
+    },
+    {
+      "word": "with",
+      "start": 1.62,
+      "end": 1.98,
+      "match": "exact"
+    },
+    {
+      "word": "two",
+      "start": 1.98,
+      "end": 2.18,
+      "match": "exact"
+    },
+    {
+      "word": "powerful",
+      "start": 2.18,
+      "end": 2.58,
+      "match": "exact"
+    },
+    {
+      "word": "upgrades:",
+      "start": 2.58,
+      "end": 3.0,
+      "match": "exact"
+    },
+    {
+      "word": "on",
+      "start": 3.3,
+      "end": 3.6,
+      "match": "exact"
+    },
+    {
+      "word": "policy",
+      "start": 3.6,
+      "end": 3.94,
+      "match": "exact"
+    },
+    {
+      "word": "distillation",
+      "start": 3.94,
+      "end": 4.52,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 4.52,
+      "end": 4.78,
+      "match": "exact"
+    },
+    {
+      "word": "reverse",
+      "start": 4.78,
+      "end": 5.02,
+      "match": "exact"
+    },
+    {
+      "word": "K",
+      "start": 5.02,
+      "end": 5.17,
+      "match": "exact"
+    },
+    {
+      "word": "L",
+      "start": 5.17,
+      "end": 5.32,
+      "match": "exact"
+    },
+    {
+      "word": "divergence.",
+      "start": 5.32,
+      "end": 5.58,
+      "match": "exact"
+    },
+    {
+      "word": "In",
+      "start": 6.16,
+      "end": 6.74,
+      "match": "exact"
+    },
+    {
+      "word": "on",
+      "start": 6.74,
+      "end": 6.94,
+      "match": "exact"
+    },
+    {
+      "word": "policy",
+      "start": 6.94,
+      "end": 7.22,
+      "match": "exact"
+    },
+    {
+      "word": "training,",
+      "start": 7.22,
+      "end": 7.54,
+      "match": "exact"
+    },
+    {
+      "word": "popularized",
+      "start": 7.76,
+      "end": 8.36,
+      "match": "exact"
+    },
+    {
+      "word": "by",
+      "start": 8.36,
+      "end": 8.52,
+      "match": "exact"
+    },
+    {
+      "word": "methods",
+      "start": 8.52,
+      "end": 8.78,
+      "match": "exact"
+    },
+    {
+      "word": "like",
+      "start": 8.78,
+      "end": 9.02,
+      "match": "exact"
+    },
+    {
+      "word": "Generalized",
+      "start": 9.02,
+      "end": 9.42,
+      "match": "exact"
+    },
+    {
+      "word": "Knowledge",
+      "start": 9.42,
+      "end": 9.8,
+      "match": "exact"
+    },
+    {
+      "word": "Distillation,",
+      "start": 9.8,
+      "end": 10.48,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 10.66,
+      "end": 10.84,
+      "match": "exact"
+    },
+    {
+      "word": "student",
+      "start": 10.84,
+      "end": 11.14,
+      "match": "exact"
+    },
+    {
+      "word": "generates",
+      "start": 11.14,
+      "end": 11.52,
+      "match": "exact"
+    },
+    {
+      "word": "its",
+      "start": 11.52,
+      "end": 11.74,
+      "match": "exact"
+    },
+    {
+      "word": "own",
+      "start": 11.74,
+      "end": 11.9,
+      "match": "exact"
+    },
+    {
+      "word": "candidate",
+      "start": 11.9,
+      "end": 12.28,
+      "match": "exact"
+    },
+    {
+      "word": "completions",
+      "start": 12.28,
+      "end": 12.84,
+      "match": "exact"
+    },
+    {
+      "word": "first.",
+      "start": 12.84,
+      "end": 13.04,
+      "match": "exact"
+    },
+    {
+      "word": "Then",
+      "start": 13.44,
+      "end": 14.02,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 14.02,
+      "end": 14.14,
+      "match": "exact"
+    },
+    {
+      "word": "teacher",
+      "start": 14.14,
+      "end": 14.34,
+      "match": "exact"
+    },
+    {
+      "word": "steps",
+      "start": 14.34,
+      "end": 14.56,
+      "match": "exact"
+    },
+    {
+      "word": "in",
+      "start": 14.56,
+      "end": 14.78,
+      "match": "exact"
+    },
+    {
+      "word": "as",
+      "start": 14.78,
+      "end": 14.92,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 14.92,
+      "end": 14.94,
+      "match": "exact"
+    },
+    {
+      "word": "live",
+      "start": 14.94,
+      "end": 15.12,
+      "match": "exact"
+    },
+    {
+      "word": "grader,",
+      "start": 15.12,
+      "end": 15.44,
+      "match": "exact"
+    },
+    {
+      "word": "scoring",
+      "start": 15.52,
+      "end": 15.82,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 15.82,
+      "end": 16.0,
+      "match": "exact"
+    },
+    {
+      "word": "student's",
+      "start": 16.0,
+      "end": 16.36,
+      "match": "exact"
+    },
+    {
+      "word": "actual",
+      "start": 16.36,
+      "end": 16.58,
+      "match": "exact"
+    },
+    {
+      "word": "trajectories",
+      "start": 16.58,
+      "end": 17.2,
+      "match": "exact"
+    },
+    {
+      "word": "so",
+      "start": 17.2,
+      "end": 17.36,
+      "match": "exact"
+    },
+    {
+      "word": "mistakes",
+      "start": 17.36,
+      "end": 17.58,
+      "match": "exact"
+    },
+    {
+      "word": "are",
+      "start": 17.58,
+      "end": 17.88,
+      "match": "exact"
+    },
+    {
+      "word": "corrected",
+      "start": 17.88,
+      "end": 18.08,
+      "match": "exact"
+    },
+    {
+      "word": "exactly",
+      "start": 18.08,
+      "end": 18.36,
+      "match": "exact"
+    },
+    {
+      "word": "where",
+      "start": 18.36,
+      "end": 18.7,
+      "match": "exact"
+    },
+    {
+      "word": "they",
+      "start": 18.7,
+      "end": 18.82,
+      "match": "exact"
+    },
+    {
+      "word": "happen.",
+      "start": 18.82,
+      "end": 19.08,
+      "match": "exact"
+    },
+    {
+      "word": "Pairing",
+      "start": 19.52,
+      "end": 20.1,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 20.1,
+      "end": 20.2,
+      "match": "exact"
+    },
+    {
+      "word": "with",
+      "start": 20.2,
+      "end": 20.36,
+      "match": "exact"
+    },
+    {
+      "word": "reverse",
+      "start": 20.36,
+      "end": 20.6,
+      "match": "exact"
+    },
+    {
+      "word": "K",
+      "start": 20.6,
+      "end": 20.75,
+      "match": "exact"
+    },
+    {
+      "word": "L",
+      "start": 20.75,
+      "end": 20.9,
+      "match": "exact"
+    },
+    {
+      "word": "changes",
+      "start": 20.9,
+      "end": 21.28,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 21.28,
+      "end": 21.58,
+      "match": "exact"
+    },
+    {
+      "word": "geometry",
+      "start": 21.58,
+      "end": 21.88,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 21.88,
+      "end": 22.2,
+      "match": "exact"
+    },
+    {
+      "word": "imitation.",
+      "start": 22.2,
+      "end": 22.4,
+      "match": "exact"
+    },
+    {
+      "word": "Standard",
+      "start": 22.94,
+      "end": 23.52,
+      "match": "exact"
+    },
+    {
+      "word": "forward",
+      "start": 23.52,
+      "end": 23.8,
+      "match": "exact"
+    },
+    {
+      "word": "K",
+      "start": 23.8,
+      "end": 23.92,
+      "match": "exact"
+    },
+    {
+      "word": "L",
+      "start": 23.92,
+      "end": 24.04,
+      "match": "exact"
+    },
+    {
+      "word": "forces",
+      "start": 24.04,
+      "end": 24.4,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 24.4,
+      "end": 24.62,
+      "match": "exact"
+    },
+    {
+      "word": "tiny",
+      "start": 24.62,
+      "end": 24.84,
+      "match": "exact"
+    },
+    {
+      "word": "student",
+      "start": 24.84,
+      "end": 25.18,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 25.18,
+      "end": 25.36,
+      "match": "exact"
+    },
+    {
+      "word": "cover",
+      "start": 25.36,
+      "end": 25.54,
+      "match": "exact"
+    },
+    {
+      "word": "every",
+      "start": 25.54,
+      "end": 25.8,
+      "match": "exact"
+    },
+    {
+      "word": "possible",
+      "start": 25.8,
+      "end": 26.16,
+      "match": "exact"
+    },
+    {
+      "word": "teacher",
+      "start": 26.16,
+      "end": 26.48,
+      "match": "exact"
+    },
+    {
+      "word": "mode,",
+      "start": 26.48,
+      "end": 26.7,
+      "match": "exact"
+    },
+    {
+      "word": "smearing",
+      "start": 26.86,
+      "end": 27.14,
+      "match": "exact"
+    },
+    {
+      "word": "probability",
+      "start": 27.14,
+      "end": 27.48,
+      "match": "exact"
+    },
+    {
+      "word": "mass",
+      "start": 27.48,
+      "end": 27.88,
+      "match": "exact"
+    },
+    {
+      "word": "across",
+      "start": 27.88,
+      "end": 28.22,
+      "match": "exact"
+    },
+    {
+      "word": "mediocre",
+      "start": 28.22,
+      "end": 28.6,
+      "match": "exact"
+    },
+    {
+      "word": "compromises.",
+      "start": 28.6,
+      "end": 29.32,
+      "match": "exact"
+    },
+    {
+      "word": "Reverse",
+      "start": 30.18,
+      "end": 30.66,
+      "match": "exact"
+    },
+    {
+      "word": "K",
+      "start": 30.66,
+      "end": 30.73,
+      "match": "exact"
+    },
+    {
+      "word": "L",
+      "start": 30.73,
+      "end": 30.8,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 30.8,
+      "end": 31.12,
+      "match": "exact"
+    },
+    {
+      "word": "mode",
+      "start": 31.12,
+      "end": 31.34,
+      "match": "exact"
+    },
+    {
+      "word": "seeking.",
+      "start": 31.34,
+      "end": 31.58,
+      "match": "exact"
+    },
+    {
+      "word": "It",
+      "start": 31.82,
+      "end": 32.3,
+      "match": "exact"
+    },
+    {
+      "word": "lets",
+      "start": 32.3,
+      "end": 32.46,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 32.46,
+      "end": 32.58,
+      "match": "exact"
+    },
+    {
+      "word": "student",
+      "start": 32.58,
+      "end": 32.8,
+      "match": "exact"
+    },
+    {
+      "word": "lock",
+      "start": 32.8,
+      "end": 33.0,
+      "match": "exact"
+    },
+    {
+      "word": "tightly",
+      "start": 33.0,
+      "end": 33.32,
+      "match": "exact"
+    },
+    {
+      "word": "onto",
+      "start": 33.32,
+      "end": 33.54,
+      "match": "exact"
+    },
+    {
+      "word": "one",
+      "start": 33.54,
+      "end": 33.72,
+      "match": "exact"
+    },
+    {
+      "word": "high",
+      "start": 33.72,
+      "end": 33.94,
+      "match": "exact"
+    },
+    {
+      "word": "quality",
+      "start": 33.94,
+      "end": 34.26,
+      "match": "exact"
+    },
+    {
+      "word": "teacher",
+      "start": 34.26,
+      "end": 34.56,
+      "match": "exact"
+    },
+    {
+      "word": "answer",
+      "start": 34.56,
+      "end": 34.82,
+      "match": "exact"
+    },
+    {
+      "word": "instead",
+      "start": 34.82,
+      "end": 35.28,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 35.28,
+      "end": 35.4,
+      "match": "exact"
+    },
+    {
+      "word": "averaging",
+      "start": 35.4,
+      "end": 35.64,
+      "match": "exact"
+    },
+    {
+      "word": "several",
+      "start": 35.64,
+      "end": 36.04,
+      "match": "exact"
+    },
+    {
+      "word": "conflicting",
+      "start": 36.04,
+      "end": 36.44,
+      "match": "exact"
+    },
+    {
+      "word": "styles.",
+      "start": 36.44,
+      "end": 36.78,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "Modern",
+      "start": 0.0,
+      "end": 0.38
+    },
+    {
+      "word": "labs",
+      "start": 0.38,
+      "end": 0.64
+    },
+    {
+      "word": "fix",
+      "start": 0.64,
+      "end": 0.92
+    },
+    {
+      "word": "exposure",
+      "start": 0.92,
+      "end": 1.3
+    },
+    {
+      "word": "bias",
+      "start": 1.3,
+      "end": 1.62
+    },
+    {
+      "word": "with",
+      "start": 1.62,
+      "end": 1.98
+    },
+    {
+      "word": "two",
+      "start": 1.98,
+      "end": 2.18
+    },
+    {
+      "word": "powerful",
+      "start": 2.18,
+      "end": 2.58
+    },
+    {
+      "word": "upgrades,",
+      "start": 2.58,
+      "end": 3.0
+    },
+    {
+      "word": "on",
+      "start": 3.3,
+      "end": 3.6
+    },
+    {
+      "word": "-policy",
+      "start": 3.6,
+      "end": 3.94
+    },
+    {
+      "word": "distillation",
+      "start": 3.94,
+      "end": 4.52
+    },
+    {
+      "word": "and",
+      "start": 4.52,
+      "end": 4.78
+    },
+    {
+      "word": "reverse",
+      "start": 4.78,
+      "end": 5.02
+    },
+    {
+      "word": "KL",
+      "start": 5.02,
+      "end": 5.32
+    },
+    {
+      "word": "divergence.",
+      "start": 5.32,
+      "end": 5.58
+    },
+    {
+      "word": "In",
+      "start": 6.16,
+      "end": 6.74
+    },
+    {
+      "word": "on",
+      "start": 6.74,
+      "end": 6.94
+    },
+    {
+      "word": "-policy",
+      "start": 6.94,
+      "end": 7.22
+    },
+    {
+      "word": "training,",
+      "start": 7.22,
+      "end": 7.54
+    },
+    {
+      "word": "popularized",
+      "start": 7.76,
+      "end": 8.36
+    },
+    {
+      "word": "by",
+      "start": 8.36,
+      "end": 8.52
+    },
+    {
+      "word": "methods",
+      "start": 8.52,
+      "end": 8.78
+    },
+    {
+      "word": "like",
+      "start": 8.78,
+      "end": 9.02
+    },
+    {
+      "word": "generalized",
+      "start": 9.02,
+      "end": 9.42
+    },
+    {
+      "word": "knowledge",
+      "start": 9.42,
+      "end": 9.8
+    },
+    {
+      "word": "distillation,",
+      "start": 9.8,
+      "end": 10.48
+    },
+    {
+      "word": "the",
+      "start": 10.66,
+      "end": 10.84
+    },
+    {
+      "word": "student",
+      "start": 10.84,
+      "end": 11.14
+    },
+    {
+      "word": "generates",
+      "start": 11.14,
+      "end": 11.52
+    },
+    {
+      "word": "its",
+      "start": 11.52,
+      "end": 11.74
+    },
+    {
+      "word": "own",
+      "start": 11.74,
+      "end": 11.9
+    },
+    {
+      "word": "candidate",
+      "start": 11.9,
+      "end": 12.28
+    },
+    {
+      "word": "completions",
+      "start": 12.28,
+      "end": 12.84
+    },
+    {
+      "word": "first.",
+      "start": 12.84,
+      "end": 13.04
+    },
+    {
+      "word": "Then",
+      "start": 13.44,
+      "end": 14.02
+    },
+    {
+      "word": "the",
+      "start": 14.02,
+      "end": 14.14
+    },
+    {
+      "word": "teacher",
+      "start": 14.14,
+      "end": 14.34
+    },
+    {
+      "word": "steps",
+      "start": 14.34,
+      "end": 14.56
+    },
+    {
+      "word": "in",
+      "start": 14.56,
+      "end": 14.78
+    },
+    {
+      "word": "as",
+      "start": 14.78,
+      "end": 14.92
+    },
+    {
+      "word": "a",
+      "start": 14.92,
+      "end": 14.94
+    },
+    {
+      "word": "live",
+      "start": 14.94,
+      "end": 15.12
+    },
+    {
+      "word": "grader,",
+      "start": 15.12,
+      "end": 15.44
+    },
+    {
+      "word": "scoring",
+      "start": 15.52,
+      "end": 15.82
+    },
+    {
+      "word": "the",
+      "start": 15.82,
+      "end": 16.0
+    },
+    {
+      "word": "student's",
+      "start": 16.0,
+      "end": 16.36
+    },
+    {
+      "word": "actual",
+      "start": 16.36,
+      "end": 16.58
+    },
+    {
+      "word": "trajectories",
+      "start": 16.58,
+      "end": 17.2
+    },
+    {
+      "word": "so",
+      "start": 17.2,
+      "end": 17.36
+    },
+    {
+      "word": "mistakes",
+      "start": 17.36,
+      "end": 17.58
+    },
+    {
+      "word": "are",
+      "start": 17.58,
+      "end": 17.88
+    },
+    {
+      "word": "corrected",
+      "start": 17.88,
+      "end": 18.08
+    },
+    {
+      "word": "exactly",
+      "start": 18.08,
+      "end": 18.36
+    },
+    {
+      "word": "where",
+      "start": 18.36,
+      "end": 18.7
+    },
+    {
+      "word": "they",
+      "start": 18.7,
+      "end": 18.82
+    },
+    {
+      "word": "happen.",
+      "start": 18.82,
+      "end": 19.08
+    },
+    {
+      "word": "Pairing",
+      "start": 19.52,
+      "end": 20.1
+    },
+    {
+      "word": "that",
+      "start": 20.1,
+      "end": 20.2
+    },
+    {
+      "word": "with",
+      "start": 20.2,
+      "end": 20.36
+    },
+    {
+      "word": "reverse",
+      "start": 20.36,
+      "end": 20.6
+    },
+    {
+      "word": "KL",
+      "start": 20.6,
+      "end": 20.9
+    },
+    {
+      "word": "changes",
+      "start": 20.9,
+      "end": 21.28
+    },
+    {
+      "word": "the",
+      "start": 21.28,
+      "end": 21.58
+    },
+    {
+      "word": "geometry",
+      "start": 21.58,
+      "end": 21.88
+    },
+    {
+      "word": "of",
+      "start": 21.88,
+      "end": 22.2
+    },
+    {
+      "word": "imitation.",
+      "start": 22.2,
+      "end": 22.4
+    },
+    {
+      "word": "Standard",
+      "start": 22.94,
+      "end": 23.52
+    },
+    {
+      "word": "forward",
+      "start": 23.52,
+      "end": 23.8
+    },
+    {
+      "word": "KL",
+      "start": 23.8,
+      "end": 24.04
+    },
+    {
+      "word": "forces",
+      "start": 24.04,
+      "end": 24.4
+    },
+    {
+      "word": "a",
+      "start": 24.4,
+      "end": 24.62
+    },
+    {
+      "word": "tiny",
+      "start": 24.62,
+      "end": 24.84
+    },
+    {
+      "word": "student",
+      "start": 24.84,
+      "end": 25.18
+    },
+    {
+      "word": "to",
+      "start": 25.18,
+      "end": 25.36
+    },
+    {
+      "word": "cover",
+      "start": 25.36,
+      "end": 25.54
+    },
+    {
+      "word": "every",
+      "start": 25.54,
+      "end": 25.8
+    },
+    {
+      "word": "possible",
+      "start": 25.8,
+      "end": 26.16
+    },
+    {
+      "word": "teacher",
+      "start": 26.16,
+      "end": 26.48
+    },
+    {
+      "word": "mode,",
+      "start": 26.48,
+      "end": 26.7
+    },
+    {
+      "word": "smearing",
+      "start": 26.86,
+      "end": 27.14
+    },
+    {
+      "word": "probability",
+      "start": 27.14,
+      "end": 27.48
+    },
+    {
+      "word": "mass",
+      "start": 27.48,
+      "end": 27.88
+    },
+    {
+      "word": "across",
+      "start": 27.88,
+      "end": 28.22
+    },
+    {
+      "word": "mediocre",
+      "start": 28.22,
+      "end": 28.6
+    },
+    {
+      "word": "compromises.",
+      "start": 28.6,
+      "end": 29.32
+    },
+    {
+      "word": "Reverse",
+      "start": 30.18,
+      "end": 30.66
+    },
+    {
+      "word": "KL",
+      "start": 30.66,
+      "end": 30.8
+    },
+    {
+      "word": "is",
+      "start": 30.8,
+      "end": 31.12
+    },
+    {
+      "word": "mode",
+      "start": 31.12,
+      "end": 31.34
+    },
+    {
+      "word": "-seeking.",
+      "start": 31.34,
+      "end": 31.58
+    },
+    {
+      "word": "It",
+      "start": 31.82,
+      "end": 32.3
+    },
+    {
+      "word": "lets",
+      "start": 32.3,
+      "end": 32.46
+    },
+    {
+      "word": "the",
+      "start": 32.46,
+      "end": 32.58
+    },
+    {
+      "word": "student",
+      "start": 32.58,
+      "end": 32.8
+    },
+    {
+      "word": "lock",
+      "start": 32.8,
+      "end": 33.0
+    },
+    {
+      "word": "tightly",
+      "start": 33.0,
+      "end": 33.32
+    },
+    {
+      "word": "onto",
+      "start": 33.32,
+      "end": 33.54
+    },
+    {
+      "word": "one",
+      "start": 33.54,
+      "end": 33.72
+    },
+    {
+      "word": "high",
+      "start": 33.72,
+      "end": 33.94
+    },
+    {
+      "word": "-quality",
+      "start": 33.94,
+      "end": 34.26
+    },
+    {
+      "word": "teacher",
+      "start": 34.26,
+      "end": 34.56
+    },
+    {
+      "word": "answer",
+      "start": 34.56,
+      "end": 34.82
+    },
+    {
+      "word": "instead",
+      "start": 34.82,
+      "end": 35.28
+    },
+    {
+      "word": "of",
+      "start": 35.28,
+      "end": 35.4
+    },
+    {
+      "word": "averaging",
+      "start": 35.4,
+      "end": 35.64
+    },
+    {
+      "word": "several",
+      "start": 35.64,
+      "end": 36.04
+    },
+    {
+      "word": "conflicting",
+      "start": 36.04,
+      "end": 36.44
+    },
+    {
+      "word": "styles.",
+      "start": 36.44,
+      "end": 36.78
+    }
+  ]
+}

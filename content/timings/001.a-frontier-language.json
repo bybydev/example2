@@ -1,0 +1,1082 @@
+{
+  "audio": "001.a-frontier-language.mp3",
+  "paragraph": 1,
+  "text": "A frontier language model can span hundreds of billions of parameters and require a rack of datacenter accelerators just to answer one question. Yet a model a hundred times smaller can run quietly on a laptop and solve the exact same math puzzle. That leap does not happen by zipping up weights or deleting random layers. It happens through knowledge distillation. Instead of shrinking a giant brain, you train a nimble student to imitate how the giant thinks, guesses, and reasons. Here is how distillation actually works under the hood, and when you should use it.",
+  "transcript": "A frontier language model can span hundreds of billions of parameters and require a rack of data center accelerators just to answer one question. Yet a model a hundred times smaller can run quietly on a laptop and solve the exact same math puzzle. That leap does not happen by zipping up weights or deleting random layers. It happens through knowledge distillation. Instead of shrinking a giant brain, you train a nimble student to imitate how the giant thinks, guesses, and reasons. Here is how distillation actually works under the hood, and when you should use it.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 0
+    }
+  ],
+  "duration": 29.36,
+  "failed_words": 0,
+  "failures": [],
+  "extra_heard": [],
+  "words": [
+    {
+      "word": "A",
+      "start": 0.0,
+      "end": 0.46,
+      "match": "exact"
+    },
+    {
+      "word": "frontier",
+      "start": 0.46,
+      "end": 0.76,
+      "match": "exact"
+    },
+    {
+      "word": "language",
+      "start": 0.76,
+      "end": 1.04,
+      "match": "exact"
+    },
+    {
+      "word": "model",
+      "start": 1.04,
+      "end": 1.38,
+      "match": "exact"
+    },
+    {
+      "word": "can",
+      "start": 1.38,
+      "end": 1.64,
+      "match": "exact"
+    },
+    {
+      "word": "span",
+      "start": 1.64,
+      "end": 1.84,
+      "match": "exact"
+    },
+    {
+      "word": "hundreds",
+      "start": 1.84,
+      "end": 2.28,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 2.28,
+      "end": 2.5,
+      "match": "exact"
+    },
+    {
+      "word": "billions",
+      "start": 2.5,
+      "end": 2.82,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 2.82,
+      "end": 3.1,
+      "match": "exact"
+    },
+    {
+      "word": "parameters",
+      "start": 3.1,
+      "end": 3.38,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 3.38,
+      "end": 3.98,
+      "match": "exact"
+    },
+    {
+      "word": "require",
+      "start": 3.98,
+      "end": 4.24,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 4.24,
+      "end": 4.54,
+      "match": "exact"
+    },
+    {
+      "word": "rack",
+      "start": 4.54,
+      "end": 4.76,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 4.76,
+      "end": 4.98,
+      "match": "exact"
+    },
+    {
+      "word": "datacenter",
+      "start": 4.98,
+      "end": 5.44,
+      "match": "exact"
+    },
+    {
+      "word": "accelerators",
+      "start": 5.44,
+      "end": 6.22,
+      "match": "exact"
+    },
+    {
+      "word": "just",
+      "start": 6.22,
+      "end": 6.48,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 6.48,
+      "end": 6.66,
+      "match": "exact"
+    },
+    {
+      "word": "answer",
+      "start": 6.66,
+      "end": 6.9,
+      "match": "exact"
+    },
+    {
+      "word": "one",
+      "start": 6.9,
+      "end": 7.1,
+      "match": "exact"
+    },
+    {
+      "word": "question.",
+      "start": 7.1,
+      "end": 7.54,
+      "match": "exact"
+    },
+    {
+      "word": "Yet",
+      "start": 7.78,
+      "end": 8.24,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 8.24,
+      "end": 8.34,
+      "match": "exact"
+    },
+    {
+      "word": "model",
+      "start": 8.34,
+      "end": 8.62,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 8.62,
+      "end": 8.76,
+      "match": "exact"
+    },
+    {
+      "word": "hundred",
+      "start": 8.76,
+      "end": 8.92,
+      "match": "exact"
+    },
+    {
+      "word": "times",
+      "start": 8.92,
+      "end": 9.14,
+      "match": "exact"
+    },
+    {
+      "word": "smaller",
+      "start": 9.14,
+      "end": 9.54,
+      "match": "exact"
+    },
+    {
+      "word": "can",
+      "start": 9.54,
+      "end": 9.92,
+      "match": "exact"
+    },
+    {
+      "word": "run",
+      "start": 9.92,
+      "end": 10.08,
+      "match": "exact"
+    },
+    {
+      "word": "quietly",
+      "start": 10.08,
+      "end": 10.46,
+      "match": "exact"
+    },
+    {
+      "word": "on",
+      "start": 10.46,
+      "end": 10.64,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 10.64,
+      "end": 10.72,
+      "match": "exact"
+    },
+    {
+      "word": "laptop",
+      "start": 10.72,
+      "end": 11.04,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 11.04,
+      "end": 11.48,
+      "match": "exact"
+    },
+    {
+      "word": "solve",
+      "start": 11.48,
+      "end": 11.74,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 11.74,
+      "end": 11.96,
+      "match": "exact"
+    },
+    {
+      "word": "exact",
+      "start": 11.96,
+      "end": 12.18,
+      "match": "exact"
+    },
+    {
+      "word": "same",
+      "start": 12.18,
+      "end": 12.5,
+      "match": "exact"
+    },
+    {
+      "word": "math",
+      "start": 12.5,
+      "end": 12.76,
+      "match": "exact"
+    },
+    {
+      "word": "puzzle.",
+      "start": 12.76,
+      "end": 13.06,
+      "match": "exact"
+    },
+    {
+      "word": "That",
+      "start": 13.38,
+      "end": 13.86,
+      "match": "exact"
+    },
+    {
+      "word": "leap",
+      "start": 13.86,
+      "end": 14.1,
+      "match": "exact"
+    },
+    {
+      "word": "does",
+      "start": 14.1,
+      "end": 14.26,
+      "match": "exact"
+    },
+    {
+      "word": "not",
+      "start": 14.26,
+      "end": 14.46,
+      "match": "exact"
+    },
+    {
+      "word": "happen",
+      "start": 14.46,
+      "end": 14.8,
+      "match": "exact"
+    },
+    {
+      "word": "by",
+      "start": 14.8,
+      "end": 14.96,
+      "match": "exact"
+    },
+    {
+      "word": "zipping",
+      "start": 14.96,
+      "end": 15.26,
+      "match": "exact"
+    },
+    {
+      "word": "up",
+      "start": 15.26,
+      "end": 15.4,
+      "match": "exact"
+    },
+    {
+      "word": "weights",
+      "start": 15.4,
+      "end": 15.66,
+      "match": "exact"
+    },
+    {
+      "word": "or",
+      "start": 15.66,
+      "end": 15.82,
+      "match": "exact"
+    },
+    {
+      "word": "deleting",
+      "start": 15.82,
+      "end": 16.04,
+      "match": "exact"
+    },
+    {
+      "word": "random",
+      "start": 16.04,
+      "end": 16.34,
+      "match": "exact"
+    },
+    {
+      "word": "layers.",
+      "start": 16.34,
+      "end": 16.7,
+      "match": "exact"
+    },
+    {
+      "word": "It",
+      "start": 16.96,
+      "end": 17.3,
+      "match": "exact"
+    },
+    {
+      "word": "happens",
+      "start": 17.3,
+      "end": 17.6,
+      "match": "exact"
+    },
+    {
+      "word": "through",
+      "start": 17.6,
+      "end": 17.8,
+      "match": "exact"
+    },
+    {
+      "word": "knowledge",
+      "start": 17.8,
+      "end": 18.16,
+      "match": "exact"
+    },
+    {
+      "word": "distillation.",
+      "start": 18.16,
+      "end": 18.88,
+      "match": "exact"
+    },
+    {
+      "word": "Instead",
+      "start": 19.08,
+      "end": 19.6,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 19.6,
+      "end": 19.82,
+      "match": "exact"
+    },
+    {
+      "word": "shrinking",
+      "start": 19.82,
+      "end": 20.04,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 20.04,
+      "end": 20.26,
+      "match": "exact"
+    },
+    {
+      "word": "giant",
+      "start": 20.26,
+      "end": 20.52,
+      "match": "exact"
+    },
+    {
+      "word": "brain,",
+      "start": 20.52,
+      "end": 20.74,
+      "match": "exact"
+    },
+    {
+      "word": "you",
+      "start": 21.04,
+      "end": 21.34,
+      "match": "exact"
+    },
+    {
+      "word": "train",
+      "start": 21.34,
+      "end": 21.48,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 21.48,
+      "end": 21.64,
+      "match": "exact"
+    },
+    {
+      "word": "nimble",
+      "start": 21.64,
+      "end": 21.92,
+      "match": "exact"
+    },
+    {
+      "word": "student",
+      "start": 21.92,
+      "end": 22.22,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 22.22,
+      "end": 22.42,
+      "match": "exact"
+    },
+    {
+      "word": "imitate",
+      "start": 22.42,
+      "end": 22.64,
+      "match": "exact"
+    },
+    {
+      "word": "how",
+      "start": 22.64,
+      "end": 22.94,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 22.94,
+      "end": 23.08,
+      "match": "exact"
+    },
+    {
+      "word": "giant",
+      "start": 23.08,
+      "end": 23.28,
+      "match": "exact"
+    },
+    {
+      "word": "thinks,",
+      "start": 23.28,
+      "end": 23.66,
+      "match": "exact"
+    },
+    {
+      "word": "guesses,",
+      "start": 23.84,
+      "end": 24.22,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 24.42,
+      "end": 24.56,
+      "match": "exact"
+    },
+    {
+      "word": "reasons.",
+      "start": 24.56,
+      "end": 24.88,
+      "match": "exact"
+    },
+    {
+      "word": "Here",
+      "start": 25.22,
+      "end": 25.74,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 25.74,
+      "end": 25.9,
+      "match": "exact"
+    },
+    {
+      "word": "how",
+      "start": 25.9,
+      "end": 26.0,
+      "match": "exact"
+    },
+    {
+      "word": "distillation",
+      "start": 26.0,
+      "end": 26.54,
+      "match": "exact"
+    },
+    {
+      "word": "actually",
+      "start": 26.54,
+      "end": 26.88,
+      "match": "exact"
+    },
+    {
+      "word": "works",
+      "start": 26.88,
+      "end": 27.22,
+      "match": "exact"
+    },
+    {
+      "word": "under",
+      "start": 27.22,
+      "end": 27.38,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 27.38,
+      "end": 27.52,
+      "match": "exact"
+    },
+    {
+      "word": "hood,",
+      "start": 27.52,
+      "end": 27.72,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 27.84,
+      "end": 28.14,
+      "match": "exact"
+    },
+    {
+      "word": "when",
+      "start": 28.14,
+      "end": 28.24,
+      "match": "exact"
+    },
+    {
+      "word": "you",
+      "start": 28.24,
+      "end": 28.34,
+      "match": "exact"
+    },
+    {
+      "word": "should",
+      "start": 28.34,
+      "end": 28.46,
+      "match": "exact"
+    },
+    {
+      "word": "use",
+      "start": 28.46,
+      "end": 28.66,
+      "match": "exact"
+    },
+    {
+      "word": "it.",
+      "start": 28.66,
+      "end": 28.82,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "A",
+      "start": 0.0,
+      "end": 0.46
+    },
+    {
+      "word": "frontier",
+      "start": 0.46,
+      "end": 0.76
+    },
+    {
+      "word": "language",
+      "start": 0.76,
+      "end": 1.04
+    },
+    {
+      "word": "model",
+      "start": 1.04,
+      "end": 1.38
+    },
+    {
+      "word": "can",
+      "start": 1.38,
+      "end": 1.64
+    },
+    {
+      "word": "span",
+      "start": 1.64,
+      "end": 1.84
+    },
+    {
+      "word": "hundreds",
+      "start": 1.84,
+      "end": 2.28
+    },
+    {
+      "word": "of",
+      "start": 2.28,
+      "end": 2.5
+    },
+    {
+      "word": "billions",
+      "start": 2.5,
+      "end": 2.82
+    },
+    {
+      "word": "of",
+      "start": 2.82,
+      "end": 3.1
+    },
+    {
+      "word": "parameters",
+      "start": 3.1,
+      "end": 3.38
+    },
+    {
+      "word": "and",
+      "start": 3.38,
+      "end": 3.98
+    },
+    {
+      "word": "require",
+      "start": 3.98,
+      "end": 4.24
+    },
+    {
+      "word": "a",
+      "start": 4.24,
+      "end": 4.54
+    },
+    {
+      "word": "rack",
+      "start": 4.54,
+      "end": 4.76
+    },
+    {
+      "word": "of",
+      "start": 4.76,
+      "end": 4.98
+    },
+    {
+      "word": "data",
+      "start": 4.98,
+      "end": 5.16
+    },
+    {
+      "word": "center",
+      "start": 5.16,
+      "end": 5.44
+    },
+    {
+      "word": "accelerators",
+      "start": 5.44,
+      "end": 6.22
+    },
+    {
+      "word": "just",
+      "start": 6.22,
+      "end": 6.48
+    },
+    {
+      "word": "to",
+      "start": 6.48,
+      "end": 6.66
+    },
+    {
+      "word": "answer",
+      "start": 6.66,
+      "end": 6.9
+    },
+    {
+      "word": "one",
+      "start": 6.9,
+      "end": 7.1
+    },
+    {
+      "word": "question.",
+      "start": 7.1,
+      "end": 7.54
+    },
+    {
+      "word": "Yet",
+      "start": 7.78,
+      "end": 8.24
+    },
+    {
+      "word": "a",
+      "start": 8.24,
+      "end": 8.34
+    },
+    {
+      "word": "model",
+      "start": 8.34,
+      "end": 8.62
+    },
+    {
+      "word": "a",
+      "start": 8.62,
+      "end": 8.76
+    },
+    {
+      "word": "hundred",
+      "start": 8.76,
+      "end": 8.92
+    },
+    {
+      "word": "times",
+      "start": 8.92,
+      "end": 9.14
+    },
+    {
+      "word": "smaller",
+      "start": 9.14,
+      "end": 9.54
+    },
+    {
+      "word": "can",
+      "start": 9.54,
+      "end": 9.92
+    },
+    {
+      "word": "run",
+      "start": 9.92,
+      "end": 10.08
+    },
+    {
+      "word": "quietly",
+      "start": 10.08,
+      "end": 10.46
+    },
+    {
+      "word": "on",
+      "start": 10.46,
+      "end": 10.64
+    },
+    {
+      "word": "a",
+      "start": 10.64,
+      "end": 10.72
+    },
+    {
+      "word": "laptop",
+      "start": 10.72,
+      "end": 11.04
+    },
+    {
+      "word": "and",
+      "start": 11.04,
+      "end": 11.48
+    },
+    {
+      "word": "solve",
+      "start": 11.48,
+      "end": 11.74
+    },
+    {
+      "word": "the",
+      "start": 11.74,
+      "end": 11.96
+    },
+    {
+      "word": "exact",
+      "start": 11.96,
+      "end": 12.18
+    },
+    {
+      "word": "same",
+      "start": 12.18,
+      "end": 12.5
+    },
+    {
+      "word": "math",
+      "start": 12.5,
+      "end": 12.76
+    },
+    {
+      "word": "puzzle.",
+      "start": 12.76,
+      "end": 13.06
+    },
+    {
+      "word": "That",
+      "start": 13.38,
+      "end": 13.86
+    },
+    {
+      "word": "leap",
+      "start": 13.86,
+      "end": 14.1
+    },
+    {
+      "word": "does",
+      "start": 14.1,
+      "end": 14.26
+    },
+    {
+      "word": "not",
+      "start": 14.26,
+      "end": 14.46
+    },
+    {
+      "word": "happen",
+      "start": 14.46,
+      "end": 14.8
+    },
+    {
+      "word": "by",
+      "start": 14.8,
+      "end": 14.96
+    },
+    {
+      "word": "zipping",
+      "start": 14.96,
+      "end": 15.26
+    },
+    {
+      "word": "up",
+      "start": 15.26,
+      "end": 15.4
+    },
+    {
+      "word": "weights",
+      "start": 15.4,
+      "end": 15.66
+    },
+    {
+      "word": "or",
+      "start": 15.66,
+      "end": 15.82
+    },
+    {
+      "word": "deleting",
+      "start": 15.82,
+      "end": 16.04
+    },
+    {
+      "word": "random",
+      "start": 16.04,
+      "end": 16.34
+    },
+    {
+      "word": "layers.",
+      "start": 16.34,
+      "end": 16.7
+    },
+    {
+      "word": "It",
+      "start": 16.96,
+      "end": 17.3
+    },
+    {
+      "word": "happens",
+      "start": 17.3,
+      "end": 17.6
+    },
+    {
+      "word": "through",
+      "start": 17.6,
+      "end": 17.8
+    },
+    {
+      "word": "knowledge",
+      "start": 17.8,
+      "end": 18.16
+    },
+    {
+      "word": "distillation.",
+      "start": 18.16,
+      "end": 18.88
+    },
+    {
+      "word": "Instead",
+      "start": 19.08,
+      "end": 19.6
+    },
+    {
+      "word": "of",
+      "start": 19.6,
+      "end": 19.82
+    },
+    {
+      "word": "shrinking",
+      "start": 19.82,
+      "end": 20.04
+    },
+    {
+      "word": "a",
+      "start": 20.04,
+      "end": 20.26
+    },
+    {
+      "word": "giant",
+      "start": 20.26,
+      "end": 20.52
+    },
+    {
+      "word": "brain,",
+      "start": 20.52,
+      "end": 20.74
+    },
+    {
+      "word": "you",
+      "start": 21.04,
+      "end": 21.34
+    },
+    {
+      "word": "train",
+      "start": 21.34,
+      "end": 21.48
+    },
+    {
+      "word": "a",
+      "start": 21.48,
+      "end": 21.64
+    },
+    {
+      "word": "nimble",
+      "start": 21.64,
+      "end": 21.92
+    },
+    {
+      "word": "student",
+      "start": 21.92,
+      "end": 22.22
+    },
+    {
+      "word": "to",
+      "start": 22.22,
+      "end": 22.42
+    },
+    {
+      "word": "imitate",
+      "start": 22.42,
+      "end": 22.64
+    },
+    {
+      "word": "how",
+      "start": 22.64,
+      "end": 22.94
+    },
+    {
+      "word": "the",
+      "start": 22.94,
+      "end": 23.08
+    },
+    {
+      "word": "giant",
+      "start": 23.08,
+      "end": 23.28
+    },
+    {
+      "word": "thinks,",
+      "start": 23.28,
+      "end": 23.66
+    },
+    {
+      "word": "guesses,",
+      "start": 23.84,
+      "end": 24.22
+    },
+    {
+      "word": "and",
+      "start": 24.42,
+      "end": 24.56
+    },
+    {
+      "word": "reasons.",
+      "start": 24.56,
+      "end": 24.88
+    },
+    {
+      "word": "Here",
+      "start": 25.22,
+      "end": 25.74
+    },
+    {
+      "word": "is",
+      "start": 25.74,
+      "end": 25.9
+    },
+    {
+      "word": "how",
+      "start": 25.9,
+      "end": 26.0
+    },
+    {
+      "word": "distillation",
+      "start": 26.0,
+      "end": 26.54
+    },
+    {
+      "word": "actually",
+      "start": 26.54,
+      "end": 26.88
+    },
+    {
+      "word": "works",
+      "start": 26.88,
+      "end": 27.22
+    },
+    {
+      "word": "under",
+      "start": 27.22,
+      "end": 27.38
+    },
+    {
+      "word": "the",
+      "start": 27.38,
+      "end": 27.52
+    },
+    {
+      "word": "hood,",
+      "start": 27.52,
+      "end": 27.72
+    },
+    {
+      "word": "and",
+      "start": 27.84,
+      "end": 28.14
+    },
+    {
+      "word": "when",
+      "start": 28.14,
+      "end": 28.24
+    },
+    {
+      "word": "you",
+      "start": 28.24,
+      "end": 28.34
+    },
+    {
+      "word": "should",
+      "start": 28.34,
+      "end": 28.46
+    },
+    {
+      "word": "use",
+      "start": 28.46,
+      "end": 28.66
+    },
+    {
+      "word": "it.",
+      "start": 28.66,
+      "end": 28.82
+    }
+  ]
+}

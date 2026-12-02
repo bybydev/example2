@@ -1,39 +1,1154 @@
 1
-00:00:00,300 --> 00:00:01,167
-Welcome to this video.
+00:00:00,300 --> 00:00:04,533
+A frontier language model can span hundreds
+of billions of parameters and require
 
 2
-00:00:01,767 --> 00:00:04,333
-Replace this hook paragraph with
-your real opening narration.
+00:00:04,533 --> 00:00:07,833
+a rack of datacenter accelerators
+just to answer one question.
 
 3
-00:00:07,200 --> 00:00:08,167
-Here is the main point.
+00:00:08,067 --> 00:00:12,467
+Yet a model a hundred times smaller can
+run quietly on a laptop and solve the exact
 
 4
-00:00:08,433 --> 00:00:12,733
-Split your script into one paragraph
-per blank line so each paragraph maps to
+00:00:12,467 --> 00:00:13,367
+same math puzzle.
 
 5
-00:00:12,733 --> 00:00:15,467
-one voiceover clip and one
-Whisper timing sidecar.
+00:00:13,667 --> 00:00:17,000
+That leap does not happen by zipping
+up weights or deleting random layers.
 
 6
-00:00:17,067 --> 00:00:18,633
-If this helped, hit like,
+00:00:17,267 --> 00:00:19,167
+It happens through knowledge distillation.
 
 7
-00:00:18,800 --> 00:00:19,900
-subscribe to Spokio Studio,
+00:00:19,367 --> 00:00:21,033
+Instead of shrinking a giant brain,
 
 8
-00:00:20,200 --> 00:00:21,200
-and drop a comment below.
+00:00:21,333 --> 00:00:23,967
+you train a nimble student to
+imitate how the giant thinks,
 
 9
-00:00:21,600 --> 00:00:23,433
-Thanks for watching, and
-see you in the next one.
+00:00:24,133 --> 00:00:25,167
+guesses, and reasons.
+
+10
+00:00:25,533 --> 00:00:28,033
+Here is how distillation
+actually works under the hood,
+
+11
+00:00:28,133 --> 00:00:29,133
+and when you should use it.
+
+12
+00:00:31,967 --> 00:00:33,467
+When engineers need a smaller,
+
+13
+00:00:33,600 --> 00:00:36,333
+faster model, three techniques
+dominate the toolkit.
+
+14
+00:00:37,033 --> 00:00:39,033
+Quantization lowers numerical precision,
+
+15
+00:00:39,300 --> 00:00:42,800
+compressing sixteen bit floating point
+numbers down to eight or four bits so the
+
+16
+00:00:42,800 --> 00:00:44,233
+same network occupies less memory.
+
+17
+00:00:44,900 --> 00:00:47,000
+Pruning takes virtual
+scissors to the neural graph,
+
+18
+00:00:47,267 --> 00:00:50,100
+slicing away redundant connections
+or entire attention heads.
+
+19
+00:00:50,400 --> 00:00:52,500
+Both methods modify an existing giant.
+
+20
+00:00:52,933 --> 00:00:55,233
+Knowledge distillation plays
+a completely different game.
+
+21
+00:00:55,500 --> 00:00:56,667
+You start with a brand new,
+
+22
+00:00:56,800 --> 00:00:59,600
+much smaller architecture and train
+it using the giant as a mentor.
+
+23
+00:01:00,100 --> 00:01:02,033
+Because the student is
+an independent network,
+
+24
+00:01:02,233 --> 00:01:03,400
+you can change layer counts,
+
+25
+00:01:03,633 --> 00:01:05,933
+shrink hidden widths, or even
+switch model families entirely.
+
+26
+00:01:07,467 --> 00:01:09,300
+This idea is not a passing trend.
+
+27
+00:01:09,567 --> 00:01:13,133
+Early ensembles were compressed into
+single networks back in two thousand six,
+
+28
+00:01:13,133 --> 00:01:16,100
+and Geoffrey Hinton popularized
+neural distillation in twenty fifteen.
+
+29
+00:01:16,600 --> 00:01:19,833
+A few years later, Distil Bert
+proved the recipe at language scale,
+
+30
+00:01:20,033 --> 00:01:23,600
+keeping ninety seven percent of Bert
+accuracy while cutting size by forty percent
+
+31
+00:01:23,600 --> 00:01:24,967
+and running sixty percent faster.
+
+32
+00:01:25,600 --> 00:01:28,000
+Today that same philosophy
+powers the fast,
+
+33
+00:01:28,100 --> 00:01:30,100
+affordable tiers
+developers call every day,
+
+34
+00:01:30,200 --> 00:01:33,800
+from Gemini Flash and Claude Haiku to
+compact Llama and Qwen checkpoints.
+
+35
+00:01:33,800 --> 00:01:37,833
+You can even stack distillation with
+quantization afterward for dramatic compound
+
+36
+00:01:37,833 --> 00:01:38,400
+speedups.
+
+37
+00:01:40,367 --> 00:01:43,333
+So what is the student actually
+learning that regular training misses?
+
+38
+00:01:43,900 --> 00:01:46,367
+Imagine classifying a photo
+of a golden retriever.
+
+39
+00:01:46,567 --> 00:01:48,633
+A standard dataset gives you a hard label:
+
+40
+00:01:48,833 --> 00:01:51,500
+one hundred percent dog, and
+zero for every other class.
+
+41
+00:01:51,867 --> 00:01:54,500
+That single spike tells the
+model what the answer is,
+
+42
+00:01:54,600 --> 00:01:56,167
+but nothing about how concepts relate.
+
+43
+00:01:56,567 --> 00:01:58,533
+Now look at a trained teacher instead.
+
+44
+00:01:58,900 --> 00:02:01,200
+Its output layer says
+eighty five percent dog,
+
+45
+00:02:01,367 --> 00:02:03,233
+ten percent wolf, four percent fox,
+
+46
+00:02:03,333 --> 00:02:04,733
+and nearly zero for tractor.
+
+47
+00:02:05,167 --> 00:02:08,733
+Geoffrey Hinton called those tiny
+secondary probabilities dark knowledge.
+
+48
+00:02:08,733 --> 00:02:11,567
+They reveal the hidden similarity
+map inside the teacher,
+
+49
+00:02:11,733 --> 00:02:14,300
+showing what a dog resembles
+and what sits worlds apart.
+
+50
+00:02:15,467 --> 00:02:16,300
+There is a catch, though.
+
+51
+00:02:16,433 --> 00:02:19,000
+Well trained neural networks
+are wildly overconfident.
+
+52
+00:02:19,133 --> 00:02:23,167
+On an easy example, the raw logits
+before softmax might produce ninety nine
+
+53
+00:02:23,167 --> 00:02:24,600
+point nine nine percent for dog,
+
+54
+00:02:24,767 --> 00:02:26,933
+squashing wolf and fox
+down into rounding noise.
+
+55
+00:02:27,267 --> 00:02:31,133
+To rescue that signal, distillation
+introduces a scaling knob called temperature.
+
+56
+00:02:31,633 --> 00:02:35,767
+Before running softmax, you divide every
+raw logit by a number greater than one,
+
+57
+00:02:35,900 --> 00:02:37,333
+typically between two and five.
+
+58
+00:02:37,800 --> 00:02:39,400
+Raising the temperature softens the curve,
+
+59
+00:02:39,633 --> 00:02:42,933
+lowering the dominant peak and lifting
+those buried runner up classes back into
+
+60
+00:02:42,933 --> 00:02:43,133
+view.
+
+61
+00:02:43,600 --> 00:02:46,933
+Think of it like turning up contrast
+in a dim photograph so faint background
+
+62
+00:02:46,933 --> 00:02:48,067
+textures become legible.
+
+63
+00:02:49,467 --> 00:02:52,400
+During training, the student learns
+from two feedback channels at once.
+
+64
+00:02:52,633 --> 00:02:56,067
+The same input passes through both the
+frozen teacher and the active student,
+
+65
+00:02:56,233 --> 00:02:57,833
+each softened with the same temperature.
+
+66
+00:02:58,400 --> 00:03:01,733
+First, a distillation loss measures the
+divergence between their two probability
+
+67
+00:03:01,733 --> 00:03:04,933
+distributions, nudging the student
+to copy the teacher's full geometry.
+
+68
+00:03:05,533 --> 00:03:09,300
+Second, a regular cross entropy loss
+compares the student's crisp predictions
+
+69
+00:03:09,300 --> 00:03:10,767
+against the true dataset labels,
+
+70
+00:03:10,967 --> 00:03:13,033
+preventing it from blindly
+inheriting teacher mistakes.
+
+71
+00:03:14,100 --> 00:03:16,567
+A weighting factor blends
+both objectives together.
+
+72
+00:03:16,867 --> 00:03:19,100
+Notice what happens when you
+scale the gradients properly:
+
+73
+00:03:19,333 --> 00:03:21,500
+the soft targets act
+like a rich regularizer,
+
+74
+00:03:21,600 --> 00:03:24,867
+helping small models generalize far
+better than starting cold on plain data.
+
+75
+00:03:26,833 --> 00:03:30,600
+Copying only the final output probabilities
+works great when teacher and student are
+
+76
+00:03:30,600 --> 00:03:31,167
+close in capacity.
+
+77
+00:03:31,500 --> 00:03:34,300
+But when a massive deep transformer
+teaches a shallow student,
+
+78
+00:03:34,533 --> 00:03:36,867
+the final layer alone can
+be too distant a target.
+
+79
+00:03:37,300 --> 00:03:40,800
+Feature distillation opens the hood and
+aligns internal representations along the
+
+80
+00:03:40,800 --> 00:03:41,000
+way.
+
+81
+00:03:41,267 --> 00:03:43,267
+Instead of judging only the final answer,
+
+82
+00:03:43,600 --> 00:03:46,933
+extra projection bridges match the student's
+intermediate hidden states or attention
+
+83
+00:03:46,933 --> 00:03:49,067
+maps to corresponding
+layers inside the teacher.
+
+84
+00:03:49,267 --> 00:03:52,733
+That is how models like Distil Bert
+align every second teacher layer during
+
+85
+00:03:52,733 --> 00:03:53,167
+pretraining.
+
+86
+00:03:53,967 --> 00:03:56,000
+The student does not just
+mimic the final guess.
+
+87
+00:03:56,200 --> 00:03:58,867
+It learns which tokens deserve
+focus in the middle of the network.
+
+88
+00:03:59,900 --> 00:04:03,233
+With language models, a trickier failure
+mode shows up at generation time.
+
+89
+00:04:03,567 --> 00:04:05,100
+Traditional distillation is offline:
+
+90
+00:04:05,400 --> 00:04:08,700
+the student trains exclusively on prompt
+and response sequences written by the
+
+91
+00:04:08,700 --> 00:04:08,967
+teacher.
+
+92
+00:04:09,300 --> 00:04:12,267
+Everything looks clean while the
+teacher keeps feeding perfect prefixes.
+
+93
+00:04:12,667 --> 00:04:16,200
+Once deployed, however, the student must
+generate text by feeding its own previous
+
+94
+00:04:16,200 --> 00:04:17,067
+tokens back in.
+
+95
+00:04:17,467 --> 00:04:21,367
+One slightly awkward word pushes it into
+unfamiliar territory the teacher never
+
+96
+00:04:21,367 --> 00:04:25,133
+visited during training, and small errors
+snowball into rambling or hallucination.
+
+97
+00:04:25,533 --> 00:04:27,867
+Researchers call this
+mismatch exposure bias.
+
+98
+00:04:28,367 --> 00:04:31,767
+And it gets even worse when the student
+is forced to imitate every stylistic quirk
+
+99
+00:04:31,767 --> 00:04:32,600
+of a much larger model.
+
+100
+00:04:33,833 --> 00:04:36,833
+Modern labs fix exposure bias
+with two powerful upgrades:
+
+101
+00:04:37,133 --> 00:04:39,400
+on policy distillation and
+reverse K L divergence.
+
+102
+00:04:40,000 --> 00:04:43,633
+In on policy training, popularized
+by methods like Generalized Knowledge
+
+103
+00:04:43,633 --> 00:04:46,867
+Distillation, the student generates
+its own candidate completions first.
+
+104
+00:04:47,267 --> 00:04:49,267
+Then the teacher steps
+in as a live grader,
+
+105
+00:04:49,367 --> 00:04:52,533
+scoring the student's actual trajectories
+so mistakes are corrected exactly where
+
+106
+00:04:52,533 --> 00:04:52,900
+they happen.
+
+107
+00:04:53,367 --> 00:04:56,233
+Pairing that with reverse K L
+changes the geometry of imitation.
+
+108
+00:04:56,767 --> 00:05:00,533
+Standard forward K L forces a tiny student
+to cover every possible teacher mode,
+
+109
+00:05:00,700 --> 00:05:03,167
+smearing probability mass
+across mediocre compromises.
+
+110
+00:05:04,000 --> 00:05:05,400
+Reverse K L is mode seeking.
+
+111
+00:05:05,667 --> 00:05:09,233
+It lets the student lock tightly onto one
+high quality teacher answer instead of
+
+112
+00:05:09,233 --> 00:05:10,600
+averaging several conflicting styles.
+
+113
+00:05:12,700 --> 00:05:15,467
+There is a huge practical hurdle
+in the frontier model era.
+
+114
+00:05:15,767 --> 00:05:18,700
+Often you cannot access a
+teacher's raw logits at all.
+
+115
+00:05:18,967 --> 00:05:22,467
+Maybe the teacher sits behind a commercial
+endpoint that only returns text,
+
+116
+00:05:22,667 --> 00:05:25,500
+or maybe teacher and student use
+completely different tokenizers,
+
+117
+00:05:25,767 --> 00:05:28,267
+making token by token
+probability alignment impossible.
+
+118
+00:05:29,033 --> 00:05:32,267
+So modern language distillation
+frequently goes black box,
+
+119
+00:05:32,500 --> 00:05:34,467
+also called sequence level distillation.
+
+120
+00:05:34,967 --> 00:05:37,867
+You feed tens of thousands of
+diverse prompts into the teacher,
+
+121
+00:05:38,067 --> 00:05:39,433
+collect its finished responses,
+
+122
+00:05:39,800 --> 00:05:41,167
+filter out weak or wrong outputs,
+
+123
+00:05:41,167 --> 00:05:45,067
+and train the student with supervised fine
+tuning on that curated synthetic dataset.
+
+124
+00:05:45,467 --> 00:05:47,733
+The teacher's probability vector vanishes,
+
+125
+00:05:47,933 --> 00:05:49,667
+replaced by clean, high signal text.
+
+126
+00:05:50,967 --> 00:05:54,700
+That black box pipeline unlocked a stunning
+breakthrough with reasoning models.
+
+127
+00:05:55,000 --> 00:05:56,800
+When Deep Seek released R one,
+
+128
+00:05:57,033 --> 00:06:00,567
+a massive six hundred seventy one
+billion parameter reasoning giant,
+
+129
+00:06:00,800 --> 00:06:03,500
+they did not just train small
+models on final answers.
+
+130
+00:06:03,733 --> 00:06:07,100
+They captured eight hundred thousand
+full chain of thought trajectories,
+
+131
+00:06:07,200 --> 00:06:08,333
+complete with planning steps,
+
+132
+00:06:08,633 --> 00:06:10,300
+dead ends, and self corrections,
+
+133
+00:06:10,367 --> 00:06:14,600
+then fine tuned open Qwen and Llama
+checkpoints from one point five to seventy
+
+134
+00:06:14,600 --> 00:06:15,300
+billion parameters.
+
+135
+00:06:16,167 --> 00:06:17,600
+The result shocked the field.
+
+136
+00:06:18,367 --> 00:06:21,600
+Distilling those reasoning traces
+outperformed running expensive reinforcement
+
+137
+00:06:21,600 --> 00:06:24,100
+learning directly on the
+small models from scratch.
+
+138
+00:06:24,633 --> 00:06:27,933
+Instead of forcing a tiny network
+to rediscover problem solving alone,
+
+139
+00:06:28,200 --> 00:06:30,833
+the teacher handed over a worked
+textbook of cognitive habits.
+
+140
+00:06:31,667 --> 00:06:33,333
+Even inside frontier AI labs,
+
+141
+00:06:33,633 --> 00:06:36,267
+distillation is the secret engine
+behind the entire product lineup.
+
+142
+00:06:36,733 --> 00:06:40,000
+Frontier teams spend massive compute
+training one flagship monolith,
+
+143
+00:06:40,167 --> 00:06:41,500
+then distill it into fast,
+
+144
+00:06:41,600 --> 00:06:43,433
+low cost workhorses like Gemini Flash,
+
+145
+00:06:43,833 --> 00:06:45,667
+Claude Haiku, and GPT four oh mini.
+
+146
+00:06:45,900 --> 00:06:47,567
+They combine private logit matching,
+
+147
+00:06:47,933 --> 00:06:48,900
+synthetic preference data,
+
+148
+00:06:49,100 --> 00:06:52,867
+and hardware aware architecture tweaks so
+every tier hits a different point on the
+
+149
+00:06:52,867 --> 00:06:53,900
+cost and latency curve.
+
+150
+00:06:54,133 --> 00:06:55,267
+For production engineers,
+
+151
+00:06:55,433 --> 00:06:59,167
+that means ninety percent of daily API
+traffic never needs to touch a giant flagship
+
+152
+00:06:59,167 --> 00:06:59,500
+model.
+
+153
+00:06:59,733 --> 00:07:01,800
+You reserve the heavy
+thinker for hard edge cases,
+
+154
+00:07:01,800 --> 00:07:03,800
+and route routine work
+to its distilled sibling.
+
+155
+00:07:05,567 --> 00:07:06,733
+With gains this dramatic,
+
+156
+00:07:07,033 --> 00:07:09,467
+it is tempting to treat
+distillation as free magic.
+
+157
+00:07:09,800 --> 00:07:10,667
+It is not.
+
+158
+00:07:10,867 --> 00:07:12,433
+First comes the teacher ceiling.
+
+159
+00:07:12,833 --> 00:07:15,333
+Because a student learns by
+imitating teacher outputs,
+
+160
+00:07:15,633 --> 00:07:17,333
+it inherits the teacher's blind spots,
+
+161
+00:07:17,600 --> 00:07:20,567
+factual gaps, and subtle biases
+right alongside its strengths.
+
+162
+00:07:20,867 --> 00:07:24,600
+In pure imitation, the student approaches
+the teacher rather than surpassing it.
+
+163
+00:07:24,800 --> 00:07:25,867
+There are narrow exceptions.
+
+164
+00:07:26,533 --> 00:07:29,600
+Combining an ensemble of diverse
+teachers can beat any single model,
+
+165
+00:07:29,700 --> 00:07:33,633
+and pairing distillation with verifiable
+reinforcement learning lets a smaller model
+
+166
+00:07:33,633 --> 00:07:35,967
+exceed its mentor on
+checkable math or code tasks.
+
+167
+00:07:36,500 --> 00:07:38,300
+Still, without external ground truth,
+
+168
+00:07:38,500 --> 00:07:40,667
+imitation alone cannot
+invent brand new knowledge.
+
+169
+00:07:41,933 --> 00:07:44,067
+The second trap is
+recursive model collapse,
+
+170
+00:07:44,267 --> 00:07:45,733
+nicknamed Habsburg AI.
+
+171
+00:07:46,400 --> 00:07:48,200
+Suppose one model trains a student,
+
+172
+00:07:48,367 --> 00:07:49,800
+a second wave distills from it,
+
+173
+00:07:49,867 --> 00:07:52,867
+and the loop repeats across several
+cycles with no fresh human data.
+
+174
+00:07:53,133 --> 00:07:55,633
+Each pass trims away rare
+facts and edge cases,
+
+175
+00:07:55,900 --> 00:07:57,700
+squeezing outputs into blander averages.
+
+176
+00:07:58,100 --> 00:08:01,567
+After a few generations, variance
+collapses into repetitive mush.
+
+177
+00:08:01,800 --> 00:08:05,667
+That is why strong pipelines blend real
+human writing with deduplication and
+
+178
+00:08:05,667 --> 00:08:06,467
+automated verifiers.
+
+179
+00:08:06,800 --> 00:08:08,400
+Synthetic data is powerful fuel,
+
+180
+00:08:08,600 --> 00:08:10,000
+yet it still needs fresh oxygen.
+
+181
+00:08:11,167 --> 00:08:13,967
+That brings us to the fiercest
+business battle in modern AI:
+
+182
+00:08:14,233 --> 00:08:16,100
+unauthorized API distillation.
+
+183
+00:08:16,400 --> 00:08:19,500
+Training a frontier teacher can cost
+hundreds of millions of dollars,
+
+184
+00:08:19,700 --> 00:08:23,133
+yet harvesting its reasoning traces
+through public endpoints can cost a tiny
+
+185
+00:08:23,133 --> 00:08:23,833
+fraction of that.
+
+186
+00:08:24,200 --> 00:08:28,400
+Most major providers explicitly forbid using
+their outputs to train competing models
+
+187
+00:08:28,400 --> 00:08:29,767
+inside their terms of service.
+
+188
+00:08:30,500 --> 00:08:33,600
+Behind the scenes, labs now
+deploy technical defenses too.
+
+189
+00:08:34,133 --> 00:08:35,433
+They hide raw log probabilities,
+
+190
+00:08:35,967 --> 00:08:38,267
+summarize or mask hidden
+chain of thought tokens,
+
+191
+00:08:38,533 --> 00:08:40,233
+inject subtle statistical watermarks,
+
+192
+00:08:40,233 --> 00:08:42,867
+and monitor accounts for
+automated scraping patterns.
+
+193
+00:08:43,933 --> 00:08:46,833
+Distillation turned intelligence
+into something remarkably portable,
+
+194
+00:08:47,067 --> 00:08:49,867
+and the industry is still rewriting
+the rules around who owns it.
+
+195
+00:08:51,767 --> 00:08:54,600
+As a builder, should you rush to
+distill your own model tomorrow?
+
+196
+00:08:54,967 --> 00:08:55,933
+Usually, no.
+
+197
+00:08:56,300 --> 00:08:59,300
+Treat distillation as the fourth
+rung on an engineering ladder.
+
+198
+00:08:59,900 --> 00:09:03,500
+Start with smart prompting and structured
+outputs on a frontier model to prove
+
+199
+00:09:03,500 --> 00:09:04,433
+product value fast.
+
+200
+00:09:04,900 --> 00:09:08,200
+Add retrieval when your task depends
+on fresh or private company facts.
+
+201
+00:09:08,600 --> 00:09:12,167
+Move to standard fine tuning if you need
+a strict house style or custom schema.
+
+202
+00:09:12,600 --> 00:09:15,433
+Only climb to distillation when
+your prompt already works reliably,
+
+203
+00:09:15,767 --> 00:09:16,867
+your traffic volume is high,
+
+204
+00:09:17,033 --> 00:09:19,633
+and frontier latency or token
+bills start hurting your margins.
+
+205
+00:09:20,500 --> 00:09:22,433
+Distillation optimizes
+a proven capability.
+
+206
+00:09:22,700 --> 00:09:24,600
+It will not rescue a
+vague product requirement.
+
+207
+00:09:26,200 --> 00:09:27,467
+When the use case fits, though,
+
+208
+00:09:27,567 --> 00:09:28,933
+the payoff is massive.
+
+209
+00:09:29,633 --> 00:09:31,533
+Distillation shines brightest on narrow,
+
+210
+00:09:31,667 --> 00:09:34,267
+high volume production tasks
+like intent classification,
+
+211
+00:09:34,800 --> 00:09:36,867
+document extraction, code autocomplete,
+
+212
+00:09:36,933 --> 00:09:37,833
+or SQL generation.
+
+213
+00:09:38,533 --> 00:09:42,467
+You also unlock deployment modes
+a cloud API simply cannot match.
+
+214
+00:09:42,767 --> 00:09:46,267
+A distilled seven or eight billion
+parameter student can run inside a private
+
+215
+00:09:46,267 --> 00:09:48,433
+virtual network, on a
+developer workstation,
+
+216
+00:09:48,667 --> 00:09:52,600
+or directly on edge hardware with zero
+external data leakage and predictable sub
+
+217
+00:09:52,600 --> 00:09:53,167
+second latency.
+
+218
+00:09:54,167 --> 00:09:55,933
+In many enterprise pipelines,
+
+219
+00:09:56,333 --> 00:10:00,300
+swapping a flagship model for a task specific
+distilled student cuts inference costs
+
+220
+00:10:00,300 --> 00:10:03,933
+by ten to thirty times while preserving
+ninety five percent of production quality.
+
+221
+00:10:05,067 --> 00:10:06,200
+If you decide to build one,
+
+222
+00:10:06,300 --> 00:10:08,433
+keep the workflow disciplined
+and grounded in measurement.
+
+223
+00:10:08,767 --> 00:10:13,200
+Step one: assemble a golden evaluation set
+of real production inputs before training
+
+224
+00:10:13,200 --> 00:10:15,367
+anything, so you know what
+good actually looks like.
+
+225
+00:10:15,600 --> 00:10:18,967
+Step two: run your strongest
+teacher over diverse domain prompts,
+
+226
+00:10:19,167 --> 00:10:20,833
+capturing reasoning steps when helpful,
+
+227
+00:10:21,033 --> 00:10:23,400
+and filter ruthlessly
+using schema validators,
+
+228
+00:10:23,533 --> 00:10:25,433
+unit tests, or an independent judge model.
+
+229
+00:10:25,733 --> 00:10:29,633
+Step three: train a compact open weights
+student with supervised fine tuning or
+
+230
+00:10:29,633 --> 00:10:33,200
+LoRA, adding logit or on policy loss
+if you control both checkpoints.
+
+231
+00:10:33,200 --> 00:10:36,367
+Step four: benchmark the student
+against the teacher on accuracy,
+
+232
+00:10:36,633 --> 00:10:40,333
+latency, and unit cost, then promote it
+behind a router that still escalates tricky
+
+233
+00:10:40,333 --> 00:10:40,900
+edge cases.
+
+234
+00:10:42,700 --> 00:10:44,133
+Here is the takeaway to keep in mind.
+
+235
+00:10:44,867 --> 00:10:47,767
+Quantization shrinks precision
+and pruning removes connections,
+
+236
+00:10:48,167 --> 00:10:50,033
+but distillation transfers judgment.
+
+237
+00:10:50,700 --> 00:10:53,133
+Whether it happens through
+temperature softened logits,
+
+238
+00:10:53,333 --> 00:10:54,600
+intermediate attention bridges,
+
+239
+00:10:54,733 --> 00:10:55,900
+or full reasoning traces,
+
+240
+00:10:56,267 --> 00:10:57,700
+the goal is always the same:
+
+241
+00:10:57,967 --> 00:11:02,100
+capture the hard won intuition of a massive
+teacher inside a nimble student that
+
+242
+00:11:02,100 --> 00:11:03,233
+fits your real world budget.
+
+243
+00:11:03,733 --> 00:11:06,533
+Pair strong synthetic
+traces with real human data,
+
+244
+00:11:06,767 --> 00:11:08,967
+verify everything against
+a golden eval set,
+
+245
+00:11:09,133 --> 00:11:12,233
+and you get frontier caliber performance
+without frontier scale bills.
+
+246
+00:11:12,833 --> 00:11:15,367
+That is the real power of AI distillation.
+
+247
+00:11:16,767 --> 00:11:18,367
+If this breakdown made distillation click,
+
+248
+00:11:18,500 --> 00:11:20,033
+hit like, subscribe to Spokio Studio,
+
+249
+00:11:20,400 --> 00:11:23,267
+and drop a comment telling me which
+model or task you would distill first.
+
+250
+00:11:23,600 --> 00:11:24,600
+Thanks so much for watching,
+
+251
+00:11:24,733 --> 00:11:25,933
+and I will see you in the next one.

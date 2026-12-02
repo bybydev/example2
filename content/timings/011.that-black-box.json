@@ -1,0 +1,1281 @@
+{
+  "audio": "011.that-black-box.mp3",
+  "paragraph": 11,
+  "text": "That black box pipeline unlocked a stunning breakthrough with reasoning models. When Deep Seek released R one, a massive six hundred seventy one billion parameter reasoning giant, they did not just train small models on final answers. They captured eight hundred thousand full chain of thought trajectories, complete with planning steps, dead ends, and self corrections, then fine tuned open Qwen and Llama checkpoints from one point five to seventy billion parameters. The result shocked the field. Distilling those reasoning traces outperformed running expensive reinforcement learning directly on the small models from scratch. Instead of forcing a tiny network to rediscover problem solving alone, the teacher handed over a worked textbook of cognitive habits.",
+  "transcript": "That black box pipeline unlocked a stunning breakthrough with reasoning models. When DeepSeq released R1, a massive 671 billion parameter reasoning giant, they did not just train small models on final answers. They captured 800,000 full chain of thought trajectories, complete with planning steps, dead ends, and self-corrections, then fine-tuned open QAN and LAMA checkpoints from 1.5 to 70 billion parameters. The result shocked the field. Distilling those reasoning traces outperformed running expensive reinforcement learning directly on the small models from scratch. Instead of forcing a tiny network to rediscover problem-solving alone, the teacher handed over a worked textbook of cognitive habits.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 5
+    }
+  ],
+  "duration": 40.0,
+  "failed_words": 5,
+  "failures": [
+    {
+      "index": 12,
+      "word": "Deep",
+      "match": "approx",
+      "heard": "DeepSeq",
+      "start": 4.64
+    },
+    {
+      "index": 13,
+      "word": "Seek",
+      "match": "approx",
+      "heard": "DeepSeq",
+      "start": 4.87
+    },
+    {
+      "index": 60,
+      "word": "Qwen",
+      "match": "approx",
+      "heard": "QAN",
+      "start": 20.7
+    },
+    {
+      "index": 62,
+      "word": "Llama",
+      "match": "approx",
+      "heard": "LAMA",
+      "start": 21.3
+    },
+    {
+      "index": 66,
+      "word": "point",
+      "match": "interpolated",
+      "heard": "",
+      "start": 22.38
+    }
+  ],
+  "extra_heard": [],
+  "words": [
+    {
+      "word": "That",
+      "start": 0.0,
+      "end": 0.28,
+      "match": "exact"
+    },
+    {
+      "word": "black",
+      "start": 0.28,
+      "end": 0.5,
+      "match": "exact"
+    },
+    {
+      "word": "box",
+      "start": 0.5,
+      "end": 0.78,
+      "match": "exact"
+    },
+    {
+      "word": "pipeline",
+      "start": 0.78,
+      "end": 1.16,
+      "match": "exact"
+    },
+    {
+      "word": "unlocked",
+      "start": 1.16,
+      "end": 1.74,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 1.74,
+      "end": 1.98,
+      "match": "exact"
+    },
+    {
+      "word": "stunning",
+      "start": 1.98,
+      "end": 2.36,
+      "match": "exact"
+    },
+    {
+      "word": "breakthrough",
+      "start": 2.36,
+      "end": 2.82,
+      "match": "exact"
+    },
+    {
+      "word": "with",
+      "start": 2.82,
+      "end": 3.1,
+      "match": "exact"
+    },
+    {
+      "word": "reasoning",
+      "start": 3.1,
+      "end": 3.38,
+      "match": "exact"
+    },
+    {
+      "word": "models.",
+      "start": 3.38,
+      "end": 3.74,
+      "match": "exact"
+    },
+    {
+      "word": "When",
+      "start": 4.04,
+      "end": 4.64,
+      "match": "exact"
+    },
+    {
+      "word": "Deep",
+      "start": 4.64,
+      "end": 4.87,
+      "match": "approx",
+      "heard": "DeepSeq"
+    },
+    {
+      "word": "Seek",
+      "start": 4.87,
+      "end": 5.1,
+      "match": "approx",
+      "heard": "DeepSeq"
+    },
+    {
+      "word": "released",
+      "start": 5.1,
+      "end": 5.34,
+      "match": "exact"
+    },
+    {
+      "word": "R",
+      "start": 5.34,
+      "end": 5.58,
+      "match": "exact"
+    },
+    {
+      "word": "one,",
+      "start": 5.58,
+      "end": 5.82,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 6.06,
+      "end": 6.36,
+      "match": "exact"
+    },
+    {
+      "word": "massive",
+      "start": 6.36,
+      "end": 6.78,
+      "match": "exact"
+    },
+    {
+      "word": "six",
+      "start": 6.78,
+      "end": 6.88,
+      "match": "exact"
+    },
+    {
+      "word": "hundred",
+      "start": 6.88,
+      "end": 7.58,
+      "match": "exact"
+    },
+    {
+      "word": "seventy",
+      "start": 7.58,
+      "end": 7.78,
+      "match": "exact"
+    },
+    {
+      "word": "one",
+      "start": 7.78,
+      "end": 7.88,
+      "match": "exact"
+    },
+    {
+      "word": "billion",
+      "start": 7.88,
+      "end": 8.26,
+      "match": "exact"
+    },
+    {
+      "word": "parameter",
+      "start": 8.26,
+      "end": 8.62,
+      "match": "exact"
+    },
+    {
+      "word": "reasoning",
+      "start": 8.62,
+      "end": 9.16,
+      "match": "exact"
+    },
+    {
+      "word": "giant,",
+      "start": 9.16,
+      "end": 9.6,
+      "match": "exact"
+    },
+    {
+      "word": "they",
+      "start": 9.84,
+      "end": 10.2,
+      "match": "exact"
+    },
+    {
+      "word": "did",
+      "start": 10.2,
+      "end": 10.32,
+      "match": "exact"
+    },
+    {
+      "word": "not",
+      "start": 10.32,
+      "end": 10.5,
+      "match": "exact"
+    },
+    {
+      "word": "just",
+      "start": 10.5,
+      "end": 10.7,
+      "match": "exact"
+    },
+    {
+      "word": "train",
+      "start": 10.7,
+      "end": 11.02,
+      "match": "exact"
+    },
+    {
+      "word": "small",
+      "start": 11.02,
+      "end": 11.34,
+      "match": "exact"
+    },
+    {
+      "word": "models",
+      "start": 11.34,
+      "end": 11.72,
+      "match": "exact"
+    },
+    {
+      "word": "on",
+      "start": 11.72,
+      "end": 11.9,
+      "match": "exact"
+    },
+    {
+      "word": "final",
+      "start": 11.9,
+      "end": 12.2,
+      "match": "exact"
+    },
+    {
+      "word": "answers.",
+      "start": 12.2,
+      "end": 12.52,
+      "match": "exact"
+    },
+    {
+      "word": "They",
+      "start": 12.78,
+      "end": 13.34,
+      "match": "exact"
+    },
+    {
+      "word": "captured",
+      "start": 13.34,
+      "end": 13.7,
+      "match": "exact"
+    },
+    {
+      "word": "eight",
+      "start": 13.7,
+      "end": 13.756,
+      "match": "exact"
+    },
+    {
+      "word": "hundred",
+      "start": 13.756,
+      "end": 14.15,
+      "match": "exact"
+    },
+    {
+      "word": "thousand",
+      "start": 14.15,
+      "end": 14.6,
+      "match": "exact"
+    },
+    {
+      "word": "full",
+      "start": 14.6,
+      "end": 14.86,
+      "match": "exact"
+    },
+    {
+      "word": "chain",
+      "start": 14.86,
+      "end": 15.08,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 15.08,
+      "end": 15.28,
+      "match": "exact"
+    },
+    {
+      "word": "thought",
+      "start": 15.28,
+      "end": 15.46,
+      "match": "exact"
+    },
+    {
+      "word": "trajectories,",
+      "start": 15.46,
+      "end": 16.14,
+      "match": "exact"
+    },
+    {
+      "word": "complete",
+      "start": 16.24,
+      "end": 16.64,
+      "match": "exact"
+    },
+    {
+      "word": "with",
+      "start": 16.64,
+      "end": 16.84,
+      "match": "exact"
+    },
+    {
+      "word": "planning",
+      "start": 16.84,
+      "end": 17.1,
+      "match": "exact"
+    },
+    {
+      "word": "steps,",
+      "start": 17.1,
+      "end": 17.38,
+      "match": "exact"
+    },
+    {
+      "word": "dead",
+      "start": 17.68,
+      "end": 17.86,
+      "match": "exact"
+    },
+    {
+      "word": "ends,",
+      "start": 17.86,
+      "end": 18.2,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 18.34,
+      "end": 18.54,
+      "match": "exact"
+    },
+    {
+      "word": "self",
+      "start": 18.54,
+      "end": 18.72,
+      "match": "exact"
+    },
+    {
+      "word": "corrections,",
+      "start": 18.72,
+      "end": 19.32,
+      "match": "exact"
+    },
+    {
+      "word": "then",
+      "start": 19.4,
+      "end": 19.78,
+      "match": "exact"
+    },
+    {
+      "word": "fine",
+      "start": 19.78,
+      "end": 20.1,
+      "match": "exact"
+    },
+    {
+      "word": "tuned",
+      "start": 20.1,
+      "end": 20.46,
+      "match": "exact"
+    },
+    {
+      "word": "open",
+      "start": 20.46,
+      "end": 20.7,
+      "match": "exact"
+    },
+    {
+      "word": "Qwen",
+      "start": 20.7,
+      "end": 21.08,
+      "match": "approx",
+      "heard": "QAN"
+    },
+    {
+      "word": "and",
+      "start": 21.08,
+      "end": 21.3,
+      "match": "exact"
+    },
+    {
+      "word": "Llama",
+      "start": 21.3,
+      "end": 21.52,
+      "match": "approx",
+      "heard": "LAMA"
+    },
+    {
+      "word": "checkpoints",
+      "start": 21.52,
+      "end": 22.0,
+      "match": "exact"
+    },
+    {
+      "word": "from",
+      "start": 22.0,
+      "end": 22.26,
+      "match": "exact"
+    },
+    {
+      "word": "one",
+      "start": 22.26,
+      "end": 22.38,
+      "match": "exact"
+    },
+    {
+      "word": "point",
+      "start": 22.38,
+      "end": 22.38,
+      "match": "interpolated",
+      "heard": ""
+    },
+    {
+      "word": "five",
+      "start": 22.38,
+      "end": 22.94,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 22.94,
+      "end": 23.34,
+      "match": "exact"
+    },
+    {
+      "word": "seventy",
+      "start": 23.34,
+      "end": 23.62,
+      "match": "exact"
+    },
+    {
+      "word": "billion",
+      "start": 23.62,
+      "end": 23.96,
+      "match": "exact"
+    },
+    {
+      "word": "parameters.",
+      "start": 23.96,
+      "end": 24.34,
+      "match": "exact"
+    },
+    {
+      "word": "The",
+      "start": 25.21,
+      "end": 25.52,
+      "match": "exact"
+    },
+    {
+      "word": "result",
+      "start": 25.52,
+      "end": 25.78,
+      "match": "exact"
+    },
+    {
+      "word": "shocked",
+      "start": 25.78,
+      "end": 26.14,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 26.14,
+      "end": 26.38,
+      "match": "exact"
+    },
+    {
+      "word": "field.",
+      "start": 26.38,
+      "end": 26.64,
+      "match": "exact"
+    },
+    {
+      "word": "Distilling",
+      "start": 27.4,
+      "end": 27.94,
+      "match": "exact"
+    },
+    {
+      "word": "those",
+      "start": 27.94,
+      "end": 28.12,
+      "match": "exact"
+    },
+    {
+      "word": "reasoning",
+      "start": 28.12,
+      "end": 28.46,
+      "match": "exact"
+    },
+    {
+      "word": "traces",
+      "start": 28.46,
+      "end": 28.72,
+      "match": "exact"
+    },
+    {
+      "word": "outperformed",
+      "start": 28.72,
+      "end": 29.62,
+      "match": "exact"
+    },
+    {
+      "word": "running",
+      "start": 29.62,
+      "end": 29.8,
+      "match": "exact"
+    },
+    {
+      "word": "expensive",
+      "start": 29.8,
+      "end": 30.16,
+      "match": "exact"
+    },
+    {
+      "word": "reinforcement",
+      "start": 30.16,
+      "end": 30.62,
+      "match": "exact"
+    },
+    {
+      "word": "learning",
+      "start": 30.62,
+      "end": 31.16,
+      "match": "exact"
+    },
+    {
+      "word": "directly",
+      "start": 31.16,
+      "end": 31.74,
+      "match": "exact"
+    },
+    {
+      "word": "on",
+      "start": 31.74,
+      "end": 32.04,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 32.04,
+      "end": 32.14,
+      "match": "exact"
+    },
+    {
+      "word": "small",
+      "start": 32.14,
+      "end": 32.34,
+      "match": "exact"
+    },
+    {
+      "word": "models",
+      "start": 32.34,
+      "end": 32.72,
+      "match": "exact"
+    },
+    {
+      "word": "from",
+      "start": 32.72,
+      "end": 32.88,
+      "match": "exact"
+    },
+    {
+      "word": "scratch.",
+      "start": 32.88,
+      "end": 33.14,
+      "match": "exact"
+    },
+    {
+      "word": "Instead",
+      "start": 33.68,
+      "end": 34.22,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 34.22,
+      "end": 34.44,
+      "match": "exact"
+    },
+    {
+      "word": "forcing",
+      "start": 34.44,
+      "end": 34.7,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 34.7,
+      "end": 34.88,
+      "match": "exact"
+    },
+    {
+      "word": "tiny",
+      "start": 34.88,
+      "end": 35.08,
+      "match": "exact"
+    },
+    {
+      "word": "network",
+      "start": 35.08,
+      "end": 35.42,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 35.42,
+      "end": 35.64,
+      "match": "exact"
+    },
+    {
+      "word": "rediscover",
+      "start": 35.64,
+      "end": 36.02,
+      "match": "exact"
+    },
+    {
+      "word": "problem",
+      "start": 36.02,
+      "end": 36.38,
+      "match": "exact"
+    },
+    {
+      "word": "solving",
+      "start": 36.38,
+      "end": 36.78,
+      "match": "exact"
+    },
+    {
+      "word": "alone,",
+      "start": 36.78,
+      "end": 36.96,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 37.24,
+      "end": 37.52,
+      "match": "exact"
+    },
+    {
+      "word": "teacher",
+      "start": 37.52,
+      "end": 37.76,
+      "match": "exact"
+    },
+    {
+      "word": "handed",
+      "start": 37.76,
+      "end": 38.02,
+      "match": "exact"
+    },
+    {
+      "word": "over",
+      "start": 38.02,
+      "end": 38.32,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 38.32,
+      "end": 38.5,
+      "match": "exact"
+    },
+    {
+      "word": "worked",
+      "start": 38.5,
+      "end": 38.7,
+      "match": "exact"
+    },
+    {
+      "word": "textbook",
+      "start": 38.7,
+      "end": 39.02,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 39.02,
+      "end": 39.38,
+      "match": "exact"
+    },
+    {
+      "word": "cognitive",
+      "start": 39.38,
+      "end": 39.62,
+      "match": "exact"
+    },
+    {
+      "word": "habits.",
+      "start": 39.62,
+      "end": 39.86,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "That",
+      "start": 0.0,
+      "end": 0.28
+    },
+    {
+      "word": "black",
+      "start": 0.28,
+      "end": 0.5
+    },
+    {
+      "word": "box",
+      "start": 0.5,
+      "end": 0.78
+    },
+    {
+      "word": "pipeline",
+      "start": 0.78,
+      "end": 1.16
+    },
+    {
+      "word": "unlocked",
+      "start": 1.16,
+      "end": 1.74
+    },
+    {
+      "word": "a",
+      "start": 1.74,
+      "end": 1.98
+    },
+    {
+      "word": "stunning",
+      "start": 1.98,
+      "end": 2.36
+    },
+    {
+      "word": "breakthrough",
+      "start": 2.36,
+      "end": 2.82
+    },
+    {
+      "word": "with",
+      "start": 2.82,
+      "end": 3.1
+    },
+    {
+      "word": "reasoning",
+      "start": 3.1,
+      "end": 3.38
+    },
+    {
+      "word": "models.",
+      "start": 3.38,
+      "end": 3.74
+    },
+    {
+      "word": "When",
+      "start": 4.04,
+      "end": 4.64
+    },
+    {
+      "word": "DeepSeq",
+      "start": 4.64,
+      "end": 5.1
+    },
+    {
+      "word": "released",
+      "start": 5.1,
+      "end": 5.34
+    },
+    {
+      "word": "R1,",
+      "start": 5.34,
+      "end": 5.82
+    },
+    {
+      "word": "a",
+      "start": 6.06,
+      "end": 6.36
+    },
+    {
+      "word": "massive",
+      "start": 6.36,
+      "end": 6.78
+    },
+    {
+      "word": "671",
+      "start": 6.78,
+      "end": 7.88
+    },
+    {
+      "word": "billion",
+      "start": 7.88,
+      "end": 8.26
+    },
+    {
+      "word": "parameter",
+      "start": 8.26,
+      "end": 8.62
+    },
+    {
+      "word": "reasoning",
+      "start": 8.62,
+      "end": 9.16
+    },
+    {
+      "word": "giant,",
+      "start": 9.16,
+      "end": 9.6
+    },
+    {
+      "word": "they",
+      "start": 9.84,
+      "end": 10.2
+    },
+    {
+      "word": "did",
+      "start": 10.2,
+      "end": 10.32
+    },
+    {
+      "word": "not",
+      "start": 10.32,
+      "end": 10.5
+    },
+    {
+      "word": "just",
+      "start": 10.5,
+      "end": 10.7
+    },
+    {
+      "word": "train",
+      "start": 10.7,
+      "end": 11.02
+    },
+    {
+      "word": "small",
+      "start": 11.02,
+      "end": 11.34
+    },
+    {
+      "word": "models",
+      "start": 11.34,
+      "end": 11.72
+    },
+    {
+      "word": "on",
+      "start": 11.72,
+      "end": 11.9
+    },
+    {
+      "word": "final",
+      "start": 11.9,
+      "end": 12.2
+    },
+    {
+      "word": "answers.",
+      "start": 12.2,
+      "end": 12.52
+    },
+    {
+      "word": "They",
+      "start": 12.78,
+      "end": 13.34
+    },
+    {
+      "word": "captured",
+      "start": 13.34,
+      "end": 13.7
+    },
+    {
+      "word": "800",
+      "start": 13.7,
+      "end": 14.02
+    },
+    {
+      "word": ",000",
+      "start": 14.02,
+      "end": 14.6
+    },
+    {
+      "word": "full",
+      "start": 14.6,
+      "end": 14.86
+    },
+    {
+      "word": "chain",
+      "start": 14.86,
+      "end": 15.08
+    },
+    {
+      "word": "of",
+      "start": 15.08,
+      "end": 15.28
+    },
+    {
+      "word": "thought",
+      "start": 15.28,
+      "end": 15.46
+    },
+    {
+      "word": "trajectories,",
+      "start": 15.46,
+      "end": 16.14
+    },
+    {
+      "word": "complete",
+      "start": 16.24,
+      "end": 16.64
+    },
+    {
+      "word": "with",
+      "start": 16.64,
+      "end": 16.84
+    },
+    {
+      "word": "planning",
+      "start": 16.84,
+      "end": 17.1
+    },
+    {
+      "word": "steps,",
+      "start": 17.1,
+      "end": 17.38
+    },
+    {
+      "word": "dead",
+      "start": 17.68,
+      "end": 17.86
+    },
+    {
+      "word": "ends,",
+      "start": 17.86,
+      "end": 18.2
+    },
+    {
+      "word": "and",
+      "start": 18.34,
+      "end": 18.54
+    },
+    {
+      "word": "self",
+      "start": 18.54,
+      "end": 18.72
+    },
+    {
+      "word": "-corrections,",
+      "start": 18.72,
+      "end": 19.32
+    },
+    {
+      "word": "then",
+      "start": 19.4,
+      "end": 19.78
+    },
+    {
+      "word": "fine",
+      "start": 19.78,
+      "end": 20.1
+    },
+    {
+      "word": "-tuned",
+      "start": 20.1,
+      "end": 20.46
+    },
+    {
+      "word": "open",
+      "start": 20.46,
+      "end": 20.7
+    },
+    {
+      "word": "QAN",
+      "start": 20.7,
+      "end": 21.08
+    },
+    {
+      "word": "and",
+      "start": 21.08,
+      "end": 21.3
+    },
+    {
+      "word": "LAMA",
+      "start": 21.3,
+      "end": 21.52
+    },
+    {
+      "word": "checkpoints",
+      "start": 21.52,
+      "end": 22.0
+    },
+    {
+      "word": "from",
+      "start": 22.0,
+      "end": 22.26
+    },
+    {
+      "word": "1",
+      "start": 22.26,
+      "end": 22.38
+    },
+    {
+      "word": ".5",
+      "start": 22.38,
+      "end": 22.94
+    },
+    {
+      "word": "to",
+      "start": 22.94,
+      "end": 23.34
+    },
+    {
+      "word": "70",
+      "start": 23.34,
+      "end": 23.62
+    },
+    {
+      "word": "billion",
+      "start": 23.62,
+      "end": 23.96
+    },
+    {
+      "word": "parameters.",
+      "start": 23.96,
+      "end": 24.34
+    },
+    {
+      "word": "The",
+      "start": 25.21,
+      "end": 25.52
+    },
+    {
+      "word": "result",
+      "start": 25.52,
+      "end": 25.78
+    },
+    {
+      "word": "shocked",
+      "start": 25.78,
+      "end": 26.14
+    },
+    {
+      "word": "the",
+      "start": 26.14,
+      "end": 26.38
+    },
+    {
+      "word": "field.",
+      "start": 26.38,
+      "end": 26.64
+    },
+    {
+      "word": "Distilling",
+      "start": 27.4,
+      "end": 27.94
+    },
+    {
+      "word": "those",
+      "start": 27.94,
+      "end": 28.12
+    },
+    {
+      "word": "reasoning",
+      "start": 28.12,
+      "end": 28.46
+    },
+    {
+      "word": "traces",
+      "start": 28.46,
+      "end": 28.72
+    },
+    {
+      "word": "outperformed",
+      "start": 28.72,
+      "end": 29.62
+    },
+    {
+      "word": "running",
+      "start": 29.62,
+      "end": 29.8
+    },
+    {
+      "word": "expensive",
+      "start": 29.8,
+      "end": 30.16
+    },
+    {
+      "word": "reinforcement",
+      "start": 30.16,
+      "end": 30.62
+    },
+    {
+      "word": "learning",
+      "start": 30.62,
+      "end": 31.16
+    },
+    {
+      "word": "directly",
+      "start": 31.16,
+      "end": 31.74
+    },
+    {
+      "word": "on",
+      "start": 31.74,
+      "end": 32.04
+    },
+    {
+      "word": "the",
+      "start": 32.04,
+      "end": 32.14
+    },
+    {
+      "word": "small",
+      "start": 32.14,
+      "end": 32.34
+    },
+    {
+      "word": "models",
+      "start": 32.34,
+      "end": 32.72
+    },
+    {
+      "word": "from",
+      "start": 32.72,
+      "end": 32.88
+    },
+    {
+      "word": "scratch.",
+      "start": 32.88,
+      "end": 33.14
+    },
+    {
+      "word": "Instead",
+      "start": 33.68,
+      "end": 34.22
+    },
+    {
+      "word": "of",
+      "start": 34.22,
+      "end": 34.44
+    },
+    {
+      "word": "forcing",
+      "start": 34.44,
+      "end": 34.7
+    },
+    {
+      "word": "a",
+      "start": 34.7,
+      "end": 34.88
+    },
+    {
+      "word": "tiny",
+      "start": 34.88,
+      "end": 35.08
+    },
+    {
+      "word": "network",
+      "start": 35.08,
+      "end": 35.42
+    },
+    {
+      "word": "to",
+      "start": 35.42,
+      "end": 35.64
+    },
+    {
+      "word": "rediscover",
+      "start": 35.64,
+      "end": 36.02
+    },
+    {
+      "word": "problem",
+      "start": 36.02,
+      "end": 36.38
+    },
+    {
+      "word": "-solving",
+      "start": 36.38,
+      "end": 36.78
+    },
+    {
+      "word": "alone,",
+      "start": 36.78,
+      "end": 36.96
+    },
+    {
+      "word": "the",
+      "start": 37.24,
+      "end": 37.52
+    },
+    {
+      "word": "teacher",
+      "start": 37.52,
+      "end": 37.76
+    },
+    {
+      "word": "handed",
+      "start": 37.76,
+      "end": 38.02
+    },
+    {
+      "word": "over",
+      "start": 38.02,
+      "end": 38.32
+    },
+    {
+      "word": "a",
+      "start": 38.32,
+      "end": 38.5
+    },
+    {
+      "word": "worked",
+      "start": 38.5,
+      "end": 38.7
+    },
+    {
+      "word": "textbook",
+      "start": 38.7,
+      "end": 39.02
+    },
+    {
+      "word": "of",
+      "start": 39.02,
+      "end": 39.38
+    },
+    {
+      "word": "cognitive",
+      "start": 39.38,
+      "end": 39.62
+    },
+    {
+      "word": "habits.",
+      "start": 39.62,
+      "end": 39.86
+    }
+  ]
+}

@@ -1,0 +1,1213 @@
+{
+  "audio": "007.copying-only-the.mp3",
+  "paragraph": 7,
+  "text": "Copying only the final output probabilities works great when teacher and student are close in capacity. But when a massive deep transformer teaches a shallow student, the final layer alone can be too distant a target. Feature distillation opens the hood and aligns internal representations along the way. Instead of judging only the final answer, extra projection bridges match the student's intermediate hidden states or attention maps to corresponding layers inside the teacher. That is how models like Distil Bert align every second teacher layer during pretraining. The student does not just mimic the final guess. It learns which tokens deserve focus in the middle of the network.",
+  "transcript": "Copying only the finite output probabilities works great when teacher and student are close in capacity, but when a massive, deep transformer teaches a shallow student, the final layer alone can be too distant a target. Feature distillation opens the hood and aligns internal representations along the way. Instead of judging only the final answer, extra projection bridges match the student's intermediate hidden states or attention maps to corresponding layers inside the teacher. That is how models like Distilbert align every second teacher layer during pretraining. The student does not just mimic the final guess, it learns which tokens deserve focus in the middle of the network.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 1
+    }
+  ],
+  "duration": 32.36,
+  "failed_words": 1,
+  "failures": [
+    {
+      "index": 3,
+      "word": "final",
+      "match": "approx",
+      "heard": "finite",
+      "start": 1.02
+    }
+  ],
+  "extra_heard": [],
+  "words": [
+    {
+      "word": "Copying",
+      "start": 0.0,
+      "end": 0.5,
+      "match": "exact"
+    },
+    {
+      "word": "only",
+      "start": 0.5,
+      "end": 0.82,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 0.82,
+      "end": 1.02,
+      "match": "exact"
+    },
+    {
+      "word": "final",
+      "start": 1.02,
+      "end": 1.22,
+      "match": "approx",
+      "heard": "finite"
+    },
+    {
+      "word": "output",
+      "start": 1.22,
+      "end": 1.52,
+      "match": "exact"
+    },
+    {
+      "word": "probabilities",
+      "start": 1.52,
+      "end": 2.1,
+      "match": "exact"
+    },
+    {
+      "word": "works",
+      "start": 2.1,
+      "end": 2.44,
+      "match": "exact"
+    },
+    {
+      "word": "great",
+      "start": 2.44,
+      "end": 2.78,
+      "match": "exact"
+    },
+    {
+      "word": "when",
+      "start": 2.78,
+      "end": 2.94,
+      "match": "exact"
+    },
+    {
+      "word": "teacher",
+      "start": 2.94,
+      "end": 3.16,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 3.16,
+      "end": 3.32,
+      "match": "exact"
+    },
+    {
+      "word": "student",
+      "start": 3.32,
+      "end": 3.58,
+      "match": "exact"
+    },
+    {
+      "word": "are",
+      "start": 3.58,
+      "end": 3.76,
+      "match": "exact"
+    },
+    {
+      "word": "close",
+      "start": 3.76,
+      "end": 3.96,
+      "match": "exact"
+    },
+    {
+      "word": "in",
+      "start": 3.96,
+      "end": 4.1,
+      "match": "exact"
+    },
+    {
+      "word": "capacity.",
+      "start": 4.1,
+      "end": 4.34,
+      "match": "exact"
+    },
+    {
+      "word": "But",
+      "start": 4.66,
+      "end": 5.04,
+      "match": "exact"
+    },
+    {
+      "word": "when",
+      "start": 5.04,
+      "end": 5.14,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 5.14,
+      "end": 5.22,
+      "match": "exact"
+    },
+    {
+      "word": "massive",
+      "start": 5.22,
+      "end": 5.62,
+      "match": "exact"
+    },
+    {
+      "word": "deep",
+      "start": 5.68,
+      "end": 5.86,
+      "match": "exact"
+    },
+    {
+      "word": "transformer",
+      "start": 5.86,
+      "end": 6.34,
+      "match": "exact"
+    },
+    {
+      "word": "teaches",
+      "start": 6.34,
+      "end": 6.72,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 6.72,
+      "end": 6.88,
+      "match": "exact"
+    },
+    {
+      "word": "shallow",
+      "start": 6.88,
+      "end": 7.12,
+      "match": "exact"
+    },
+    {
+      "word": "student,",
+      "start": 7.12,
+      "end": 7.48,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 7.7,
+      "end": 7.92,
+      "match": "exact"
+    },
+    {
+      "word": "final",
+      "start": 7.92,
+      "end": 8.22,
+      "match": "exact"
+    },
+    {
+      "word": "layer",
+      "start": 8.22,
+      "end": 8.46,
+      "match": "exact"
+    },
+    {
+      "word": "alone",
+      "start": 8.46,
+      "end": 8.74,
+      "match": "exact"
+    },
+    {
+      "word": "can",
+      "start": 8.74,
+      "end": 9.06,
+      "match": "exact"
+    },
+    {
+      "word": "be",
+      "start": 9.06,
+      "end": 9.2,
+      "match": "exact"
+    },
+    {
+      "word": "too",
+      "start": 9.2,
+      "end": 9.38,
+      "match": "exact"
+    },
+    {
+      "word": "distant",
+      "start": 9.38,
+      "end": 9.7,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 9.7,
+      "end": 9.84,
+      "match": "exact"
+    },
+    {
+      "word": "target.",
+      "start": 9.84,
+      "end": 10.04,
+      "match": "exact"
+    },
+    {
+      "word": "Feature",
+      "start": 10.48,
+      "end": 10.8,
+      "match": "exact"
+    },
+    {
+      "word": "distillation",
+      "start": 10.8,
+      "end": 11.32,
+      "match": "exact"
+    },
+    {
+      "word": "opens",
+      "start": 11.32,
+      "end": 11.58,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 11.58,
+      "end": 11.82,
+      "match": "exact"
+    },
+    {
+      "word": "hood",
+      "start": 11.82,
+      "end": 12.04,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 12.04,
+      "end": 12.22,
+      "match": "exact"
+    },
+    {
+      "word": "aligns",
+      "start": 12.22,
+      "end": 12.6,
+      "match": "exact"
+    },
+    {
+      "word": "internal",
+      "start": 12.6,
+      "end": 12.82,
+      "match": "exact"
+    },
+    {
+      "word": "representations",
+      "start": 12.82,
+      "end": 13.28,
+      "match": "exact"
+    },
+    {
+      "word": "along",
+      "start": 13.28,
+      "end": 13.8,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 13.8,
+      "end": 13.98,
+      "match": "exact"
+    },
+    {
+      "word": "way.",
+      "start": 13.98,
+      "end": 14.18,
+      "match": "exact"
+    },
+    {
+      "word": "Instead",
+      "start": 14.42,
+      "end": 14.98,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 14.98,
+      "end": 15.2,
+      "match": "exact"
+    },
+    {
+      "word": "judging",
+      "start": 15.2,
+      "end": 15.4,
+      "match": "exact"
+    },
+    {
+      "word": "only",
+      "start": 15.4,
+      "end": 15.7,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 15.7,
+      "end": 15.86,
+      "match": "exact"
+    },
+    {
+      "word": "final",
+      "start": 15.86,
+      "end": 16.08,
+      "match": "exact"
+    },
+    {
+      "word": "answer,",
+      "start": 16.08,
+      "end": 16.42,
+      "match": "exact"
+    },
+    {
+      "word": "extra",
+      "start": 16.76,
+      "end": 17.04,
+      "match": "exact"
+    },
+    {
+      "word": "projection",
+      "start": 17.04,
+      "end": 17.36,
+      "match": "exact"
+    },
+    {
+      "word": "bridges",
+      "start": 17.36,
+      "end": 17.76,
+      "match": "exact"
+    },
+    {
+      "word": "match",
+      "start": 17.76,
+      "end": 18.12,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 18.12,
+      "end": 18.32,
+      "match": "exact"
+    },
+    {
+      "word": "student's",
+      "start": 18.32,
+      "end": 18.72,
+      "match": "exact"
+    },
+    {
+      "word": "intermediate",
+      "start": 18.72,
+      "end": 19.02,
+      "match": "exact"
+    },
+    {
+      "word": "hidden",
+      "start": 19.02,
+      "end": 19.42,
+      "match": "exact"
+    },
+    {
+      "word": "states",
+      "start": 19.42,
+      "end": 19.74,
+      "match": "exact"
+    },
+    {
+      "word": "or",
+      "start": 19.74,
+      "end": 19.94,
+      "match": "exact"
+    },
+    {
+      "word": "attention",
+      "start": 19.94,
+      "end": 20.1,
+      "match": "exact"
+    },
+    {
+      "word": "maps",
+      "start": 20.1,
+      "end": 20.46,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 20.46,
+      "end": 20.68,
+      "match": "exact"
+    },
+    {
+      "word": "corresponding",
+      "start": 20.68,
+      "end": 20.96,
+      "match": "exact"
+    },
+    {
+      "word": "layers",
+      "start": 20.96,
+      "end": 21.4,
+      "match": "exact"
+    },
+    {
+      "word": "inside",
+      "start": 21.4,
+      "end": 21.72,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 21.72,
+      "end": 22.0,
+      "match": "exact"
+    },
+    {
+      "word": "teacher.",
+      "start": 22.0,
+      "end": 22.22,
+      "match": "exact"
+    },
+    {
+      "word": "That",
+      "start": 22.42,
+      "end": 22.94,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 22.94,
+      "end": 23.02,
+      "match": "exact"
+    },
+    {
+      "word": "how",
+      "start": 23.02,
+      "end": 23.1,
+      "match": "exact"
+    },
+    {
+      "word": "models",
+      "start": 23.1,
+      "end": 23.44,
+      "match": "exact"
+    },
+    {
+      "word": "like",
+      "start": 23.44,
+      "end": 23.62,
+      "match": "exact"
+    },
+    {
+      "word": "Distil",
+      "start": 23.62,
+      "end": 23.944,
+      "match": "exact"
+    },
+    {
+      "word": "Bert",
+      "start": 23.944,
+      "end": 24.16,
+      "match": "exact"
+    },
+    {
+      "word": "align",
+      "start": 24.16,
+      "end": 24.4,
+      "match": "exact"
+    },
+    {
+      "word": "every",
+      "start": 24.4,
+      "end": 24.76,
+      "match": "exact"
+    },
+    {
+      "word": "second",
+      "start": 24.76,
+      "end": 25.04,
+      "match": "exact"
+    },
+    {
+      "word": "teacher",
+      "start": 25.04,
+      "end": 25.36,
+      "match": "exact"
+    },
+    {
+      "word": "layer",
+      "start": 25.36,
+      "end": 25.6,
+      "match": "exact"
+    },
+    {
+      "word": "during",
+      "start": 25.6,
+      "end": 25.9,
+      "match": "exact"
+    },
+    {
+      "word": "pretraining.",
+      "start": 25.9,
+      "end": 26.32,
+      "match": "exact"
+    },
+    {
+      "word": "The",
+      "start": 27.12,
+      "end": 27.56,
+      "match": "exact"
+    },
+    {
+      "word": "student",
+      "start": 27.56,
+      "end": 27.84,
+      "match": "exact"
+    },
+    {
+      "word": "does",
+      "start": 27.84,
+      "end": 27.96,
+      "match": "exact"
+    },
+    {
+      "word": "not",
+      "start": 27.96,
+      "end": 28.12,
+      "match": "exact"
+    },
+    {
+      "word": "just",
+      "start": 28.12,
+      "end": 28.3,
+      "match": "exact"
+    },
+    {
+      "word": "mimic",
+      "start": 28.3,
+      "end": 28.56,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 28.56,
+      "end": 28.72,
+      "match": "exact"
+    },
+    {
+      "word": "final",
+      "start": 28.72,
+      "end": 28.92,
+      "match": "exact"
+    },
+    {
+      "word": "guess.",
+      "start": 28.92,
+      "end": 29.18,
+      "match": "exact"
+    },
+    {
+      "word": "It",
+      "start": 29.36,
+      "end": 29.64,
+      "match": "exact"
+    },
+    {
+      "word": "learns",
+      "start": 29.64,
+      "end": 29.92,
+      "match": "exact"
+    },
+    {
+      "word": "which",
+      "start": 29.92,
+      "end": 30.14,
+      "match": "exact"
+    },
+    {
+      "word": "tokens",
+      "start": 30.14,
+      "end": 30.54,
+      "match": "exact"
+    },
+    {
+      "word": "deserve",
+      "start": 30.54,
+      "end": 30.82,
+      "match": "exact"
+    },
+    {
+      "word": "focus",
+      "start": 30.82,
+      "end": 31.2,
+      "match": "exact"
+    },
+    {
+      "word": "in",
+      "start": 31.2,
+      "end": 31.42,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 31.42,
+      "end": 31.46,
+      "match": "exact"
+    },
+    {
+      "word": "middle",
+      "start": 31.46,
+      "end": 31.64,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 31.64,
+      "end": 31.74,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 31.74,
+      "end": 31.8,
+      "match": "exact"
+    },
+    {
+      "word": "network.",
+      "start": 31.8,
+      "end": 32.02,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "Copying",
+      "start": 0.0,
+      "end": 0.5
+    },
+    {
+      "word": "only",
+      "start": 0.5,
+      "end": 0.82
+    },
+    {
+      "word": "the",
+      "start": 0.82,
+      "end": 1.02
+    },
+    {
+      "word": "finite",
+      "start": 1.02,
+      "end": 1.22
+    },
+    {
+      "word": "output",
+      "start": 1.22,
+      "end": 1.52
+    },
+    {
+      "word": "probabilities",
+      "start": 1.52,
+      "end": 2.1
+    },
+    {
+      "word": "works",
+      "start": 2.1,
+      "end": 2.44
+    },
+    {
+      "word": "great",
+      "start": 2.44,
+      "end": 2.78
+    },
+    {
+      "word": "when",
+      "start": 2.78,
+      "end": 2.94
+    },
+    {
+      "word": "teacher",
+      "start": 2.94,
+      "end": 3.16
+    },
+    {
+      "word": "and",
+      "start": 3.16,
+      "end": 3.32
+    },
+    {
+      "word": "student",
+      "start": 3.32,
+      "end": 3.58
+    },
+    {
+      "word": "are",
+      "start": 3.58,
+      "end": 3.76
+    },
+    {
+      "word": "close",
+      "start": 3.76,
+      "end": 3.96
+    },
+    {
+      "word": "in",
+      "start": 3.96,
+      "end": 4.1
+    },
+    {
+      "word": "capacity,",
+      "start": 4.1,
+      "end": 4.34
+    },
+    {
+      "word": "but",
+      "start": 4.66,
+      "end": 5.04
+    },
+    {
+      "word": "when",
+      "start": 5.04,
+      "end": 5.14
+    },
+    {
+      "word": "a",
+      "start": 5.14,
+      "end": 5.22
+    },
+    {
+      "word": "massive,",
+      "start": 5.22,
+      "end": 5.62
+    },
+    {
+      "word": "deep",
+      "start": 5.68,
+      "end": 5.86
+    },
+    {
+      "word": "transformer",
+      "start": 5.86,
+      "end": 6.34
+    },
+    {
+      "word": "teaches",
+      "start": 6.34,
+      "end": 6.72
+    },
+    {
+      "word": "a",
+      "start": 6.72,
+      "end": 6.88
+    },
+    {
+      "word": "shallow",
+      "start": 6.88,
+      "end": 7.12
+    },
+    {
+      "word": "student,",
+      "start": 7.12,
+      "end": 7.48
+    },
+    {
+      "word": "the",
+      "start": 7.7,
+      "end": 7.92
+    },
+    {
+      "word": "final",
+      "start": 7.92,
+      "end": 8.22
+    },
+    {
+      "word": "layer",
+      "start": 8.22,
+      "end": 8.46
+    },
+    {
+      "word": "alone",
+      "start": 8.46,
+      "end": 8.74
+    },
+    {
+      "word": "can",
+      "start": 8.74,
+      "end": 9.06
+    },
+    {
+      "word": "be",
+      "start": 9.06,
+      "end": 9.2
+    },
+    {
+      "word": "too",
+      "start": 9.2,
+      "end": 9.38
+    },
+    {
+      "word": "distant",
+      "start": 9.38,
+      "end": 9.7
+    },
+    {
+      "word": "a",
+      "start": 9.7,
+      "end": 9.84
+    },
+    {
+      "word": "target.",
+      "start": 9.84,
+      "end": 10.04
+    },
+    {
+      "word": "Feature",
+      "start": 10.48,
+      "end": 10.8
+    },
+    {
+      "word": "distillation",
+      "start": 10.8,
+      "end": 11.32
+    },
+    {
+      "word": "opens",
+      "start": 11.32,
+      "end": 11.58
+    },
+    {
+      "word": "the",
+      "start": 11.58,
+      "end": 11.82
+    },
+    {
+      "word": "hood",
+      "start": 11.82,
+      "end": 12.04
+    },
+    {
+      "word": "and",
+      "start": 12.04,
+      "end": 12.22
+    },
+    {
+      "word": "aligns",
+      "start": 12.22,
+      "end": 12.6
+    },
+    {
+      "word": "internal",
+      "start": 12.6,
+      "end": 12.82
+    },
+    {
+      "word": "representations",
+      "start": 12.82,
+      "end": 13.28
+    },
+    {
+      "word": "along",
+      "start": 13.28,
+      "end": 13.8
+    },
+    {
+      "word": "the",
+      "start": 13.8,
+      "end": 13.98
+    },
+    {
+      "word": "way.",
+      "start": 13.98,
+      "end": 14.18
+    },
+    {
+      "word": "Instead",
+      "start": 14.42,
+      "end": 14.98
+    },
+    {
+      "word": "of",
+      "start": 14.98,
+      "end": 15.2
+    },
+    {
+      "word": "judging",
+      "start": 15.2,
+      "end": 15.4
+    },
+    {
+      "word": "only",
+      "start": 15.4,
+      "end": 15.7
+    },
+    {
+      "word": "the",
+      "start": 15.7,
+      "end": 15.86
+    },
+    {
+      "word": "final",
+      "start": 15.86,
+      "end": 16.08
+    },
+    {
+      "word": "answer,",
+      "start": 16.08,
+      "end": 16.42
+    },
+    {
+      "word": "extra",
+      "start": 16.76,
+      "end": 17.04
+    },
+    {
+      "word": "projection",
+      "start": 17.04,
+      "end": 17.36
+    },
+    {
+      "word": "bridges",
+      "start": 17.36,
+      "end": 17.76
+    },
+    {
+      "word": "match",
+      "start": 17.76,
+      "end": 18.12
+    },
+    {
+      "word": "the",
+      "start": 18.12,
+      "end": 18.32
+    },
+    {
+      "word": "student's",
+      "start": 18.32,
+      "end": 18.72
+    },
+    {
+      "word": "intermediate",
+      "start": 18.72,
+      "end": 19.02
+    },
+    {
+      "word": "hidden",
+      "start": 19.02,
+      "end": 19.42
+    },
+    {
+      "word": "states",
+      "start": 19.42,
+      "end": 19.74
+    },
+    {
+      "word": "or",
+      "start": 19.74,
+      "end": 19.94
+    },
+    {
+      "word": "attention",
+      "start": 19.94,
+      "end": 20.1
+    },
+    {
+      "word": "maps",
+      "start": 20.1,
+      "end": 20.46
+    },
+    {
+      "word": "to",
+      "start": 20.46,
+      "end": 20.68
+    },
+    {
+      "word": "corresponding",
+      "start": 20.68,
+      "end": 20.96
+    },
+    {
+      "word": "layers",
+      "start": 20.96,
+      "end": 21.4
+    },
+    {
+      "word": "inside",
+      "start": 21.4,
+      "end": 21.72
+    },
+    {
+      "word": "the",
+      "start": 21.72,
+      "end": 22.0
+    },
+    {
+      "word": "teacher.",
+      "start": 22.0,
+      "end": 22.22
+    },
+    {
+      "word": "That",
+      "start": 22.42,
+      "end": 22.94
+    },
+    {
+      "word": "is",
+      "start": 22.94,
+      "end": 23.02
+    },
+    {
+      "word": "how",
+      "start": 23.02,
+      "end": 23.1
+    },
+    {
+      "word": "models",
+      "start": 23.1,
+      "end": 23.44
+    },
+    {
+      "word": "like",
+      "start": 23.44,
+      "end": 23.62
+    },
+    {
+      "word": "Distilbert",
+      "start": 23.62,
+      "end": 24.16
+    },
+    {
+      "word": "align",
+      "start": 24.16,
+      "end": 24.4
+    },
+    {
+      "word": "every",
+      "start": 24.4,
+      "end": 24.76
+    },
+    {
+      "word": "second",
+      "start": 24.76,
+      "end": 25.04
+    },
+    {
+      "word": "teacher",
+      "start": 25.04,
+      "end": 25.36
+    },
+    {
+      "word": "layer",
+      "start": 25.36,
+      "end": 25.6
+    },
+    {
+      "word": "during",
+      "start": 25.6,
+      "end": 25.9
+    },
+    {
+      "word": "pretraining.",
+      "start": 25.9,
+      "end": 26.32
+    },
+    {
+      "word": "The",
+      "start": 27.12,
+      "end": 27.56
+    },
+    {
+      "word": "student",
+      "start": 27.56,
+      "end": 27.84
+    },
+    {
+      "word": "does",
+      "start": 27.84,
+      "end": 27.96
+    },
+    {
+      "word": "not",
+      "start": 27.96,
+      "end": 28.12
+    },
+    {
+      "word": "just",
+      "start": 28.12,
+      "end": 28.3
+    },
+    {
+      "word": "mimic",
+      "start": 28.3,
+      "end": 28.56
+    },
+    {
+      "word": "the",
+      "start": 28.56,
+      "end": 28.72
+    },
+    {
+      "word": "final",
+      "start": 28.72,
+      "end": 28.92
+    },
+    {
+      "word": "guess,",
+      "start": 28.92,
+      "end": 29.18
+    },
+    {
+      "word": "it",
+      "start": 29.36,
+      "end": 29.64
+    },
+    {
+      "word": "learns",
+      "start": 29.64,
+      "end": 29.92
+    },
+    {
+      "word": "which",
+      "start": 29.92,
+      "end": 30.14
+    },
+    {
+      "word": "tokens",
+      "start": 30.14,
+      "end": 30.54
+    },
+    {
+      "word": "deserve",
+      "start": 30.54,
+      "end": 30.82
+    },
+    {
+      "word": "focus",
+      "start": 30.82,
+      "end": 31.2
+    },
+    {
+      "word": "in",
+      "start": 31.2,
+      "end": 31.42
+    },
+    {
+      "word": "the",
+      "start": 31.42,
+      "end": 31.46
+    },
+    {
+      "word": "middle",
+      "start": 31.46,
+      "end": 31.64
+    },
+    {
+      "word": "of",
+      "start": 31.64,
+      "end": 31.74
+    },
+    {
+      "word": "the",
+      "start": 31.74,
+      "end": 31.8
+    },
+    {
+      "word": "network.",
+      "start": 31.8,
+      "end": 32.02
+    }
+  ]
+}

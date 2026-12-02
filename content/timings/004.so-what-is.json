@@ -1,0 +1,1221 @@
+{
+  "audio": "004.so-what-is.mp3",
+  "paragraph": 4,
+  "text": "So what is the student actually learning that regular training misses? Imagine classifying a photo of a golden retriever. A standard dataset gives you a hard label: one hundred percent dog, and zero for every other class. That single spike tells the model what the answer is, but nothing about how concepts relate. Now look at a trained teacher instead. Its output layer says eighty five percent dog, ten percent wolf, four percent fox, and nearly zero for tractor. Geoffrey Hinton called those tiny secondary probabilities dark knowledge. They reveal the hidden similarity map inside the teacher, showing what a dog resembles and what sits worlds apart.",
+  "transcript": "So what is the student actually learning that regular training misses? Imagine classifying a photo of a golden retriever. A standard dataset gives you a hard label, 100% dog, and 0 for every other class. That single spike tells the model what the answer is, but nothing about how concepts relate. Now look at a trained teacher instead. Its output layer says 85% dog, 10% wolf, 4% fox, and nearly 0 for tractor. Jeffrey Hinton called those tiny secondary probabilities dark knowledge. They revealed a hidden similarity map inside the teacher, showing what a dog resembles and what sets worlds apart.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 4
+    }
+  ],
+  "duration": 34.4,
+  "failed_words": 4,
+  "failures": [
+    {
+      "index": 79,
+      "word": "Geoffrey",
+      "match": "approx",
+      "heard": "Jeffrey",
+      "start": 24.8
+    },
+    {
+      "index": 89,
+      "word": "reveal",
+      "match": "approx",
+      "heard": "revealed a",
+      "start": 29.06
+    },
+    {
+      "index": 90,
+      "word": "the",
+      "match": "approx",
+      "heard": "revealed a",
+      "start": 29.38
+    },
+    {
+      "index": 104,
+      "word": "sits",
+      "match": "approx",
+      "heard": "sets",
+      "start": 33.24
+    }
+  ],
+  "extra_heard": [],
+  "words": [
+    {
+      "word": "So",
+      "start": 0.0,
+      "end": 0.54,
+      "match": "exact"
+    },
+    {
+      "word": "what",
+      "start": 0.54,
+      "end": 0.68,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 0.68,
+      "end": 0.8,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 0.8,
+      "end": 0.88,
+      "match": "exact"
+    },
+    {
+      "word": "student",
+      "start": 0.88,
+      "end": 1.2,
+      "match": "exact"
+    },
+    {
+      "word": "actually",
+      "start": 1.2,
+      "end": 1.5,
+      "match": "exact"
+    },
+    {
+      "word": "learning",
+      "start": 1.5,
+      "end": 1.82,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 1.82,
+      "end": 2.06,
+      "match": "exact"
+    },
+    {
+      "word": "regular",
+      "start": 2.06,
+      "end": 2.3,
+      "match": "exact"
+    },
+    {
+      "word": "training",
+      "start": 2.3,
+      "end": 2.68,
+      "match": "exact"
+    },
+    {
+      "word": "misses?",
+      "start": 2.68,
+      "end": 2.98,
+      "match": "exact"
+    },
+    {
+      "word": "Imagine",
+      "start": 3.52,
+      "end": 4.08,
+      "match": "exact"
+    },
+    {
+      "word": "classifying",
+      "start": 4.08,
+      "end": 4.66,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 4.66,
+      "end": 4.84,
+      "match": "exact"
+    },
+    {
+      "word": "photo",
+      "start": 4.84,
+      "end": 5.02,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 5.02,
+      "end": 5.24,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 5.24,
+      "end": 5.32,
+      "match": "exact"
+    },
+    {
+      "word": "golden",
+      "start": 5.32,
+      "end": 5.52,
+      "match": "exact"
+    },
+    {
+      "word": "retriever.",
+      "start": 5.52,
+      "end": 6.0,
+      "match": "exact"
+    },
+    {
+      "word": "A",
+      "start": 6.2,
+      "end": 6.54,
+      "match": "exact"
+    },
+    {
+      "word": "standard",
+      "start": 6.54,
+      "end": 6.84,
+      "match": "exact"
+    },
+    {
+      "word": "dataset",
+      "start": 6.84,
+      "end": 7.14,
+      "match": "exact"
+    },
+    {
+      "word": "gives",
+      "start": 7.14,
+      "end": 7.5,
+      "match": "exact"
+    },
+    {
+      "word": "you",
+      "start": 7.5,
+      "end": 7.68,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 7.68,
+      "end": 7.76,
+      "match": "exact"
+    },
+    {
+      "word": "hard",
+      "start": 7.76,
+      "end": 7.94,
+      "match": "exact"
+    },
+    {
+      "word": "label:",
+      "start": 7.94,
+      "end": 8.26,
+      "match": "exact"
+    },
+    {
+      "word": "one",
+      "start": 8.46,
+      "end": 8.5,
+      "match": "exact"
+    },
+    {
+      "word": "hundred",
+      "start": 8.5,
+      "end": 8.78,
+      "match": "exact"
+    },
+    {
+      "word": "percent",
+      "start": 8.78,
+      "end": 9.16,
+      "match": "exact"
+    },
+    {
+      "word": "dog,",
+      "start": 9.16,
+      "end": 9.48,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 9.66,
+      "end": 9.94,
+      "match": "exact"
+    },
+    {
+      "word": "zero",
+      "start": 9.94,
+      "end": 10.12,
+      "match": "exact"
+    },
+    {
+      "word": "for",
+      "start": 10.12,
+      "end": 10.4,
+      "match": "exact"
+    },
+    {
+      "word": "every",
+      "start": 10.4,
+      "end": 10.62,
+      "match": "exact"
+    },
+    {
+      "word": "other",
+      "start": 10.62,
+      "end": 10.82,
+      "match": "exact"
+    },
+    {
+      "word": "class.",
+      "start": 10.82,
+      "end": 11.14,
+      "match": "exact"
+    },
+    {
+      "word": "That",
+      "start": 11.5,
+      "end": 11.9,
+      "match": "exact"
+    },
+    {
+      "word": "single",
+      "start": 11.9,
+      "end": 12.2,
+      "match": "exact"
+    },
+    {
+      "word": "spike",
+      "start": 12.2,
+      "end": 12.52,
+      "match": "exact"
+    },
+    {
+      "word": "tells",
+      "start": 12.52,
+      "end": 12.84,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 12.84,
+      "end": 13.02,
+      "match": "exact"
+    },
+    {
+      "word": "model",
+      "start": 13.02,
+      "end": 13.28,
+      "match": "exact"
+    },
+    {
+      "word": "what",
+      "start": 13.28,
+      "end": 13.46,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 13.46,
+      "end": 13.58,
+      "match": "exact"
+    },
+    {
+      "word": "answer",
+      "start": 13.58,
+      "end": 13.82,
+      "match": "exact"
+    },
+    {
+      "word": "is,",
+      "start": 13.82,
+      "end": 14.14,
+      "match": "exact"
+    },
+    {
+      "word": "but",
+      "start": 14.22,
+      "end": 14.5,
+      "match": "exact"
+    },
+    {
+      "word": "nothing",
+      "start": 14.5,
+      "end": 14.68,
+      "match": "exact"
+    },
+    {
+      "word": "about",
+      "start": 14.68,
+      "end": 14.9,
+      "match": "exact"
+    },
+    {
+      "word": "how",
+      "start": 14.9,
+      "end": 15.08,
+      "match": "exact"
+    },
+    {
+      "word": "concepts",
+      "start": 15.08,
+      "end": 15.46,
+      "match": "exact"
+    },
+    {
+      "word": "relate.",
+      "start": 15.46,
+      "end": 15.8,
+      "match": "exact"
+    },
+    {
+      "word": "Now",
+      "start": 16.2,
+      "end": 16.7,
+      "match": "exact"
+    },
+    {
+      "word": "look",
+      "start": 16.7,
+      "end": 16.86,
+      "match": "exact"
+    },
+    {
+      "word": "at",
+      "start": 16.86,
+      "end": 17.12,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 17.12,
+      "end": 17.24,
+      "match": "exact"
+    },
+    {
+      "word": "trained",
+      "start": 17.24,
+      "end": 17.5,
+      "match": "exact"
+    },
+    {
+      "word": "teacher",
+      "start": 17.5,
+      "end": 17.76,
+      "match": "exact"
+    },
+    {
+      "word": "instead.",
+      "start": 17.76,
+      "end": 18.18,
+      "match": "exact"
+    },
+    {
+      "word": "Its",
+      "start": 18.52,
+      "end": 18.94,
+      "match": "exact"
+    },
+    {
+      "word": "output",
+      "start": 18.94,
+      "end": 19.18,
+      "match": "exact"
+    },
+    {
+      "word": "layer",
+      "start": 19.18,
+      "end": 19.4,
+      "match": "exact"
+    },
+    {
+      "word": "says",
+      "start": 19.4,
+      "end": 19.74,
+      "match": "exact"
+    },
+    {
+      "word": "eighty",
+      "start": 19.74,
+      "end": 19.927,
+      "match": "exact"
+    },
+    {
+      "word": "five",
+      "start": 19.927,
+      "end": 20.02,
+      "match": "exact"
+    },
+    {
+      "word": "percent",
+      "start": 20.02,
+      "end": 20.4,
+      "match": "exact"
+    },
+    {
+      "word": "dog,",
+      "start": 20.4,
+      "end": 20.82,
+      "match": "exact"
+    },
+    {
+      "word": "ten",
+      "start": 21.0,
+      "end": 21.2,
+      "match": "exact"
+    },
+    {
+      "word": "percent",
+      "start": 21.2,
+      "end": 21.44,
+      "match": "exact"
+    },
+    {
+      "word": "wolf,",
+      "start": 21.44,
+      "end": 21.76,
+      "match": "exact"
+    },
+    {
+      "word": "four",
+      "start": 21.94,
+      "end": 22.16,
+      "match": "exact"
+    },
+    {
+      "word": "percent",
+      "start": 22.16,
+      "end": 22.38,
+      "match": "exact"
+    },
+    {
+      "word": "fox,",
+      "start": 22.38,
+      "end": 22.86,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 22.98,
+      "end": 23.3,
+      "match": "exact"
+    },
+    {
+      "word": "nearly",
+      "start": 23.3,
+      "end": 23.44,
+      "match": "exact"
+    },
+    {
+      "word": "zero",
+      "start": 23.44,
+      "end": 23.76,
+      "match": "exact"
+    },
+    {
+      "word": "for",
+      "start": 23.76,
+      "end": 24.08,
+      "match": "exact"
+    },
+    {
+      "word": "tractor.",
+      "start": 24.08,
+      "end": 24.38,
+      "match": "exact"
+    },
+    {
+      "word": "Geoffrey",
+      "start": 24.8,
+      "end": 25.36,
+      "match": "approx",
+      "heard": "Jeffrey"
+    },
+    {
+      "word": "Hinton",
+      "start": 25.36,
+      "end": 25.66,
+      "match": "exact"
+    },
+    {
+      "word": "called",
+      "start": 25.66,
+      "end": 25.88,
+      "match": "exact"
+    },
+    {
+      "word": "those",
+      "start": 25.88,
+      "end": 26.1,
+      "match": "exact"
+    },
+    {
+      "word": "tiny",
+      "start": 26.1,
+      "end": 26.38,
+      "match": "exact"
+    },
+    {
+      "word": "secondary",
+      "start": 26.38,
+      "end": 26.86,
+      "match": "exact"
+    },
+    {
+      "word": "probabilities",
+      "start": 26.86,
+      "end": 27.44,
+      "match": "exact"
+    },
+    {
+      "word": "dark",
+      "start": 27.44,
+      "end": 28.02,
+      "match": "exact"
+    },
+    {
+      "word": "knowledge.",
+      "start": 28.02,
+      "end": 28.36,
+      "match": "exact"
+    },
+    {
+      "word": "They",
+      "start": 28.36,
+      "end": 29.06,
+      "match": "exact"
+    },
+    {
+      "word": "reveal",
+      "start": 29.06,
+      "end": 29.38,
+      "match": "approx",
+      "heard": "revealed a"
+    },
+    {
+      "word": "the",
+      "start": 29.38,
+      "end": 29.54,
+      "match": "approx",
+      "heard": "revealed a"
+    },
+    {
+      "word": "hidden",
+      "start": 29.54,
+      "end": 29.7,
+      "match": "exact"
+    },
+    {
+      "word": "similarity",
+      "start": 29.7,
+      "end": 30.02,
+      "match": "exact"
+    },
+    {
+      "word": "map",
+      "start": 30.02,
+      "end": 30.46,
+      "match": "exact"
+    },
+    {
+      "word": "inside",
+      "start": 30.46,
+      "end": 30.76,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 30.76,
+      "end": 30.98,
+      "match": "exact"
+    },
+    {
+      "word": "teacher,",
+      "start": 30.98,
+      "end": 31.2,
+      "match": "exact"
+    },
+    {
+      "word": "showing",
+      "start": 31.38,
+      "end": 31.76,
+      "match": "exact"
+    },
+    {
+      "word": "what",
+      "start": 31.76,
+      "end": 32.0,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 32.0,
+      "end": 32.08,
+      "match": "exact"
+    },
+    {
+      "word": "dog",
+      "start": 32.08,
+      "end": 32.32,
+      "match": "exact"
+    },
+    {
+      "word": "resembles",
+      "start": 32.32,
+      "end": 32.7,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 32.7,
+      "end": 33.08,
+      "match": "exact"
+    },
+    {
+      "word": "what",
+      "start": 33.08,
+      "end": 33.24,
+      "match": "exact"
+    },
+    {
+      "word": "sits",
+      "start": 33.24,
+      "end": 33.32,
+      "match": "approx",
+      "heard": "sets"
+    },
+    {
+      "word": "worlds",
+      "start": 33.32,
+      "end": 33.66,
+      "match": "exact"
+    },
+    {
+      "word": "apart.",
+      "start": 33.66,
+      "end": 33.94,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "So",
+      "start": 0.0,
+      "end": 0.54
+    },
+    {
+      "word": "what",
+      "start": 0.54,
+      "end": 0.68
+    },
+    {
+      "word": "is",
+      "start": 0.68,
+      "end": 0.8
+    },
+    {
+      "word": "the",
+      "start": 0.8,
+      "end": 0.88
+    },
+    {
+      "word": "student",
+      "start": 0.88,
+      "end": 1.2
+    },
+    {
+      "word": "actually",
+      "start": 1.2,
+      "end": 1.5
+    },
+    {
+      "word": "learning",
+      "start": 1.5,
+      "end": 1.82
+    },
+    {
+      "word": "that",
+      "start": 1.82,
+      "end": 2.06
+    },
+    {
+      "word": "regular",
+      "start": 2.06,
+      "end": 2.3
+    },
+    {
+      "word": "training",
+      "start": 2.3,
+      "end": 2.68
+    },
+    {
+      "word": "misses?",
+      "start": 2.68,
+      "end": 2.98
+    },
+    {
+      "word": "Imagine",
+      "start": 3.52,
+      "end": 4.08
+    },
+    {
+      "word": "classifying",
+      "start": 4.08,
+      "end": 4.66
+    },
+    {
+      "word": "a",
+      "start": 4.66,
+      "end": 4.84
+    },
+    {
+      "word": "photo",
+      "start": 4.84,
+      "end": 5.02
+    },
+    {
+      "word": "of",
+      "start": 5.02,
+      "end": 5.24
+    },
+    {
+      "word": "a",
+      "start": 5.24,
+      "end": 5.32
+    },
+    {
+      "word": "golden",
+      "start": 5.32,
+      "end": 5.52
+    },
+    {
+      "word": "retriever.",
+      "start": 5.52,
+      "end": 6.0
+    },
+    {
+      "word": "A",
+      "start": 6.2,
+      "end": 6.54
+    },
+    {
+      "word": "standard",
+      "start": 6.54,
+      "end": 6.84
+    },
+    {
+      "word": "dataset",
+      "start": 6.84,
+      "end": 7.14
+    },
+    {
+      "word": "gives",
+      "start": 7.14,
+      "end": 7.5
+    },
+    {
+      "word": "you",
+      "start": 7.5,
+      "end": 7.68
+    },
+    {
+      "word": "a",
+      "start": 7.68,
+      "end": 7.76
+    },
+    {
+      "word": "hard",
+      "start": 7.76,
+      "end": 7.94
+    },
+    {
+      "word": "label,",
+      "start": 7.94,
+      "end": 8.26
+    },
+    {
+      "word": "100",
+      "start": 8.46,
+      "end": 8.78
+    },
+    {
+      "word": "%",
+      "start": 8.78,
+      "end": 9.16
+    },
+    {
+      "word": "dog,",
+      "start": 9.16,
+      "end": 9.48
+    },
+    {
+      "word": "and",
+      "start": 9.66,
+      "end": 9.94
+    },
+    {
+      "word": "0",
+      "start": 9.94,
+      "end": 10.12
+    },
+    {
+      "word": "for",
+      "start": 10.12,
+      "end": 10.4
+    },
+    {
+      "word": "every",
+      "start": 10.4,
+      "end": 10.62
+    },
+    {
+      "word": "other",
+      "start": 10.62,
+      "end": 10.82
+    },
+    {
+      "word": "class.",
+      "start": 10.82,
+      "end": 11.14
+    },
+    {
+      "word": "That",
+      "start": 11.5,
+      "end": 11.9
+    },
+    {
+      "word": "single",
+      "start": 11.9,
+      "end": 12.2
+    },
+    {
+      "word": "spike",
+      "start": 12.2,
+      "end": 12.52
+    },
+    {
+      "word": "tells",
+      "start": 12.52,
+      "end": 12.84
+    },
+    {
+      "word": "the",
+      "start": 12.84,
+      "end": 13.02
+    },
+    {
+      "word": "model",
+      "start": 13.02,
+      "end": 13.28
+    },
+    {
+      "word": "what",
+      "start": 13.28,
+      "end": 13.46
+    },
+    {
+      "word": "the",
+      "start": 13.46,
+      "end": 13.58
+    },
+    {
+      "word": "answer",
+      "start": 13.58,
+      "end": 13.82
+    },
+    {
+      "word": "is,",
+      "start": 13.82,
+      "end": 14.14
+    },
+    {
+      "word": "but",
+      "start": 14.22,
+      "end": 14.5
+    },
+    {
+      "word": "nothing",
+      "start": 14.5,
+      "end": 14.68
+    },
+    {
+      "word": "about",
+      "start": 14.68,
+      "end": 14.9
+    },
+    {
+      "word": "how",
+      "start": 14.9,
+      "end": 15.08
+    },
+    {
+      "word": "concepts",
+      "start": 15.08,
+      "end": 15.46
+    },
+    {
+      "word": "relate.",
+      "start": 15.46,
+      "end": 15.8
+    },
+    {
+      "word": "Now",
+      "start": 16.2,
+      "end": 16.7
+    },
+    {
+      "word": "look",
+      "start": 16.7,
+      "end": 16.86
+    },
+    {
+      "word": "at",
+      "start": 16.86,
+      "end": 17.12
+    },
+    {
+      "word": "a",
+      "start": 17.12,
+      "end": 17.24
+    },
+    {
+      "word": "trained",
+      "start": 17.24,
+      "end": 17.5
+    },
+    {
+      "word": "teacher",
+      "start": 17.5,
+      "end": 17.76
+    },
+    {
+      "word": "instead.",
+      "start": 17.76,
+      "end": 18.18
+    },
+    {
+      "word": "Its",
+      "start": 18.52,
+      "end": 18.94
+    },
+    {
+      "word": "output",
+      "start": 18.94,
+      "end": 19.18
+    },
+    {
+      "word": "layer",
+      "start": 19.18,
+      "end": 19.4
+    },
+    {
+      "word": "says",
+      "start": 19.4,
+      "end": 19.74
+    },
+    {
+      "word": "85",
+      "start": 19.74,
+      "end": 20.02
+    },
+    {
+      "word": "%",
+      "start": 20.02,
+      "end": 20.4
+    },
+    {
+      "word": "dog,",
+      "start": 20.4,
+      "end": 20.82
+    },
+    {
+      "word": "10",
+      "start": 21.0,
+      "end": 21.2
+    },
+    {
+      "word": "%",
+      "start": 21.2,
+      "end": 21.44
+    },
+    {
+      "word": "wolf,",
+      "start": 21.44,
+      "end": 21.76
+    },
+    {
+      "word": "4",
+      "start": 21.94,
+      "end": 22.16
+    },
+    {
+      "word": "%",
+      "start": 22.16,
+      "end": 22.38
+    },
+    {
+      "word": "fox,",
+      "start": 22.38,
+      "end": 22.86
+    },
+    {
+      "word": "and",
+      "start": 22.98,
+      "end": 23.3
+    },
+    {
+      "word": "nearly",
+      "start": 23.3,
+      "end": 23.44
+    },
+    {
+      "word": "0",
+      "start": 23.44,
+      "end": 23.76
+    },
+    {
+      "word": "for",
+      "start": 23.76,
+      "end": 24.08
+    },
+    {
+      "word": "tractor.",
+      "start": 24.08,
+      "end": 24.38
+    },
+    {
+      "word": "Jeffrey",
+      "start": 24.8,
+      "end": 25.36
+    },
+    {
+      "word": "Hinton",
+      "start": 25.36,
+      "end": 25.66
+    },
+    {
+      "word": "called",
+      "start": 25.66,
+      "end": 25.88
+    },
+    {
+      "word": "those",
+      "start": 25.88,
+      "end": 26.1
+    },
+    {
+      "word": "tiny",
+      "start": 26.1,
+      "end": 26.38
+    },
+    {
+      "word": "secondary",
+      "start": 26.38,
+      "end": 26.86
+    },
+    {
+      "word": "probabilities",
+      "start": 26.86,
+      "end": 27.44
+    },
+    {
+      "word": "dark",
+      "start": 27.44,
+      "end": 28.02
+    },
+    {
+      "word": "knowledge.",
+      "start": 28.02,
+      "end": 28.36
+    },
+    {
+      "word": "They",
+      "start": 28.36,
+      "end": 29.06
+    },
+    {
+      "word": "revealed",
+      "start": 29.06,
+      "end": 29.44
+    },
+    {
+      "word": "a",
+      "start": 29.44,
+      "end": 29.54
+    },
+    {
+      "word": "hidden",
+      "start": 29.54,
+      "end": 29.7
+    },
+    {
+      "word": "similarity",
+      "start": 29.7,
+      "end": 30.02
+    },
+    {
+      "word": "map",
+      "start": 30.02,
+      "end": 30.46
+    },
+    {
+      "word": "inside",
+      "start": 30.46,
+      "end": 30.76
+    },
+    {
+      "word": "the",
+      "start": 30.76,
+      "end": 30.98
+    },
+    {
+      "word": "teacher,",
+      "start": 30.98,
+      "end": 31.2
+    },
+    {
+      "word": "showing",
+      "start": 31.38,
+      "end": 31.76
+    },
+    {
+      "word": "what",
+      "start": 31.76,
+      "end": 32.0
+    },
+    {
+      "word": "a",
+      "start": 32.0,
+      "end": 32.08
+    },
+    {
+      "word": "dog",
+      "start": 32.08,
+      "end": 32.32
+    },
+    {
+      "word": "resembles",
+      "start": 32.32,
+      "end": 32.7
+    },
+    {
+      "word": "and",
+      "start": 32.7,
+      "end": 33.08
+    },
+    {
+      "word": "what",
+      "start": 33.08,
+      "end": 33.24
+    },
+    {
+      "word": "sets",
+      "start": 33.24,
+      "end": 33.32
+    },
+    {
+      "word": "worlds",
+      "start": 33.32,
+      "end": 33.66
+    },
+    {
+      "word": "apart.",
+      "start": 33.66,
+      "end": 33.94
+    }
+  ]
+}

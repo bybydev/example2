@@ -1,0 +1,1165 @@
+{
+  "audio": "008.with-language-models.mp3",
+  "paragraph": 8,
+  "text": "With language models, a trickier failure mode shows up at generation time. Traditional distillation is offline: the student trains exclusively on prompt and response sequences written by the teacher. Everything looks clean while the teacher keeps feeding perfect prefixes. Once deployed, however, the student must generate text by feeding its own previous tokens back in. One slightly awkward word pushes it into unfamiliar territory the teacher never visited during training, and small errors snowball into rambling or hallucination. Researchers call this mismatch exposure bias. And it gets even worse when the student is forced to imitate every stylistic quirk of a much larger model.",
+  "transcript": "With language models, a trickier failure mode shows up at generation time. Traditional distillation is offline. The student trains exclusively on prompt and response sequences written by the teacher. Everything looks clean while the teacher keeps feeding perfect prefixes. Once deployed, however, the student must generate text by feeding its own previous tokens back in. One slightly awkward word pushes it into unfamiliar territory the teacher never visited during training, and small errors snowball into rambling or hallucination. Researchers call this mismatch exposure bias. And it gets even worse when the student is forced to imitate every stylistic quirk of a much larger model.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 0
+    }
+  ],
+  "duration": 33.2,
+  "failed_words": 0,
+  "failures": [],
+  "extra_heard": [],
+  "words": [
+    {
+      "word": "With",
+      "start": 0.0,
+      "end": 0.26,
+      "match": "exact"
+    },
+    {
+      "word": "language",
+      "start": 0.26,
+      "end": 0.54,
+      "match": "exact"
+    },
+    {
+      "word": "models,",
+      "start": 0.54,
+      "end": 0.84,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 1.06,
+      "end": 1.22,
+      "match": "exact"
+    },
+    {
+      "word": "trickier",
+      "start": 1.22,
+      "end": 1.56,
+      "match": "exact"
+    },
+    {
+      "word": "failure",
+      "start": 1.56,
+      "end": 1.8,
+      "match": "exact"
+    },
+    {
+      "word": "mode",
+      "start": 1.8,
+      "end": 2.08,
+      "match": "exact"
+    },
+    {
+      "word": "shows",
+      "start": 2.08,
+      "end": 2.34,
+      "match": "exact"
+    },
+    {
+      "word": "up",
+      "start": 2.34,
+      "end": 2.6,
+      "match": "exact"
+    },
+    {
+      "word": "at",
+      "start": 2.6,
+      "end": 2.66,
+      "match": "exact"
+    },
+    {
+      "word": "generation",
+      "start": 2.66,
+      "end": 2.92,
+      "match": "exact"
+    },
+    {
+      "word": "time.",
+      "start": 2.92,
+      "end": 3.34,
+      "match": "exact"
+    },
+    {
+      "word": "Traditional",
+      "start": 3.66,
+      "end": 4.18,
+      "match": "exact"
+    },
+    {
+      "word": "distillation",
+      "start": 4.18,
+      "end": 4.8,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 4.8,
+      "end": 4.94,
+      "match": "exact"
+    },
+    {
+      "word": "offline:",
+      "start": 4.94,
+      "end": 5.2,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 5.5,
+      "end": 5.74,
+      "match": "exact"
+    },
+    {
+      "word": "student",
+      "start": 5.74,
+      "end": 5.96,
+      "match": "exact"
+    },
+    {
+      "word": "trains",
+      "start": 5.96,
+      "end": 6.22,
+      "match": "exact"
+    },
+    {
+      "word": "exclusively",
+      "start": 6.22,
+      "end": 6.74,
+      "match": "exact"
+    },
+    {
+      "word": "on",
+      "start": 6.74,
+      "end": 6.98,
+      "match": "exact"
+    },
+    {
+      "word": "prompt",
+      "start": 6.98,
+      "end": 7.28,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 7.28,
+      "end": 7.44,
+      "match": "exact"
+    },
+    {
+      "word": "response",
+      "start": 7.44,
+      "end": 7.68,
+      "match": "exact"
+    },
+    {
+      "word": "sequences",
+      "start": 7.68,
+      "end": 8.22,
+      "match": "exact"
+    },
+    {
+      "word": "written",
+      "start": 8.22,
+      "end": 8.52,
+      "match": "exact"
+    },
+    {
+      "word": "by",
+      "start": 8.52,
+      "end": 8.68,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 8.68,
+      "end": 8.8,
+      "match": "exact"
+    },
+    {
+      "word": "teacher.",
+      "start": 8.8,
+      "end": 9.06,
+      "match": "exact"
+    },
+    {
+      "word": "Everything",
+      "start": 9.4,
+      "end": 9.92,
+      "match": "exact"
+    },
+    {
+      "word": "looks",
+      "start": 9.92,
+      "end": 10.18,
+      "match": "exact"
+    },
+    {
+      "word": "clean",
+      "start": 10.18,
+      "end": 10.5,
+      "match": "exact"
+    },
+    {
+      "word": "while",
+      "start": 10.5,
+      "end": 10.7,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 10.7,
+      "end": 10.8,
+      "match": "exact"
+    },
+    {
+      "word": "teacher",
+      "start": 10.8,
+      "end": 11.0,
+      "match": "exact"
+    },
+    {
+      "word": "keeps",
+      "start": 11.0,
+      "end": 11.22,
+      "match": "exact"
+    },
+    {
+      "word": "feeding",
+      "start": 11.22,
+      "end": 11.46,
+      "match": "exact"
+    },
+    {
+      "word": "perfect",
+      "start": 11.46,
+      "end": 11.82,
+      "match": "exact"
+    },
+    {
+      "word": "prefixes.",
+      "start": 11.82,
+      "end": 12.36,
+      "match": "exact"
+    },
+    {
+      "word": "Once",
+      "start": 12.76,
+      "end": 13.28,
+      "match": "exact"
+    },
+    {
+      "word": "deployed,",
+      "start": 13.28,
+      "end": 13.6,
+      "match": "exact"
+    },
+    {
+      "word": "however,",
+      "start": 13.74,
+      "end": 13.9,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 14.08,
+      "end": 14.34,
+      "match": "exact"
+    },
+    {
+      "word": "student",
+      "start": 14.34,
+      "end": 14.56,
+      "match": "exact"
+    },
+    {
+      "word": "must",
+      "start": 14.56,
+      "end": 14.7,
+      "match": "exact"
+    },
+    {
+      "word": "generate",
+      "start": 14.7,
+      "end": 14.98,
+      "match": "exact"
+    },
+    {
+      "word": "text",
+      "start": 14.98,
+      "end": 15.3,
+      "match": "exact"
+    },
+    {
+      "word": "by",
+      "start": 15.3,
+      "end": 15.48,
+      "match": "exact"
+    },
+    {
+      "word": "feeding",
+      "start": 15.48,
+      "end": 15.72,
+      "match": "exact"
+    },
+    {
+      "word": "its",
+      "start": 15.72,
+      "end": 15.88,
+      "match": "exact"
+    },
+    {
+      "word": "own",
+      "start": 15.88,
+      "end": 16.04,
+      "match": "exact"
+    },
+    {
+      "word": "previous",
+      "start": 16.04,
+      "end": 16.3,
+      "match": "exact"
+    },
+    {
+      "word": "tokens",
+      "start": 16.3,
+      "end": 16.66,
+      "match": "exact"
+    },
+    {
+      "word": "back",
+      "start": 16.66,
+      "end": 16.92,
+      "match": "exact"
+    },
+    {
+      "word": "in.",
+      "start": 16.92,
+      "end": 17.18,
+      "match": "exact"
+    },
+    {
+      "word": "One",
+      "start": 17.58,
+      "end": 18.1,
+      "match": "exact"
+    },
+    {
+      "word": "slightly",
+      "start": 18.1,
+      "end": 18.34,
+      "match": "exact"
+    },
+    {
+      "word": "awkward",
+      "start": 18.34,
+      "end": 18.7,
+      "match": "exact"
+    },
+    {
+      "word": "word",
+      "start": 18.7,
+      "end": 19.1,
+      "match": "exact"
+    },
+    {
+      "word": "pushes",
+      "start": 19.1,
+      "end": 19.42,
+      "match": "exact"
+    },
+    {
+      "word": "it",
+      "start": 19.42,
+      "end": 19.62,
+      "match": "exact"
+    },
+    {
+      "word": "into",
+      "start": 19.62,
+      "end": 19.76,
+      "match": "exact"
+    },
+    {
+      "word": "unfamiliar",
+      "start": 19.76,
+      "end": 20.04,
+      "match": "exact"
+    },
+    {
+      "word": "territory",
+      "start": 20.04,
+      "end": 20.54,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 20.54,
+      "end": 21.02,
+      "match": "exact"
+    },
+    {
+      "word": "teacher",
+      "start": 21.02,
+      "end": 21.24,
+      "match": "exact"
+    },
+    {
+      "word": "never",
+      "start": 21.24,
+      "end": 21.46,
+      "match": "exact"
+    },
+    {
+      "word": "visited",
+      "start": 21.46,
+      "end": 21.82,
+      "match": "exact"
+    },
+    {
+      "word": "during",
+      "start": 21.82,
+      "end": 22.12,
+      "match": "exact"
+    },
+    {
+      "word": "training,",
+      "start": 22.12,
+      "end": 22.46,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 22.62,
+      "end": 22.86,
+      "match": "exact"
+    },
+    {
+      "word": "small",
+      "start": 22.86,
+      "end": 23.04,
+      "match": "exact"
+    },
+    {
+      "word": "errors",
+      "start": 23.04,
+      "end": 23.44,
+      "match": "exact"
+    },
+    {
+      "word": "snowball",
+      "start": 23.44,
+      "end": 23.74,
+      "match": "exact"
+    },
+    {
+      "word": "into",
+      "start": 23.74,
+      "end": 24.06,
+      "match": "exact"
+    },
+    {
+      "word": "rambling",
+      "start": 24.06,
+      "end": 24.44,
+      "match": "exact"
+    },
+    {
+      "word": "or",
+      "start": 24.44,
+      "end": 24.7,
+      "match": "exact"
+    },
+    {
+      "word": "hallucination.",
+      "start": 24.7,
+      "end": 25.24,
+      "match": "exact"
+    },
+    {
+      "word": "Researchers",
+      "start": 25.62,
+      "end": 26.14,
+      "match": "exact"
+    },
+    {
+      "word": "call",
+      "start": 26.14,
+      "end": 26.52,
+      "match": "exact"
+    },
+    {
+      "word": "this",
+      "start": 26.52,
+      "end": 26.74,
+      "match": "exact"
+    },
+    {
+      "word": "mismatch",
+      "start": 26.74,
+      "end": 27.26,
+      "match": "exact"
+    },
+    {
+      "word": "exposure",
+      "start": 27.26,
+      "end": 27.54,
+      "match": "exact"
+    },
+    {
+      "word": "bias.",
+      "start": 27.54,
+      "end": 27.96,
+      "match": "exact"
+    },
+    {
+      "word": "And",
+      "start": 28.46,
+      "end": 28.98,
+      "match": "exact"
+    },
+    {
+      "word": "it",
+      "start": 28.98,
+      "end": 29.1,
+      "match": "exact"
+    },
+    {
+      "word": "gets",
+      "start": 29.1,
+      "end": 29.2,
+      "match": "exact"
+    },
+    {
+      "word": "even",
+      "start": 29.2,
+      "end": 29.36,
+      "match": "exact"
+    },
+    {
+      "word": "worse",
+      "start": 29.36,
+      "end": 29.6,
+      "match": "exact"
+    },
+    {
+      "word": "when",
+      "start": 29.6,
+      "end": 29.8,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 29.8,
+      "end": 29.88,
+      "match": "exact"
+    },
+    {
+      "word": "student",
+      "start": 29.88,
+      "end": 30.1,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 30.1,
+      "end": 30.24,
+      "match": "exact"
+    },
+    {
+      "word": "forced",
+      "start": 30.24,
+      "end": 30.42,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 30.42,
+      "end": 30.58,
+      "match": "exact"
+    },
+    {
+      "word": "imitate",
+      "start": 30.58,
+      "end": 30.74,
+      "match": "exact"
+    },
+    {
+      "word": "every",
+      "start": 30.74,
+      "end": 31.08,
+      "match": "exact"
+    },
+    {
+      "word": "stylistic",
+      "start": 31.08,
+      "end": 31.54,
+      "match": "exact"
+    },
+    {
+      "word": "quirk",
+      "start": 31.54,
+      "end": 31.88,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 31.88,
+      "end": 32.02,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 32.02,
+      "end": 32.04,
+      "match": "exact"
+    },
+    {
+      "word": "much",
+      "start": 32.04,
+      "end": 32.18,
+      "match": "exact"
+    },
+    {
+      "word": "larger",
+      "start": 32.18,
+      "end": 32.44,
+      "match": "exact"
+    },
+    {
+      "word": "model.",
+      "start": 32.44,
+      "end": 32.7,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "With",
+      "start": 0.0,
+      "end": 0.26
+    },
+    {
+      "word": "language",
+      "start": 0.26,
+      "end": 0.54
+    },
+    {
+      "word": "models,",
+      "start": 0.54,
+      "end": 0.84
+    },
+    {
+      "word": "a",
+      "start": 1.06,
+      "end": 1.22
+    },
+    {
+      "word": "trickier",
+      "start": 1.22,
+      "end": 1.56
+    },
+    {
+      "word": "failure",
+      "start": 1.56,
+      "end": 1.8
+    },
+    {
+      "word": "mode",
+      "start": 1.8,
+      "end": 2.08
+    },
+    {
+      "word": "shows",
+      "start": 2.08,
+      "end": 2.34
+    },
+    {
+      "word": "up",
+      "start": 2.34,
+      "end": 2.6
+    },
+    {
+      "word": "at",
+      "start": 2.6,
+      "end": 2.66
+    },
+    {
+      "word": "generation",
+      "start": 2.66,
+      "end": 2.92
+    },
+    {
+      "word": "time.",
+      "start": 2.92,
+      "end": 3.34
+    },
+    {
+      "word": "Traditional",
+      "start": 3.66,
+      "end": 4.18
+    },
+    {
+      "word": "distillation",
+      "start": 4.18,
+      "end": 4.8
+    },
+    {
+      "word": "is",
+      "start": 4.8,
+      "end": 4.94
+    },
+    {
+      "word": "offline.",
+      "start": 4.94,
+      "end": 5.2
+    },
+    {
+      "word": "The",
+      "start": 5.5,
+      "end": 5.74
+    },
+    {
+      "word": "student",
+      "start": 5.74,
+      "end": 5.96
+    },
+    {
+      "word": "trains",
+      "start": 5.96,
+      "end": 6.22
+    },
+    {
+      "word": "exclusively",
+      "start": 6.22,
+      "end": 6.74
+    },
+    {
+      "word": "on",
+      "start": 6.74,
+      "end": 6.98
+    },
+    {
+      "word": "prompt",
+      "start": 6.98,
+      "end": 7.28
+    },
+    {
+      "word": "and",
+      "start": 7.28,
+      "end": 7.44
+    },
+    {
+      "word": "response",
+      "start": 7.44,
+      "end": 7.68
+    },
+    {
+      "word": "sequences",
+      "start": 7.68,
+      "end": 8.22
+    },
+    {
+      "word": "written",
+      "start": 8.22,
+      "end": 8.52
+    },
+    {
+      "word": "by",
+      "start": 8.52,
+      "end": 8.68
+    },
+    {
+      "word": "the",
+      "start": 8.68,
+      "end": 8.8
+    },
+    {
+      "word": "teacher.",
+      "start": 8.8,
+      "end": 9.06
+    },
+    {
+      "word": "Everything",
+      "start": 9.4,
+      "end": 9.92
+    },
+    {
+      "word": "looks",
+      "start": 9.92,
+      "end": 10.18
+    },
+    {
+      "word": "clean",
+      "start": 10.18,
+      "end": 10.5
+    },
+    {
+      "word": "while",
+      "start": 10.5,
+      "end": 10.7
+    },
+    {
+      "word": "the",
+      "start": 10.7,
+      "end": 10.8
+    },
+    {
+      "word": "teacher",
+      "start": 10.8,
+      "end": 11.0
+    },
+    {
+      "word": "keeps",
+      "start": 11.0,
+      "end": 11.22
+    },
+    {
+      "word": "feeding",
+      "start": 11.22,
+      "end": 11.46
+    },
+    {
+      "word": "perfect",
+      "start": 11.46,
+      "end": 11.82
+    },
+    {
+      "word": "prefixes.",
+      "start": 11.82,
+      "end": 12.36
+    },
+    {
+      "word": "Once",
+      "start": 12.76,
+      "end": 13.28
+    },
+    {
+      "word": "deployed,",
+      "start": 13.28,
+      "end": 13.6
+    },
+    {
+      "word": "however,",
+      "start": 13.74,
+      "end": 13.9
+    },
+    {
+      "word": "the",
+      "start": 14.08,
+      "end": 14.34
+    },
+    {
+      "word": "student",
+      "start": 14.34,
+      "end": 14.56
+    },
+    {
+      "word": "must",
+      "start": 14.56,
+      "end": 14.7
+    },
+    {
+      "word": "generate",
+      "start": 14.7,
+      "end": 14.98
+    },
+    {
+      "word": "text",
+      "start": 14.98,
+      "end": 15.3
+    },
+    {
+      "word": "by",
+      "start": 15.3,
+      "end": 15.48
+    },
+    {
+      "word": "feeding",
+      "start": 15.48,
+      "end": 15.72
+    },
+    {
+      "word": "its",
+      "start": 15.72,
+      "end": 15.88
+    },
+    {
+      "word": "own",
+      "start": 15.88,
+      "end": 16.04
+    },
+    {
+      "word": "previous",
+      "start": 16.04,
+      "end": 16.3
+    },
+    {
+      "word": "tokens",
+      "start": 16.3,
+      "end": 16.66
+    },
+    {
+      "word": "back",
+      "start": 16.66,
+      "end": 16.92
+    },
+    {
+      "word": "in.",
+      "start": 16.92,
+      "end": 17.18
+    },
+    {
+      "word": "One",
+      "start": 17.58,
+      "end": 18.1
+    },
+    {
+      "word": "slightly",
+      "start": 18.1,
+      "end": 18.34
+    },
+    {
+      "word": "awkward",
+      "start": 18.34,
+      "end": 18.7
+    },
+    {
+      "word": "word",
+      "start": 18.7,
+      "end": 19.1
+    },
+    {
+      "word": "pushes",
+      "start": 19.1,
+      "end": 19.42
+    },
+    {
+      "word": "it",
+      "start": 19.42,
+      "end": 19.62
+    },
+    {
+      "word": "into",
+      "start": 19.62,
+      "end": 19.76
+    },
+    {
+      "word": "unfamiliar",
+      "start": 19.76,
+      "end": 20.04
+    },
+    {
+      "word": "territory",
+      "start": 20.04,
+      "end": 20.54
+    },
+    {
+      "word": "the",
+      "start": 20.54,
+      "end": 21.02
+    },
+    {
+      "word": "teacher",
+      "start": 21.02,
+      "end": 21.24
+    },
+    {
+      "word": "never",
+      "start": 21.24,
+      "end": 21.46
+    },
+    {
+      "word": "visited",
+      "start": 21.46,
+      "end": 21.82
+    },
+    {
+      "word": "during",
+      "start": 21.82,
+      "end": 22.12
+    },
+    {
+      "word": "training,",
+      "start": 22.12,
+      "end": 22.46
+    },
+    {
+      "word": "and",
+      "start": 22.62,
+      "end": 22.86
+    },
+    {
+      "word": "small",
+      "start": 22.86,
+      "end": 23.04
+    },
+    {
+      "word": "errors",
+      "start": 23.04,
+      "end": 23.44
+    },
+    {
+      "word": "snowball",
+      "start": 23.44,
+      "end": 23.74
+    },
+    {
+      "word": "into",
+      "start": 23.74,
+      "end": 24.06
+    },
+    {
+      "word": "rambling",
+      "start": 24.06,
+      "end": 24.44
+    },
+    {
+      "word": "or",
+      "start": 24.44,
+      "end": 24.7
+    },
+    {
+      "word": "hallucination.",
+      "start": 24.7,
+      "end": 25.24
+    },
+    {
+      "word": "Researchers",
+      "start": 25.62,
+      "end": 26.14
+    },
+    {
+      "word": "call",
+      "start": 26.14,
+      "end": 26.52
+    },
+    {
+      "word": "this",
+      "start": 26.52,
+      "end": 26.74
+    },
+    {
+      "word": "mismatch",
+      "start": 26.74,
+      "end": 27.26
+    },
+    {
+      "word": "exposure",
+      "start": 27.26,
+      "end": 27.54
+    },
+    {
+      "word": "bias.",
+      "start": 27.54,
+      "end": 27.96
+    },
+    {
+      "word": "And",
+      "start": 28.46,
+      "end": 28.98
+    },
+    {
+      "word": "it",
+      "start": 28.98,
+      "end": 29.1
+    },
+    {
+      "word": "gets",
+      "start": 29.1,
+      "end": 29.2
+    },
+    {
+      "word": "even",
+      "start": 29.2,
+      "end": 29.36
+    },
+    {
+      "word": "worse",
+      "start": 29.36,
+      "end": 29.6
+    },
+    {
+      "word": "when",
+      "start": 29.6,
+      "end": 29.8
+    },
+    {
+      "word": "the",
+      "start": 29.8,
+      "end": 29.88
+    },
+    {
+      "word": "student",
+      "start": 29.88,
+      "end": 30.1
+    },
+    {
+      "word": "is",
+      "start": 30.1,
+      "end": 30.24
+    },
+    {
+      "word": "forced",
+      "start": 30.24,
+      "end": 30.42
+    },
+    {
+      "word": "to",
+      "start": 30.42,
+      "end": 30.58
+    },
+    {
+      "word": "imitate",
+      "start": 30.58,
+      "end": 30.74
+    },
+    {
+      "word": "every",
+      "start": 30.74,
+      "end": 31.08
+    },
+    {
+      "word": "stylistic",
+      "start": 31.08,
+      "end": 31.54
+    },
+    {
+      "word": "quirk",
+      "start": 31.54,
+      "end": 31.88
+    },
+    {
+      "word": "of",
+      "start": 31.88,
+      "end": 32.02
+    },
+    {
+      "word": "a",
+      "start": 32.02,
+      "end": 32.04
+    },
+    {
+      "word": "much",
+      "start": 32.04,
+      "end": 32.18
+    },
+    {
+      "word": "larger",
+      "start": 32.18,
+      "end": 32.44
+    },
+    {
+      "word": "model.",
+      "start": 32.44,
+      "end": 32.7
+    }
+  ]
+}
