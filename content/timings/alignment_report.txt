@@ -1,9 +1,8 @@
 RESULT: PASS
-Words: 1875   Failed: 25 (1.33%)   Limit: 40 total, 25% per file
+Words: 1877   Failed: 22 (1.17%)   Limit: 40 total, 25% per file
 
 001.paste-a-massive.mp3: 1/99 failed   [large-v3 (1 failed)]
-    word #87 "weights." @ 24.10s: heard "waits."
-    extra words heard, not in script: structure running behind every
+    word #87 "weights." @ 26.44s: heard "waits,"
 002.that-hidden-structure.mp3: 1/80 failed   [large-v3 (1 failed)]
     word #5 "KV" @ 1.16s: heard "KB"
 003.to-see-why.mp3: 0/83 failed   [large-v3 (0 failed)]
@@ -11,15 +10,13 @@ Words: 1875   Failed: 25 (1.33%)   Limit: 40 total, 25% per file
     word #5 "attention" @ 1.36s: heard "a tension"
     words #15-16 (2) "attention projections" @ 4.48s: heard "a tension projection"
 005.here-is-the.mp3: 0/82 failed   [large-v3 (0 failed)]
-006.to-see-exactly.mp3: 0/86 failed   [large-v3 (0 failed)]
-    extra words heard, not in script: query against every key, then blends the
+006.to-see-exactly.mp3: 0/89 failed   [large-v3 (0 failed)]
 007.now-flip-the.mp3: 0/97 failed   [large-v3 (0 failed)]
 008.engineers-frequently-ask.mp3: 3/87 failed   [large-v3 (3 failed)]
     word #11 "KV" @ 3.84s: heard "KB"
     word #16 "QKV" @ 5.10s: heard "QKB"
     word #26 "three's" @ 8.90s: heard "3's"
-009.with-the-kv.mp3: 1/87 failed   [large-v3 (1 failed)]
-    word #39 "matrix-matrix" @ 13.46s: heard "matrix matrix matrix"
+009.with-the-kv.mp3: 0/87 failed   [large-v3 (0 failed)]
 010.phase-two-is.mp3: 1/96 failed   [large-v3 (1 failed)]
     word #86 "chip" @ 29.70s: heard "chips"
 011.that-sharp-split.mp3: 0/95 failed   [large-v3 (0 failed)]
@@ -37,11 +34,10 @@ Words: 1875   Failed: 25 (1.33%)   Limit: 40 total, 25% per file
     word #49 "and" @ 18.82s: heard "in"
 018.shrinking-the-model-s.mp3: 0/100 failed   [large-v3 (0 failed)]
 019.on-top-of.mp3: 0/43 failed   [large-v3 (0 failed)]
-020.once-kv-caches.mp3: 5/112 failed   [large-v3 (5 failed)]
-    word #6 "paged" @ 2.00s: heard "page"
-    word #80 "blocks" @ 29.40s: heard "block"
-    words #109-111 (3) "cached input tokens." @ 39.52s: heard "cache data."
-    extra words heard, not in script: returns.
+020.once-kv-caches.mp3: 3/111 failed   [large-v3 (3 failed)]
+    word #6 "paged" @ 2.12s: heard "page"
+    word #107 "prompts" @ 39.08s: heard "prompt"
+    word #110 "cache." @ 39.82s: heard "KV."
 021.step-back-and.mp3: 3/85 failed   [large-v3 (3 failed)]
     words #58-59 (2) "Paged Attention," @ 24.14s: heard "page detention,"
     word #74 "KV" @ 31.28s: heard "KB"

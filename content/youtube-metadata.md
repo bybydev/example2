@@ -25,13 +25,13 @@ In this visual engineering breakdown, we trace how autoregressive generation cre
 
 Chapters:
 00:00 The Latency Paradox
-00:59 The Redundant Math Problem
-02:18 Inside the KV Cache
-03:49 Prefill vs. Decode
-05:29 The Memory Wall
-07:00 Shrinking the Cache in the Model
-08:34 Serving at Scale
-10:08 Recap & Outro
+01:02 The Redundant Math Problem
+02:21 Inside the KV Cache
+03:53 Prefill vs. Decode
+05:31 The Memory Wall
+07:02 Shrinking the Cache in the Model
+08:37 Serving at Scale
+10:11 Recap & Outro
 
 Key Takeaways:
 • Causal masking freezes past tokens forever — caching K and V collapses per-step projection math from O(n²) to O(n) (and we never cache Q).

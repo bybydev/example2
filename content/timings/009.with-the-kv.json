@@ -1,26 +1,18 @@
 {
   "audio": "009.with-the-kv.mp3",
   "paragraph": 9,
-  "text": "With the KV cache active, inference divides cleanly into two radically different hardware regimes. Phase one is prefill. The moment your prompt arrives, every input token is already known, so the GPU feeds the entire prompt through massive parallel matrix-matrix multiplications. Tensor cores fire near peak compute utilization as they process all prompt tokens simultaneously and populate the initial KV cache in one sweeping pass. That heavy compute burst determines your time to first token, which is exactly why long prompts pause before the first word appears.",
-  "transcript": "With the KV cache active, inference divides cleanly into two radically different hardware regimes. Phase one is pre-fill. The moment your prompt arrives, every input token is already known, so the GPU feeds the entire prompt through massive parallel matrix matrix matrix multiplications. Tensor cores fire near peak compute utilization as they process all prompt tokens simultaneously and populate the initial KV cache in one sweeping pass. That heavy compute burst determines your time to first token which is exactly why long prompts pause before the first word appears",
+  "text": "With the KV cache active, inference divides cleanly into two radically different hardware regimes. Phase one is prefill. The moment your prompt arrives, every input token is already known, so the GPU feeds the entire prompt through dense parallel matrix multiplications. Tensor cores fire near peak compute utilization as they process all prompt tokens simultaneously and populate the initial KV cache in one sweeping pass. That heavy compute burst determines your time to first token, which is exactly why long prompts pause before the first word appears.",
+  "transcript": "With the KV cache active, inference divides cleanly into two radically different hardware regimes. Phase 1 is pre-fill. The moment your prompt arrives, every input token is already known, so the GPU feeds the entire prompt through dense parallel matrix multiplications. Tensor cores fire near peak compute utilization as they process all prompt tokens simultaneously and populate the initial KV cache in one sweeping pass. That heavy compute burst determines your time to first token, which is exactly why long prompts pause before the first word appears.",
   "model": "large-v3",
   "attempts": [
     {
       "model": "large-v3",
-      "failed": 1
+      "failed": 0
     }
   ],
-  "duration": 31.24,
-  "failed_words": 1,
-  "failures": [
-    {
-      "index": 39,
-      "word": "matrix-matrix",
-      "match": "approx",
-      "heard": "matrix matrix matrix",
-      "start": 13.46
-    }
-  ],
+  "duration": 30.44,
+  "failed_words": 0,
+  "failures": [],
   "extra_heard": [],
   "words": [
     {
@@ -38,512 +30,511 @@
     {
       "word": "KV",
       "start": 0.38,
-      "end": 0.64,
+      "end": 0.62,
       "match": "exact"
     },
     {
       "word": "cache",
-      "start": 0.64,
-      "end": 0.92,
+      "start": 0.62,
+      "end": 0.86,
       "match": "exact"
     },
     {
       "word": "active,",
-      "start": 0.92,
-      "end": 1.42,
+      "start": 0.86,
+      "end": 1.32,
       "match": "exact"
     },
     {
       "word": "inference",
-      "start": 1.66,
-      "end": 2.2,
+      "start": 1.54,
+      "end": 2.04,
       "match": "exact"
     },
     {
       "word": "divides",
-      "start": 2.2,
-      "end": 2.46,
+      "start": 2.04,
+      "end": 2.3,
       "match": "exact"
     },
     {
       "word": "cleanly",
-      "start": 2.46,
-      "end": 3.16,
+      "start": 2.3,
+      "end": 2.94,
       "match": "exact"
     },
     {
       "word": "into",
-      "start": 3.16,
-      "end": 3.34,
+      "start": 2.94,
+      "end": 3.1,
       "match": "exact"
     },
     {
       "word": "two",
-      "start": 3.34,
-      "end": 3.6,
+      "start": 3.1,
+      "end": 3.36,
       "match": "exact"
     },
     {
       "word": "radically",
-      "start": 3.6,
-      "end": 4.0,
+      "start": 3.36,
+      "end": 3.76,
       "match": "exact"
     },
     {
       "word": "different",
-      "start": 4.0,
-      "end": 4.34,
+      "start": 3.76,
+      "end": 4.08,
       "match": "exact"
     },
     {
       "word": "hardware",
-      "start": 4.34,
-      "end": 4.7,
+      "start": 4.08,
+      "end": 4.42,
       "match": "exact"
     },
     {
       "word": "regimes.",
-      "start": 4.7,
-      "end": 5.02,
+      "start": 4.42,
+      "end": 4.74,
       "match": "exact"
     },
     {
       "word": "Phase",
-      "start": 5.7,
-      "end": 6.0,
+      "start": 5.48,
+      "end": 5.72,
       "match": "exact"
     },
     {
       "word": "one",
-      "start": 6.0,
+      "start": 5.72,
+      "end": 5.94,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 5.94,
       "end": 6.2,
       "match": "exact"
     },
     {
-      "word": "is",
-      "start": 6.2,
-      "end": 6.5,
-      "match": "exact"
-    },
-    {
       "word": "prefill.",
-      "start": 6.5,
-      "end": 6.88,
+      "start": 6.2,
+      "end": 6.62,
       "match": "exact"
     },
     {
       "word": "The",
-      "start": 7.2,
-      "end": 7.66,
+      "start": 6.86,
+      "end": 7.34,
       "match": "exact"
     },
     {
       "word": "moment",
-      "start": 7.66,
-      "end": 7.88,
+      "start": 7.34,
+      "end": 7.58,
       "match": "exact"
     },
     {
       "word": "your",
-      "start": 7.88,
-      "end": 8.02,
+      "start": 7.58,
+      "end": 7.74,
       "match": "exact"
     },
     {
       "word": "prompt",
-      "start": 8.02,
-      "end": 8.26,
+      "start": 7.74,
+      "end": 7.96,
       "match": "exact"
     },
     {
       "word": "arrives,",
-      "start": 8.26,
-      "end": 8.5,
+      "start": 7.96,
+      "end": 8.22,
       "match": "exact"
     },
     {
       "word": "every",
-      "start": 8.8,
-      "end": 9.0,
+      "start": 8.56,
+      "end": 8.82,
       "match": "exact"
     },
     {
       "word": "input",
-      "start": 9.0,
-      "end": 9.26,
+      "start": 8.82,
+      "end": 9.08,
       "match": "exact"
     },
     {
       "word": "token",
-      "start": 9.26,
-      "end": 9.54,
+      "start": 9.08,
+      "end": 9.38,
       "match": "exact"
     },
     {
       "word": "is",
-      "start": 9.54,
-      "end": 9.72,
+      "start": 9.38,
+      "end": 9.58,
       "match": "exact"
     },
     {
       "word": "already",
-      "start": 9.72,
-      "end": 9.92,
+      "start": 9.58,
+      "end": 9.82,
       "match": "exact"
     },
     {
       "word": "known,",
-      "start": 9.92,
-      "end": 10.24,
+      "start": 9.82,
+      "end": 10.12,
       "match": "exact"
     },
     {
       "word": "so",
-      "start": 10.4,
+      "start": 10.28,
+      "end": 10.56,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 10.56,
       "end": 10.68,
       "match": "exact"
     },
     {
-      "word": "the",
-      "start": 10.68,
-      "end": 10.8,
-      "match": "exact"
-    },
-    {
       "word": "GPU",
-      "start": 10.8,
-      "end": 11.14,
+      "start": 10.68,
+      "end": 10.96,
       "match": "exact"
     },
     {
       "word": "feeds",
-      "start": 11.14,
-      "end": 11.44,
+      "start": 10.96,
+      "end": 11.34,
       "match": "exact"
     },
     {
       "word": "the",
-      "start": 11.44,
-      "end": 11.66,
+      "start": 11.34,
+      "end": 11.5,
       "match": "exact"
     },
     {
       "word": "entire",
-      "start": 11.66,
-      "end": 11.88,
+      "start": 11.5,
+      "end": 11.72,
       "match": "exact"
     },
     {
       "word": "prompt",
-      "start": 11.88,
-      "end": 12.34,
+      "start": 11.72,
+      "end": 12.14,
       "match": "exact"
     },
     {
       "word": "through",
-      "start": 12.34,
-      "end": 12.74,
+      "start": 12.14,
+      "end": 12.42,
       "match": "exact"
     },
     {
-      "word": "massive",
-      "start": 12.74,
-      "end": 13.06,
+      "word": "dense",
+      "start": 12.42,
+      "end": 12.68,
       "match": "exact"
     },
     {
       "word": "parallel",
-      "start": 13.06,
-      "end": 13.46,
+      "start": 12.68,
+      "end": 13.04,
       "match": "exact"
     },
     {
-      "word": "matrix-matrix",
-      "start": 13.46,
-      "end": 14.64,
-      "match": "approx",
-      "heard": "matrix matrix matrix"
+      "word": "matrix",
+      "start": 13.04,
+      "end": 13.4,
+      "match": "exact"
     },
     {
       "word": "multiplications.",
-      "start": 14.64,
-      "end": 15.48,
+      "start": 13.4,
+      "end": 14.3,
       "match": "exact"
     },
     {
       "word": "Tensor",
-      "start": 15.9,
-      "end": 16.5,
+      "start": 14.6,
+      "end": 15.1,
       "match": "exact"
     },
     {
       "word": "cores",
-      "start": 16.5,
-      "end": 16.76,
+      "start": 15.1,
+      "end": 15.38,
       "match": "exact"
     },
     {
       "word": "fire",
-      "start": 16.76,
-      "end": 17.06,
+      "start": 15.38,
+      "end": 15.66,
       "match": "exact"
     },
     {
       "word": "near",
-      "start": 17.06,
-      "end": 17.32,
+      "start": 15.66,
+      "end": 15.94,
       "match": "exact"
     },
     {
       "word": "peak",
-      "start": 17.32,
-      "end": 17.52,
+      "start": 15.94,
+      "end": 16.22,
       "match": "exact"
     },
     {
       "word": "compute",
-      "start": 17.52,
-      "end": 17.84,
+      "start": 16.22,
+      "end": 16.58,
       "match": "exact"
     },
     {
       "word": "utilization",
-      "start": 17.84,
-      "end": 18.2,
+      "start": 16.58,
+      "end": 17.0,
       "match": "exact"
     },
     {
       "word": "as",
-      "start": 18.2,
-      "end": 18.92,
+      "start": 17.0,
+      "end": 17.68,
       "match": "exact"
     },
     {
       "word": "they",
-      "start": 18.92,
-      "end": 19.02,
+      "start": 17.68,
+      "end": 17.78,
       "match": "exact"
     },
     {
       "word": "process",
-      "start": 19.02,
-      "end": 19.32,
+      "start": 17.78,
+      "end": 18.12,
       "match": "exact"
     },
     {
       "word": "all",
-      "start": 19.32,
-      "end": 19.6,
+      "start": 18.12,
+      "end": 18.4,
       "match": "exact"
     },
     {
       "word": "prompt",
-      "start": 19.6,
-      "end": 19.88,
+      "start": 18.4,
+      "end": 18.74,
       "match": "exact"
     },
     {
       "word": "tokens",
-      "start": 19.88,
-      "end": 20.18,
+      "start": 18.74,
+      "end": 19.06,
       "match": "exact"
     },
     {
       "word": "simultaneously",
-      "start": 20.18,
-      "end": 20.64,
+      "start": 19.06,
+      "end": 19.52,
       "match": "exact"
     },
     {
       "word": "and",
-      "start": 21.16,
-      "end": 21.46,
+      "start": 20.0,
+      "end": 20.28,
       "match": "exact"
     },
     {
       "word": "populate",
-      "start": 21.46,
-      "end": 21.86,
+      "start": 20.28,
+      "end": 20.7,
       "match": "exact"
     },
     {
       "word": "the",
-      "start": 21.86,
-      "end": 22.0,
+      "start": 20.7,
+      "end": 20.84,
       "match": "exact"
     },
     {
       "word": "initial",
-      "start": 22.0,
-      "end": 22.28,
+      "start": 20.84,
+      "end": 21.08,
       "match": "exact"
     },
     {
       "word": "KV",
-      "start": 22.28,
-      "end": 22.64,
+      "start": 21.08,
+      "end": 21.44,
       "match": "exact"
     },
     {
       "word": "cache",
-      "start": 22.64,
-      "end": 22.96,
+      "start": 21.44,
+      "end": 21.76,
       "match": "exact"
     },
     {
       "word": "in",
-      "start": 22.96,
-      "end": 23.26,
+      "start": 21.76,
+      "end": 22.02,
       "match": "exact"
     },
     {
       "word": "one",
-      "start": 23.26,
-      "end": 23.46,
+      "start": 22.02,
+      "end": 22.2,
       "match": "exact"
     },
     {
       "word": "sweeping",
-      "start": 23.46,
-      "end": 23.8,
+      "start": 22.2,
+      "end": 22.48,
       "match": "exact"
     },
     {
       "word": "pass.",
-      "start": 23.8,
-      "end": 24.12,
+      "start": 22.48,
+      "end": 22.8,
       "match": "exact"
     },
     {
       "word": "That",
-      "start": 24.68,
-      "end": 25.28,
+      "start": 23.56,
+      "end": 24.12,
       "match": "exact"
     },
     {
       "word": "heavy",
-      "start": 25.28,
-      "end": 25.48,
+      "start": 24.12,
+      "end": 24.32,
       "match": "exact"
     },
     {
       "word": "compute",
-      "start": 25.48,
-      "end": 25.74,
+      "start": 24.32,
+      "end": 24.6,
       "match": "exact"
     },
     {
       "word": "burst",
-      "start": 25.74,
-      "end": 26.08,
+      "start": 24.6,
+      "end": 24.94,
       "match": "exact"
     },
     {
       "word": "determines",
-      "start": 26.08,
-      "end": 26.4,
+      "start": 24.94,
+      "end": 25.24,
       "match": "exact"
     },
     {
       "word": "your",
-      "start": 26.4,
-      "end": 26.68,
+      "start": 25.24,
+      "end": 25.56,
       "match": "exact"
     },
     {
       "word": "time",
-      "start": 26.68,
-      "end": 26.96,
+      "start": 25.56,
+      "end": 25.84,
       "match": "exact"
     },
     {
       "word": "to",
-      "start": 26.96,
-      "end": 27.06,
+      "start": 25.84,
+      "end": 25.92,
       "match": "exact"
     },
     {
       "word": "first",
-      "start": 27.06,
-      "end": 27.26,
+      "start": 25.92,
+      "end": 26.12,
       "match": "exact"
     },
     {
       "word": "token,",
-      "start": 27.26,
-      "end": 27.56,
+      "start": 26.12,
+      "end": 26.4,
       "match": "exact"
     },
     {
       "word": "which",
-      "start": 27.56,
-      "end": 28.06,
+      "start": 26.58,
+      "end": 26.92,
       "match": "exact"
     },
     {
       "word": "is",
-      "start": 28.06,
-      "end": 28.18,
+      "start": 26.92,
+      "end": 27.02,
       "match": "exact"
     },
     {
       "word": "exactly",
-      "start": 28.18,
-      "end": 28.46,
+      "start": 27.02,
+      "end": 27.32,
       "match": "exact"
     },
     {
       "word": "why",
-      "start": 28.46,
-      "end": 28.72,
+      "start": 27.32,
+      "end": 27.64,
       "match": "exact"
     },
     {
       "word": "long",
-      "start": 28.72,
-      "end": 28.94,
+      "start": 27.64,
+      "end": 27.86,
       "match": "exact"
     },
     {
       "word": "prompts",
-      "start": 28.94,
-      "end": 29.32,
+      "start": 27.86,
+      "end": 28.18,
       "match": "exact"
     },
     {
       "word": "pause",
-      "start": 29.32,
-      "end": 29.62,
+      "start": 28.18,
+      "end": 28.52,
       "match": "exact"
     },
     {
       "word": "before",
-      "start": 29.62,
-      "end": 29.98,
+      "start": 28.52,
+      "end": 28.88,
       "match": "exact"
     },
     {
       "word": "the",
-      "start": 29.98,
-      "end": 30.16,
+      "start": 28.88,
+      "end": 29.06,
       "match": "exact"
     },
     {
       "word": "first",
-      "start": 30.16,
-      "end": 30.36,
+      "start": 29.06,
+      "end": 29.22,
       "match": "exact"
     },
     {
       "word": "word",
-      "start": 30.36,
-      "end": 30.54,
+      "start": 29.22,
+      "end": 29.42,
       "match": "exact"
     },
     {
       "word": "appears.",
-      "start": 30.54,
-      "end": 30.72,
+      "start": 29.42,
+      "end": 29.62,
       "match": "exact"
     }
   ],
@@ -561,442 +552,432 @@
     {
       "word": "KV",
       "start": 0.38,
-      "end": 0.64
+      "end": 0.62
     },
     {
       "word": "cache",
-      "start": 0.64,
-      "end": 0.92
+      "start": 0.62,
+      "end": 0.86
     },
     {
       "word": "active,",
-      "start": 0.92,
-      "end": 1.42
+      "start": 0.86,
+      "end": 1.32
     },
     {
       "word": "inference",
-      "start": 1.66,
-      "end": 2.2
+      "start": 1.54,
+      "end": 2.04
     },
     {
       "word": "divides",
-      "start": 2.2,
-      "end": 2.46
+      "start": 2.04,
+      "end": 2.3
     },
     {
       "word": "cleanly",
-      "start": 2.46,
-      "end": 3.16
+      "start": 2.3,
+      "end": 2.94
     },
     {
       "word": "into",
-      "start": 3.16,
-      "end": 3.34
+      "start": 2.94,
+      "end": 3.1
     },
     {
       "word": "two",
-      "start": 3.34,
-      "end": 3.6
+      "start": 3.1,
+      "end": 3.36
     },
     {
       "word": "radically",
-      "start": 3.6,
-      "end": 4.0
+      "start": 3.36,
+      "end": 3.76
     },
     {
       "word": "different",
-      "start": 4.0,
-      "end": 4.34
+      "start": 3.76,
+      "end": 4.08
     },
     {
       "word": "hardware",
-      "start": 4.34,
-      "end": 4.7
+      "start": 4.08,
+      "end": 4.42
     },
     {
       "word": "regimes.",
-      "start": 4.7,
-      "end": 5.02
+      "start": 4.42,
+      "end": 4.74
     },
     {
       "word": "Phase",
-      "start": 5.7,
-      "end": 6.0
+      "start": 5.48,
+      "end": 5.72
     },
     {
-      "word": "one",
-      "start": 6.0,
+      "word": "1",
+      "start": 5.72,
+      "end": 5.94
+    },
+    {
+      "word": "is",
+      "start": 5.94,
       "end": 6.2
     },
     {
-      "word": "is",
-      "start": 6.2,
-      "end": 6.5
-    },
-    {
       "word": "pre",
-      "start": 6.5,
-      "end": 6.7
+      "start": 6.2,
+      "end": 6.42
     },
     {
       "word": "-fill.",
-      "start": 6.7,
-      "end": 6.88
+      "start": 6.42,
+      "end": 6.62
     },
     {
       "word": "The",
-      "start": 7.2,
-      "end": 7.66
+      "start": 6.86,
+      "end": 7.34
     },
     {
       "word": "moment",
-      "start": 7.66,
-      "end": 7.88
+      "start": 7.34,
+      "end": 7.58
     },
     {
       "word": "your",
-      "start": 7.88,
-      "end": 8.02
+      "start": 7.58,
+      "end": 7.74
     },
     {
       "word": "prompt",
-      "start": 8.02,
-      "end": 8.26
+      "start": 7.74,
+      "end": 7.96
     },
     {
       "word": "arrives,",
-      "start": 8.26,
-      "end": 8.5
+      "start": 7.96,
+      "end": 8.22
     },
     {
       "word": "every",
-      "start": 8.8,
-      "end": 9.0
+      "start": 8.56,
+      "end": 8.82
     },
     {
       "word": "input",
-      "start": 9.0,
-      "end": 9.26
+      "start": 8.82,
+      "end": 9.08
     },
     {
       "word": "token",
-      "start": 9.26,
-      "end": 9.54
+      "start": 9.08,
+      "end": 9.38
     },
     {
       "word": "is",
-      "start": 9.54,
-      "end": 9.72
+      "start": 9.38,
+      "end": 9.58
     },
     {
       "word": "already",
-      "start": 9.72,
-      "end": 9.92
+      "start": 9.58,
+      "end": 9.82
     },
     {
       "word": "known,",
-      "start": 9.92,
-      "end": 10.24
+      "start": 9.82,
+      "end": 10.12
     },
     {
       "word": "so",
-      "start": 10.4,
+      "start": 10.28,
+      "end": 10.56
+    },
+    {
+      "word": "the",
+      "start": 10.56,
       "end": 10.68
     },
     {
-      "word": "the",
-      "start": 10.68,
-      "end": 10.8
-    },
-    {
       "word": "GPU",
-      "start": 10.8,
-      "end": 11.14
+      "start": 10.68,
+      "end": 10.96
     },
     {
       "word": "feeds",
-      "start": 11.14,
-      "end": 11.44
+      "start": 10.96,
+      "end": 11.34
     },
     {
       "word": "the",
-      "start": 11.44,
-      "end": 11.66
+      "start": 11.34,
+      "end": 11.5
     },
     {
       "word": "entire",
-      "start": 11.66,
-      "end": 11.88
+      "start": 11.5,
+      "end": 11.72
     },
     {
       "word": "prompt",
-      "start": 11.88,
-      "end": 12.34
+      "start": 11.72,
+      "end": 12.14
     },
     {
       "word": "through",
-      "start": 12.34,
-      "end": 12.74
+      "start": 12.14,
+      "end": 12.42
     },
     {
-      "word": "massive",
-      "start": 12.74,
-      "end": 13.06
+      "word": "dense",
+      "start": 12.42,
+      "end": 12.68
     },
     {
       "word": "parallel",
-      "start": 13.06,
-      "end": 13.46
+      "start": 12.68,
+      "end": 13.04
     },
     {
       "word": "matrix",
-      "start": 13.46,
-      "end": 13.88
-    },
-    {
-      "word": "matrix",
-      "start": 13.88,
-      "end": 14.36
-    },
-    {
-      "word": "matrix",
-      "start": 14.36,
-      "end": 14.64
+      "start": 13.04,
+      "end": 13.4
     },
     {
       "word": "multiplications.",
-      "start": 14.64,
-      "end": 15.48
+      "start": 13.4,
+      "end": 14.3
     },
     {
       "word": "Tensor",
-      "start": 15.9,
-      "end": 16.5
+      "start": 14.6,
+      "end": 15.1
     },
     {
       "word": "cores",
-      "start": 16.5,
-      "end": 16.76
+      "start": 15.1,
+      "end": 15.38
     },
     {
       "word": "fire",
-      "start": 16.76,
-      "end": 17.06
+      "start": 15.38,
+      "end": 15.66
     },
     {
       "word": "near",
-      "start": 17.06,
-      "end": 17.32
+      "start": 15.66,
+      "end": 15.94
     },
     {
       "word": "peak",
-      "start": 17.32,
-      "end": 17.52
+      "start": 15.94,
+      "end": 16.22
     },
     {
       "word": "compute",
-      "start": 17.52,
-      "end": 17.84
+      "start": 16.22,
+      "end": 16.58
     },
     {
       "word": "utilization",
-      "start": 17.84,
-      "end": 18.2
+      "start": 16.58,
+      "end": 17.0
     },
     {
       "word": "as",
-      "start": 18.2,
-      "end": 18.92
+      "start": 17.0,
+      "end": 17.68
     },
     {
       "word": "they",
-      "start": 18.92,
-      "end": 19.02
+      "start": 17.68,
+      "end": 17.78
     },
     {
       "word": "process",
-      "start": 19.02,
-      "end": 19.32
+      "start": 17.78,
+      "end": 18.12
     },
     {
       "word": "all",
-      "start": 19.32,
-      "end": 19.6
+      "start": 18.12,
+      "end": 18.4
     },
     {
       "word": "prompt",
-      "start": 19.6,
-      "end": 19.88
+      "start": 18.4,
+      "end": 18.74
     },
     {
       "word": "tokens",
-      "start": 19.88,
-      "end": 20.18
+      "start": 18.74,
+      "end": 19.06
     },
     {
       "word": "simultaneously",
-      "start": 20.18,
-      "end": 20.64
+      "start": 19.06,
+      "end": 19.52
     },
     {
       "word": "and",
-      "start": 21.16,
-      "end": 21.46
+      "start": 20.0,
+      "end": 20.28
     },
     {
       "word": "populate",
-      "start": 21.46,
-      "end": 21.86
+      "start": 20.28,
+      "end": 20.7
     },
     {
       "word": "the",
-      "start": 21.86,
-      "end": 22.0
+      "start": 20.7,
+      "end": 20.84
     },
     {
       "word": "initial",
-      "start": 22.0,
-      "end": 22.28
+      "start": 20.84,
+      "end": 21.08
     },
     {
       "word": "KV",
-      "start": 22.28,
-      "end": 22.64
+      "start": 21.08,
+      "end": 21.44
     },
     {
       "word": "cache",
-      "start": 22.64,
-      "end": 22.96
+      "start": 21.44,
+      "end": 21.76
     },
     {
       "word": "in",
-      "start": 22.96,
-      "end": 23.26
+      "start": 21.76,
+      "end": 22.02
     },
     {
       "word": "one",
-      "start": 23.26,
-      "end": 23.46
+      "start": 22.02,
+      "end": 22.2
     },
     {
       "word": "sweeping",
-      "start": 23.46,
-      "end": 23.8
+      "start": 22.2,
+      "end": 22.48
     },
     {
       "word": "pass.",
-      "start": 23.8,
-      "end": 24.12
+      "start": 22.48,
+      "end": 22.8
     },
     {
       "word": "That",
-      "start": 24.68,
-      "end": 25.28
+      "start": 23.56,
+      "end": 24.12
     },
     {
       "word": "heavy",
-      "start": 25.28,
-      "end": 25.48
+      "start": 24.12,
+      "end": 24.32
     },
     {
       "word": "compute",
-      "start": 25.48,
-      "end": 25.74
+      "start": 24.32,
+      "end": 24.6
     },
     {
       "word": "burst",
-      "start": 25.74,
-      "end": 26.08
+      "start": 24.6,
+      "end": 24.94
     },
     {
       "word": "determines",
-      "start": 26.08,
-      "end": 26.4
+      "start": 24.94,
+      "end": 25.24
     },
     {
       "word": "your",
-      "start": 26.4,
-      "end": 26.68
+      "start": 25.24,
+      "end": 25.56
     },
     {
       "word": "time",
-      "start": 26.68,
-      "end": 26.96
+      "start": 25.56,
+      "end": 25.84
     },
     {
       "word": "to",
-      "start": 26.96,
-      "end": 27.06
+      "start": 25.84,
+      "end": 25.92
     },
     {
       "word": "first",
-      "start": 27.06,
-      "end": 27.26
+      "start": 25.92,
+      "end": 26.12
     },
     {
-      "word": "token",
-      "start": 27.26,
-      "end": 27.56
+      "word": "token,",
+      "start": 26.12,
+      "end": 26.4
     },
     {
       "word": "which",
-      "start": 27.56,
-      "end": 28.06
+      "start": 26.58,
+      "end": 26.92
     },
     {
       "word": "is",
-      "start": 28.06,
-      "end": 28.18
+      "start": 26.92,
+      "end": 27.02
     },
     {
       "word": "exactly",
-      "start": 28.18,
-      "end": 28.46
+      "start": 27.02,
+      "end": 27.32
     },
     {
       "word": "why",
-      "start": 28.46,
-      "end": 28.72
+      "start": 27.32,
+      "end": 27.64
     },
     {
       "word": "long",
-      "start": 28.72,
-      "end": 28.94
+      "start": 27.64,
+      "end": 27.86
     },
     {
       "word": "prompts",
-      "start": 28.94,
-      "end": 29.32
+      "start": 27.86,
+      "end": 28.18
     },
     {
       "word": "pause",
-      "start": 29.32,
-      "end": 29.62
+      "start": 28.18,
+      "end": 28.52
     },
     {
       "word": "before",
-      "start": 29.62,
-      "end": 29.98
+      "start": 28.52,
+      "end": 28.88
     },
     {
       "word": "the",
-      "start": 29.98,
-      "end": 30.16
+      "start": 28.88,
+      "end": 29.06
     },
     {
       "word": "first",
-      "start": 30.16,
-      "end": 30.36
+      "start": 29.06,
+      "end": 29.22
     },
     {
       "word": "word",
-      "start": 30.36,
-      "end": 30.54
+      "start": 29.22,
+      "end": 29.42
     },
     {
-      "word": "appears",
-      "start": 30.54,
-      "end": 30.72
+      "word": "appears.",
+      "start": 29.42,
+      "end": 29.62
     }
   ]
 }

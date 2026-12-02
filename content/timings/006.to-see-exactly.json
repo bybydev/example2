@@ -1,8 +1,8 @@
 {
   "audio": "006.to-see-exactly.mp3",
   "paragraph": 6,
-  "text": "To see exactly what gets saved, look closely at the three vectors every attention layer projects for each token: a Query, a Key, and a Value. Think of attention like searching a reference library. The Query represents the specific question the current token is asking right now. Every token's Key acts as an index label advertising what context it offers. And its Value holds the actual semantic payload retrieved once a match scores high. Attention compares the Query against every Key, then blends the Values together.",
-  "transcript": "To see exactly what gets saved, look closely at the three vectors every attention layer projects for each token, a query, a key, and a value. Think of attention like searching a reference library. The query represents the specific question the current token is asking right now. Every token's key acts as an index label, advertising what context it offers, and its value holds the actual semantic payload retrieved once a match scores high. Attention compares the query against every key, then blends the query against every key, then blends the values together.",
+  "text": "To see exactly what gets saved, look closely at the three vectors every attention layer projects for each token: a Query, a Key, and a Value. Think of attention like searching a reference library. The Query represents the specific question the current token is asking right now. Every token's Key acts as an index label advertising what context it offers. And its Value holds the actual semantic payload retrieved once a match scores high. Attention scores the Query against all Keys and blends those Values into the final output.",
+  "transcript": "To see exactly what gets saved, look closely at the three vectors every attention layer projects for each token, a query, a key, and a value. Think of attention like searching a reference library. The query represents the specific question the current token is asking right now. Every token's key acts as an index label, advertising what context it offers. And its value holds the actual semantic payload retrieved once a match scores high. Attention scores the query against all keys and blends those values into the final output.",
   "model": "large-v3",
   "attempts": [
     {
@@ -10,533 +10,543 @@
       "failed": 0
     }
   ],
-  "duration": 28.92,
+  "duration": 29.28,
   "failed_words": 0,
   "failures": [],
-  "extra_heard": [
-    "query",
-    "against",
-    "every",
-    "key,",
-    "then",
-    "blends",
-    "the"
-  ],
+  "extra_heard": [],
   "words": [
     {
       "word": "To",
       "start": 0.0,
-      "end": 0.26,
+      "end": 0.44,
       "match": "exact"
     },
     {
       "word": "see",
-      "start": 0.26,
-      "end": 0.4,
+      "start": 0.44,
+      "end": 0.56,
       "match": "exact"
     },
     {
       "word": "exactly",
-      "start": 0.4,
-      "end": 0.7,
+      "start": 0.56,
+      "end": 0.92,
       "match": "exact"
     },
     {
       "word": "what",
-      "start": 0.7,
-      "end": 0.94,
+      "start": 0.92,
+      "end": 1.18,
       "match": "exact"
     },
     {
       "word": "gets",
-      "start": 0.94,
-      "end": 1.08,
+      "start": 1.18,
+      "end": 1.38,
       "match": "exact"
     },
     {
       "word": "saved,",
-      "start": 1.08,
-      "end": 1.4,
+      "start": 1.38,
+      "end": 1.74,
       "match": "exact"
     },
     {
       "word": "look",
-      "start": 1.54,
-      "end": 1.84,
+      "start": 1.9,
+      "end": 2.2,
       "match": "exact"
     },
     {
       "word": "closely",
-      "start": 1.84,
-      "end": 2.22,
+      "start": 2.2,
+      "end": 2.54,
       "match": "exact"
     },
     {
       "word": "at",
-      "start": 2.22,
-      "end": 2.44,
+      "start": 2.54,
+      "end": 2.74,
       "match": "exact"
     },
     {
       "word": "the",
-      "start": 2.44,
-      "end": 2.48,
+      "start": 2.74,
+      "end": 2.8,
       "match": "exact"
     },
     {
       "word": "three",
-      "start": 2.48,
-      "end": 2.64,
+      "start": 2.8,
+      "end": 2.98,
       "match": "exact"
     },
     {
       "word": "vectors",
-      "start": 2.64,
-      "end": 3.0,
+      "start": 2.98,
+      "end": 3.36,
       "match": "exact"
     },
     {
       "word": "every",
-      "start": 3.0,
-      "end": 3.38,
+      "start": 3.36,
+      "end": 3.72,
       "match": "exact"
     },
     {
       "word": "attention",
-      "start": 3.38,
-      "end": 3.68,
+      "start": 3.72,
+      "end": 4.04,
       "match": "exact"
     },
     {
       "word": "layer",
-      "start": 3.68,
-      "end": 3.96,
+      "start": 4.04,
+      "end": 4.34,
       "match": "exact"
     },
     {
       "word": "projects",
-      "start": 3.96,
-      "end": 4.36,
+      "start": 4.34,
+      "end": 4.8,
       "match": "exact"
     },
     {
       "word": "for",
-      "start": 4.36,
-      "end": 4.58,
+      "start": 4.8,
+      "end": 5.04,
       "match": "exact"
     },
     {
       "word": "each",
-      "start": 4.58,
-      "end": 4.72,
+      "start": 5.04,
+      "end": 5.18,
       "match": "exact"
     },
     {
       "word": "token:",
-      "start": 4.72,
-      "end": 5.02,
+      "start": 5.18,
+      "end": 5.5,
       "match": "exact"
     },
     {
       "word": "a",
-      "start": 5.2,
-      "end": 5.54,
+      "start": 5.68,
+      "end": 5.96,
       "match": "exact"
     },
     {
       "word": "Query,",
-      "start": 5.54,
-      "end": 5.74,
+      "start": 5.96,
+      "end": 6.22,
       "match": "exact"
     },
     {
       "word": "a",
-      "start": 5.94,
-      "end": 6.12,
+      "start": 6.42,
+      "end": 6.64,
       "match": "exact"
     },
     {
       "word": "Key,",
-      "start": 6.12,
-      "end": 6.34,
+      "start": 6.64,
+      "end": 6.9,
       "match": "exact"
     },
     {
       "word": "and",
-      "start": 6.5,
-      "end": 6.74,
+      "start": 7.06,
+      "end": 7.32,
       "match": "exact"
     },
     {
       "word": "a",
-      "start": 6.74,
-      "end": 6.86,
+      "start": 7.32,
+      "end": 7.42,
       "match": "exact"
     },
     {
       "word": "Value.",
-      "start": 6.86,
-      "end": 7.1,
+      "start": 7.42,
+      "end": 7.68,
       "match": "exact"
     },
     {
       "word": "Think",
-      "start": 7.54,
-      "end": 8.02,
-      "match": "exact"
-    },
-    {
-      "word": "of",
-      "start": 8.02,
-      "end": 8.14,
-      "match": "exact"
-    },
-    {
-      "word": "attention",
-      "start": 8.14,
-      "end": 8.32,
-      "match": "exact"
-    },
-    {
-      "word": "like",
-      "start": 8.32,
+      "start": 8.08,
       "end": 8.64,
       "match": "exact"
     },
     {
-      "word": "searching",
+      "word": "of",
       "start": 8.64,
-      "end": 8.94,
+      "end": 8.78,
       "match": "exact"
     },
     {
-      "word": "a",
-      "start": 8.94,
-      "end": 9.1,
+      "word": "attention",
+      "start": 8.78,
+      "end": 8.96,
       "match": "exact"
     },
     {
-      "word": "reference",
-      "start": 9.1,
+      "word": "like",
+      "start": 8.96,
       "end": 9.32,
       "match": "exact"
     },
     {
-      "word": "library.",
+      "word": "searching",
       "start": 9.32,
-      "end": 9.66,
-      "match": "exact"
-    },
-    {
-      "word": "The",
-      "start": 10.22,
-      "end": 10.7,
-      "match": "exact"
-    },
-    {
-      "word": "Query",
-      "start": 10.7,
-      "end": 10.92,
-      "match": "exact"
-    },
-    {
-      "word": "represents",
-      "start": 10.92,
-      "end": 11.36,
-      "match": "exact"
-    },
-    {
-      "word": "the",
-      "start": 11.36,
-      "end": 11.64,
-      "match": "exact"
-    },
-    {
-      "word": "specific",
-      "start": 11.64,
-      "end": 11.88,
-      "match": "exact"
-    },
-    {
-      "word": "question",
-      "start": 11.88,
-      "end": 12.3,
-      "match": "exact"
-    },
-    {
-      "word": "the",
-      "start": 12.3,
-      "end": 12.54,
-      "match": "exact"
-    },
-    {
-      "word": "current",
-      "start": 12.54,
-      "end": 12.74,
-      "match": "exact"
-    },
-    {
-      "word": "token",
-      "start": 12.74,
-      "end": 12.98,
-      "match": "exact"
-    },
-    {
-      "word": "is",
-      "start": 12.98,
-      "end": 13.16,
-      "match": "exact"
-    },
-    {
-      "word": "asking",
-      "start": 13.16,
-      "end": 13.46,
-      "match": "exact"
-    },
-    {
-      "word": "right",
-      "start": 13.46,
-      "end": 13.64,
-      "match": "exact"
-    },
-    {
-      "word": "now.",
-      "start": 13.64,
-      "end": 13.88,
-      "match": "exact"
-    },
-    {
-      "word": "Every",
-      "start": 14.36,
-      "end": 14.6,
-      "match": "exact"
-    },
-    {
-      "word": "token's",
-      "start": 14.6,
-      "end": 15.04,
-      "match": "exact"
-    },
-    {
-      "word": "Key",
-      "start": 15.04,
-      "end": 15.18,
-      "match": "exact"
-    },
-    {
-      "word": "acts",
-      "start": 15.18,
-      "end": 15.46,
-      "match": "exact"
-    },
-    {
-      "word": "as",
-      "start": 15.46,
-      "end": 15.64,
-      "match": "exact"
-    },
-    {
-      "word": "an",
-      "start": 15.64,
-      "end": 15.76,
-      "match": "exact"
-    },
-    {
-      "word": "index",
-      "start": 15.76,
-      "end": 15.98,
-      "match": "exact"
-    },
-    {
-      "word": "label",
-      "start": 15.98,
-      "end": 16.28,
-      "match": "exact"
-    },
-    {
-      "word": "advertising",
-      "start": 16.48,
-      "end": 16.94,
-      "match": "exact"
-    },
-    {
-      "word": "what",
-      "start": 16.94,
-      "end": 17.34,
-      "match": "exact"
-    },
-    {
-      "word": "context",
-      "start": 17.34,
-      "end": 17.7,
-      "match": "exact"
-    },
-    {
-      "word": "it",
-      "start": 17.7,
-      "end": 17.9,
-      "match": "exact"
-    },
-    {
-      "word": "offers.",
-      "start": 17.9,
-      "end": 18.12,
-      "match": "exact"
-    },
-    {
-      "word": "And",
-      "start": 18.36,
-      "end": 18.82,
-      "match": "exact"
-    },
-    {
-      "word": "its",
-      "start": 18.82,
-      "end": 18.96,
-      "match": "exact"
-    },
-    {
-      "word": "Value",
-      "start": 18.96,
-      "end": 19.22,
-      "match": "exact"
-    },
-    {
-      "word": "holds",
-      "start": 19.22,
-      "end": 19.56,
-      "match": "exact"
-    },
-    {
-      "word": "the",
-      "start": 19.56,
-      "end": 19.74,
-      "match": "exact"
-    },
-    {
-      "word": "actual",
-      "start": 19.74,
-      "end": 20.0,
-      "match": "exact"
-    },
-    {
-      "word": "semantic",
-      "start": 20.0,
-      "end": 20.32,
-      "match": "exact"
-    },
-    {
-      "word": "payload",
-      "start": 20.32,
-      "end": 20.74,
-      "match": "exact"
-    },
-    {
-      "word": "retrieved",
-      "start": 20.74,
-      "end": 21.34,
-      "match": "exact"
-    },
-    {
-      "word": "once",
-      "start": 21.34,
-      "end": 21.52,
+      "end": 9.7,
       "match": "exact"
     },
     {
       "word": "a",
-      "start": 21.52,
-      "end": 21.66,
+      "start": 9.7,
+      "end": 9.86,
       "match": "exact"
     },
     {
-      "word": "match",
-      "start": 21.66,
-      "end": 21.8,
+      "word": "reference",
+      "start": 9.86,
+      "end": 10.1,
       "match": "exact"
     },
     {
-      "word": "scores",
-      "start": 21.8,
-      "end": 22.02,
+      "word": "library.",
+      "start": 10.1,
+      "end": 10.44,
       "match": "exact"
     },
     {
-      "word": "high.",
-      "start": 22.02,
-      "end": 22.32,
-      "match": "exact"
-    },
-    {
-      "word": "Attention",
-      "start": 22.9,
-      "end": 23.32,
-      "match": "exact"
-    },
-    {
-      "word": "compares",
-      "start": 23.32,
-      "end": 23.74,
-      "match": "exact"
-    },
-    {
-      "word": "the",
-      "start": 23.74,
-      "end": 24.0,
+      "word": "The",
+      "start": 10.96,
+      "end": 11.34,
       "match": "exact"
     },
     {
       "word": "Query",
-      "start": 24.0,
-      "end": 24.22,
+      "start": 11.34,
+      "end": 11.54,
       "match": "exact"
     },
     {
-      "word": "against",
-      "start": 24.22,
-      "end": 24.56,
-      "match": "exact"
-    },
-    {
-      "word": "every",
-      "start": 24.56,
-      "end": 24.86,
-      "match": "exact"
-    },
-    {
-      "word": "Key,",
-      "start": 24.86,
-      "end": 25.14,
-      "match": "exact"
-    },
-    {
-      "word": "then",
-      "start": 25.26,
-      "end": 25.5,
-      "match": "exact"
-    },
-    {
-      "word": "blends",
-      "start": 25.5,
-      "end": 25.78,
+      "word": "represents",
+      "start": 11.54,
+      "end": 11.98,
       "match": "exact"
     },
     {
       "word": "the",
-      "start": 25.78,
-      "end": 25.9,
+      "start": 11.98,
+      "end": 12.26,
+      "match": "exact"
+    },
+    {
+      "word": "specific",
+      "start": 12.26,
+      "end": 12.5,
+      "match": "exact"
+    },
+    {
+      "word": "question",
+      "start": 12.5,
+      "end": 12.94,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 12.94,
+      "end": 13.22,
+      "match": "exact"
+    },
+    {
+      "word": "current",
+      "start": 13.22,
+      "end": 13.44,
+      "match": "exact"
+    },
+    {
+      "word": "token",
+      "start": 13.44,
+      "end": 13.76,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 13.76,
+      "end": 13.96,
+      "match": "exact"
+    },
+    {
+      "word": "asking",
+      "start": 13.96,
+      "end": 14.24,
+      "match": "exact"
+    },
+    {
+      "word": "right",
+      "start": 14.24,
+      "end": 14.46,
+      "match": "exact"
+    },
+    {
+      "word": "now.",
+      "start": 14.46,
+      "end": 14.7,
+      "match": "exact"
+    },
+    {
+      "word": "Every",
+      "start": 15.26,
+      "end": 15.62,
+      "match": "exact"
+    },
+    {
+      "word": "token's",
+      "start": 15.62,
+      "end": 16.06,
+      "match": "exact"
+    },
+    {
+      "word": "Key",
+      "start": 16.06,
+      "end": 16.22,
+      "match": "exact"
+    },
+    {
+      "word": "acts",
+      "start": 16.22,
+      "end": 16.52,
+      "match": "exact"
+    },
+    {
+      "word": "as",
+      "start": 16.52,
+      "end": 16.68,
+      "match": "exact"
+    },
+    {
+      "word": "an",
+      "start": 16.68,
+      "end": 16.8,
+      "match": "exact"
+    },
+    {
+      "word": "index",
+      "start": 16.8,
+      "end": 17.06,
+      "match": "exact"
+    },
+    {
+      "word": "label",
+      "start": 17.06,
+      "end": 17.36,
+      "match": "exact"
+    },
+    {
+      "word": "advertising",
+      "start": 17.6,
+      "end": 18.08,
+      "match": "exact"
+    },
+    {
+      "word": "what",
+      "start": 18.08,
+      "end": 18.46,
+      "match": "exact"
+    },
+    {
+      "word": "context",
+      "start": 18.46,
+      "end": 18.86,
+      "match": "exact"
+    },
+    {
+      "word": "it",
+      "start": 18.86,
+      "end": 19.08,
+      "match": "exact"
+    },
+    {
+      "word": "offers.",
+      "start": 19.08,
+      "end": 19.36,
+      "match": "exact"
+    },
+    {
+      "word": "And",
+      "start": 19.66,
+      "end": 20.22,
+      "match": "exact"
+    },
+    {
+      "word": "its",
+      "start": 20.22,
+      "end": 20.36,
+      "match": "exact"
+    },
+    {
+      "word": "Value",
+      "start": 20.36,
+      "end": 20.66,
+      "match": "exact"
+    },
+    {
+      "word": "holds",
+      "start": 20.66,
+      "end": 20.96,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 20.96,
+      "end": 21.12,
+      "match": "exact"
+    },
+    {
+      "word": "actual",
+      "start": 21.12,
+      "end": 21.42,
+      "match": "exact"
+    },
+    {
+      "word": "semantic",
+      "start": 21.42,
+      "end": 21.82,
+      "match": "exact"
+    },
+    {
+      "word": "payload",
+      "start": 21.82,
+      "end": 22.3,
+      "match": "exact"
+    },
+    {
+      "word": "retrieved",
+      "start": 22.3,
+      "end": 22.92,
+      "match": "exact"
+    },
+    {
+      "word": "once",
+      "start": 22.92,
+      "end": 23.1,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 23.1,
+      "end": 23.26,
+      "match": "exact"
+    },
+    {
+      "word": "match",
+      "start": 23.26,
+      "end": 23.44,
+      "match": "exact"
+    },
+    {
+      "word": "scores",
+      "start": 23.44,
+      "end": 23.66,
+      "match": "exact"
+    },
+    {
+      "word": "high.",
+      "start": 23.66,
+      "end": 24.0,
+      "match": "exact"
+    },
+    {
+      "word": "Attention",
+      "start": 24.28,
+      "end": 24.78,
+      "match": "exact"
+    },
+    {
+      "word": "scores",
+      "start": 24.78,
+      "end": 25.14,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 25.14,
+      "end": 25.44,
+      "match": "exact"
+    },
+    {
+      "word": "Query",
+      "start": 25.44,
+      "end": 25.66,
+      "match": "exact"
+    },
+    {
+      "word": "against",
+      "start": 25.66,
+      "end": 26.02,
+      "match": "exact"
+    },
+    {
+      "word": "all",
+      "start": 26.02,
+      "end": 26.24,
+      "match": "exact"
+    },
+    {
+      "word": "Keys",
+      "start": 26.24,
+      "end": 26.54,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 26.54,
+      "end": 27.0,
+      "match": "exact"
+    },
+    {
+      "word": "blends",
+      "start": 27.0,
+      "end": 27.3,
+      "match": "exact"
+    },
+    {
+      "word": "those",
+      "start": 27.3,
+      "end": 27.52,
       "match": "exact"
     },
     {
       "word": "Values",
-      "start": 27.8,
-      "end": 28.02,
+      "start": 27.52,
+      "end": 27.86,
       "match": "exact"
     },
     {
-      "word": "together.",
-      "start": 28.02,
-      "end": 28.28,
+      "word": "into",
+      "start": 27.86,
+      "end": 28.12,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 28.12,
+      "end": 28.22,
+      "match": "exact"
+    },
+    {
+      "word": "final",
+      "start": 28.22,
+      "end": 28.46,
+      "match": "exact"
+    },
+    {
+      "word": "output.",
+      "start": 28.46,
+      "end": 28.76,
       "match": "exact"
     }
   ],
@@ -544,467 +554,447 @@
     {
       "word": "To",
       "start": 0.0,
-      "end": 0.26
+      "end": 0.44
     },
     {
       "word": "see",
-      "start": 0.26,
-      "end": 0.4
+      "start": 0.44,
+      "end": 0.56
     },
     {
       "word": "exactly",
-      "start": 0.4,
-      "end": 0.7
+      "start": 0.56,
+      "end": 0.92
     },
     {
       "word": "what",
-      "start": 0.7,
-      "end": 0.94
+      "start": 0.92,
+      "end": 1.18
     },
     {
       "word": "gets",
-      "start": 0.94,
-      "end": 1.08
+      "start": 1.18,
+      "end": 1.38
     },
     {
       "word": "saved,",
-      "start": 1.08,
-      "end": 1.4
+      "start": 1.38,
+      "end": 1.74
     },
     {
       "word": "look",
-      "start": 1.54,
-      "end": 1.84
+      "start": 1.9,
+      "end": 2.2
     },
     {
       "word": "closely",
-      "start": 1.84,
-      "end": 2.22
+      "start": 2.2,
+      "end": 2.54
     },
     {
       "word": "at",
-      "start": 2.22,
-      "end": 2.44
+      "start": 2.54,
+      "end": 2.74
     },
     {
       "word": "the",
-      "start": 2.44,
-      "end": 2.48
+      "start": 2.74,
+      "end": 2.8
     },
     {
       "word": "three",
-      "start": 2.48,
-      "end": 2.64
+      "start": 2.8,
+      "end": 2.98
     },
     {
       "word": "vectors",
-      "start": 2.64,
-      "end": 3.0
+      "start": 2.98,
+      "end": 3.36
     },
     {
       "word": "every",
-      "start": 3.0,
-      "end": 3.38
+      "start": 3.36,
+      "end": 3.72
     },
     {
       "word": "attention",
-      "start": 3.38,
-      "end": 3.68
+      "start": 3.72,
+      "end": 4.04
     },
     {
       "word": "layer",
-      "start": 3.68,
-      "end": 3.96
+      "start": 4.04,
+      "end": 4.34
     },
     {
       "word": "projects",
-      "start": 3.96,
-      "end": 4.36
+      "start": 4.34,
+      "end": 4.8
     },
     {
       "word": "for",
-      "start": 4.36,
-      "end": 4.58
+      "start": 4.8,
+      "end": 5.04
     },
     {
       "word": "each",
-      "start": 4.58,
-      "end": 4.72
+      "start": 5.04,
+      "end": 5.18
     },
     {
       "word": "token,",
-      "start": 4.72,
-      "end": 5.02
+      "start": 5.18,
+      "end": 5.5
     },
     {
       "word": "a",
-      "start": 5.2,
-      "end": 5.54
+      "start": 5.68,
+      "end": 5.96
     },
     {
       "word": "query,",
-      "start": 5.54,
-      "end": 5.74
+      "start": 5.96,
+      "end": 6.22
     },
     {
       "word": "a",
-      "start": 5.94,
-      "end": 6.12
+      "start": 6.42,
+      "end": 6.64
     },
     {
       "word": "key,",
-      "start": 6.12,
-      "end": 6.34
+      "start": 6.64,
+      "end": 6.9
     },
     {
       "word": "and",
-      "start": 6.5,
-      "end": 6.74
+      "start": 7.06,
+      "end": 7.32
     },
     {
       "word": "a",
-      "start": 6.74,
-      "end": 6.86
+      "start": 7.32,
+      "end": 7.42
     },
     {
       "word": "value.",
-      "start": 6.86,
-      "end": 7.1
+      "start": 7.42,
+      "end": 7.68
     },
     {
       "word": "Think",
-      "start": 7.54,
-      "end": 8.02
-    },
-    {
-      "word": "of",
-      "start": 8.02,
-      "end": 8.14
-    },
-    {
-      "word": "attention",
-      "start": 8.14,
-      "end": 8.32
-    },
-    {
-      "word": "like",
-      "start": 8.32,
+      "start": 8.08,
       "end": 8.64
     },
     {
-      "word": "searching",
+      "word": "of",
       "start": 8.64,
-      "end": 8.94
+      "end": 8.78
     },
     {
-      "word": "a",
-      "start": 8.94,
-      "end": 9.1
+      "word": "attention",
+      "start": 8.78,
+      "end": 8.96
     },
     {
-      "word": "reference",
-      "start": 9.1,
+      "word": "like",
+      "start": 8.96,
       "end": 9.32
     },
     {
-      "word": "library.",
+      "word": "searching",
       "start": 9.32,
-      "end": 9.66
-    },
-    {
-      "word": "The",
-      "start": 10.22,
-      "end": 10.7
-    },
-    {
-      "word": "query",
-      "start": 10.7,
-      "end": 10.92
-    },
-    {
-      "word": "represents",
-      "start": 10.92,
-      "end": 11.36
-    },
-    {
-      "word": "the",
-      "start": 11.36,
-      "end": 11.64
-    },
-    {
-      "word": "specific",
-      "start": 11.64,
-      "end": 11.88
-    },
-    {
-      "word": "question",
-      "start": 11.88,
-      "end": 12.3
-    },
-    {
-      "word": "the",
-      "start": 12.3,
-      "end": 12.54
-    },
-    {
-      "word": "current",
-      "start": 12.54,
-      "end": 12.74
-    },
-    {
-      "word": "token",
-      "start": 12.74,
-      "end": 12.98
-    },
-    {
-      "word": "is",
-      "start": 12.98,
-      "end": 13.16
-    },
-    {
-      "word": "asking",
-      "start": 13.16,
-      "end": 13.46
-    },
-    {
-      "word": "right",
-      "start": 13.46,
-      "end": 13.64
-    },
-    {
-      "word": "now.",
-      "start": 13.64,
-      "end": 13.88
-    },
-    {
-      "word": "Every",
-      "start": 14.36,
-      "end": 14.6
-    },
-    {
-      "word": "token's",
-      "start": 14.6,
-      "end": 15.04
-    },
-    {
-      "word": "key",
-      "start": 15.04,
-      "end": 15.18
-    },
-    {
-      "word": "acts",
-      "start": 15.18,
-      "end": 15.46
-    },
-    {
-      "word": "as",
-      "start": 15.46,
-      "end": 15.64
-    },
-    {
-      "word": "an",
-      "start": 15.64,
-      "end": 15.76
-    },
-    {
-      "word": "index",
-      "start": 15.76,
-      "end": 15.98
-    },
-    {
-      "word": "label,",
-      "start": 15.98,
-      "end": 16.28
-    },
-    {
-      "word": "advertising",
-      "start": 16.48,
-      "end": 16.94
-    },
-    {
-      "word": "what",
-      "start": 16.94,
-      "end": 17.34
-    },
-    {
-      "word": "context",
-      "start": 17.34,
-      "end": 17.7
-    },
-    {
-      "word": "it",
-      "start": 17.7,
-      "end": 17.9
-    },
-    {
-      "word": "offers,",
-      "start": 17.9,
-      "end": 18.12
-    },
-    {
-      "word": "and",
-      "start": 18.36,
-      "end": 18.82
-    },
-    {
-      "word": "its",
-      "start": 18.82,
-      "end": 18.96
-    },
-    {
-      "word": "value",
-      "start": 18.96,
-      "end": 19.22
-    },
-    {
-      "word": "holds",
-      "start": 19.22,
-      "end": 19.56
-    },
-    {
-      "word": "the",
-      "start": 19.56,
-      "end": 19.74
-    },
-    {
-      "word": "actual",
-      "start": 19.74,
-      "end": 20.0
-    },
-    {
-      "word": "semantic",
-      "start": 20.0,
-      "end": 20.32
-    },
-    {
-      "word": "payload",
-      "start": 20.32,
-      "end": 20.74
-    },
-    {
-      "word": "retrieved",
-      "start": 20.74,
-      "end": 21.34
-    },
-    {
-      "word": "once",
-      "start": 21.34,
-      "end": 21.52
+      "end": 9.7
     },
     {
       "word": "a",
-      "start": 21.52,
-      "end": 21.66
+      "start": 9.7,
+      "end": 9.86
+    },
+    {
+      "word": "reference",
+      "start": 9.86,
+      "end": 10.1
+    },
+    {
+      "word": "library.",
+      "start": 10.1,
+      "end": 10.44
+    },
+    {
+      "word": "The",
+      "start": 10.96,
+      "end": 11.34
+    },
+    {
+      "word": "query",
+      "start": 11.34,
+      "end": 11.54
+    },
+    {
+      "word": "represents",
+      "start": 11.54,
+      "end": 11.98
+    },
+    {
+      "word": "the",
+      "start": 11.98,
+      "end": 12.26
+    },
+    {
+      "word": "specific",
+      "start": 12.26,
+      "end": 12.5
+    },
+    {
+      "word": "question",
+      "start": 12.5,
+      "end": 12.94
+    },
+    {
+      "word": "the",
+      "start": 12.94,
+      "end": 13.22
+    },
+    {
+      "word": "current",
+      "start": 13.22,
+      "end": 13.44
+    },
+    {
+      "word": "token",
+      "start": 13.44,
+      "end": 13.76
+    },
+    {
+      "word": "is",
+      "start": 13.76,
+      "end": 13.96
+    },
+    {
+      "word": "asking",
+      "start": 13.96,
+      "end": 14.24
+    },
+    {
+      "word": "right",
+      "start": 14.24,
+      "end": 14.46
+    },
+    {
+      "word": "now.",
+      "start": 14.46,
+      "end": 14.7
+    },
+    {
+      "word": "Every",
+      "start": 15.26,
+      "end": 15.62
+    },
+    {
+      "word": "token's",
+      "start": 15.62,
+      "end": 16.06
+    },
+    {
+      "word": "key",
+      "start": 16.06,
+      "end": 16.22
+    },
+    {
+      "word": "acts",
+      "start": 16.22,
+      "end": 16.52
+    },
+    {
+      "word": "as",
+      "start": 16.52,
+      "end": 16.68
+    },
+    {
+      "word": "an",
+      "start": 16.68,
+      "end": 16.8
+    },
+    {
+      "word": "index",
+      "start": 16.8,
+      "end": 17.06
+    },
+    {
+      "word": "label,",
+      "start": 17.06,
+      "end": 17.36
+    },
+    {
+      "word": "advertising",
+      "start": 17.6,
+      "end": 18.08
+    },
+    {
+      "word": "what",
+      "start": 18.08,
+      "end": 18.46
+    },
+    {
+      "word": "context",
+      "start": 18.46,
+      "end": 18.86
+    },
+    {
+      "word": "it",
+      "start": 18.86,
+      "end": 19.08
+    },
+    {
+      "word": "offers.",
+      "start": 19.08,
+      "end": 19.36
+    },
+    {
+      "word": "And",
+      "start": 19.66,
+      "end": 20.22
+    },
+    {
+      "word": "its",
+      "start": 20.22,
+      "end": 20.36
+    },
+    {
+      "word": "value",
+      "start": 20.36,
+      "end": 20.66
+    },
+    {
+      "word": "holds",
+      "start": 20.66,
+      "end": 20.96
+    },
+    {
+      "word": "the",
+      "start": 20.96,
+      "end": 21.12
+    },
+    {
+      "word": "actual",
+      "start": 21.12,
+      "end": 21.42
+    },
+    {
+      "word": "semantic",
+      "start": 21.42,
+      "end": 21.82
+    },
+    {
+      "word": "payload",
+      "start": 21.82,
+      "end": 22.3
+    },
+    {
+      "word": "retrieved",
+      "start": 22.3,
+      "end": 22.92
+    },
+    {
+      "word": "once",
+      "start": 22.92,
+      "end": 23.1
+    },
+    {
+      "word": "a",
+      "start": 23.1,
+      "end": 23.26
     },
     {
       "word": "match",
-      "start": 21.66,
-      "end": 21.8
+      "start": 23.26,
+      "end": 23.44
     },
     {
       "word": "scores",
-      "start": 21.8,
-      "end": 22.02
+      "start": 23.44,
+      "end": 23.66
     },
     {
       "word": "high.",
-      "start": 22.02,
-      "end": 22.32
-    },
-    {
-      "word": "Attention",
-      "start": 22.9,
-      "end": 23.32
-    },
-    {
-      "word": "compares",
-      "start": 23.32,
-      "end": 23.74
-    },
-    {
-      "word": "the",
-      "start": 23.74,
+      "start": 23.66,
       "end": 24.0
     },
     {
-      "word": "query",
-      "start": 24.0,
-      "end": 24.22
+      "word": "Attention",
+      "start": 24.28,
+      "end": 24.78
     },
     {
-      "word": "against",
-      "start": 24.22,
-      "end": 24.56
-    },
-    {
-      "word": "every",
-      "start": 24.56,
-      "end": 24.86
-    },
-    {
-      "word": "key,",
-      "start": 24.86,
+      "word": "scores",
+      "start": 24.78,
       "end": 25.14
     },
     {
-      "word": "then",
-      "start": 25.26,
-      "end": 25.5
-    },
-    {
-      "word": "blends",
-      "start": 25.5,
-      "end": 25.78
-    },
-    {
       "word": "the",
-      "start": 25.78,
-      "end": 25.9
+      "start": 25.14,
+      "end": 25.44
     },
     {
       "word": "query",
-      "start": 25.9,
-      "end": 26.1
+      "start": 25.44,
+      "end": 25.66
     },
     {
       "word": "against",
-      "start": 26.1,
-      "end": 26.38
+      "start": 25.66,
+      "end": 26.02
     },
     {
-      "word": "every",
-      "start": 26.38,
-      "end": 26.66
+      "word": "all",
+      "start": 26.02,
+      "end": 26.24
     },
     {
-      "word": "key,",
-      "start": 26.66,
-      "end": 26.98
+      "word": "keys",
+      "start": 26.24,
+      "end": 26.54
     },
     {
-      "word": "then",
-      "start": 26.98,
-      "end": 27.4
+      "word": "and",
+      "start": 26.54,
+      "end": 27.0
     },
     {
       "word": "blends",
-      "start": 27.4,
-      "end": 27.7
+      "start": 27.0,
+      "end": 27.3
     },
     {
-      "word": "the",
-      "start": 27.7,
-      "end": 27.8
+      "word": "those",
+      "start": 27.3,
+      "end": 27.52
     },
     {
       "word": "values",
-      "start": 27.8,
-      "end": 28.02
+      "start": 27.52,
+      "end": 27.86
     },
     {
-      "word": "together.",
-      "start": 28.02,
-      "end": 28.28
+      "word": "into",
+      "start": 27.86,
+      "end": 28.12
+    },
+    {
+      "word": "the",
+      "start": 28.12,
+      "end": 28.22
+    },
+    {
+      "word": "final",
+      "start": 28.22,
+      "end": 28.46
+    },
+    {
+      "word": "output.",
+      "start": 28.46,
+      "end": 28.76
     }
   ]
 }

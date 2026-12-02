@@ -1,1039 +1,985 @@
 1
-00:00:00,300 --> 00:00:03,333
+00:00:00,300 --> 00:00:03,733
 Paste a massive codebase into a
 large language model and hit enter.
 
 2
-00:00:03,633 --> 00:00:05,133
+00:00:03,967 --> 00:00:05,667
 For several agonizing seconds,
 
 3
-00:00:05,367 --> 00:00:06,367
+00:00:05,967 --> 00:00:07,033
 nothing happens at all.
 
 4
-00:00:06,567 --> 00:00:10,033
+00:00:07,400 --> 00:00:11,033
 Then suddenly, words begin streaming
 across your screen with effortless speed.
 
 5
-00:00:10,233 --> 00:00:12,233
+00:00:11,333 --> 00:00:13,367
 Yet keep that conversation
 going long enough,
 
 6
-00:00:12,233 --> 00:00:14,300
+00:00:13,367 --> 00:00:15,567
 or put fifty active
 users on the same server,
 
 7
-00:00:14,300 --> 00:00:17,033
+00:00:15,567 --> 00:00:18,433
 and the entire system slows to
 a crawl or crashes outright.
 
 8
-00:00:17,333 --> 00:00:20,167
+00:00:19,100 --> 00:00:22,333
 Why does the exact same neural
 network stall on the very first word,
 
 9
-00:00:20,167 --> 00:00:21,567
+00:00:22,333 --> 00:00:23,633
 fly smoothly through the middle,
 
 10
-00:00:21,567 --> 00:00:22,767
+00:00:23,633 --> 00:00:24,933
 and choke violently at scale?
 
 11
-00:00:23,000 --> 00:00:24,700
+00:00:25,233 --> 00:00:27,033
 The answer is not the model weights.
 
 12
-00:00:24,867 --> 00:00:26,967
-It is a hidden memory
-structure running behind every
+00:00:27,200 --> 00:00:30,133
+It is a hidden memory structure
+working quietly behind each token.
 
 13
-00:00:28,467 --> 00:00:29,067
-single token.
-
-14
-00:00:30,167 --> 00:00:31,900
+00:00:31,200 --> 00:00:32,933
 That hidden structure is the KV cache.
 
-15
-00:00:32,200 --> 00:00:34,933
+14
+00:00:33,233 --> 00:00:35,967
 It is the reason modern chat
 interfaces feel responsive,
 
+15
+00:00:36,233 --> 00:00:40,267
+and the primary reason serving large language
+models in production gets painfully expensive.
+
 16
-00:00:35,200 --> 00:00:38,900
-and the primary reason serving large
-language models in production gets painfully
-
-17
-00:00:38,900 --> 00:00:39,233
-expensive.
-
-18
-00:00:39,833 --> 00:00:43,400
+00:00:40,867 --> 00:00:44,433
 First, we will expose the redundant
 math that forces caching to exist.
 
-19
-00:00:43,833 --> 00:00:47,033
+17
+00:00:44,867 --> 00:00:48,067
 Next, we will separate prompt
 ingestion from token generation,
 
-20
-00:00:47,433 --> 00:00:50,733
+18
+00:00:48,467 --> 00:00:51,767
 calculate why a single long prompt can
 outgrow the model weights themselves,
 
-21
-00:00:51,100 --> 00:00:54,567
+19
+00:00:52,133 --> 00:00:55,600
 and finally unpack the architectural and
 serving breakthroughs that keep modern
 
-22
-00:00:54,567 --> 00:00:55,900
+20
+00:00:55,600 --> 00:00:56,933
 inference fast, scalable,
 
-23
-00:00:56,100 --> 00:00:57,000
+21
+00:00:57,133 --> 00:00:58,033
 and affordable in production.
 
-24
-00:00:59,067 --> 00:01:00,233
+22
+00:01:02,100 --> 00:01:03,267
 To see why caching matters,
 
-25
-00:01:00,433 --> 00:01:02,700
+23
+00:01:03,467 --> 00:01:05,733
 start with how a decoder
 Transformer actually writes.
 
-26
-00:01:02,933 --> 00:01:05,533
+24
+00:01:05,967 --> 00:01:08,567
 It does not generate a full
 paragraph in a single burst.
 
-27
-00:01:05,733 --> 00:01:07,600
+25
+00:01:08,767 --> 00:01:10,633
 Instead, it predicts one next token,
 
-28
-00:01:07,800 --> 00:01:09,600
+26
+00:01:10,833 --> 00:01:12,633
 appends that new token
 to the end of the prompt,
 
-29
-00:01:09,733 --> 00:01:13,000
+27
+00:01:12,767 --> 00:01:16,033
 and feeds the entire growing sequence
 back into the network all over again.
 
-30
-00:01:13,400 --> 00:01:16,900
+28
+00:01:16,433 --> 00:01:19,933
 Every word you watch appear on screen
 represents another complete forward pass
 
-31
-00:01:16,900 --> 00:01:18,400
+29
+00:01:19,933 --> 00:01:21,433
 through dozens of transformer layers,
 
-32
-00:01:18,700 --> 00:01:21,467
+30
+00:01:21,733 --> 00:01:24,500
 marching from the very first token
 all the way to the newest one.
 
-33
-00:01:22,500 --> 00:01:25,033
+31
+00:01:25,533 --> 00:01:28,067
 Now watch what happens inside
 attention without a cache.
 
-34
-00:01:25,333 --> 00:01:28,533
+32
+00:01:28,367 --> 00:01:31,567
 On the first pass, you compute
 attention projections for token one.
 
-35
-00:01:28,833 --> 00:01:30,933
+33
+00:01:31,867 --> 00:01:33,967
 On the second pass, you project token two,
 
-36
-00:01:31,067 --> 00:01:33,700
+34
+00:01:34,100 --> 00:01:36,733
 yet you also recompute token
 one completely from scratch.
 
-37
-00:01:34,233 --> 00:01:38,033
+35
+00:01:37,267 --> 00:01:41,067
 By the thousandth token, you have recalculated
 the opening token a thousand separate
 
-38
-00:01:38,033 --> 00:01:40,333
+36
+00:01:41,067 --> 00:01:43,367
 times, and every token
 after it nearly as often.
 
-39
-00:01:40,833 --> 00:01:43,567
+37
+00:01:43,867 --> 00:01:46,600
 Total compute explodes
 quadratically with sequence length,
 
-40
-00:01:43,700 --> 00:01:47,967
+38
+00:01:46,733 --> 00:01:51,000
 burning enormous GPU cycles over and over
 just to rediscover identical numbers you
 
-41
-00:01:47,967 --> 00:01:49,633
+39
+00:01:51,000 --> 00:01:52,667
 already finished calculating moments ago.
 
-42
-00:01:51,100 --> 00:01:54,300
+40
+00:01:54,133 --> 00:01:57,333
 Here is the crucial structural insight
 that breaks that quadratic trap.
 
-43
-00:01:54,733 --> 00:01:57,367
+41
+00:01:57,767 --> 00:02:00,400
 Decoder models enforce a
 strict causal attention mask.
 
-44
-00:01:57,733 --> 00:02:00,667
+42
+00:02:00,767 --> 00:02:03,700
 Each token can only look backward
 at itself and earlier tokens,
 
-45
-00:02:00,667 --> 00:02:01,933
+43
+00:02:03,700 --> 00:02:04,967
 never forward into the future.
 
-46
-00:02:02,433 --> 00:02:04,933
+44
+00:02:05,467 --> 00:02:07,967
 Because token one can never
 attend to token fifty,
 
-47
-00:02:05,167 --> 00:02:08,933
-its hidden states, keys, and values are
-frozen forever the exact instant it is
+45
+00:02:08,200 --> 00:02:12,300
+its hidden states, keys, and values are frozen
+forever the exact instant it is processed.
 
-48
-00:02:08,933 --> 00:02:09,267
-processed.
-
-49
-00:02:09,567 --> 00:02:12,167
+46
+00:02:12,600 --> 00:02:15,200
 Nothing added later in the
 conversation can ever alter them.
 
-50
-00:02:12,633 --> 00:02:15,833
+47
+00:02:15,667 --> 00:02:18,867
 Recomputing them on future steps is
 mathematically equivalent to throwing away
 
-51
-00:02:15,833 --> 00:02:16,433
+48
+00:02:18,867 --> 00:02:19,467
 finished work.
 
-52
-00:02:18,333 --> 00:02:19,733
+49
+00:02:21,367 --> 00:02:23,100
 To see exactly what gets saved,
 
-53
-00:02:19,867 --> 00:02:23,367
+50
+00:02:23,267 --> 00:02:26,867
 look closely at the three vectors every
 attention layer projects for each token:
 
-54
-00:02:23,533 --> 00:02:25,433
+51
+00:02:27,033 --> 00:02:29,033
 a Query, a Key, and a Value.
 
-55
-00:02:25,867 --> 00:02:28,000
+52
+00:02:29,433 --> 00:02:31,800
 Think of attention like
 searching a reference library.
 
-56
-00:02:28,567 --> 00:02:32,200
+53
+00:02:32,333 --> 00:02:36,067
 The Query represents the specific question
 the current token is asking right now.
 
-57
-00:02:32,700 --> 00:02:36,467
+54
+00:02:36,633 --> 00:02:40,733
 Every token's Key acts as an index label
 advertising what context it offers.
 
-58
-00:02:36,700 --> 00:02:40,667
+55
+00:02:41,033 --> 00:02:45,367
 And its Value holds the actual semantic
 payload retrieved once a match scores high.
 
-59
-00:02:41,233 --> 00:02:43,467
-Attention compares the
-Query against every Key,
+56
+00:02:45,633 --> 00:02:50,133
+Attention scores the Query against all Keys
+and blends those Values into the final output.
 
-60
-00:02:43,600 --> 00:02:44,233
-then blends the
-
-61
-00:02:46,133 --> 00:02:46,600
-Values together.
-
-62
-00:02:47,967 --> 00:02:49,500
+57
+00:02:51,367 --> 00:02:52,900
 Now flip the KV cache on.
 
-63
-00:02:49,733 --> 00:02:51,600
+58
+00:02:53,133 --> 00:02:55,000
 Whenever a token passes through a layer,
 
-64
-00:02:51,733 --> 00:02:55,000
+59
+00:02:55,133 --> 00:02:58,400
 we keep its Key and Value vectors
 sitting right inside GPU memory.
 
-65
-00:02:55,633 --> 00:02:59,767
+60
+00:02:59,033 --> 00:03:03,167
 On the next decode step, we project only
 the single brand new token into one Query,
 
-66
-00:03:00,033 --> 00:03:01,400
+61
+00:03:03,433 --> 00:03:04,800
 one Key, and one Value.
 
-67
-00:03:01,633 --> 00:03:05,533
+62
+00:03:05,033 --> 00:03:08,933
 We append that fresh Key and Value directly
 onto the end of our stored tensors,
 
-68
-00:03:05,700 --> 00:03:09,833
+63
+00:03:09,100 --> 00:03:13,233
 then multiply our lone Query row against
 every cached Key column and combine the
 
-69
-00:03:09,833 --> 00:03:10,433
+64
+00:03:13,233 --> 00:03:13,833
 cached Values.
 
-70
-00:03:10,800 --> 00:03:15,067
+65
+00:03:14,200 --> 00:03:18,467
 Per-step projection work collapses from the
 entire sequence history down to just one
 
-71
-00:03:15,067 --> 00:03:17,867
+66
+00:03:18,467 --> 00:03:21,267
 token, turning sluggish
 generation into smooth streaming.
 
-72
-00:03:19,033 --> 00:03:21,600
+67
+00:03:22,433 --> 00:03:25,000
 Engineers frequently ask a
 great follow-up question:
 
-73
-00:03:21,867 --> 00:03:24,967
+68
+00:03:25,267 --> 00:03:28,367
 why is this a KV cache
 instead of a QKV cache?
 
-74
-00:03:25,300 --> 00:03:26,900
+69
+00:03:28,700 --> 00:03:30,300
 Look at the lifetime of a Query.
 
-75
-00:03:27,333 --> 00:03:31,667
+70
+00:03:30,733 --> 00:03:35,067
 Token three's Query was used once to score
 earlier context and predict token four,
 
-76
-00:03:31,867 --> 00:03:33,600
+71
+00:03:35,267 --> 00:03:37,000
 and then its job was finished forever.
 
-77
-00:03:34,267 --> 00:03:36,500
+72
+00:03:37,667 --> 00:03:39,900
 Future tokens never look
 backward at old Queries.
 
-78
-00:03:36,800 --> 00:03:39,500
+73
+00:03:40,200 --> 00:03:42,900
 They only query past Keys
 and pull from past Values.
 
-79
-00:03:39,900 --> 00:03:41,400
+74
+00:03:43,300 --> 00:03:44,800
 And notice one crucial detail:
 
-80
-00:03:41,800 --> 00:03:44,567
+75
+00:03:45,200 --> 00:03:47,967
 every transformer layer
 maintains its own separate cache,
 
-81
-00:03:44,800 --> 00:03:47,900
+76
+00:03:48,200 --> 00:03:51,300
 so deep models carry dozens of
 growing caches stacked together.
 
-82
-00:03:49,633 --> 00:03:51,067
+77
+00:03:53,033 --> 00:03:54,367
 With the KV cache active,
 
-83
-00:03:51,300 --> 00:03:54,667
+78
+00:03:54,567 --> 00:03:57,767
 inference divides cleanly into two
 radically different hardware regimes.
 
-84
-00:03:55,333 --> 00:03:56,500
+79
+00:03:58,500 --> 00:03:59,667
 Phase one is prefill.
 
-85
-00:03:56,833 --> 00:03:58,133
+80
+00:03:59,900 --> 00:04:01,267
 The moment your prompt arrives,
 
-86
-00:03:58,433 --> 00:03:59,867
+81
+00:04:01,600 --> 00:04:03,167
 every input token is already known,
 
-87
-00:04:00,033 --> 00:04:04,267
-so the GPU feeds the entire prompt
-through massive parallel matrix-matrix
+82
+00:04:03,300 --> 00:04:07,333
+so the GPU feeds the entire prompt through
+dense parallel matrix multiplications.
 
-88
-00:04:04,267 --> 00:04:05,100
-multiplications.
-
-89
-00:04:05,533 --> 00:04:09,800
+83
+00:04:07,633 --> 00:04:12,100
 Tensor cores fire near peak compute
 utilization as they process all prompt tokens
 
-90
-00:04:09,800 --> 00:04:13,767
+84
+00:04:12,100 --> 00:04:15,833
 simultaneously and populate the
 initial KV cache in one sweeping pass.
 
-91
-00:04:14,300 --> 00:04:17,200
+85
+00:04:16,600 --> 00:04:19,433
 That heavy compute burst determines
 your time to first token,
 
-92
-00:04:17,200 --> 00:04:20,367
+86
+00:04:19,600 --> 00:04:22,667
 which is exactly why long prompts
 pause before the first word appears.
 
-93
-00:04:21,600 --> 00:04:25,633
+87
+00:04:24,200 --> 00:04:28,233
 Phase two is decode, and the hardware
 physics flips completely upside down.
 
-94
-00:04:26,033 --> 00:04:28,867
+88
+00:04:28,633 --> 00:04:31,467
 Now the model generates
 strictly one token per step,
 
-95
-00:04:29,100 --> 00:04:33,567
+89
+00:04:31,700 --> 00:04:36,167
 collapsing wide matrix-matrix math down
 into thin matrix-vector products with
 
-96
-00:04:33,567 --> 00:04:34,933
+90
+00:04:36,167 --> 00:04:37,533
 very low arithmetic intensity.
 
-97
-00:04:35,233 --> 00:04:37,033
+91
+00:04:37,833 --> 00:04:39,633
 For every single output token,
 
-98
-00:04:37,233 --> 00:04:41,533
+92
+00:04:39,833 --> 00:04:44,133
 the GPU must haul all of the model
 weights plus the entire growing KV cache
 
-99
-00:04:41,533 --> 00:04:42,867
+93
+00:04:44,133 --> 00:04:45,467
 out of high-bandwidth memory,
 
-100
-00:04:43,067 --> 00:04:47,233
+94
+00:04:45,667 --> 00:04:49,833
 across the memory bus, and into the compute
 cores just to perform a tiny burst of
 
-101
-00:04:47,233 --> 00:04:47,500
+95
+00:04:49,833 --> 00:04:50,100
 arithmetic.
 
-102
-00:04:47,500 --> 00:04:50,267
+96
+00:04:50,100 --> 00:04:52,867
 The actual math finishes in microseconds,
 
-103
-00:04:50,433 --> 00:04:54,167
+97
+00:04:53,033 --> 00:04:56,767
 leaving most of the chip sitting completely
 idle and starving for bytes from memory.
 
-104
-00:04:55,467 --> 00:04:59,333
+98
+00:04:58,067 --> 00:05:02,200
 That sharp split explains the two latency
-numbers every AI engineer monitors in
+numbers every AI engineer monitors in production.
 
-105
-00:04:59,333 --> 00:04:59,600
-production.
-
-106
-00:05:00,333 --> 00:05:03,133
+99
+00:05:02,933 --> 00:05:05,733
 Prefill is compute-bound and
 governs time to first token,
 
-107
-00:05:03,333 --> 00:05:05,600
+100
+00:05:05,933 --> 00:05:08,200
 scaling directly with how
 much context you feed in.
 
-108
-00:05:06,200 --> 00:05:09,700
+101
+00:05:08,800 --> 00:05:12,300
 Decode is memory-bandwidth-bound
 and governs time per output token,
 
-109
-00:05:09,900 --> 00:05:11,733
+102
+00:05:12,500 --> 00:05:14,333
 the smooth streaming
 cadence you see on screen.
 
-110
-00:05:12,400 --> 00:05:15,033
+103
+00:05:15,000 --> 00:05:17,633
 Notice the subtle penalty as
 conversations grow longer:
 
-111
-00:05:15,200 --> 00:05:18,833
+104
+00:05:17,800 --> 00:05:21,433
 because decode streams the entire KV
 cache out of memory on every step,
 
-112
-00:05:19,067 --> 00:05:21,667
+105
+00:05:21,667 --> 00:05:24,267
 longer histories mean hauling
 many more gigabytes per token,
 
-113
-00:05:21,667 --> 00:05:25,600
+106
+00:05:24,267 --> 00:05:28,200
 steadily dragging generation speed downward
 even while your compute cores still sit
 
-114
-00:05:25,600 --> 00:05:26,967
+107
+00:05:28,200 --> 00:05:29,567
 with massive unused headroom.
 
-115
-00:05:28,900 --> 00:05:30,967
+108
+00:05:31,500 --> 00:05:33,567
 Memory bandwidth is only half the crisis.
 
-116
-00:05:31,333 --> 00:05:34,200
+109
+00:05:33,933 --> 00:05:36,800
 The far scarier shock is
 raw GPU memory capacity.
 
-117
-00:05:34,700 --> 00:05:38,933
+110
+00:05:37,300 --> 00:05:41,533
 Let us plug real dimensions into a classic
 seventy-billion-parameter model using
 
-118
-00:05:38,933 --> 00:05:40,033
+111
+00:05:41,533 --> 00:05:42,633
 standard multi-head attention.
 
-119
-00:05:40,700 --> 00:05:43,700
+112
+00:05:43,300 --> 00:05:46,300
 For every single token,
 the GPU stores two tensors,
 
-120
-00:05:43,800 --> 00:05:46,167
+113
+00:05:46,400 --> 00:05:48,767
 Keys and Values, across
 eighty transformer layers,
 
-121
-00:05:46,533 --> 00:05:47,833
+114
+00:05:49,133 --> 00:05:50,433
 sixty-four attention heads,
 
-122
-00:05:48,033 --> 00:05:49,867
+115
+00:05:50,633 --> 00:05:52,467
 and one hundred twenty-eight
 dimensions per head,
 
-123
-00:05:50,000 --> 00:05:52,767
+116
+00:05:52,600 --> 00:05:55,367
 saved in sixteen-bit floating
 point at two bytes per number.
 
-124
-00:05:53,333 --> 00:05:57,300
+117
+00:05:55,933 --> 00:05:59,900
 Multiply those five factors together and a
 single token quietly consumes exactly two
 
-125
-00:05:57,300 --> 00:05:58,900
+118
+00:05:59,900 --> 00:06:01,500
 and a half megabytes of GPU memory.
 
-126
-00:06:00,300 --> 00:06:03,933
+119
+00:06:02,900 --> 00:06:06,533
 Two and a half megabytes sounds modest until
 you stretch a modern context window out
 
-127
-00:06:03,933 --> 00:06:05,467
-to one hundred twenty-eight
-thousand tokens.
+120
+00:06:06,533 --> 00:06:08,067
+to one hundred twenty-eight thousand tokens.
 
-128
-00:06:06,033 --> 00:06:10,067
+121
+00:06:08,633 --> 00:06:12,667
 Multiply it out, and the KV cache for one
 single conversation explodes to roughly
 
-129
-00:06:10,067 --> 00:06:11,200
+122
+00:06:12,667 --> 00:06:13,800
 three hundred twenty gigabytes.
 
-130
-00:06:11,700 --> 00:06:16,033
-That alone would fill four entire
-eighty-gigabyte datacenter GPUs for just one
+123
+00:06:14,300 --> 00:06:18,933
+That alone would fill four entire eighty-gigabyte
+datacenter GPUs for just one user.
 
-131
-00:06:16,033 --> 00:06:16,333
-user.
-
-132
-00:06:16,567 --> 00:06:18,633
+124
+00:06:19,167 --> 00:06:21,233
 Stop and compare that number
 against the model itself.
 
-133
-00:06:19,267 --> 00:06:20,700
+125
+00:06:21,867 --> 00:06:23,300
 Stored in sixteen-bit precision,
 
-134
-00:06:20,967 --> 00:06:24,067
+126
+00:06:23,567 --> 00:06:26,667
 all seventy billion model weights occupy
 about one hundred forty gigabytes.
 
-135
-00:06:24,500 --> 00:06:25,767
+127
+00:06:27,100 --> 00:06:28,367
 Under standard multi-head attention,
 
-136
-00:06:26,167 --> 00:06:29,600
-a single long prompt demands more than
-twice the GPU memory of the entire neural
+128
+00:06:28,767 --> 00:06:32,533
+a single long prompt demands more than twice
+the GPU memory of the entire neural network.
 
-137
-00:06:29,600 --> 00:06:29,933
-network.
-
-138
-00:06:30,967 --> 00:06:32,600
+129
+00:06:33,567 --> 00:06:35,200
 Now add real production traffic.
 
-139
-00:06:32,967 --> 00:06:37,267
+130
+00:06:35,567 --> 00:06:39,867
 Serving engines rely on batching dozens
 of users together so the GPU amortizes the
 
-140
-00:06:37,267 --> 00:06:38,700
+131
+00:06:39,867 --> 00:06:41,300
 bandwidth cost of reading model weights.
 
-141
-00:06:38,967 --> 00:06:41,400
+132
+00:06:41,567 --> 00:06:44,000
 Those weights are shared cleanly
 across everyone in the batch.
 
-142
-00:06:41,667 --> 00:06:43,067
+133
+00:06:44,267 --> 00:06:45,667
 The KV cache is not.
 
-143
-00:06:43,533 --> 00:06:47,033
+134
+00:06:46,133 --> 00:06:49,633
 Every active conversation requires
 its own private slice of GPU memory.
 
-144
-00:06:47,433 --> 00:06:51,533
+135
+00:06:50,033 --> 00:06:54,133
 Multiply a massive cache across twenty or
 fifty concurrent sessions and total VRAM
 
-145
-00:06:51,533 --> 00:06:52,900
+136
+00:06:54,133 --> 00:06:55,500
 explodes into multiple terabytes,
 
-146
-00:06:53,133 --> 00:06:55,000
+137
+00:06:55,733 --> 00:06:57,600
 forcing servers to throttle concurrency,
 
-147
-00:06:55,200 --> 00:06:58,367
+138
+00:06:57,800 --> 00:07:00,967
 shrink context windows, or crash
 outright with out-of-memory errors.
 
-148
-00:07:00,133 --> 00:07:02,867
+139
+00:07:02,733 --> 00:07:05,467
 When the KV cache starts
 crushing GPU capacity,
 
-149
-00:07:03,267 --> 00:07:06,467
+140
+00:07:05,867 --> 00:07:09,067
 the first place researchers attack
 is inside the attention block itself.
 
-150
-00:07:07,067 --> 00:07:11,267
+141
+00:07:09,667 --> 00:07:13,867
 Standard multi-head attention assigns every
 single query head its own dedicated Key
 
-151
-00:07:11,267 --> 00:07:14,167
+142
+00:07:13,867 --> 00:07:16,767
 and Value head, duplicating
 memory across the entire layer.
 
-152
-00:07:14,767 --> 00:07:17,167
+143
+00:07:17,367 --> 00:07:19,767
 Multi-query attention pushed
 that idea to the extreme,
 
-153
-00:07:17,400 --> 00:07:20,600
+144
+00:07:20,000 --> 00:07:23,200
 forcing all query heads to share
 just one single Key and Value head,
 
-154
-00:07:20,800 --> 00:07:24,367
+145
+00:07:23,400 --> 00:07:26,967
 which slashes memory dramatically but
 can degrade output quality on complex
 
-155
-00:07:24,367 --> 00:07:25,067
+146
+00:07:26,967 --> 00:07:27,667
 reasoning tasks.
 
-156
-00:07:25,067 --> 00:07:28,167
+147
+00:07:27,667 --> 00:07:30,767
 Grouped-query attention
 finds the ideal balance,
 
-157
-00:07:28,367 --> 00:07:31,667
+148
+00:07:30,967 --> 00:07:34,267
 clustering query heads into small
 teams that share one KV head each.
 
-158
-00:07:32,733 --> 00:07:36,500
+149
+00:07:35,333 --> 00:07:39,100
 Watch what grouped-query attention does
 to the exact seventy-billion-parameter
 
-159
-00:07:36,500 --> 00:07:37,767
+150
+00:07:39,100 --> 00:07:40,367
 example we just measured.
 
-160
-00:07:37,967 --> 00:07:41,000
+151
+00:07:40,567 --> 00:07:43,600
 Keep all sixty-four query heads
 intact for rich reasoning,
 
-161
-00:07:41,167 --> 00:07:44,100
+152
+00:07:43,767 --> 00:07:46,700
 while trimming the Key and Value
 heads from sixty-four down to eight,
 
-162
-00:07:44,200 --> 00:07:46,767
+153
+00:07:46,800 --> 00:07:49,367
 so every team of eight
 queries shares one KV pair.
 
-163
-00:07:47,100 --> 00:07:50,800
+154
+00:07:49,700 --> 00:07:53,400
 That single design change cuts our
 cache size by an exact factor of eight.
 
-164
-00:07:51,000 --> 00:07:54,700
+155
+00:07:53,600 --> 00:07:57,300
 That monstrous three hundred twenty gigabyte
 cache at long context drops straight
 
-165
-00:07:54,700 --> 00:07:58,467
+156
+00:07:57,300 --> 00:08:01,067
 down to forty gigabytes, fitting easily
 inside a fraction of the hardware with
 
-166
-00:07:58,467 --> 00:08:00,200
+157
+00:08:01,067 --> 00:08:02,800
 virtually no measurable drop in accuracy.
 
-167
-00:08:01,500 --> 00:08:03,933
+158
+00:08:04,100 --> 00:08:06,533
 Can architectures compress
 the KV cache even further?
 
-168
-00:08:04,533 --> 00:08:06,867
+159
+00:08:07,133 --> 00:08:09,467
 Frontier designs like
 Multi-Head Latent Attention,
 
-169
-00:08:07,167 --> 00:08:10,833
+160
+00:08:09,767 --> 00:08:13,433
 popularized by DeepSeek, exploit
 a clever linear-algebra shortcut.
 
-170
-00:08:11,267 --> 00:08:14,933
+161
+00:08:13,867 --> 00:08:17,533
 Instead of storing separate full-size
 Key and Value vectors for every head,
 
-171
-00:08:15,300 --> 00:08:18,567
+162
+00:08:17,900 --> 00:08:21,167
 MLA projects the token's hidden
 state jointly down into one tiny,
 
-172
-00:08:18,767 --> 00:08:23,100
+163
+00:08:21,367 --> 00:08:26,033
 shared low-rank latent vector and caches
-only that compact bottleneck code in
+only that compact bottleneck code in VRAM.
 
-173
-00:08:23,100 --> 00:08:23,433
-VRAM.
-
-174
-00:08:23,867 --> 00:08:27,767
+164
+00:08:26,467 --> 00:08:30,367
 During attention, lightweight up-projection
 matrices reconstruct full Keys and
 
-175
-00:08:27,767 --> 00:08:31,967
+165
+00:08:30,367 --> 00:08:34,567
 Values on the fly, shrinking both memory
 capacity and decode bandwidth far beyond
 
-176
-00:08:31,967 --> 00:08:32,833
+166
+00:08:34,567 --> 00:08:35,433
 grouped-query attention.
 
-177
-00:08:34,767 --> 00:08:37,667
+167
+00:08:37,367 --> 00:08:40,267
 Shrinking the model's cache only
 solves half the engineering battle.
 
-178
-00:08:38,033 --> 00:08:42,300
+168
+00:08:40,633 --> 00:08:44,900
 In production, naive serving engines
 pre-allocate one massive contiguous slab
 
-179
-00:08:42,300 --> 00:08:45,800
+169
+00:08:44,900 --> 00:08:48,400
 of GPU memory for every request
 up to the maximum context length,
 
-180
-00:08:45,933 --> 00:08:47,833
+170
+00:08:48,533 --> 00:08:50,433
 even when a user only types fifty words.
 
-181
-00:08:48,300 --> 00:08:52,300
+171
+00:08:50,900 --> 00:08:54,900
 Over half of your expensive VRAM can
 sit completely empty due to internal and
 
-182
-00:08:52,300 --> 00:08:53,133
+172
+00:08:54,900 --> 00:08:55,733
 external fragmentation.
 
-183
-00:08:54,100 --> 00:08:56,633
+173
+00:08:56,700 --> 00:08:59,233
 Paged Attention, pioneered by vLLM,
 
-184
-00:08:56,733 --> 00:08:59,000
+174
+00:08:59,333 --> 00:09:01,600
 borrows virtual memory straight
 from operating systems.
 
-185
-00:08:59,300 --> 00:09:03,767
+175
+00:09:01,900 --> 00:09:06,367
 It splits each KV cache into small fixed-size
 blocks placed anywhere in physical GPU
 
-186
-00:09:03,767 --> 00:09:05,867
+176
+00:09:06,367 --> 00:09:08,467
 memory, mapped through a
 lightweight block table,
 
-187
-00:09:06,033 --> 00:09:09,800
-reclaiming almost all wasted VRAM and
-dramatically multiplying concurrent batch
+177
+00:09:08,633 --> 00:09:12,733
+reclaiming almost all wasted VRAM and dramatically
+multiplying concurrent batch capacity.
 
-188
-00:09:09,800 --> 00:09:10,133
-capacity.
-
-189
-00:09:11,467 --> 00:09:13,033
+178
+00:09:14,067 --> 00:09:15,633
 On top of smarter memory paging,
 
-190
-00:09:13,200 --> 00:09:17,500
+179
+00:09:15,800 --> 00:09:20,100
 serving engines also quantize cached
 Keys and Values from sixteen-bit down to
 
-191
-00:09:17,500 --> 00:09:18,100
+180
+00:09:20,100 --> 00:09:20,700
 eight-bit precision.
 
-192
-00:09:18,467 --> 00:09:22,933
+181
+00:09:21,067 --> 00:09:25,533
 That quick drop instantly cuts both the
 remaining VRAM footprint and the decode
 
-193
-00:09:22,933 --> 00:09:23,900
+182
+00:09:25,533 --> 00:09:26,500
 memory bandwidth in half,
 
-194
-00:09:24,100 --> 00:09:25,800
+183
+00:09:26,700 --> 00:09:28,400
 with barely measurable impact on quality.
 
-195
-00:09:27,067 --> 00:09:29,667
+184
+00:09:29,667 --> 00:09:32,433
 Once KV caches live in
 reusable paged blocks,
 
-196
-00:09:30,033 --> 00:09:31,600
+185
+00:09:32,800 --> 00:09:34,267
 an even bigger unlock emerges:
 
-197
-00:09:31,933 --> 00:09:35,467
+186
+00:09:34,633 --> 00:09:38,067
 prefix caching, often exposed
 to developers as prompt caching.
 
-198
-00:09:35,967 --> 00:09:37,533
+187
+00:09:38,433 --> 00:09:40,000
 Think about multi-turn chat,
 
-199
-00:09:37,800 --> 00:09:41,133
+188
+00:09:40,333 --> 00:09:43,900
 coding agents, or system prompts packed
 with tool definitions and reference
 
-200
-00:09:41,133 --> 00:09:41,533
+189
+00:09:43,900 --> 00:09:44,367
 documents.
 
-201
-00:09:42,300 --> 00:09:45,867
-Request after request begins with the
-exact same thousands of opening tokens,
+190
+00:09:45,067 --> 00:09:49,367
+Request after request begins with the exact
+same thousands of opening tokens across
 
-202
-00:09:46,233 --> 00:09:48,100
-staying warm across back-to-back turns.
+191
+00:09:49,367 --> 00:09:50,267
+consecutive turns.
 
-203
-00:09:48,900 --> 00:09:51,000
-Instead of repeating
-prefill over and over,
+192
+00:09:50,267 --> 00:09:52,700
+Instead of running prefill over and over,
 
-204
-00:09:51,200 --> 00:09:55,100
+193
+00:09:52,900 --> 00:09:57,033
 the server hashes each block of that shared
 opening and links new requests directly
 
-205
-00:09:55,100 --> 00:09:57,467
+194
+00:09:57,033 --> 00:09:59,800
 to the already-computed KV
 blocks sitting in memory.
 
-206
-00:09:58,167 --> 00:10:00,100
+195
+00:10:00,467 --> 00:10:02,200
 Prefill compute drops near zero,
 
-207
-00:10:00,300 --> 00:10:01,733
+196
+00:10:02,433 --> 00:10:03,967
 time to first token plummets,
 
-208
-00:10:01,800 --> 00:10:05,700
-and that reused compute is exactly how
-modern model providers offer steep API
+197
+00:10:04,033 --> 00:10:08,233
+and that reused work is exactly how modern
+model providers offer steep API discounts
 
-209
-00:10:05,700 --> 00:10:07,000
-discounts on cached input tokens.
+198
+00:10:08,233 --> 00:10:09,633
+whenever prompts hit the cache.
 
-210
-00:10:08,367 --> 00:10:11,300
+199
+00:10:10,967 --> 00:10:13,900
 Step back and the entire mental
 model clicks cleanly together.
 
-211
-00:10:11,867 --> 00:10:16,300
+200
+00:10:14,467 --> 00:10:18,900
 First, the KV cache trades GPU
 memory for speed by saving frozen
 
-212
-00:10:16,300 --> 00:10:20,000
+201
+00:10:18,900 --> 00:10:22,600
 past Keys and Values so
 decode never repeats old math.
 
-213
-00:10:20,400 --> 00:10:23,900
+202
+00:10:23,000 --> 00:10:26,500
 Second, prefill is
 compute-bound while decode is
 
-214
-00:10:23,900 --> 00:10:25,433
+203
+00:10:26,500 --> 00:10:28,033
 memory-bandwidth-bound.
 
-215
-00:10:25,800 --> 00:10:30,133
-Third, architectures like GQA and
-MLA shrink the cache right inside the
+204
+00:10:28,400 --> 00:10:32,933
+Third, architectures like GQA and MLA
+shrink the cache right inside the model.
 
-216
-00:10:30,133 --> 00:10:30,333
-model.
-
-217
-00:10:30,633 --> 00:10:33,167
+205
+00:10:33,233 --> 00:10:35,767
 And finally, serving engines
 combine Paged Attention,
 
-218
-00:10:33,600 --> 00:10:37,933
-quantization, and prefix caching to
-eliminate waste and reuse work across
+206
+00:10:36,200 --> 00:10:40,900
+quantization, and prefix caching to eliminate
+waste and reuse work across requests.
 
-219
-00:10:37,933 --> 00:10:38,300
-requests.
-
-220
-00:10:38,900 --> 00:10:42,700
+207
+00:10:41,500 --> 00:10:45,300
 Master the KV cache, and you understand
 the true physics of LLM inference.
 
-221
-00:10:44,167 --> 00:10:47,033
+208
+00:10:46,767 --> 00:10:49,633
 If this breakdown helped you see
 how LLM inference really works,
 
-222
-00:10:47,200 --> 00:10:49,133
+209
+00:10:49,800 --> 00:10:51,733
 hit like, subscribe to Spokio Studio,
 
-223
-00:10:49,500 --> 00:10:50,500
+210
+00:10:52,100 --> 00:10:53,100
 and leave a comment below.
 
-224
-00:10:50,933 --> 00:10:52,800
+211
+00:10:53,533 --> 00:10:55,400
 Thanks for watching, and
 see you in the next one.

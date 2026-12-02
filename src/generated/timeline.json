@@ -5,17 +5,17 @@
   "fps": 30,
   "width": 1920,
   "height": 1080,
-  "totalFrames": 19610,
-  "totalSeconds": 653.667,
+  "totalFrames": 19628,
+  "totalSeconds": 654.267,
   "chapters": [
     {
       "id": "01-hook",
       "compositionId": "Chapter01Hook",
       "title": "The Latency Paradox",
       "startFrame": 0,
-      "durationInFrames": 1763,
+      "durationInFrames": 1794,
       "startSeconds": 0.0,
-      "durationSeconds": 58.767,
+      "durationSeconds": 59.8,
       "paragraphs": [
         1,
         2
@@ -25,9 +25,9 @@
       "id": "02-redundant-math",
       "compositionId": "Chapter02RedundantMath",
       "title": "The Redundant Math Problem",
-      "startFrame": 1763,
+      "startFrame": 1794,
       "durationInFrames": 2378,
-      "startSeconds": 58.767,
+      "startSeconds": 59.8,
       "durationSeconds": 79.267,
       "paragraphs": [
         3,
@@ -39,10 +39,10 @@
       "id": "03-inside-kv-cache",
       "compositionId": "Chapter03InsideKvCache",
       "title": "Inside the KV Cache",
-      "startFrame": 4141,
-      "durationInFrames": 2739,
-      "startSeconds": 138.033,
-      "durationSeconds": 91.3,
+      "startFrame": 4172,
+      "durationInFrames": 2750,
+      "startSeconds": 139.067,
+      "durationSeconds": 91.667,
       "paragraphs": [
         6,
         7,
@@ -53,10 +53,10 @@
       "id": "04-prefill-vs-decode",
       "compositionId": "Chapter04PrefillVsDecode",
       "title": "Prefill vs. Decode",
-      "startFrame": 6880,
-      "durationInFrames": 2978,
-      "startSeconds": 229.333,
-      "durationSeconds": 99.267,
+      "startFrame": 6922,
+      "durationInFrames": 2954,
+      "startSeconds": 230.733,
+      "durationSeconds": 98.467,
       "paragraphs": [
         9,
         10,
@@ -67,9 +67,9 @@
       "id": "05-memory-wall",
       "compositionId": "Chapter05MemoryWall",
       "title": "The Memory Wall",
-      "startFrame": 9858,
+      "startFrame": 9876,
       "durationInFrames": 2737,
-      "startSeconds": 328.6,
+      "startSeconds": 329.2,
       "durationSeconds": 91.233,
       "paragraphs": [
         12,
@@ -81,9 +81,9 @@
       "id": "06-model-compression",
       "compositionId": "Chapter06ModelCompression",
       "title": "Shrinking the Cache in the Model",
-      "startFrame": 12595,
+      "startFrame": 12613,
       "durationInFrames": 2839,
-      "startSeconds": 419.833,
+      "startSeconds": 420.433,
       "durationSeconds": 94.633,
       "paragraphs": [
         15,
@@ -95,9 +95,9 @@
       "id": "07-serving-at-scale",
       "compositionId": "Chapter07ServingAtScale",
       "title": "Serving at Scale",
-      "startFrame": 15434,
+      "startFrame": 15452,
       "durationInFrames": 2808,
-      "startSeconds": 514.467,
+      "startSeconds": 515.067,
       "durationSeconds": 93.6,
       "paragraphs": [
         18,
@@ -109,9 +109,9 @@
       "id": "08-outro",
       "compositionId": "Chapter08Outro",
       "title": "Recap & Outro",
-      "startFrame": 18242,
+      "startFrame": 18260,
       "durationInFrames": 1368,
-      "startSeconds": 608.067,
+      "startSeconds": 608.667,
       "durationSeconds": 45.6,
       "paragraphs": [
         21,
@@ -124,514 +124,514 @@
       "paragraph": 1,
       "chapterId": "01-hook",
       "startFrame": 0,
-      "durationInFrames": 896,
+      "durationInFrames": 927,
       "leadFrames": 9,
-      "voiceFrames": 875,
+      "voiceFrames": 906,
       "audioFile": "voiceover/001.paste-a-massive.mp3",
       "timingSource": "whisper",
-      "text": "Paste a massive codebase into a large language model and hit enter. For several agonizing seconds, nothing happens at all. Then suddenly, words begin streaming across your screen with effortless speed. Yet keep that conversation going long enough, or put fifty active users on the same server, and the entire system slows to a crawl or crashes outright. Why does the exact same neural network stall on the very first word, fly smoothly through the middle, and choke violently at scale? The answer is not the model weights. It is a hidden memory structure running behind every single token.",
+      "text": "Paste a massive codebase into a large language model and hit enter. For several agonizing seconds, nothing happens at all. Then suddenly, words begin streaming across your screen with effortless speed. Yet keep that conversation going long enough, or put fifty active users on the same server, and the entire system slows to a crawl or crashes outright. Why does the exact same neural network stall on the very first word, fly smoothly through the middle, and choke violently at scale? The answer is not the model weights. It is a hidden memory structure working quietly behind each token.",
       "words": [
         {
           "w": "Paste",
           "s": 9,
-          "e": 19
+          "e": 18
         },
         {
           "w": "a",
-          "s": 19,
-          "e": 24
+          "s": 18,
+          "e": 23
         },
         {
           "w": "massive",
-          "s": 24,
-          "e": 34
+          "s": 23,
+          "e": 33
         },
         {
           "w": "codebase",
-          "s": 34,
-          "e": 46
+          "s": 33,
+          "e": 47
         },
         {
           "w": "into",
-          "s": 46,
-          "e": 54
+          "s": 47,
+          "e": 56
         },
         {
           "w": "a",
-          "s": 54,
-          "e": 58
+          "s": 56,
+          "e": 61
         },
         {
           "w": "large",
-          "s": 58,
-          "e": 65
+          "s": 61,
+          "e": 68
         },
         {
           "w": "language",
-          "s": 65,
-          "e": 74
+          "s": 68,
+          "e": 79
         },
         {
           "w": "model",
-          "s": 74,
-          "e": 82
+          "s": 79,
+          "e": 88
         },
         {
           "w": "and",
-          "s": 82,
-          "e": 89
+          "s": 88,
+          "e": 99
         },
         {
           "w": "hit",
-          "s": 89,
-          "e": 92
+          "s": 99,
+          "e": 103
         },
         {
           "w": "enter.",
-          "s": 92,
-          "e": 100
+          "s": 103,
+          "e": 112
         },
         {
           "w": "For",
-          "s": 109,
-          "e": 123
+          "s": 119,
+          "e": 135
         },
         {
           "w": "several",
-          "s": 123,
-          "e": 133
-        },
-        {
-          "w": "agonizing",
-          "s": 133,
+          "s": 135,
           "e": 146
         },
         {
-          "w": "seconds,",
+          "w": "agonizing",
           "s": 146,
-          "e": 154
+          "e": 162
+        },
+        {
+          "w": "seconds,",
+          "s": 162,
+          "e": 170
         },
         {
           "w": "nothing",
-          "s": 161,
-          "e": 168
+          "s": 179,
+          "e": 188
         },
         {
           "w": "happens",
-          "s": 168,
-          "e": 182
+          "s": 188,
+          "e": 200
         },
         {
           "w": "at",
-          "s": 182,
-          "e": 186
+          "s": 200,
+          "e": 205
         },
         {
           "w": "all.",
-          "s": 186,
-          "e": 191
+          "s": 205,
+          "e": 211
         },
         {
           "w": "Then",
-          "s": 197,
-          "e": 210
+          "s": 222,
+          "e": 232
         },
         {
           "w": "suddenly,",
-          "s": 210,
-          "e": 221
+          "s": 232,
+          "e": 244
         },
         {
           "w": "words",
-          "s": 226,
-          "e": 237
+          "s": 248,
+          "e": 258
         },
         {
           "w": "begin",
-          "s": 237,
-          "e": 243
+          "s": 258,
+          "e": 265
         },
         {
           "w": "streaming",
-          "s": 243,
-          "e": 254
+          "s": 265,
+          "e": 279
         },
         {
           "w": "across",
-          "s": 254,
-          "e": 261
+          "s": 279,
+          "e": 285
         },
         {
           "w": "your",
-          "s": 261,
-          "e": 268
+          "s": 285,
+          "e": 293
         },
         {
           "w": "screen",
-          "s": 268,
-          "e": 277
+          "s": 293,
+          "e": 302
         },
         {
           "w": "with",
-          "s": 277,
-          "e": 283
+          "s": 302,
+          "e": 310
         },
         {
           "w": "effortless",
-          "s": 283,
-          "e": 294
-        },
-        {
-          "w": "speed.",
-          "s": 294,
-          "e": 301
-        },
-        {
-          "w": "Yet",
-          "s": 307,
-          "e": 317
-        },
-        {
-          "w": "keep",
-          "s": 317,
+          "s": 310,
           "e": 323
         },
         {
-          "w": "that",
+          "w": "speed.",
           "s": 323,
-          "e": 328
+          "e": 331
+        },
+        {
+          "w": "Yet",
+          "s": 340,
+          "e": 354
+        },
+        {
+          "w": "keep",
+          "s": 354,
+          "e": 358
+        },
+        {
+          "w": "that",
+          "s": 358,
+          "e": 363
         },
         {
           "w": "conversation",
-          "s": 328,
-          "e": 340
+          "s": 363,
+          "e": 375
         },
         {
           "w": "going",
-          "s": 340,
-          "e": 350
+          "s": 375,
+          "e": 386
         },
         {
           "w": "long",
-          "s": 350,
-          "e": 359
+          "s": 386,
+          "e": 394
         },
         {
           "w": "enough,",
-          "s": 359,
-          "e": 367
+          "s": 394,
+          "e": 401
         },
         {
           "w": "or",
-          "s": 367,
-          "e": 373
+          "s": 401,
+          "e": 409
         },
         {
           "w": "put",
-          "s": 373,
-          "e": 379
+          "s": 409,
+          "e": 413
         },
         {
           "w": "fifty",
-          "s": 379,
-          "e": 387
+          "s": 413,
+          "e": 422
         },
         {
           "w": "active",
-          "s": 387,
-          "e": 396
+          "s": 422,
+          "e": 432
         },
         {
           "w": "users",
-          "s": 396,
-          "e": 406
+          "s": 432,
+          "e": 442
         },
         {
           "w": "on",
-          "s": 406,
-          "e": 412
+          "s": 442,
+          "e": 448
         },
         {
           "w": "the",
-          "s": 412,
-          "e": 415
+          "s": 448,
+          "e": 451
         },
         {
           "w": "same",
-          "s": 415,
-          "e": 418
+          "s": 451,
+          "e": 455
         },
         {
           "w": "server,",
-          "s": 418,
-          "e": 429
+          "s": 455,
+          "e": 467
         },
         {
           "w": "and",
-          "s": 429,
-          "e": 439
-        },
-        {
-          "w": "the",
-          "s": 439,
-          "e": 443
-        },
-        {
-          "w": "entire",
-          "s": 443,
-          "e": 449
-        },
-        {
-          "w": "system",
-          "s": 449,
-          "e": 461
-        },
-        {
-          "w": "slows",
-          "s": 461,
-          "e": 470
-        },
-        {
-          "w": "to",
-          "s": 470,
+          "s": 467,
           "e": 476
         },
         {
-          "w": "a",
+          "w": "the",
           "s": 476,
-          "e": 480
+          "e": 479
+        },
+        {
+          "w": "entire",
+          "s": 479,
+          "e": 486
+        },
+        {
+          "w": "system",
+          "s": 486,
+          "e": 499
+        },
+        {
+          "w": "slows",
+          "s": 499,
+          "e": 510
+        },
+        {
+          "w": "to",
+          "s": 510,
+          "e": 517
+        },
+        {
+          "w": "a",
+          "s": 517,
+          "e": 520
         },
         {
           "w": "crawl",
-          "s": 480,
-          "e": 487
+          "s": 520,
+          "e": 527
         },
         {
           "w": "or",
-          "s": 487,
-          "e": 493
-        },
-        {
-          "w": "crashes",
-          "s": 493,
-          "e": 502
-        },
-        {
-          "w": "outright.",
-          "s": 502,
-          "e": 511
-        },
-        {
-          "w": "Why",
-          "s": 520,
-          "e": 528
-        },
-        {
-          "w": "does",
-          "s": 528,
-          "e": 532
-        },
-        {
-          "w": "the",
-          "s": 532,
+          "s": 527,
           "e": 535
         },
         {
-          "w": "exact",
+          "w": "crashes",
           "s": 535,
-          "e": 542
+          "e": 545
         },
         {
-          "w": "same",
-          "s": 542,
-          "e": 550
+          "w": "outright.",
+          "s": 545,
+          "e": 553
         },
         {
-          "w": "neural",
-          "s": 550,
-          "e": 557
-        },
-        {
-          "w": "network",
-          "s": 557,
-          "e": 567
-        },
-        {
-          "w": "stall",
-          "s": 567,
-          "e": 575
-        },
-        {
-          "w": "on",
-          "s": 575,
+          "w": "Why",
+          "s": 573,
           "e": 583
         },
         {
-          "w": "the",
+          "w": "does",
           "s": 583,
-          "e": 585
-        },
-        {
-          "w": "very",
-          "s": 585,
           "e": 589
         },
         {
-          "w": "first",
+          "w": "the",
           "s": 589,
-          "e": 596
+          "e": 593
         },
         {
-          "w": "word,",
-          "s": 596,
-          "e": 605
+          "w": "exact",
+          "s": 593,
+          "e": 601
         },
         {
-          "w": "fly",
-          "s": 605,
-          "e": 617
+          "w": "same",
+          "s": 601,
+          "e": 613
         },
         {
-          "w": "smoothly",
-          "s": 617,
-          "e": 631
+          "w": "neural",
+          "s": 613,
+          "e": 621
         },
         {
-          "w": "through",
-          "s": 631,
-          "e": 638
+          "w": "network",
+          "s": 621,
+          "e": 629
+        },
+        {
+          "w": "stall",
+          "s": 629,
+          "e": 640
+        },
+        {
+          "w": "on",
+          "s": 640,
+          "e": 646
         },
         {
           "w": "the",
-          "s": 638,
-          "e": 641
+          "s": 646,
+          "e": 648
         },
         {
-          "w": "middle,",
-          "s": 641,
-          "e": 647
-        },
-        {
-          "w": "and",
+          "w": "very",
           "s": 647,
-          "e": 655
+          "e": 653
         },
         {
-          "w": "choke",
-          "s": 655,
+          "w": "first",
+          "s": 653,
           "e": 660
         },
         {
-          "w": "violently",
+          "w": "word,",
           "s": 660,
-          "e": 671
+          "e": 670
         },
         {
-          "w": "at",
-          "s": 671,
-          "e": 676
+          "w": "fly",
+          "s": 670,
+          "e": 679
         },
         {
-          "w": "scale?",
-          "s": 676,
-          "e": 683
+          "w": "smoothly",
+          "s": 679,
+          "e": 692
         },
         {
-          "w": "The",
-          "s": 690,
-          "e": 703
-        },
-        {
-          "w": "answer",
-          "s": 703,
-          "e": 711
-        },
-        {
-          "w": "is",
-          "s": 711,
-          "e": 717
-        },
-        {
-          "w": "not",
-          "s": 717,
-          "e": 722
+          "w": "through",
+          "s": 692,
+          "e": 699
         },
         {
           "w": "the",
-          "s": 722,
-          "e": 727
+          "s": 699,
+          "e": 702
         },
         {
-          "w": "model",
-          "s": 727,
-          "e": 732
+          "w": "middle,",
+          "s": 702,
+          "e": 709
         },
         {
-          "w": "weights.",
-          "s": 732,
-          "e": 741
+          "w": "and",
+          "s": 709,
+          "e": 718
         },
         {
-          "w": "It",
-          "s": 746,
-          "e": 751
+          "w": "choke",
+          "s": 718,
+          "e": 724
+        },
+        {
+          "w": "violently",
+          "s": 724,
+          "e": 736
+        },
+        {
+          "w": "at",
+          "s": 736,
+          "e": 742
+        },
+        {
+          "w": "scale?",
+          "s": 742,
+          "e": 748
+        },
+        {
+          "w": "The",
+          "s": 757,
+          "e": 772
+        },
+        {
+          "w": "answer",
+          "s": 772,
+          "e": 779
         },
         {
           "w": "is",
-          "s": 751,
-          "e": 754
+          "s": 779,
+          "e": 784
         },
         {
-          "w": "a",
-          "s": 754,
-          "e": 756
+          "w": "not",
+          "s": 784,
+          "e": 790
         },
         {
-          "w": "hidden",
-          "s": 755,
-          "e": 761
-        },
-        {
-          "w": "memory",
-          "s": 761,
-          "e": 768
-        },
-        {
-          "w": "structure",
-          "s": 768,
-          "e": 777
-        },
-        {
-          "w": "running",
-          "s": 777,
-          "e": 787
-        },
-        {
-          "w": "behind",
-          "s": 787,
+          "w": "the",
+          "s": 790,
           "e": 796
         },
         {
-          "w": "every",
-          "s": 802,
-          "e": 809
+          "w": "model",
+          "s": 796,
+          "e": 802
         },
         {
-          "w": "single",
-          "s": 854,
-          "e": 862
+          "w": "weights.",
+          "s": 802,
+          "e": 811
+        },
+        {
+          "w": "It",
+          "s": 816,
+          "e": 820
+        },
+        {
+          "w": "is",
+          "s": 820,
+          "e": 823
+        },
+        {
+          "w": "a",
+          "s": 823,
+          "e": 825
+        },
+        {
+          "w": "hidden",
+          "s": 825,
+          "e": 832
+        },
+        {
+          "w": "memory",
+          "s": 832,
+          "e": 838
+        },
+        {
+          "w": "structure",
+          "s": 838,
+          "e": 849
+        },
+        {
+          "w": "working",
+          "s": 849,
+          "e": 861
+        },
+        {
+          "w": "quietly",
+          "s": 861,
+          "e": 875
+        },
+        {
+          "w": "behind",
+          "s": 875,
+          "e": 886
+        },
+        {
+          "w": "each",
+          "s": 886,
+          "e": 895
         },
         {
           "w": "token.",
-          "s": 862,
-          "e": 872
+          "s": 895,
+          "e": 904
         }
       ]
     },
     {
       "paragraph": 2,
       "chapterId": "01-hook",
-      "startFrame": 896,
+      "startFrame": 927,
       "durationInFrames": 849,
       "leadFrames": 9,
       "voiceFrames": 828,
@@ -1044,7 +1044,7 @@
     {
       "paragraph": 3,
       "chapterId": "02-redundant-math",
-      "startFrame": 1763,
+      "startFrame": 1794,
       "durationInFrames": 703,
       "leadFrames": 9,
       "voiceFrames": 682,
@@ -1472,7 +1472,7 @@
     {
       "paragraph": 4,
       "chapterId": "02-redundant-math",
-      "startFrame": 2466,
+      "startFrame": 2497,
       "durationInFrames": 858,
       "leadFrames": 9,
       "voiceFrames": 837,
@@ -1905,7 +1905,7 @@
     {
       "paragraph": 5,
       "chapterId": "02-redundant-math",
-      "startFrame": 3324,
+      "startFrame": 3355,
       "durationInFrames": 799,
       "leadFrames": 9,
       "voiceFrames": 778,
@@ -2328,450 +2328,465 @@
     {
       "paragraph": 6,
       "chapterId": "03-inside-kv-cache",
-      "startFrame": 4141,
-      "durationInFrames": 889,
+      "startFrame": 4172,
+      "durationInFrames": 900,
       "leadFrames": 9,
-      "voiceFrames": 868,
+      "voiceFrames": 879,
       "audioFile": "voiceover/006.to-see-exactly.mp3",
       "timingSource": "whisper",
-      "text": "To see exactly what gets saved, look closely at the three vectors every attention layer projects for each token: a Query, a Key, and a Value. Think of attention like searching a reference library. The Query represents the specific question the current token is asking right now. Every token's Key acts as an index label advertising what context it offers. And its Value holds the actual semantic payload retrieved once a match scores high. Attention compares the Query against every Key, then blends the Values together.",
+      "text": "To see exactly what gets saved, look closely at the three vectors every attention layer projects for each token: a Query, a Key, and a Value. Think of attention like searching a reference library. The Query represents the specific question the current token is asking right now. Every token's Key acts as an index label advertising what context it offers. And its Value holds the actual semantic payload retrieved once a match scores high. Attention scores the Query against all Keys and blends those Values into the final output.",
       "words": [
         {
           "w": "To",
           "s": 9,
-          "e": 17
+          "e": 22
         },
         {
           "w": "see",
-          "s": 17,
-          "e": 21
+          "s": 22,
+          "e": 26
         },
         {
           "w": "exactly",
-          "s": 21,
-          "e": 30
-        },
-        {
-          "w": "what",
-          "s": 30,
+          "s": 26,
           "e": 37
         },
         {
-          "w": "gets",
+          "w": "what",
           "s": 37,
-          "e": 41
+          "e": 44
+        },
+        {
+          "w": "gets",
+          "s": 44,
+          "e": 50
         },
         {
           "w": "saved,",
-          "s": 41,
-          "e": 51
+          "s": 50,
+          "e": 61
         },
         {
           "w": "look",
-          "s": 55,
-          "e": 64
+          "s": 66,
+          "e": 75
         },
         {
           "w": "closely",
-          "s": 64,
-          "e": 76
+          "s": 75,
+          "e": 85
         },
         {
           "w": "at",
-          "s": 76,
-          "e": 82
+          "s": 85,
+          "e": 91
         },
         {
           "w": "the",
-          "s": 82,
-          "e": 84
+          "s": 91,
+          "e": 93
         },
         {
           "w": "three",
-          "s": 83,
-          "e": 88
+          "s": 93,
+          "e": 98
         },
         {
           "w": "vectors",
-          "s": 88,
-          "e": 99
-        },
-        {
-          "w": "every",
-          "s": 99,
+          "s": 98,
           "e": 110
         },
         {
-          "w": "attention",
+          "w": "every",
           "s": 110,
-          "e": 119
+          "e": 121
+        },
+        {
+          "w": "attention",
+          "s": 121,
+          "e": 130
         },
         {
           "w": "layer",
-          "s": 119,
-          "e": 128
+          "s": 130,
+          "e": 139
         },
         {
           "w": "projects",
-          "s": 128,
-          "e": 140
+          "s": 139,
+          "e": 153
         },
         {
           "w": "for",
-          "s": 140,
-          "e": 146
-        },
-        {
-          "w": "each",
-          "s": 146,
-          "e": 151
-        },
-        {
-          "w": "token:",
-          "s": 151,
+          "s": 153,
           "e": 160
         },
         {
+          "w": "each",
+          "s": 160,
+          "e": 164
+        },
+        {
+          "w": "token:",
+          "s": 164,
+          "e": 174
+        },
+        {
           "w": "a",
-          "s": 165,
-          "e": 175
+          "s": 179,
+          "e": 188
         },
         {
           "w": "Query,",
-          "s": 175,
-          "e": 181
+          "s": 188,
+          "e": 196
         },
         {
           "w": "a",
-          "s": 187,
-          "e": 193
+          "s": 202,
+          "e": 208
         },
         {
           "w": "Key,",
-          "s": 193,
-          "e": 199
+          "s": 208,
+          "e": 216
         },
         {
           "w": "and",
-          "s": 204,
-          "e": 211
+          "s": 221,
+          "e": 229
         },
         {
           "w": "a",
-          "s": 211,
-          "e": 215
+          "s": 229,
+          "e": 232
         },
         {
           "w": "Value.",
-          "s": 215,
-          "e": 222
+          "s": 232,
+          "e": 239
         },
         {
           "w": "Think",
-          "s": 235,
-          "e": 250
-        },
-        {
-          "w": "of",
-          "s": 250,
-          "e": 253
-        },
-        {
-          "w": "attention",
-          "s": 253,
-          "e": 259
-        },
-        {
-          "w": "like",
-          "s": 259,
+          "s": 251,
           "e": 268
         },
         {
-          "w": "searching",
+          "w": "of",
           "s": 268,
-          "e": 277
+          "e": 272
         },
         {
-          "w": "a",
-          "s": 277,
-          "e": 282
+          "w": "attention",
+          "s": 272,
+          "e": 278
         },
         {
-          "w": "reference",
-          "s": 282,
+          "w": "like",
+          "s": 278,
           "e": 289
         },
         {
-          "w": "library.",
+          "w": "searching",
           "s": 289,
-          "e": 299
-        },
-        {
-          "w": "The",
-          "s": 316,
-          "e": 330
-        },
-        {
-          "w": "Query",
-          "s": 330,
-          "e": 337
-        },
-        {
-          "w": "represents",
-          "s": 337,
-          "e": 350
-        },
-        {
-          "w": "the",
-          "s": 350,
-          "e": 358
-        },
-        {
-          "w": "specific",
-          "s": 358,
-          "e": 365
-        },
-        {
-          "w": "question",
-          "s": 365,
-          "e": 378
-        },
-        {
-          "w": "the",
-          "s": 378,
-          "e": 385
-        },
-        {
-          "w": "current",
-          "s": 385,
-          "e": 391
-        },
-        {
-          "w": "token",
-          "s": 391,
-          "e": 398
-        },
-        {
-          "w": "is",
-          "s": 398,
-          "e": 404
-        },
-        {
-          "w": "asking",
-          "s": 404,
-          "e": 413
-        },
-        {
-          "w": "right",
-          "s": 413,
-          "e": 418
-        },
-        {
-          "w": "now.",
-          "s": 418,
-          "e": 425
-        },
-        {
-          "w": "Every",
-          "s": 440,
-          "e": 447
-        },
-        {
-          "w": "token's",
-          "s": 447,
-          "e": 460
-        },
-        {
-          "w": "Key",
-          "s": 460,
-          "e": 464
-        },
-        {
-          "w": "acts",
-          "s": 464,
-          "e": 473
-        },
-        {
-          "w": "as",
-          "s": 473,
-          "e": 478
-        },
-        {
-          "w": "an",
-          "s": 478,
-          "e": 482
-        },
-        {
-          "w": "index",
-          "s": 482,
-          "e": 488
-        },
-        {
-          "w": "label",
-          "s": 488,
-          "e": 497
-        },
-        {
-          "w": "advertising",
-          "s": 503,
-          "e": 517
-        },
-        {
-          "w": "what",
-          "s": 517,
-          "e": 529
-        },
-        {
-          "w": "context",
-          "s": 529,
-          "e": 540
-        },
-        {
-          "w": "it",
-          "s": 540,
-          "e": 546
-        },
-        {
-          "w": "offers.",
-          "s": 546,
-          "e": 553
-        },
-        {
-          "w": "And",
-          "s": 560,
-          "e": 574
-        },
-        {
-          "w": "its",
-          "s": 574,
-          "e": 578
-        },
-        {
-          "w": "Value",
-          "s": 578,
-          "e": 586
-        },
-        {
-          "w": "holds",
-          "s": 586,
-          "e": 596
-        },
-        {
-          "w": "the",
-          "s": 596,
-          "e": 601
-        },
-        {
-          "w": "actual",
-          "s": 601,
-          "e": 609
-        },
-        {
-          "w": "semantic",
-          "s": 609,
-          "e": 619
-        },
-        {
-          "w": "payload",
-          "s": 619,
-          "e": 631
-        },
-        {
-          "w": "retrieved",
-          "s": 631,
-          "e": 649
-        },
-        {
-          "w": "once",
-          "s": 649,
-          "e": 655
+          "e": 300
         },
         {
           "w": "a",
-          "s": 655,
-          "e": 659
+          "s": 300,
+          "e": 305
         },
         {
-          "w": "match",
-          "s": 659,
-          "e": 663
+          "w": "reference",
+          "s": 305,
+          "e": 312
         },
         {
-          "w": "scores",
-          "s": 663,
-          "e": 670
+          "w": "library.",
+          "s": 312,
+          "e": 322
         },
         {
-          "w": "high.",
-          "s": 670,
-          "e": 679
-        },
-        {
-          "w": "Attention",
-          "s": 696,
-          "e": 709
-        },
-        {
-          "w": "compares",
-          "s": 709,
-          "e": 721
-        },
-        {
-          "w": "the",
-          "s": 721,
-          "e": 729
+          "w": "The",
+          "s": 338,
+          "e": 349
         },
         {
           "w": "Query",
-          "s": 729,
-          "e": 736
+          "s": 349,
+          "e": 355
         },
         {
-          "w": "against",
-          "s": 736,
-          "e": 746
-        },
-        {
-          "w": "every",
-          "s": 746,
-          "e": 755
-        },
-        {
-          "w": "Key,",
-          "s": 755,
-          "e": 763
-        },
-        {
-          "w": "then",
-          "s": 767,
-          "e": 774
-        },
-        {
-          "w": "blends",
-          "s": 774,
-          "e": 782
+          "w": "represents",
+          "s": 355,
+          "e": 368
         },
         {
           "w": "the",
-          "s": 782,
-          "e": 786
+          "s": 368,
+          "e": 377
+        },
+        {
+          "w": "specific",
+          "s": 377,
+          "e": 384
+        },
+        {
+          "w": "question",
+          "s": 384,
+          "e": 397
+        },
+        {
+          "w": "the",
+          "s": 397,
+          "e": 406
+        },
+        {
+          "w": "current",
+          "s": 406,
+          "e": 412
+        },
+        {
+          "w": "token",
+          "s": 412,
+          "e": 422
+        },
+        {
+          "w": "is",
+          "s": 422,
+          "e": 428
+        },
+        {
+          "w": "asking",
+          "s": 428,
+          "e": 436
+        },
+        {
+          "w": "right",
+          "s": 436,
+          "e": 443
+        },
+        {
+          "w": "now.",
+          "s": 443,
+          "e": 450
+        },
+        {
+          "w": "Every",
+          "s": 467,
+          "e": 478
+        },
+        {
+          "w": "token's",
+          "s": 478,
+          "e": 491
+        },
+        {
+          "w": "Key",
+          "s": 491,
+          "e": 496
+        },
+        {
+          "w": "acts",
+          "s": 496,
+          "e": 505
+        },
+        {
+          "w": "as",
+          "s": 505,
+          "e": 509
+        },
+        {
+          "w": "an",
+          "s": 509,
+          "e": 513
+        },
+        {
+          "w": "index",
+          "s": 513,
+          "e": 521
+        },
+        {
+          "w": "label",
+          "s": 521,
+          "e": 530
+        },
+        {
+          "w": "advertising",
+          "s": 537,
+          "e": 551
+        },
+        {
+          "w": "what",
+          "s": 551,
+          "e": 563
+        },
+        {
+          "w": "context",
+          "s": 563,
+          "e": 575
+        },
+        {
+          "w": "it",
+          "s": 575,
+          "e": 581
+        },
+        {
+          "w": "offers.",
+          "s": 581,
+          "e": 590
+        },
+        {
+          "w": "And",
+          "s": 599,
+          "e": 616
+        },
+        {
+          "w": "its",
+          "s": 616,
+          "e": 620
+        },
+        {
+          "w": "Value",
+          "s": 620,
+          "e": 629
+        },
+        {
+          "w": "holds",
+          "s": 629,
+          "e": 638
+        },
+        {
+          "w": "the",
+          "s": 638,
+          "e": 643
+        },
+        {
+          "w": "actual",
+          "s": 643,
+          "e": 652
+        },
+        {
+          "w": "semantic",
+          "s": 652,
+          "e": 664
+        },
+        {
+          "w": "payload",
+          "s": 664,
+          "e": 678
+        },
+        {
+          "w": "retrieved",
+          "s": 678,
+          "e": 697
+        },
+        {
+          "w": "once",
+          "s": 697,
+          "e": 702
+        },
+        {
+          "w": "a",
+          "s": 702,
+          "e": 707
+        },
+        {
+          "w": "match",
+          "s": 707,
+          "e": 712
+        },
+        {
+          "w": "scores",
+          "s": 712,
+          "e": 719
+        },
+        {
+          "w": "high.",
+          "s": 719,
+          "e": 729
+        },
+        {
+          "w": "Attention",
+          "s": 737,
+          "e": 752
+        },
+        {
+          "w": "scores",
+          "s": 752,
+          "e": 763
+        },
+        {
+          "w": "the",
+          "s": 763,
+          "e": 772
+        },
+        {
+          "w": "Query",
+          "s": 772,
+          "e": 779
+        },
+        {
+          "w": "against",
+          "s": 779,
+          "e": 790
+        },
+        {
+          "w": "all",
+          "s": 790,
+          "e": 796
+        },
+        {
+          "w": "Keys",
+          "s": 796,
+          "e": 805
+        },
+        {
+          "w": "and",
+          "s": 805,
+          "e": 819
+        },
+        {
+          "w": "blends",
+          "s": 819,
+          "e": 828
+        },
+        {
+          "w": "those",
+          "s": 828,
+          "e": 835
         },
         {
           "w": "Values",
-          "s": 843,
-          "e": 850
+          "s": 835,
+          "e": 845
         },
         {
-          "w": "together.",
-          "s": 850,
-          "e": 857
+          "w": "into",
+          "s": 845,
+          "e": 853
+        },
+        {
+          "w": "the",
+          "s": 853,
+          "e": 856
+        },
+        {
+          "w": "final",
+          "s": 856,
+          "e": 863
+        },
+        {
+          "w": "output.",
+          "s": 863,
+          "e": 872
         }
       ]
     },
     {
       "paragraph": 7,
       "chapterId": "03-inside-kv-cache",
-      "startFrame": 5030,
+      "startFrame": 5072,
       "durationInFrames": 932,
       "leadFrames": 9,
       "voiceFrames": 911,
@@ -3269,7 +3284,7 @@
     {
       "paragraph": 8,
       "chapterId": "03-inside-kv-cache",
-      "startFrame": 5962,
+      "startFrame": 6004,
       "durationInFrames": 900,
       "leadFrames": 9,
       "voiceFrames": 879,
@@ -3717,13 +3732,13 @@
     {
       "paragraph": 9,
       "chapterId": "04-prefill-vs-decode",
-      "startFrame": 6880,
-      "durationInFrames": 959,
+      "startFrame": 6922,
+      "durationInFrames": 935,
       "leadFrames": 9,
-      "voiceFrames": 938,
+      "voiceFrames": 914,
       "audioFile": "voiceover/009.with-the-kv.mp3",
       "timingSource": "whisper",
-      "text": "With the KV cache active, inference divides cleanly into two radically different hardware regimes. Phase one is prefill. The moment your prompt arrives, every input token is already known, so the GPU feeds the entire prompt through massive parallel matrix-matrix multiplications. Tensor cores fire near peak compute utilization as they process all prompt tokens simultaneously and populate the initial KV cache in one sweeping pass. That heavy compute burst determines your time to first token, which is exactly why long prompts pause before the first word appears.",
+      "text": "With the KV cache active, inference divides cleanly into two radically different hardware regimes. Phase one is prefill. The moment your prompt arrives, every input token is already known, so the GPU feeds the entire prompt through dense parallel matrix multiplications. Tensor cores fire near peak compute utilization as they process all prompt tokens simultaneously and populate the initial KV cache in one sweeping pass. That heavy compute burst determines your time to first token, which is exactly why long prompts pause before the first word appears.",
       "words": [
         {
           "w": "With",
@@ -3743,429 +3758,429 @@
         {
           "w": "cache",
           "s": 28,
-          "e": 37
+          "e": 35
         },
         {
           "w": "active,",
-          "s": 37,
-          "e": 52
+          "s": 35,
+          "e": 49
         },
         {
           "w": "inference",
-          "s": 59,
-          "e": 75
+          "s": 55,
+          "e": 70
         },
         {
           "w": "divides",
-          "s": 75,
-          "e": 83
+          "s": 70,
+          "e": 78
         },
         {
           "w": "cleanly",
-          "s": 83,
-          "e": 104
+          "s": 78,
+          "e": 97
         },
         {
           "w": "into",
-          "s": 104,
-          "e": 109
+          "s": 97,
+          "e": 102
         },
         {
           "w": "two",
-          "s": 109,
-          "e": 117
+          "s": 102,
+          "e": 110
         },
         {
           "w": "radically",
-          "s": 117,
-          "e": 129
+          "s": 110,
+          "e": 122
         },
         {
           "w": "different",
-          "s": 129,
-          "e": 139
+          "s": 122,
+          "e": 131
         },
         {
           "w": "hardware",
-          "s": 139,
-          "e": 150
+          "s": 131,
+          "e": 142
         },
         {
           "w": "regimes.",
-          "s": 150,
-          "e": 160
+          "s": 142,
+          "e": 151
         },
         {
           "w": "Phase",
-          "s": 180,
-          "e": 189
+          "s": 173,
+          "e": 181
         },
         {
           "w": "one",
-          "s": 189,
+          "s": 181,
+          "e": 187
+        },
+        {
+          "w": "is",
+          "s": 187,
           "e": 195
         },
         {
-          "w": "is",
-          "s": 195,
-          "e": 204
-        },
-        {
           "w": "prefill.",
-          "s": 204,
-          "e": 215
+          "s": 195,
+          "e": 208
         },
         {
           "w": "The",
-          "s": 225,
-          "e": 239
+          "s": 215,
+          "e": 229
         },
         {
           "w": "moment",
-          "s": 239,
-          "e": 245
+          "s": 229,
+          "e": 236
         },
         {
           "w": "your",
-          "s": 245,
-          "e": 250
+          "s": 236,
+          "e": 241
         },
         {
           "w": "prompt",
-          "s": 250,
-          "e": 257
+          "s": 241,
+          "e": 248
         },
         {
           "w": "arrives,",
-          "s": 257,
-          "e": 264
+          "s": 248,
+          "e": 256
         },
         {
           "w": "every",
-          "s": 273,
-          "e": 279
+          "s": 266,
+          "e": 274
         },
         {
           "w": "input",
-          "s": 279,
-          "e": 287
+          "s": 274,
+          "e": 281
         },
         {
           "w": "token",
-          "s": 287,
-          "e": 295
+          "s": 281,
+          "e": 290
         },
         {
           "w": "is",
-          "s": 295,
-          "e": 301
+          "s": 290,
+          "e": 296
         },
         {
           "w": "already",
-          "s": 301,
-          "e": 307
+          "s": 296,
+          "e": 304
         },
         {
           "w": "known,",
-          "s": 307,
-          "e": 316
+          "s": 304,
+          "e": 313
         },
         {
           "w": "so",
-          "s": 321,
+          "s": 317,
+          "e": 326
+        },
+        {
+          "w": "the",
+          "s": 326,
           "e": 329
         },
         {
-          "w": "the",
-          "s": 329,
-          "e": 333
-        },
-        {
           "w": "GPU",
-          "s": 333,
-          "e": 343
+          "s": 329,
+          "e": 338
         },
         {
           "w": "feeds",
-          "s": 343,
-          "e": 352
+          "s": 338,
+          "e": 349
         },
         {
           "w": "the",
-          "s": 352,
-          "e": 359
+          "s": 349,
+          "e": 354
         },
         {
           "w": "entire",
-          "s": 359,
-          "e": 365
+          "s": 354,
+          "e": 361
         },
         {
           "w": "prompt",
-          "s": 365,
-          "e": 379
+          "s": 361,
+          "e": 373
         },
         {
           "w": "through",
-          "s": 379,
-          "e": 391
+          "s": 373,
+          "e": 382
         },
         {
-          "w": "massive",
-          "s": 391,
-          "e": 401
+          "w": "dense",
+          "s": 382,
+          "e": 389
         },
         {
           "w": "parallel",
-          "s": 401,
-          "e": 413
+          "s": 389,
+          "e": 400
         },
         {
-          "w": "matrix-matrix",
-          "s": 413,
-          "e": 448
+          "w": "matrix",
+          "s": 400,
+          "e": 411
         },
         {
           "w": "multiplications.",
-          "s": 448,
-          "e": 473
+          "s": 411,
+          "e": 438
         },
         {
           "w": "Tensor",
-          "s": 486,
-          "e": 504
+          "s": 447,
+          "e": 462
         },
         {
           "w": "cores",
-          "s": 504,
-          "e": 512
+          "s": 462,
+          "e": 470
         },
         {
           "w": "fire",
-          "s": 512,
-          "e": 521
+          "s": 470,
+          "e": 479
         },
         {
           "w": "near",
-          "s": 521,
-          "e": 529
+          "s": 479,
+          "e": 487
         },
         {
           "w": "peak",
-          "s": 529,
-          "e": 535
+          "s": 487,
+          "e": 496
         },
         {
           "w": "compute",
-          "s": 535,
-          "e": 544
+          "s": 496,
+          "e": 506
         },
         {
           "w": "utilization",
-          "s": 544,
-          "e": 555
+          "s": 506,
+          "e": 519
         },
         {
           "w": "as",
-          "s": 555,
-          "e": 577
+          "s": 519,
+          "e": 539
         },
         {
           "w": "they",
-          "s": 577,
-          "e": 580
+          "s": 539,
+          "e": 542
         },
         {
           "w": "process",
-          "s": 580,
-          "e": 589
+          "s": 542,
+          "e": 553
         },
         {
           "w": "all",
-          "s": 589,
-          "e": 597
+          "s": 553,
+          "e": 561
         },
         {
           "w": "prompt",
-          "s": 597,
-          "e": 605
+          "s": 561,
+          "e": 571
         },
         {
           "w": "tokens",
-          "s": 605,
-          "e": 614
+          "s": 571,
+          "e": 581
         },
         {
           "w": "simultaneously",
-          "s": 614,
-          "e": 628
+          "s": 581,
+          "e": 595
         },
         {
           "w": "and",
-          "s": 644,
-          "e": 653
+          "s": 609,
+          "e": 617
         },
         {
           "w": "populate",
-          "s": 653,
-          "e": 665
+          "s": 617,
+          "e": 630
         },
         {
           "w": "the",
-          "s": 665,
-          "e": 669
+          "s": 630,
+          "e": 634
         },
         {
           "w": "initial",
-          "s": 669,
-          "e": 677
+          "s": 634,
+          "e": 641
         },
         {
           "w": "KV",
-          "s": 677,
-          "e": 688
+          "s": 641,
+          "e": 652
         },
         {
           "w": "cache",
-          "s": 688,
-          "e": 698
+          "s": 652,
+          "e": 662
         },
         {
           "w": "in",
-          "s": 698,
-          "e": 707
+          "s": 662,
+          "e": 670
         },
         {
           "w": "one",
-          "s": 707,
-          "e": 713
+          "s": 670,
+          "e": 675
         },
         {
           "w": "sweeping",
-          "s": 713,
-          "e": 723
+          "s": 675,
+          "e": 683
         },
         {
           "w": "pass.",
-          "s": 723,
-          "e": 733
+          "s": 683,
+          "e": 693
         },
         {
           "w": "That",
-          "s": 749,
-          "e": 767
+          "s": 716,
+          "e": 733
         },
         {
           "w": "heavy",
-          "s": 767,
-          "e": 773
+          "s": 733,
+          "e": 739
         },
         {
           "w": "compute",
-          "s": 773,
-          "e": 781
+          "s": 739,
+          "e": 747
         },
         {
           "w": "burst",
-          "s": 781,
-          "e": 791
+          "s": 747,
+          "e": 757
         },
         {
           "w": "determines",
-          "s": 791,
-          "e": 801
+          "s": 757,
+          "e": 766
         },
         {
           "w": "your",
-          "s": 801,
-          "e": 809
+          "s": 766,
+          "e": 776
         },
         {
           "w": "time",
-          "s": 809,
-          "e": 818
+          "s": 776,
+          "e": 784
         },
         {
           "w": "to",
-          "s": 818,
-          "e": 821
+          "s": 784,
+          "e": 787
         },
         {
           "w": "first",
-          "s": 821,
-          "e": 827
+          "s": 787,
+          "e": 793
         },
         {
           "w": "token,",
-          "s": 827,
-          "e": 836
+          "s": 793,
+          "e": 801
         },
         {
           "w": "which",
-          "s": 836,
-          "e": 851
+          "s": 806,
+          "e": 817
         },
         {
           "w": "is",
-          "s": 851,
-          "e": 854
+          "s": 817,
+          "e": 820
         },
         {
           "w": "exactly",
-          "s": 854,
-          "e": 863
+          "s": 820,
+          "e": 829
         },
         {
           "w": "why",
-          "s": 863,
-          "e": 871
+          "s": 829,
+          "e": 838
         },
         {
           "w": "long",
-          "s": 871,
-          "e": 877
+          "s": 838,
+          "e": 845
         },
         {
           "w": "prompts",
-          "s": 877,
-          "e": 889
+          "s": 845,
+          "e": 854
         },
         {
           "w": "pause",
-          "s": 889,
-          "e": 898
+          "s": 854,
+          "e": 865
         },
         {
           "w": "before",
-          "s": 898,
-          "e": 908
+          "s": 865,
+          "e": 875
         },
         {
           "w": "the",
-          "s": 908,
-          "e": 914
+          "s": 875,
+          "e": 881
         },
         {
           "w": "first",
-          "s": 914,
-          "e": 920
+          "s": 881,
+          "e": 886
         },
         {
           "w": "word",
-          "s": 920,
-          "e": 925
+          "s": 886,
+          "e": 892
         },
         {
           "w": "appears.",
-          "s": 925,
-          "e": 931
+          "s": 892,
+          "e": 898
         }
       ]
     },
     {
       "paragraph": 10,
       "chapterId": "04-prefill-vs-decode",
-      "startFrame": 7839,
+      "startFrame": 7857,
       "durationInFrames": 1016,
       "leadFrames": 9,
       "voiceFrames": 995,
@@ -4658,7 +4673,7 @@
     {
       "paragraph": 11,
       "chapterId": "04-prefill-vs-decode",
-      "startFrame": 8855,
+      "startFrame": 8873,
       "durationInFrames": 985,
       "leadFrames": 9,
       "voiceFrames": 964,
@@ -5146,7 +5161,7 @@
     {
       "paragraph": 12,
       "chapterId": "05-memory-wall",
-      "startFrame": 9858,
+      "startFrame": 9876,
       "durationInFrames": 942,
       "leadFrames": 9,
       "voiceFrames": 921,
@@ -5589,7 +5604,7 @@
     {
       "paragraph": 13,
       "chapterId": "05-memory-wall",
-      "startFrame": 10800,
+      "startFrame": 10818,
       "durationInFrames": 920,
       "leadFrames": 9,
       "voiceFrames": 899,
@@ -6082,7 +6097,7 @@
     {
       "paragraph": 14,
       "chapterId": "05-memory-wall",
-      "startFrame": 11720,
+      "startFrame": 11738,
       "durationInFrames": 857,
       "leadFrames": 9,
       "voiceFrames": 836,
@@ -6505,7 +6520,7 @@
     {
       "paragraph": 15,
       "chapterId": "06-model-compression",
-      "startFrame": 12595,
+      "startFrame": 12613,
       "durationInFrames": 978,
       "leadFrames": 9,
       "voiceFrames": 957,
@@ -6978,7 +6993,7 @@
     {
       "paragraph": 16,
       "chapterId": "06-model-compression",
-      "startFrame": 13573,
+      "startFrame": 13591,
       "durationInFrames": 863,
       "leadFrames": 9,
       "voiceFrames": 842,
@@ -7436,7 +7451,7 @@
     {
       "paragraph": 17,
       "chapterId": "06-model-compression",
-      "startFrame": 14436,
+      "startFrame": 14454,
       "durationInFrames": 980,
       "leadFrames": 9,
       "voiceFrames": 959,
@@ -7859,7 +7874,7 @@
     {
       "paragraph": 18,
       "chapterId": "07-serving-at-scale",
-      "startFrame": 15434,
+      "startFrame": 15452,
       "durationInFrames": 1101,
       "leadFrames": 9,
       "voiceFrames": 1080,
@@ -8372,7 +8387,7 @@
     {
       "paragraph": 19,
       "chapterId": "07-serving-at-scale",
-      "startFrame": 16535,
+      "startFrame": 16553,
       "durationInFrames": 468,
       "leadFrames": 9,
       "voiceFrames": 447,
@@ -8600,13 +8615,13 @@
     {
       "paragraph": 20,
       "chapterId": "07-serving-at-scale",
-      "startFrame": 17003,
+      "startFrame": 17021,
       "durationInFrames": 1221,
       "leadFrames": 9,
       "voiceFrames": 1200,
       "audioFile": "voiceover/020.once-kv-caches.mp3",
       "timingSource": "whisper",
-      "text": "Once KV caches live in reusable paged blocks, an even bigger unlock emerges: prefix caching, often exposed to developers as prompt caching. Think about multi-turn chat, coding agents, or system prompts packed with tool definitions and reference documents. Request after request begins with the exact same thousands of opening tokens, staying warm across back-to-back turns. Instead of repeating prefill over and over, the server hashes each block of that shared opening and links new requests directly to the already-computed KV blocks sitting in memory. Prefill compute drops near zero, time to first token plummets, and that reused compute is exactly how modern model providers offer steep API discounts on cached input tokens.",
+      "text": "Once KV caches live in reusable paged blocks, an even bigger unlock emerges: prefix caching, often exposed to developers as prompt caching. Think about multi-turn chat, coding agents, or system prompts packed with tool definitions and reference documents. Request after request begins with the exact same thousands of opening tokens across consecutive turns. Instead of running prefill over and over, the server hashes each block of that shared opening and links new requests directly to the already-computed KV blocks sitting in memory. Prefill compute drops near zero, time to first token plummets, and that reused work is exactly how modern model providers offer steep API discounts whenever prompts hit the cache.",
       "words": [
         {
           "w": "Once",
@@ -8616,564 +8631,559 @@
         {
           "w": "KV",
           "s": 25,
-          "e": 36
+          "e": 37
         },
         {
           "w": "caches",
-          "s": 36,
-          "e": 46
+          "s": 37,
+          "e": 49
         },
         {
           "w": "live",
-          "s": 46,
-          "e": 53
+          "s": 49,
+          "e": 56
         },
         {
           "w": "in",
-          "s": 53,
-          "e": 59
+          "s": 56,
+          "e": 62
         },
         {
           "w": "reusable",
-          "s": 59,
-          "e": 69
+          "s": 62,
+          "e": 73
         },
         {
           "w": "paged",
-          "s": 69,
-          "e": 79
+          "s": 73,
+          "e": 83
         },
         {
           "w": "blocks,",
-          "s": 79,
-          "e": 87
+          "s": 83,
+          "e": 92
         },
         {
           "w": "an",
-          "s": 98,
-          "e": 109
+          "s": 103,
+          "e": 112
         },
         {
           "w": "even",
-          "s": 109,
-          "e": 115
+          "s": 112,
+          "e": 116
         },
         {
           "w": "bigger",
-          "s": 115,
-          "e": 124
+          "s": 116,
+          "e": 127
         },
         {
           "w": "unlock",
-          "s": 124,
-          "e": 133
+          "s": 127,
+          "e": 134
         },
         {
           "w": "emerges:",
-          "s": 133,
-          "e": 145
+          "s": 134,
+          "e": 147
         },
         {
           "w": "prefix",
-          "s": 155,
-          "e": 167
+          "s": 158,
+          "e": 168
         },
         {
           "w": "caching,",
-          "s": 167,
-          "e": 184
+          "s": 168,
+          "e": 186
         },
         {
           "w": "often",
-          "s": 189,
-          "e": 203
+          "s": 191,
+          "e": 202
         },
         {
           "w": "exposed",
-          "s": 203,
-          "e": 215
+          "s": 202,
+          "e": 214
         },
         {
           "w": "to",
-          "s": 215,
-          "e": 221
+          "s": 214,
+          "e": 222
         },
         {
           "w": "developers",
-          "s": 221,
-          "e": 232
+          "s": 222,
+          "e": 231
         },
         {
           "w": "as",
-          "s": 232,
-          "e": 242
+          "s": 231,
+          "e": 240
         },
         {
           "w": "prompt",
-          "s": 242,
-          "e": 249
+          "s": 240,
+          "e": 248
         },
         {
           "w": "caching.",
-          "s": 249,
+          "s": 248,
           "e": 261
         },
         {
           "w": "Think",
-          "s": 276,
-          "e": 294
+          "s": 272,
+          "e": 291
         },
         {
           "w": "about",
-          "s": 294,
-          "e": 299
+          "s": 291,
+          "e": 296
         },
         {
           "w": "multi-turn",
-          "s": 299,
-          "e": 316
+          "s": 296,
+          "e": 313
         },
         {
           "w": "chat,",
-          "s": 316,
-          "e": 323
+          "s": 313,
+          "e": 319
         },
         {
           "w": "coding",
-          "s": 331,
-          "e": 340
+          "s": 329,
+          "e": 341
         },
         {
           "w": "agents,",
-          "s": 340,
-          "e": 350
+          "s": 341,
+          "e": 352
         },
         {
           "w": "or",
-          "s": 356,
+          "s": 357,
           "e": 361
         },
         {
           "w": "system",
           "s": 361,
-          "e": 368
+          "e": 371
         },
         {
           "w": "prompts",
-          "s": 368,
-          "e": 379
+          "s": 371,
+          "e": 380
         },
         {
           "w": "packed",
-          "s": 379,
-          "e": 388
+          "s": 380,
+          "e": 391
         },
         {
           "w": "with",
-          "s": 388,
-          "e": 394
+          "s": 391,
+          "e": 398
         },
         {
           "w": "tool",
-          "s": 394,
-          "e": 400
+          "s": 398,
+          "e": 405
         },
         {
           "w": "definitions",
-          "s": 400,
-          "e": 412
+          "s": 405,
+          "e": 418
         },
         {
           "w": "and",
-          "s": 412,
-          "e": 424
+          "s": 418,
+          "e": 429
         },
         {
           "w": "reference",
-          "s": 424,
-          "e": 431
+          "s": 429,
+          "e": 436
         },
         {
           "w": "documents.",
-          "s": 431,
-          "e": 443
+          "s": 436,
+          "e": 450
         },
         {
           "w": "Request",
-          "s": 466,
-          "e": 484
+          "s": 471,
+          "e": 490
         },
         {
           "w": "after",
-          "s": 484,
-          "e": 491
+          "s": 490,
+          "e": 497
         },
         {
           "w": "request",
-          "s": 491,
-          "e": 499
+          "s": 497,
+          "e": 506
         },
         {
           "w": "begins",
-          "s": 499,
-          "e": 511
+          "s": 506,
+          "e": 518
         },
         {
           "w": "with",
-          "s": 511,
-          "e": 520
+          "s": 518,
+          "e": 529
         },
         {
           "w": "the",
-          "s": 520,
-          "e": 523
+          "s": 529,
+          "e": 532
         },
         {
           "w": "exact",
-          "s": 523,
-          "e": 530
+          "s": 532,
+          "e": 539
         },
         {
           "w": "same",
-          "s": 530,
-          "e": 538
+          "s": 539,
+          "e": 548
         },
         {
           "w": "thousands",
-          "s": 538,
-          "e": 551
+          "s": 548,
+          "e": 565
         },
         {
           "w": "of",
-          "s": 551,
-          "e": 557
+          "s": 565,
+          "e": 571
         },
         {
           "w": "opening",
-          "s": 557,
-          "e": 564
+          "s": 571,
+          "e": 578
         },
         {
-          "w": "tokens,",
-          "s": 564,
-          "e": 573
-        },
-        {
-          "w": "staying",
-          "s": 584,
-          "e": 598
-        },
-        {
-          "w": "warm",
-          "s": 598,
-          "e": 607
+          "w": "tokens",
+          "s": 578,
+          "e": 588
         },
         {
           "w": "across",
-          "s": 607,
-          "e": 614
+          "s": 588,
+          "e": 600
         },
         {
-          "w": "back-to-back",
-          "s": 614,
-          "e": 631
+          "w": "consecutive",
+          "s": 600,
+          "e": 612
         },
         {
           "w": "turns.",
-          "s": 631,
-          "e": 640
+          "s": 612,
+          "e": 627
         },
         {
           "w": "Instead",
-          "s": 664,
-          "e": 680
+          "s": 627,
+          "e": 650
         },
         {
           "w": "of",
-          "s": 680,
-          "e": 686
+          "s": 650,
+          "e": 658
         },
         {
-          "w": "repeating",
-          "s": 686,
-          "e": 692
+          "w": "running",
+          "s": 658,
+          "e": 662
         },
         {
           "w": "prefill",
-          "s": 692,
-          "e": 707
+          "s": 662,
+          "e": 678
         },
         {
           "w": "over",
-          "s": 707,
-          "e": 714
+          "s": 678,
+          "e": 686
         },
         {
           "w": "and",
-          "s": 714,
-          "e": 720
+          "s": 686,
+          "e": 694
         },
         {
           "w": "over,",
-          "s": 720,
-          "e": 727
+          "s": 694,
+          "e": 700
         },
         {
           "w": "the",
-          "s": 733,
-          "e": 742
+          "s": 706,
+          "e": 713
         },
         {
           "w": "server",
-          "s": 742,
-          "e": 750
+          "s": 713,
+          "e": 721
         },
         {
           "w": "hashes",
-          "s": 750,
-          "e": 763
+          "s": 721,
+          "e": 734
         },
         {
           "w": "each",
-          "s": 763,
-          "e": 768
+          "s": 734,
+          "e": 740
         },
         {
           "w": "block",
-          "s": 768,
-          "e": 778
+          "s": 740,
+          "e": 749
         },
         {
           "w": "of",
-          "s": 778,
-          "e": 783
+          "s": 749,
+          "e": 755
         },
         {
           "w": "that",
-          "s": 783,
-          "e": 786
+          "s": 755,
+          "e": 758
         },
         {
           "w": "shared",
-          "s": 786,
-          "e": 793
+          "s": 758,
+          "e": 766
         },
         {
           "w": "opening",
-          "s": 793,
-          "e": 803
+          "s": 766,
+          "e": 776
         },
         {
           "w": "and",
-          "s": 803,
-          "e": 816
+          "s": 776,
+          "e": 791
         },
         {
           "w": "links",
-          "s": 816,
-          "e": 823
+          "s": 791,
+          "e": 798
         },
         {
           "w": "new",
-          "s": 823,
-          "e": 828
+          "s": 798,
+          "e": 804
         },
         {
           "w": "requests",
-          "s": 828,
-          "e": 839
+          "s": 804,
+          "e": 816
         },
         {
           "w": "directly",
-          "s": 839,
-          "e": 850
+          "s": 816,
+          "e": 830
         },
         {
           "w": "to",
-          "s": 850,
-          "e": 858
+          "s": 830,
+          "e": 841
         },
         {
           "w": "the",
-          "s": 858,
-          "e": 860
+          "s": 841,
+          "e": 843
         },
         {
           "w": "already-computed",
-          "s": 860,
-          "e": 878
+          "s": 843,
+          "e": 863
         },
         {
           "w": "KV",
-          "s": 878,
-          "e": 891
+          "s": 863,
+          "e": 876
         },
         {
           "w": "blocks",
-          "s": 891,
-          "e": 901
+          "s": 876,
+          "e": 886
         },
         {
           "w": "sitting",
-          "s": 901,
-          "e": 908
+          "s": 886,
+          "e": 901
         },
         {
           "w": "in",
-          "s": 908,
-          "e": 914
+          "s": 901,
+          "e": 907
         },
         {
           "w": "memory.",
-          "s": 914,
-          "e": 921
+          "s": 907,
+          "e": 913
         },
         {
           "w": "Prefill",
-          "s": 942,
-          "e": 965
+          "s": 933,
+          "e": 949
         },
         {
           "w": "compute",
-          "s": 965,
-          "e": 971
+          "s": 949,
+          "e": 955
         },
         {
           "w": "drops",
-          "s": 971,
-          "e": 982
+          "s": 955,
+          "e": 967
         },
         {
           "w": "near",
-          "s": 982,
-          "e": 989
+          "s": 967,
+          "e": 976
         },
         {
           "w": "zero,",
-          "s": 989,
-          "e": 1000
+          "s": 976,
+          "e": 985
         },
         {
           "w": "time",
-          "s": 1006,
-          "e": 1016
+          "s": 992,
+          "e": 1004
         },
         {
           "w": "to",
-          "s": 1016,
-          "e": 1019
+          "s": 1004,
+          "e": 1009
         },
         {
           "w": "first",
-          "s": 1019,
-          "e": 1024
+          "s": 1009,
+          "e": 1013
         },
         {
           "w": "token",
-          "s": 1024,
-          "e": 1033
+          "s": 1013,
+          "e": 1022
         },
         {
           "w": "plummets,",
-          "s": 1033,
-          "e": 1049
+          "s": 1022,
+          "e": 1038
         },
         {
           "w": "and",
-          "s": 1051,
-          "e": 1061
+          "s": 1040,
+          "e": 1048
         },
         {
           "w": "that",
-          "s": 1061,
-          "e": 1064
+          "s": 1048,
+          "e": 1053
         },
         {
           "w": "reused",
-          "s": 1064,
-          "e": 1075
+          "s": 1053,
+          "e": 1062
         },
         {
-          "w": "compute",
-          "s": 1075,
-          "e": 1084
+          "w": "work",
+          "s": 1062,
+          "e": 1070
         },
         {
           "w": "is",
-          "s": 1084,
-          "e": 1093
+          "s": 1070,
+          "e": 1076
         },
         {
           "w": "exactly",
-          "s": 1093,
-          "e": 1101
+          "s": 1076,
+          "e": 1085
         },
         {
           "w": "how",
-          "s": 1101,
-          "e": 1110
+          "s": 1085,
+          "e": 1094
         },
         {
           "w": "modern",
-          "s": 1110,
-          "e": 1120
+          "s": 1094,
+          "e": 1105
         },
         {
           "w": "model",
-          "s": 1120,
-          "e": 1125
+          "s": 1105,
+          "e": 1111
         },
         {
           "w": "providers",
-          "s": 1125,
-          "e": 1138
+          "s": 1111,
+          "e": 1121
         },
         {
           "w": "offer",
-          "s": 1138,
-          "e": 1149
+          "s": 1121,
+          "e": 1135
         },
         {
           "w": "steep",
-          "s": 1149,
-          "e": 1157
+          "s": 1135,
+          "e": 1143
         },
         {
           "w": "API",
-          "s": 1157,
-          "e": 1168
+          "s": 1143,
+          "e": 1153
         },
         {
           "w": "discounts",
-          "s": 1168,
-          "e": 1183
+          "s": 1153,
+          "e": 1166
         },
         {
-          "w": "on",
-          "s": 1183,
-          "e": 1195
+          "w": "whenever",
+          "s": 1166,
+          "e": 1181
         },
         {
-          "w": "cached",
-          "s": 1195,
-          "e": 1199
+          "w": "prompts",
+          "s": 1181,
+          "e": 1193
         },
         {
-          "w": "input",
-          "s": 1199,
-          "e": 1202
+          "w": "hit",
+          "s": 1193,
+          "e": 1200
         },
         {
-          "w": "tokens.",
-          "s": 1202,
-          "e": 1207
+          "w": "the",
+          "s": 1200,
+          "e": 1204
+        },
+        {
+          "w": "cache.",
+          "s": 1204,
+          "e": 1208
         }
       ]
     },
     {
       "paragraph": 21,
       "chapterId": "08-outro",
-      "startFrame": 18242,
+      "startFrame": 18260,
       "durationInFrames": 1074,
       "leadFrames": 9,
       "voiceFrames": 1053,
@@ -9611,7 +9621,7 @@
     {
       "paragraph": 22,
       "chapterId": "08-outro",
-      "startFrame": 19316,
+      "startFrame": 19334,
       "durationInFrames": 294,
       "leadFrames": 9,
       "voiceFrames": 273,
