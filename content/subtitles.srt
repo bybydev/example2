@@ -1,39 +1,1062 @@
 1
-00:00:00,300 --> 00:00:01,167
-Welcome to this video.
+00:00:00,300 --> 00:00:01,700
+Take one frontier language model,
 
 2
-00:00:01,767 --> 00:00:04,333
-Replace this hook paragraph with
-your real opening narration.
+00:00:01,900 --> 00:00:03,167
+hand it a real coding task,
 
 3
-00:00:06,200 --> 00:00:07,167
-Here is the main point.
+00:00:03,333 --> 00:00:05,167
+and plug it into two
+different agent setups.
 
 4
-00:00:07,433 --> 00:00:11,733
-Split your script into one paragraph
-per blank line so each paragraph maps to
+00:00:05,733 --> 00:00:08,067
+One setup loops in circles
+and breaks the build.
 
 5
-00:00:11,733 --> 00:00:14,467
-one voiceover clip and one
-Whisper timing sidecar.
+00:00:08,267 --> 00:00:10,367
+The other navigates an
+unfamiliar repository,
 
 6
-00:00:16,067 --> 00:00:17,633
-If this helped, hit like,
+00:00:10,867 --> 00:00:12,867
+edits five files, runs the test suite,
 
 7
-00:00:17,800 --> 00:00:18,900
-subscribe to Spokio Studio,
+00:00:13,033 --> 00:00:13,967
+and ships a working patch.
 
 8
-00:00:19,200 --> 00:00:20,200
-and drop a comment below.
+00:00:14,267 --> 00:00:16,033
+Same weights, same intelligence,
 
 9
-00:00:20,600 --> 00:00:22,433
+00:00:16,267 --> 00:00:17,167
+completely different outcome.
+
+10
+00:00:18,633 --> 00:00:21,733
+The difference was never the
+neural network inside the API call.
+
+11
+00:00:21,933 --> 00:00:24,200
+Everything came down to the
+software wrapped around it.
+
+12
+00:00:24,400 --> 00:00:27,267
+Engineers call that surrounding
+runtime an agent harness.
+
+13
+00:00:28,467 --> 00:00:32,533
+On its own, a large language model is a
+stateless text predictor sitting behind an
+
+14
+00:00:32,533 --> 00:00:32,733
+endpoint.
+
+15
+00:00:33,100 --> 00:00:34,500
+It cannot read your files,
+
+16
+00:00:34,667 --> 00:00:37,200
+execute commands, or remember
+what failed three turns ago.
+
+17
+00:00:37,667 --> 00:00:39,700
+Early builders focused
+on prompt engineering,
+
+18
+00:00:40,000 --> 00:00:41,833
+crafting clever wording for a single turn.
+
+19
+00:00:42,700 --> 00:00:44,333
+Then came context engineering,
+
+20
+00:00:44,633 --> 00:00:46,767
+carefully curating what fits
+inside the token window.
+
+21
+00:00:47,433 --> 00:00:50,167
+Today, reliable autonomy
+depends on harness engineering.
+
+22
+00:00:50,500 --> 00:00:52,100
+That means building the control loop,
+
+23
+00:00:52,267 --> 00:00:53,667
+tool layer, memory strategy,
+
+24
+00:00:54,000 --> 00:00:57,400
+verification signals, and safety
+boundaries that turn raw predictions into
+
+25
+00:00:57,400 --> 00:00:58,033
+dependable work.
+
+26
+00:00:59,333 --> 00:01:01,300
+Let us open the hood
+and trace every layer.
+
+27
+00:01:03,000 --> 00:01:04,500
+At the heart of every coding agent,
+
+28
+00:01:04,667 --> 00:01:06,800
+from Claude Code to Cursor to Codex,
+
+29
+00:01:06,867 --> 00:01:08,667
+sits a surprisingly compact loop.
+
+30
+00:01:09,367 --> 00:01:13,067
+First, the model reasons over the
+current conversation and picks an action.
+
+31
+00:01:13,533 --> 00:01:17,833
+Second, the harness intercepts that structured
+tool call and executes it in the real
+
+32
+00:01:17,833 --> 00:01:18,167
+environment.
+
+33
+00:01:18,767 --> 00:01:22,067
+Third, it captures the raw output and
+appends it back as an observation.
+
+34
+00:01:22,733 --> 00:01:26,500
+Finally, the loop checks whether the model
+returned a final answer or needs another
+
+35
+00:01:26,500 --> 00:01:26,833
+turn.
+
+36
+00:01:27,233 --> 00:01:30,700
+Everything else in a modern harness
+exists to make each lap around this loop
+
+37
+00:01:30,700 --> 00:01:31,033
+sharper.
+
+38
+00:01:32,433 --> 00:01:34,000
+Tools are not just backend functions.
+
+39
+00:01:34,367 --> 00:01:36,900
+Their schemas are the user
+interface that the model sees.
+
+40
+00:01:37,533 --> 00:01:40,233
+When a harness dumps forty
+overlapping tools into the prompt,
+
+41
+00:01:40,400 --> 00:01:43,567
+the model wastes attention choosing
+between near duplicates and hallucinates
+
+42
+00:01:43,567 --> 00:01:44,167
+parameter names.
+
+43
+00:01:44,667 --> 00:01:46,333
+Great harnesses design a small,
+
+44
+00:01:46,400 --> 00:01:48,400
+ergonomic toolkit, like targeted search,
+
+45
+00:01:48,600 --> 00:01:50,300
+surgical file editing,
+and shell execution.
+
+46
+00:01:50,967 --> 00:01:52,167
+Clear parameter descriptions,
+
+47
+00:01:52,600 --> 00:01:55,833
+strict types, and intuitive defaults guide
+the model toward the right move on the
+
+48
+00:01:55,833 --> 00:01:56,267
+first try.
+
+49
+00:01:56,967 --> 00:01:59,300
+Better tool ergonomics
+often beat hours of prompt
+
+50
+00:02:02,200 --> 00:02:02,600
+tweaking.
+
+51
+00:02:03,633 --> 00:02:07,167
+What happens when a tool call fails
+matters just as much as when it succeeds.
+
+52
+00:02:07,467 --> 00:02:11,800
+A naive runtime throws a raw exception or
+a vague failure message back to the model,
+
+53
+00:02:11,900 --> 00:02:13,300
+leaving it to guess what went wrong.
+
+54
+00:02:13,600 --> 00:02:16,667
+A thoughtful harness shapes every
+error into an actionable hint.
+
+55
+00:02:16,867 --> 00:02:18,600
+Instead of merely saying an edit failed,
+
+56
+00:02:18,833 --> 00:02:21,667
+it reports that the target snippet
+did not match and suggests reading the
+
+57
+00:02:21,667 --> 00:02:22,467
+surrounding lines again.
+
+58
+00:02:22,733 --> 00:02:25,800
+Good error shaping turns dead ends
+into immediate steering signals.
+
+59
+00:02:26,933 --> 00:02:28,067
+Real environments are messy,
+
+60
+00:02:28,200 --> 00:02:30,467
+so the tool runtime also
+acts as a shock absorber.
+
+61
+00:02:30,900 --> 00:02:34,567
+Suppose an agent runs a test command that
+prints fifty thousand lines of debug logs.
+
+62
+00:02:34,833 --> 00:02:37,967
+Dumping all of that straight into the
+conversation would instantly drown the prompt.
+
+63
+00:02:38,167 --> 00:02:39,800
+The harness truncates huge outputs,
+
+64
+00:02:40,067 --> 00:02:41,467
+preserves the useful head and tail,
+
+65
+00:02:41,600 --> 00:02:43,400
+and saves the full log to disk if needed.
+
+66
+00:02:43,600 --> 00:02:47,500
+It also enforces strict command timeouts
+against hanging processes and retries
+
+67
+00:02:47,500 --> 00:02:50,867
+transient network errors automatically
+so one hiccup never kills a long session.
+
+68
+00:02:52,767 --> 00:02:55,100
+Every turn of the loop appends
+more tokens to the prompt,
+
+69
+00:02:55,267 --> 00:02:57,700
+and that creates a hidden
+enemy called context rot.
+
+70
+00:02:58,200 --> 00:03:00,933
+Even when a model advertises
+a massive context window,
+
+71
+00:03:01,233 --> 00:03:04,467
+its reasoning quality degrades long
+before the window actually fills up.
+
+72
+00:03:04,800 --> 00:03:07,000
+Stale file reads, abandoned debug logs,
+
+73
+00:03:07,233 --> 00:03:09,833
+and outdated plans compete with your
+real instructions for attention.
+
+74
+00:03:10,633 --> 00:03:13,800
+Treating the prompt window like an
+unlimited dump slows every request,
+
+75
+00:03:14,033 --> 00:03:17,400
+inflates token cost, and makes the agent
+forget constraints you gave it at the
+
+76
+00:03:17,400 --> 00:03:17,633
+start.
+
+77
+00:03:19,000 --> 00:03:21,767
+Strong harnesses defend that
+attention budget with two habits,
+
+78
+00:03:22,033 --> 00:03:23,967
+compaction and externalized state.
+
+79
+00:03:24,300 --> 00:03:25,967
+When a session approaches a threshold,
+
+80
+00:03:26,200 --> 00:03:29,667
+the harness compresses older turns
+into a dense summary of decisions made,
+
+81
+00:03:29,900 --> 00:03:31,633
+files changed, and remaining tasks,
+
+82
+00:03:31,867 --> 00:03:33,467
+dropping noisy intermediate logs.
+
+83
+00:03:33,967 --> 00:03:37,967
+Meanwhile, durable plans and notes are
+written out to disk as a scratchpad rather
+
+84
+00:03:37,967 --> 00:03:39,567
+than kept alive only in chat history.
+
+85
+00:03:39,900 --> 00:03:42,733
+That way, even after compaction
+wipes the old transcript,
+
+86
+00:03:42,967 --> 00:03:45,333
+the agent can reload exact
+project state on demand.
+
+87
+00:03:46,500 --> 00:03:50,667
+Beneath the hood, context layout also
+controls speed and cost through the key value
+
+88
+00:03:50,667 --> 00:03:51,000
+cache.
+
+89
+00:03:51,600 --> 00:03:55,567
+Inference engines cache attention states
+for matching prompt prefixes across turns.
+
+90
+00:03:56,033 --> 00:03:59,800
+If a harness keeps the system prompt and
+tool definitions strictly stable at the
+
+91
+00:03:59,800 --> 00:04:02,000
+front, and only appends
+new messages at the end,
+
+92
+00:04:02,167 --> 00:04:04,500
+almost every turn hits the
+cache at a steep discount.
+
+93
+00:04:05,133 --> 00:04:08,833
+Injecting a changing timestamp or shuffling
+tool order near the top breaks that
+
+94
+00:04:08,833 --> 00:04:12,233
+prefix match and forces an expensive
+full recompute on every single step.
+
+95
+00:04:13,533 --> 00:04:17,367
+Modern coding agents also avoid bloating
+the prompt up front by using progressive
+
+96
+00:04:17,367 --> 00:04:17,833
+disclosure.
+
+97
+00:04:18,367 --> 00:04:22,567
+Rather than preloading dozens of specialized
+playbooks or external server schemas on
+
+98
+00:04:22,567 --> 00:04:26,800
+turn one, the harness exposes only a
+compact index of available capabilities.
+
+99
+00:04:27,100 --> 00:04:30,200
+When the task actually touches
+databases or deployment scripts,
+
+100
+00:04:30,500 --> 00:04:33,733
+the agent pulls in the full instructions
+for that narrow skill on demand.
+
+101
+00:04:34,267 --> 00:04:38,167
+Keeping unused knowledge outside the active
+prompt preserves both cache efficiency
+
+102
+00:04:38,167 --> 00:04:39,567
+and sharp reasoning.
+
+103
+00:04:41,500 --> 00:04:43,233
+Language models are
+probabilistic generators,
+
+104
+00:04:43,600 --> 00:04:47,167
+which means even the strongest model makes
+subtle syntax slips and logic mistakes.
+
+105
+00:04:47,833 --> 00:04:50,233
+A great harness never trusts
+a single generation blindly.
+
+106
+00:04:50,667 --> 00:04:54,233
+Instead, it wires deterministic verifiers
+straight into the feedback loop.
+
+107
+00:04:55,433 --> 00:04:59,867
+Type checkers, linters, and automated test
+suites act as objective oracles that tell
+
+108
+00:04:59,867 --> 00:05:01,967
+the model immediately whether
+its edit actually works.
+
+109
+00:05:02,300 --> 00:05:05,900
+When a test fails, the failure trace
+becomes concrete evidence for the next turn,
+
+110
+00:05:06,033 --> 00:05:08,033
+turning open ended guessing
+into grounded iteration.
+
+111
+00:05:11,800 --> 00:05:15,367
+This feedback dynamic explains one of the
+biggest surprises in agent engineering.
+
+112
+00:05:15,667 --> 00:05:17,833
+A slightly smaller model paired with fast,
+
+113
+00:05:17,900 --> 00:05:21,567
+crisp verification often outperforms
+a much larger model coding blind.
+
+114
+00:05:21,867 --> 00:05:23,133
+Without environment feedback,
+
+115
+00:05:23,467 --> 00:05:27,133
+every tiny assumption compounds across
+files until the whole change collapses.
+
+116
+00:05:27,533 --> 00:05:29,167
+With tight verification hooks,
+
+117
+00:05:29,333 --> 00:05:31,267
+errors get caught seconds
+after they are written,
+
+118
+00:05:31,400 --> 00:05:33,400
+while the relevant code
+is still fresh in context.
+
+119
+00:05:33,733 --> 00:05:36,333
+Speed of feedback matters as
+much as raw model intelligence.
+
+120
+00:05:37,900 --> 00:05:41,033
+Of course, automated retries have
+a dark side called the doom loop.
+
+121
+00:05:41,333 --> 00:05:45,233
+Left unchecked, an agent can edit the
+same function five times in a row,
+
+122
+00:05:45,367 --> 00:05:48,833
+oscillating between two broken
+fixes while burning tokens and time.
+
+123
+00:05:49,333 --> 00:05:51,300
+Smart harnesses watch for stuck patterns,
+
+124
+00:05:51,467 --> 00:05:54,167
+like repeated failing commands
+or identical error signatures.
+
+125
+00:05:54,767 --> 00:05:57,300
+Once a threshold trips,
+the harness intervenes.
+
+126
+00:05:57,333 --> 00:06:00,767
+It can inject a nudge telling the model
+to step back and rethink its strategy,
+
+127
+00:06:00,967 --> 00:06:04,167
+cap the retry budget, or pause
+cleanly and ask a human for direction.
+
+128
+00:06:06,200 --> 00:06:09,367
+Giving a language model a terminal
+changes its risk profile overnight.
+
+129
+00:06:09,667 --> 00:06:12,700
+A chatbot that hallucinates can only
+write an embarrassing paragraph.
+
+130
+00:06:13,067 --> 00:06:16,867
+An autonomous agent with unrestricted shell
+access can delete a working directory,
+
+131
+00:06:17,133 --> 00:06:18,300
+force push broken history,
+
+132
+00:06:18,500 --> 00:06:21,567
+or accidentally leak environment secrets
+through an outbound network call.
+
+133
+00:06:21,900 --> 00:06:25,967
+Because models can be fooled by prompt
+injection hidden inside untrusted files or
+
+134
+00:06:25,967 --> 00:06:29,333
+web pages, safety cannot rely on
+polite system instructions alone.
+
+135
+00:06:29,633 --> 00:06:32,233
+The harness itself must enforce
+hard technical boundaries.
+
+136
+00:06:33,467 --> 00:06:36,500
+Production harnesses contain that
+blast radius using layered isolation.
+
+137
+00:06:37,033 --> 00:06:39,233
+First, they separate workspace boundaries,
+
+138
+00:06:39,567 --> 00:06:41,333
+running edits inside
+an isolated container,
+
+139
+00:06:41,633 --> 00:06:45,133
+virtual machine, or dedicated branch
+so your host machine stays untouched.
+
+140
+00:06:45,333 --> 00:06:49,567
+Second, they restrict filesystem paths and
+default network egress so stray commands
+
+141
+00:06:49,567 --> 00:06:52,400
+cannot scan private directories or
+phone home to arbitrary domains.
+
+142
+00:06:52,833 --> 00:06:56,233
+Third, sensitive credentials live
+outside the prompt whenever possible,
+
+143
+00:06:56,467 --> 00:06:59,867
+injected only by trusted proxies at the
+moment an approved call actually runs.
+
+144
+00:07:01,067 --> 00:07:04,767
+Strict security would feel unusable if
+the agent begged for permission on every
+
+145
+00:07:04,767 --> 00:07:05,533
+single keystroke.
+
+146
+00:07:05,833 --> 00:07:10,133
+That is why modern harnesses use tiered
+approval policies built on least privilege.
+
+147
+00:07:10,767 --> 00:07:15,000
+Safe read operations and sandboxed test
+runs execute automatically so momentum
+
+148
+00:07:15,000 --> 00:07:15,767
+stays high.
+
+149
+00:07:16,300 --> 00:07:18,367
+State changing commands,
+like pushing code,
+
+150
+00:07:18,533 --> 00:07:20,933
+installing packages, or
+touching external services,
+
+151
+00:07:20,933 --> 00:07:23,033
+pause at a clear human approval gate.
+
+152
+00:07:23,433 --> 00:07:25,900
+Truly destructive actions
+stay blocked outright.
+
+153
+00:07:26,233 --> 00:07:30,133
+That balance lets developers stay fast
+without handing over the keys to the kingdom.
+
+154
+00:07:31,900 --> 00:07:34,000
+Even with compaction and sandboxes,
+
+155
+00:07:34,033 --> 00:07:37,133
+a single agent thread hits a
+natural ceiling on complex tasks.
+
+156
+00:07:37,733 --> 00:07:41,667
+Suppose you ask a coding agent to trace
+an obscure authentication bug across forty
+
+157
+00:07:41,667 --> 00:07:43,967
+files and then refactor
+the middleware cleanly.
+
+158
+00:07:44,233 --> 00:07:47,533
+Half of its context window immediately
+fills with dead end searches,
+
+159
+00:07:47,833 --> 00:07:49,967
+unrelated modules, and exploratory logs.
+
+160
+00:07:50,333 --> 00:07:52,333
+By the time it begins
+writing the real fix,
+
+161
+00:07:52,533 --> 00:07:54,867
+all that exploration noise is
+still sitting in the thread,
+
+162
+00:07:55,067 --> 00:07:57,667
+distracting the model from the clean
+architecture it needs to produce.
+
+163
+00:07:58,967 --> 00:08:02,300
+The architectural solution is
+context isolation through sub-agents.
+
+164
+00:08:02,400 --> 00:08:05,033
+Instead of doing noisy research
+inside the main conversation,
+
+165
+00:08:05,433 --> 00:08:09,433
+the coordinator harness spawns a focused
+worker with a brand new context window and
+
+166
+00:08:09,433 --> 00:08:10,433
+a narrow slice of tools.
+
+167
+00:08:10,733 --> 00:08:12,833
+One worker can search
+the codebase read only,
+
+168
+00:08:13,033 --> 00:08:14,900
+another can diagnose a failing build,
+
+169
+00:08:15,033 --> 00:08:17,600
+and a third can audit security
+edge cases in parallel.
+
+170
+00:08:17,933 --> 00:08:22,100
+Each sub-agent absorbs its own messy
+intermediate steps inside an isolated
+
+171
+00:08:22,100 --> 00:08:24,600
+bubble, protecting the
+coordinator from token pollution.
+
+172
+00:08:25,800 --> 00:08:29,333
+When a worker finishes, it does not dump
+its entire transcript back upstream.
+
+173
+00:08:29,700 --> 00:08:32,933
+It returns a concise handoff
+containing only verified findings,
+
+174
+00:08:33,200 --> 00:08:35,467
+exact file locations, or a tested diff.
+
+175
+00:08:35,700 --> 00:08:37,533
+The parent stays clean, focused,
+
+176
+00:08:37,700 --> 00:08:39,233
+and ready to synthesize
+the final solution.
+
+177
+00:08:39,733 --> 00:08:41,500
+Still, delegation is not free.
+
+178
+00:08:41,967 --> 00:08:43,500
+Spawning sub-agents adds latency,
+
+179
+00:08:43,767 --> 00:08:45,033
+duplicates some prefix setup,
+
+180
+00:08:45,167 --> 00:08:48,300
+and breaks down when two workers need
+to edit the same tightly coupled logic.
+
+181
+00:08:48,667 --> 00:08:51,233
+Great harnesses fan out for
+independent research and verification,
+
+182
+00:08:51,533 --> 00:08:53,100
+while keeping tightly
+linked edits together.
+
+183
+00:08:54,833 --> 00:08:57,167
+Once teams discover how much a
+harness improves reliability,
+
+184
+00:08:57,767 --> 00:09:00,500
+a tempting trap appears,
+building too much scaffolding.
+
+185
+00:09:00,700 --> 00:09:03,467
+Early agent frameworks relied
+on rigid workflow graphs,
+
+186
+00:09:03,800 --> 00:09:06,633
+hardcoded routing trees,
+brittle regex extractors,
+
+187
+00:09:06,667 --> 00:09:09,900
+and mandatory planning templates because
+older models could not stay on track alone.
+
+188
+00:09:10,333 --> 00:09:12,667
+At the time, those heavy
+guardrails were essential.
+
+189
+00:09:13,167 --> 00:09:16,967
+Today, forcing a frontier model through
+twelve prescriptive steps often slows it
+
+190
+00:09:16,967 --> 00:09:18,567
+down, strips away its flexibility,
+
+191
+00:09:18,900 --> 00:09:22,100
+and causes failures whenever a real
+task deviates from the flowchart.
+
+192
+00:09:23,300 --> 00:09:26,667
+This is Rich Sutton's Bitter Lesson
+playing out in agent architecture.
+
+193
+00:09:27,367 --> 00:09:31,467
+General methods that leverage improving
+models eventually outperform brittle human
+
+194
+00:09:31,467 --> 00:09:31,933
+heuristics.
+
+195
+00:09:32,367 --> 00:09:34,967
+Every six months, newer
+models absorb planning,
+
+196
+00:09:35,167 --> 00:09:38,300
+tool selection, and error recovery straight
+into their weights through reinforcement
+
+197
+00:09:38,300 --> 00:09:38,700
+learning.
+
+198
+00:09:39,533 --> 00:09:43,533
+A clever prompt hack or rigid state machine
+that rescued a weaker model last year
+
+199
+00:09:43,533 --> 00:09:45,867
+can quickly turn into an
+artificial ceiling next year.
+
+200
+00:09:46,233 --> 00:09:50,000
+The best harness engineers constantly audit
+their own code and ask what scaffolding
+
+201
+00:09:50,000 --> 00:09:50,700
+they can safely delete.
+
+202
+00:09:51,867 --> 00:09:54,333
+So where should you actually
+invest your engineering effort?
+
+203
+00:09:54,700 --> 00:09:58,700
+Focus on the timeless runtime primitives
+that never become obsolete when a smarter
+
+204
+00:09:58,700 --> 00:09:59,367
+model drops.
+
+205
+00:09:59,833 --> 00:10:02,067
+Fast sandboxes, clean tool interfaces,
+
+206
+00:10:02,533 --> 00:10:03,700
+deterministic test suites,
+
+207
+00:10:04,033 --> 00:10:05,500
+cache friendly context management,
+
+208
+00:10:05,700 --> 00:10:09,967
+and honest benchmark evaluations get more
+valuable with every new model generation.
+
+209
+00:10:10,900 --> 00:10:13,300
+Meanwhile, keep orchestration logic thin,
+
+210
+00:10:13,500 --> 00:10:15,100
+modular, and easy to rip out.
+
+211
+00:10:15,400 --> 00:10:18,200
+A great agent harness does
+not try to outthink the model.
+
+212
+00:10:18,300 --> 00:10:19,833
+It gives the model a clean workspace,
+
+213
+00:10:20,200 --> 00:10:21,633
+sharp tools, and immediate truth.
+
+214
+00:10:23,367 --> 00:10:24,633
+If you remember one mental model,
+
+215
+00:10:24,800 --> 00:10:25,400
+make it this.
+
+216
+00:10:25,767 --> 00:10:27,367
+The language model is the engine,
+
+217
+00:10:27,500 --> 00:10:29,633
+and the harness is the entire
+vehicle built around it.
+
+218
+00:10:29,833 --> 00:10:32,200
+The loop and tool schemas
+act as the steering wheel.
+
+219
+00:10:32,700 --> 00:10:35,300
+Context management and compaction
+keep the fuel line clean.
+
+220
+00:10:36,000 --> 00:10:39,133
+Deterministic verifiers and sandboxes
+provide the brakes and roll cage.
+
+221
+00:10:39,433 --> 00:10:41,967
+Sub-agents split heavy
+loads across fresh engines,
+
+222
+00:10:42,133 --> 00:10:45,000
+and thin design ensures the chassis
+never slows the engine down.
+
+223
+00:10:45,500 --> 00:10:47,033
+Upgrade the model for more power,
+
+224
+00:10:47,067 --> 00:10:48,700
+but engineer the harness
+for real reliability.
+
+225
+00:10:50,067 --> 00:10:53,767
+If this breakdown gave you a clearer map
+of how real AI agents work under the hood,
+
+226
+00:10:53,900 --> 00:10:56,067
+hit the like button,
+subscribe to Spokio Studio,
+
+227
+00:10:56,433 --> 00:10:59,100
+and drop a comment sharing which
+harness layer you are building next.
+
+228
+00:10:59,333 --> 00:11:01,333
 Thanks for watching, and
 see you in the next one.

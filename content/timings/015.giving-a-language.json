@@ -1,0 +1,879 @@
+{
+  "audio": "015.giving-a-language.mp3",
+  "paragraph": 15,
+  "text": "Giving a language model a terminal changes its risk profile overnight. A chatbot that hallucinates can only write an embarrassing paragraph. An autonomous agent with unrestricted shell access can delete a working directory, force push broken history, or accidentally leak environment secrets through an outbound network call. Because models can be fooled by prompt injection hidden inside untrusted files or web pages, safety cannot rely on polite system instructions alone. The harness itself must enforce hard technical boundaries.",
+  "transcript": "Giving a language model a terminal changes its risk profile overnight. A chatbot that hallucinates can only write an embarrassing paragraph. An autonomous agent with unrestricted shell access can delete a working directory, force push broken history, or accidentally leak environment secrets through an outbound network call. Because models can be fooled by prompt injection hidden inside untrusted files or web pages, safety cannot rely on polite system instructions alone. The harness itself must enforce hard technical boundaries.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 0
+    }
+  ],
+  "duration": 26.56,
+  "failed_words": 0,
+  "failures": [],
+  "extra_heard": [],
+  "words": [
+    {
+      "word": "Giving",
+      "start": 0.0,
+      "end": 0.34,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 0.34,
+      "end": 0.46,
+      "match": "exact"
+    },
+    {
+      "word": "language",
+      "start": 0.46,
+      "end": 0.72,
+      "match": "exact"
+    },
+    {
+      "word": "model",
+      "start": 0.72,
+      "end": 1.0,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 1.0,
+      "end": 1.16,
+      "match": "exact"
+    },
+    {
+      "word": "terminal",
+      "start": 1.16,
+      "end": 1.46,
+      "match": "exact"
+    },
+    {
+      "word": "changes",
+      "start": 1.46,
+      "end": 1.84,
+      "match": "exact"
+    },
+    {
+      "word": "its",
+      "start": 1.84,
+      "end": 2.16,
+      "match": "exact"
+    },
+    {
+      "word": "risk",
+      "start": 2.16,
+      "end": 2.38,
+      "match": "exact"
+    },
+    {
+      "word": "profile",
+      "start": 2.38,
+      "end": 2.66,
+      "match": "exact"
+    },
+    {
+      "word": "overnight.",
+      "start": 2.66,
+      "end": 3.16,
+      "match": "exact"
+    },
+    {
+      "word": "A",
+      "start": 3.46,
+      "end": 3.92,
+      "match": "exact"
+    },
+    {
+      "word": "chatbot",
+      "start": 3.92,
+      "end": 4.32,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 4.32,
+      "end": 4.52,
+      "match": "exact"
+    },
+    {
+      "word": "hallucinates",
+      "start": 4.52,
+      "end": 5.06,
+      "match": "exact"
+    },
+    {
+      "word": "can",
+      "start": 5.06,
+      "end": 5.2,
+      "match": "exact"
+    },
+    {
+      "word": "only",
+      "start": 5.2,
+      "end": 5.38,
+      "match": "exact"
+    },
+    {
+      "word": "write",
+      "start": 5.38,
+      "end": 5.62,
+      "match": "exact"
+    },
+    {
+      "word": "an",
+      "start": 5.62,
+      "end": 5.74,
+      "match": "exact"
+    },
+    {
+      "word": "embarrassing",
+      "start": 5.74,
+      "end": 6.08,
+      "match": "exact"
+    },
+    {
+      "word": "paragraph.",
+      "start": 6.08,
+      "end": 6.5,
+      "match": "exact"
+    },
+    {
+      "word": "An",
+      "start": 6.88,
+      "end": 7.3,
+      "match": "exact"
+    },
+    {
+      "word": "autonomous",
+      "start": 7.3,
+      "end": 7.64,
+      "match": "exact"
+    },
+    {
+      "word": "agent",
+      "start": 7.64,
+      "end": 7.98,
+      "match": "exact"
+    },
+    {
+      "word": "with",
+      "start": 7.98,
+      "end": 8.22,
+      "match": "exact"
+    },
+    {
+      "word": "unrestricted",
+      "start": 8.22,
+      "end": 8.84,
+      "match": "exact"
+    },
+    {
+      "word": "shell",
+      "start": 8.84,
+      "end": 8.96,
+      "match": "exact"
+    },
+    {
+      "word": "access",
+      "start": 8.96,
+      "end": 9.26,
+      "match": "exact"
+    },
+    {
+      "word": "can",
+      "start": 9.26,
+      "end": 9.62,
+      "match": "exact"
+    },
+    {
+      "word": "delete",
+      "start": 9.62,
+      "end": 9.9,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 9.9,
+      "end": 10.0,
+      "match": "exact"
+    },
+    {
+      "word": "working",
+      "start": 10.0,
+      "end": 10.2,
+      "match": "exact"
+    },
+    {
+      "word": "directory,",
+      "start": 10.2,
+      "end": 10.68,
+      "match": "exact"
+    },
+    {
+      "word": "force",
+      "start": 10.94,
+      "end": 11.28,
+      "match": "exact"
+    },
+    {
+      "word": "push",
+      "start": 11.28,
+      "end": 11.48,
+      "match": "exact"
+    },
+    {
+      "word": "broken",
+      "start": 11.48,
+      "end": 11.74,
+      "match": "exact"
+    },
+    {
+      "word": "history,",
+      "start": 11.74,
+      "end": 12.1,
+      "match": "exact"
+    },
+    {
+      "word": "or",
+      "start": 12.3,
+      "end": 12.56,
+      "match": "exact"
+    },
+    {
+      "word": "accidentally",
+      "start": 12.56,
+      "end": 12.96,
+      "match": "exact"
+    },
+    {
+      "word": "leak",
+      "start": 12.96,
+      "end": 13.34,
+      "match": "exact"
+    },
+    {
+      "word": "environment",
+      "start": 13.34,
+      "end": 13.68,
+      "match": "exact"
+    },
+    {
+      "word": "secrets",
+      "start": 13.68,
+      "end": 14.08,
+      "match": "exact"
+    },
+    {
+      "word": "through",
+      "start": 14.08,
+      "end": 14.36,
+      "match": "exact"
+    },
+    {
+      "word": "an",
+      "start": 14.36,
+      "end": 14.48,
+      "match": "exact"
+    },
+    {
+      "word": "outbound",
+      "start": 14.48,
+      "end": 14.86,
+      "match": "exact"
+    },
+    {
+      "word": "network",
+      "start": 14.86,
+      "end": 15.08,
+      "match": "exact"
+    },
+    {
+      "word": "call.",
+      "start": 15.08,
+      "end": 15.38,
+      "match": "exact"
+    },
+    {
+      "word": "Because",
+      "start": 15.7,
+      "end": 16.18,
+      "match": "exact"
+    },
+    {
+      "word": "models",
+      "start": 16.18,
+      "end": 16.54,
+      "match": "exact"
+    },
+    {
+      "word": "can",
+      "start": 16.54,
+      "end": 16.68,
+      "match": "exact"
+    },
+    {
+      "word": "be",
+      "start": 16.68,
+      "end": 16.82,
+      "match": "exact"
+    },
+    {
+      "word": "fooled",
+      "start": 16.82,
+      "end": 17.08,
+      "match": "exact"
+    },
+    {
+      "word": "by",
+      "start": 17.08,
+      "end": 17.26,
+      "match": "exact"
+    },
+    {
+      "word": "prompt",
+      "start": 17.26,
+      "end": 17.54,
+      "match": "exact"
+    },
+    {
+      "word": "injection",
+      "start": 17.54,
+      "end": 17.82,
+      "match": "exact"
+    },
+    {
+      "word": "hidden",
+      "start": 17.82,
+      "end": 18.3,
+      "match": "exact"
+    },
+    {
+      "word": "inside",
+      "start": 18.3,
+      "end": 18.6,
+      "match": "exact"
+    },
+    {
+      "word": "untrusted",
+      "start": 18.6,
+      "end": 19.22,
+      "match": "exact"
+    },
+    {
+      "word": "files",
+      "start": 19.22,
+      "end": 19.5,
+      "match": "exact"
+    },
+    {
+      "word": "or",
+      "start": 19.5,
+      "end": 19.76,
+      "match": "exact"
+    },
+    {
+      "word": "web",
+      "start": 19.76,
+      "end": 19.9,
+      "match": "exact"
+    },
+    {
+      "word": "pages,",
+      "start": 19.9,
+      "end": 20.18,
+      "match": "exact"
+    },
+    {
+      "word": "safety",
+      "start": 20.52,
+      "end": 20.96,
+      "match": "exact"
+    },
+    {
+      "word": "cannot",
+      "start": 20.96,
+      "end": 21.22,
+      "match": "exact"
+    },
+    {
+      "word": "rely",
+      "start": 21.22,
+      "end": 21.54,
+      "match": "exact"
+    },
+    {
+      "word": "on",
+      "start": 21.54,
+      "end": 21.82,
+      "match": "exact"
+    },
+    {
+      "word": "polite",
+      "start": 21.82,
+      "end": 22.04,
+      "match": "exact"
+    },
+    {
+      "word": "system",
+      "start": 22.04,
+      "end": 22.32,
+      "match": "exact"
+    },
+    {
+      "word": "instructions",
+      "start": 22.32,
+      "end": 22.68,
+      "match": "exact"
+    },
+    {
+      "word": "alone.",
+      "start": 22.68,
+      "end": 23.12,
+      "match": "exact"
+    },
+    {
+      "word": "The",
+      "start": 23.44,
+      "end": 23.8,
+      "match": "exact"
+    },
+    {
+      "word": "harness",
+      "start": 23.8,
+      "end": 24.02,
+      "match": "exact"
+    },
+    {
+      "word": "itself",
+      "start": 24.02,
+      "end": 24.32,
+      "match": "exact"
+    },
+    {
+      "word": "must",
+      "start": 24.32,
+      "end": 24.7,
+      "match": "exact"
+    },
+    {
+      "word": "enforce",
+      "start": 24.7,
+      "end": 25.04,
+      "match": "exact"
+    },
+    {
+      "word": "hard",
+      "start": 25.04,
+      "end": 25.32,
+      "match": "exact"
+    },
+    {
+      "word": "technical",
+      "start": 25.32,
+      "end": 25.6,
+      "match": "exact"
+    },
+    {
+      "word": "boundaries.",
+      "start": 25.6,
+      "end": 26.02,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "Giving",
+      "start": 0.0,
+      "end": 0.34
+    },
+    {
+      "word": "a",
+      "start": 0.34,
+      "end": 0.46
+    },
+    {
+      "word": "language",
+      "start": 0.46,
+      "end": 0.72
+    },
+    {
+      "word": "model",
+      "start": 0.72,
+      "end": 1.0
+    },
+    {
+      "word": "a",
+      "start": 1.0,
+      "end": 1.16
+    },
+    {
+      "word": "terminal",
+      "start": 1.16,
+      "end": 1.46
+    },
+    {
+      "word": "changes",
+      "start": 1.46,
+      "end": 1.84
+    },
+    {
+      "word": "its",
+      "start": 1.84,
+      "end": 2.16
+    },
+    {
+      "word": "risk",
+      "start": 2.16,
+      "end": 2.38
+    },
+    {
+      "word": "profile",
+      "start": 2.38,
+      "end": 2.66
+    },
+    {
+      "word": "overnight.",
+      "start": 2.66,
+      "end": 3.16
+    },
+    {
+      "word": "A",
+      "start": 3.46,
+      "end": 3.92
+    },
+    {
+      "word": "chatbot",
+      "start": 3.92,
+      "end": 4.32
+    },
+    {
+      "word": "that",
+      "start": 4.32,
+      "end": 4.52
+    },
+    {
+      "word": "hallucinates",
+      "start": 4.52,
+      "end": 5.06
+    },
+    {
+      "word": "can",
+      "start": 5.06,
+      "end": 5.2
+    },
+    {
+      "word": "only",
+      "start": 5.2,
+      "end": 5.38
+    },
+    {
+      "word": "write",
+      "start": 5.38,
+      "end": 5.62
+    },
+    {
+      "word": "an",
+      "start": 5.62,
+      "end": 5.74
+    },
+    {
+      "word": "embarrassing",
+      "start": 5.74,
+      "end": 6.08
+    },
+    {
+      "word": "paragraph.",
+      "start": 6.08,
+      "end": 6.5
+    },
+    {
+      "word": "An",
+      "start": 6.88,
+      "end": 7.3
+    },
+    {
+      "word": "autonomous",
+      "start": 7.3,
+      "end": 7.64
+    },
+    {
+      "word": "agent",
+      "start": 7.64,
+      "end": 7.98
+    },
+    {
+      "word": "with",
+      "start": 7.98,
+      "end": 8.22
+    },
+    {
+      "word": "unrestricted",
+      "start": 8.22,
+      "end": 8.84
+    },
+    {
+      "word": "shell",
+      "start": 8.84,
+      "end": 8.96
+    },
+    {
+      "word": "access",
+      "start": 8.96,
+      "end": 9.26
+    },
+    {
+      "word": "can",
+      "start": 9.26,
+      "end": 9.62
+    },
+    {
+      "word": "delete",
+      "start": 9.62,
+      "end": 9.9
+    },
+    {
+      "word": "a",
+      "start": 9.9,
+      "end": 10.0
+    },
+    {
+      "word": "working",
+      "start": 10.0,
+      "end": 10.2
+    },
+    {
+      "word": "directory,",
+      "start": 10.2,
+      "end": 10.68
+    },
+    {
+      "word": "force",
+      "start": 10.94,
+      "end": 11.28
+    },
+    {
+      "word": "push",
+      "start": 11.28,
+      "end": 11.48
+    },
+    {
+      "word": "broken",
+      "start": 11.48,
+      "end": 11.74
+    },
+    {
+      "word": "history,",
+      "start": 11.74,
+      "end": 12.1
+    },
+    {
+      "word": "or",
+      "start": 12.3,
+      "end": 12.56
+    },
+    {
+      "word": "accidentally",
+      "start": 12.56,
+      "end": 12.96
+    },
+    {
+      "word": "leak",
+      "start": 12.96,
+      "end": 13.34
+    },
+    {
+      "word": "environment",
+      "start": 13.34,
+      "end": 13.68
+    },
+    {
+      "word": "secrets",
+      "start": 13.68,
+      "end": 14.08
+    },
+    {
+      "word": "through",
+      "start": 14.08,
+      "end": 14.36
+    },
+    {
+      "word": "an",
+      "start": 14.36,
+      "end": 14.48
+    },
+    {
+      "word": "outbound",
+      "start": 14.48,
+      "end": 14.86
+    },
+    {
+      "word": "network",
+      "start": 14.86,
+      "end": 15.08
+    },
+    {
+      "word": "call.",
+      "start": 15.08,
+      "end": 15.38
+    },
+    {
+      "word": "Because",
+      "start": 15.7,
+      "end": 16.18
+    },
+    {
+      "word": "models",
+      "start": 16.18,
+      "end": 16.54
+    },
+    {
+      "word": "can",
+      "start": 16.54,
+      "end": 16.68
+    },
+    {
+      "word": "be",
+      "start": 16.68,
+      "end": 16.82
+    },
+    {
+      "word": "fooled",
+      "start": 16.82,
+      "end": 17.08
+    },
+    {
+      "word": "by",
+      "start": 17.08,
+      "end": 17.26
+    },
+    {
+      "word": "prompt",
+      "start": 17.26,
+      "end": 17.54
+    },
+    {
+      "word": "injection",
+      "start": 17.54,
+      "end": 17.82
+    },
+    {
+      "word": "hidden",
+      "start": 17.82,
+      "end": 18.3
+    },
+    {
+      "word": "inside",
+      "start": 18.3,
+      "end": 18.6
+    },
+    {
+      "word": "untrusted",
+      "start": 18.6,
+      "end": 19.22
+    },
+    {
+      "word": "files",
+      "start": 19.22,
+      "end": 19.5
+    },
+    {
+      "word": "or",
+      "start": 19.5,
+      "end": 19.76
+    },
+    {
+      "word": "web",
+      "start": 19.76,
+      "end": 19.9
+    },
+    {
+      "word": "pages,",
+      "start": 19.9,
+      "end": 20.18
+    },
+    {
+      "word": "safety",
+      "start": 20.52,
+      "end": 20.96
+    },
+    {
+      "word": "cannot",
+      "start": 20.96,
+      "end": 21.22
+    },
+    {
+      "word": "rely",
+      "start": 21.22,
+      "end": 21.54
+    },
+    {
+      "word": "on",
+      "start": 21.54,
+      "end": 21.82
+    },
+    {
+      "word": "polite",
+      "start": 21.82,
+      "end": 22.04
+    },
+    {
+      "word": "system",
+      "start": 22.04,
+      "end": 22.32
+    },
+    {
+      "word": "instructions",
+      "start": 22.32,
+      "end": 22.68
+    },
+    {
+      "word": "alone.",
+      "start": 22.68,
+      "end": 23.12
+    },
+    {
+      "word": "The",
+      "start": 23.44,
+      "end": 23.8
+    },
+    {
+      "word": "harness",
+      "start": 23.8,
+      "end": 24.02
+    },
+    {
+      "word": "itself",
+      "start": 24.02,
+      "end": 24.32
+    },
+    {
+      "word": "must",
+      "start": 24.32,
+      "end": 24.7
+    },
+    {
+      "word": "enforce",
+      "start": 24.7,
+      "end": 25.04
+    },
+    {
+      "word": "hard",
+      "start": 25.04,
+      "end": 25.32
+    },
+    {
+      "word": "technical",
+      "start": 25.32,
+      "end": 25.6
+    },
+    {
+      "word": "boundaries.",
+      "start": 25.6,
+      "end": 26.02
+    }
+  ]
+}

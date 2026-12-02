@@ -1,0 +1,965 @@
+{
+  "audio": "007.real-environments-are.mp3",
+  "paragraph": 7,
+  "text": "Real environments are messy, so the tool runtime also acts as a shock absorber. Suppose an agent runs a test command that prints fifty thousand lines of debug logs. Dumping all of that straight into the conversation would instantly drown the prompt. The harness truncates huge outputs, preserves the useful head and tail, and saves the full log to disk if needed. It also enforces strict command timeouts against hanging processes and retries transient network errors automatically so one hiccup never kills a long session.",
+  "transcript": "Real environments are messy, so the tool runtime also acts as a shock absorber. Suppose an agent runs a test command that prints 50,000 lines of debug logs. Dumping all of that straight into the conversation would instantly drown the prompt. The harness truncates huge outputs, preserves the useful head and tail, and saves the full log to disk if needed. It also enforces strict command timeouts against hanging processes and retries transient network errors automatically so one hiccup never kills a long session.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 1
+    }
+  ],
+  "duration": 24.52,
+  "failed_words": 1,
+  "failures": [
+    {
+      "index": 24,
+      "word": "thousand",
+      "match": "approx",
+      "heard": ",000",
+      "start": 6.4
+    }
+  ],
+  "extra_heard": [],
+  "words": [
+    {
+      "word": "Real",
+      "start": 0.0,
+      "end": 0.28,
+      "match": "exact"
+    },
+    {
+      "word": "environments",
+      "start": 0.28,
+      "end": 0.68,
+      "match": "exact"
+    },
+    {
+      "word": "are",
+      "start": 0.68,
+      "end": 0.88,
+      "match": "exact"
+    },
+    {
+      "word": "messy,",
+      "start": 0.88,
+      "end": 1.12,
+      "match": "exact"
+    },
+    {
+      "word": "so",
+      "start": 1.26,
+      "end": 1.52,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 1.52,
+      "end": 1.64,
+      "match": "exact"
+    },
+    {
+      "word": "tool",
+      "start": 1.64,
+      "end": 1.8,
+      "match": "exact"
+    },
+    {
+      "word": "runtime",
+      "start": 1.8,
+      "end": 2.08,
+      "match": "exact"
+    },
+    {
+      "word": "also",
+      "start": 2.08,
+      "end": 2.42,
+      "match": "exact"
+    },
+    {
+      "word": "acts",
+      "start": 2.42,
+      "end": 2.68,
+      "match": "exact"
+    },
+    {
+      "word": "as",
+      "start": 2.68,
+      "end": 2.88,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 2.88,
+      "end": 2.94,
+      "match": "exact"
+    },
+    {
+      "word": "shock",
+      "start": 2.94,
+      "end": 3.14,
+      "match": "exact"
+    },
+    {
+      "word": "absorber.",
+      "start": 3.14,
+      "end": 3.54,
+      "match": "exact"
+    },
+    {
+      "word": "Suppose",
+      "start": 3.98,
+      "end": 4.46,
+      "match": "exact"
+    },
+    {
+      "word": "an",
+      "start": 4.46,
+      "end": 4.7,
+      "match": "exact"
+    },
+    {
+      "word": "agent",
+      "start": 4.7,
+      "end": 4.92,
+      "match": "exact"
+    },
+    {
+      "word": "runs",
+      "start": 4.92,
+      "end": 5.12,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 5.12,
+      "end": 5.24,
+      "match": "exact"
+    },
+    {
+      "word": "test",
+      "start": 5.24,
+      "end": 5.44,
+      "match": "exact"
+    },
+    {
+      "word": "command",
+      "start": 5.44,
+      "end": 5.7,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 5.7,
+      "end": 5.92,
+      "match": "exact"
+    },
+    {
+      "word": "prints",
+      "start": 5.92,
+      "end": 6.16,
+      "match": "exact"
+    },
+    {
+      "word": "fifty",
+      "start": 6.16,
+      "end": 6.4,
+      "match": "exact"
+    },
+    {
+      "word": "thousand",
+      "start": 6.4,
+      "end": 6.76,
+      "match": "approx",
+      "heard": ",000"
+    },
+    {
+      "word": "lines",
+      "start": 6.76,
+      "end": 6.98,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 6.98,
+      "end": 7.14,
+      "match": "exact"
+    },
+    {
+      "word": "debug",
+      "start": 7.14,
+      "end": 7.32,
+      "match": "exact"
+    },
+    {
+      "word": "logs.",
+      "start": 7.32,
+      "end": 7.62,
+      "match": "exact"
+    },
+    {
+      "word": "Dumping",
+      "start": 7.9,
+      "end": 8.38,
+      "match": "exact"
+    },
+    {
+      "word": "all",
+      "start": 8.38,
+      "end": 8.56,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 8.56,
+      "end": 8.62,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 8.62,
+      "end": 8.78,
+      "match": "exact"
+    },
+    {
+      "word": "straight",
+      "start": 8.78,
+      "end": 8.98,
+      "match": "exact"
+    },
+    {
+      "word": "into",
+      "start": 8.98,
+      "end": 9.16,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 9.16,
+      "end": 9.3,
+      "match": "exact"
+    },
+    {
+      "word": "conversation",
+      "start": 9.3,
+      "end": 9.64,
+      "match": "exact"
+    },
+    {
+      "word": "would",
+      "start": 9.64,
+      "end": 10.04,
+      "match": "exact"
+    },
+    {
+      "word": "instantly",
+      "start": 10.04,
+      "end": 10.34,
+      "match": "exact"
+    },
+    {
+      "word": "drown",
+      "start": 10.34,
+      "end": 10.64,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 10.64,
+      "end": 10.8,
+      "match": "exact"
+    },
+    {
+      "word": "prompt.",
+      "start": 10.8,
+      "end": 11.04,
+      "match": "exact"
+    },
+    {
+      "word": "The",
+      "start": 11.24,
+      "end": 11.66,
+      "match": "exact"
+    },
+    {
+      "word": "harness",
+      "start": 11.66,
+      "end": 11.9,
+      "match": "exact"
+    },
+    {
+      "word": "truncates",
+      "start": 11.9,
+      "end": 12.32,
+      "match": "exact"
+    },
+    {
+      "word": "huge",
+      "start": 12.32,
+      "end": 12.52,
+      "match": "exact"
+    },
+    {
+      "word": "outputs,",
+      "start": 12.52,
+      "end": 12.88,
+      "match": "exact"
+    },
+    {
+      "word": "preserves",
+      "start": 13.12,
+      "end": 13.72,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 13.72,
+      "end": 13.8,
+      "match": "exact"
+    },
+    {
+      "word": "useful",
+      "start": 13.8,
+      "end": 13.98,
+      "match": "exact"
+    },
+    {
+      "word": "head",
+      "start": 13.98,
+      "end": 14.22,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 14.22,
+      "end": 14.36,
+      "match": "exact"
+    },
+    {
+      "word": "tail,",
+      "start": 14.36,
+      "end": 14.54,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 14.68,
+      "end": 14.96,
+      "match": "exact"
+    },
+    {
+      "word": "saves",
+      "start": 14.96,
+      "end": 15.26,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 15.26,
+      "end": 15.36,
+      "match": "exact"
+    },
+    {
+      "word": "full",
+      "start": 15.36,
+      "end": 15.54,
+      "match": "exact"
+    },
+    {
+      "word": "log",
+      "start": 15.54,
+      "end": 15.72,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 15.72,
+      "end": 15.86,
+      "match": "exact"
+    },
+    {
+      "word": "disk",
+      "start": 15.86,
+      "end": 16.06,
+      "match": "exact"
+    },
+    {
+      "word": "if",
+      "start": 16.06,
+      "end": 16.22,
+      "match": "exact"
+    },
+    {
+      "word": "needed.",
+      "start": 16.22,
+      "end": 16.46,
+      "match": "exact"
+    },
+    {
+      "word": "It",
+      "start": 16.66,
+      "end": 17.06,
+      "match": "exact"
+    },
+    {
+      "word": "also",
+      "start": 17.06,
+      "end": 17.24,
+      "match": "exact"
+    },
+    {
+      "word": "enforces",
+      "start": 17.24,
+      "end": 17.68,
+      "match": "exact"
+    },
+    {
+      "word": "strict",
+      "start": 17.68,
+      "end": 17.86,
+      "match": "exact"
+    },
+    {
+      "word": "command",
+      "start": 17.86,
+      "end": 18.14,
+      "match": "exact"
+    },
+    {
+      "word": "timeouts",
+      "start": 18.14,
+      "end": 18.66,
+      "match": "exact"
+    },
+    {
+      "word": "against",
+      "start": 18.66,
+      "end": 18.88,
+      "match": "exact"
+    },
+    {
+      "word": "hanging",
+      "start": 18.88,
+      "end": 19.12,
+      "match": "exact"
+    },
+    {
+      "word": "processes",
+      "start": 19.12,
+      "end": 19.54,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 19.54,
+      "end": 20.12,
+      "match": "exact"
+    },
+    {
+      "word": "retries",
+      "start": 20.12,
+      "end": 20.56,
+      "match": "exact"
+    },
+    {
+      "word": "transient",
+      "start": 20.56,
+      "end": 20.86,
+      "match": "exact"
+    },
+    {
+      "word": "network",
+      "start": 20.86,
+      "end": 21.22,
+      "match": "exact"
+    },
+    {
+      "word": "errors",
+      "start": 21.22,
+      "end": 21.6,
+      "match": "exact"
+    },
+    {
+      "word": "automatically",
+      "start": 21.6,
+      "end": 22.0,
+      "match": "exact"
+    },
+    {
+      "word": "so",
+      "start": 22.0,
+      "end": 22.44,
+      "match": "exact"
+    },
+    {
+      "word": "one",
+      "start": 22.44,
+      "end": 22.6,
+      "match": "exact"
+    },
+    {
+      "word": "hiccup",
+      "start": 22.6,
+      "end": 22.92,
+      "match": "exact"
+    },
+    {
+      "word": "never",
+      "start": 22.92,
+      "end": 23.06,
+      "match": "exact"
+    },
+    {
+      "word": "kills",
+      "start": 23.06,
+      "end": 23.34,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 23.34,
+      "end": 23.52,
+      "match": "exact"
+    },
+    {
+      "word": "long",
+      "start": 23.52,
+      "end": 23.64,
+      "match": "exact"
+    },
+    {
+      "word": "session.",
+      "start": 23.64,
+      "end": 23.92,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "Real",
+      "start": 0.0,
+      "end": 0.28
+    },
+    {
+      "word": "environments",
+      "start": 0.28,
+      "end": 0.68
+    },
+    {
+      "word": "are",
+      "start": 0.68,
+      "end": 0.88
+    },
+    {
+      "word": "messy,",
+      "start": 0.88,
+      "end": 1.12
+    },
+    {
+      "word": "so",
+      "start": 1.26,
+      "end": 1.52
+    },
+    {
+      "word": "the",
+      "start": 1.52,
+      "end": 1.64
+    },
+    {
+      "word": "tool",
+      "start": 1.64,
+      "end": 1.8
+    },
+    {
+      "word": "runtime",
+      "start": 1.8,
+      "end": 2.08
+    },
+    {
+      "word": "also",
+      "start": 2.08,
+      "end": 2.42
+    },
+    {
+      "word": "acts",
+      "start": 2.42,
+      "end": 2.68
+    },
+    {
+      "word": "as",
+      "start": 2.68,
+      "end": 2.88
+    },
+    {
+      "word": "a",
+      "start": 2.88,
+      "end": 2.94
+    },
+    {
+      "word": "shock",
+      "start": 2.94,
+      "end": 3.14
+    },
+    {
+      "word": "absorber.",
+      "start": 3.14,
+      "end": 3.54
+    },
+    {
+      "word": "Suppose",
+      "start": 3.98,
+      "end": 4.46
+    },
+    {
+      "word": "an",
+      "start": 4.46,
+      "end": 4.7
+    },
+    {
+      "word": "agent",
+      "start": 4.7,
+      "end": 4.92
+    },
+    {
+      "word": "runs",
+      "start": 4.92,
+      "end": 5.12
+    },
+    {
+      "word": "a",
+      "start": 5.12,
+      "end": 5.24
+    },
+    {
+      "word": "test",
+      "start": 5.24,
+      "end": 5.44
+    },
+    {
+      "word": "command",
+      "start": 5.44,
+      "end": 5.7
+    },
+    {
+      "word": "that",
+      "start": 5.7,
+      "end": 5.92
+    },
+    {
+      "word": "prints",
+      "start": 5.92,
+      "end": 6.16
+    },
+    {
+      "word": "50",
+      "start": 6.16,
+      "end": 6.4
+    },
+    {
+      "word": ",000",
+      "start": 6.4,
+      "end": 6.76
+    },
+    {
+      "word": "lines",
+      "start": 6.76,
+      "end": 6.98
+    },
+    {
+      "word": "of",
+      "start": 6.98,
+      "end": 7.14
+    },
+    {
+      "word": "debug",
+      "start": 7.14,
+      "end": 7.32
+    },
+    {
+      "word": "logs.",
+      "start": 7.32,
+      "end": 7.62
+    },
+    {
+      "word": "Dumping",
+      "start": 7.9,
+      "end": 8.38
+    },
+    {
+      "word": "all",
+      "start": 8.38,
+      "end": 8.56
+    },
+    {
+      "word": "of",
+      "start": 8.56,
+      "end": 8.62
+    },
+    {
+      "word": "that",
+      "start": 8.62,
+      "end": 8.78
+    },
+    {
+      "word": "straight",
+      "start": 8.78,
+      "end": 8.98
+    },
+    {
+      "word": "into",
+      "start": 8.98,
+      "end": 9.16
+    },
+    {
+      "word": "the",
+      "start": 9.16,
+      "end": 9.3
+    },
+    {
+      "word": "conversation",
+      "start": 9.3,
+      "end": 9.64
+    },
+    {
+      "word": "would",
+      "start": 9.64,
+      "end": 10.04
+    },
+    {
+      "word": "instantly",
+      "start": 10.04,
+      "end": 10.34
+    },
+    {
+      "word": "drown",
+      "start": 10.34,
+      "end": 10.64
+    },
+    {
+      "word": "the",
+      "start": 10.64,
+      "end": 10.8
+    },
+    {
+      "word": "prompt.",
+      "start": 10.8,
+      "end": 11.04
+    },
+    {
+      "word": "The",
+      "start": 11.24,
+      "end": 11.66
+    },
+    {
+      "word": "harness",
+      "start": 11.66,
+      "end": 11.9
+    },
+    {
+      "word": "truncates",
+      "start": 11.9,
+      "end": 12.32
+    },
+    {
+      "word": "huge",
+      "start": 12.32,
+      "end": 12.52
+    },
+    {
+      "word": "outputs,",
+      "start": 12.52,
+      "end": 12.88
+    },
+    {
+      "word": "preserves",
+      "start": 13.12,
+      "end": 13.72
+    },
+    {
+      "word": "the",
+      "start": 13.72,
+      "end": 13.8
+    },
+    {
+      "word": "useful",
+      "start": 13.8,
+      "end": 13.98
+    },
+    {
+      "word": "head",
+      "start": 13.98,
+      "end": 14.22
+    },
+    {
+      "word": "and",
+      "start": 14.22,
+      "end": 14.36
+    },
+    {
+      "word": "tail,",
+      "start": 14.36,
+      "end": 14.54
+    },
+    {
+      "word": "and",
+      "start": 14.68,
+      "end": 14.96
+    },
+    {
+      "word": "saves",
+      "start": 14.96,
+      "end": 15.26
+    },
+    {
+      "word": "the",
+      "start": 15.26,
+      "end": 15.36
+    },
+    {
+      "word": "full",
+      "start": 15.36,
+      "end": 15.54
+    },
+    {
+      "word": "log",
+      "start": 15.54,
+      "end": 15.72
+    },
+    {
+      "word": "to",
+      "start": 15.72,
+      "end": 15.86
+    },
+    {
+      "word": "disk",
+      "start": 15.86,
+      "end": 16.06
+    },
+    {
+      "word": "if",
+      "start": 16.06,
+      "end": 16.22
+    },
+    {
+      "word": "needed.",
+      "start": 16.22,
+      "end": 16.46
+    },
+    {
+      "word": "It",
+      "start": 16.66,
+      "end": 17.06
+    },
+    {
+      "word": "also",
+      "start": 17.06,
+      "end": 17.24
+    },
+    {
+      "word": "enforces",
+      "start": 17.24,
+      "end": 17.68
+    },
+    {
+      "word": "strict",
+      "start": 17.68,
+      "end": 17.86
+    },
+    {
+      "word": "command",
+      "start": 17.86,
+      "end": 18.14
+    },
+    {
+      "word": "timeouts",
+      "start": 18.14,
+      "end": 18.66
+    },
+    {
+      "word": "against",
+      "start": 18.66,
+      "end": 18.88
+    },
+    {
+      "word": "hanging",
+      "start": 18.88,
+      "end": 19.12
+    },
+    {
+      "word": "processes",
+      "start": 19.12,
+      "end": 19.54
+    },
+    {
+      "word": "and",
+      "start": 19.54,
+      "end": 20.12
+    },
+    {
+      "word": "retries",
+      "start": 20.12,
+      "end": 20.56
+    },
+    {
+      "word": "transient",
+      "start": 20.56,
+      "end": 20.86
+    },
+    {
+      "word": "network",
+      "start": 20.86,
+      "end": 21.22
+    },
+    {
+      "word": "errors",
+      "start": 21.22,
+      "end": 21.6
+    },
+    {
+      "word": "automatically",
+      "start": 21.6,
+      "end": 22.0
+    },
+    {
+      "word": "so",
+      "start": 22.0,
+      "end": 22.44
+    },
+    {
+      "word": "one",
+      "start": 22.44,
+      "end": 22.6
+    },
+    {
+      "word": "hiccup",
+      "start": 22.6,
+      "end": 22.92
+    },
+    {
+      "word": "never",
+      "start": 22.92,
+      "end": 23.06
+    },
+    {
+      "word": "kills",
+      "start": 23.06,
+      "end": 23.34
+    },
+    {
+      "word": "a",
+      "start": 23.34,
+      "end": 23.52
+    },
+    {
+      "word": "long",
+      "start": 23.52,
+      "end": 23.64
+    },
+    {
+      "word": "session.",
+      "start": 23.64,
+      "end": 23.92
+    }
+  ]
+}

@@ -1,0 +1,934 @@
+{
+  "audio": "020.when-a-worker.mp3",
+  "paragraph": 20,
+  "text": "When a worker finishes, it does not dump its entire transcript back upstream. It returns a concise handoff containing only verified findings, exact file locations, or a tested diff. The parent stays clean, focused, and ready to synthesize the final solution. Still, delegation is not free. Spawning sub-agents adds latency, duplicates some prefix setup, and breaks down when two workers need to edit the same tightly coupled logic. Great harnesses fan out for independent research and verification, while keeping tightly linked edits together.",
+  "transcript": "When a worker finishes, it does not dump its entire transcript back upstream. It returns a concise handoff containing only verified findings, exact file locations, or a tested diff. The parent stays clean, focused, and ready to synthesize the final solution. Still, delegation is not free. Spawning subagents adds latency, duplicates some prefix setup, and breaks down when two workers need to edit the same tightly coupled logic. Great harnesses fan out for independent research and verification, while keeping tightly linked edits together.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 0
+    }
+  ],
+  "duration": 27.72,
+  "failed_words": 0,
+  "failures": [],
+  "extra_heard": [],
+  "words": [
+    {
+      "word": "When",
+      "start": 0.0,
+      "end": 0.5,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 0.5,
+      "end": 0.58,
+      "match": "exact"
+    },
+    {
+      "word": "worker",
+      "start": 0.58,
+      "end": 0.74,
+      "match": "exact"
+    },
+    {
+      "word": "finishes,",
+      "start": 0.74,
+      "end": 1.06,
+      "match": "exact"
+    },
+    {
+      "word": "it",
+      "start": 1.36,
+      "end": 1.5,
+      "match": "exact"
+    },
+    {
+      "word": "does",
+      "start": 1.5,
+      "end": 1.64,
+      "match": "exact"
+    },
+    {
+      "word": "not",
+      "start": 1.64,
+      "end": 1.82,
+      "match": "exact"
+    },
+    {
+      "word": "dump",
+      "start": 1.82,
+      "end": 2.1,
+      "match": "exact"
+    },
+    {
+      "word": "its",
+      "start": 2.1,
+      "end": 2.26,
+      "match": "exact"
+    },
+    {
+      "word": "entire",
+      "start": 2.26,
+      "end": 2.52,
+      "match": "exact"
+    },
+    {
+      "word": "transcript",
+      "start": 2.52,
+      "end": 3.02,
+      "match": "exact"
+    },
+    {
+      "word": "back",
+      "start": 3.02,
+      "end": 3.28,
+      "match": "exact"
+    },
+    {
+      "word": "upstream.",
+      "start": 3.28,
+      "end": 3.54,
+      "match": "exact"
+    },
+    {
+      "word": "It",
+      "start": 3.9,
+      "end": 4.42,
+      "match": "exact"
+    },
+    {
+      "word": "returns",
+      "start": 4.42,
+      "end": 4.68,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 4.68,
+      "end": 4.88,
+      "match": "exact"
+    },
+    {
+      "word": "concise",
+      "start": 4.88,
+      "end": 5.14,
+      "match": "exact"
+    },
+    {
+      "word": "handoff",
+      "start": 5.14,
+      "end": 5.66,
+      "match": "exact"
+    },
+    {
+      "word": "containing",
+      "start": 5.66,
+      "end": 5.92,
+      "match": "exact"
+    },
+    {
+      "word": "only",
+      "start": 5.92,
+      "end": 6.26,
+      "match": "exact"
+    },
+    {
+      "word": "verified",
+      "start": 6.26,
+      "end": 6.6,
+      "match": "exact"
+    },
+    {
+      "word": "findings,",
+      "start": 6.6,
+      "end": 7.12,
+      "match": "exact"
+    },
+    {
+      "word": "exact",
+      "start": 7.4,
+      "end": 7.82,
+      "match": "exact"
+    },
+    {
+      "word": "file",
+      "start": 7.82,
+      "end": 8.12,
+      "match": "exact"
+    },
+    {
+      "word": "locations,",
+      "start": 8.12,
+      "end": 8.54,
+      "match": "exact"
+    },
+    {
+      "word": "or",
+      "start": 8.88,
+      "end": 9.08,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 9.08,
+      "end": 9.14,
+      "match": "exact"
+    },
+    {
+      "word": "tested",
+      "start": 9.14,
+      "end": 9.44,
+      "match": "exact"
+    },
+    {
+      "word": "diff.",
+      "start": 9.44,
+      "end": 9.68,
+      "match": "exact"
+    },
+    {
+      "word": "The",
+      "start": 9.9,
+      "end": 10.42,
+      "match": "exact"
+    },
+    {
+      "word": "parent",
+      "start": 10.42,
+      "end": 10.6,
+      "match": "exact"
+    },
+    {
+      "word": "stays",
+      "start": 10.6,
+      "end": 10.78,
+      "match": "exact"
+    },
+    {
+      "word": "clean,",
+      "start": 10.78,
+      "end": 11.2,
+      "match": "exact"
+    },
+    {
+      "word": "focused,",
+      "start": 11.38,
+      "end": 11.72,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 11.9,
+      "end": 12.04,
+      "match": "exact"
+    },
+    {
+      "word": "ready",
+      "start": 12.04,
+      "end": 12.22,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 12.22,
+      "end": 12.36,
+      "match": "exact"
+    },
+    {
+      "word": "synthesize",
+      "start": 12.36,
+      "end": 12.84,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 12.84,
+      "end": 12.96,
+      "match": "exact"
+    },
+    {
+      "word": "final",
+      "start": 12.96,
+      "end": 13.14,
+      "match": "exact"
+    },
+    {
+      "word": "solution.",
+      "start": 13.14,
+      "end": 13.44,
+      "match": "exact"
+    },
+    {
+      "word": "Still,",
+      "start": 13.92,
+      "end": 14.22,
+      "match": "exact"
+    },
+    {
+      "word": "delegation",
+      "start": 14.44,
+      "end": 14.8,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 14.8,
+      "end": 15.26,
+      "match": "exact"
+    },
+    {
+      "word": "not",
+      "start": 15.26,
+      "end": 15.44,
+      "match": "exact"
+    },
+    {
+      "word": "free.",
+      "start": 15.44,
+      "end": 15.7,
+      "match": "exact"
+    },
+    {
+      "word": "Spawning",
+      "start": 16.16,
+      "end": 16.56,
+      "match": "exact"
+    },
+    {
+      "word": "sub-agents",
+      "start": 16.56,
+      "end": 17.14,
+      "match": "exact"
+    },
+    {
+      "word": "adds",
+      "start": 17.14,
+      "end": 17.32,
+      "match": "exact"
+    },
+    {
+      "word": "latency,",
+      "start": 17.32,
+      "end": 17.7,
+      "match": "exact"
+    },
+    {
+      "word": "duplicates",
+      "start": 17.96,
+      "end": 18.48,
+      "match": "exact"
+    },
+    {
+      "word": "some",
+      "start": 18.48,
+      "end": 18.58,
+      "match": "exact"
+    },
+    {
+      "word": "prefix",
+      "start": 18.58,
+      "end": 18.9,
+      "match": "exact"
+    },
+    {
+      "word": "setup,",
+      "start": 18.9,
+      "end": 19.22,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 19.38,
+      "end": 19.52,
+      "match": "exact"
+    },
+    {
+      "word": "breaks",
+      "start": 19.52,
+      "end": 19.7,
+      "match": "exact"
+    },
+    {
+      "word": "down",
+      "start": 19.7,
+      "end": 19.96,
+      "match": "exact"
+    },
+    {
+      "word": "when",
+      "start": 19.96,
+      "end": 20.2,
+      "match": "exact"
+    },
+    {
+      "word": "two",
+      "start": 20.2,
+      "end": 20.36,
+      "match": "exact"
+    },
+    {
+      "word": "workers",
+      "start": 20.36,
+      "end": 20.66,
+      "match": "exact"
+    },
+    {
+      "word": "need",
+      "start": 20.66,
+      "end": 20.9,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 20.9,
+      "end": 21.02,
+      "match": "exact"
+    },
+    {
+      "word": "edit",
+      "start": 21.02,
+      "end": 21.22,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 21.22,
+      "end": 21.34,
+      "match": "exact"
+    },
+    {
+      "word": "same",
+      "start": 21.34,
+      "end": 21.56,
+      "match": "exact"
+    },
+    {
+      "word": "tightly",
+      "start": 21.56,
+      "end": 21.88,
+      "match": "exact"
+    },
+    {
+      "word": "coupled",
+      "start": 21.88,
+      "end": 22.16,
+      "match": "exact"
+    },
+    {
+      "word": "logic.",
+      "start": 22.16,
+      "end": 22.5,
+      "match": "exact"
+    },
+    {
+      "word": "Great",
+      "start": 22.86,
+      "end": 23.16,
+      "match": "exact"
+    },
+    {
+      "word": "harnesses",
+      "start": 23.16,
+      "end": 23.68,
+      "match": "exact"
+    },
+    {
+      "word": "fan",
+      "start": 23.68,
+      "end": 23.78,
+      "match": "exact"
+    },
+    {
+      "word": "out",
+      "start": 23.78,
+      "end": 24.04,
+      "match": "exact"
+    },
+    {
+      "word": "for",
+      "start": 24.04,
+      "end": 24.2,
+      "match": "exact"
+    },
+    {
+      "word": "independent",
+      "start": 24.2,
+      "end": 24.44,
+      "match": "exact"
+    },
+    {
+      "word": "research",
+      "start": 24.44,
+      "end": 24.88,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 24.88,
+      "end": 25.08,
+      "match": "exact"
+    },
+    {
+      "word": "verification,",
+      "start": 25.08,
+      "end": 25.42,
+      "match": "exact"
+    },
+    {
+      "word": "while",
+      "start": 25.72,
+      "end": 26.0,
+      "match": "exact"
+    },
+    {
+      "word": "keeping",
+      "start": 26.0,
+      "end": 26.22,
+      "match": "exact"
+    },
+    {
+      "word": "tightly",
+      "start": 26.22,
+      "end": 26.52,
+      "match": "exact"
+    },
+    {
+      "word": "linked",
+      "start": 26.52,
+      "end": 26.8,
+      "match": "exact"
+    },
+    {
+      "word": "edits",
+      "start": 26.8,
+      "end": 27.02,
+      "match": "exact"
+    },
+    {
+      "word": "together.",
+      "start": 27.02,
+      "end": 27.3,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "When",
+      "start": 0.0,
+      "end": 0.5
+    },
+    {
+      "word": "a",
+      "start": 0.5,
+      "end": 0.58
+    },
+    {
+      "word": "worker",
+      "start": 0.58,
+      "end": 0.74
+    },
+    {
+      "word": "finishes,",
+      "start": 0.74,
+      "end": 1.06
+    },
+    {
+      "word": "it",
+      "start": 1.36,
+      "end": 1.5
+    },
+    {
+      "word": "does",
+      "start": 1.5,
+      "end": 1.64
+    },
+    {
+      "word": "not",
+      "start": 1.64,
+      "end": 1.82
+    },
+    {
+      "word": "dump",
+      "start": 1.82,
+      "end": 2.1
+    },
+    {
+      "word": "its",
+      "start": 2.1,
+      "end": 2.26
+    },
+    {
+      "word": "entire",
+      "start": 2.26,
+      "end": 2.52
+    },
+    {
+      "word": "transcript",
+      "start": 2.52,
+      "end": 3.02
+    },
+    {
+      "word": "back",
+      "start": 3.02,
+      "end": 3.28
+    },
+    {
+      "word": "upstream.",
+      "start": 3.28,
+      "end": 3.54
+    },
+    {
+      "word": "It",
+      "start": 3.9,
+      "end": 4.42
+    },
+    {
+      "word": "returns",
+      "start": 4.42,
+      "end": 4.68
+    },
+    {
+      "word": "a",
+      "start": 4.68,
+      "end": 4.88
+    },
+    {
+      "word": "concise",
+      "start": 4.88,
+      "end": 5.14
+    },
+    {
+      "word": "handoff",
+      "start": 5.14,
+      "end": 5.66
+    },
+    {
+      "word": "containing",
+      "start": 5.66,
+      "end": 5.92
+    },
+    {
+      "word": "only",
+      "start": 5.92,
+      "end": 6.26
+    },
+    {
+      "word": "verified",
+      "start": 6.26,
+      "end": 6.6
+    },
+    {
+      "word": "findings,",
+      "start": 6.6,
+      "end": 7.12
+    },
+    {
+      "word": "exact",
+      "start": 7.4,
+      "end": 7.82
+    },
+    {
+      "word": "file",
+      "start": 7.82,
+      "end": 8.12
+    },
+    {
+      "word": "locations,",
+      "start": 8.12,
+      "end": 8.54
+    },
+    {
+      "word": "or",
+      "start": 8.88,
+      "end": 9.08
+    },
+    {
+      "word": "a",
+      "start": 9.08,
+      "end": 9.14
+    },
+    {
+      "word": "tested",
+      "start": 9.14,
+      "end": 9.44
+    },
+    {
+      "word": "diff.",
+      "start": 9.44,
+      "end": 9.68
+    },
+    {
+      "word": "The",
+      "start": 9.9,
+      "end": 10.42
+    },
+    {
+      "word": "parent",
+      "start": 10.42,
+      "end": 10.6
+    },
+    {
+      "word": "stays",
+      "start": 10.6,
+      "end": 10.78
+    },
+    {
+      "word": "clean,",
+      "start": 10.78,
+      "end": 11.2
+    },
+    {
+      "word": "focused,",
+      "start": 11.38,
+      "end": 11.72
+    },
+    {
+      "word": "and",
+      "start": 11.9,
+      "end": 12.04
+    },
+    {
+      "word": "ready",
+      "start": 12.04,
+      "end": 12.22
+    },
+    {
+      "word": "to",
+      "start": 12.22,
+      "end": 12.36
+    },
+    {
+      "word": "synthesize",
+      "start": 12.36,
+      "end": 12.84
+    },
+    {
+      "word": "the",
+      "start": 12.84,
+      "end": 12.96
+    },
+    {
+      "word": "final",
+      "start": 12.96,
+      "end": 13.14
+    },
+    {
+      "word": "solution.",
+      "start": 13.14,
+      "end": 13.44
+    },
+    {
+      "word": "Still,",
+      "start": 13.92,
+      "end": 14.22
+    },
+    {
+      "word": "delegation",
+      "start": 14.44,
+      "end": 14.8
+    },
+    {
+      "word": "is",
+      "start": 14.8,
+      "end": 15.26
+    },
+    {
+      "word": "not",
+      "start": 15.26,
+      "end": 15.44
+    },
+    {
+      "word": "free.",
+      "start": 15.44,
+      "end": 15.7
+    },
+    {
+      "word": "Spawning",
+      "start": 16.16,
+      "end": 16.56
+    },
+    {
+      "word": "subagents",
+      "start": 16.56,
+      "end": 17.14
+    },
+    {
+      "word": "adds",
+      "start": 17.14,
+      "end": 17.32
+    },
+    {
+      "word": "latency,",
+      "start": 17.32,
+      "end": 17.7
+    },
+    {
+      "word": "duplicates",
+      "start": 17.96,
+      "end": 18.48
+    },
+    {
+      "word": "some",
+      "start": 18.48,
+      "end": 18.58
+    },
+    {
+      "word": "prefix",
+      "start": 18.58,
+      "end": 18.9
+    },
+    {
+      "word": "setup,",
+      "start": 18.9,
+      "end": 19.22
+    },
+    {
+      "word": "and",
+      "start": 19.38,
+      "end": 19.52
+    },
+    {
+      "word": "breaks",
+      "start": 19.52,
+      "end": 19.7
+    },
+    {
+      "word": "down",
+      "start": 19.7,
+      "end": 19.96
+    },
+    {
+      "word": "when",
+      "start": 19.96,
+      "end": 20.2
+    },
+    {
+      "word": "two",
+      "start": 20.2,
+      "end": 20.36
+    },
+    {
+      "word": "workers",
+      "start": 20.36,
+      "end": 20.66
+    },
+    {
+      "word": "need",
+      "start": 20.66,
+      "end": 20.9
+    },
+    {
+      "word": "to",
+      "start": 20.9,
+      "end": 21.02
+    },
+    {
+      "word": "edit",
+      "start": 21.02,
+      "end": 21.22
+    },
+    {
+      "word": "the",
+      "start": 21.22,
+      "end": 21.34
+    },
+    {
+      "word": "same",
+      "start": 21.34,
+      "end": 21.56
+    },
+    {
+      "word": "tightly",
+      "start": 21.56,
+      "end": 21.88
+    },
+    {
+      "word": "coupled",
+      "start": 21.88,
+      "end": 22.16
+    },
+    {
+      "word": "logic.",
+      "start": 22.16,
+      "end": 22.5
+    },
+    {
+      "word": "Great",
+      "start": 22.86,
+      "end": 23.16
+    },
+    {
+      "word": "harnesses",
+      "start": 23.16,
+      "end": 23.68
+    },
+    {
+      "word": "fan",
+      "start": 23.68,
+      "end": 23.78
+    },
+    {
+      "word": "out",
+      "start": 23.78,
+      "end": 24.04
+    },
+    {
+      "word": "for",
+      "start": 24.04,
+      "end": 24.2
+    },
+    {
+      "word": "independent",
+      "start": 24.2,
+      "end": 24.44
+    },
+    {
+      "word": "research",
+      "start": 24.44,
+      "end": 24.88
+    },
+    {
+      "word": "and",
+      "start": 24.88,
+      "end": 25.08
+    },
+    {
+      "word": "verification,",
+      "start": 25.08,
+      "end": 25.42
+    },
+    {
+      "word": "while",
+      "start": 25.72,
+      "end": 26.0
+    },
+    {
+      "word": "keeping",
+      "start": 26.0,
+      "end": 26.22
+    },
+    {
+      "word": "tightly",
+      "start": 26.22,
+      "end": 26.52
+    },
+    {
+      "word": "linked",
+      "start": 26.52,
+      "end": 26.8
+    },
+    {
+      "word": "edits",
+      "start": 26.8,
+      "end": 27.02
+    },
+    {
+      "word": "together.",
+      "start": 27.02,
+      "end": 27.3
+    }
+  ]
+}

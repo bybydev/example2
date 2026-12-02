@@ -1,0 +1,912 @@
+{
+  "audio": "006.what-happens-when.mp3",
+  "paragraph": 6,
+  "text": "What happens when a tool call fails matters just as much as when it succeeds. A naive runtime throws a raw exception or a vague failure message back to the model, leaving it to guess what went wrong. A thoughtful harness shapes every error into an actionable hint. Instead of merely saying an edit failed, it reports that the target snippet did not match and suggests reading the surrounding lines again. Good error shaping turns dead ends into immediate steering signals.",
+  "transcript": "What happens when a tool call fails matters just as much as when it succeeds. A naive runtime throws a raw exception or a vague failure message back to the model, leaving it to guess what went wrong. A thoughtful harness shapes every error into an actionable hint. Instead of merely saying an edit failed, it reports that the target snippet did not match and suggests reading the surrounding lines again. Good error shaping turns dead ends into immediate steering signals.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 0
+    }
+  ],
+  "duration": 22.6,
+  "failed_words": 0,
+  "failures": [],
+  "extra_heard": [],
+  "words": [
+    {
+      "word": "What",
+      "start": 0.0,
+      "end": 0.22,
+      "match": "exact"
+    },
+    {
+      "word": "happens",
+      "start": 0.22,
+      "end": 0.58,
+      "match": "exact"
+    },
+    {
+      "word": "when",
+      "start": 0.58,
+      "end": 0.78,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 0.78,
+      "end": 0.88,
+      "match": "exact"
+    },
+    {
+      "word": "tool",
+      "start": 0.88,
+      "end": 1.04,
+      "match": "exact"
+    },
+    {
+      "word": "call",
+      "start": 1.04,
+      "end": 1.22,
+      "match": "exact"
+    },
+    {
+      "word": "fails",
+      "start": 1.22,
+      "end": 1.54,
+      "match": "exact"
+    },
+    {
+      "word": "matters",
+      "start": 1.54,
+      "end": 1.98,
+      "match": "exact"
+    },
+    {
+      "word": "just",
+      "start": 1.98,
+      "end": 2.42,
+      "match": "exact"
+    },
+    {
+      "word": "as",
+      "start": 2.42,
+      "end": 2.56,
+      "match": "exact"
+    },
+    {
+      "word": "much",
+      "start": 2.56,
+      "end": 2.86,
+      "match": "exact"
+    },
+    {
+      "word": "as",
+      "start": 2.86,
+      "end": 2.96,
+      "match": "exact"
+    },
+    {
+      "word": "when",
+      "start": 2.96,
+      "end": 3.04,
+      "match": "exact"
+    },
+    {
+      "word": "it",
+      "start": 3.04,
+      "end": 3.16,
+      "match": "exact"
+    },
+    {
+      "word": "succeeds.",
+      "start": 3.16,
+      "end": 3.52,
+      "match": "exact"
+    },
+    {
+      "word": "A",
+      "start": 3.84,
+      "end": 4.3,
+      "match": "exact"
+    },
+    {
+      "word": "naive",
+      "start": 4.3,
+      "end": 4.58,
+      "match": "exact"
+    },
+    {
+      "word": "runtime",
+      "start": 4.58,
+      "end": 4.92,
+      "match": "exact"
+    },
+    {
+      "word": "throws",
+      "start": 4.92,
+      "end": 5.3,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 5.3,
+      "end": 5.5,
+      "match": "exact"
+    },
+    {
+      "word": "raw",
+      "start": 5.5,
+      "end": 5.66,
+      "match": "exact"
+    },
+    {
+      "word": "exception",
+      "start": 5.66,
+      "end": 5.96,
+      "match": "exact"
+    },
+    {
+      "word": "or",
+      "start": 5.96,
+      "end": 6.4,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 6.4,
+      "end": 6.52,
+      "match": "exact"
+    },
+    {
+      "word": "vague",
+      "start": 6.52,
+      "end": 6.76,
+      "match": "exact"
+    },
+    {
+      "word": "failure",
+      "start": 6.76,
+      "end": 7.06,
+      "match": "exact"
+    },
+    {
+      "word": "message",
+      "start": 7.06,
+      "end": 7.32,
+      "match": "exact"
+    },
+    {
+      "word": "back",
+      "start": 7.32,
+      "end": 7.68,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 7.68,
+      "end": 7.82,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 7.82,
+      "end": 7.92,
+      "match": "exact"
+    },
+    {
+      "word": "model,",
+      "start": 7.92,
+      "end": 8.16,
+      "match": "exact"
+    },
+    {
+      "word": "leaving",
+      "start": 8.28,
+      "end": 8.64,
+      "match": "exact"
+    },
+    {
+      "word": "it",
+      "start": 8.64,
+      "end": 8.8,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 8.8,
+      "end": 8.9,
+      "match": "exact"
+    },
+    {
+      "word": "guess",
+      "start": 8.9,
+      "end": 9.1,
+      "match": "exact"
+    },
+    {
+      "word": "what",
+      "start": 9.1,
+      "end": 9.26,
+      "match": "exact"
+    },
+    {
+      "word": "went",
+      "start": 9.26,
+      "end": 9.42,
+      "match": "exact"
+    },
+    {
+      "word": "wrong.",
+      "start": 9.42,
+      "end": 9.66,
+      "match": "exact"
+    },
+    {
+      "word": "A",
+      "start": 9.96,
+      "end": 10.46,
+      "match": "exact"
+    },
+    {
+      "word": "thoughtful",
+      "start": 10.46,
+      "end": 10.74,
+      "match": "exact"
+    },
+    {
+      "word": "harness",
+      "start": 10.74,
+      "end": 11.06,
+      "match": "exact"
+    },
+    {
+      "word": "shapes",
+      "start": 11.06,
+      "end": 11.36,
+      "match": "exact"
+    },
+    {
+      "word": "every",
+      "start": 11.36,
+      "end": 11.7,
+      "match": "exact"
+    },
+    {
+      "word": "error",
+      "start": 11.7,
+      "end": 12.02,
+      "match": "exact"
+    },
+    {
+      "word": "into",
+      "start": 12.02,
+      "end": 12.24,
+      "match": "exact"
+    },
+    {
+      "word": "an",
+      "start": 12.24,
+      "end": 12.4,
+      "match": "exact"
+    },
+    {
+      "word": "actionable",
+      "start": 12.4,
+      "end": 12.76,
+      "match": "exact"
+    },
+    {
+      "word": "hint.",
+      "start": 12.76,
+      "end": 13.04,
+      "match": "exact"
+    },
+    {
+      "word": "Instead",
+      "start": 13.22,
+      "end": 13.68,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 13.68,
+      "end": 13.88,
+      "match": "exact"
+    },
+    {
+      "word": "merely",
+      "start": 13.88,
+      "end": 14.0,
+      "match": "exact"
+    },
+    {
+      "word": "saying",
+      "start": 14.0,
+      "end": 14.34,
+      "match": "exact"
+    },
+    {
+      "word": "an",
+      "start": 14.34,
+      "end": 14.48,
+      "match": "exact"
+    },
+    {
+      "word": "edit",
+      "start": 14.48,
+      "end": 14.66,
+      "match": "exact"
+    },
+    {
+      "word": "failed,",
+      "start": 14.66,
+      "end": 14.98,
+      "match": "exact"
+    },
+    {
+      "word": "it",
+      "start": 15.2,
+      "end": 15.32,
+      "match": "exact"
+    },
+    {
+      "word": "reports",
+      "start": 15.32,
+      "end": 15.62,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 15.62,
+      "end": 15.82,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 15.82,
+      "end": 15.94,
+      "match": "exact"
+    },
+    {
+      "word": "target",
+      "start": 15.94,
+      "end": 16.16,
+      "match": "exact"
+    },
+    {
+      "word": "snippet",
+      "start": 16.16,
+      "end": 16.56,
+      "match": "exact"
+    },
+    {
+      "word": "did",
+      "start": 16.56,
+      "end": 16.64,
+      "match": "exact"
+    },
+    {
+      "word": "not",
+      "start": 16.64,
+      "end": 16.78,
+      "match": "exact"
+    },
+    {
+      "word": "match",
+      "start": 16.78,
+      "end": 17.12,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 17.12,
+      "end": 17.26,
+      "match": "exact"
+    },
+    {
+      "word": "suggests",
+      "start": 17.26,
+      "end": 17.54,
+      "match": "exact"
+    },
+    {
+      "word": "reading",
+      "start": 17.54,
+      "end": 17.86,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 17.86,
+      "end": 18.04,
+      "match": "exact"
+    },
+    {
+      "word": "surrounding",
+      "start": 18.04,
+      "end": 18.26,
+      "match": "exact"
+    },
+    {
+      "word": "lines",
+      "start": 18.26,
+      "end": 18.58,
+      "match": "exact"
+    },
+    {
+      "word": "again.",
+      "start": 18.58,
+      "end": 18.84,
+      "match": "exact"
+    },
+    {
+      "word": "Good",
+      "start": 19.1,
+      "end": 19.6,
+      "match": "exact"
+    },
+    {
+      "word": "error",
+      "start": 19.6,
+      "end": 19.78,
+      "match": "exact"
+    },
+    {
+      "word": "shaping",
+      "start": 19.78,
+      "end": 20.04,
+      "match": "exact"
+    },
+    {
+      "word": "turns",
+      "start": 20.04,
+      "end": 20.4,
+      "match": "exact"
+    },
+    {
+      "word": "dead",
+      "start": 20.4,
+      "end": 20.7,
+      "match": "exact"
+    },
+    {
+      "word": "ends",
+      "start": 20.7,
+      "end": 20.98,
+      "match": "exact"
+    },
+    {
+      "word": "into",
+      "start": 20.98,
+      "end": 21.16,
+      "match": "exact"
+    },
+    {
+      "word": "immediate",
+      "start": 21.16,
+      "end": 21.46,
+      "match": "exact"
+    },
+    {
+      "word": "steering",
+      "start": 21.46,
+      "end": 21.8,
+      "match": "exact"
+    },
+    {
+      "word": "signals.",
+      "start": 21.8,
+      "end": 22.18,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "What",
+      "start": 0.0,
+      "end": 0.22
+    },
+    {
+      "word": "happens",
+      "start": 0.22,
+      "end": 0.58
+    },
+    {
+      "word": "when",
+      "start": 0.58,
+      "end": 0.78
+    },
+    {
+      "word": "a",
+      "start": 0.78,
+      "end": 0.88
+    },
+    {
+      "word": "tool",
+      "start": 0.88,
+      "end": 1.04
+    },
+    {
+      "word": "call",
+      "start": 1.04,
+      "end": 1.22
+    },
+    {
+      "word": "fails",
+      "start": 1.22,
+      "end": 1.54
+    },
+    {
+      "word": "matters",
+      "start": 1.54,
+      "end": 1.98
+    },
+    {
+      "word": "just",
+      "start": 1.98,
+      "end": 2.42
+    },
+    {
+      "word": "as",
+      "start": 2.42,
+      "end": 2.56
+    },
+    {
+      "word": "much",
+      "start": 2.56,
+      "end": 2.86
+    },
+    {
+      "word": "as",
+      "start": 2.86,
+      "end": 2.96
+    },
+    {
+      "word": "when",
+      "start": 2.96,
+      "end": 3.04
+    },
+    {
+      "word": "it",
+      "start": 3.04,
+      "end": 3.16
+    },
+    {
+      "word": "succeeds.",
+      "start": 3.16,
+      "end": 3.52
+    },
+    {
+      "word": "A",
+      "start": 3.84,
+      "end": 4.3
+    },
+    {
+      "word": "naive",
+      "start": 4.3,
+      "end": 4.58
+    },
+    {
+      "word": "runtime",
+      "start": 4.58,
+      "end": 4.92
+    },
+    {
+      "word": "throws",
+      "start": 4.92,
+      "end": 5.3
+    },
+    {
+      "word": "a",
+      "start": 5.3,
+      "end": 5.5
+    },
+    {
+      "word": "raw",
+      "start": 5.5,
+      "end": 5.66
+    },
+    {
+      "word": "exception",
+      "start": 5.66,
+      "end": 5.96
+    },
+    {
+      "word": "or",
+      "start": 5.96,
+      "end": 6.4
+    },
+    {
+      "word": "a",
+      "start": 6.4,
+      "end": 6.52
+    },
+    {
+      "word": "vague",
+      "start": 6.52,
+      "end": 6.76
+    },
+    {
+      "word": "failure",
+      "start": 6.76,
+      "end": 7.06
+    },
+    {
+      "word": "message",
+      "start": 7.06,
+      "end": 7.32
+    },
+    {
+      "word": "back",
+      "start": 7.32,
+      "end": 7.68
+    },
+    {
+      "word": "to",
+      "start": 7.68,
+      "end": 7.82
+    },
+    {
+      "word": "the",
+      "start": 7.82,
+      "end": 7.92
+    },
+    {
+      "word": "model,",
+      "start": 7.92,
+      "end": 8.16
+    },
+    {
+      "word": "leaving",
+      "start": 8.28,
+      "end": 8.64
+    },
+    {
+      "word": "it",
+      "start": 8.64,
+      "end": 8.8
+    },
+    {
+      "word": "to",
+      "start": 8.8,
+      "end": 8.9
+    },
+    {
+      "word": "guess",
+      "start": 8.9,
+      "end": 9.1
+    },
+    {
+      "word": "what",
+      "start": 9.1,
+      "end": 9.26
+    },
+    {
+      "word": "went",
+      "start": 9.26,
+      "end": 9.42
+    },
+    {
+      "word": "wrong.",
+      "start": 9.42,
+      "end": 9.66
+    },
+    {
+      "word": "A",
+      "start": 9.96,
+      "end": 10.46
+    },
+    {
+      "word": "thoughtful",
+      "start": 10.46,
+      "end": 10.74
+    },
+    {
+      "word": "harness",
+      "start": 10.74,
+      "end": 11.06
+    },
+    {
+      "word": "shapes",
+      "start": 11.06,
+      "end": 11.36
+    },
+    {
+      "word": "every",
+      "start": 11.36,
+      "end": 11.7
+    },
+    {
+      "word": "error",
+      "start": 11.7,
+      "end": 12.02
+    },
+    {
+      "word": "into",
+      "start": 12.02,
+      "end": 12.24
+    },
+    {
+      "word": "an",
+      "start": 12.24,
+      "end": 12.4
+    },
+    {
+      "word": "actionable",
+      "start": 12.4,
+      "end": 12.76
+    },
+    {
+      "word": "hint.",
+      "start": 12.76,
+      "end": 13.04
+    },
+    {
+      "word": "Instead",
+      "start": 13.22,
+      "end": 13.68
+    },
+    {
+      "word": "of",
+      "start": 13.68,
+      "end": 13.88
+    },
+    {
+      "word": "merely",
+      "start": 13.88,
+      "end": 14.0
+    },
+    {
+      "word": "saying",
+      "start": 14.0,
+      "end": 14.34
+    },
+    {
+      "word": "an",
+      "start": 14.34,
+      "end": 14.48
+    },
+    {
+      "word": "edit",
+      "start": 14.48,
+      "end": 14.66
+    },
+    {
+      "word": "failed,",
+      "start": 14.66,
+      "end": 14.98
+    },
+    {
+      "word": "it",
+      "start": 15.2,
+      "end": 15.32
+    },
+    {
+      "word": "reports",
+      "start": 15.32,
+      "end": 15.62
+    },
+    {
+      "word": "that",
+      "start": 15.62,
+      "end": 15.82
+    },
+    {
+      "word": "the",
+      "start": 15.82,
+      "end": 15.94
+    },
+    {
+      "word": "target",
+      "start": 15.94,
+      "end": 16.16
+    },
+    {
+      "word": "snippet",
+      "start": 16.16,
+      "end": 16.56
+    },
+    {
+      "word": "did",
+      "start": 16.56,
+      "end": 16.64
+    },
+    {
+      "word": "not",
+      "start": 16.64,
+      "end": 16.78
+    },
+    {
+      "word": "match",
+      "start": 16.78,
+      "end": 17.12
+    },
+    {
+      "word": "and",
+      "start": 17.12,
+      "end": 17.26
+    },
+    {
+      "word": "suggests",
+      "start": 17.26,
+      "end": 17.54
+    },
+    {
+      "word": "reading",
+      "start": 17.54,
+      "end": 17.86
+    },
+    {
+      "word": "the",
+      "start": 17.86,
+      "end": 18.04
+    },
+    {
+      "word": "surrounding",
+      "start": 18.04,
+      "end": 18.26
+    },
+    {
+      "word": "lines",
+      "start": 18.26,
+      "end": 18.58
+    },
+    {
+      "word": "again.",
+      "start": 18.58,
+      "end": 18.84
+    },
+    {
+      "word": "Good",
+      "start": 19.1,
+      "end": 19.6
+    },
+    {
+      "word": "error",
+      "start": 19.6,
+      "end": 19.78
+    },
+    {
+      "word": "shaping",
+      "start": 19.78,
+      "end": 20.04
+    },
+    {
+      "word": "turns",
+      "start": 20.04,
+      "end": 20.4
+    },
+    {
+      "word": "dead",
+      "start": 20.4,
+      "end": 20.7
+    },
+    {
+      "word": "ends",
+      "start": 20.7,
+      "end": 20.98
+    },
+    {
+      "word": "into",
+      "start": 20.98,
+      "end": 21.16
+    },
+    {
+      "word": "immediate",
+      "start": 21.16,
+      "end": 21.46
+    },
+    {
+      "word": "steering",
+      "start": 21.46,
+      "end": 21.8
+    },
+    {
+      "word": "signals.",
+      "start": 21.8,
+      "end": 22.18
+    }
+  ]
+}

@@ -1,0 +1,992 @@
+{
+  "audio": "005.tools-are-not.mp3",
+  "paragraph": 5,
+  "text": "Tools are not just backend functions. Their schemas are the user interface that the model sees. When a harness dumps forty overlapping tools into the prompt, the model wastes attention choosing between near duplicates and hallucinates parameter names. Great harnesses design a small, ergonomic toolkit, like targeted search, surgical file editing, and shell execution. Clear parameter descriptions, strict types, and intuitive defaults guide the model toward the right move on the first try. Better tool ergonomics often beat hours of prompt tweaking.",
+  "transcript": "Tools are not just backend functions. Their schemas are the user interface that the model sees. When a harness dumps 40 overlapping tools into the prompt, the model wastes the tension choosing between near duplicates and hallucinates parameter names. Great harnesses design a small, ergonomic toolkit like targeted search, surgical file editing, and shell execution. Clear parameter descriptions, strict types, and intuitive defaults guide the model toward the right move on the first try. Better tool ergonomics often beat hours of prompt tweak. Better tool ergonomics often beat hours of prompt tweaking.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 1
+    }
+  ],
+  "duration": 30.48,
+  "failed_words": 1,
+  "failures": [
+    {
+      "index": 29,
+      "word": "attention",
+      "match": "approx",
+      "heard": "the tension",
+      "start": 8.8
+    }
+  ],
+  "extra_heard": [
+    "tweak.",
+    "Better",
+    "tool",
+    "ergonomics",
+    "often",
+    "beat",
+    "hours",
+    "of",
+    "prompt"
+  ],
+  "words": [
+    {
+      "word": "Tools",
+      "start": 0.0,
+      "end": 0.36,
+      "match": "exact"
+    },
+    {
+      "word": "are",
+      "start": 0.36,
+      "end": 0.54,
+      "match": "exact"
+    },
+    {
+      "word": "not",
+      "start": 0.54,
+      "end": 0.66,
+      "match": "exact"
+    },
+    {
+      "word": "just",
+      "start": 0.66,
+      "end": 0.86,
+      "match": "exact"
+    },
+    {
+      "word": "backend",
+      "start": 0.86,
+      "end": 1.16,
+      "match": "exact"
+    },
+    {
+      "word": "functions.",
+      "start": 1.16,
+      "end": 1.56,
+      "match": "exact"
+    },
+    {
+      "word": "Their",
+      "start": 1.94,
+      "end": 2.3,
+      "match": "exact"
+    },
+    {
+      "word": "schemas",
+      "start": 2.3,
+      "end": 2.72,
+      "match": "exact"
+    },
+    {
+      "word": "are",
+      "start": 2.72,
+      "end": 2.9,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 2.9,
+      "end": 2.98,
+      "match": "exact"
+    },
+    {
+      "word": "user",
+      "start": 2.98,
+      "end": 3.24,
+      "match": "exact"
+    },
+    {
+      "word": "interface",
+      "start": 3.24,
+      "end": 3.64,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 3.64,
+      "end": 3.92,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 3.92,
+      "end": 4.02,
+      "match": "exact"
+    },
+    {
+      "word": "model",
+      "start": 4.02,
+      "end": 4.2,
+      "match": "exact"
+    },
+    {
+      "word": "sees.",
+      "start": 4.2,
+      "end": 4.46,
+      "match": "exact"
+    },
+    {
+      "word": "When",
+      "start": 5.1,
+      "end": 5.46,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 5.46,
+      "end": 5.52,
+      "match": "exact"
+    },
+    {
+      "word": "harness",
+      "start": 5.52,
+      "end": 5.76,
+      "match": "exact"
+    },
+    {
+      "word": "dumps",
+      "start": 5.76,
+      "end": 6.16,
+      "match": "exact"
+    },
+    {
+      "word": "forty",
+      "start": 6.16,
+      "end": 6.34,
+      "match": "exact"
+    },
+    {
+      "word": "overlapping",
+      "start": 6.34,
+      "end": 6.82,
+      "match": "exact"
+    },
+    {
+      "word": "tools",
+      "start": 6.82,
+      "end": 7.2,
+      "match": "exact"
+    },
+    {
+      "word": "into",
+      "start": 7.2,
+      "end": 7.42,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 7.42,
+      "end": 7.54,
+      "match": "exact"
+    },
+    {
+      "word": "prompt,",
+      "start": 7.54,
+      "end": 7.8,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 7.98,
+      "end": 8.24,
+      "match": "exact"
+    },
+    {
+      "word": "model",
+      "start": 8.24,
+      "end": 8.5,
+      "match": "exact"
+    },
+    {
+      "word": "wastes",
+      "start": 8.5,
+      "end": 8.8,
+      "match": "exact"
+    },
+    {
+      "word": "attention",
+      "start": 8.8,
+      "end": 9.06,
+      "match": "approx",
+      "heard": "the tension"
+    },
+    {
+      "word": "choosing",
+      "start": 9.06,
+      "end": 9.4,
+      "match": "exact"
+    },
+    {
+      "word": "between",
+      "start": 9.4,
+      "end": 9.7,
+      "match": "exact"
+    },
+    {
+      "word": "near",
+      "start": 9.7,
+      "end": 10.0,
+      "match": "exact"
+    },
+    {
+      "word": "duplicates",
+      "start": 10.0,
+      "end": 10.52,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 10.52,
+      "end": 10.62,
+      "match": "exact"
+    },
+    {
+      "word": "hallucinates",
+      "start": 10.62,
+      "end": 11.12,
+      "match": "exact"
+    },
+    {
+      "word": "parameter",
+      "start": 11.12,
+      "end": 11.32,
+      "match": "exact"
+    },
+    {
+      "word": "names.",
+      "start": 11.32,
+      "end": 11.72,
+      "match": "exact"
+    },
+    {
+      "word": "Great",
+      "start": 12.24,
+      "end": 12.76,
+      "match": "exact"
+    },
+    {
+      "word": "harnesses",
+      "start": 12.76,
+      "end": 13.2,
+      "match": "exact"
+    },
+    {
+      "word": "design",
+      "start": 13.2,
+      "end": 13.42,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 13.42,
+      "end": 13.6,
+      "match": "exact"
+    },
+    {
+      "word": "small,",
+      "start": 13.6,
+      "end": 13.9,
+      "match": "exact"
+    },
+    {
+      "word": "ergonomic",
+      "start": 13.98,
+      "end": 14.42,
+      "match": "exact"
+    },
+    {
+      "word": "toolkit,",
+      "start": 14.42,
+      "end": 14.7,
+      "match": "exact"
+    },
+    {
+      "word": "like",
+      "start": 14.7,
+      "end": 15.3,
+      "match": "exact"
+    },
+    {
+      "word": "targeted",
+      "start": 15.3,
+      "end": 15.64,
+      "match": "exact"
+    },
+    {
+      "word": "search,",
+      "start": 15.64,
+      "end": 15.96,
+      "match": "exact"
+    },
+    {
+      "word": "surgical",
+      "start": 16.18,
+      "end": 16.48,
+      "match": "exact"
+    },
+    {
+      "word": "file",
+      "start": 16.48,
+      "end": 16.76,
+      "match": "exact"
+    },
+    {
+      "word": "editing,",
+      "start": 16.76,
+      "end": 17.1,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 17.24,
+      "end": 17.4,
+      "match": "exact"
+    },
+    {
+      "word": "shell",
+      "start": 17.4,
+      "end": 17.54,
+      "match": "exact"
+    },
+    {
+      "word": "execution.",
+      "start": 17.54,
+      "end": 17.88,
+      "match": "exact"
+    },
+    {
+      "word": "Clear",
+      "start": 18.52,
+      "end": 19.04,
+      "match": "exact"
+    },
+    {
+      "word": "parameter",
+      "start": 19.04,
+      "end": 19.32,
+      "match": "exact"
+    },
+    {
+      "word": "descriptions,",
+      "start": 19.32,
+      "end": 19.72,
+      "match": "exact"
+    },
+    {
+      "word": "strict",
+      "start": 20.18,
+      "end": 20.4,
+      "match": "exact"
+    },
+    {
+      "word": "types,",
+      "start": 20.4,
+      "end": 20.72,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 20.88,
+      "end": 21.02,
+      "match": "exact"
+    },
+    {
+      "word": "intuitive",
+      "start": 21.02,
+      "end": 21.28,
+      "match": "exact"
+    },
+    {
+      "word": "defaults",
+      "start": 21.28,
+      "end": 21.92,
+      "match": "exact"
+    },
+    {
+      "word": "guide",
+      "start": 21.92,
+      "end": 22.04,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 22.04,
+      "end": 22.22,
+      "match": "exact"
+    },
+    {
+      "word": "model",
+      "start": 22.22,
+      "end": 22.46,
+      "match": "exact"
+    },
+    {
+      "word": "toward",
+      "start": 22.46,
+      "end": 22.64,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 22.64,
+      "end": 22.8,
+      "match": "exact"
+    },
+    {
+      "word": "right",
+      "start": 22.8,
+      "end": 22.94,
+      "match": "exact"
+    },
+    {
+      "word": "move",
+      "start": 22.94,
+      "end": 23.18,
+      "match": "exact"
+    },
+    {
+      "word": "on",
+      "start": 23.18,
+      "end": 23.32,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 23.32,
+      "end": 23.38,
+      "match": "exact"
+    },
+    {
+      "word": "first",
+      "start": 23.38,
+      "end": 23.58,
+      "match": "exact"
+    },
+    {
+      "word": "try.",
+      "start": 23.58,
+      "end": 23.82,
+      "match": "exact"
+    },
+    {
+      "word": "Better",
+      "start": 24.54,
+      "end": 25.06,
+      "match": "exact"
+    },
+    {
+      "word": "tool",
+      "start": 25.06,
+      "end": 25.24,
+      "match": "exact"
+    },
+    {
+      "word": "ergonomics",
+      "start": 25.24,
+      "end": 25.78,
+      "match": "exact"
+    },
+    {
+      "word": "often",
+      "start": 25.78,
+      "end": 26.02,
+      "match": "exact"
+    },
+    {
+      "word": "beat",
+      "start": 26.02,
+      "end": 26.28,
+      "match": "exact"
+    },
+    {
+      "word": "hours",
+      "start": 26.28,
+      "end": 26.46,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 26.46,
+      "end": 26.68,
+      "match": "exact"
+    },
+    {
+      "word": "prompt",
+      "start": 26.68,
+      "end": 26.86,
+      "match": "exact"
+    },
+    {
+      "word": "tweaking.",
+      "start": 29.78,
+      "end": 30.16,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "Tools",
+      "start": 0.0,
+      "end": 0.36
+    },
+    {
+      "word": "are",
+      "start": 0.36,
+      "end": 0.54
+    },
+    {
+      "word": "not",
+      "start": 0.54,
+      "end": 0.66
+    },
+    {
+      "word": "just",
+      "start": 0.66,
+      "end": 0.86
+    },
+    {
+      "word": "backend",
+      "start": 0.86,
+      "end": 1.16
+    },
+    {
+      "word": "functions.",
+      "start": 1.16,
+      "end": 1.56
+    },
+    {
+      "word": "Their",
+      "start": 1.94,
+      "end": 2.3
+    },
+    {
+      "word": "schemas",
+      "start": 2.3,
+      "end": 2.72
+    },
+    {
+      "word": "are",
+      "start": 2.72,
+      "end": 2.9
+    },
+    {
+      "word": "the",
+      "start": 2.9,
+      "end": 2.98
+    },
+    {
+      "word": "user",
+      "start": 2.98,
+      "end": 3.24
+    },
+    {
+      "word": "interface",
+      "start": 3.24,
+      "end": 3.64
+    },
+    {
+      "word": "that",
+      "start": 3.64,
+      "end": 3.92
+    },
+    {
+      "word": "the",
+      "start": 3.92,
+      "end": 4.02
+    },
+    {
+      "word": "model",
+      "start": 4.02,
+      "end": 4.2
+    },
+    {
+      "word": "sees.",
+      "start": 4.2,
+      "end": 4.46
+    },
+    {
+      "word": "When",
+      "start": 5.1,
+      "end": 5.46
+    },
+    {
+      "word": "a",
+      "start": 5.46,
+      "end": 5.52
+    },
+    {
+      "word": "harness",
+      "start": 5.52,
+      "end": 5.76
+    },
+    {
+      "word": "dumps",
+      "start": 5.76,
+      "end": 6.16
+    },
+    {
+      "word": "40",
+      "start": 6.16,
+      "end": 6.34
+    },
+    {
+      "word": "overlapping",
+      "start": 6.34,
+      "end": 6.82
+    },
+    {
+      "word": "tools",
+      "start": 6.82,
+      "end": 7.2
+    },
+    {
+      "word": "into",
+      "start": 7.2,
+      "end": 7.42
+    },
+    {
+      "word": "the",
+      "start": 7.42,
+      "end": 7.54
+    },
+    {
+      "word": "prompt,",
+      "start": 7.54,
+      "end": 7.8
+    },
+    {
+      "word": "the",
+      "start": 7.98,
+      "end": 8.24
+    },
+    {
+      "word": "model",
+      "start": 8.24,
+      "end": 8.5
+    },
+    {
+      "word": "wastes",
+      "start": 8.5,
+      "end": 8.8
+    },
+    {
+      "word": "the",
+      "start": 8.8,
+      "end": 8.88
+    },
+    {
+      "word": "tension",
+      "start": 8.88,
+      "end": 9.06
+    },
+    {
+      "word": "choosing",
+      "start": 9.06,
+      "end": 9.4
+    },
+    {
+      "word": "between",
+      "start": 9.4,
+      "end": 9.7
+    },
+    {
+      "word": "near",
+      "start": 9.7,
+      "end": 10.0
+    },
+    {
+      "word": "duplicates",
+      "start": 10.0,
+      "end": 10.52
+    },
+    {
+      "word": "and",
+      "start": 10.52,
+      "end": 10.62
+    },
+    {
+      "word": "hallucinates",
+      "start": 10.62,
+      "end": 11.12
+    },
+    {
+      "word": "parameter",
+      "start": 11.12,
+      "end": 11.32
+    },
+    {
+      "word": "names.",
+      "start": 11.32,
+      "end": 11.72
+    },
+    {
+      "word": "Great",
+      "start": 12.24,
+      "end": 12.76
+    },
+    {
+      "word": "harnesses",
+      "start": 12.76,
+      "end": 13.2
+    },
+    {
+      "word": "design",
+      "start": 13.2,
+      "end": 13.42
+    },
+    {
+      "word": "a",
+      "start": 13.42,
+      "end": 13.6
+    },
+    {
+      "word": "small,",
+      "start": 13.6,
+      "end": 13.9
+    },
+    {
+      "word": "ergonomic",
+      "start": 13.98,
+      "end": 14.42
+    },
+    {
+      "word": "toolkit",
+      "start": 14.42,
+      "end": 14.7
+    },
+    {
+      "word": "like",
+      "start": 14.7,
+      "end": 15.3
+    },
+    {
+      "word": "targeted",
+      "start": 15.3,
+      "end": 15.64
+    },
+    {
+      "word": "search,",
+      "start": 15.64,
+      "end": 15.96
+    },
+    {
+      "word": "surgical",
+      "start": 16.18,
+      "end": 16.48
+    },
+    {
+      "word": "file",
+      "start": 16.48,
+      "end": 16.76
+    },
+    {
+      "word": "editing,",
+      "start": 16.76,
+      "end": 17.1
+    },
+    {
+      "word": "and",
+      "start": 17.24,
+      "end": 17.4
+    },
+    {
+      "word": "shell",
+      "start": 17.4,
+      "end": 17.54
+    },
+    {
+      "word": "execution.",
+      "start": 17.54,
+      "end": 17.88
+    },
+    {
+      "word": "Clear",
+      "start": 18.52,
+      "end": 19.04
+    },
+    {
+      "word": "parameter",
+      "start": 19.04,
+      "end": 19.32
+    },
+    {
+      "word": "descriptions,",
+      "start": 19.32,
+      "end": 19.72
+    },
+    {
+      "word": "strict",
+      "start": 20.18,
+      "end": 20.4
+    },
+    {
+      "word": "types,",
+      "start": 20.4,
+      "end": 20.72
+    },
+    {
+      "word": "and",
+      "start": 20.88,
+      "end": 21.02
+    },
+    {
+      "word": "intuitive",
+      "start": 21.02,
+      "end": 21.28
+    },
+    {
+      "word": "defaults",
+      "start": 21.28,
+      "end": 21.92
+    },
+    {
+      "word": "guide",
+      "start": 21.92,
+      "end": 22.04
+    },
+    {
+      "word": "the",
+      "start": 22.04,
+      "end": 22.22
+    },
+    {
+      "word": "model",
+      "start": 22.22,
+      "end": 22.46
+    },
+    {
+      "word": "toward",
+      "start": 22.46,
+      "end": 22.64
+    },
+    {
+      "word": "the",
+      "start": 22.64,
+      "end": 22.8
+    },
+    {
+      "word": "right",
+      "start": 22.8,
+      "end": 22.94
+    },
+    {
+      "word": "move",
+      "start": 22.94,
+      "end": 23.18
+    },
+    {
+      "word": "on",
+      "start": 23.18,
+      "end": 23.32
+    },
+    {
+      "word": "the",
+      "start": 23.32,
+      "end": 23.38
+    },
+    {
+      "word": "first",
+      "start": 23.38,
+      "end": 23.58
+    },
+    {
+      "word": "try.",
+      "start": 23.58,
+      "end": 23.82
+    },
+    {
+      "word": "Better",
+      "start": 24.54,
+      "end": 25.06
+    },
+    {
+      "word": "tool",
+      "start": 25.06,
+      "end": 25.24
+    },
+    {
+      "word": "ergonomics",
+      "start": 25.24,
+      "end": 25.78
+    },
+    {
+      "word": "often",
+      "start": 25.78,
+      "end": 26.02
+    },
+    {
+      "word": "beat",
+      "start": 26.02,
+      "end": 26.28
+    },
+    {
+      "word": "hours",
+      "start": 26.28,
+      "end": 26.46
+    },
+    {
+      "word": "of",
+      "start": 26.46,
+      "end": 26.68
+    },
+    {
+      "word": "prompt",
+      "start": 26.68,
+      "end": 26.86
+    },
+    {
+      "word": "tweak.",
+      "start": 26.86,
+      "end": 27.16
+    },
+    {
+      "word": "Better",
+      "start": 27.16,
+      "end": 27.82
+    },
+    {
+      "word": "tool",
+      "start": 27.82,
+      "end": 28.1
+    },
+    {
+      "word": "ergonomics",
+      "start": 28.1,
+      "end": 28.64
+    },
+    {
+      "word": "often",
+      "start": 28.64,
+      "end": 28.9
+    },
+    {
+      "word": "beat",
+      "start": 28.9,
+      "end": 29.14
+    },
+    {
+      "word": "hours",
+      "start": 29.14,
+      "end": 29.36
+    },
+    {
+      "word": "of",
+      "start": 29.36,
+      "end": 29.6
+    },
+    {
+      "word": "prompt",
+      "start": 29.6,
+      "end": 29.78
+    },
+    {
+      "word": "tweaking.",
+      "start": 29.78,
+      "end": 30.16
+    }
+  ]
+}

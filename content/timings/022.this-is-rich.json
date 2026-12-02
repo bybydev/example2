@@ -1,0 +1,923 @@
+{
+  "audio": "022.this-is-rich.mp3",
+  "paragraph": 22,
+  "text": "This is Rich Sutton's Bitter Lesson playing out in agent architecture. General methods that leverage improving models eventually outperform brittle human heuristics. Every six months, newer models absorb planning, tool selection, and error recovery straight into their weights through reinforcement learning. A clever prompt hack or rigid state machine that rescued a weaker model last year can quickly turn into an artificial ceiling next year. The best harness engineers constantly audit their own code and ask what scaffolding they can safely delete.",
+  "transcript": "This is Rich Sutton's bitter lesson, playing out in agent architecture. General methods that leverage improving models eventually outperform brittle human heuristics. Every six months, newer models absorb planning, tool selection, and error recovery straight into their weights through reinforcement learning. A clever prompt hack or rigid state machine that rescued a weaker model last year can quickly turn into an artificial ceiling next year. The best harness engineers constantly audit their own code and ask what scaffolding they can safely delete.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 0
+    }
+  ],
+  "duration": 27.84,
+  "failed_words": 0,
+  "failures": [],
+  "extra_heard": [],
+  "words": [
+    {
+      "word": "This",
+      "start": 0.0,
+      "end": 0.34,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 0.34,
+      "end": 0.58,
+      "match": "exact"
+    },
+    {
+      "word": "Rich",
+      "start": 0.58,
+      "end": 0.78,
+      "match": "exact"
+    },
+    {
+      "word": "Sutton's",
+      "start": 0.78,
+      "end": 1.24,
+      "match": "exact"
+    },
+    {
+      "word": "Bitter",
+      "start": 1.24,
+      "end": 1.46,
+      "match": "exact"
+    },
+    {
+      "word": "Lesson",
+      "start": 1.46,
+      "end": 1.84,
+      "match": "exact"
+    },
+    {
+      "word": "playing",
+      "start": 1.98,
+      "end": 2.24,
+      "match": "exact"
+    },
+    {
+      "word": "out",
+      "start": 2.24,
+      "end": 2.54,
+      "match": "exact"
+    },
+    {
+      "word": "in",
+      "start": 2.54,
+      "end": 2.74,
+      "match": "exact"
+    },
+    {
+      "word": "agent",
+      "start": 2.74,
+      "end": 2.96,
+      "match": "exact"
+    },
+    {
+      "word": "architecture.",
+      "start": 2.96,
+      "end": 3.38,
+      "match": "exact"
+    },
+    {
+      "word": "General",
+      "start": 4.08,
+      "end": 4.64,
+      "match": "exact"
+    },
+    {
+      "word": "methods",
+      "start": 4.64,
+      "end": 4.94,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 4.94,
+      "end": 5.24,
+      "match": "exact"
+    },
+    {
+      "word": "leverage",
+      "start": 5.24,
+      "end": 5.54,
+      "match": "exact"
+    },
+    {
+      "word": "improving",
+      "start": 5.54,
+      "end": 5.86,
+      "match": "exact"
+    },
+    {
+      "word": "models",
+      "start": 5.86,
+      "end": 6.32,
+      "match": "exact"
+    },
+    {
+      "word": "eventually",
+      "start": 6.32,
+      "end": 6.7,
+      "match": "exact"
+    },
+    {
+      "word": "outperform",
+      "start": 6.7,
+      "end": 7.42,
+      "match": "exact"
+    },
+    {
+      "word": "brittle",
+      "start": 7.42,
+      "end": 7.8,
+      "match": "exact"
+    },
+    {
+      "word": "human",
+      "start": 7.8,
+      "end": 8.16,
+      "match": "exact"
+    },
+    {
+      "word": "heuristics.",
+      "start": 8.16,
+      "end": 8.64,
+      "match": "exact"
+    },
+    {
+      "word": "Every",
+      "start": 9.06,
+      "end": 9.62,
+      "match": "exact"
+    },
+    {
+      "word": "six",
+      "start": 9.62,
+      "end": 9.84,
+      "match": "exact"
+    },
+    {
+      "word": "months,",
+      "start": 9.84,
+      "end": 10.18,
+      "match": "exact"
+    },
+    {
+      "word": "newer",
+      "start": 10.34,
+      "end": 10.62,
+      "match": "exact"
+    },
+    {
+      "word": "models",
+      "start": 10.62,
+      "end": 10.96,
+      "match": "exact"
+    },
+    {
+      "word": "absorb",
+      "start": 10.96,
+      "end": 11.26,
+      "match": "exact"
+    },
+    {
+      "word": "planning,",
+      "start": 11.26,
+      "end": 11.66,
+      "match": "exact"
+    },
+    {
+      "word": "tool",
+      "start": 11.88,
+      "end": 12.04,
+      "match": "exact"
+    },
+    {
+      "word": "selection,",
+      "start": 12.04,
+      "end": 12.36,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 12.64,
+      "end": 12.84,
+      "match": "exact"
+    },
+    {
+      "word": "error",
+      "start": 12.84,
+      "end": 13.04,
+      "match": "exact"
+    },
+    {
+      "word": "recovery",
+      "start": 13.04,
+      "end": 13.34,
+      "match": "exact"
+    },
+    {
+      "word": "straight",
+      "start": 13.34,
+      "end": 13.78,
+      "match": "exact"
+    },
+    {
+      "word": "into",
+      "start": 13.78,
+      "end": 14.06,
+      "match": "exact"
+    },
+    {
+      "word": "their",
+      "start": 14.06,
+      "end": 14.22,
+      "match": "exact"
+    },
+    {
+      "word": "weights",
+      "start": 14.22,
+      "end": 14.48,
+      "match": "exact"
+    },
+    {
+      "word": "through",
+      "start": 14.48,
+      "end": 14.68,
+      "match": "exact"
+    },
+    {
+      "word": "reinforcement",
+      "start": 14.68,
+      "end": 15.0,
+      "match": "exact"
+    },
+    {
+      "word": "learning.",
+      "start": 15.0,
+      "end": 15.4,
+      "match": "exact"
+    },
+    {
+      "word": "A",
+      "start": 16.24,
+      "end": 16.8,
+      "match": "exact"
+    },
+    {
+      "word": "clever",
+      "start": 16.8,
+      "end": 17.02,
+      "match": "exact"
+    },
+    {
+      "word": "prompt",
+      "start": 17.02,
+      "end": 17.32,
+      "match": "exact"
+    },
+    {
+      "word": "hack",
+      "start": 17.32,
+      "end": 17.6,
+      "match": "exact"
+    },
+    {
+      "word": "or",
+      "start": 17.6,
+      "end": 17.8,
+      "match": "exact"
+    },
+    {
+      "word": "rigid",
+      "start": 17.8,
+      "end": 18.02,
+      "match": "exact"
+    },
+    {
+      "word": "state",
+      "start": 18.02,
+      "end": 18.3,
+      "match": "exact"
+    },
+    {
+      "word": "machine",
+      "start": 18.3,
+      "end": 18.5,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 18.5,
+      "end": 18.84,
+      "match": "exact"
+    },
+    {
+      "word": "rescued",
+      "start": 18.84,
+      "end": 19.14,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 19.14,
+      "end": 19.28,
+      "match": "exact"
+    },
+    {
+      "word": "weaker",
+      "start": 19.28,
+      "end": 19.44,
+      "match": "exact"
+    },
+    {
+      "word": "model",
+      "start": 19.44,
+      "end": 19.7,
+      "match": "exact"
+    },
+    {
+      "word": "last",
+      "start": 19.7,
+      "end": 19.94,
+      "match": "exact"
+    },
+    {
+      "word": "year",
+      "start": 19.94,
+      "end": 20.22,
+      "match": "exact"
+    },
+    {
+      "word": "can",
+      "start": 20.22,
+      "end": 20.56,
+      "match": "exact"
+    },
+    {
+      "word": "quickly",
+      "start": 20.56,
+      "end": 20.78,
+      "match": "exact"
+    },
+    {
+      "word": "turn",
+      "start": 20.78,
+      "end": 21.08,
+      "match": "exact"
+    },
+    {
+      "word": "into",
+      "start": 21.08,
+      "end": 21.28,
+      "match": "exact"
+    },
+    {
+      "word": "an",
+      "start": 21.28,
+      "end": 21.44,
+      "match": "exact"
+    },
+    {
+      "word": "artificial",
+      "start": 21.44,
+      "end": 21.68,
+      "match": "exact"
+    },
+    {
+      "word": "ceiling",
+      "start": 21.68,
+      "end": 22.1,
+      "match": "exact"
+    },
+    {
+      "word": "next",
+      "start": 22.1,
+      "end": 22.34,
+      "match": "exact"
+    },
+    {
+      "word": "year.",
+      "start": 22.34,
+      "end": 22.58,
+      "match": "exact"
+    },
+    {
+      "word": "The",
+      "start": 22.92,
+      "end": 23.42,
+      "match": "exact"
+    },
+    {
+      "word": "best",
+      "start": 23.42,
+      "end": 23.56,
+      "match": "exact"
+    },
+    {
+      "word": "harness",
+      "start": 23.56,
+      "end": 23.82,
+      "match": "exact"
+    },
+    {
+      "word": "engineers",
+      "start": 23.82,
+      "end": 24.2,
+      "match": "exact"
+    },
+    {
+      "word": "constantly",
+      "start": 24.2,
+      "end": 24.72,
+      "match": "exact"
+    },
+    {
+      "word": "audit",
+      "start": 24.72,
+      "end": 25.1,
+      "match": "exact"
+    },
+    {
+      "word": "their",
+      "start": 25.1,
+      "end": 25.28,
+      "match": "exact"
+    },
+    {
+      "word": "own",
+      "start": 25.28,
+      "end": 25.42,
+      "match": "exact"
+    },
+    {
+      "word": "code",
+      "start": 25.42,
+      "end": 25.64,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 25.64,
+      "end": 25.86,
+      "match": "exact"
+    },
+    {
+      "word": "ask",
+      "start": 25.86,
+      "end": 26.06,
+      "match": "exact"
+    },
+    {
+      "word": "what",
+      "start": 26.06,
+      "end": 26.2,
+      "match": "exact"
+    },
+    {
+      "word": "scaffolding",
+      "start": 26.2,
+      "end": 26.7,
+      "match": "exact"
+    },
+    {
+      "word": "they",
+      "start": 26.7,
+      "end": 26.78,
+      "match": "exact"
+    },
+    {
+      "word": "can",
+      "start": 26.78,
+      "end": 26.88,
+      "match": "exact"
+    },
+    {
+      "word": "safely",
+      "start": 26.88,
+      "end": 27.14,
+      "match": "exact"
+    },
+    {
+      "word": "delete.",
+      "start": 27.14,
+      "end": 27.4,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "This",
+      "start": 0.0,
+      "end": 0.34
+    },
+    {
+      "word": "is",
+      "start": 0.34,
+      "end": 0.58
+    },
+    {
+      "word": "Rich",
+      "start": 0.58,
+      "end": 0.78
+    },
+    {
+      "word": "Sutton's",
+      "start": 0.78,
+      "end": 1.24
+    },
+    {
+      "word": "bitter",
+      "start": 1.24,
+      "end": 1.46
+    },
+    {
+      "word": "lesson,",
+      "start": 1.46,
+      "end": 1.84
+    },
+    {
+      "word": "playing",
+      "start": 1.98,
+      "end": 2.24
+    },
+    {
+      "word": "out",
+      "start": 2.24,
+      "end": 2.54
+    },
+    {
+      "word": "in",
+      "start": 2.54,
+      "end": 2.74
+    },
+    {
+      "word": "agent",
+      "start": 2.74,
+      "end": 2.96
+    },
+    {
+      "word": "architecture.",
+      "start": 2.96,
+      "end": 3.38
+    },
+    {
+      "word": "General",
+      "start": 4.08,
+      "end": 4.64
+    },
+    {
+      "word": "methods",
+      "start": 4.64,
+      "end": 4.94
+    },
+    {
+      "word": "that",
+      "start": 4.94,
+      "end": 5.24
+    },
+    {
+      "word": "leverage",
+      "start": 5.24,
+      "end": 5.54
+    },
+    {
+      "word": "improving",
+      "start": 5.54,
+      "end": 5.86
+    },
+    {
+      "word": "models",
+      "start": 5.86,
+      "end": 6.32
+    },
+    {
+      "word": "eventually",
+      "start": 6.32,
+      "end": 6.7
+    },
+    {
+      "word": "outperform",
+      "start": 6.7,
+      "end": 7.42
+    },
+    {
+      "word": "brittle",
+      "start": 7.42,
+      "end": 7.8
+    },
+    {
+      "word": "human",
+      "start": 7.8,
+      "end": 8.16
+    },
+    {
+      "word": "heuristics.",
+      "start": 8.16,
+      "end": 8.64
+    },
+    {
+      "word": "Every",
+      "start": 9.06,
+      "end": 9.62
+    },
+    {
+      "word": "six",
+      "start": 9.62,
+      "end": 9.84
+    },
+    {
+      "word": "months,",
+      "start": 9.84,
+      "end": 10.18
+    },
+    {
+      "word": "newer",
+      "start": 10.34,
+      "end": 10.62
+    },
+    {
+      "word": "models",
+      "start": 10.62,
+      "end": 10.96
+    },
+    {
+      "word": "absorb",
+      "start": 10.96,
+      "end": 11.26
+    },
+    {
+      "word": "planning,",
+      "start": 11.26,
+      "end": 11.66
+    },
+    {
+      "word": "tool",
+      "start": 11.88,
+      "end": 12.04
+    },
+    {
+      "word": "selection,",
+      "start": 12.04,
+      "end": 12.36
+    },
+    {
+      "word": "and",
+      "start": 12.64,
+      "end": 12.84
+    },
+    {
+      "word": "error",
+      "start": 12.84,
+      "end": 13.04
+    },
+    {
+      "word": "recovery",
+      "start": 13.04,
+      "end": 13.34
+    },
+    {
+      "word": "straight",
+      "start": 13.34,
+      "end": 13.78
+    },
+    {
+      "word": "into",
+      "start": 13.78,
+      "end": 14.06
+    },
+    {
+      "word": "their",
+      "start": 14.06,
+      "end": 14.22
+    },
+    {
+      "word": "weights",
+      "start": 14.22,
+      "end": 14.48
+    },
+    {
+      "word": "through",
+      "start": 14.48,
+      "end": 14.68
+    },
+    {
+      "word": "reinforcement",
+      "start": 14.68,
+      "end": 15.0
+    },
+    {
+      "word": "learning.",
+      "start": 15.0,
+      "end": 15.4
+    },
+    {
+      "word": "A",
+      "start": 16.24,
+      "end": 16.8
+    },
+    {
+      "word": "clever",
+      "start": 16.8,
+      "end": 17.02
+    },
+    {
+      "word": "prompt",
+      "start": 17.02,
+      "end": 17.32
+    },
+    {
+      "word": "hack",
+      "start": 17.32,
+      "end": 17.6
+    },
+    {
+      "word": "or",
+      "start": 17.6,
+      "end": 17.8
+    },
+    {
+      "word": "rigid",
+      "start": 17.8,
+      "end": 18.02
+    },
+    {
+      "word": "state",
+      "start": 18.02,
+      "end": 18.3
+    },
+    {
+      "word": "machine",
+      "start": 18.3,
+      "end": 18.5
+    },
+    {
+      "word": "that",
+      "start": 18.5,
+      "end": 18.84
+    },
+    {
+      "word": "rescued",
+      "start": 18.84,
+      "end": 19.14
+    },
+    {
+      "word": "a",
+      "start": 19.14,
+      "end": 19.28
+    },
+    {
+      "word": "weaker",
+      "start": 19.28,
+      "end": 19.44
+    },
+    {
+      "word": "model",
+      "start": 19.44,
+      "end": 19.7
+    },
+    {
+      "word": "last",
+      "start": 19.7,
+      "end": 19.94
+    },
+    {
+      "word": "year",
+      "start": 19.94,
+      "end": 20.22
+    },
+    {
+      "word": "can",
+      "start": 20.22,
+      "end": 20.56
+    },
+    {
+      "word": "quickly",
+      "start": 20.56,
+      "end": 20.78
+    },
+    {
+      "word": "turn",
+      "start": 20.78,
+      "end": 21.08
+    },
+    {
+      "word": "into",
+      "start": 21.08,
+      "end": 21.28
+    },
+    {
+      "word": "an",
+      "start": 21.28,
+      "end": 21.44
+    },
+    {
+      "word": "artificial",
+      "start": 21.44,
+      "end": 21.68
+    },
+    {
+      "word": "ceiling",
+      "start": 21.68,
+      "end": 22.1
+    },
+    {
+      "word": "next",
+      "start": 22.1,
+      "end": 22.34
+    },
+    {
+      "word": "year.",
+      "start": 22.34,
+      "end": 22.58
+    },
+    {
+      "word": "The",
+      "start": 22.92,
+      "end": 23.42
+    },
+    {
+      "word": "best",
+      "start": 23.42,
+      "end": 23.56
+    },
+    {
+      "word": "harness",
+      "start": 23.56,
+      "end": 23.82
+    },
+    {
+      "word": "engineers",
+      "start": 23.82,
+      "end": 24.2
+    },
+    {
+      "word": "constantly",
+      "start": 24.2,
+      "end": 24.72
+    },
+    {
+      "word": "audit",
+      "start": 24.72,
+      "end": 25.1
+    },
+    {
+      "word": "their",
+      "start": 25.1,
+      "end": 25.28
+    },
+    {
+      "word": "own",
+      "start": 25.28,
+      "end": 25.42
+    },
+    {
+      "word": "code",
+      "start": 25.42,
+      "end": 25.64
+    },
+    {
+      "word": "and",
+      "start": 25.64,
+      "end": 25.86
+    },
+    {
+      "word": "ask",
+      "start": 25.86,
+      "end": 26.06
+    },
+    {
+      "word": "what",
+      "start": 26.06,
+      "end": 26.2
+    },
+    {
+      "word": "scaffolding",
+      "start": 26.2,
+      "end": 26.7
+    },
+    {
+      "word": "they",
+      "start": 26.7,
+      "end": 26.78
+    },
+    {
+      "word": "can",
+      "start": 26.78,
+      "end": 26.88
+    },
+    {
+      "word": "safely",
+      "start": 26.88,
+      "end": 27.14
+    },
+    {
+      "word": "delete.",
+      "start": 27.14,
+      "end": 27.4
+    }
+  ]
+}

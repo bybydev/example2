@@ -1,0 +1,945 @@
+{
+  "audio": "010.beneath-the-hood.mp3",
+  "paragraph": 10,
+  "text": "Beneath the hood, context layout also controls speed and cost through the key value cache. Inference engines cache attention states for matching prompt prefixes across turns. If a harness keeps the system prompt and tool definitions strictly stable at the front, and only appends new messages at the end, almost every turn hits the cache at a steep discount. Injecting a changing timestamp or shuffling tool order near the top breaks that prefix match and forces an expensive full recompute on every single step.",
+  "transcript": "Beneath the hood, Context Layout also controls speed and cost through the key value cache. Inference Engine's cache attention states for matching prompt prefixes across turns. If a harness keeps the system prompt and tool definitions strictly stable at the front, and only appends new messages at the end, almost every turn hits the cache at a steep discount. Injecting a changing timestamp or shuffling tool order near the top breaks that prefix match and forces an expensive full recompute on every single step.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 0
+    }
+  ],
+  "duration": 26.32,
+  "failed_words": 0,
+  "failures": [],
+  "extra_heard": [],
+  "words": [
+    {
+      "word": "Beneath",
+      "start": 0.0,
+      "end": 0.46,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 0.46,
+      "end": 0.56,
+      "match": "exact"
+    },
+    {
+      "word": "hood,",
+      "start": 0.56,
+      "end": 0.74,
+      "match": "exact"
+    },
+    {
+      "word": "context",
+      "start": 0.9,
+      "end": 1.38,
+      "match": "exact"
+    },
+    {
+      "word": "layout",
+      "start": 1.38,
+      "end": 1.74,
+      "match": "exact"
+    },
+    {
+      "word": "also",
+      "start": 1.74,
+      "end": 1.98,
+      "match": "exact"
+    },
+    {
+      "word": "controls",
+      "start": 1.98,
+      "end": 2.46,
+      "match": "exact"
+    },
+    {
+      "word": "speed",
+      "start": 2.46,
+      "end": 2.72,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 2.72,
+      "end": 3.0,
+      "match": "exact"
+    },
+    {
+      "word": "cost",
+      "start": 3.0,
+      "end": 3.38,
+      "match": "exact"
+    },
+    {
+      "word": "through",
+      "start": 3.38,
+      "end": 3.66,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 3.66,
+      "end": 3.8,
+      "match": "exact"
+    },
+    {
+      "word": "key",
+      "start": 3.8,
+      "end": 3.94,
+      "match": "exact"
+    },
+    {
+      "word": "value",
+      "start": 3.94,
+      "end": 4.16,
+      "match": "exact"
+    },
+    {
+      "word": "cache.",
+      "start": 4.16,
+      "end": 4.5,
+      "match": "exact"
+    },
+    {
+      "word": "Inference",
+      "start": 5.1,
+      "end": 5.62,
+      "match": "exact"
+    },
+    {
+      "word": "engines",
+      "start": 5.62,
+      "end": 6.12,
+      "match": "exact"
+    },
+    {
+      "word": "cache",
+      "start": 6.12,
+      "end": 6.32,
+      "match": "exact"
+    },
+    {
+      "word": "attention",
+      "start": 6.32,
+      "end": 6.6,
+      "match": "exact"
+    },
+    {
+      "word": "states",
+      "start": 6.6,
+      "end": 7.0,
+      "match": "exact"
+    },
+    {
+      "word": "for",
+      "start": 7.0,
+      "end": 7.26,
+      "match": "exact"
+    },
+    {
+      "word": "matching",
+      "start": 7.26,
+      "end": 7.54,
+      "match": "exact"
+    },
+    {
+      "word": "prompt",
+      "start": 7.54,
+      "end": 7.88,
+      "match": "exact"
+    },
+    {
+      "word": "prefixes",
+      "start": 7.88,
+      "end": 8.46,
+      "match": "exact"
+    },
+    {
+      "word": "across",
+      "start": 8.46,
+      "end": 8.68,
+      "match": "exact"
+    },
+    {
+      "word": "turns.",
+      "start": 8.68,
+      "end": 9.08,
+      "match": "exact"
+    },
+    {
+      "word": "If",
+      "start": 9.54,
+      "end": 10.06,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 10.06,
+      "end": 10.16,
+      "match": "exact"
+    },
+    {
+      "word": "harness",
+      "start": 10.16,
+      "end": 10.36,
+      "match": "exact"
+    },
+    {
+      "word": "keeps",
+      "start": 10.36,
+      "end": 10.6,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 10.6,
+      "end": 10.78,
+      "match": "exact"
+    },
+    {
+      "word": "system",
+      "start": 10.78,
+      "end": 11.04,
+      "match": "exact"
+    },
+    {
+      "word": "prompt",
+      "start": 11.04,
+      "end": 11.38,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 11.38,
+      "end": 11.64,
+      "match": "exact"
+    },
+    {
+      "word": "tool",
+      "start": 11.64,
+      "end": 11.82,
+      "match": "exact"
+    },
+    {
+      "word": "definitions",
+      "start": 11.82,
+      "end": 12.28,
+      "match": "exact"
+    },
+    {
+      "word": "strictly",
+      "start": 12.28,
+      "end": 12.68,
+      "match": "exact"
+    },
+    {
+      "word": "stable",
+      "start": 12.68,
+      "end": 13.06,
+      "match": "exact"
+    },
+    {
+      "word": "at",
+      "start": 13.06,
+      "end": 13.24,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 13.24,
+      "end": 13.28,
+      "match": "exact"
+    },
+    {
+      "word": "front,",
+      "start": 13.28,
+      "end": 13.6,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 13.66,
+      "end": 13.94,
+      "match": "exact"
+    },
+    {
+      "word": "only",
+      "start": 13.94,
+      "end": 14.14,
+      "match": "exact"
+    },
+    {
+      "word": "appends",
+      "start": 14.14,
+      "end": 14.52,
+      "match": "exact"
+    },
+    {
+      "word": "new",
+      "start": 14.52,
+      "end": 14.64,
+      "match": "exact"
+    },
+    {
+      "word": "messages",
+      "start": 14.64,
+      "end": 14.94,
+      "match": "exact"
+    },
+    {
+      "word": "at",
+      "start": 14.94,
+      "end": 15.14,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 15.14,
+      "end": 15.24,
+      "match": "exact"
+    },
+    {
+      "word": "end,",
+      "start": 15.24,
+      "end": 15.5,
+      "match": "exact"
+    },
+    {
+      "word": "almost",
+      "start": 15.66,
+      "end": 16.0,
+      "match": "exact"
+    },
+    {
+      "word": "every",
+      "start": 16.0,
+      "end": 16.26,
+      "match": "exact"
+    },
+    {
+      "word": "turn",
+      "start": 16.26,
+      "end": 16.56,
+      "match": "exact"
+    },
+    {
+      "word": "hits",
+      "start": 16.56,
+      "end": 16.8,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 16.8,
+      "end": 16.94,
+      "match": "exact"
+    },
+    {
+      "word": "cache",
+      "start": 16.94,
+      "end": 17.16,
+      "match": "exact"
+    },
+    {
+      "word": "at",
+      "start": 17.16,
+      "end": 17.4,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 17.4,
+      "end": 17.48,
+      "match": "exact"
+    },
+    {
+      "word": "steep",
+      "start": 17.48,
+      "end": 17.66,
+      "match": "exact"
+    },
+    {
+      "word": "discount.",
+      "start": 17.66,
+      "end": 18.0,
+      "match": "exact"
+    },
+    {
+      "word": "Injecting",
+      "start": 18.62,
+      "end": 19.14,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 19.14,
+      "end": 19.2,
+      "match": "exact"
+    },
+    {
+      "word": "changing",
+      "start": 19.2,
+      "end": 19.48,
+      "match": "exact"
+    },
+    {
+      "word": "timestamp",
+      "start": 19.48,
+      "end": 20.1,
+      "match": "exact"
+    },
+    {
+      "word": "or",
+      "start": 20.1,
+      "end": 20.2,
+      "match": "exact"
+    },
+    {
+      "word": "shuffling",
+      "start": 20.2,
+      "end": 20.56,
+      "match": "exact"
+    },
+    {
+      "word": "tool",
+      "start": 20.56,
+      "end": 20.74,
+      "match": "exact"
+    },
+    {
+      "word": "order",
+      "start": 20.74,
+      "end": 21.04,
+      "match": "exact"
+    },
+    {
+      "word": "near",
+      "start": 21.04,
+      "end": 21.26,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 21.26,
+      "end": 21.38,
+      "match": "exact"
+    },
+    {
+      "word": "top",
+      "start": 21.38,
+      "end": 21.62,
+      "match": "exact"
+    },
+    {
+      "word": "breaks",
+      "start": 21.62,
+      "end": 22.08,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 22.08,
+      "end": 22.32,
+      "match": "exact"
+    },
+    {
+      "word": "prefix",
+      "start": 22.32,
+      "end": 22.6,
+      "match": "exact"
+    },
+    {
+      "word": "match",
+      "start": 22.6,
+      "end": 22.96,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 22.96,
+      "end": 23.24,
+      "match": "exact"
+    },
+    {
+      "word": "forces",
+      "start": 23.24,
+      "end": 23.48,
+      "match": "exact"
+    },
+    {
+      "word": "an",
+      "start": 23.48,
+      "end": 23.66,
+      "match": "exact"
+    },
+    {
+      "word": "expensive",
+      "start": 23.66,
+      "end": 23.96,
+      "match": "exact"
+    },
+    {
+      "word": "full",
+      "start": 23.96,
+      "end": 24.26,
+      "match": "exact"
+    },
+    {
+      "word": "recompute",
+      "start": 24.26,
+      "end": 24.88,
+      "match": "exact"
+    },
+    {
+      "word": "on",
+      "start": 24.88,
+      "end": 25.0,
+      "match": "exact"
+    },
+    {
+      "word": "every",
+      "start": 25.0,
+      "end": 25.2,
+      "match": "exact"
+    },
+    {
+      "word": "single",
+      "start": 25.2,
+      "end": 25.46,
+      "match": "exact"
+    },
+    {
+      "word": "step.",
+      "start": 25.46,
+      "end": 25.74,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "Beneath",
+      "start": 0.0,
+      "end": 0.46
+    },
+    {
+      "word": "the",
+      "start": 0.46,
+      "end": 0.56
+    },
+    {
+      "word": "hood,",
+      "start": 0.56,
+      "end": 0.74
+    },
+    {
+      "word": "Context",
+      "start": 0.9,
+      "end": 1.38
+    },
+    {
+      "word": "Layout",
+      "start": 1.38,
+      "end": 1.74
+    },
+    {
+      "word": "also",
+      "start": 1.74,
+      "end": 1.98
+    },
+    {
+      "word": "controls",
+      "start": 1.98,
+      "end": 2.46
+    },
+    {
+      "word": "speed",
+      "start": 2.46,
+      "end": 2.72
+    },
+    {
+      "word": "and",
+      "start": 2.72,
+      "end": 3.0
+    },
+    {
+      "word": "cost",
+      "start": 3.0,
+      "end": 3.38
+    },
+    {
+      "word": "through",
+      "start": 3.38,
+      "end": 3.66
+    },
+    {
+      "word": "the",
+      "start": 3.66,
+      "end": 3.8
+    },
+    {
+      "word": "key",
+      "start": 3.8,
+      "end": 3.94
+    },
+    {
+      "word": "value",
+      "start": 3.94,
+      "end": 4.16
+    },
+    {
+      "word": "cache.",
+      "start": 4.16,
+      "end": 4.5
+    },
+    {
+      "word": "Inference",
+      "start": 5.1,
+      "end": 5.62
+    },
+    {
+      "word": "Engine's",
+      "start": 5.62,
+      "end": 6.12
+    },
+    {
+      "word": "cache",
+      "start": 6.12,
+      "end": 6.32
+    },
+    {
+      "word": "attention",
+      "start": 6.32,
+      "end": 6.6
+    },
+    {
+      "word": "states",
+      "start": 6.6,
+      "end": 7.0
+    },
+    {
+      "word": "for",
+      "start": 7.0,
+      "end": 7.26
+    },
+    {
+      "word": "matching",
+      "start": 7.26,
+      "end": 7.54
+    },
+    {
+      "word": "prompt",
+      "start": 7.54,
+      "end": 7.88
+    },
+    {
+      "word": "prefixes",
+      "start": 7.88,
+      "end": 8.46
+    },
+    {
+      "word": "across",
+      "start": 8.46,
+      "end": 8.68
+    },
+    {
+      "word": "turns.",
+      "start": 8.68,
+      "end": 9.08
+    },
+    {
+      "word": "If",
+      "start": 9.54,
+      "end": 10.06
+    },
+    {
+      "word": "a",
+      "start": 10.06,
+      "end": 10.16
+    },
+    {
+      "word": "harness",
+      "start": 10.16,
+      "end": 10.36
+    },
+    {
+      "word": "keeps",
+      "start": 10.36,
+      "end": 10.6
+    },
+    {
+      "word": "the",
+      "start": 10.6,
+      "end": 10.78
+    },
+    {
+      "word": "system",
+      "start": 10.78,
+      "end": 11.04
+    },
+    {
+      "word": "prompt",
+      "start": 11.04,
+      "end": 11.38
+    },
+    {
+      "word": "and",
+      "start": 11.38,
+      "end": 11.64
+    },
+    {
+      "word": "tool",
+      "start": 11.64,
+      "end": 11.82
+    },
+    {
+      "word": "definitions",
+      "start": 11.82,
+      "end": 12.28
+    },
+    {
+      "word": "strictly",
+      "start": 12.28,
+      "end": 12.68
+    },
+    {
+      "word": "stable",
+      "start": 12.68,
+      "end": 13.06
+    },
+    {
+      "word": "at",
+      "start": 13.06,
+      "end": 13.24
+    },
+    {
+      "word": "the",
+      "start": 13.24,
+      "end": 13.28
+    },
+    {
+      "word": "front,",
+      "start": 13.28,
+      "end": 13.6
+    },
+    {
+      "word": "and",
+      "start": 13.66,
+      "end": 13.94
+    },
+    {
+      "word": "only",
+      "start": 13.94,
+      "end": 14.14
+    },
+    {
+      "word": "appends",
+      "start": 14.14,
+      "end": 14.52
+    },
+    {
+      "word": "new",
+      "start": 14.52,
+      "end": 14.64
+    },
+    {
+      "word": "messages",
+      "start": 14.64,
+      "end": 14.94
+    },
+    {
+      "word": "at",
+      "start": 14.94,
+      "end": 15.14
+    },
+    {
+      "word": "the",
+      "start": 15.14,
+      "end": 15.24
+    },
+    {
+      "word": "end,",
+      "start": 15.24,
+      "end": 15.5
+    },
+    {
+      "word": "almost",
+      "start": 15.66,
+      "end": 16.0
+    },
+    {
+      "word": "every",
+      "start": 16.0,
+      "end": 16.26
+    },
+    {
+      "word": "turn",
+      "start": 16.26,
+      "end": 16.56
+    },
+    {
+      "word": "hits",
+      "start": 16.56,
+      "end": 16.8
+    },
+    {
+      "word": "the",
+      "start": 16.8,
+      "end": 16.94
+    },
+    {
+      "word": "cache",
+      "start": 16.94,
+      "end": 17.16
+    },
+    {
+      "word": "at",
+      "start": 17.16,
+      "end": 17.4
+    },
+    {
+      "word": "a",
+      "start": 17.4,
+      "end": 17.48
+    },
+    {
+      "word": "steep",
+      "start": 17.48,
+      "end": 17.66
+    },
+    {
+      "word": "discount.",
+      "start": 17.66,
+      "end": 18.0
+    },
+    {
+      "word": "Injecting",
+      "start": 18.62,
+      "end": 19.14
+    },
+    {
+      "word": "a",
+      "start": 19.14,
+      "end": 19.2
+    },
+    {
+      "word": "changing",
+      "start": 19.2,
+      "end": 19.48
+    },
+    {
+      "word": "timestamp",
+      "start": 19.48,
+      "end": 20.1
+    },
+    {
+      "word": "or",
+      "start": 20.1,
+      "end": 20.2
+    },
+    {
+      "word": "shuffling",
+      "start": 20.2,
+      "end": 20.56
+    },
+    {
+      "word": "tool",
+      "start": 20.56,
+      "end": 20.74
+    },
+    {
+      "word": "order",
+      "start": 20.74,
+      "end": 21.04
+    },
+    {
+      "word": "near",
+      "start": 21.04,
+      "end": 21.26
+    },
+    {
+      "word": "the",
+      "start": 21.26,
+      "end": 21.38
+    },
+    {
+      "word": "top",
+      "start": 21.38,
+      "end": 21.62
+    },
+    {
+      "word": "breaks",
+      "start": 21.62,
+      "end": 22.08
+    },
+    {
+      "word": "that",
+      "start": 22.08,
+      "end": 22.32
+    },
+    {
+      "word": "prefix",
+      "start": 22.32,
+      "end": 22.6
+    },
+    {
+      "word": "match",
+      "start": 22.6,
+      "end": 22.96
+    },
+    {
+      "word": "and",
+      "start": 22.96,
+      "end": 23.24
+    },
+    {
+      "word": "forces",
+      "start": 23.24,
+      "end": 23.48
+    },
+    {
+      "word": "an",
+      "start": 23.48,
+      "end": 23.66
+    },
+    {
+      "word": "expensive",
+      "start": 23.66,
+      "end": 23.96
+    },
+    {
+      "word": "full",
+      "start": 23.96,
+      "end": 24.26
+    },
+    {
+      "word": "recompute",
+      "start": 24.26,
+      "end": 24.88
+    },
+    {
+      "word": "on",
+      "start": 24.88,
+      "end": 25.0
+    },
+    {
+      "word": "every",
+      "start": 25.0,
+      "end": 25.2
+    },
+    {
+      "word": "single",
+      "start": 25.2,
+      "end": 25.46
+    },
+    {
+      "word": "step.",
+      "start": 25.46,
+      "end": 25.74
+    }
+  ]
+}

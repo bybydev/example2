@@ -1,0 +1,851 @@
+{
+  "audio": "016.production-harnesses-contain.mp3",
+  "paragraph": 16,
+  "text": "Production harnesses contain that blast radius using layered isolation. First, they separate workspace boundaries, running edits inside an isolated container, virtual machine, or dedicated branch so your host machine stays untouched. Second, they restrict filesystem paths and default network egress so stray commands cannot scan private directories or phone home to arbitrary domains. Third, sensitive credentials live outside the prompt whenever possible, injected only by trusted proxies at the moment an approved call actually runs.",
+  "transcript": "Production harnesses contain that blast radius using layered isolation. First, they separate workspace boundaries, running edits inside an isolated container, virtual machine, or dedicated branch so your host machine stays untouched. Second, they restrict file system paths and default network egress so stray commands cannot scan private directories or phone home to arbitrary domains. Third, sensitive credentials live outside the prompt whenever possible, injected only by trusted proxies at the moment an approved call actually runs.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 0
+    }
+  ],
+  "duration": 26.88,
+  "failed_words": 0,
+  "failures": [],
+  "extra_heard": [],
+  "words": [
+    {
+      "word": "Production",
+      "start": 0.0,
+      "end": 0.44,
+      "match": "exact"
+    },
+    {
+      "word": "harnesses",
+      "start": 0.44,
+      "end": 0.98,
+      "match": "exact"
+    },
+    {
+      "word": "contain",
+      "start": 0.98,
+      "end": 1.12,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 1.12,
+      "end": 1.5,
+      "match": "exact"
+    },
+    {
+      "word": "blast",
+      "start": 1.5,
+      "end": 1.68,
+      "match": "exact"
+    },
+    {
+      "word": "radius",
+      "start": 1.68,
+      "end": 2.02,
+      "match": "exact"
+    },
+    {
+      "word": "using",
+      "start": 2.02,
+      "end": 2.36,
+      "match": "exact"
+    },
+    {
+      "word": "layered",
+      "start": 2.36,
+      "end": 2.68,
+      "match": "exact"
+    },
+    {
+      "word": "isolation.",
+      "start": 2.68,
+      "end": 3.04,
+      "match": "exact"
+    },
+    {
+      "word": "First,",
+      "start": 3.56,
+      "end": 4.16,
+      "match": "exact"
+    },
+    {
+      "word": "they",
+      "start": 4.34,
+      "end": 4.64,
+      "match": "exact"
+    },
+    {
+      "word": "separate",
+      "start": 4.64,
+      "end": 4.98,
+      "match": "exact"
+    },
+    {
+      "word": "workspace",
+      "start": 4.98,
+      "end": 5.34,
+      "match": "exact"
+    },
+    {
+      "word": "boundaries,",
+      "start": 5.34,
+      "end": 5.76,
+      "match": "exact"
+    },
+    {
+      "word": "running",
+      "start": 6.1,
+      "end": 6.32,
+      "match": "exact"
+    },
+    {
+      "word": "edits",
+      "start": 6.32,
+      "end": 6.68,
+      "match": "exact"
+    },
+    {
+      "word": "inside",
+      "start": 6.68,
+      "end": 6.94,
+      "match": "exact"
+    },
+    {
+      "word": "an",
+      "start": 6.94,
+      "end": 7.18,
+      "match": "exact"
+    },
+    {
+      "word": "isolated",
+      "start": 7.18,
+      "end": 7.48,
+      "match": "exact"
+    },
+    {
+      "word": "container,",
+      "start": 7.48,
+      "end": 7.88,
+      "match": "exact"
+    },
+    {
+      "word": "virtual",
+      "start": 8.18,
+      "end": 8.52,
+      "match": "exact"
+    },
+    {
+      "word": "machine,",
+      "start": 8.52,
+      "end": 8.88,
+      "match": "exact"
+    },
+    {
+      "word": "or",
+      "start": 9.12,
+      "end": 9.4,
+      "match": "exact"
+    },
+    {
+      "word": "dedicated",
+      "start": 9.4,
+      "end": 9.68,
+      "match": "exact"
+    },
+    {
+      "word": "branch",
+      "start": 9.68,
+      "end": 10.1,
+      "match": "exact"
+    },
+    {
+      "word": "so",
+      "start": 10.1,
+      "end": 10.34,
+      "match": "exact"
+    },
+    {
+      "word": "your",
+      "start": 10.34,
+      "end": 10.46,
+      "match": "exact"
+    },
+    {
+      "word": "host",
+      "start": 10.46,
+      "end": 10.66,
+      "match": "exact"
+    },
+    {
+      "word": "machine",
+      "start": 10.66,
+      "end": 10.86,
+      "match": "exact"
+    },
+    {
+      "word": "stays",
+      "start": 10.86,
+      "end": 11.16,
+      "match": "exact"
+    },
+    {
+      "word": "untouched.",
+      "start": 11.16,
+      "end": 11.68,
+      "match": "exact"
+    },
+    {
+      "word": "Second,",
+      "start": 11.88,
+      "end": 12.48,
+      "match": "exact"
+    },
+    {
+      "word": "they",
+      "start": 12.7,
+      "end": 12.94,
+      "match": "exact"
+    },
+    {
+      "word": "restrict",
+      "start": 12.94,
+      "end": 13.18,
+      "match": "exact"
+    },
+    {
+      "word": "filesystem",
+      "start": 13.18,
+      "end": 13.7,
+      "match": "exact"
+    },
+    {
+      "word": "paths",
+      "start": 13.7,
+      "end": 14.02,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 14.02,
+      "end": 14.3,
+      "match": "exact"
+    },
+    {
+      "word": "default",
+      "start": 14.3,
+      "end": 14.56,
+      "match": "exact"
+    },
+    {
+      "word": "network",
+      "start": 14.56,
+      "end": 14.86,
+      "match": "exact"
+    },
+    {
+      "word": "egress",
+      "start": 14.86,
+      "end": 15.28,
+      "match": "exact"
+    },
+    {
+      "word": "so",
+      "start": 15.28,
+      "end": 15.54,
+      "match": "exact"
+    },
+    {
+      "word": "stray",
+      "start": 15.54,
+      "end": 15.8,
+      "match": "exact"
+    },
+    {
+      "word": "commands",
+      "start": 15.8,
+      "end": 16.1,
+      "match": "exact"
+    },
+    {
+      "word": "cannot",
+      "start": 16.1,
+      "end": 16.38,
+      "match": "exact"
+    },
+    {
+      "word": "scan",
+      "start": 16.38,
+      "end": 16.64,
+      "match": "exact"
+    },
+    {
+      "word": "private",
+      "start": 16.64,
+      "end": 16.94,
+      "match": "exact"
+    },
+    {
+      "word": "directories",
+      "start": 16.94,
+      "end": 17.56,
+      "match": "exact"
+    },
+    {
+      "word": "or",
+      "start": 17.56,
+      "end": 17.64,
+      "match": "exact"
+    },
+    {
+      "word": "phone",
+      "start": 17.64,
+      "end": 17.9,
+      "match": "exact"
+    },
+    {
+      "word": "home",
+      "start": 17.9,
+      "end": 18.12,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 18.12,
+      "end": 18.28,
+      "match": "exact"
+    },
+    {
+      "word": "arbitrary",
+      "start": 18.28,
+      "end": 18.54,
+      "match": "exact"
+    },
+    {
+      "word": "domains.",
+      "start": 18.54,
+      "end": 18.92,
+      "match": "exact"
+    },
+    {
+      "word": "Third,",
+      "start": 19.38,
+      "end": 19.96,
+      "match": "exact"
+    },
+    {
+      "word": "sensitive",
+      "start": 20.22,
+      "end": 20.64,
+      "match": "exact"
+    },
+    {
+      "word": "credentials",
+      "start": 20.64,
+      "end": 20.98,
+      "match": "exact"
+    },
+    {
+      "word": "live",
+      "start": 20.98,
+      "end": 21.3,
+      "match": "exact"
+    },
+    {
+      "word": "outside",
+      "start": 21.3,
+      "end": 21.58,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 21.58,
+      "end": 21.84,
+      "match": "exact"
+    },
+    {
+      "word": "prompt",
+      "start": 21.84,
+      "end": 22.1,
+      "match": "exact"
+    },
+    {
+      "word": "whenever",
+      "start": 22.1,
+      "end": 22.32,
+      "match": "exact"
+    },
+    {
+      "word": "possible,",
+      "start": 22.32,
+      "end": 22.78,
+      "match": "exact"
+    },
+    {
+      "word": "injected",
+      "start": 23.0,
+      "end": 23.36,
+      "match": "exact"
+    },
+    {
+      "word": "only",
+      "start": 23.36,
+      "end": 23.68,
+      "match": "exact"
+    },
+    {
+      "word": "by",
+      "start": 23.68,
+      "end": 23.92,
+      "match": "exact"
+    },
+    {
+      "word": "trusted",
+      "start": 23.92,
+      "end": 24.16,
+      "match": "exact"
+    },
+    {
+      "word": "proxies",
+      "start": 24.16,
+      "end": 24.66,
+      "match": "exact"
+    },
+    {
+      "word": "at",
+      "start": 24.66,
+      "end": 24.74,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 24.74,
+      "end": 24.82,
+      "match": "exact"
+    },
+    {
+      "word": "moment",
+      "start": 24.82,
+      "end": 25.08,
+      "match": "exact"
+    },
+    {
+      "word": "an",
+      "start": 25.08,
+      "end": 25.24,
+      "match": "exact"
+    },
+    {
+      "word": "approved",
+      "start": 25.24,
+      "end": 25.42,
+      "match": "exact"
+    },
+    {
+      "word": "call",
+      "start": 25.42,
+      "end": 25.72,
+      "match": "exact"
+    },
+    {
+      "word": "actually",
+      "start": 25.72,
+      "end": 26.08,
+      "match": "exact"
+    },
+    {
+      "word": "runs.",
+      "start": 26.08,
+      "end": 26.4,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "Production",
+      "start": 0.0,
+      "end": 0.44
+    },
+    {
+      "word": "harnesses",
+      "start": 0.44,
+      "end": 0.98
+    },
+    {
+      "word": "contain",
+      "start": 0.98,
+      "end": 1.12
+    },
+    {
+      "word": "that",
+      "start": 1.12,
+      "end": 1.5
+    },
+    {
+      "word": "blast",
+      "start": 1.5,
+      "end": 1.68
+    },
+    {
+      "word": "radius",
+      "start": 1.68,
+      "end": 2.02
+    },
+    {
+      "word": "using",
+      "start": 2.02,
+      "end": 2.36
+    },
+    {
+      "word": "layered",
+      "start": 2.36,
+      "end": 2.68
+    },
+    {
+      "word": "isolation.",
+      "start": 2.68,
+      "end": 3.04
+    },
+    {
+      "word": "First,",
+      "start": 3.56,
+      "end": 4.16
+    },
+    {
+      "word": "they",
+      "start": 4.34,
+      "end": 4.64
+    },
+    {
+      "word": "separate",
+      "start": 4.64,
+      "end": 4.98
+    },
+    {
+      "word": "workspace",
+      "start": 4.98,
+      "end": 5.34
+    },
+    {
+      "word": "boundaries,",
+      "start": 5.34,
+      "end": 5.76
+    },
+    {
+      "word": "running",
+      "start": 6.1,
+      "end": 6.32
+    },
+    {
+      "word": "edits",
+      "start": 6.32,
+      "end": 6.68
+    },
+    {
+      "word": "inside",
+      "start": 6.68,
+      "end": 6.94
+    },
+    {
+      "word": "an",
+      "start": 6.94,
+      "end": 7.18
+    },
+    {
+      "word": "isolated",
+      "start": 7.18,
+      "end": 7.48
+    },
+    {
+      "word": "container,",
+      "start": 7.48,
+      "end": 7.88
+    },
+    {
+      "word": "virtual",
+      "start": 8.18,
+      "end": 8.52
+    },
+    {
+      "word": "machine,",
+      "start": 8.52,
+      "end": 8.88
+    },
+    {
+      "word": "or",
+      "start": 9.12,
+      "end": 9.4
+    },
+    {
+      "word": "dedicated",
+      "start": 9.4,
+      "end": 9.68
+    },
+    {
+      "word": "branch",
+      "start": 9.68,
+      "end": 10.1
+    },
+    {
+      "word": "so",
+      "start": 10.1,
+      "end": 10.34
+    },
+    {
+      "word": "your",
+      "start": 10.34,
+      "end": 10.46
+    },
+    {
+      "word": "host",
+      "start": 10.46,
+      "end": 10.66
+    },
+    {
+      "word": "machine",
+      "start": 10.66,
+      "end": 10.86
+    },
+    {
+      "word": "stays",
+      "start": 10.86,
+      "end": 11.16
+    },
+    {
+      "word": "untouched.",
+      "start": 11.16,
+      "end": 11.68
+    },
+    {
+      "word": "Second,",
+      "start": 11.88,
+      "end": 12.48
+    },
+    {
+      "word": "they",
+      "start": 12.7,
+      "end": 12.94
+    },
+    {
+      "word": "restrict",
+      "start": 12.94,
+      "end": 13.18
+    },
+    {
+      "word": "file",
+      "start": 13.18,
+      "end": 13.48
+    },
+    {
+      "word": "system",
+      "start": 13.48,
+      "end": 13.7
+    },
+    {
+      "word": "paths",
+      "start": 13.7,
+      "end": 14.02
+    },
+    {
+      "word": "and",
+      "start": 14.02,
+      "end": 14.3
+    },
+    {
+      "word": "default",
+      "start": 14.3,
+      "end": 14.56
+    },
+    {
+      "word": "network",
+      "start": 14.56,
+      "end": 14.86
+    },
+    {
+      "word": "egress",
+      "start": 14.86,
+      "end": 15.28
+    },
+    {
+      "word": "so",
+      "start": 15.28,
+      "end": 15.54
+    },
+    {
+      "word": "stray",
+      "start": 15.54,
+      "end": 15.8
+    },
+    {
+      "word": "commands",
+      "start": 15.8,
+      "end": 16.1
+    },
+    {
+      "word": "cannot",
+      "start": 16.1,
+      "end": 16.38
+    },
+    {
+      "word": "scan",
+      "start": 16.38,
+      "end": 16.64
+    },
+    {
+      "word": "private",
+      "start": 16.64,
+      "end": 16.94
+    },
+    {
+      "word": "directories",
+      "start": 16.94,
+      "end": 17.56
+    },
+    {
+      "word": "or",
+      "start": 17.56,
+      "end": 17.64
+    },
+    {
+      "word": "phone",
+      "start": 17.64,
+      "end": 17.9
+    },
+    {
+      "word": "home",
+      "start": 17.9,
+      "end": 18.12
+    },
+    {
+      "word": "to",
+      "start": 18.12,
+      "end": 18.28
+    },
+    {
+      "word": "arbitrary",
+      "start": 18.28,
+      "end": 18.54
+    },
+    {
+      "word": "domains.",
+      "start": 18.54,
+      "end": 18.92
+    },
+    {
+      "word": "Third,",
+      "start": 19.38,
+      "end": 19.96
+    },
+    {
+      "word": "sensitive",
+      "start": 20.22,
+      "end": 20.64
+    },
+    {
+      "word": "credentials",
+      "start": 20.64,
+      "end": 20.98
+    },
+    {
+      "word": "live",
+      "start": 20.98,
+      "end": 21.3
+    },
+    {
+      "word": "outside",
+      "start": 21.3,
+      "end": 21.58
+    },
+    {
+      "word": "the",
+      "start": 21.58,
+      "end": 21.84
+    },
+    {
+      "word": "prompt",
+      "start": 21.84,
+      "end": 22.1
+    },
+    {
+      "word": "whenever",
+      "start": 22.1,
+      "end": 22.32
+    },
+    {
+      "word": "possible,",
+      "start": 22.32,
+      "end": 22.78
+    },
+    {
+      "word": "injected",
+      "start": 23.0,
+      "end": 23.36
+    },
+    {
+      "word": "only",
+      "start": 23.36,
+      "end": 23.68
+    },
+    {
+      "word": "by",
+      "start": 23.68,
+      "end": 23.92
+    },
+    {
+      "word": "trusted",
+      "start": 23.92,
+      "end": 24.16
+    },
+    {
+      "word": "proxies",
+      "start": 24.16,
+      "end": 24.66
+    },
+    {
+      "word": "at",
+      "start": 24.66,
+      "end": 24.74
+    },
+    {
+      "word": "the",
+      "start": 24.74,
+      "end": 24.82
+    },
+    {
+      "word": "moment",
+      "start": 24.82,
+      "end": 25.08
+    },
+    {
+      "word": "an",
+      "start": 25.08,
+      "end": 25.24
+    },
+    {
+      "word": "approved",
+      "start": 25.24,
+      "end": 25.42
+    },
+    {
+      "word": "call",
+      "start": 25.42,
+      "end": 25.72
+    },
+    {
+      "word": "actually",
+      "start": 25.72,
+      "end": 26.08
+    },
+    {
+      "word": "runs.",
+      "start": 26.08,
+      "end": 26.4
+    }
+  ]
+}
