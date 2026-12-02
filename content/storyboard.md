@@ -25,22 +25,24 @@
 
 | Chapter | ID | Paragraphs | Focus | Target Words | Est. Time |
 | --- | --- | --- | --- | ---: | ---: |
-| 01 — Hook | `01-hook` | 1 | Opening paradox & thesis | ~150 | ~0:51 |
+| 01 — Hook | `01-hook` | 1 | Opening paradox & thesis (25–45s, < 60s) | ~100 | ~0:34 |
 | 02 — Main Point | `02-main-point` | 2 | Core visual breakdown | ~250 | ~1:25 |
 | 03 — Outro | `03-outro` | 3 | Recap + Spokio Studio CTA | ~100 | ~0:34 |
-| **Total** | **3 chapters** | **3 paras** | **Replace with real chapters** | **~500** | **~2:50** |
+| **Total** | **3 chapters** | **3 paras** | **Replace with real chapters** | **~450** | **~2:35** |
 
 ---
 
 ## Chapter 01 — Hook (`01-hook`, paragraphs: 1)
 
-**Goal:** Open with a concrete hook or paradox, frame the core question, and establish the video's thesis. *(Optional: if you want the Spokio Studio brand wipe, mount `<BrandSting />` from `src/ui/BrandSting.tsx` as a normal `<Sequence>` beat inside `01-hook` — e.g., over a short spoken bridge line — without shifting the global timeline.)*
+**Goal:** Open with a concrete hook or paradox, frame the core question, and establish the video's thesis — aim for **25–45 seconds (~70–120 spoken words)** and keep it **under 60 seconds** so the brand sting lands early.
 
 - **Paragraph 1 — Opening Hook *(Spacious Thesis Beat)*:**
   - **Voiceover:** *"Welcome to this video. Replace this hook paragraph with your real opening narration."*
   - **Beat:** State the hook and showcase bundled fonts, SFX, music, and synced Whisper timing.
   - **Visuals:** Clean single-line `SectionTitle` (no redundant subtitle) + glowing thesis `Card` with handwritten `Caveat` note + 3-column `StatCallout` & `AnimatedNumber` strip.
   - **Motion & `cueFrame` cues:** On `"Replace"` → slide in thesis banner; on `"hook"` → `pop-in` SFX + stat cards; on `"narration"` → `chime-positive` SFX + handwritten annotation.
+
+> **Brand sting** — after `01-hook` · 2.0s · silent (no voiceover) · configured in `video.config.json → brandSting`
 
 ---
 

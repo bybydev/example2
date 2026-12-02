@@ -5,6 +5,7 @@ import { BackgroundMusic, VoiceoverTrack } from "./lib/audio";
 import { CaptionsOverlay } from "./lib/captions";
 import { chapterById, chapterClips, timeline } from "./lib/timeline";
 import { TOKENS } from "./theme/tokens";
+import { BrandStingLayer } from "./ui/BrandStingLayer";
 
 export type VideoProps = {
   showCaptions?: boolean;
@@ -34,6 +35,8 @@ export const Video: React.FC<VideoProps> = ({
           </Sequence>
         );
       })}
+      {/* Global, timeline-driven brand sting. Do not move into chapters or add offsets. */}
+      <BrandStingLayer />
       <VoiceoverTrack clips={timeline.clips} />
       <CaptionsOverlay clips={timeline.clips} enabled={showCaptions} />
     </AbsoluteFill>
@@ -59,6 +62,7 @@ export const ChapterPreview: React.FC<ChapterPreviewProps> = ({
     <AbsoluteFill style={{ backgroundColor: TOKENS.colors.background }}>
       <BackgroundMusic volume={musicVolume} startFrom={chapter.startFrame} />
       {Component ? <Component chapter={chapter} clips={clips} /> : null}
+      <BrandStingLayer offsetFrame={chapter.startFrame} />
       <VoiceoverTrack clips={clips} offsetFrame={chapter.startFrame} />
       <CaptionsOverlay
         clips={clips}

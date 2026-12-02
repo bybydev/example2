@@ -30,6 +30,19 @@ export type ChapterInfo = {
   paragraphs: number[];
 };
 
+export type BrandStingInfo = {
+  afterChapterId: string;
+  beforeChapterId: string;
+  startFrame: number;
+  durationInFrames: number;
+  exitOverlapFrames: number;
+  startSeconds: number;
+  durationSeconds: number;
+  sound: "bass" | "chime" | "none";
+  tagline: string;
+  volume: number;
+};
+
 export type TimelineData = {
   schemaVersion: number;
   slug: string;
@@ -41,9 +54,12 @@ export type TimelineData = {
   totalSeconds: number;
   chapters: ChapterInfo[];
   clips: ClipInfo[];
+  brandSting?: BrandStingInfo | null;
 };
 
 export const timeline = data as unknown as TimelineData;
+
+export const brandSting: BrandStingInfo | null = timeline.brandSting ?? null;
 
 export const chapterById = (id: string): ChapterInfo => {
   const chapter = timeline.chapters.find((item) => item.id === id);

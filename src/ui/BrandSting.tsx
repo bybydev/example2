@@ -28,6 +28,8 @@ export const BRAND_STING_DEFAULT_FRAMES = 60;
 export type BrandStingProps = {
   /** Total duration of the sting in frames (defaults to 60 = 2.0s at 30fps). */
   durationInFrames?: number;
+  /** Exit wipe duration in frames (matches `brandSting.exitOverlapFrames` in timeline.json). */
+  exitFrames?: number;
   /** Optional short uppercase tagline shown under the wordmark. */
   tagline?: string;
   /** Sonic sting style: friendly chime, deeper MKBHD-style bass thump, or silent. */
@@ -39,26 +41,30 @@ export type BrandStingProps = {
 /**
  * Reusable 2-second Spokio Studio brand sting.
  *
- * Drop inside a `<Sequence from={...} durationInFrames={60}>` anywhere in a chapter
- * (e.g., at the tail of `01-hook`) or preview standalone via the `BrandSting` composition.
+ * Do NOT mount manually inside chapters — mounted globally by `<BrandStingLayer />`
+ * in `src/Video.tsx` from `src/generated/timeline.json` (configured via
+ * `video.config.json -> brandSting`). Preview standalone via the `BrandSting` composition.
  * Follows the Spokio Studio brand guide: full mascot with clear space and no recoloring,
  * stretching, rotation, or drop shadows.
  */
 export const BrandSting: React.FC<BrandStingProps> = ({
   durationInFrames,
+  exitFrames,
   tagline,
   sound = "bass",
   volume = 0.32,
 }) => {
   const frame = useCurrentFrame();
-  const video = useVideoConfig();
-  const fps = video.fps;
-  const total = Math.max(36, Math.round(durationInFrames ?? video.durationInFrames ?? BRAND_STING_DEFAULT_FRAMES));
+  const { fps } = useVideoConfig();
+  const total = Math.max(36, Math.round(durationInFrames ?? BRAND_STING_DEFAULT_FRAMES));
 
   // Key transition windows
   const enterEnd = Math.min(12, Math.round(total * 0.2));
-  const exitDuration = Math.min(12, Math.round(total * 0.2));
-  const exitStart = Math.max(enterEnd + 16, total - exitDuration);
+  const defaultExit = Math.min(12, Math.round(total * 0.2));
+  const requestedExit =
+    exitFrames !== undefined && exitFrames > 0 ? Math.round(exitFrames) : defaultExit;
+  const exitDuration = Math.max(1, Math.min(requestedExit, Math.floor(total / 3)));
+  const exitStart = Math.min(total - 1, Math.max(enterEnd + 16, total - exitDuration));
 
   // Geometric wipe-in (left -> right curtain reveal) and wipe-out (left -> right exit)
   const enterWipe = interpolate(frame, [0, enterEnd], [0, 1], {
@@ -158,7 +164,12 @@ export const BrandSting: React.FC<BrandStingProps> = ({
               />
             </>
           )}
-          <Sfx name="swish" from={exitStart} durationInFrames={16} volume={volume * 0.75} />
+          <Sfx
+            name="swish"
+            from={exitStart}
+            durationInFrames={Math.max(1, total - exitStart)}
+            volume={volume * 0.75}
+          />
         </>
       ) : null}
 

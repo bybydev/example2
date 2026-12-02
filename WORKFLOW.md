@@ -24,13 +24,14 @@ Follow Steps 1 → 7 in order. Both human and AI can check off items (`- [x]`) a
 - **Instruction:**
   - Draft and refine `content/storyboard.md` collaboratively across as many rounds as needed until satisfied.
   - Define the video's target length (rule of thumb: **~175 words per finished minute** including clip/chapter padding) with a **Per-Chapter Word Budget Summary** table, audience, chapter breakdown, **drafted voiceover paragraph per beat** (so narration, pacing, and visuals are reviewed together as one source of truth), visual layout per beat (explicitly distinguishing **full-canvas busy illustration beats** with no top title chrome from **spacious thesis/checklist beats** with a concise single-line title), **16:9 ASCII layout wireframes** showing exact spatial composition for key scenes/archetypes, semantic color coding (`cyan`, `amber`, `emerald`, `rose`), planned **unique** single-word unhyphenated spoken cues for `cueFrame()` (avoiding spelled-out decimals, number ranges, or homophones like `sign`/`sine`), and intended SFX from `public/sfx/README.md`.
-  - If using `<BrandSting />` (`src/ui/BrandSting.tsx`), plan it as a **regular beat inside `01-hook`** (e.g., over a short spoken bridge line) rather than splicing a silent offset between chapters — keeping `timeline.json`, `subtitles.srt`, and `youtube-chapters.txt` 100% aligned.
+  - The Spokio brand sting is **enabled by default after `01-hook`** via `video.config.json → brandSting`. **Aim for 25–45 seconds (~70–120 spoken words) and keep `01-hook` under 60 seconds** so the sting lands early, and add a `> **Brand sting**` marker line between `01-hook` and the next chapter in `content/storyboard.md`. Do **not** draft any voiceover or bridge line for the sting (it is a silent timeline window).
   - Keep narration evergreen: never mention the video's length/runtime in the script (e.g., "in the next five minutes") and never tease or suggest a specific next video in a series at the end — both are dynamic and unstable. Instead, after the recap, close by asking viewers to like, subscribe, and leave a comment, thanking them for watching, and signing off with "see you in the next one."
   - Optionally run `mycli remotion doctor --storyboard` to verify word budget and cue uniqueness before human review.
 - **Input:** Video topic, research notes, target audience, and desired pacing.
 - **Output:** Approved `content/storyboard.md`.
 - **Pass condition:**
   - [ ] Every chapter has clear goals, drafted voiceover text per beat, varied full-canvas visual beats (with 16:9 ASCII layout wireframes for key beats/archetypes, not repetitive slide decks), and cue/SFX notes.
+  - [ ] Hook chapter (`01-hook`) is tight before the brand sting — target 25–45s (~70–120 words) and under 60 seconds (checked by `mycli remotion doctor --storyboard`).
   - [ ] Human explicitly approves `content/storyboard.md` to proceed to Step 2.
 
 ### Step 2 — Configure Video & Extract TTS-Friendly Narration Script
@@ -44,6 +45,7 @@ Follow Steps 1 → 7 in order. Both human and AI can check off items (`- [x]`) a
 - **Pass condition:**
   - [ ] Every chapter in `video.config.json` has a unique kebab-case `id` and contiguous 1-based `paragraphs` with no gaps or overlaps.
   - [ ] Paragraph count in `content/voiceover.md` exactly matches the total paragraphs referenced in `video.config.json`, stays aligned with `content/storyboard.md`, and contains all planned `cueFrame()` words in sequential order.
+  - [ ] `brandSting` in `video.config.json` matches the storyboard marker (or is explicitly disabled with `"enabled": false`).
 
 ### Step 3 — Sync Voiceover, Whisper Timings, Timeline & SRT
 - **Owner:** Both (AI + Human) — **AI must ask the human for permission before running** *(uses a Colab GPU session)*
@@ -76,7 +78,7 @@ Follow Steps 1 → 7 in order. Both human and AI can check off items (`- [x]`) a
     - Diagrams: `src/ui/diagrams.tsx` (`NodeBox`, `CodePanel`, `CheckRow`, `SvgLink`, `SvgPacket`, `SvgPathDraw`)
     - Timing & motion: `src/ui/motion.ts` (`clipRange`, `cueFrame`, `sceneWindow`, `fadeIn`, `progressBetween`, `springAt`, `slideUpStyle`, `stagger`, `pulse`)
     - Audio & SFX: `src/lib/audio.tsx` (`<Sfx name="..." from={cueFrame(...)} />`, `<BackgroundMusic />`) and `public/sfx/README.md`
-  - Keep `src/Video.tsx` wired with `<BackgroundMusic />`, `<VoiceoverTrack />`, and `<CaptionsOverlay />` (captions stay off by default in favor of `content/subtitles.srt`).
+  - Keep `src/Video.tsx` wired with `<BackgroundMusic />`, `<BrandStingLayer />`, `<VoiceoverTrack />`, and `<CaptionsOverlay />` (captions stay off by default in favor of `content/subtitles.srt`). **Never** mount `<BrandSting />` manually inside any chapter; make sure `brandSting.afterChapter` ends on a calm `{ keepAtEnd: true }` beat and skip transition whoosh/swish SFX on the boundary into the next chapter.
 - **Input:** `content/storyboard.md`, `src/generated/timeline.json`, `public/sfx/README.md`, `public/fonts/README.md`.
 - **Output:** Implemented `src/chapters/<id>/index.tsx` files and updated `src/chapters/index.ts` (plus `src/Video.tsx` / `src/Root.tsx` if adjusting `musicVolume` or `showCaptions`).
 - **Pass condition:**
@@ -118,7 +120,7 @@ Follow Steps 1 → 7 in order. Both human and AI can check off items (`- [x]`) a
 - **Input:** Completed workspace files (`video.config.json`, `content/`, `public/`, `src/`).
 - **Output:** Clean `mycli remotion doctor` health report and committed workspace.
 - **Pass condition:**
-  - [ ] `mycli remotion doctor` exits with 0 errors and no unresolved warnings.
+  - [ ] `mycli remotion doctor` exits with 0 errors and no unresolved warnings (including `Brand sting: ... (in sync)` when enabled).
   - [ ] All source code and required generated assets are committed.
 
 ---

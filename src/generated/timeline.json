@@ -5,17 +5,17 @@
   "fps": 30,
   "width": 1920,
   "height": 1080,
-  "totalFrames": 695,
-  "totalSeconds": 23.167,
+  "totalFrames": 725,
+  "totalSeconds": 24.167,
   "chapters": [
     {
       "id": "01-hook",
       "compositionId": "Chapter01Hook",
       "title": "Hook",
       "startFrame": 0,
-      "durationInFrames": 177,
+      "durationInFrames": 207,
       "startSeconds": 0.0,
-      "durationSeconds": 5.9,
+      "durationSeconds": 6.9,
       "paragraphs": [
         1
       ]
@@ -24,9 +24,9 @@
       "id": "02-main-point",
       "compositionId": "Chapter02MainPoint",
       "title": "Main Point",
-      "startFrame": 177,
+      "startFrame": 207,
       "durationInFrames": 296,
-      "startSeconds": 5.9,
+      "startSeconds": 6.9,
       "durationSeconds": 9.867,
       "paragraphs": [
         2
@@ -36,9 +36,9 @@
       "id": "03-outro",
       "compositionId": "Chapter03Outro",
       "title": "Outro",
-      "startFrame": 473,
+      "startFrame": 503,
       "durationInFrames": 222,
-      "startSeconds": 15.767,
+      "startSeconds": 16.767,
       "durationSeconds": 7.4,
       "paragraphs": [
         3
@@ -127,7 +127,7 @@
     {
       "paragraph": 2,
       "chapterId": "02-main-point",
-      "startFrame": 177,
+      "startFrame": 207,
       "durationInFrames": 278,
       "leadFrames": 9,
       "voiceFrames": 257,
@@ -275,7 +275,7 @@
     {
       "paragraph": 3,
       "chapterId": "03-outro",
-      "startFrame": 473,
+      "startFrame": 503,
       "durationInFrames": 222,
       "leadFrames": 9,
       "voiceFrames": 201,
@@ -405,5 +405,17 @@
         }
       ]
     }
-  ]
+  ],
+  "brandSting": {
+    "afterChapterId": "01-hook",
+    "beforeChapterId": "02-main-point",
+    "startFrame": 159,
+    "durationInFrames": 60,
+    "exitOverlapFrames": 12,
+    "startSeconds": 5.3,
+    "durationSeconds": 2.0,
+    "sound": "bass",
+    "tagline": "",
+    "volume": 0.32
+  }
 }

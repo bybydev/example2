@@ -61,7 +61,6 @@ export const MainPointChapter: React.FC<ChapterComponentProps> = ({ chapter, cli
 
   return (
     <Stage chapterIndex="02" chapterTitle={chapter.title} tone="amber">
-      <Sfx name="whoosh-fast" from={beat.start} volume={0.25} />
       <Sfx name="slide" from={splitCue} volume={0.24} />
       <Sfx name="magnetic-snap" from={mapsCue} volume={0.3} />
       <Sfx name="data-blip" from={voiceoverCue} volume={0.28} />

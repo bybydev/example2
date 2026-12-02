@@ -25,8 +25,8 @@
 
 Chapters:
 00:00 Hook
-00:06 Main Point
-00:16 Outro
+00:07 Main Point
+00:17 Outro
 
 Key Takeaways:
 • <Takeaway 1>
