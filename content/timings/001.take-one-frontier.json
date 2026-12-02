@@ -1,521 +1,498 @@
 {
   "audio": "001.take-one-frontier.mp3",
   "paragraph": 1,
-  "text": "Take one frontier language model, hand it a real coding task, and plug it into two different agent setups. One setup loops in circles and breaks the build. The other navigates an unfamiliar repository, edits five files, runs the test suite, and ships a working patch. Same weights, same intelligence, completely different outcome. The difference was never the neural network inside the API call. Everything came down to the software wrapped around it. Engineers call that surrounding runtime an agent harness.",
-  "transcript": "Take one frontier language model, hand it a real coding task, and plug it into two different agent setups. One setup loops and circles and breaks the build. The other navigates an unfamiliar repository, edits five files, runs the test suite, and ships a working patch. Same weights, same intelligence, completely different outcome. The difference was never the neural network inside the API call. Everything came down to the software wrapped around it. Engineers call that surrounding runtime and agent harness.",
+  "text": "Take one frontier language model, hand it a real coding task, and plug it into two different agent setups. One setup loops endlessly and breaks the build. The other navigates an unfamiliar repository, edits five files, runs the test suite, and ships a working patch. Same weights, same intelligence, completely different outcome. The difference was never the neural network inside the API call. Everything came down to the software wrapped around it. Engineers call that surrounding runtime the agent harness.",
+  "transcript": "Take one frontier language model, hand it a real coding task, and plug it into two different agent setups. One setup loops endlessly and breaks the build. The other navigates an unfamiliar repository, edits five files, runs the test suite, and ships a working patch. Same weights, same intelligence, completely different outcome. The difference was never the neural network inside the API call. Everything came down to the software wrapped around it. Engineers call that surrounding runtime the agent harness.",
   "model": "large-v3",
   "attempts": [
     {
       "model": "large-v3",
-      "failed": 2
+      "failed": 0
     }
   ],
-  "duration": 27.44,
-  "failed_words": 2,
-  "failures": [
-    {
-      "index": 22,
-      "word": "in",
-      "match": "approx",
-      "heard": "and",
-      "start": 6.44
-    },
-    {
-      "index": 78,
-      "word": "an",
-      "match": "approx",
-      "heard": "and",
-      "start": 26.02
-    }
-  ],
+  "duration": 25.04,
+  "failed_words": 0,
+  "failures": [],
   "extra_heard": [],
   "words": [
     {
       "word": "Take",
       "start": 0.0,
-      "end": 0.28,
+      "end": 0.26,
       "match": "exact"
     },
     {
       "word": "one",
-      "start": 0.28,
-      "end": 0.46,
+      "start": 0.26,
+      "end": 0.5,
       "match": "exact"
     },
     {
       "word": "frontier",
-      "start": 0.46,
-      "end": 0.8,
+      "start": 0.5,
+      "end": 0.88,
       "match": "exact"
     },
     {
       "word": "language",
-      "start": 0.8,
-      "end": 1.04,
+      "start": 0.88,
+      "end": 1.18,
       "match": "exact"
     },
     {
       "word": "model,",
-      "start": 1.04,
-      "end": 1.4,
+      "start": 1.18,
+      "end": 1.56,
       "match": "exact"
     },
     {
       "word": "hand",
-      "start": 1.6,
-      "end": 1.92,
+      "start": 1.74,
+      "end": 1.94,
       "match": "exact"
     },
     {
       "word": "it",
-      "start": 1.92,
-      "end": 2.06,
+      "start": 1.94,
+      "end": 2.1,
       "match": "exact"
     },
     {
       "word": "a",
-      "start": 2.06,
-      "end": 2.16,
+      "start": 2.1,
+      "end": 2.2,
       "match": "exact"
     },
     {
       "word": "real",
-      "start": 2.16,
-      "end": 2.26,
+      "start": 2.2,
+      "end": 2.36,
       "match": "exact"
     },
     {
       "word": "coding",
-      "start": 2.26,
-      "end": 2.5,
+      "start": 2.36,
+      "end": 2.62,
       "match": "exact"
     },
     {
       "word": "task,",
-      "start": 2.5,
-      "end": 2.86,
+      "start": 2.62,
+      "end": 2.92,
       "match": "exact"
     },
     {
       "word": "and",
-      "start": 3.04,
-      "end": 3.22,
+      "start": 3.14,
+      "end": 3.24,
       "match": "exact"
     },
     {
       "word": "plug",
-      "start": 3.22,
-      "end": 3.44,
+      "start": 3.24,
+      "end": 3.42,
       "match": "exact"
     },
     {
       "word": "it",
-      "start": 3.44,
-      "end": 3.54,
+      "start": 3.42,
+      "end": 3.52,
       "match": "exact"
     },
     {
       "word": "into",
-      "start": 3.54,
-      "end": 3.72,
+      "start": 3.52,
+      "end": 3.7,
       "match": "exact"
     },
     {
       "word": "two",
-      "start": 3.72,
-      "end": 4.0,
+      "start": 3.7,
+      "end": 3.92,
       "match": "exact"
     },
     {
       "word": "different",
-      "start": 4.0,
-      "end": 4.34,
+      "start": 3.92,
+      "end": 4.2,
       "match": "exact"
     },
     {
       "word": "agent",
-      "start": 4.34,
-      "end": 4.58,
+      "start": 4.2,
+      "end": 4.44,
       "match": "exact"
     },
     {
       "word": "setups.",
-      "start": 4.58,
-      "end": 4.88,
+      "start": 4.44,
+      "end": 4.72,
       "match": "exact"
     },
     {
       "word": "One",
-      "start": 5.42,
-      "end": 5.94,
+      "start": 5.06,
+      "end": 5.54,
       "match": "exact"
     },
     {
       "word": "setup",
-      "start": 5.94,
-      "end": 6.2,
+      "start": 5.54,
+      "end": 5.82,
       "match": "exact"
     },
     {
       "word": "loops",
-      "start": 6.2,
+      "start": 5.82,
+      "end": 6.04,
+      "match": "exact"
+    },
+    {
+      "word": "endlessly",
+      "start": 6.04,
       "end": 6.44,
       "match": "exact"
     },
     {
-      "word": "in",
-      "start": 6.44,
-      "end": 6.64,
-      "match": "approx",
-      "heard": "and"
-    },
-    {
-      "word": "circles",
-      "start": 6.64,
-      "end": 6.96,
-      "match": "exact"
-    },
-    {
       "word": "and",
-      "start": 6.96,
-      "end": 7.18,
+      "start": 6.44,
+      "end": 6.8,
       "match": "exact"
     },
     {
       "word": "breaks",
-      "start": 7.18,
-      "end": 7.34,
+      "start": 6.8,
+      "end": 6.96,
       "match": "exact"
     },
     {
       "word": "the",
-      "start": 7.34,
-      "end": 7.56,
+      "start": 6.96,
+      "end": 7.2,
       "match": "exact"
     },
     {
       "word": "build.",
-      "start": 7.56,
-      "end": 7.78,
+      "start": 7.2,
+      "end": 7.4,
       "match": "exact"
     },
     {
       "word": "The",
-      "start": 7.98,
-      "end": 8.38,
+      "start": 7.58,
+      "end": 7.92,
       "match": "exact"
     },
     {
       "word": "other",
-      "start": 8.38,
-      "end": 8.56,
+      "start": 7.92,
+      "end": 8.1,
       "match": "exact"
     },
     {
       "word": "navigates",
-      "start": 8.56,
-      "end": 9.12,
+      "start": 8.1,
+      "end": 8.64,
       "match": "exact"
     },
     {
       "word": "an",
-      "start": 9.12,
-      "end": 9.22,
+      "start": 8.64,
+      "end": 8.72,
       "match": "exact"
     },
     {
       "word": "unfamiliar",
-      "start": 9.22,
-      "end": 9.56,
+      "start": 8.72,
+      "end": 9.02,
       "match": "exact"
     },
     {
       "word": "repository,",
-      "start": 9.56,
-      "end": 10.06,
+      "start": 9.02,
+      "end": 9.54,
       "match": "exact"
     },
     {
       "word": "edits",
-      "start": 10.56,
-      "end": 10.86,
+      "start": 9.98,
+      "end": 10.22,
       "match": "exact"
     },
     {
       "word": "five",
-      "start": 10.86,
-      "end": 11.1,
+      "start": 10.22,
+      "end": 10.42,
       "match": "exact"
     },
     {
       "word": "files,",
-      "start": 11.1,
-      "end": 11.58,
+      "start": 10.42,
+      "end": 10.88,
       "match": "exact"
     },
     {
       "word": "runs",
-      "start": 11.8,
-      "end": 12.02,
+      "start": 11.06,
+      "end": 11.3,
       "match": "exact"
     },
     {
       "word": "the",
-      "start": 12.02,
-      "end": 12.2,
+      "start": 11.3,
+      "end": 11.46,
       "match": "exact"
     },
     {
       "word": "test",
-      "start": 12.2,
-      "end": 12.38,
+      "start": 11.46,
+      "end": 11.64,
       "match": "exact"
     },
     {
       "word": "suite,",
-      "start": 12.38,
-      "end": 12.58,
+      "start": 11.64,
+      "end": 11.86,
       "match": "exact"
     },
     {
       "word": "and",
-      "start": 12.74,
-      "end": 12.9,
+      "start": 12.02,
+      "end": 12.16,
       "match": "exact"
     },
     {
       "word": "ships",
-      "start": 12.9,
-      "end": 13.08,
+      "start": 12.16,
+      "end": 12.34,
       "match": "exact"
     },
     {
       "word": "a",
-      "start": 13.08,
-      "end": 13.2,
+      "start": 12.34,
+      "end": 12.48,
       "match": "exact"
     },
     {
       "word": "working",
-      "start": 13.2,
-      "end": 13.4,
+      "start": 12.48,
+      "end": 12.66,
       "match": "exact"
     },
     {
       "word": "patch.",
-      "start": 13.4,
-      "end": 13.66,
+      "start": 12.66,
+      "end": 12.92,
       "match": "exact"
     },
     {
       "word": "Same",
-      "start": 13.98,
-      "end": 14.48,
+      "start": 13.22,
+      "end": 13.58,
       "match": "exact"
     },
     {
       "word": "weights,",
-      "start": 14.48,
-      "end": 14.76,
+      "start": 13.58,
+      "end": 13.86,
       "match": "exact"
     },
     {
       "word": "same",
-      "start": 14.96,
-      "end": 15.26,
+      "start": 14.02,
+      "end": 14.24,
       "match": "exact"
     },
     {
       "word": "intelligence,",
-      "start": 15.26,
-      "end": 15.72,
+      "start": 14.24,
+      "end": 14.66,
       "match": "exact"
     },
     {
       "word": "completely",
-      "start": 15.96,
-      "end": 16.26,
+      "start": 14.92,
+      "end": 15.22,
       "match": "exact"
     },
     {
       "word": "different",
-      "start": 16.26,
-      "end": 16.54,
+      "start": 15.22,
+      "end": 15.52,
       "match": "exact"
     },
     {
       "word": "outcome.",
-      "start": 16.54,
-      "end": 16.86,
+      "start": 15.52,
+      "end": 15.82,
       "match": "exact"
     },
     {
       "word": "The",
-      "start": 18.34,
-      "end": 18.86,
+      "start": 16.5,
+      "end": 16.98,
       "match": "exact"
     },
     {
       "word": "difference",
-      "start": 18.86,
-      "end": 19.14,
+      "start": 16.98,
+      "end": 17.24,
       "match": "exact"
     },
     {
       "word": "was",
-      "start": 19.14,
-      "end": 19.38,
+      "start": 17.24,
+      "end": 17.46,
       "match": "exact"
     },
     {
       "word": "never",
-      "start": 19.38,
-      "end": 19.64,
+      "start": 17.46,
+      "end": 17.68,
       "match": "exact"
     },
     {
       "word": "the",
-      "start": 19.64,
-      "end": 19.8,
+      "start": 17.68,
+      "end": 17.84,
       "match": "exact"
     },
     {
       "word": "neural",
-      "start": 19.8,
-      "end": 19.96,
+      "start": 17.84,
+      "end": 18.0,
       "match": "exact"
     },
     {
       "word": "network",
-      "start": 19.96,
-      "end": 20.28,
+      "start": 18.0,
+      "end": 18.32,
       "match": "exact"
     },
     {
       "word": "inside",
-      "start": 20.28,
-      "end": 20.6,
+      "start": 18.32,
+      "end": 18.62,
       "match": "exact"
     },
     {
       "word": "the",
-      "start": 20.6,
-      "end": 20.86,
+      "start": 18.62,
+      "end": 18.86,
       "match": "exact"
     },
     {
       "word": "API",
-      "start": 20.86,
-      "end": 21.12,
+      "start": 18.86,
+      "end": 19.1,
       "match": "exact"
     },
     {
       "word": "call.",
-      "start": 21.12,
-      "end": 21.44,
+      "start": 19.1,
+      "end": 19.42,
       "match": "exact"
     },
     {
       "word": "Everything",
-      "start": 21.62,
-      "end": 22.02,
+      "start": 19.62,
+      "end": 20.1,
       "match": "exact"
     },
     {
       "word": "came",
-      "start": 22.02,
-      "end": 22.3,
+      "start": 20.1,
+      "end": 20.36,
       "match": "exact"
     },
     {
       "word": "down",
-      "start": 22.3,
-      "end": 22.54,
+      "start": 20.36,
+      "end": 20.58,
       "match": "exact"
     },
     {
       "word": "to",
-      "start": 22.54,
-      "end": 22.68,
+      "start": 20.58,
+      "end": 20.72,
       "match": "exact"
     },
     {
       "word": "the",
-      "start": 22.68,
-      "end": 22.74,
+      "start": 20.72,
+      "end": 20.82,
       "match": "exact"
     },
     {
       "word": "software",
-      "start": 22.74,
-      "end": 23.1,
+      "start": 20.82,
+      "end": 21.14,
       "match": "exact"
     },
     {
       "word": "wrapped",
-      "start": 23.1,
-      "end": 23.38,
+      "start": 21.14,
+      "end": 21.44,
       "match": "exact"
     },
     {
       "word": "around",
-      "start": 23.38,
-      "end": 23.64,
+      "start": 21.44,
+      "end": 21.7,
       "match": "exact"
     },
     {
       "word": "it.",
-      "start": 23.64,
-      "end": 23.9,
+      "start": 21.7,
+      "end": 21.9,
       "match": "exact"
     },
     {
       "word": "Engineers",
-      "start": 24.1,
-      "end": 24.62,
+      "start": 22.12,
+      "end": 22.6,
       "match": "exact"
     },
     {
       "word": "call",
-      "start": 24.62,
-      "end": 24.98,
+      "start": 22.6,
+      "end": 22.86,
       "match": "exact"
     },
     {
       "word": "that",
-      "start": 24.98,
-      "end": 25.22,
+      "start": 22.86,
+      "end": 23.08,
       "match": "exact"
     },
     {
       "word": "surrounding",
-      "start": 25.22,
-      "end": 25.64,
+      "start": 23.08,
+      "end": 23.38,
       "match": "exact"
     },
     {
       "word": "runtime",
-      "start": 25.64,
-      "end": 26.02,
+      "start": 23.38,
+      "end": 23.72,
       "match": "exact"
     },
     {
-      "word": "an",
-      "start": 26.02,
-      "end": 26.42,
-      "match": "approx",
-      "heard": "and"
+      "word": "the",
+      "start": 23.72,
+      "end": 24.06,
+      "match": "exact"
     },
     {
       "word": "agent",
-      "start": 26.42,
-      "end": 26.68,
+      "start": 24.06,
+      "end": 24.28,
       "match": "exact"
     },
     {
       "word": "harness.",
-      "start": 26.68,
-      "end": 26.96,
+      "start": 24.28,
+      "end": 24.54,
       "match": "exact"
     }
   ],
@@ -523,407 +500,402 @@
     {
       "word": "Take",
       "start": 0.0,
-      "end": 0.28
+      "end": 0.26
     },
     {
       "word": "one",
-      "start": 0.28,
-      "end": 0.46
+      "start": 0.26,
+      "end": 0.5
     },
     {
       "word": "frontier",
-      "start": 0.46,
-      "end": 0.8
+      "start": 0.5,
+      "end": 0.88
     },
     {
       "word": "language",
-      "start": 0.8,
-      "end": 1.04
+      "start": 0.88,
+      "end": 1.18
     },
     {
       "word": "model,",
-      "start": 1.04,
-      "end": 1.4
+      "start": 1.18,
+      "end": 1.56
     },
     {
       "word": "hand",
-      "start": 1.6,
-      "end": 1.92
+      "start": 1.74,
+      "end": 1.94
     },
     {
       "word": "it",
-      "start": 1.92,
-      "end": 2.06
+      "start": 1.94,
+      "end": 2.1
     },
     {
       "word": "a",
-      "start": 2.06,
-      "end": 2.16
+      "start": 2.1,
+      "end": 2.2
     },
     {
       "word": "real",
-      "start": 2.16,
-      "end": 2.26
+      "start": 2.2,
+      "end": 2.36
     },
     {
       "word": "coding",
-      "start": 2.26,
-      "end": 2.5
+      "start": 2.36,
+      "end": 2.62
     },
     {
       "word": "task,",
-      "start": 2.5,
-      "end": 2.86
+      "start": 2.62,
+      "end": 2.92
     },
     {
       "word": "and",
-      "start": 3.04,
-      "end": 3.22
+      "start": 3.14,
+      "end": 3.24
     },
     {
       "word": "plug",
-      "start": 3.22,
-      "end": 3.44
+      "start": 3.24,
+      "end": 3.42
     },
     {
       "word": "it",
-      "start": 3.44,
-      "end": 3.54
+      "start": 3.42,
+      "end": 3.52
     },
     {
       "word": "into",
-      "start": 3.54,
-      "end": 3.72
+      "start": 3.52,
+      "end": 3.7
     },
     {
       "word": "two",
-      "start": 3.72,
-      "end": 4.0
+      "start": 3.7,
+      "end": 3.92
     },
     {
       "word": "different",
-      "start": 4.0,
-      "end": 4.34
+      "start": 3.92,
+      "end": 4.2
     },
     {
       "word": "agent",
-      "start": 4.34,
-      "end": 4.58
+      "start": 4.2,
+      "end": 4.44
     },
     {
       "word": "setups.",
-      "start": 4.58,
-      "end": 4.88
+      "start": 4.44,
+      "end": 4.72
     },
     {
       "word": "One",
-      "start": 5.42,
-      "end": 5.94
+      "start": 5.06,
+      "end": 5.54
     },
     {
       "word": "setup",
-      "start": 5.94,
-      "end": 6.2
+      "start": 5.54,
+      "end": 5.82
     },
     {
       "word": "loops",
-      "start": 6.2,
+      "start": 5.82,
+      "end": 6.04
+    },
+    {
+      "word": "endlessly",
+      "start": 6.04,
       "end": 6.44
     },
     {
       "word": "and",
       "start": 6.44,
-      "end": 6.64
-    },
-    {
-      "word": "circles",
-      "start": 6.64,
-      "end": 6.96
-    },
-    {
-      "word": "and",
-      "start": 6.96,
-      "end": 7.18
+      "end": 6.8
     },
     {
       "word": "breaks",
-      "start": 7.18,
-      "end": 7.34
+      "start": 6.8,
+      "end": 6.96
     },
     {
       "word": "the",
-      "start": 7.34,
-      "end": 7.56
+      "start": 6.96,
+      "end": 7.2
     },
     {
       "word": "build.",
-      "start": 7.56,
-      "end": 7.78
+      "start": 7.2,
+      "end": 7.4
     },
     {
       "word": "The",
-      "start": 7.98,
-      "end": 8.38
+      "start": 7.58,
+      "end": 7.92
     },
     {
       "word": "other",
-      "start": 8.38,
-      "end": 8.56
+      "start": 7.92,
+      "end": 8.1
     },
     {
       "word": "navigates",
-      "start": 8.56,
-      "end": 9.12
+      "start": 8.1,
+      "end": 8.64
     },
     {
       "word": "an",
-      "start": 9.12,
-      "end": 9.22
+      "start": 8.64,
+      "end": 8.72
     },
     {
       "word": "unfamiliar",
-      "start": 9.22,
-      "end": 9.56
+      "start": 8.72,
+      "end": 9.02
     },
     {
       "word": "repository,",
-      "start": 9.56,
-      "end": 10.06
+      "start": 9.02,
+      "end": 9.54
     },
     {
       "word": "edits",
-      "start": 10.56,
-      "end": 10.86
+      "start": 9.98,
+      "end": 10.22
     },
     {
       "word": "five",
-      "start": 10.86,
-      "end": 11.1
+      "start": 10.22,
+      "end": 10.42
     },
     {
       "word": "files,",
-      "start": 11.1,
-      "end": 11.58
+      "start": 10.42,
+      "end": 10.88
     },
     {
       "word": "runs",
-      "start": 11.8,
-      "end": 12.02
+      "start": 11.06,
+      "end": 11.3
     },
     {
       "word": "the",
-      "start": 12.02,
-      "end": 12.2
+      "start": 11.3,
+      "end": 11.46
     },
     {
       "word": "test",
-      "start": 12.2,
-      "end": 12.38
+      "start": 11.46,
+      "end": 11.64
     },
     {
       "word": "suite,",
-      "start": 12.38,
-      "end": 12.58
+      "start": 11.64,
+      "end": 11.86
     },
     {
       "word": "and",
-      "start": 12.74,
-      "end": 12.9
+      "start": 12.02,
+      "end": 12.16
     },
     {
       "word": "ships",
-      "start": 12.9,
-      "end": 13.08
+      "start": 12.16,
+      "end": 12.34
     },
     {
       "word": "a",
-      "start": 13.08,
-      "end": 13.2
+      "start": 12.34,
+      "end": 12.48
     },
     {
       "word": "working",
-      "start": 13.2,
-      "end": 13.4
+      "start": 12.48,
+      "end": 12.66
     },
     {
       "word": "patch.",
-      "start": 13.4,
-      "end": 13.66
+      "start": 12.66,
+      "end": 12.92
     },
     {
       "word": "Same",
-      "start": 13.98,
-      "end": 14.48
+      "start": 13.22,
+      "end": 13.58
     },
     {
       "word": "weights,",
-      "start": 14.48,
-      "end": 14.76
+      "start": 13.58,
+      "end": 13.86
     },
     {
       "word": "same",
-      "start": 14.96,
-      "end": 15.26
+      "start": 14.02,
+      "end": 14.24
     },
     {
       "word": "intelligence,",
-      "start": 15.26,
-      "end": 15.72
+      "start": 14.24,
+      "end": 14.66
     },
     {
       "word": "completely",
-      "start": 15.96,
-      "end": 16.26
+      "start": 14.92,
+      "end": 15.22
     },
     {
       "word": "different",
-      "start": 16.26,
-      "end": 16.54
+      "start": 15.22,
+      "end": 15.52
     },
     {
       "word": "outcome.",
-      "start": 16.54,
-      "end": 16.86
+      "start": 15.52,
+      "end": 15.82
     },
     {
       "word": "The",
-      "start": 18.34,
-      "end": 18.86
+      "start": 16.5,
+      "end": 16.98
     },
     {
       "word": "difference",
-      "start": 18.86,
-      "end": 19.14
+      "start": 16.98,
+      "end": 17.24
     },
     {
       "word": "was",
-      "start": 19.14,
-      "end": 19.38
+      "start": 17.24,
+      "end": 17.46
     },
     {
       "word": "never",
-      "start": 19.38,
-      "end": 19.64
+      "start": 17.46,
+      "end": 17.68
     },
     {
       "word": "the",
-      "start": 19.64,
-      "end": 19.8
+      "start": 17.68,
+      "end": 17.84
     },
     {
       "word": "neural",
-      "start": 19.8,
-      "end": 19.96
+      "start": 17.84,
+      "end": 18.0
     },
     {
       "word": "network",
-      "start": 19.96,
-      "end": 20.28
+      "start": 18.0,
+      "end": 18.32
     },
     {
       "word": "inside",
-      "start": 20.28,
-      "end": 20.6
+      "start": 18.32,
+      "end": 18.62
     },
     {
       "word": "the",
-      "start": 20.6,
-      "end": 20.86
+      "start": 18.62,
+      "end": 18.86
     },
     {
       "word": "API",
-      "start": 20.86,
-      "end": 21.12
+      "start": 18.86,
+      "end": 19.1
     },
     {
       "word": "call.",
-      "start": 21.12,
-      "end": 21.44
+      "start": 19.1,
+      "end": 19.42
     },
     {
       "word": "Everything",
-      "start": 21.62,
-      "end": 22.02
+      "start": 19.62,
+      "end": 20.1
     },
     {
       "word": "came",
-      "start": 22.02,
-      "end": 22.3
+      "start": 20.1,
+      "end": 20.36
     },
     {
       "word": "down",
-      "start": 22.3,
-      "end": 22.54
+      "start": 20.36,
+      "end": 20.58
     },
     {
       "word": "to",
-      "start": 22.54,
-      "end": 22.68
+      "start": 20.58,
+      "end": 20.72
     },
     {
       "word": "the",
-      "start": 22.68,
-      "end": 22.74
+      "start": 20.72,
+      "end": 20.82
     },
     {
       "word": "software",
-      "start": 22.74,
-      "end": 23.1
+      "start": 20.82,
+      "end": 21.14
     },
     {
       "word": "wrapped",
-      "start": 23.1,
-      "end": 23.38
+      "start": 21.14,
+      "end": 21.44
     },
     {
       "word": "around",
-      "start": 23.38,
-      "end": 23.64
+      "start": 21.44,
+      "end": 21.7
     },
     {
       "word": "it.",
-      "start": 23.64,
-      "end": 23.9
+      "start": 21.7,
+      "end": 21.9
     },
     {
       "word": "Engineers",
-      "start": 24.1,
-      "end": 24.62
+      "start": 22.12,
+      "end": 22.6
     },
     {
       "word": "call",
-      "start": 24.62,
-      "end": 24.98
+      "start": 22.6,
+      "end": 22.86
     },
     {
       "word": "that",
-      "start": 24.98,
-      "end": 25.22
+      "start": 22.86,
+      "end": 23.08
     },
     {
       "word": "surrounding",
-      "start": 25.22,
-      "end": 25.64
+      "start": 23.08,
+      "end": 23.38
     },
     {
       "word": "runtime",
-      "start": 25.64,
-      "end": 26.02
+      "start": 23.38,
+      "end": 23.72
     },
     {
-      "word": "and",
-      "start": 26.02,
-      "end": 26.42
+      "word": "the",
+      "start": 23.72,
+      "end": 24.06
     },
     {
       "word": "agent",
-      "start": 26.42,
-      "end": 26.68
+      "start": 24.06,
+      "end": 24.28
     },
     {
       "word": "harness.",
-      "start": 26.68,
-      "end": 26.96
+      "start": 24.28,
+      "end": 24.54
     }
   ]
 }

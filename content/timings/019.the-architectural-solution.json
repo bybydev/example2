@@ -1,495 +1,492 @@
 {
   "audio": "019.the-architectural-solution.mp3",
   "paragraph": 19,
-  "text": "The architectural solution is context isolation through sub-agents. Instead of doing noisy research inside the main conversation, the coordinator harness spawns a focused worker with a brand new context window and a narrow slice of tools. One worker can search the codebase read only, another can diagnose a failing build, and a third can audit security edge cases in parallel. Each sub-agent absorbs its own messy intermediate steps inside an isolated bubble, protecting the coordinator from token pollution.",
-  "transcript": "The architectural solution is context isolation through subagents. Instead of doing noisy research inside the main conversation, the coordinator harness spawns a focused worker with a brand new context window and a narrow slice of tools. One worker can search the codebase red only, another can diagnose a failing build, and a third can audit security edge cases in parallel. Each subagent absorbs its own messy intermediate steps inside an isolated bubble, protecting the coordinator from token pollution.",
+  "text": "The architectural solution is context isolation through sub-agents. Instead of doing noisy research inside the main conversation, the coordinator harness spawns a focused worker with a brand new context window and a narrow slice of tools. One worker can inspect the codebase without write access, another can diagnose a failing build, and a third can audit security edge cases in parallel. Each sub-agent absorbs its own messy intermediate steps inside an isolated bubble, protecting the coordinator from token pollution.",
+  "transcript": "The architectural solution is context isolation through subagents. Instead of doing noisy research inside the main conversation, the coordinator harness spawns a focused worker with a brand new context window and a narrow slice of tools. One worker can inspect the codebase without write access, another can diagnose a failing build, and a third can audit security edge cases in parallel. Each subagent absorbs its own messy intermediate steps inside an isolated bubble, protecting the coordinator from token pollution.",
   "model": "large-v3",
   "attempts": [
     {
       "model": "large-v3",
-      "failed": 1
+      "failed": 0
     }
   ],
-  "duration": 26.12,
-  "failed_words": 1,
-  "failures": [
-    {
-      "index": 42,
-      "word": "read",
-      "match": "approx",
-      "heard": "red",
-      "start": 13.4
-    }
-  ],
+  "duration": 26.24,
+  "failed_words": 0,
+  "failures": [],
   "extra_heard": [],
   "words": [
     {
       "word": "The",
       "start": 0.0,
-      "end": 0.26,
+      "end": 0.24,
       "match": "exact"
     },
     {
       "word": "architectural",
-      "start": 0.26,
-      "end": 0.58,
+      "start": 0.24,
+      "end": 0.56,
       "match": "exact"
     },
     {
       "word": "solution",
-      "start": 0.58,
-      "end": 1.08,
+      "start": 0.56,
+      "end": 0.98,
       "match": "exact"
     },
     {
       "word": "is",
-      "start": 1.08,
-      "end": 1.44,
+      "start": 0.98,
+      "end": 1.54,
       "match": "exact"
     },
     {
       "word": "context",
-      "start": 1.44,
-      "end": 1.78,
+      "start": 1.54,
+      "end": 1.96,
       "match": "exact"
     },
     {
       "word": "isolation",
-      "start": 1.78,
-      "end": 2.22,
+      "start": 1.96,
+      "end": 2.44,
       "match": "exact"
     },
     {
       "word": "through",
-      "start": 2.22,
-      "end": 2.7,
+      "start": 2.44,
+      "end": 2.98,
       "match": "exact"
     },
     {
       "word": "sub-agents.",
-      "start": 2.7,
-      "end": 3.34,
+      "start": 2.98,
+      "end": 3.6,
       "match": "exact"
     },
     {
       "word": "Instead",
-      "start": 3.42,
-      "end": 3.92,
+      "start": 3.72,
+      "end": 4.3,
       "match": "exact"
     },
     {
       "word": "of",
-      "start": 3.92,
-      "end": 4.12,
+      "start": 4.3,
+      "end": 4.5,
       "match": "exact"
     },
     {
       "word": "doing",
-      "start": 4.12,
-      "end": 4.26,
+      "start": 4.5,
+      "end": 4.64,
       "match": "exact"
     },
     {
       "word": "noisy",
-      "start": 4.26,
-      "end": 4.56,
+      "start": 4.64,
+      "end": 4.94,
       "match": "exact"
     },
     {
       "word": "research",
-      "start": 4.56,
-      "end": 4.98,
+      "start": 4.94,
+      "end": 5.32,
       "match": "exact"
     },
     {
       "word": "inside",
-      "start": 4.98,
-      "end": 5.28,
+      "start": 5.32,
+      "end": 5.6,
       "match": "exact"
     },
     {
       "word": "the",
-      "start": 5.28,
-      "end": 5.48,
+      "start": 5.6,
+      "end": 5.8,
       "match": "exact"
     },
     {
       "word": "main",
-      "start": 5.48,
-      "end": 5.64,
+      "start": 5.8,
+      "end": 5.94,
       "match": "exact"
     },
     {
       "word": "conversation,",
-      "start": 5.64,
-      "end": 6.06,
+      "start": 5.94,
+      "end": 6.38,
       "match": "exact"
     },
     {
       "word": "the",
-      "start": 6.46,
-      "end": 6.84,
+      "start": 6.78,
+      "end": 7.14,
       "match": "exact"
     },
     {
       "word": "coordinator",
-      "start": 6.84,
-      "end": 7.16,
+      "start": 7.14,
+      "end": 7.42,
       "match": "exact"
     },
     {
       "word": "harness",
-      "start": 7.16,
-      "end": 7.52,
+      "start": 7.42,
+      "end": 7.76,
       "match": "exact"
     },
     {
       "word": "spawns",
-      "start": 7.52,
-      "end": 8.02,
+      "start": 7.76,
+      "end": 8.24,
       "match": "exact"
     },
     {
       "word": "a",
-      "start": 8.02,
-      "end": 8.06,
+      "start": 8.24,
+      "end": 8.24,
       "match": "exact"
     },
     {
       "word": "focused",
-      "start": 8.06,
-      "end": 8.34,
+      "start": 8.24,
+      "end": 8.52,
       "match": "exact"
     },
     {
       "word": "worker",
-      "start": 8.34,
-      "end": 8.66,
+      "start": 8.52,
+      "end": 8.82,
       "match": "exact"
     },
     {
       "word": "with",
-      "start": 8.66,
-      "end": 8.96,
+      "start": 8.82,
+      "end": 9.1,
       "match": "exact"
     },
     {
       "word": "a",
-      "start": 8.96,
-      "end": 9.04,
+      "start": 9.1,
+      "end": 9.2,
       "match": "exact"
     },
     {
       "word": "brand",
-      "start": 9.04,
-      "end": 9.22,
+      "start": 9.2,
+      "end": 9.36,
       "match": "exact"
     },
     {
       "word": "new",
-      "start": 9.22,
-      "end": 9.44,
+      "start": 9.36,
+      "end": 9.56,
       "match": "exact"
     },
     {
       "word": "context",
-      "start": 9.44,
-      "end": 9.78,
+      "start": 9.56,
+      "end": 9.9,
       "match": "exact"
     },
     {
       "word": "window",
-      "start": 9.78,
-      "end": 10.14,
+      "start": 9.9,
+      "end": 10.22,
       "match": "exact"
     },
     {
       "word": "and",
-      "start": 10.14,
-      "end": 10.48,
+      "start": 10.22,
+      "end": 10.6,
       "match": "exact"
     },
     {
       "word": "a",
-      "start": 10.48,
-      "end": 10.56,
+      "start": 10.6,
+      "end": 10.68,
       "match": "exact"
     },
     {
       "word": "narrow",
-      "start": 10.56,
-      "end": 10.8,
+      "start": 10.68,
+      "end": 10.94,
       "match": "exact"
     },
     {
       "word": "slice",
-      "start": 10.8,
-      "end": 10.98,
+      "start": 10.94,
+      "end": 11.1,
       "match": "exact"
     },
     {
       "word": "of",
-      "start": 10.98,
-      "end": 11.2,
+      "start": 11.1,
+      "end": 11.3,
       "match": "exact"
     },
     {
       "word": "tools.",
-      "start": 11.2,
-      "end": 11.46,
+      "start": 11.3,
+      "end": 11.54,
       "match": "exact"
     },
     {
       "word": "One",
-      "start": 11.76,
-      "end": 12.2,
+      "start": 11.82,
+      "end": 12.38,
       "match": "exact"
     },
     {
       "word": "worker",
-      "start": 12.2,
-      "end": 12.46,
+      "start": 12.38,
+      "end": 12.62,
       "match": "exact"
     },
     {
       "word": "can",
-      "start": 12.46,
-      "end": 12.64,
+      "start": 12.62,
+      "end": 12.8,
       "match": "exact"
     },
     {
-      "word": "search",
-      "start": 12.64,
-      "end": 12.84,
+      "word": "inspect",
+      "start": 12.8,
+      "end": 13.06,
       "match": "exact"
     },
     {
       "word": "the",
-      "start": 12.84,
-      "end": 13.04,
+      "start": 13.06,
+      "end": 13.28,
       "match": "exact"
     },
     {
       "word": "codebase",
-      "start": 13.04,
-      "end": 13.4,
+      "start": 13.28,
+      "end": 13.6,
       "match": "exact"
     },
     {
-      "word": "read",
-      "start": 13.4,
-      "end": 13.6,
-      "match": "approx",
-      "heard": "red"
-    },
-    {
-      "word": "only,",
+      "word": "without",
       "start": 13.6,
       "end": 13.86,
       "match": "exact"
     },
     {
+      "word": "write",
+      "start": 13.86,
+      "end": 14.1,
+      "match": "exact"
+    },
+    {
+      "word": "access,",
+      "start": 14.1,
+      "end": 14.42,
+      "match": "exact"
+    },
+    {
       "word": "another",
-      "start": 14.06,
-      "end": 14.48,
+      "start": 14.7,
+      "end": 15.06,
       "match": "exact"
     },
     {
       "word": "can",
-      "start": 14.48,
-      "end": 14.74,
+      "start": 15.06,
+      "end": 15.36,
       "match": "exact"
     },
     {
       "word": "diagnose",
-      "start": 14.74,
-      "end": 15.18,
+      "start": 15.36,
+      "end": 15.8,
       "match": "exact"
     },
     {
       "word": "a",
-      "start": 15.18,
-      "end": 15.38,
+      "start": 15.8,
+      "end": 15.96,
       "match": "exact"
     },
     {
       "word": "failing",
-      "start": 15.38,
-      "end": 15.62,
+      "start": 15.96,
+      "end": 16.2,
       "match": "exact"
     },
     {
       "word": "build,",
-      "start": 15.62,
-      "end": 15.92,
+      "start": 16.2,
+      "end": 16.52,
       "match": "exact"
     },
     {
       "word": "and",
-      "start": 16.08,
-      "end": 16.4,
+      "start": 16.66,
+      "end": 16.84,
       "match": "exact"
     },
     {
       "word": "a",
-      "start": 16.4,
-      "end": 16.5,
+      "start": 16.84,
+      "end": 16.94,
       "match": "exact"
     },
     {
       "word": "third",
-      "start": 16.5,
-      "end": 16.66,
+      "start": 16.94,
+      "end": 17.1,
       "match": "exact"
     },
     {
       "word": "can",
-      "start": 16.66,
-      "end": 16.96,
+      "start": 17.1,
+      "end": 17.4,
       "match": "exact"
     },
     {
       "word": "audit",
-      "start": 16.96,
-      "end": 17.18,
+      "start": 17.4,
+      "end": 17.62,
       "match": "exact"
     },
     {
       "word": "security",
-      "start": 17.18,
-      "end": 17.48,
+      "start": 17.62,
+      "end": 17.92,
       "match": "exact"
     },
     {
       "word": "edge",
-      "start": 17.48,
-      "end": 17.84,
+      "start": 17.92,
+      "end": 18.32,
       "match": "exact"
     },
     {
       "word": "cases",
-      "start": 17.84,
-      "end": 18.2,
+      "start": 18.32,
+      "end": 18.7,
       "match": "exact"
     },
     {
       "word": "in",
-      "start": 18.2,
-      "end": 18.34,
+      "start": 18.7,
+      "end": 18.94,
       "match": "exact"
     },
     {
       "word": "parallel.",
-      "start": 18.34,
-      "end": 18.62,
+      "start": 18.94,
+      "end": 19.26,
       "match": "exact"
     },
     {
       "word": "Each",
-      "start": 18.98,
-      "end": 19.58,
+      "start": 19.58,
+      "end": 20.16,
       "match": "exact"
     },
     {
       "word": "sub-agent",
-      "start": 19.58,
-      "end": 20.28,
+      "start": 20.16,
+      "end": 20.7,
       "match": "exact"
     },
     {
       "word": "absorbs",
-      "start": 20.28,
-      "end": 20.52,
+      "start": 20.7,
+      "end": 20.92,
       "match": "exact"
     },
     {
       "word": "its",
-      "start": 20.52,
-      "end": 20.9,
+      "start": 20.92,
+      "end": 21.2,
       "match": "exact"
     },
     {
       "word": "own",
-      "start": 20.9,
-      "end": 21.1,
+      "start": 21.2,
+      "end": 21.36,
       "match": "exact"
     },
     {
       "word": "messy",
-      "start": 21.1,
-      "end": 21.42,
+      "start": 21.36,
+      "end": 21.64,
       "match": "exact"
     },
     {
       "word": "intermediate",
-      "start": 21.42,
-      "end": 21.76,
+      "start": 21.64,
+      "end": 22.02,
       "match": "exact"
     },
     {
       "word": "steps",
-      "start": 21.76,
-      "end": 22.3,
+      "start": 22.02,
+      "end": 22.44,
       "match": "exact"
     },
     {
       "word": "inside",
-      "start": 22.3,
-      "end": 22.64,
+      "start": 22.44,
+      "end": 22.8,
       "match": "exact"
     },
     {
       "word": "an",
-      "start": 22.64,
-      "end": 22.84,
+      "start": 22.8,
+      "end": 23.06,
       "match": "exact"
     },
     {
       "word": "isolated",
-      "start": 22.84,
-      "end": 23.14,
+      "start": 23.06,
+      "end": 23.36,
       "match": "exact"
     },
     {
       "word": "bubble,",
-      "start": 23.14,
-      "end": 23.52,
+      "start": 23.36,
+      "end": 23.7,
       "match": "exact"
     },
     {
       "word": "protecting",
-      "start": 23.72,
-      "end": 24.16,
+      "start": 23.9,
+      "end": 24.28,
       "match": "exact"
     },
     {
       "word": "the",
-      "start": 24.16,
-      "end": 24.42,
+      "start": 24.28,
+      "end": 24.58,
       "match": "exact"
     },
     {
       "word": "coordinator",
-      "start": 24.42,
-      "end": 24.76,
+      "start": 24.58,
+      "end": 24.88,
       "match": "exact"
     },
     {
       "word": "from",
-      "start": 24.76,
-      "end": 25.08,
+      "start": 24.88,
+      "end": 25.26,
       "match": "exact"
     },
     {
       "word": "token",
-      "start": 25.08,
-      "end": 25.32,
+      "start": 25.26,
+      "end": 25.48,
       "match": "exact"
     },
     {
       "word": "pollution.",
-      "start": 25.32,
-      "end": 25.64,
+      "start": 25.48,
+      "end": 25.78,
       "match": "exact"
     }
   ],
@@ -497,392 +494,397 @@
     {
       "word": "The",
       "start": 0.0,
-      "end": 0.26
+      "end": 0.24
     },
     {
       "word": "architectural",
-      "start": 0.26,
-      "end": 0.58
+      "start": 0.24,
+      "end": 0.56
     },
     {
       "word": "solution",
-      "start": 0.58,
-      "end": 1.08
+      "start": 0.56,
+      "end": 0.98
     },
     {
       "word": "is",
-      "start": 1.08,
-      "end": 1.44
+      "start": 0.98,
+      "end": 1.54
     },
     {
       "word": "context",
-      "start": 1.44,
-      "end": 1.78
+      "start": 1.54,
+      "end": 1.96
     },
     {
       "word": "isolation",
-      "start": 1.78,
-      "end": 2.22
+      "start": 1.96,
+      "end": 2.44
     },
     {
       "word": "through",
-      "start": 2.22,
-      "end": 2.7
+      "start": 2.44,
+      "end": 2.98
     },
     {
       "word": "subagents.",
-      "start": 2.7,
-      "end": 3.34
+      "start": 2.98,
+      "end": 3.6
     },
     {
       "word": "Instead",
-      "start": 3.42,
-      "end": 3.92
+      "start": 3.72,
+      "end": 4.3
     },
     {
       "word": "of",
-      "start": 3.92,
-      "end": 4.12
+      "start": 4.3,
+      "end": 4.5
     },
     {
       "word": "doing",
-      "start": 4.12,
-      "end": 4.26
+      "start": 4.5,
+      "end": 4.64
     },
     {
       "word": "noisy",
-      "start": 4.26,
-      "end": 4.56
+      "start": 4.64,
+      "end": 4.94
     },
     {
       "word": "research",
-      "start": 4.56,
-      "end": 4.98
+      "start": 4.94,
+      "end": 5.32
     },
     {
       "word": "inside",
-      "start": 4.98,
-      "end": 5.28
+      "start": 5.32,
+      "end": 5.6
     },
     {
       "word": "the",
-      "start": 5.28,
-      "end": 5.48
+      "start": 5.6,
+      "end": 5.8
     },
     {
       "word": "main",
-      "start": 5.48,
-      "end": 5.64
+      "start": 5.8,
+      "end": 5.94
     },
     {
       "word": "conversation,",
-      "start": 5.64,
-      "end": 6.06
+      "start": 5.94,
+      "end": 6.38
     },
     {
       "word": "the",
-      "start": 6.46,
-      "end": 6.84
+      "start": 6.78,
+      "end": 7.14
     },
     {
       "word": "coordinator",
-      "start": 6.84,
-      "end": 7.16
+      "start": 7.14,
+      "end": 7.42
     },
     {
       "word": "harness",
-      "start": 7.16,
-      "end": 7.52
+      "start": 7.42,
+      "end": 7.76
     },
     {
       "word": "spawns",
-      "start": 7.52,
-      "end": 8.02
+      "start": 7.76,
+      "end": 8.24
     },
     {
       "word": "a",
-      "start": 8.02,
-      "end": 8.06
+      "start": 8.24,
+      "end": 8.24
     },
     {
       "word": "focused",
-      "start": 8.06,
-      "end": 8.34
+      "start": 8.24,
+      "end": 8.52
     },
     {
       "word": "worker",
-      "start": 8.34,
-      "end": 8.66
+      "start": 8.52,
+      "end": 8.82
     },
     {
       "word": "with",
-      "start": 8.66,
-      "end": 8.96
+      "start": 8.82,
+      "end": 9.1
     },
     {
       "word": "a",
-      "start": 8.96,
-      "end": 9.04
+      "start": 9.1,
+      "end": 9.2
     },
     {
       "word": "brand",
-      "start": 9.04,
-      "end": 9.22
+      "start": 9.2,
+      "end": 9.36
     },
     {
       "word": "new",
-      "start": 9.22,
-      "end": 9.44
+      "start": 9.36,
+      "end": 9.56
     },
     {
       "word": "context",
-      "start": 9.44,
-      "end": 9.78
+      "start": 9.56,
+      "end": 9.9
     },
     {
       "word": "window",
-      "start": 9.78,
-      "end": 10.14
+      "start": 9.9,
+      "end": 10.22
     },
     {
       "word": "and",
-      "start": 10.14,
-      "end": 10.48
+      "start": 10.22,
+      "end": 10.6
     },
     {
       "word": "a",
-      "start": 10.48,
-      "end": 10.56
+      "start": 10.6,
+      "end": 10.68
     },
     {
       "word": "narrow",
-      "start": 10.56,
-      "end": 10.8
+      "start": 10.68,
+      "end": 10.94
     },
     {
       "word": "slice",
-      "start": 10.8,
-      "end": 10.98
+      "start": 10.94,
+      "end": 11.1
     },
     {
       "word": "of",
-      "start": 10.98,
-      "end": 11.2
+      "start": 11.1,
+      "end": 11.3
     },
     {
       "word": "tools.",
-      "start": 11.2,
-      "end": 11.46
+      "start": 11.3,
+      "end": 11.54
     },
     {
       "word": "One",
-      "start": 11.76,
-      "end": 12.2
+      "start": 11.82,
+      "end": 12.38
     },
     {
       "word": "worker",
-      "start": 12.2,
-      "end": 12.46
+      "start": 12.38,
+      "end": 12.62
     },
     {
       "word": "can",
-      "start": 12.46,
-      "end": 12.64
+      "start": 12.62,
+      "end": 12.8
     },
     {
-      "word": "search",
-      "start": 12.64,
-      "end": 12.84
+      "word": "inspect",
+      "start": 12.8,
+      "end": 13.06
     },
     {
       "word": "the",
-      "start": 12.84,
-      "end": 13.04
+      "start": 13.06,
+      "end": 13.28
     },
     {
       "word": "codebase",
-      "start": 13.04,
-      "end": 13.4
-    },
-    {
-      "word": "red",
-      "start": 13.4,
+      "start": 13.28,
       "end": 13.6
     },
     {
-      "word": "only,",
+      "word": "without",
       "start": 13.6,
       "end": 13.86
     },
     {
+      "word": "write",
+      "start": 13.86,
+      "end": 14.1
+    },
+    {
+      "word": "access,",
+      "start": 14.1,
+      "end": 14.42
+    },
+    {
       "word": "another",
-      "start": 14.06,
-      "end": 14.48
+      "start": 14.7,
+      "end": 15.06
     },
     {
       "word": "can",
-      "start": 14.48,
-      "end": 14.74
+      "start": 15.06,
+      "end": 15.36
     },
     {
       "word": "diagnose",
-      "start": 14.74,
-      "end": 15.18
+      "start": 15.36,
+      "end": 15.8
     },
     {
       "word": "a",
-      "start": 15.18,
-      "end": 15.38
+      "start": 15.8,
+      "end": 15.96
     },
     {
       "word": "failing",
-      "start": 15.38,
-      "end": 15.62
+      "start": 15.96,
+      "end": 16.2
     },
     {
       "word": "build,",
-      "start": 15.62,
-      "end": 15.92
+      "start": 16.2,
+      "end": 16.52
     },
     {
       "word": "and",
-      "start": 16.08,
-      "end": 16.4
+      "start": 16.66,
+      "end": 16.84
     },
     {
       "word": "a",
-      "start": 16.4,
-      "end": 16.5
+      "start": 16.84,
+      "end": 16.94
     },
     {
       "word": "third",
-      "start": 16.5,
-      "end": 16.66
+      "start": 16.94,
+      "end": 17.1
     },
     {
       "word": "can",
-      "start": 16.66,
-      "end": 16.96
+      "start": 17.1,
+      "end": 17.4
     },
     {
       "word": "audit",
-      "start": 16.96,
-      "end": 17.18
+      "start": 17.4,
+      "end": 17.62
     },
     {
       "word": "security",
-      "start": 17.18,
-      "end": 17.48
+      "start": 17.62,
+      "end": 17.92
     },
     {
       "word": "edge",
-      "start": 17.48,
-      "end": 17.84
+      "start": 17.92,
+      "end": 18.32
     },
     {
       "word": "cases",
-      "start": 17.84,
-      "end": 18.2
+      "start": 18.32,
+      "end": 18.7
     },
     {
       "word": "in",
-      "start": 18.2,
-      "end": 18.34
+      "start": 18.7,
+      "end": 18.94
     },
     {
       "word": "parallel.",
-      "start": 18.34,
-      "end": 18.62
+      "start": 18.94,
+      "end": 19.26
     },
     {
       "word": "Each",
-      "start": 18.98,
-      "end": 19.58
+      "start": 19.58,
+      "end": 20.16
     },
     {
       "word": "subagent",
-      "start": 19.58,
-      "end": 20.28
+      "start": 20.16,
+      "end": 20.7
     },
     {
       "word": "absorbs",
-      "start": 20.28,
-      "end": 20.52
+      "start": 20.7,
+      "end": 20.92
     },
     {
       "word": "its",
-      "start": 20.52,
-      "end": 20.9
+      "start": 20.92,
+      "end": 21.2
     },
     {
       "word": "own",
-      "start": 20.9,
-      "end": 21.1
+      "start": 21.2,
+      "end": 21.36
     },
     {
       "word": "messy",
-      "start": 21.1,
-      "end": 21.42
+      "start": 21.36,
+      "end": 21.64
     },
     {
       "word": "intermediate",
-      "start": 21.42,
-      "end": 21.76
+      "start": 21.64,
+      "end": 22.02
     },
     {
       "word": "steps",
-      "start": 21.76,
-      "end": 22.3
+      "start": 22.02,
+      "end": 22.44
     },
     {
       "word": "inside",
-      "start": 22.3,
-      "end": 22.64
+      "start": 22.44,
+      "end": 22.8
     },
     {
       "word": "an",
-      "start": 22.64,
-      "end": 22.84
+      "start": 22.8,
+      "end": 23.06
     },
     {
       "word": "isolated",
-      "start": 22.84,
-      "end": 23.14
+      "start": 23.06,
+      "end": 23.36
     },
     {
       "word": "bubble,",
-      "start": 23.14,
-      "end": 23.52
+      "start": 23.36,
+      "end": 23.7
     },
     {
       "word": "protecting",
-      "start": 23.72,
-      "end": 24.16
+      "start": 23.9,
+      "end": 24.28
     },
     {
       "word": "the",
-      "start": 24.16,
-      "end": 24.42
+      "start": 24.28,
+      "end": 24.58
     },
     {
       "word": "coordinator",
-      "start": 24.42,
-      "end": 24.76
+      "start": 24.58,
+      "end": 24.88
     },
     {
       "word": "from",
-      "start": 24.76,
-      "end": 25.08
+      "start": 24.88,
+      "end": 25.26
     },
     {
       "word": "token",
-      "start": 25.08,
-      "end": 25.32
+      "start": 25.26,
+      "end": 25.48
     },
     {
       "word": "pollution.",
-      "start": 25.32,
-      "end": 25.64
+      "start": 25.48,
+      "end": 25.78
     }
   ]
 }

@@ -5,17 +5,17 @@
   "fps": 30,
   "width": 1920,
   "height": 1080,
-  "totalFrames": 19871,
-  "totalSeconds": 662.367,
+  "totalFrames": 19616,
+  "totalSeconds": 653.867,
   "chapters": [
     {
       "id": "01-hook",
       "compositionId": "Chapter01Hook",
       "title": "The Harness Difference",
       "startFrame": 0,
-      "durationInFrames": 1881,
+      "durationInFrames": 1809,
       "startSeconds": 0.0,
-      "durationSeconds": 62.7,
+      "durationSeconds": 60.3,
       "paragraphs": [
         1,
         2,
@@ -26,10 +26,10 @@
       "id": "02-agent-loop-tools",
       "compositionId": "Chapter02AgentLoopTools",
       "title": "The Core Loop & Tool Runtime",
-      "startFrame": 1881,
-      "durationInFrames": 3293,
-      "startSeconds": 62.7,
-      "durationSeconds": 109.767,
+      "startFrame": 1809,
+      "durationInFrames": 3234,
+      "startSeconds": 60.3,
+      "durationSeconds": 107.8,
       "paragraphs": [
         4,
         5,
@@ -41,9 +41,9 @@
       "id": "03-context-state",
       "compositionId": "Chapter03ContextState",
       "title": "Context & State Management",
-      "startFrame": 5174,
+      "startFrame": 5043,
       "durationInFrames": 3262,
-      "startSeconds": 172.467,
+      "startSeconds": 168.1,
       "durationSeconds": 108.733,
       "paragraphs": [
         8,
@@ -56,10 +56,10 @@
       "id": "04-verification-loops",
       "compositionId": "Chapter04VerificationLoops",
       "title": "Verification & Self-Correction",
-      "startFrame": 8436,
-      "durationInFrames": 2541,
-      "startSeconds": 281.2,
-      "durationSeconds": 84.7,
+      "startFrame": 8305,
+      "durationInFrames": 2442,
+      "startSeconds": 276.833,
+      "durationSeconds": 81.4,
       "paragraphs": [
         12,
         13,
@@ -70,10 +70,10 @@
       "id": "05-sandboxing-safety",
       "compositionId": "Chapter05SandboxingSafety",
       "title": "Sandboxing & Blast-Radius Control",
-      "startFrame": 10977,
-      "durationInFrames": 2571,
-      "startSeconds": 365.9,
-      "durationSeconds": 85.7,
+      "startFrame": 10747,
+      "durationInFrames": 2542,
+      "startSeconds": 358.233,
+      "durationSeconds": 84.733,
       "paragraphs": [
         15,
         16,
@@ -84,10 +84,10 @@
       "id": "06-subagents-delegation",
       "compositionId": "Chapter06SubagentsDelegation",
       "title": "Sub-Agents & Context Isolation",
-      "startFrame": 13548,
-      "durationInFrames": 2488,
-      "startSeconds": 451.6,
-      "durationSeconds": 82.933,
+      "startFrame": 13289,
+      "durationInFrames": 2492,
+      "startSeconds": 442.967,
+      "durationSeconds": 83.067,
       "paragraphs": [
         18,
         19,
@@ -98,9 +98,9 @@
       "id": "07-bitter-lesson",
       "compositionId": "Chapter07BitterLesson",
       "title": "Thin vs. Thick Harnesses",
-      "startFrame": 16036,
+      "startFrame": 15781,
       "durationInFrames": 2656,
-      "startSeconds": 534.533,
+      "startSeconds": 526.033,
       "durationSeconds": 88.533,
       "paragraphs": [
         21,
@@ -112,9 +112,9 @@
       "id": "08-outro",
       "compositionId": "Chapter08Outro",
       "title": "Recap & Outro",
-      "startFrame": 18692,
+      "startFrame": 18437,
       "durationInFrames": 1179,
-      "startSeconds": 623.067,
+      "startSeconds": 614.567,
       "durationSeconds": 39.3,
       "paragraphs": [
         24,
@@ -127,12 +127,12 @@
       "paragraph": 1,
       "chapterId": "01-hook",
       "startFrame": 0,
-      "durationInFrames": 845,
+      "durationInFrames": 773,
       "leadFrames": 9,
-      "voiceFrames": 824,
+      "voiceFrames": 752,
       "audioFile": "voiceover/001.take-one-frontier.mp3",
       "timingSource": "whisper",
-      "text": "Take one frontier language model, hand it a real coding task, and plug it into two different agent setups. One setup loops in circles and breaks the build. The other navigates an unfamiliar repository, edits five files, runs the test suite, and ships a working patch. Same weights, same intelligence, completely different outcome. The difference was never the neural network inside the API call. Everything came down to the software wrapped around it. Engineers call that surrounding runtime an agent harness.",
+      "text": "Take one frontier language model, hand it a real coding task, and plug it into two different agent setups. One setup loops endlessly and breaks the build. The other navigates an unfamiliar repository, edits five files, runs the test suite, and ships a working patch. Same weights, same intelligence, completely different outcome. The difference was never the neural network inside the API call. Everything came down to the software wrapped around it. Engineers call that surrounding runtime the agent harness.",
       "words": [
         {
           "w": "Take",
@@ -142,56 +142,56 @@
         {
           "w": "one",
           "s": 17,
-          "e": 23
+          "e": 24
         },
         {
           "w": "frontier",
-          "s": 23,
-          "e": 33
+          "s": 24,
+          "e": 35
         },
         {
           "w": "language",
-          "s": 33,
-          "e": 40
+          "s": 35,
+          "e": 44
         },
         {
           "w": "model,",
-          "s": 40,
-          "e": 51
+          "s": 44,
+          "e": 56
         },
         {
           "w": "hand",
-          "s": 57,
+          "s": 61,
           "e": 67
         },
         {
           "w": "it",
           "s": 67,
-          "e": 71
+          "e": 72
         },
         {
           "w": "a",
-          "s": 71,
-          "e": 74
+          "s": 72,
+          "e": 75
         },
         {
           "w": "real",
-          "s": 74,
-          "e": 77
+          "s": 75,
+          "e": 80
         },
         {
           "w": "coding",
-          "s": 77,
-          "e": 84
+          "s": 80,
+          "e": 88
         },
         {
           "w": "task,",
-          "s": 84,
-          "e": 95
+          "s": 88,
+          "e": 97
         },
         {
           "w": "and",
-          "s": 100,
+          "s": 103,
           "e": 106
         },
         {
@@ -207,344 +207,339 @@
         {
           "w": "into",
           "s": 115,
-          "e": 121
+          "e": 120
         },
         {
           "w": "two",
-          "s": 121,
-          "e": 129
+          "s": 120,
+          "e": 127
         },
         {
           "w": "different",
-          "s": 129,
-          "e": 139
+          "s": 127,
+          "e": 135
         },
         {
           "w": "agent",
-          "s": 139,
-          "e": 146
+          "s": 135,
+          "e": 142
         },
         {
           "w": "setups.",
-          "s": 146,
-          "e": 155
+          "s": 142,
+          "e": 151
         },
         {
           "w": "One",
-          "s": 172,
-          "e": 187
+          "s": 161,
+          "e": 175
         },
         {
           "w": "setup",
-          "s": 187,
-          "e": 195
+          "s": 175,
+          "e": 184
         },
         {
           "w": "loops",
-          "s": 195,
+          "s": 184,
+          "e": 190
+        },
+        {
+          "w": "endlessly",
+          "s": 190,
           "e": 202
         },
         {
-          "w": "in",
-          "s": 202,
-          "e": 208
-        },
-        {
-          "w": "circles",
-          "s": 208,
-          "e": 218
-        },
-        {
           "w": "and",
-          "s": 218,
-          "e": 224
+          "s": 202,
+          "e": 213
         },
         {
           "w": "breaks",
-          "s": 224,
-          "e": 229
+          "s": 213,
+          "e": 218
         },
         {
           "w": "the",
-          "s": 229,
-          "e": 236
+          "s": 218,
+          "e": 225
         },
         {
           "w": "build.",
-          "s": 236,
-          "e": 242
+          "s": 225,
+          "e": 231
         },
         {
           "w": "The",
-          "s": 248,
-          "e": 260
+          "s": 236,
+          "e": 247
         },
         {
           "w": "other",
-          "s": 260,
-          "e": 266
+          "s": 247,
+          "e": 252
         },
         {
           "w": "navigates",
-          "s": 266,
-          "e": 283
+          "s": 252,
+          "e": 268
         },
         {
           "w": "an",
-          "s": 283,
-          "e": 286
+          "s": 268,
+          "e": 271
         },
         {
           "w": "unfamiliar",
-          "s": 286,
-          "e": 296
+          "s": 271,
+          "e": 280
         },
         {
           "w": "repository,",
-          "s": 296,
-          "e": 311
+          "s": 280,
+          "e": 295
         },
         {
           "w": "edits",
-          "s": 326,
-          "e": 335
+          "s": 308,
+          "e": 316
         },
         {
           "w": "five",
-          "s": 335,
-          "e": 342
+          "s": 316,
+          "e": 322
         },
         {
           "w": "files,",
-          "s": 342,
-          "e": 356
+          "s": 322,
+          "e": 335
         },
         {
           "w": "runs",
-          "s": 363,
-          "e": 370
+          "s": 341,
+          "e": 348
         },
         {
           "w": "the",
-          "s": 370,
-          "e": 375
+          "s": 348,
+          "e": 353
         },
         {
           "w": "test",
-          "s": 375,
-          "e": 380
+          "s": 353,
+          "e": 358
         },
         {
           "w": "suite,",
-          "s": 380,
-          "e": 386
+          "s": 358,
+          "e": 365
         },
         {
           "w": "and",
-          "s": 391,
-          "e": 396
+          "s": 370,
+          "e": 374
         },
         {
           "w": "ships",
-          "s": 396,
-          "e": 401
+          "s": 374,
+          "e": 379
         },
         {
           "w": "a",
-          "s": 401,
-          "e": 405
+          "s": 379,
+          "e": 383
         },
         {
           "w": "working",
-          "s": 405,
-          "e": 411
+          "s": 383,
+          "e": 389
         },
         {
           "w": "patch.",
-          "s": 411,
-          "e": 419
+          "s": 389,
+          "e": 397
         },
         {
           "w": "Same",
-          "s": 428,
-          "e": 443
+          "s": 406,
+          "e": 416
         },
         {
           "w": "weights,",
-          "s": 443,
-          "e": 452
+          "s": 416,
+          "e": 425
         },
         {
           "w": "same",
-          "s": 458,
-          "e": 467
+          "s": 430,
+          "e": 436
         },
         {
           "w": "intelligence,",
-          "s": 467,
-          "e": 481
+          "s": 436,
+          "e": 449
         },
         {
           "w": "completely",
-          "s": 488,
-          "e": 497
+          "s": 457,
+          "e": 466
         },
         {
           "w": "different",
-          "s": 497,
-          "e": 505
+          "s": 466,
+          "e": 475
         },
         {
           "w": "outcome.",
-          "s": 505,
-          "e": 515
+          "s": 475,
+          "e": 484
         },
         {
           "w": "The",
-          "s": 559,
-          "e": 575
+          "s": 504,
+          "e": 518
         },
         {
           "w": "difference",
-          "s": 575,
-          "e": 583
+          "s": 518,
+          "e": 526
         },
         {
           "w": "was",
-          "s": 583,
-          "e": 590
+          "s": 526,
+          "e": 533
         },
         {
           "w": "never",
-          "s": 590,
-          "e": 598
+          "s": 533,
+          "e": 539
         },
         {
           "w": "the",
-          "s": 598,
-          "e": 603
+          "s": 539,
+          "e": 544
         },
         {
           "w": "neural",
-          "s": 603,
-          "e": 608
+          "s": 544,
+          "e": 549
         },
         {
           "w": "network",
-          "s": 608,
-          "e": 617
+          "s": 549,
+          "e": 559
         },
         {
           "w": "inside",
-          "s": 617,
-          "e": 627
+          "s": 559,
+          "e": 568
         },
         {
           "w": "the",
-          "s": 627,
-          "e": 635
+          "s": 568,
+          "e": 575
         },
         {
           "w": "API",
-          "s": 635,
-          "e": 643
+          "s": 575,
+          "e": 582
         },
         {
           "w": "call.",
+          "s": 582,
+          "e": 592
+        },
+        {
+          "w": "Everything",
+          "s": 598,
+          "e": 612
+        },
+        {
+          "w": "came",
+          "s": 612,
+          "e": 620
+        },
+        {
+          "w": "down",
+          "s": 620,
+          "e": 626
+        },
+        {
+          "w": "to",
+          "s": 626,
+          "e": 631
+        },
+        {
+          "w": "the",
+          "s": 631,
+          "e": 634
+        },
+        {
+          "w": "software",
+          "s": 634,
+          "e": 643
+        },
+        {
+          "w": "wrapped",
           "s": 643,
           "e": 652
         },
         {
-          "w": "Everything",
-          "s": 658,
-          "e": 670
-        },
-        {
-          "w": "came",
-          "s": 670,
-          "e": 678
-        },
-        {
-          "w": "down",
-          "s": 678,
-          "e": 685
-        },
-        {
-          "w": "to",
-          "s": 685,
-          "e": 689
-        },
-        {
-          "w": "the",
-          "s": 689,
-          "e": 691
-        },
-        {
-          "w": "software",
-          "s": 691,
-          "e": 702
-        },
-        {
-          "w": "wrapped",
-          "s": 702,
-          "e": 710
-        },
-        {
           "w": "around",
-          "s": 710,
-          "e": 718
+          "s": 652,
+          "e": 660
         },
         {
           "w": "it.",
-          "s": 718,
-          "e": 726
+          "s": 660,
+          "e": 666
         },
         {
           "w": "Engineers",
-          "s": 732,
-          "e": 748
+          "s": 673,
+          "e": 687
         },
         {
           "w": "call",
-          "s": 748,
-          "e": 758
+          "s": 687,
+          "e": 695
         },
         {
           "w": "that",
-          "s": 758,
-          "e": 766
+          "s": 695,
+          "e": 701
         },
         {
           "w": "surrounding",
-          "s": 766,
-          "e": 778
+          "s": 701,
+          "e": 710
         },
         {
           "w": "runtime",
-          "s": 778,
-          "e": 790
+          "s": 710,
+          "e": 721
         },
         {
-          "w": "an",
-          "s": 790,
-          "e": 802
+          "w": "the",
+          "s": 721,
+          "e": 731
         },
         {
           "w": "agent",
-          "s": 802,
-          "e": 809
+          "s": 731,
+          "e": 737
         },
         {
           "w": "harness.",
-          "s": 809,
-          "e": 818
+          "s": 737,
+          "e": 745
         }
       ]
     },
     {
       "paragraph": 2,
       "chapterId": "01-hook",
-      "startFrame": 845,
+      "startFrame": 773,
       "durationInFrames": 926,
       "leadFrames": 9,
       "voiceFrames": 905,
@@ -977,7 +972,7 @@
     {
       "paragraph": 3,
       "chapterId": "01-hook",
-      "startFrame": 1771,
+      "startFrame": 1699,
       "durationInFrames": 92,
       "leadFrames": 9,
       "voiceFrames": 71,
@@ -1035,7 +1030,7 @@
     {
       "paragraph": 4,
       "chapterId": "02-agent-loop-tools",
-      "startFrame": 1881,
+      "startFrame": 1809,
       "durationInFrames": 883,
       "leadFrames": 9,
       "voiceFrames": 862,
@@ -1493,22 +1488,22 @@
     {
       "paragraph": 5,
       "chapterId": "02-agent-loop-tools",
-      "startFrame": 2764,
-      "durationInFrames": 936,
+      "startFrame": 2692,
+      "durationInFrames": 877,
       "leadFrames": 9,
-      "voiceFrames": 915,
+      "voiceFrames": 856,
       "audioFile": "voiceover/005.tools-are-not.mp3",
       "timingSource": "whisper",
-      "text": "Tools are not just backend functions. Their schemas are the user interface that the model sees. When a harness dumps forty overlapping tools into the prompt, the model wastes attention choosing between near duplicates and hallucinates parameter names. Great harnesses design a small, ergonomic toolkit, like targeted search, surgical file editing, and shell execution. Clear parameter descriptions, strict types, and intuitive defaults guide the model toward the right move on the first try. Better tool ergonomics often beat hours of prompt tweaking.",
+      "text": "Tools are not just backend functions. Their schemas are the user interface that the model sees. When a harness dumps forty overlapping tools into the prompt, the model burns focus deciding between near duplicates and hallucinates parameter names. Great harnesses design a small, ergonomic toolkit, like targeted search, surgical file editing, and shell execution. Clear parameter descriptions, strict types, and intuitive defaults guide the model toward the right move on the first try. Clean tool design often outperforms hours of prompt tweaking.",
       "words": [
         {
           "w": "Tools",
           "s": 9,
-          "e": 20
+          "e": 22
         },
         {
           "w": "are",
-          "s": 20,
+          "s": 22,
           "e": 25
         },
         {
@@ -1534,389 +1529,389 @@
         {
           "w": "Their",
           "s": 67,
-          "e": 78
+          "e": 77
         },
         {
           "w": "schemas",
-          "s": 78,
-          "e": 91
+          "s": 77,
+          "e": 92
         },
         {
           "w": "are",
-          "s": 91,
-          "e": 96
+          "s": 92,
+          "e": 97
         },
         {
           "w": "the",
-          "s": 96,
-          "e": 98
+          "s": 97,
+          "e": 101
         },
         {
           "w": "user",
-          "s": 98,
-          "e": 106
+          "s": 101,
+          "e": 109
         },
         {
           "w": "interface",
-          "s": 106,
-          "e": 118
+          "s": 109,
+          "e": 121
         },
         {
           "w": "that",
-          "s": 118,
-          "e": 127
+          "s": 121,
+          "e": 129
         },
         {
           "w": "the",
-          "s": 127,
-          "e": 130
+          "s": 129,
+          "e": 132
         },
         {
           "w": "model",
-          "s": 130,
-          "e": 135
+          "s": 132,
+          "e": 139
         },
         {
           "w": "sees.",
-          "s": 135,
-          "e": 143
+          "s": 139,
+          "e": 146
         },
         {
           "w": "When",
-          "s": 162,
-          "e": 173
+          "s": 160,
+          "e": 176
         },
         {
           "w": "a",
-          "s": 173,
-          "e": 175
+          "s": 176,
+          "e": 179
         },
         {
           "w": "harness",
-          "s": 175,
-          "e": 182
+          "s": 179,
+          "e": 185
         },
         {
           "w": "dumps",
-          "s": 182,
-          "e": 194
+          "s": 185,
+          "e": 197
         },
         {
           "w": "forty",
-          "s": 194,
-          "e": 199
+          "s": 197,
+          "e": 202
         },
         {
           "w": "overlapping",
-          "s": 199,
-          "e": 214
+          "s": 202,
+          "e": 216
         },
         {
           "w": "tools",
-          "s": 214,
-          "e": 225
+          "s": 216,
+          "e": 228
         },
         {
           "w": "into",
-          "s": 225,
-          "e": 232
+          "s": 228,
+          "e": 236
         },
         {
           "w": "the",
-          "s": 232,
-          "e": 235
+          "s": 236,
+          "e": 240
         },
         {
           "w": "prompt,",
-          "s": 235,
-          "e": 243
+          "s": 240,
+          "e": 248
         },
         {
           "w": "the",
-          "s": 248,
-          "e": 256
-        },
-        {
-          "w": "model",
-          "s": 256,
+          "s": 253,
           "e": 264
         },
         {
-          "w": "wastes",
+          "w": "model",
           "s": 264,
-          "e": 273
+          "e": 271
         },
         {
-          "w": "attention",
-          "s": 273,
-          "e": 281
+          "w": "burns",
+          "s": 271,
+          "e": 278
         },
         {
-          "w": "choosing",
-          "s": 281,
-          "e": 291
+          "w": "focus",
+          "s": 278,
+          "e": 288
+        },
+        {
+          "w": "deciding",
+          "s": 295,
+          "e": 302
         },
         {
           "w": "between",
-          "s": 291,
-          "e": 300
+          "s": 302,
+          "e": 312
         },
         {
           "w": "near",
-          "s": 300,
-          "e": 309
+          "s": 312,
+          "e": 323
         },
         {
           "w": "duplicates",
-          "s": 309,
-          "e": 325
+          "s": 323,
+          "e": 341
         },
         {
           "w": "and",
-          "s": 325,
-          "e": 328
+          "s": 341,
+          "e": 344
         },
         {
           "w": "hallucinates",
-          "s": 328,
-          "e": 343
+          "s": 344,
+          "e": 360
         },
         {
           "w": "parameter",
-          "s": 343,
-          "e": 349
+          "s": 360,
+          "e": 366
         },
         {
           "w": "names.",
-          "s": 349,
-          "e": 361
+          "s": 366,
+          "e": 378
         },
         {
           "w": "Great",
-          "s": 376,
-          "e": 392
+          "s": 393,
+          "e": 409
         },
         {
           "w": "harnesses",
-          "s": 392,
-          "e": 405
+          "s": 409,
+          "e": 424
         },
         {
           "w": "design",
-          "s": 405,
-          "e": 412
+          "s": 424,
+          "e": 430
         },
         {
           "w": "a",
-          "s": 412,
-          "e": 417
+          "s": 430,
+          "e": 436
         },
         {
           "w": "small,",
-          "s": 417,
-          "e": 426
+          "s": 436,
+          "e": 445
         },
         {
           "w": "ergonomic",
-          "s": 428,
-          "e": 442
+          "s": 448,
+          "e": 462
         },
         {
           "w": "toolkit,",
-          "s": 442,
-          "e": 450
+          "s": 462,
+          "e": 471
         },
         {
           "w": "like",
-          "s": 450,
-          "e": 468
+          "s": 479,
+          "e": 485
         },
         {
           "w": "targeted",
-          "s": 468,
-          "e": 478
+          "s": 485,
+          "e": 495
         },
         {
           "w": "search,",
-          "s": 478,
-          "e": 488
-        },
-        {
-          "w": "surgical",
-          "s": 494,
+          "s": 495,
           "e": 503
         },
         {
+          "w": "surgical",
+          "s": 511,
+          "e": 520
+        },
+        {
           "w": "file",
-          "s": 503,
-          "e": 512
+          "s": 520,
+          "e": 528
         },
         {
           "w": "editing,",
-          "s": 512,
-          "e": 522
+          "s": 528,
+          "e": 538
         },
         {
           "w": "and",
-          "s": 526,
-          "e": 531
+          "s": 543,
+          "e": 550
         },
         {
           "w": "shell",
-          "s": 531,
-          "e": 535
+          "s": 550,
+          "e": 555
         },
         {
           "w": "execution.",
-          "s": 535,
-          "e": 545
+          "s": 555,
+          "e": 565
         },
         {
           "w": "Clear",
-          "s": 565,
-          "e": 580
+          "s": 578,
+          "e": 595
         },
         {
           "w": "parameter",
-          "s": 580,
-          "e": 589
+          "s": 595,
+          "e": 604
         },
         {
           "w": "descriptions,",
-          "s": 589,
-          "e": 601
+          "s": 604,
+          "e": 616
         },
         {
           "w": "strict",
-          "s": 614,
-          "e": 621
+          "s": 627,
+          "e": 632
         },
         {
           "w": "types,",
-          "s": 621,
-          "e": 631
+          "s": 632,
+          "e": 643
         },
         {
           "w": "and",
-          "s": 635,
-          "e": 640
+          "s": 648,
+          "e": 652
         },
         {
           "w": "intuitive",
-          "s": 640,
-          "e": 647
+          "s": 652,
+          "e": 660
         },
         {
           "w": "defaults",
-          "s": 647,
-          "e": 667
+          "s": 660,
+          "e": 679
         },
         {
           "w": "guide",
-          "s": 667,
-          "e": 670
-        },
-        {
-          "w": "the",
-          "s": 670,
-          "e": 676
-        },
-        {
-          "w": "model",
-          "s": 676,
+          "s": 679,
           "e": 683
         },
         {
-          "w": "toward",
+          "w": "the",
           "s": 683,
           "e": 688
         },
         {
-          "w": "the",
+          "w": "model",
           "s": 688,
-          "e": 693
+          "e": 695
+        },
+        {
+          "w": "toward",
+          "s": 695,
+          "e": 701
+        },
+        {
+          "w": "the",
+          "s": 701,
+          "e": 706
         },
         {
           "w": "right",
-          "s": 693,
-          "e": 697
-        },
-        {
-          "w": "move",
-          "s": 697,
-          "e": 704
-        },
-        {
-          "w": "on",
-          "s": 704,
+          "s": 706,
           "e": 709
         },
         {
-          "w": "the",
+          "w": "move",
           "s": 709,
-          "e": 711
-        },
-        {
-          "w": "first",
-          "s": 710,
           "e": 716
         },
         {
-          "w": "try.",
+          "w": "on",
           "s": 716,
-          "e": 724
+          "e": 721
         },
         {
-          "w": "Better",
-          "s": 745,
-          "e": 761
+          "w": "the",
+          "s": 721,
+          "e": 723
+        },
+        {
+          "w": "first",
+          "s": 722,
+          "e": 728
+        },
+        {
+          "w": "try.",
+          "s": 728,
+          "e": 736
+        },
+        {
+          "w": "Clean",
+          "s": 761,
+          "e": 777
         },
         {
           "w": "tool",
-          "s": 761,
-          "e": 766
-        },
-        {
-          "w": "ergonomics",
-          "s": 766,
+          "s": 777,
           "e": 782
         },
         {
-          "w": "often",
+          "w": "design",
           "s": 782,
-          "e": 790
+          "e": 791
         },
         {
-          "w": "beat",
-          "s": 790,
-          "e": 797
+          "w": "often",
+          "s": 791,
+          "e": 805
+        },
+        {
+          "w": "outperforms",
+          "s": 805,
+          "e": 827
         },
         {
           "w": "hours",
-          "s": 797,
-          "e": 803
+          "s": 827,
+          "e": 832
         },
         {
           "w": "of",
-          "s": 803,
-          "e": 809
+          "s": 832,
+          "e": 838
         },
         {
           "w": "prompt",
-          "s": 809,
-          "e": 815
+          "s": 838,
+          "e": 843
         },
         {
           "w": "tweaking.",
-          "s": 902,
-          "e": 914
+          "s": 843,
+          "e": 854
         }
       ]
     },
     {
       "paragraph": 6,
       "chapterId": "02-agent-loop-tools",
-      "startFrame": 3700,
+      "startFrame": 3569,
       "durationInFrames": 699,
       "leadFrames": 9,
       "voiceFrames": 678,
@@ -2334,7 +2329,7 @@
     {
       "paragraph": 7,
       "chapterId": "02-agent-loop-tools",
-      "startFrame": 4399,
+      "startFrame": 4268,
       "durationInFrames": 757,
       "leadFrames": 9,
       "voiceFrames": 736,
@@ -2772,7 +2767,7 @@
     {
       "paragraph": 8,
       "chapterId": "03-context-state",
-      "startFrame": 5174,
+      "startFrame": 5043,
       "durationInFrames": 787,
       "leadFrames": 9,
       "voiceFrames": 766,
@@ -3195,7 +3190,7 @@
     {
       "paragraph": 9,
       "chapterId": "03-context-state",
-      "startFrame": 5961,
+      "startFrame": 5830,
       "durationInFrames": 825,
       "leadFrames": 9,
       "voiceFrames": 804,
@@ -3603,7 +3598,7 @@
     {
       "paragraph": 10,
       "chapterId": "03-context-state",
-      "startFrame": 6786,
+      "startFrame": 6655,
       "durationInFrames": 811,
       "leadFrames": 9,
       "voiceFrames": 790,
@@ -4036,7 +4031,7 @@
     {
       "paragraph": 11,
       "chapterId": "03-context-state",
-      "startFrame": 7597,
+      "startFrame": 7466,
       "durationInFrames": 821,
       "leadFrames": 9,
       "voiceFrames": 800,
@@ -4419,157 +4414,157 @@
     {
       "paragraph": 12,
       "chapterId": "04-verification-loops",
-      "startFrame": 8436,
-      "durationInFrames": 909,
+      "startFrame": 8305,
+      "durationInFrames": 810,
       "leadFrames": 9,
-      "voiceFrames": 888,
+      "voiceFrames": 789,
       "audioFile": "voiceover/012.language-models-are.mp3",
       "timingSource": "whisper",
-      "text": "Language models are probabilistic generators, which means even the strongest model makes subtle syntax slips and logic mistakes. A great harness never trusts a single generation blindly. Instead, it wires deterministic verifiers straight into the feedback loop. Type checkers, linters, and automated test suites act as objective oracles that tell the model immediately whether its edit actually works. When a test fails, the failure trace becomes concrete evidence for the next turn, turning open ended guessing into grounded iteration.",
+      "text": "Language models are probabilistic generators, which means even the strongest model makes subtle syntax slips and logic mistakes. A great harness never trusts a single generation blindly. Instead, it wires deterministic verifiers straight into the feedback loop. Type checkers, linters, and automated test suites act as objective oracles that tell the model immediately whether its edit actually works. When a test fails, the failure trace supplies concrete evidence for the next step, replacing random guesswork with grounded iteration.",
       "words": [
         {
           "w": "Language",
           "s": 9,
-          "e": 19
+          "e": 22
         },
         {
           "w": "models",
-          "s": 19,
+          "s": 22,
           "e": 28
         },
         {
           "w": "are",
           "s": 28,
-          "e": 34
+          "e": 35
         },
         {
           "w": "probabilistic",
-          "s": 34,
-          "e": 52
+          "s": 35,
+          "e": 54
         },
         {
           "w": "generators,",
-          "s": 52,
-          "e": 61
+          "s": 54,
+          "e": 63
         },
         {
           "w": "which",
-          "s": 72,
-          "e": 79
+          "s": 74,
+          "e": 84
         },
         {
           "w": "means",
-          "s": 79,
-          "e": 85
+          "s": 84,
+          "e": 89
         },
         {
           "w": "even",
-          "s": 85,
-          "e": 92
-        },
-        {
-          "w": "the",
-          "s": 92,
+          "s": 89,
           "e": 97
         },
         {
-          "w": "strongest",
+          "w": "the",
           "s": 97,
-          "e": 105
+          "e": 101
+        },
+        {
+          "w": "strongest",
+          "s": 101,
+          "e": 108
         },
         {
           "w": "model",
-          "s": 105,
-          "e": 116
+          "s": 108,
+          "e": 120
         },
         {
           "w": "makes",
-          "s": 116,
-          "e": 124
+          "s": 120,
+          "e": 129
         },
         {
           "w": "subtle",
-          "s": 124,
-          "e": 133
+          "s": 129,
+          "e": 137
         },
         {
           "w": "syntax",
-          "s": 133,
-          "e": 144
+          "s": 137,
+          "e": 147
         },
         {
           "w": "slips",
-          "s": 144,
-          "e": 154
+          "s": 147,
+          "e": 157
         },
         {
           "w": "and",
-          "s": 154,
-          "e": 161
+          "s": 157,
+          "e": 162
         },
         {
           "w": "logic",
-          "s": 161,
-          "e": 168
+          "s": 162,
+          "e": 167
         },
         {
           "w": "mistakes.",
-          "s": 168,
-          "e": 179
+          "s": 167,
+          "e": 177
         },
         {
           "w": "A",
-          "s": 199,
+          "s": 190,
           "e": 205
         },
         {
           "w": "great",
           "s": 205,
-          "e": 210
+          "e": 209
         },
         {
           "w": "harness",
-          "s": 210,
+          "s": 209,
           "e": 218
         },
         {
           "w": "never",
           "s": 218,
-          "e": 225
+          "e": 226
         },
         {
           "w": "trusts",
-          "s": 225,
+          "s": 226,
           "e": 238
         },
         {
           "w": "a",
           "s": 238,
-          "e": 243
+          "e": 242
         },
         {
           "w": "single",
-          "s": 243,
-          "e": 250
+          "s": 242,
+          "e": 248
         },
         {
           "w": "generation",
-          "s": 250,
-          "e": 260
+          "s": 248,
+          "e": 259
         },
         {
           "w": "blindly.",
-          "s": 260,
-          "e": 271
+          "s": 259,
+          "e": 269
         },
         {
           "w": "Instead,",
-          "s": 284,
-          "e": 301
+          "s": 281,
+          "e": 296
         },
         {
           "w": "it",
-          "s": 308,
+          "s": 305,
           "e": 311
         },
         {
@@ -4580,254 +4575,249 @@
         {
           "w": "deterministic",
           "s": 320,
-          "e": 338
+          "e": 339
         },
         {
           "w": "verifiers",
-          "s": 338,
+          "s": 339,
           "e": 353
         },
         {
           "w": "straight",
           "s": 353,
-          "e": 363
+          "e": 365
         },
         {
           "w": "into",
-          "s": 363,
-          "e": 370
-        },
-        {
-          "w": "the",
-          "s": 370,
+          "s": 365,
           "e": 374
         },
         {
-          "w": "feedback",
+          "w": "the",
           "s": 374,
-          "e": 382
+          "e": 378
+        },
+        {
+          "w": "feedback",
+          "s": 378,
+          "e": 385
         },
         {
           "w": "loop.",
-          "s": 382,
-          "e": 391
+          "s": 385,
+          "e": 395
         },
         {
           "w": "Type",
-          "s": 427,
-          "e": 444
+          "s": 407,
+          "e": 419
         },
         {
           "w": "checkers,",
-          "s": 444,
-          "e": 458
+          "s": 419,
+          "e": 430
         },
         {
           "w": "linters,",
-          "s": 462,
-          "e": 472
+          "s": 433,
+          "e": 442
         },
         {
           "w": "and",
-          "s": 477,
-          "e": 482
+          "s": 445,
+          "e": 449
         },
         {
           "w": "automated",
-          "s": 482,
-          "e": 493
+          "s": 449,
+          "e": 458
         },
         {
           "w": "test",
-          "s": 493,
-          "e": 501
+          "s": 458,
+          "e": 466
         },
         {
           "w": "suites",
-          "s": 501,
-          "e": 509
+          "s": 466,
+          "e": 476
         },
         {
           "w": "act",
-          "s": 509,
-          "e": 517
+          "s": 476,
+          "e": 482
         },
         {
           "w": "as",
-          "s": 517,
-          "e": 524
+          "s": 482,
+          "e": 488
         },
         {
           "w": "objective",
-          "s": 524,
-          "e": 532
+          "s": 488,
+          "e": 497
         },
         {
           "w": "oracles",
-          "s": 532,
-          "e": 548
+          "s": 497,
+          "e": 511
         },
         {
           "w": "that",
-          "s": 548,
-          "e": 556
+          "s": 511,
+          "e": 518
         },
         {
           "w": "tell",
-          "s": 556,
-          "e": 560
+          "s": 518,
+          "e": 523
         },
         {
           "w": "the",
-          "s": 560,
-          "e": 564
+          "s": 523,
+          "e": 526
         },
         {
           "w": "model",
-          "s": 564,
-          "e": 570
+          "s": 526,
+          "e": 533
         },
         {
           "w": "immediately",
-          "s": 570,
-          "e": 581
+          "s": 533,
+          "e": 545
         },
         {
           "w": "whether",
-          "s": 581,
-          "e": 591
+          "s": 545,
+          "e": 556
         },
         {
           "w": "its",
-          "s": 591,
-          "e": 597
+          "s": 556,
+          "e": 562
         },
         {
           "w": "edit",
-          "s": 597,
-          "e": 602
+          "s": 562,
+          "e": 568
         },
         {
           "w": "actually",
-          "s": 602,
-          "e": 611
+          "s": 568,
+          "e": 577
         },
         {
           "w": "works.",
-          "s": 611,
-          "e": 623
+          "s": 577,
+          "e": 589
         },
         {
           "w": "When",
-          "s": 633,
-          "e": 646
+          "s": 598,
+          "e": 614
         },
         {
           "w": "a",
-          "s": 646,
-          "e": 649
+          "s": 614,
+          "e": 617
         },
         {
           "w": "test",
-          "s": 649,
-          "e": 653
+          "s": 617,
+          "e": 622
         },
         {
           "w": "fails,",
-          "s": 653,
-          "e": 664
+          "s": 622,
+          "e": 632
         },
         {
           "w": "the",
-          "s": 670,
-          "e": 673
+          "s": 638,
+          "e": 646
         },
         {
           "w": "failure",
-          "s": 673,
-          "e": 681
+          "s": 646,
+          "e": 653
         },
         {
           "w": "trace",
-          "s": 681,
-          "e": 689
+          "s": 653,
+          "e": 661
         },
         {
-          "w": "becomes",
-          "s": 689,
-          "e": 695
+          "w": "supplies",
+          "s": 661,
+          "e": 670
         },
         {
           "w": "concrete",
-          "s": 695,
-          "e": 709
+          "s": 670,
+          "e": 683
         },
         {
           "w": "evidence",
-          "s": 709,
-          "e": 718
+          "s": 683,
+          "e": 695
         },
         {
           "w": "for",
-          "s": 718,
-          "e": 725
+          "s": 695,
+          "e": 701
         },
         {
           "w": "the",
-          "s": 725,
-          "e": 727
+          "s": 701,
+          "e": 703
         },
         {
           "w": "next",
-          "s": 727,
-          "e": 732
+          "s": 703,
+          "e": 708
         },
         {
-          "w": "turn,",
-          "s": 732,
-          "e": 741
+          "w": "step,",
+          "s": 708,
+          "e": 717
         },
         {
-          "w": "turning",
-          "s": 745,
-          "e": 754
+          "w": "replacing",
+          "s": 720,
+          "e": 730
         },
         {
-          "w": "open",
-          "s": 754,
-          "e": 764
+          "w": "random",
+          "s": 730,
+          "e": 743
         },
         {
-          "w": "ended",
-          "s": 764,
-          "e": 771
+          "w": "guesswork",
+          "s": 743,
+          "e": 757
         },
         {
-          "w": "guessing",
-          "s": 771,
-          "e": 779
-        },
-        {
-          "w": "into",
-          "s": 779,
-          "e": 787
+          "w": "with",
+          "s": 757,
+          "e": 763
         },
         {
           "w": "grounded",
-          "s": 787,
-          "e": 797
+          "s": 763,
+          "e": 771
         },
         {
           "w": "iteration.",
-          "s": 797,
-          "e": 805
+          "s": 771,
+          "e": 778
         }
       ]
     },
     {
       "paragraph": 13,
       "chapterId": "04-verification-loops",
-      "startFrame": 9345,
+      "startFrame": 9115,
       "durationInFrames": 783,
       "leadFrames": 9,
       "voiceFrames": 762,
@@ -5210,7 +5200,7 @@
     {
       "paragraph": 14,
       "chapterId": "04-verification-loops",
-      "startFrame": 10128,
+      "startFrame": 9898,
       "durationInFrames": 831,
       "leadFrames": 9,
       "voiceFrames": 810,
@@ -5648,7 +5638,7 @@
     {
       "paragraph": 15,
       "chapterId": "05-sandboxing-safety",
-      "startFrame": 10977,
+      "startFrame": 10747,
       "durationInFrames": 818,
       "leadFrames": 9,
       "voiceFrames": 797,
@@ -6051,7 +6041,7 @@
     {
       "paragraph": 16,
       "chapterId": "05-sandboxing-safety",
-      "startFrame": 11795,
+      "startFrame": 11565,
       "durationInFrames": 828,
       "leadFrames": 9,
       "voiceFrames": 807,
@@ -6439,42 +6429,42 @@
     {
       "paragraph": 17,
       "chapterId": "05-sandboxing-safety",
-      "startFrame": 12623,
-      "durationInFrames": 907,
+      "startFrame": 12393,
+      "durationInFrames": 878,
       "leadFrames": 9,
-      "voiceFrames": 886,
+      "voiceFrames": 857,
       "audioFile": "voiceover/017.strict-security-would.mp3",
       "timingSource": "whisper",
-      "text": "Strict security would feel unusable if the agent begged for permission on every single keystroke. That is why modern harnesses use tiered approval policies built on least privilege. Safe read operations and sandboxed test runs execute automatically so momentum stays high. State changing commands, like pushing code, installing packages, or touching external services, pause at a clear human approval gate. Truly destructive actions stay blocked outright. That balance lets developers stay fast without handing over the keys to the kingdom.",
+      "text": "Strict security would feel unusable if the agent begged for permission on every single keystroke. That is why modern harnesses use tiered approval policies built on least privilege. Safe file inspections and isolated test runs execute automatically so momentum stays high. State changing commands, like pushing code, installing packages, or touching external services, pause at a clear human approval gate. Truly destructive actions stay blocked outright. That balance lets developers stay fast without handing over the keys to the kingdom.",
       "words": [
         {
           "w": "Strict",
           "s": 9,
-          "e": 23
+          "e": 21
         },
         {
           "w": "security",
-          "s": 23,
-          "e": 32
+          "s": 21,
+          "e": 29
         },
         {
           "w": "would",
-          "s": 32,
-          "e": 43
+          "s": 29,
+          "e": 39
         },
         {
           "w": "feel",
-          "s": 43,
-          "e": 49
+          "s": 39,
+          "e": 44
         },
         {
           "w": "unusable",
-          "s": 49,
-          "e": 67
+          "s": 44,
+          "e": 63
         },
         {
           "w": "if",
-          "s": 67,
+          "s": 63,
           "e": 71
         },
         {
@@ -6485,16 +6475,16 @@
         {
           "w": "agent",
           "s": 73,
-          "e": 80
+          "e": 81
         },
         {
           "w": "begged",
-          "s": 80,
-          "e": 89
+          "s": 81,
+          "e": 90
         },
         {
           "w": "for",
-          "s": 89,
+          "s": 90,
           "e": 95
         },
         {
@@ -6505,354 +6495,354 @@
         {
           "w": "on",
           "s": 104,
-          "e": 112
+          "e": 113
         },
         {
           "w": "every",
-          "s": 112,
+          "s": 113,
           "e": 120
         },
         {
           "w": "single",
           "s": 120,
-          "e": 130
+          "e": 129
         },
         {
           "w": "keystroke.",
-          "s": 130,
-          "e": 143
+          "s": 129,
+          "e": 141
         },
         {
           "w": "That",
-          "s": 152,
-          "e": 171
+          "s": 154,
+          "e": 172
         },
         {
           "w": "is",
-          "s": 171,
-          "e": 175
+          "s": 172,
+          "e": 176
         },
         {
           "w": "why",
-          "s": 175,
-          "e": 178
+          "s": 176,
+          "e": 179
         },
         {
           "w": "modern",
-          "s": 178,
-          "e": 190
+          "s": 179,
+          "e": 187
         },
         {
           "w": "harnesses",
-          "s": 190,
-          "e": 208
+          "s": 187,
+          "e": 203
         },
         {
           "w": "use",
-          "s": 208,
-          "e": 212
+          "s": 203,
+          "e": 208
         },
         {
           "w": "tiered",
-          "s": 212,
-          "e": 226
+          "s": 208,
+          "e": 220
         },
         {
           "w": "approval",
-          "s": 226,
-          "e": 231
+          "s": 220,
+          "e": 224
         },
         {
           "w": "policies",
-          "s": 231,
-          "e": 246
+          "s": 224,
+          "e": 239
         },
         {
           "w": "built",
-          "s": 246,
-          "e": 258
+          "s": 239,
+          "e": 251
         },
         {
           "w": "on",
-          "s": 258,
-          "e": 265
+          "s": 251,
+          "e": 256
         },
         {
           "w": "least",
-          "s": 265,
-          "e": 271
+          "s": 256,
+          "e": 262
         },
         {
           "w": "privilege.",
-          "s": 271,
-          "e": 281
+          "s": 262,
+          "e": 269
         },
         {
           "w": "Safe",
-          "s": 300,
-          "e": 313
+          "s": 290,
+          "e": 302
         },
         {
-          "w": "read",
-          "s": 313,
-          "e": 318
+          "w": "file",
+          "s": 302,
+          "e": 308
         },
         {
-          "w": "operations",
-          "s": 318,
-          "e": 332
+          "w": "inspections",
+          "s": 308,
+          "e": 320
         },
         {
           "w": "and",
-          "s": 332,
-          "e": 344
+          "s": 320,
+          "e": 332
         },
         {
-          "w": "sandboxed",
-          "s": 344,
-          "e": 357
+          "w": "isolated",
+          "s": 332,
+          "e": 343
         },
         {
           "w": "test",
-          "s": 357,
-          "e": 368
+          "s": 343,
+          "e": 352
         },
         {
           "w": "runs",
-          "s": 368,
-          "e": 377
+          "s": 352,
+          "e": 359
         },
         {
           "w": "execute",
-          "s": 377,
-          "e": 389
+          "s": 359,
+          "e": 372
         },
         {
           "w": "automatically",
-          "s": 389,
-          "e": 406
+          "s": 372,
+          "e": 386
         },
         {
           "w": "so",
-          "s": 406,
-          "e": 420
+          "s": 386,
+          "e": 403
         },
         {
           "w": "momentum",
-          "s": 420,
-          "e": 427
+          "s": 403,
+          "e": 410
         },
         {
           "w": "stays",
-          "s": 427,
-          "e": 440
+          "s": 410,
+          "e": 422
         },
         {
           "w": "high.",
-          "s": 440,
-          "e": 450
+          "s": 422,
+          "e": 431
         },
         {
           "w": "State",
-          "s": 466,
-          "e": 479
+          "s": 452,
+          "e": 470
         },
         {
           "w": "changing",
-          "s": 479,
-          "e": 488
+          "s": 470,
+          "e": 478
         },
         {
           "w": "commands,",
-          "s": 488,
-          "e": 499
+          "s": 478,
+          "e": 489
         },
         {
           "w": "like",
-          "s": 499,
-          "e": 510
+          "s": 489,
+          "e": 500
         },
         {
           "w": "pushing",
-          "s": 510,
-          "e": 518
+          "s": 500,
+          "e": 508
         },
         {
           "w": "code,",
-          "s": 518,
-          "e": 528
+          "s": 508,
+          "e": 517
         },
         {
           "w": "installing",
-          "s": 533,
-          "e": 541
+          "s": 523,
+          "e": 532
         },
         {
           "w": "packages,",
-          "s": 541,
-          "e": 557
+          "s": 532,
+          "e": 547
         },
         {
           "w": "or",
-          "s": 563,
-          "e": 572
+          "s": 554,
+          "e": 557
         },
         {
           "w": "touching",
-          "s": 572,
-          "e": 580
+          "s": 557,
+          "e": 563
         },
         {
           "w": "external",
-          "s": 580,
-          "e": 591
+          "s": 563,
+          "e": 574
         },
         {
           "w": "services,",
-          "s": 591,
-          "e": 605
+          "s": 574,
+          "e": 587
         },
         {
           "w": "pause",
-          "s": 605,
-          "e": 628
+          "s": 587,
+          "e": 609
         },
         {
           "w": "at",
-          "s": 628,
-          "e": 634
+          "s": 609,
+          "e": 615
         },
         {
           "w": "a",
-          "s": 634,
-          "e": 637
+          "s": 615,
+          "e": 617
         },
         {
           "w": "clear",
-          "s": 637,
-          "e": 643
+          "s": 617,
+          "e": 624
         },
         {
           "w": "human",
-          "s": 643,
-          "e": 650
+          "s": 624,
+          "e": 631
         },
         {
           "w": "approval",
-          "s": 650,
-          "e": 660
+          "s": 631,
+          "e": 641
         },
         {
           "w": "gate.",
-          "s": 660,
-          "e": 668
+          "s": 641,
+          "e": 649
         },
         {
           "w": "Truly",
-          "s": 680,
-          "e": 699
+          "s": 662,
+          "e": 677
         },
         {
           "w": "destructive",
-          "s": 699,
-          "e": 710
+          "s": 677,
+          "e": 686
         },
         {
           "w": "actions",
-          "s": 710,
-          "e": 726
+          "s": 686,
+          "e": 700
         },
         {
           "w": "stay",
-          "s": 726,
-          "e": 736
+          "s": 700,
+          "e": 708
         },
         {
           "w": "blocked",
-          "s": 736,
-          "e": 745
+          "s": 708,
+          "e": 716
         },
         {
           "w": "outright.",
-          "s": 745,
-          "e": 754
+          "s": 716,
+          "e": 726
         },
         {
           "w": "That",
-          "s": 764,
-          "e": 780
+          "s": 736,
+          "e": 754
         },
         {
           "w": "balance",
-          "s": 780,
-          "e": 790
+          "s": 754,
+          "e": 763
         },
         {
           "w": "lets",
-          "s": 790,
-          "e": 798
+          "s": 763,
+          "e": 770
         },
         {
           "w": "developers",
-          "s": 798,
-          "e": 811
+          "s": 770,
+          "e": 782
         },
         {
           "w": "stay",
+          "s": 782,
+          "e": 791
+        },
+        {
+          "w": "fast",
+          "s": 791,
+          "e": 802
+        },
+        {
+          "w": "without",
+          "s": 802,
+          "e": 811
+        },
+        {
+          "w": "handing",
           "s": 811,
           "e": 820
         },
         {
-          "w": "fast",
-          "s": 820,
-          "e": 830
-        },
-        {
-          "w": "without",
-          "s": 830,
-          "e": 840
-        },
-        {
-          "w": "handing",
-          "s": 840,
-          "e": 850
-        },
-        {
           "w": "over",
-          "s": 850,
-          "e": 856
+          "s": 820,
+          "e": 826
         },
         {
           "w": "the",
-          "s": 856,
-          "e": 860
+          "s": 826,
+          "e": 829
         },
         {
           "w": "keys",
-          "s": 860,
-          "e": 866
+          "s": 829,
+          "e": 836
         },
         {
           "w": "to",
-          "s": 866,
-          "e": 871
+          "s": 836,
+          "e": 841
         },
         {
           "w": "the",
-          "s": 871,
-          "e": 875
+          "s": 841,
+          "e": 844
         },
         {
           "w": "kingdom.",
-          "s": 875,
-          "e": 881
+          "s": 844,
+          "e": 850
         }
       ]
     },
     {
       "paragraph": 18,
       "chapterId": "06-subagents-delegation",
-      "startFrame": 13548,
+      "startFrame": 13289,
       "durationInFrames": 812,
       "leadFrames": 9,
       "voiceFrames": 791,
@@ -7280,410 +7270,415 @@
     {
       "paragraph": 19,
       "chapterId": "06-subagents-delegation",
-      "startFrame": 14360,
-      "durationInFrames": 805,
+      "startFrame": 14101,
+      "durationInFrames": 809,
       "leadFrames": 9,
-      "voiceFrames": 784,
+      "voiceFrames": 788,
       "audioFile": "voiceover/019.the-architectural-solution.mp3",
       "timingSource": "whisper",
-      "text": "The architectural solution is context isolation through sub-agents. Instead of doing noisy research inside the main conversation, the coordinator harness spawns a focused worker with a brand new context window and a narrow slice of tools. One worker can search the codebase read only, another can diagnose a failing build, and a third can audit security edge cases in parallel. Each sub-agent absorbs its own messy intermediate steps inside an isolated bubble, protecting the coordinator from token pollution.",
+      "text": "The architectural solution is context isolation through sub-agents. Instead of doing noisy research inside the main conversation, the coordinator harness spawns a focused worker with a brand new context window and a narrow slice of tools. One worker can inspect the codebase without write access, another can diagnose a failing build, and a third can audit security edge cases in parallel. Each sub-agent absorbs its own messy intermediate steps inside an isolated bubble, protecting the coordinator from token pollution.",
       "words": [
         {
           "w": "The",
           "s": 9,
-          "e": 17
+          "e": 16
         },
         {
           "w": "architectural",
-          "s": 17,
+          "s": 16,
           "e": 26
         },
         {
           "w": "solution",
           "s": 26,
-          "e": 41
+          "e": 38
         },
         {
           "w": "is",
-          "s": 41,
-          "e": 52
+          "s": 38,
+          "e": 55
         },
         {
           "w": "context",
-          "s": 52,
-          "e": 62
+          "s": 55,
+          "e": 68
         },
         {
           "w": "isolation",
-          "s": 62,
-          "e": 76
+          "s": 68,
+          "e": 82
         },
         {
           "w": "through",
-          "s": 76,
-          "e": 90
+          "s": 82,
+          "e": 98
         },
         {
           "w": "sub-agents.",
-          "s": 90,
-          "e": 109
+          "s": 98,
+          "e": 117
         },
         {
           "w": "Instead",
-          "s": 112,
-          "e": 127
+          "s": 121,
+          "e": 138
         },
         {
           "w": "of",
-          "s": 127,
-          "e": 133
+          "s": 138,
+          "e": 144
         },
         {
           "w": "doing",
-          "s": 133,
-          "e": 137
+          "s": 144,
+          "e": 148
         },
         {
           "w": "noisy",
-          "s": 137,
-          "e": 146
+          "s": 148,
+          "e": 157
         },
         {
           "w": "research",
-          "s": 146,
-          "e": 158
+          "s": 157,
+          "e": 169
         },
         {
           "w": "inside",
-          "s": 158,
-          "e": 167
+          "s": 169,
+          "e": 177
         },
         {
           "w": "the",
-          "s": 167,
-          "e": 173
+          "s": 177,
+          "e": 183
         },
         {
           "w": "main",
-          "s": 173,
-          "e": 178
+          "s": 183,
+          "e": 187
         },
         {
           "w": "conversation,",
-          "s": 178,
-          "e": 191
+          "s": 187,
+          "e": 200
         },
         {
           "w": "the",
-          "s": 203,
-          "e": 214
+          "s": 212,
+          "e": 223
         },
         {
           "w": "coordinator",
-          "s": 214,
-          "e": 224
+          "s": 223,
+          "e": 232
         },
         {
           "w": "harness",
-          "s": 224,
-          "e": 235
+          "s": 232,
+          "e": 242
         },
         {
           "w": "spawns",
-          "s": 235,
-          "e": 250
+          "s": 242,
+          "e": 256
         },
         {
           "w": "a",
-          "s": 250,
-          "e": 252
+          "s": 256,
+          "e": 258
         },
         {
           "w": "focused",
-          "s": 251,
-          "e": 259
+          "s": 256,
+          "e": 265
         },
         {
           "w": "worker",
-          "s": 259,
-          "e": 269
+          "s": 265,
+          "e": 274
         },
         {
           "w": "with",
-          "s": 269,
-          "e": 278
+          "s": 274,
+          "e": 282
         },
         {
           "w": "a",
-          "s": 278,
-          "e": 280
+          "s": 282,
+          "e": 285
         },
         {
           "w": "brand",
-          "s": 280,
-          "e": 286
+          "s": 285,
+          "e": 290
         },
         {
           "w": "new",
-          "s": 286,
-          "e": 292
+          "s": 290,
+          "e": 296
         },
         {
           "w": "context",
-          "s": 292,
-          "e": 302
+          "s": 296,
+          "e": 306
         },
         {
           "w": "window",
-          "s": 302,
-          "e": 313
+          "s": 306,
+          "e": 316
         },
         {
           "w": "and",
-          "s": 313,
-          "e": 323
+          "s": 316,
+          "e": 327
         },
         {
           "w": "a",
-          "s": 323,
-          "e": 326
+          "s": 327,
+          "e": 329
         },
         {
           "w": "narrow",
-          "s": 326,
-          "e": 333
+          "s": 329,
+          "e": 337
         },
         {
           "w": "slice",
-          "s": 333,
-          "e": 338
+          "s": 337,
+          "e": 342
         },
         {
           "w": "of",
-          "s": 338,
-          "e": 345
+          "s": 342,
+          "e": 348
         },
         {
           "w": "tools.",
-          "s": 345,
-          "e": 353
+          "s": 348,
+          "e": 355
         },
         {
           "w": "One",
-          "s": 362,
-          "e": 375
+          "s": 364,
+          "e": 380
         },
         {
           "w": "worker",
-          "s": 375,
-          "e": 383
-        },
-        {
-          "w": "can",
-          "s": 383,
+          "s": 380,
           "e": 388
         },
         {
-          "w": "search",
+          "w": "can",
           "s": 388,
-          "e": 394
+          "e": 393
+        },
+        {
+          "w": "inspect",
+          "s": 393,
+          "e": 401
         },
         {
           "w": "the",
-          "s": 394,
-          "e": 400
+          "s": 401,
+          "e": 407
         },
         {
           "w": "codebase",
-          "s": 400,
-          "e": 411
-        },
-        {
-          "w": "read",
-          "s": 411,
+          "s": 407,
           "e": 417
         },
         {
-          "w": "only,",
+          "w": "without",
           "s": 417,
           "e": 425
         },
         {
+          "w": "write",
+          "s": 425,
+          "e": 432
+        },
+        {
+          "w": "access,",
+          "s": 432,
+          "e": 442
+        },
+        {
           "w": "another",
-          "s": 431,
-          "e": 443
+          "s": 450,
+          "e": 461
         },
         {
           "w": "can",
-          "s": 443,
-          "e": 451
-        },
-        {
-          "w": "diagnose",
-          "s": 451,
-          "e": 464
-        },
-        {
-          "w": "a",
-          "s": 464,
+          "s": 461,
           "e": 470
         },
         {
-          "w": "failing",
+          "w": "diagnose",
           "s": 470,
-          "e": 478
-        },
-        {
-          "w": "build,",
-          "s": 478,
-          "e": 487
-        },
-        {
-          "w": "and",
-          "s": 491,
-          "e": 501
+          "e": 483
         },
         {
           "w": "a",
-          "s": 501,
-          "e": 504
+          "s": 483,
+          "e": 488
+        },
+        {
+          "w": "failing",
+          "s": 488,
+          "e": 495
+        },
+        {
+          "w": "build,",
+          "s": 495,
+          "e": 505
+        },
+        {
+          "w": "and",
+          "s": 509,
+          "e": 514
+        },
+        {
+          "w": "a",
+          "s": 514,
+          "e": 517
         },
         {
           "w": "third",
-          "s": 504,
-          "e": 509
+          "s": 517,
+          "e": 522
         },
         {
           "w": "can",
-          "s": 509,
-          "e": 518
+          "s": 522,
+          "e": 531
         },
         {
           "w": "audit",
-          "s": 518,
-          "e": 524
+          "s": 531,
+          "e": 538
         },
         {
           "w": "security",
-          "s": 524,
-          "e": 533
+          "s": 538,
+          "e": 547
         },
         {
           "w": "edge",
-          "s": 533,
-          "e": 544
-        },
-        {
-          "w": "cases",
-          "s": 544,
-          "e": 555
-        },
-        {
-          "w": "in",
-          "s": 555,
+          "s": 547,
           "e": 559
         },
         {
-          "w": "parallel.",
+          "w": "cases",
           "s": 559,
-          "e": 568
+          "e": 570
+        },
+        {
+          "w": "in",
+          "s": 570,
+          "e": 577
+        },
+        {
+          "w": "parallel.",
+          "s": 577,
+          "e": 587
         },
         {
           "w": "Each",
-          "s": 578,
-          "e": 596
+          "s": 596,
+          "e": 614
         },
         {
           "w": "sub-agent",
-          "s": 596,
-          "e": 617
+          "s": 614,
+          "e": 630
         },
         {
           "w": "absorbs",
-          "s": 617,
-          "e": 625
+          "s": 630,
+          "e": 637
         },
         {
           "w": "its",
-          "s": 625,
-          "e": 636
+          "s": 637,
+          "e": 645
         },
         {
           "w": "own",
-          "s": 636,
-          "e": 642
+          "s": 645,
+          "e": 650
         },
         {
           "w": "messy",
-          "s": 642,
-          "e": 652
+          "s": 650,
+          "e": 658
         },
         {
           "w": "intermediate",
-          "s": 652,
-          "e": 662
+          "s": 658,
+          "e": 670
         },
         {
           "w": "steps",
-          "s": 662,
-          "e": 678
+          "s": 670,
+          "e": 682
         },
         {
           "w": "inside",
-          "s": 678,
-          "e": 688
+          "s": 682,
+          "e": 693
         },
         {
           "w": "an",
-          "s": 688,
-          "e": 694
+          "s": 693,
+          "e": 701
         },
         {
           "w": "isolated",
-          "s": 694,
-          "e": 703
+          "s": 701,
+          "e": 710
         },
         {
           "w": "bubble,",
-          "s": 703,
-          "e": 715
+          "s": 710,
+          "e": 720
         },
         {
           "w": "protecting",
-          "s": 721,
-          "e": 734
+          "s": 726,
+          "e": 737
         },
         {
           "w": "the",
-          "s": 734,
-          "e": 742
+          "s": 737,
+          "e": 746
         },
         {
           "w": "coordinator",
-          "s": 742,
-          "e": 752
+          "s": 746,
+          "e": 755
         },
         {
           "w": "from",
-          "s": 752,
-          "e": 761
+          "s": 755,
+          "e": 767
         },
         {
           "w": "token",
-          "s": 761,
-          "e": 769
+          "s": 767,
+          "e": 773
         },
         {
           "w": "pollution.",
-          "s": 769,
-          "e": 778
+          "s": 773,
+          "e": 782
         }
       ]
     },
     {
       "paragraph": 20,
       "chapterId": "06-subagents-delegation",
-      "startFrame": 15165,
+      "startFrame": 14910,
       "durationInFrames": 853,
       "leadFrames": 9,
       "voiceFrames": 832,
@@ -8111,7 +8106,7 @@
     {
       "paragraph": 21,
       "chapterId": "07-bitter-lesson",
-      "startFrame": 16036,
+      "startFrame": 15781,
       "durationInFrames": 854,
       "leadFrames": 9,
       "voiceFrames": 833,
@@ -8524,7 +8519,7 @@
     {
       "paragraph": 22,
       "chapterId": "07-bitter-lesson",
-      "startFrame": 16890,
+      "startFrame": 16635,
       "durationInFrames": 857,
       "leadFrames": 9,
       "voiceFrames": 836,
@@ -8947,7 +8942,7 @@
     {
       "paragraph": 23,
       "chapterId": "07-bitter-lesson",
-      "startFrame": 17747,
+      "startFrame": 17492,
       "durationInFrames": 927,
       "leadFrames": 9,
       "voiceFrames": 906,
@@ -9370,7 +9365,7 @@
     {
       "paragraph": 24,
       "chapterId": "08-outro",
-      "startFrame": 18692,
+      "startFrame": 18437,
       "durationInFrames": 801,
       "leadFrames": 9,
       "voiceFrames": 780,
@@ -9808,7 +9803,7 @@
     {
       "paragraph": 25,
       "chapterId": "08-outro",
-      "startFrame": 19493,
+      "startFrame": 19238,
       "durationInFrames": 378,
       "leadFrames": 9,
       "voiceFrames": 357,

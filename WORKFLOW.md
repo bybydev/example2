@@ -61,7 +61,7 @@ Follow Steps 1 → 7 in order. Both human and AI can check off items (`- [x]`) a
   - Publishing tracks `content/subtitles.srt` and `content/youtube-chapters.txt`
 - **Pass condition:**
   - [x] Every paragraph in `content/voiceover.md` has a non-empty MP3 and JSON sidecar.
-  - [ ] `content/timings/alignment_report.txt` reports `RESULT: PASS` with **no `extra words heard` TTS stutter loops**, and `src/generated/timeline.json` has `timingSource: "whisper"` for all clips with non-zero `totalFrames`. *(Note: `RESULT: PASS` and all 25 clips have `timingSource: "whisper"`, but `005.tools-are-not.mp3` and `012.language-models-are.mp3` have trailing TTS stutter loops flagged in `alignment_report.txt` — optional re-sync recommended before final CI render.)*
+  - [x] `content/timings/alignment_report.txt` reports `RESULT: PASS` with **no `extra words heard` TTS stutter loops**, and `src/generated/timeline.json` has `timingSource: "whisper"` for all clips with non-zero `totalFrames`.
   - [x] `content/subtitles.srt` and `content/youtube-chapters.txt` are populated.
 
 ### Step 4 — Implement Chapter Visuals, Diagrams & SFX

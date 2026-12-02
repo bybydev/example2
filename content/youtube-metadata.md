@@ -25,13 +25,13 @@ In this architectural deep dive, we break down every layer of a modern AI agent 
 
 Chapters:
 00:00 The Harness Difference
-01:03 The Core Loop & Tool Runtime
-02:52 Context & State Management
-04:41 Verification & Self-Correction
-06:06 Sandboxing & Blast-Radius Control
-07:32 Sub-Agents & Context Isolation
-08:55 Thin vs. Thick Harnesses
-10:23 Recap & Outro
+01:00 The Core Loop & Tool Runtime
+02:48 Context & State Management
+04:37 Verification & Self-Correction
+05:58 Sandboxing & Blast-Radius Control
+07:23 Sub-Agents & Context Isolation
+08:46 Thin vs. Thick Harnesses
+10:15 Recap & Outro
 
 Key Takeaways:
 • Tool schemas are the model's UI — a small, surgical toolkit with actionable error shaping beats 40 overlapping tools.

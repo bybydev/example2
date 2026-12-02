@@ -1,16 +1,12 @@
 RESULT: PASS
-Words: 1921   Failed: 10 (0.52%)   Limit: 40 total, 25% per file
+Words: 1920   Failed: 6 (0.31%)   Limit: 40 total, 25% per file
 
-001.take-one-frontier.mp3: 2/81 failed   [large-v3 (2 failed)]
-    word #22 "in" @ 6.44s: heard "and"
-    word #78 "an" @ 26.02s: heard "and"
+001.take-one-frontier.mp3: 0/80 failed   [large-v3 (0 failed)]
 002.on-its-own.mp3: 0/84 failed   [large-v3 (0 failed)]
 003.let-us-open.mp3: 0/9 failed   [large-v3 (0 failed)]
 004.at-the-heart.mp3: 1/89 failed   [large-v3 (1 failed)]
     word #8 "Claude" @ 2.10s: heard "clod"
-005.tools-are-not.mp3: 1/82 failed   [large-v3 (1 failed)]
-    word #29 "attention" @ 8.80s: heard "the tension"
-    extra words heard, not in script: tweak. Better tool ergonomics often beat hours of prompt
+005.tools-are-not.mp3: 0/82 failed   [large-v3 (0 failed)]
 006.what-happens-when.mp3: 0/81 failed   [large-v3 (0 failed)]
 007.real-environments-are.mp3: 1/85 failed   [large-v3 (1 failed)]
     word #24 "thousand" @ 6.40s: heard ",000"
@@ -19,18 +15,16 @@ Words: 1921   Failed: 10 (0.52%)   Limit: 40 total, 25% per file
 009.strong-harnesses-defend.mp3: 0/79 failed   [large-v3 (0 failed)]
 010.beneath-the-hood.mp3: 0/84 failed   [large-v3 (0 failed)]
 011.modern-coding-agents.mp3: 0/74 failed   [large-v3 (0 failed)]
-012.language-models-are.mp3: 0/79 failed   [large-v3 (0 failed)]
-    extra words heard, not in script: turning open -ended guessing into grounded iteration.
+012.language-models-are.mp3: 1/78 failed   [large-v3 (1 failed)]
+    word #37 "Type" @ 13.28s: heard "Tide"
 013.this-feedback-dynamic.mp3: 0/74 failed   [large-v3 (0 failed)]
 014.of-course-automated.mp3: 0/85 failed   [large-v3 (0 failed)]
 015.giving-a-language.mp3: 0/78 failed   [large-v3 (0 failed)]
 016.production-harnesses-contain.mp3: 0/75 failed   [large-v3 (0 failed)]
-017.strict-security-would.mp3: 2/80 failed   [large-v3 (2 failed)]
-    word #29 "read" @ 10.12s: heard "red"
-    word #32 "sandboxed" @ 11.18s: heard "sandbox"
+017.strict-security-would.mp3: 1/80 failed   [large-v3 (1 failed)]
+    word #26 "least" @ 8.22s: heard "lease"
 018.even-with-compaction.mp3: 0/83 failed   [large-v3 (0 failed)]
-019.the-architectural-solution.mp3: 1/78 failed   [large-v3 (1 failed)]
-    word #42 "read" @ 13.40s: heard "red"
+019.the-architectural-solution.mp3: 0/79 failed   [large-v3 (0 failed)]
 020.when-a-worker.mp3: 0/83 failed   [large-v3 (0 failed)]
 021.once-teams-discover.mp3: 0/80 failed   [large-v3 (0 failed)]
 022.this-is-rich.mp3: 0/82 failed   [large-v3 (0 failed)]
