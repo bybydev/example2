@@ -1,0 +1,978 @@
+{
+  "audio": "004.reasoning-models-break.mp3",
+  "paragraph": 4,
+  "text": "Reasoning models break that ceiling with a remarkably simple idea called test time compute. Instead of forcing the answer out in one pass, the model gets permission to write private thinking tokens first. Every single thinking token triggers another full pass through the neural network and stays visible in context. That stream of intermediate tokens acts like external working memory. The model can sketch a timeline for our scheduler, plug in sample numbers, notice the cooldown collision, and fix the bug before printing a single visible word.",
+  "transcript": "Reasoning models break that ceiling with a remarkably simple idea called test-time compute. Instead of forcing the answer out in one pass, the model gets permission to write private thinking tokens first. Every single thinking token triggers another full pass through the neural network and stays visible in context. That stream of intermediate tokens acts like external working memory. The model can sketch a timeline for our scheduler, plug in sample numbers, notice the cooldown collision, and fix the bug before printing a single visible word.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 0
+    }
+  ],
+  "duration": 27.64,
+  "failed_words": 0,
+  "failures": [],
+  "extra_heard": [],
+  "words": [
+    {
+      "word": "Reasoning",
+      "start": 0.0,
+      "end": 0.54,
+      "match": "exact"
+    },
+    {
+      "word": "models",
+      "start": 0.54,
+      "end": 0.66,
+      "match": "exact"
+    },
+    {
+      "word": "break",
+      "start": 0.66,
+      "end": 1.04,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 1.04,
+      "end": 1.28,
+      "match": "exact"
+    },
+    {
+      "word": "ceiling",
+      "start": 1.28,
+      "end": 1.56,
+      "match": "exact"
+    },
+    {
+      "word": "with",
+      "start": 1.56,
+      "end": 1.8,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 1.8,
+      "end": 1.86,
+      "match": "exact"
+    },
+    {
+      "word": "remarkably",
+      "start": 1.86,
+      "end": 2.22,
+      "match": "exact"
+    },
+    {
+      "word": "simple",
+      "start": 2.22,
+      "end": 2.56,
+      "match": "exact"
+    },
+    {
+      "word": "idea",
+      "start": 2.56,
+      "end": 2.88,
+      "match": "exact"
+    },
+    {
+      "word": "called",
+      "start": 2.88,
+      "end": 3.2,
+      "match": "exact"
+    },
+    {
+      "word": "test",
+      "start": 3.2,
+      "end": 3.54,
+      "match": "exact"
+    },
+    {
+      "word": "time",
+      "start": 3.54,
+      "end": 3.72,
+      "match": "exact"
+    },
+    {
+      "word": "compute.",
+      "start": 3.72,
+      "end": 4.02,
+      "match": "exact"
+    },
+    {
+      "word": "Instead",
+      "start": 4.38,
+      "end": 4.88,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 4.88,
+      "end": 5.1,
+      "match": "exact"
+    },
+    {
+      "word": "forcing",
+      "start": 5.1,
+      "end": 5.34,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 5.34,
+      "end": 5.52,
+      "match": "exact"
+    },
+    {
+      "word": "answer",
+      "start": 5.52,
+      "end": 5.74,
+      "match": "exact"
+    },
+    {
+      "word": "out",
+      "start": 5.74,
+      "end": 5.94,
+      "match": "exact"
+    },
+    {
+      "word": "in",
+      "start": 5.94,
+      "end": 6.06,
+      "match": "exact"
+    },
+    {
+      "word": "one",
+      "start": 6.06,
+      "end": 6.2,
+      "match": "exact"
+    },
+    {
+      "word": "pass,",
+      "start": 6.2,
+      "end": 6.42,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 6.7,
+      "end": 6.98,
+      "match": "exact"
+    },
+    {
+      "word": "model",
+      "start": 6.98,
+      "end": 7.22,
+      "match": "exact"
+    },
+    {
+      "word": "gets",
+      "start": 7.22,
+      "end": 7.38,
+      "match": "exact"
+    },
+    {
+      "word": "permission",
+      "start": 7.38,
+      "end": 7.66,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 7.66,
+      "end": 7.96,
+      "match": "exact"
+    },
+    {
+      "word": "write",
+      "start": 7.96,
+      "end": 8.12,
+      "match": "exact"
+    },
+    {
+      "word": "private",
+      "start": 8.12,
+      "end": 8.44,
+      "match": "exact"
+    },
+    {
+      "word": "thinking",
+      "start": 8.44,
+      "end": 8.66,
+      "match": "exact"
+    },
+    {
+      "word": "tokens",
+      "start": 8.66,
+      "end": 8.96,
+      "match": "exact"
+    },
+    {
+      "word": "first.",
+      "start": 8.96,
+      "end": 9.36,
+      "match": "exact"
+    },
+    {
+      "word": "Every",
+      "start": 9.88,
+      "end": 10.44,
+      "match": "exact"
+    },
+    {
+      "word": "single",
+      "start": 10.44,
+      "end": 10.76,
+      "match": "exact"
+    },
+    {
+      "word": "thinking",
+      "start": 10.76,
+      "end": 11.04,
+      "match": "exact"
+    },
+    {
+      "word": "token",
+      "start": 11.04,
+      "end": 11.34,
+      "match": "exact"
+    },
+    {
+      "word": "triggers",
+      "start": 11.34,
+      "end": 11.68,
+      "match": "exact"
+    },
+    {
+      "word": "another",
+      "start": 11.68,
+      "end": 12.0,
+      "match": "exact"
+    },
+    {
+      "word": "full",
+      "start": 12.0,
+      "end": 12.28,
+      "match": "exact"
+    },
+    {
+      "word": "pass",
+      "start": 12.28,
+      "end": 12.56,
+      "match": "exact"
+    },
+    {
+      "word": "through",
+      "start": 12.56,
+      "end": 12.84,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 12.84,
+      "end": 12.96,
+      "match": "exact"
+    },
+    {
+      "word": "neural",
+      "start": 12.96,
+      "end": 13.12,
+      "match": "exact"
+    },
+    {
+      "word": "network",
+      "start": 13.12,
+      "end": 13.5,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 13.5,
+      "end": 13.72,
+      "match": "exact"
+    },
+    {
+      "word": "stays",
+      "start": 13.72,
+      "end": 13.92,
+      "match": "exact"
+    },
+    {
+      "word": "visible",
+      "start": 13.92,
+      "end": 14.3,
+      "match": "exact"
+    },
+    {
+      "word": "in",
+      "start": 14.3,
+      "end": 14.5,
+      "match": "exact"
+    },
+    {
+      "word": "context.",
+      "start": 14.5,
+      "end": 14.84,
+      "match": "exact"
+    },
+    {
+      "word": "That",
+      "start": 15.24,
+      "end": 15.76,
+      "match": "exact"
+    },
+    {
+      "word": "stream",
+      "start": 15.76,
+      "end": 16.04,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 16.04,
+      "end": 16.22,
+      "match": "exact"
+    },
+    {
+      "word": "intermediate",
+      "start": 16.22,
+      "end": 16.52,
+      "match": "exact"
+    },
+    {
+      "word": "tokens",
+      "start": 16.52,
+      "end": 16.96,
+      "match": "exact"
+    },
+    {
+      "word": "acts",
+      "start": 16.96,
+      "end": 17.3,
+      "match": "exact"
+    },
+    {
+      "word": "like",
+      "start": 17.3,
+      "end": 17.48,
+      "match": "exact"
+    },
+    {
+      "word": "external",
+      "start": 17.48,
+      "end": 17.8,
+      "match": "exact"
+    },
+    {
+      "word": "working",
+      "start": 17.8,
+      "end": 18.1,
+      "match": "exact"
+    },
+    {
+      "word": "memory.",
+      "start": 18.1,
+      "end": 18.44,
+      "match": "exact"
+    },
+    {
+      "word": "The",
+      "start": 19.14,
+      "end": 19.7,
+      "match": "exact"
+    },
+    {
+      "word": "model",
+      "start": 19.7,
+      "end": 19.9,
+      "match": "exact"
+    },
+    {
+      "word": "can",
+      "start": 19.9,
+      "end": 20.04,
+      "match": "exact"
+    },
+    {
+      "word": "sketch",
+      "start": 20.04,
+      "end": 20.28,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 20.28,
+      "end": 20.4,
+      "match": "exact"
+    },
+    {
+      "word": "timeline",
+      "start": 20.4,
+      "end": 20.7,
+      "match": "exact"
+    },
+    {
+      "word": "for",
+      "start": 20.7,
+      "end": 20.96,
+      "match": "exact"
+    },
+    {
+      "word": "our",
+      "start": 20.96,
+      "end": 21.06,
+      "match": "exact"
+    },
+    {
+      "word": "scheduler,",
+      "start": 21.06,
+      "end": 21.62,
+      "match": "exact"
+    },
+    {
+      "word": "plug",
+      "start": 21.66,
+      "end": 22.1,
+      "match": "exact"
+    },
+    {
+      "word": "in",
+      "start": 22.1,
+      "end": 22.26,
+      "match": "exact"
+    },
+    {
+      "word": "sample",
+      "start": 22.26,
+      "end": 22.5,
+      "match": "exact"
+    },
+    {
+      "word": "numbers,",
+      "start": 22.5,
+      "end": 22.86,
+      "match": "exact"
+    },
+    {
+      "word": "notice",
+      "start": 23.18,
+      "end": 23.6,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 23.6,
+      "end": 23.8,
+      "match": "exact"
+    },
+    {
+      "word": "cooldown",
+      "start": 23.8,
+      "end": 24.0,
+      "match": "exact"
+    },
+    {
+      "word": "collision,",
+      "start": 24.0,
+      "end": 24.4,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 24.64,
+      "end": 24.9,
+      "match": "exact"
+    },
+    {
+      "word": "fix",
+      "start": 24.9,
+      "end": 25.08,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 25.08,
+      "end": 25.22,
+      "match": "exact"
+    },
+    {
+      "word": "bug",
+      "start": 25.22,
+      "end": 25.42,
+      "match": "exact"
+    },
+    {
+      "word": "before",
+      "start": 25.42,
+      "end": 25.64,
+      "match": "exact"
+    },
+    {
+      "word": "printing",
+      "start": 25.64,
+      "end": 26.0,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 26.0,
+      "end": 26.16,
+      "match": "exact"
+    },
+    {
+      "word": "single",
+      "start": 26.16,
+      "end": 26.34,
+      "match": "exact"
+    },
+    {
+      "word": "visible",
+      "start": 26.34,
+      "end": 26.64,
+      "match": "exact"
+    },
+    {
+      "word": "word.",
+      "start": 26.64,
+      "end": 26.96,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "Reasoning",
+      "start": 0.0,
+      "end": 0.54
+    },
+    {
+      "word": "models",
+      "start": 0.54,
+      "end": 0.66
+    },
+    {
+      "word": "break",
+      "start": 0.66,
+      "end": 1.04
+    },
+    {
+      "word": "that",
+      "start": 1.04,
+      "end": 1.28
+    },
+    {
+      "word": "ceiling",
+      "start": 1.28,
+      "end": 1.56
+    },
+    {
+      "word": "with",
+      "start": 1.56,
+      "end": 1.8
+    },
+    {
+      "word": "a",
+      "start": 1.8,
+      "end": 1.86
+    },
+    {
+      "word": "remarkably",
+      "start": 1.86,
+      "end": 2.22
+    },
+    {
+      "word": "simple",
+      "start": 2.22,
+      "end": 2.56
+    },
+    {
+      "word": "idea",
+      "start": 2.56,
+      "end": 2.88
+    },
+    {
+      "word": "called",
+      "start": 2.88,
+      "end": 3.2
+    },
+    {
+      "word": "test",
+      "start": 3.2,
+      "end": 3.54
+    },
+    {
+      "word": "-time",
+      "start": 3.54,
+      "end": 3.72
+    },
+    {
+      "word": "compute.",
+      "start": 3.72,
+      "end": 4.02
+    },
+    {
+      "word": "Instead",
+      "start": 4.38,
+      "end": 4.88
+    },
+    {
+      "word": "of",
+      "start": 4.88,
+      "end": 5.1
+    },
+    {
+      "word": "forcing",
+      "start": 5.1,
+      "end": 5.34
+    },
+    {
+      "word": "the",
+      "start": 5.34,
+      "end": 5.52
+    },
+    {
+      "word": "answer",
+      "start": 5.52,
+      "end": 5.74
+    },
+    {
+      "word": "out",
+      "start": 5.74,
+      "end": 5.94
+    },
+    {
+      "word": "in",
+      "start": 5.94,
+      "end": 6.06
+    },
+    {
+      "word": "one",
+      "start": 6.06,
+      "end": 6.2
+    },
+    {
+      "word": "pass,",
+      "start": 6.2,
+      "end": 6.42
+    },
+    {
+      "word": "the",
+      "start": 6.7,
+      "end": 6.98
+    },
+    {
+      "word": "model",
+      "start": 6.98,
+      "end": 7.22
+    },
+    {
+      "word": "gets",
+      "start": 7.22,
+      "end": 7.38
+    },
+    {
+      "word": "permission",
+      "start": 7.38,
+      "end": 7.66
+    },
+    {
+      "word": "to",
+      "start": 7.66,
+      "end": 7.96
+    },
+    {
+      "word": "write",
+      "start": 7.96,
+      "end": 8.12
+    },
+    {
+      "word": "private",
+      "start": 8.12,
+      "end": 8.44
+    },
+    {
+      "word": "thinking",
+      "start": 8.44,
+      "end": 8.66
+    },
+    {
+      "word": "tokens",
+      "start": 8.66,
+      "end": 8.96
+    },
+    {
+      "word": "first.",
+      "start": 8.96,
+      "end": 9.36
+    },
+    {
+      "word": "Every",
+      "start": 9.88,
+      "end": 10.44
+    },
+    {
+      "word": "single",
+      "start": 10.44,
+      "end": 10.76
+    },
+    {
+      "word": "thinking",
+      "start": 10.76,
+      "end": 11.04
+    },
+    {
+      "word": "token",
+      "start": 11.04,
+      "end": 11.34
+    },
+    {
+      "word": "triggers",
+      "start": 11.34,
+      "end": 11.68
+    },
+    {
+      "word": "another",
+      "start": 11.68,
+      "end": 12.0
+    },
+    {
+      "word": "full",
+      "start": 12.0,
+      "end": 12.28
+    },
+    {
+      "word": "pass",
+      "start": 12.28,
+      "end": 12.56
+    },
+    {
+      "word": "through",
+      "start": 12.56,
+      "end": 12.84
+    },
+    {
+      "word": "the",
+      "start": 12.84,
+      "end": 12.96
+    },
+    {
+      "word": "neural",
+      "start": 12.96,
+      "end": 13.12
+    },
+    {
+      "word": "network",
+      "start": 13.12,
+      "end": 13.5
+    },
+    {
+      "word": "and",
+      "start": 13.5,
+      "end": 13.72
+    },
+    {
+      "word": "stays",
+      "start": 13.72,
+      "end": 13.92
+    },
+    {
+      "word": "visible",
+      "start": 13.92,
+      "end": 14.3
+    },
+    {
+      "word": "in",
+      "start": 14.3,
+      "end": 14.5
+    },
+    {
+      "word": "context.",
+      "start": 14.5,
+      "end": 14.84
+    },
+    {
+      "word": "That",
+      "start": 15.24,
+      "end": 15.76
+    },
+    {
+      "word": "stream",
+      "start": 15.76,
+      "end": 16.04
+    },
+    {
+      "word": "of",
+      "start": 16.04,
+      "end": 16.22
+    },
+    {
+      "word": "intermediate",
+      "start": 16.22,
+      "end": 16.52
+    },
+    {
+      "word": "tokens",
+      "start": 16.52,
+      "end": 16.96
+    },
+    {
+      "word": "acts",
+      "start": 16.96,
+      "end": 17.3
+    },
+    {
+      "word": "like",
+      "start": 17.3,
+      "end": 17.48
+    },
+    {
+      "word": "external",
+      "start": 17.48,
+      "end": 17.8
+    },
+    {
+      "word": "working",
+      "start": 17.8,
+      "end": 18.1
+    },
+    {
+      "word": "memory.",
+      "start": 18.1,
+      "end": 18.44
+    },
+    {
+      "word": "The",
+      "start": 19.14,
+      "end": 19.7
+    },
+    {
+      "word": "model",
+      "start": 19.7,
+      "end": 19.9
+    },
+    {
+      "word": "can",
+      "start": 19.9,
+      "end": 20.04
+    },
+    {
+      "word": "sketch",
+      "start": 20.04,
+      "end": 20.28
+    },
+    {
+      "word": "a",
+      "start": 20.28,
+      "end": 20.4
+    },
+    {
+      "word": "timeline",
+      "start": 20.4,
+      "end": 20.7
+    },
+    {
+      "word": "for",
+      "start": 20.7,
+      "end": 20.96
+    },
+    {
+      "word": "our",
+      "start": 20.96,
+      "end": 21.06
+    },
+    {
+      "word": "scheduler,",
+      "start": 21.06,
+      "end": 21.62
+    },
+    {
+      "word": "plug",
+      "start": 21.66,
+      "end": 22.1
+    },
+    {
+      "word": "in",
+      "start": 22.1,
+      "end": 22.26
+    },
+    {
+      "word": "sample",
+      "start": 22.26,
+      "end": 22.5
+    },
+    {
+      "word": "numbers,",
+      "start": 22.5,
+      "end": 22.86
+    },
+    {
+      "word": "notice",
+      "start": 23.18,
+      "end": 23.6
+    },
+    {
+      "word": "the",
+      "start": 23.6,
+      "end": 23.8
+    },
+    {
+      "word": "cooldown",
+      "start": 23.8,
+      "end": 24.0
+    },
+    {
+      "word": "collision,",
+      "start": 24.0,
+      "end": 24.4
+    },
+    {
+      "word": "and",
+      "start": 24.64,
+      "end": 24.9
+    },
+    {
+      "word": "fix",
+      "start": 24.9,
+      "end": 25.08
+    },
+    {
+      "word": "the",
+      "start": 25.08,
+      "end": 25.22
+    },
+    {
+      "word": "bug",
+      "start": 25.22,
+      "end": 25.42
+    },
+    {
+      "word": "before",
+      "start": 25.42,
+      "end": 25.64
+    },
+    {
+      "word": "printing",
+      "start": 25.64,
+      "end": 26.0
+    },
+    {
+      "word": "a",
+      "start": 26.0,
+      "end": 26.16
+    },
+    {
+      "word": "single",
+      "start": 26.16,
+      "end": 26.34
+    },
+    {
+      "word": "visible",
+      "start": 26.34,
+      "end": 26.64
+    },
+    {
+      "word": "word.",
+      "start": 26.64,
+      "end": 26.96
+    }
+  ]
+}

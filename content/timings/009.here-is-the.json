@@ -1,0 +1,1080 @@
+{
+  "audio": "009.here-is-the.mp3",
+  "paragraph": 9,
+  "text": "Here is the part that genuinely surprised researchers, made famous by the Deep Seek R1 Zero paper. Nobody wrote a rule telling the model to backtrack, verify its own work, or pause to rethink a dead end. Teams simply rewarded correct final answers over thousands of training steps. As training progressed, two things happened automatically. Average thinking length grew steadily on harder problems, and the model spontaneously developed self correction. Midway through a flawed derivation, it suddenly wrote wait, let me double check that step, abandoned the wrong branch, and rescued the final answer.",
+  "transcript": "Here's the part that genuinely surprised researchers, made famous by the DeepSeek R10 paper. Nobody wrote a rule telling the model to backtrack, verify its own work, or pause to rethink a dead end. Teams simply rewarded correct final answers over thousands of training steps. As training progressed, two things happened automatically. Average thinking length grew steadily on harder problems, and the model spontaneously developed self-correction. Midway through a flawed derivation, it suddenly wrote, wrote, wait, let me double check that step, abandon the wrong branch, and rescue the final answer.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 4
+    }
+  ],
+  "duration": 31.04,
+  "failed_words": 4,
+  "failures": [
+    {
+      "index": 0,
+      "word": "Here",
+      "match": "approx",
+      "heard": "Here's",
+      "start": 0.0
+    },
+    {
+      "index": 1,
+      "word": "is",
+      "match": "approx",
+      "heard": "Here's",
+      "start": 0.28
+    },
+    {
+      "index": 85,
+      "word": "abandoned",
+      "match": "approx",
+      "heard": "abandon",
+      "start": 28.16
+    },
+    {
+      "index": 90,
+      "word": "rescued",
+      "match": "approx",
+      "heard": "rescue",
+      "start": 29.48
+    }
+  ],
+  "extra_heard": [
+    "wrote,"
+  ],
+  "words": [
+    {
+      "word": "Here",
+      "start": 0.0,
+      "end": 0.28,
+      "match": "approx",
+      "heard": "Here's"
+    },
+    {
+      "word": "is",
+      "start": 0.28,
+      "end": 0.42,
+      "match": "approx",
+      "heard": "Here's"
+    },
+    {
+      "word": "the",
+      "start": 0.42,
+      "end": 0.52,
+      "match": "exact"
+    },
+    {
+      "word": "part",
+      "start": 0.52,
+      "end": 0.8,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 0.8,
+      "end": 1.0,
+      "match": "exact"
+    },
+    {
+      "word": "genuinely",
+      "start": 1.0,
+      "end": 1.32,
+      "match": "exact"
+    },
+    {
+      "word": "surprised",
+      "start": 1.32,
+      "end": 1.72,
+      "match": "exact"
+    },
+    {
+      "word": "researchers,",
+      "start": 1.72,
+      "end": 2.22,
+      "match": "exact"
+    },
+    {
+      "word": "made",
+      "start": 2.58,
+      "end": 3.06,
+      "match": "exact"
+    },
+    {
+      "word": "famous",
+      "start": 3.06,
+      "end": 3.4,
+      "match": "exact"
+    },
+    {
+      "word": "by",
+      "start": 3.4,
+      "end": 3.58,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 3.58,
+      "end": 3.74,
+      "match": "exact"
+    },
+    {
+      "word": "Deep",
+      "start": 3.74,
+      "end": 4.053,
+      "match": "exact"
+    },
+    {
+      "word": "Seek",
+      "start": 4.053,
+      "end": 4.365,
+      "match": "exact"
+    },
+    {
+      "word": "R1",
+      "start": 4.365,
+      "end": 4.522,
+      "match": "exact"
+    },
+    {
+      "word": "Zero",
+      "start": 4.522,
+      "end": 4.6,
+      "match": "exact"
+    },
+    {
+      "word": "paper.",
+      "start": 4.6,
+      "end": 4.98,
+      "match": "exact"
+    },
+    {
+      "word": "Nobody",
+      "start": 5.42,
+      "end": 5.96,
+      "match": "exact"
+    },
+    {
+      "word": "wrote",
+      "start": 5.96,
+      "end": 6.24,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 6.24,
+      "end": 6.38,
+      "match": "exact"
+    },
+    {
+      "word": "rule",
+      "start": 6.38,
+      "end": 6.54,
+      "match": "exact"
+    },
+    {
+      "word": "telling",
+      "start": 6.54,
+      "end": 6.8,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 6.8,
+      "end": 7.0,
+      "match": "exact"
+    },
+    {
+      "word": "model",
+      "start": 7.0,
+      "end": 7.22,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 7.22,
+      "end": 7.34,
+      "match": "exact"
+    },
+    {
+      "word": "backtrack,",
+      "start": 7.34,
+      "end": 7.84,
+      "match": "exact"
+    },
+    {
+      "word": "verify",
+      "start": 8.0,
+      "end": 8.3,
+      "match": "exact"
+    },
+    {
+      "word": "its",
+      "start": 8.3,
+      "end": 8.6,
+      "match": "exact"
+    },
+    {
+      "word": "own",
+      "start": 8.6,
+      "end": 8.76,
+      "match": "exact"
+    },
+    {
+      "word": "work,",
+      "start": 8.76,
+      "end": 9.06,
+      "match": "exact"
+    },
+    {
+      "word": "or",
+      "start": 9.16,
+      "end": 9.48,
+      "match": "exact"
+    },
+    {
+      "word": "pause",
+      "start": 9.48,
+      "end": 9.76,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 9.76,
+      "end": 9.96,
+      "match": "exact"
+    },
+    {
+      "word": "rethink",
+      "start": 9.96,
+      "end": 10.16,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 10.16,
+      "end": 10.38,
+      "match": "exact"
+    },
+    {
+      "word": "dead",
+      "start": 10.38,
+      "end": 10.5,
+      "match": "exact"
+    },
+    {
+      "word": "end.",
+      "start": 10.5,
+      "end": 10.72,
+      "match": "exact"
+    },
+    {
+      "word": "Teams",
+      "start": 11.04,
+      "end": 11.64,
+      "match": "exact"
+    },
+    {
+      "word": "simply",
+      "start": 11.64,
+      "end": 12.04,
+      "match": "exact"
+    },
+    {
+      "word": "rewarded",
+      "start": 12.04,
+      "end": 12.4,
+      "match": "exact"
+    },
+    {
+      "word": "correct",
+      "start": 12.4,
+      "end": 12.7,
+      "match": "exact"
+    },
+    {
+      "word": "final",
+      "start": 12.7,
+      "end": 13.04,
+      "match": "exact"
+    },
+    {
+      "word": "answers",
+      "start": 13.04,
+      "end": 13.44,
+      "match": "exact"
+    },
+    {
+      "word": "over",
+      "start": 13.44,
+      "end": 13.76,
+      "match": "exact"
+    },
+    {
+      "word": "thousands",
+      "start": 13.76,
+      "end": 14.1,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 14.1,
+      "end": 14.42,
+      "match": "exact"
+    },
+    {
+      "word": "training",
+      "start": 14.42,
+      "end": 14.6,
+      "match": "exact"
+    },
+    {
+      "word": "steps.",
+      "start": 14.6,
+      "end": 14.9,
+      "match": "exact"
+    },
+    {
+      "word": "As",
+      "start": 15.22,
+      "end": 15.78,
+      "match": "exact"
+    },
+    {
+      "word": "training",
+      "start": 15.78,
+      "end": 16.08,
+      "match": "exact"
+    },
+    {
+      "word": "progressed,",
+      "start": 16.08,
+      "end": 16.38,
+      "match": "exact"
+    },
+    {
+      "word": "two",
+      "start": 16.7,
+      "end": 16.92,
+      "match": "exact"
+    },
+    {
+      "word": "things",
+      "start": 16.92,
+      "end": 17.16,
+      "match": "exact"
+    },
+    {
+      "word": "happened",
+      "start": 17.16,
+      "end": 17.52,
+      "match": "exact"
+    },
+    {
+      "word": "automatically.",
+      "start": 17.52,
+      "end": 17.96,
+      "match": "exact"
+    },
+    {
+      "word": "Average",
+      "start": 18.46,
+      "end": 18.98,
+      "match": "exact"
+    },
+    {
+      "word": "thinking",
+      "start": 18.98,
+      "end": 19.2,
+      "match": "exact"
+    },
+    {
+      "word": "length",
+      "start": 19.2,
+      "end": 19.54,
+      "match": "exact"
+    },
+    {
+      "word": "grew",
+      "start": 19.54,
+      "end": 19.72,
+      "match": "exact"
+    },
+    {
+      "word": "steadily",
+      "start": 19.72,
+      "end": 20.06,
+      "match": "exact"
+    },
+    {
+      "word": "on",
+      "start": 20.06,
+      "end": 20.3,
+      "match": "exact"
+    },
+    {
+      "word": "harder",
+      "start": 20.3,
+      "end": 20.5,
+      "match": "exact"
+    },
+    {
+      "word": "problems,",
+      "start": 20.5,
+      "end": 20.9,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 21.06,
+      "end": 21.22,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 21.22,
+      "end": 21.3,
+      "match": "exact"
+    },
+    {
+      "word": "model",
+      "start": 21.3,
+      "end": 21.56,
+      "match": "exact"
+    },
+    {
+      "word": "spontaneously",
+      "start": 21.56,
+      "end": 21.9,
+      "match": "exact"
+    },
+    {
+      "word": "developed",
+      "start": 21.9,
+      "end": 22.52,
+      "match": "exact"
+    },
+    {
+      "word": "self",
+      "start": 22.52,
+      "end": 22.86,
+      "match": "exact"
+    },
+    {
+      "word": "correction.",
+      "start": 22.86,
+      "end": 23.22,
+      "match": "exact"
+    },
+    {
+      "word": "Midway",
+      "start": 23.54,
+      "end": 24.14,
+      "match": "exact"
+    },
+    {
+      "word": "through",
+      "start": 24.14,
+      "end": 24.32,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 24.32,
+      "end": 24.46,
+      "match": "exact"
+    },
+    {
+      "word": "flawed",
+      "start": 24.46,
+      "end": 24.68,
+      "match": "exact"
+    },
+    {
+      "word": "derivation,",
+      "start": 24.68,
+      "end": 25.34,
+      "match": "exact"
+    },
+    {
+      "word": "it",
+      "start": 25.46,
+      "end": 25.64,
+      "match": "exact"
+    },
+    {
+      "word": "suddenly",
+      "start": 25.64,
+      "end": 25.88,
+      "match": "exact"
+    },
+    {
+      "word": "wrote",
+      "start": 25.88,
+      "end": 26.2,
+      "match": "exact"
+    },
+    {
+      "word": "wait,",
+      "start": 26.36,
+      "end": 26.72,
+      "match": "exact"
+    },
+    {
+      "word": "let",
+      "start": 26.84,
+      "end": 27.12,
+      "match": "exact"
+    },
+    {
+      "word": "me",
+      "start": 27.12,
+      "end": 27.24,
+      "match": "exact"
+    },
+    {
+      "word": "double",
+      "start": 27.24,
+      "end": 27.4,
+      "match": "exact"
+    },
+    {
+      "word": "check",
+      "start": 27.4,
+      "end": 27.58,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 27.58,
+      "end": 27.76,
+      "match": "exact"
+    },
+    {
+      "word": "step,",
+      "start": 27.76,
+      "end": 28.04,
+      "match": "exact"
+    },
+    {
+      "word": "abandoned",
+      "start": 28.16,
+      "end": 28.52,
+      "match": "approx",
+      "heard": "abandon"
+    },
+    {
+      "word": "the",
+      "start": 28.52,
+      "end": 28.76,
+      "match": "exact"
+    },
+    {
+      "word": "wrong",
+      "start": 28.76,
+      "end": 28.9,
+      "match": "exact"
+    },
+    {
+      "word": "branch,",
+      "start": 28.9,
+      "end": 29.16,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 29.34,
+      "end": 29.48,
+      "match": "exact"
+    },
+    {
+      "word": "rescued",
+      "start": 29.48,
+      "end": 29.74,
+      "match": "approx",
+      "heard": "rescue"
+    },
+    {
+      "word": "the",
+      "start": 29.74,
+      "end": 29.88,
+      "match": "exact"
+    },
+    {
+      "word": "final",
+      "start": 29.88,
+      "end": 30.12,
+      "match": "exact"
+    },
+    {
+      "word": "answer.",
+      "start": 30.12,
+      "end": 30.44,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "Here's",
+      "start": 0.0,
+      "end": 0.42
+    },
+    {
+      "word": "the",
+      "start": 0.42,
+      "end": 0.52
+    },
+    {
+      "word": "part",
+      "start": 0.52,
+      "end": 0.8
+    },
+    {
+      "word": "that",
+      "start": 0.8,
+      "end": 1.0
+    },
+    {
+      "word": "genuinely",
+      "start": 1.0,
+      "end": 1.32
+    },
+    {
+      "word": "surprised",
+      "start": 1.32,
+      "end": 1.72
+    },
+    {
+      "word": "researchers,",
+      "start": 1.72,
+      "end": 2.22
+    },
+    {
+      "word": "made",
+      "start": 2.58,
+      "end": 3.06
+    },
+    {
+      "word": "famous",
+      "start": 3.06,
+      "end": 3.4
+    },
+    {
+      "word": "by",
+      "start": 3.4,
+      "end": 3.58
+    },
+    {
+      "word": "the",
+      "start": 3.58,
+      "end": 3.74
+    },
+    {
+      "word": "DeepSeek",
+      "start": 3.74,
+      "end": 4.18
+    },
+    {
+      "word": "R10",
+      "start": 4.18,
+      "end": 4.6
+    },
+    {
+      "word": "paper.",
+      "start": 4.6,
+      "end": 4.98
+    },
+    {
+      "word": "Nobody",
+      "start": 5.42,
+      "end": 5.96
+    },
+    {
+      "word": "wrote",
+      "start": 5.96,
+      "end": 6.24
+    },
+    {
+      "word": "a",
+      "start": 6.24,
+      "end": 6.38
+    },
+    {
+      "word": "rule",
+      "start": 6.38,
+      "end": 6.54
+    },
+    {
+      "word": "telling",
+      "start": 6.54,
+      "end": 6.8
+    },
+    {
+      "word": "the",
+      "start": 6.8,
+      "end": 7.0
+    },
+    {
+      "word": "model",
+      "start": 7.0,
+      "end": 7.22
+    },
+    {
+      "word": "to",
+      "start": 7.22,
+      "end": 7.34
+    },
+    {
+      "word": "backtrack,",
+      "start": 7.34,
+      "end": 7.84
+    },
+    {
+      "word": "verify",
+      "start": 8.0,
+      "end": 8.3
+    },
+    {
+      "word": "its",
+      "start": 8.3,
+      "end": 8.6
+    },
+    {
+      "word": "own",
+      "start": 8.6,
+      "end": 8.76
+    },
+    {
+      "word": "work,",
+      "start": 8.76,
+      "end": 9.06
+    },
+    {
+      "word": "or",
+      "start": 9.16,
+      "end": 9.48
+    },
+    {
+      "word": "pause",
+      "start": 9.48,
+      "end": 9.76
+    },
+    {
+      "word": "to",
+      "start": 9.76,
+      "end": 9.96
+    },
+    {
+      "word": "rethink",
+      "start": 9.96,
+      "end": 10.16
+    },
+    {
+      "word": "a",
+      "start": 10.16,
+      "end": 10.38
+    },
+    {
+      "word": "dead",
+      "start": 10.38,
+      "end": 10.5
+    },
+    {
+      "word": "end.",
+      "start": 10.5,
+      "end": 10.72
+    },
+    {
+      "word": "Teams",
+      "start": 11.04,
+      "end": 11.64
+    },
+    {
+      "word": "simply",
+      "start": 11.64,
+      "end": 12.04
+    },
+    {
+      "word": "rewarded",
+      "start": 12.04,
+      "end": 12.4
+    },
+    {
+      "word": "correct",
+      "start": 12.4,
+      "end": 12.7
+    },
+    {
+      "word": "final",
+      "start": 12.7,
+      "end": 13.04
+    },
+    {
+      "word": "answers",
+      "start": 13.04,
+      "end": 13.44
+    },
+    {
+      "word": "over",
+      "start": 13.44,
+      "end": 13.76
+    },
+    {
+      "word": "thousands",
+      "start": 13.76,
+      "end": 14.1
+    },
+    {
+      "word": "of",
+      "start": 14.1,
+      "end": 14.42
+    },
+    {
+      "word": "training",
+      "start": 14.42,
+      "end": 14.6
+    },
+    {
+      "word": "steps.",
+      "start": 14.6,
+      "end": 14.9
+    },
+    {
+      "word": "As",
+      "start": 15.22,
+      "end": 15.78
+    },
+    {
+      "word": "training",
+      "start": 15.78,
+      "end": 16.08
+    },
+    {
+      "word": "progressed,",
+      "start": 16.08,
+      "end": 16.38
+    },
+    {
+      "word": "two",
+      "start": 16.7,
+      "end": 16.92
+    },
+    {
+      "word": "things",
+      "start": 16.92,
+      "end": 17.16
+    },
+    {
+      "word": "happened",
+      "start": 17.16,
+      "end": 17.52
+    },
+    {
+      "word": "automatically.",
+      "start": 17.52,
+      "end": 17.96
+    },
+    {
+      "word": "Average",
+      "start": 18.46,
+      "end": 18.98
+    },
+    {
+      "word": "thinking",
+      "start": 18.98,
+      "end": 19.2
+    },
+    {
+      "word": "length",
+      "start": 19.2,
+      "end": 19.54
+    },
+    {
+      "word": "grew",
+      "start": 19.54,
+      "end": 19.72
+    },
+    {
+      "word": "steadily",
+      "start": 19.72,
+      "end": 20.06
+    },
+    {
+      "word": "on",
+      "start": 20.06,
+      "end": 20.3
+    },
+    {
+      "word": "harder",
+      "start": 20.3,
+      "end": 20.5
+    },
+    {
+      "word": "problems,",
+      "start": 20.5,
+      "end": 20.9
+    },
+    {
+      "word": "and",
+      "start": 21.06,
+      "end": 21.22
+    },
+    {
+      "word": "the",
+      "start": 21.22,
+      "end": 21.3
+    },
+    {
+      "word": "model",
+      "start": 21.3,
+      "end": 21.56
+    },
+    {
+      "word": "spontaneously",
+      "start": 21.56,
+      "end": 21.9
+    },
+    {
+      "word": "developed",
+      "start": 21.9,
+      "end": 22.52
+    },
+    {
+      "word": "self",
+      "start": 22.52,
+      "end": 22.86
+    },
+    {
+      "word": "-correction.",
+      "start": 22.86,
+      "end": 23.22
+    },
+    {
+      "word": "Midway",
+      "start": 23.54,
+      "end": 24.14
+    },
+    {
+      "word": "through",
+      "start": 24.14,
+      "end": 24.32
+    },
+    {
+      "word": "a",
+      "start": 24.32,
+      "end": 24.46
+    },
+    {
+      "word": "flawed",
+      "start": 24.46,
+      "end": 24.68
+    },
+    {
+      "word": "derivation,",
+      "start": 24.68,
+      "end": 25.34
+    },
+    {
+      "word": "it",
+      "start": 25.46,
+      "end": 25.64
+    },
+    {
+      "word": "suddenly",
+      "start": 25.64,
+      "end": 25.88
+    },
+    {
+      "word": "wrote,",
+      "start": 25.88,
+      "end": 26.2
+    },
+    {
+      "word": "wrote,",
+      "start": 26.2,
+      "end": 26.36
+    },
+    {
+      "word": "wait,",
+      "start": 26.36,
+      "end": 26.72
+    },
+    {
+      "word": "let",
+      "start": 26.84,
+      "end": 27.12
+    },
+    {
+      "word": "me",
+      "start": 27.12,
+      "end": 27.24
+    },
+    {
+      "word": "double",
+      "start": 27.24,
+      "end": 27.4
+    },
+    {
+      "word": "check",
+      "start": 27.4,
+      "end": 27.58
+    },
+    {
+      "word": "that",
+      "start": 27.58,
+      "end": 27.76
+    },
+    {
+      "word": "step,",
+      "start": 27.76,
+      "end": 28.04
+    },
+    {
+      "word": "abandon",
+      "start": 28.16,
+      "end": 28.52
+    },
+    {
+      "word": "the",
+      "start": 28.52,
+      "end": 28.76
+    },
+    {
+      "word": "wrong",
+      "start": 28.76,
+      "end": 28.9
+    },
+    {
+      "word": "branch,",
+      "start": 28.9,
+      "end": 29.16
+    },
+    {
+      "word": "and",
+      "start": 29.34,
+      "end": 29.48
+    },
+    {
+      "word": "rescue",
+      "start": 29.48,
+      "end": 29.74
+    },
+    {
+      "word": "the",
+      "start": 29.74,
+      "end": 29.88
+    },
+    {
+      "word": "final",
+      "start": 29.88,
+      "end": 30.12
+    },
+    {
+      "word": "answer.",
+      "start": 30.12,
+      "end": 30.44
+    }
+  ]
+}

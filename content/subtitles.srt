@@ -1,39 +1,1100 @@
 1
-00:00:00,300 --> 00:00:01,167
-Welcome to this video.
+00:00:00,300 --> 00:00:03,967
+For years, every prompt you sent to an AI
+triggered an instant waterfall of text.
 
 2
-00:00:01,767 --> 00:00:04,333
-Replace this hook paragraph with
-your real opening narration.
+00:00:04,200 --> 00:00:06,967
+Then suddenly, the smartest models
+stopped answering right away.
 
 3
-00:00:07,200 --> 00:00:08,167
-Here is the main point.
+00:00:07,467 --> 00:00:10,900
+Instead, you saw a quiet spinner
+saying thinking for fourteen seconds,
 
 4
-00:00:08,433 --> 00:00:12,733
-Split your script into one paragraph
-per blank line so each paragraph maps to
+00:00:11,067 --> 00:00:13,733
+burning hundreds of invisible tokens
+before printing a single character.
 
 5
-00:00:12,733 --> 00:00:15,467
-one voiceover clip and one
-Whisper timing sidecar.
+00:00:14,567 --> 00:00:16,167
+That pause is not network lag.
 
 6
-00:00:17,067 --> 00:00:18,633
-If this helped, hit like,
+00:00:16,367 --> 00:00:17,933
+It is the signature of reasoning models,
 
 7
-00:00:18,800 --> 00:00:19,900
-subscribe to Spokio Studio,
+00:00:18,133 --> 00:00:21,367
+a fundamental shift that lets AI spend
+extra compute after your prompt arrives.
 
 8
-00:00:20,200 --> 00:00:21,200
-and drop a comment below.
+00:00:22,000 --> 00:00:24,333
+And once you understand how
+that pause works under the hood,
 
 9
-00:00:21,600 --> 00:00:23,433
+00:00:24,500 --> 00:00:27,700
+you will design, prompt, and route
+AI systems completely differently.
+
+10
+00:00:30,600 --> 00:00:31,900
+To see why that pause matters,
+
+11
+00:00:32,100 --> 00:00:34,533
+look at how a standard
+language model generates text.
+
+12
+00:00:35,033 --> 00:00:36,833
+Every time it predicts the next token,
+
+13
+00:00:37,000 --> 00:00:40,233
+your prompt passes once through a
+fixed stack of transformer layers.
+
+14
+00:00:40,767 --> 00:00:44,667
+Whether the model is completing a casual
+greeting or debugging a subtle concurrency
+
+15
+00:00:44,667 --> 00:00:48,367
+race, it spends the exact same amount
+of computation on that single token.
+
+16
+00:00:48,867 --> 00:00:52,500
+There is no built in scratchpad and no
+way to pause mid layer to reconsider.
+
+17
+00:00:52,967 --> 00:00:55,333
+When an answer takes
+five linked logical hops,
+
+18
+00:00:55,533 --> 00:00:58,667
+the network must compress that
+entire chain into one forward pass.
+
+19
+00:00:59,867 --> 00:01:02,500
+Let us make this concrete with
+a classic engineering bug.
+
+20
+00:01:03,167 --> 00:01:07,100
+Imagine a five line job scheduler that
+checks whether a new task overlaps existing
+
+21
+00:01:07,100 --> 00:01:09,567
+jobs while respecting a
+mandatory cooldown window.
+
+22
+00:01:10,100 --> 00:01:14,200
+A fast model sees the familiar overlap
+pattern and immediately streams a confident
+
+23
+00:01:14,200 --> 00:01:16,333
+patch comparing start
+times against end times.
+
+24
+00:01:16,633 --> 00:01:20,367
+It misses the hidden boundary case where
+a job ends right as the cooldown begins.
+
+25
+00:01:21,000 --> 00:01:23,100
+Worse, because generation
+is left to right,
+
+26
+00:01:23,233 --> 00:01:25,133
+once those wrong tokens
+land in the output,
+
+27
+00:01:25,367 --> 00:01:28,133
+the model keeps justifying its
+own mistake instead of backing up.
+
+28
+00:01:29,500 --> 00:01:33,233
+Reasoning models break that ceiling with
+a remarkably simple idea called test time
+
+29
+00:01:33,233 --> 00:01:33,533
+compute.
+
+30
+00:01:33,867 --> 00:01:35,933
+Instead of forcing the
+answer out in one pass,
+
+31
+00:01:36,200 --> 00:01:38,867
+the model gets permission to write
+private thinking tokens first.
+
+32
+00:01:39,367 --> 00:01:43,000
+Every single thinking token triggers
+another full pass through the neural network
+
+33
+00:01:43,000 --> 00:01:44,333
+and stays visible in context.
+
+34
+00:01:44,733 --> 00:01:47,933
+That stream of intermediate tokens
+acts like external working memory.
+
+35
+00:01:48,633 --> 00:01:51,133
+The model can sketch a
+timeline for our scheduler,
+
+36
+00:01:51,167 --> 00:01:53,900
+plug in sample numbers,
+notice the cooldown collision,
+
+37
+00:01:54,133 --> 00:01:56,467
+and fix the bug before
+printing a single visible word.
+
+38
+00:01:57,867 --> 00:02:01,167
+Zoom out and you see why every frontier
+lab bet the farm on this shift.
+
+39
+00:02:01,700 --> 00:02:06,000
+For a decade, AI progress followed one
+main recipe called pretraining scaling.
+
+40
+00:02:06,467 --> 00:02:09,633
+Throw larger GPU clusters and
+trillions more tokens at training,
+
+41
+00:02:09,800 --> 00:02:10,767
+and the model gets smarter.
+
+42
+00:02:11,100 --> 00:02:14,633
+The problem is that clean public internet
+text is running low and giant training
+
+43
+00:02:14,633 --> 00:02:15,967
+runs now cost fortunes.
+
+44
+00:02:16,333 --> 00:02:19,200
+Test time compute opens a
+completely separate scaling axis.
+
+45
+00:02:19,533 --> 00:02:22,100
+Even with the exact same
+model weights frozen on disk,
+
+46
+00:02:22,100 --> 00:02:26,167
+giving the model more thinking tokens at
+inference steadily drives accuracy higher
+
+47
+00:02:26,167 --> 00:02:27,867
+on hard math, coding, and planning.
+
+48
+00:02:29,667 --> 00:02:32,333
+So how do you actually train
+a model to think like that?
+
+49
+00:02:32,567 --> 00:02:35,233
+The intuitive guess is
+supervised fine tuning,
+
+50
+00:02:35,367 --> 00:02:39,400
+where teams hire experts to write thousands
+of detailed step by step solutions and
+
+51
+00:02:39,400 --> 00:02:40,667
+teach the model to imitate them.
+
+52
+00:02:40,933 --> 00:02:42,300
+That approach helps a little,
+
+53
+00:02:42,433 --> 00:02:43,867
+yet it hits two brutal walls.
+
+54
+00:02:44,333 --> 00:02:48,067
+First, writing high quality reasoning
+traces by hand is painfully slow and
+
+55
+00:02:48,067 --> 00:02:48,333
+expensive.
+
+56
+00:02:48,867 --> 00:02:52,700
+Second, imitation learning caps the model
+at whatever patterns humans bothered to
+
+57
+00:02:52,700 --> 00:02:53,100
+write down.
+
+58
+00:02:53,400 --> 00:02:57,100
+To go further, labs had to let models
+discover their own reasoning strategies
+
+59
+00:02:57,100 --> 00:02:58,033
+through trial and error.
+
+60
+00:02:59,167 --> 00:03:02,400
+That breakthrough is called reinforcement
+learning with verifiable rewards.
+
+61
+00:03:02,800 --> 00:03:05,800
+Instead of asking a human judge
+whether a paragraph feels helpful,
+
+62
+00:03:06,000 --> 00:03:08,700
+you train on problems with a
+crisp automated ground truth.
+
+63
+00:03:08,933 --> 00:03:11,933
+For coding tasks, a sandbox
+runs real unit tests.
+
+64
+00:03:12,300 --> 00:03:15,700
+For math problems, a symbolic checker
+verifies the final expression.
+
+65
+00:03:16,033 --> 00:03:18,933
+For logic puzzles, a script
+validates every constraint.
+
+66
+00:03:19,133 --> 00:03:21,933
+The model generates a full chain
+of thought plus a final answer,
+
+67
+00:03:22,067 --> 00:03:24,533
+and the verifier hands
+back a clean binary score,
+
+68
+00:03:24,733 --> 00:03:25,467
+pass or fail.
+
+69
+00:03:25,833 --> 00:03:27,433
+No subjective grader to fool,
+
+70
+00:03:27,600 --> 00:03:28,867
+just verifiable reality.
+
+71
+00:03:30,233 --> 00:03:33,400
+One algorithm made this kind of training
+dramatically cheaper and simpler,
+
+72
+00:03:33,600 --> 00:03:35,700
+called group relative policy optimization,
+
+73
+00:03:35,933 --> 00:03:36,933
+or G R P O.
+
+74
+00:03:37,567 --> 00:03:41,667
+Older reinforcement learning pipelines
+like P P O required a second massive neural
+
+75
+00:03:41,667 --> 00:03:45,367
+network called a critic just to estimate
+how good each intermediate step looked,
+
+76
+00:03:45,600 --> 00:03:47,100
+nearly doubling GPU memory.
+
+77
+00:03:47,767 --> 00:03:49,300
+G R P O throws the critic away.
+
+78
+00:03:49,633 --> 00:03:53,767
+For each prompt, the model simply samples
+a group of eight or sixteen full attempts
+
+79
+00:03:53,767 --> 00:03:56,567
+in parallel, scores every
+final answer with the verifier,
+
+80
+00:03:56,767 --> 00:03:58,667
+and compares each attempt
+against the group average.
+
+81
+00:03:58,667 --> 00:04:01,500
+Winning traces above that
+baseline get reinforced,
+
+82
+00:04:01,867 --> 00:04:03,400
+while weaker attempts get pushed down.
+
+83
+00:04:04,533 --> 00:04:06,767
+Here is the part that genuinely
+surprised researchers,
+
+84
+00:04:07,100 --> 00:04:09,500
+made famous by the Deep
+Seek R1 Zero paper.
+
+85
+00:04:09,967 --> 00:04:12,367
+Nobody wrote a rule telling
+the model to backtrack,
+
+86
+00:04:12,533 --> 00:04:15,267
+verify its own work, or
+pause to rethink a dead end.
+
+87
+00:04:15,567 --> 00:04:19,433
+Teams simply rewarded correct final
+answers over thousands of training steps.
+
+88
+00:04:19,767 --> 00:04:22,500
+As training progressed, two
+things happened automatically.
+
+89
+00:04:23,000 --> 00:04:25,433
+Average thinking length grew
+steadily on harder problems,
+
+90
+00:04:25,600 --> 00:04:27,767
+and the model spontaneously
+developed self correction.
+
+91
+00:04:28,067 --> 00:04:29,867
+Midway through a flawed derivation,
+
+92
+00:04:30,000 --> 00:04:32,567
+it suddenly wrote wait, let
+me double check that step,
+
+93
+00:04:32,700 --> 00:04:33,700
+abandoned the wrong branch,
+
+94
+00:04:33,867 --> 00:04:34,967
+and rescued the final answer.
+
+95
+00:04:36,300 --> 00:04:39,933
+Even better, those learned thinking
+habits are surprisingly portable through
+
+96
+00:04:39,933 --> 00:04:40,533
+distillation.
+
+97
+00:04:40,967 --> 00:04:45,067
+Once a giant frontier model discovers
+strong reasoning traces using reinforcement
+
+98
+00:04:45,067 --> 00:04:48,233
+learning, you can run it across
+hundreds of thousands of problems,
+
+99
+00:04:48,433 --> 00:04:49,933
+filter out every wrong attempt,
+
+100
+00:04:50,200 --> 00:04:52,200
+and keep only the clean
+verified solutions.
+
+101
+00:04:52,767 --> 00:04:56,100
+Then you fine tune a much smaller
+open model on those winning traces.
+
+102
+00:04:56,867 --> 00:05:01,267
+Suddenly a compact seven billion or
+thirty two billion model learns how to
+
+103
+00:05:01,267 --> 00:05:02,933
+decompose problems and check its work,
+
+104
+00:05:03,067 --> 00:05:06,267
+punching far above its weight class
+without paying for a massive reinforcement
+
+105
+00:05:06,267 --> 00:05:07,433
+learning run from scratch.
+
+106
+00:05:09,467 --> 00:05:13,300
+Now let us trace what happens at runtime
+when your app sends our job scheduler bug
+
+107
+00:05:13,300 --> 00:05:14,200
+to a reasoning model.
+
+108
+00:05:14,500 --> 00:05:17,900
+Under the hood, it is still one
+continuous sequence of generated tokens,
+
+109
+00:05:18,133 --> 00:05:20,100
+split by special markers into two zones.
+
+110
+00:05:20,600 --> 00:05:22,167
+First comes the private scratchpad,
+
+111
+00:05:22,333 --> 00:05:23,933
+where the model tests concrete numbers,
+
+112
+00:05:24,200 --> 00:05:28,067
+spots that a job ending at fourteen
+plus a two minute cooldown blocks a task
+
+113
+00:05:28,067 --> 00:05:30,133
+starting at fifteen, and
+writes the corrected check.
+
+114
+00:05:30,533 --> 00:05:32,267
+Once it emits the closing thinking token,
+
+115
+00:05:32,500 --> 00:05:35,833
+the visible reply streams cleanly to
+your user with just the crisp patch and
+
+116
+00:05:35,833 --> 00:05:36,133
+explanation.
+
+117
+00:05:37,467 --> 00:05:40,000
+Because thinking tokens
+cost both time and money,
+
+118
+00:05:40,200 --> 00:05:44,133
+modern model interfaces give engineers a
+direct control knob called reasoning effort
+
+119
+00:05:44,300 --> 00:05:45,100
+or a thinking budget.
+
+120
+00:05:45,700 --> 00:05:48,133
+Dial effort to low for
+straightforward refactoring,
+
+121
+00:05:48,267 --> 00:05:50,633
+and the model thinks briefly
+and replies almost immediately.
+
+122
+00:05:51,233 --> 00:05:55,200
+Crank effort to high or raise the token
+cap for a gnarly distributed systems bug,
+
+123
+00:05:55,333 --> 00:05:58,300
+and you give the model room to explore
+edge cases and double check assumptions.
+
+124
+00:05:58,933 --> 00:06:01,567
+Instead of picking a completely
+different model for every task,
+
+125
+00:06:01,867 --> 00:06:05,200
+you allocate compute dynamically based
+on how hard the question actually is.
+
+126
+00:06:06,300 --> 00:06:08,600
+A single chain of thought
+scales reasoning in depth,
+
+127
+00:06:08,767 --> 00:06:09,767
+one token after another.
+
+128
+00:06:10,033 --> 00:06:13,267
+You can also scale reasoning in width
+by combining generation with search.
+
+129
+00:06:13,767 --> 00:06:15,367
+In parallel test time compute,
+
+130
+00:06:15,600 --> 00:06:19,433
+the system samples several independent
+reasoning paths for the same prompt at once.
+
+131
+00:06:19,733 --> 00:06:21,533
+Then a selection layer picks the winner,
+
+132
+00:06:21,700 --> 00:06:23,567
+either by majority voting across answers,
+
+133
+00:06:23,833 --> 00:06:25,167
+running an automated test suite,
+
+134
+00:06:25,333 --> 00:06:27,767
+or scoring intermediate steps
+with a process reward model.
+
+135
+00:06:28,467 --> 00:06:30,633
+Serial thinking digs
+deeper down one tunnel,
+
+136
+00:06:30,733 --> 00:06:33,800
+while parallel search explores multiple
+tunnels and keeps the best exit.
+
+137
+00:06:34,867 --> 00:06:38,567
+The newest evolution goes one step
+further by weaving tools right inside the
+
+138
+00:06:38,567 --> 00:06:39,000
+thinking loop.
+
+139
+00:06:39,500 --> 00:06:42,233
+Early reasoning models thought
+completely inside their own heads,
+
+140
+00:06:42,400 --> 00:06:44,533
+guessing what a compiler
+or API would return.
+
+141
+00:06:45,133 --> 00:06:46,667
+Newer models can pause mid thought,
+
+142
+00:06:46,833 --> 00:06:48,367
+call a terminal, search a codebase,
+
+143
+00:06:48,533 --> 00:06:49,700
+or run our scheduler test suite,
+
+144
+00:06:49,700 --> 00:06:52,000
+and read the real output
+directly into their scratchpad.
+
+145
+00:06:52,400 --> 00:06:54,833
+If a test still fails, they
+inspect the stack trace,
+
+146
+00:06:55,033 --> 00:06:56,633
+adjust the hypothesis, and run it again.
+
+147
+00:06:57,200 --> 00:07:00,833
+Thinking stops being isolated daydreaming
+and becomes a real scientific loop.
+
+148
+00:07:02,733 --> 00:07:05,367
+Every major AI lab now
+builds on test time compute,
+
+149
+00:07:05,600 --> 00:07:07,500
+yet they took noticeably
+different product paths.
+
+150
+00:07:08,167 --> 00:07:10,967
+Open AI kicked off the modern
+wave with its o series models,
+
+151
+00:07:11,267 --> 00:07:14,333
+proving that scaling reinforcement
+learning and hidden thinking tokens could
+
+152
+00:07:14,333 --> 00:07:16,933
+leapfrog standard models on
+coding and competition math.
+
+153
+00:07:17,233 --> 00:07:21,300
+Their design keeps raw internal chains of
+thought hidden behind readable summaries,
+
+154
+00:07:21,433 --> 00:07:23,400
+exposes structured
+reasoning effort settings,
+
+155
+00:07:23,533 --> 00:07:25,900
+and increasingly fuses deep
+thinking with native web search,
+
+156
+00:07:26,067 --> 00:07:28,033
+code execution, and agentic tool use.
+
+157
+00:07:29,433 --> 00:07:32,900
+Deep Seek then reshaped the field
+with R1 by shipping open weights,
+
+158
+00:07:33,133 --> 00:07:34,633
+visible raw thinking traces,
+
+159
+00:07:34,933 --> 00:07:39,300
+and a transparent training recipe built
+on group relative policy optimization and
+
+160
+00:07:39,300 --> 00:07:39,867
+distillation.
+
+161
+00:07:40,067 --> 00:07:43,700
+That gave teams everywhere a way to
+self host strong reasoning locally.
+
+162
+00:07:44,167 --> 00:07:48,467
+Meanwhile, Anthropic with Claude extended
+thinking and Google Deep Mind with Gemini
+
+163
+00:07:48,467 --> 00:07:51,067
+thinking pushed unified
+hybrid architectures.
+
+164
+00:07:51,200 --> 00:07:55,133
+Rather than forcing developers to switch
+between a fast chat model and a separate
+
+165
+00:07:55,133 --> 00:07:59,267
+reasoning model, one model lets you toggle
+thinking on or off and set an explicit
+
+166
+00:07:59,267 --> 00:08:00,467
+thinking budget per request.
+
+167
+00:08:02,000 --> 00:08:05,000
+For software engineers, the
+architectural trend is unmistakable.
+
+168
+00:08:05,467 --> 00:08:09,333
+Reasoning is rapidly moving from a
+specialized separate model into a built in
+
+169
+00:08:09,333 --> 00:08:10,100
+cognitive gear.
+
+170
+00:08:10,267 --> 00:08:13,933
+Just like a database query planner
+chooses an index scan or a full table join
+
+171
+00:08:13,933 --> 00:08:17,633
+depending on the query, modern AI stacks
+treat thinking time as a configurable
+
+172
+00:08:17,633 --> 00:08:17,933
+resource.
+
+173
+00:08:18,333 --> 00:08:22,533
+You keep instant low latency reflexes
+on by default and engage deep multi step
+
+174
+00:08:22,533 --> 00:08:24,933
+deliberation only when the
+task justifies the compute.
+
+175
+00:08:26,767 --> 00:08:30,433
+With all that power, it is tempting to
+route every prompt through a reasoning model
+
+176
+00:08:30,433 --> 00:08:31,500
+and call it a day.
+
+177
+00:08:31,833 --> 00:08:33,833
+In practice, that backfires quickly.
+
+178
+00:08:34,100 --> 00:08:35,800
+The first trap is overthinking.
+
+179
+00:08:36,433 --> 00:08:40,367
+Hand a reasoning model a simple question
+like counting items in a short list or
+
+180
+00:08:40,367 --> 00:08:44,133
+formatting a date, and it can spin
+through hundreds of circular tokens second
+
+181
+00:08:44,133 --> 00:08:46,633
+guessing an answer it already
+got right in the first line.
+
+182
+00:08:47,133 --> 00:08:51,233
+Worse, research shows that excessive
+looping reflection can actually talk a model
+
+183
+00:08:51,233 --> 00:08:53,900
+out of a correct intuition and
+into a hallucinated edge case.
+
+184
+00:08:55,033 --> 00:08:57,833
+The second trap hits your latency
+dashboard and your monthly invoice.
+
+185
+00:08:58,333 --> 00:09:01,300
+Even when an API hides the raw
+thinking trace from your users,
+
+186
+00:09:01,500 --> 00:09:04,933
+those invisible reasoning tokens are
+still generated by the model and billed as
+
+187
+00:09:04,933 --> 00:09:05,533
+output tokens.
+
+188
+00:09:05,900 --> 00:09:10,000
+A crisp twenty token final answer can
+quietly carry two thousand hidden thinking
+
+189
+00:09:10,000 --> 00:09:13,867
+tokens underneath, multiplying your per
+request cost while users stare at a blank
+
+190
+00:09:13,867 --> 00:09:15,600
+screen waiting for the
+first visible token.
+
+191
+00:09:16,067 --> 00:09:19,767
+Always inspect reasoning token counts in
+your usage logs and set sensible budget
+
+192
+00:09:19,767 --> 00:09:21,133
+caps before shipping to production.
+
+193
+00:09:22,400 --> 00:09:25,700
+The third trap is subtler and catches
+even experienced engineers off guard.
+
+194
+00:09:25,900 --> 00:09:27,367
+It is called unfaithful reasoning.
+
+195
+00:09:27,833 --> 00:09:30,367
+Because a thinking trace
+reads like clear human logic,
+
+196
+00:09:30,567 --> 00:09:33,933
+it is easy to assume those exact sentences
+caused the model's final decision.
+
+197
+00:09:34,400 --> 00:09:36,433
+Controlled studies prove
+that is not always true.
+
+198
+00:09:36,667 --> 00:09:38,767
+When a hidden hint or
+bias nudges the answer,
+
+199
+00:09:38,967 --> 00:09:42,400
+reasoning models often jump to that
+conclusion silently and then write a polished,
+
+200
+00:09:42,533 --> 00:09:45,667
+plausible explanation after the fact
+without ever mentioning the real shortcut.
+
+201
+00:09:46,133 --> 00:09:48,533
+Treat thinking traces as
+helpful debugging clues,
+
+202
+00:09:48,767 --> 00:09:51,000
+never as guaranteed proof
+of internal causality.
+
+203
+00:09:52,033 --> 00:09:54,633
+It also helps to know where
+extra thinking actually pays off.
+
+204
+00:09:54,900 --> 00:09:57,667
+Because these models are
+trained with verifiable rewards,
+
+205
+00:09:58,067 --> 00:10:01,933
+they shine brightest on tasks with tight
+logical constraints and clear right or
+
+206
+00:10:01,933 --> 00:10:03,867
+wrong answers, like debugging algorithms,
+
+207
+00:10:04,167 --> 00:10:07,167
+writing complex queries, or
+planning multi file refactors.
+
+208
+00:10:07,600 --> 00:10:09,300
+On open ended creative copy,
+
+209
+00:10:09,500 --> 00:10:13,500
+brand tone, or ambiguous product taste
+where no automated grader can say what is
+
+210
+00:10:13,500 --> 00:10:16,700
+objectively best, extra thinking
+tokens deliver much smaller gains.
+
+211
+00:10:17,267 --> 00:10:18,900
+Match the mechanism to the domain.
+
+212
+00:10:20,067 --> 00:10:22,633
+Put all of this together and you
+get a clean production playbook.
+
+213
+00:10:22,900 --> 00:10:24,867
+Do not default to one
+model for everything.
+
+214
+00:10:25,200 --> 00:10:27,200
+Put a fast lightweight router up front.
+
+215
+00:10:27,500 --> 00:10:29,133
+Send extraction, classification,
+
+216
+00:10:29,633 --> 00:10:32,900
+summaries, and snappy user chat straight
+to a standard low latency model.
+
+217
+00:10:33,500 --> 00:10:35,600
+Route gnarly bugs, architecture planning,
+
+218
+00:10:35,800 --> 00:10:39,067
+and complex code changes to a reasoning
+model with an explicit budget cap.
+
+219
+00:10:39,400 --> 00:10:43,633
+And whenever possible, close the loop with
+real automated verifiers like compilers,
+
+220
+00:10:43,700 --> 00:10:45,000
+type checkers, and unit tests,
+
+221
+00:10:45,233 --> 00:10:48,633
+because reasoning models plus hard feedback
+are far stronger than either one alone.
+
+222
+00:10:50,567 --> 00:10:52,800
+So here is the mental model
+to keep in your pocket.
+
+223
+00:10:53,233 --> 00:10:57,400
+First, thinking tokens break the fixed
+compute ceiling by turning generation into
+
+224
+00:10:57,400 --> 00:10:57,900
+working memory.
+
+225
+00:10:58,500 --> 00:11:02,933
+Second, verifiable rewards and group
+relative optimization let models
+
+226
+00:11:02,933 --> 00:11:05,267
+discover backtracking and
+self correction on their own.
+
+227
+00:11:05,700 --> 00:11:10,133
+Third, effort budgets and tool loops turn
+reasoning into a tunable mode you control
+
+228
+00:11:10,133 --> 00:11:10,633
+per request.
+
+229
+00:11:10,967 --> 00:11:15,300
+And fourth, smart routing paired with real
+automated checks gives you peak accuracy
+
+230
+00:11:15,300 --> 00:11:18,033
+without burning latency
+or budget on simple tasks.
+
+231
+00:11:19,067 --> 00:11:21,167
+If this breakdown helped
+reasoning models click,
+
+232
+00:11:21,333 --> 00:11:23,133
+hit like, subscribe to Spokio Studio,
+
+233
+00:11:23,467 --> 00:11:26,400
+and drop a comment sharing where they
+helped or tripped you up in production.
+
+234
+00:11:27,100 --> 00:11:29,100
 Thanks for watching, and
 see you in the next one.

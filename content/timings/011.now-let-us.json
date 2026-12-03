@@ -1,0 +1,1066 @@
+{
+  "audio": "011.now-let-us.mp3",
+  "paragraph": 11,
+  "text": "Now let us trace what happens at runtime when your app sends our job scheduler bug to a reasoning model. Under the hood, it is still one continuous sequence of generated tokens, split by special markers into two zones. First comes the private scratchpad, where the model tests concrete numbers, spots that a job ending at fourteen plus a two minute cooldown blocks a task starting at fifteen, and writes the corrected check. Once it emits the closing thinking token, the visible reply streams cleanly to your user with just the crisp patch and explanation.",
+  "transcript": "Now let us trace what happens at runtime when your app sends our job scheduler bug to a reasoning model. Under the hood, it is still one continuous sequence of generated tokens, split by special markers into two zones. First comes the private scratchpad, where the model tests concrete numbers, spots that a job ending at 14 plus a 2-minute cooldown blocks a task starting at 15, and writes the corrected check. Once it emits the closing thinking token, the visible reply streams cleanly to your user with just the crisp patch and explanation.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 0
+    }
+  ],
+  "duration": 27.28,
+  "failed_words": 0,
+  "failures": [],
+  "extra_heard": [],
+  "words": [
+    {
+      "word": "Now",
+      "start": 0.0,
+      "end": 0.58,
+      "match": "exact"
+    },
+    {
+      "word": "let",
+      "start": 0.58,
+      "end": 0.68,
+      "match": "exact"
+    },
+    {
+      "word": "us",
+      "start": 0.68,
+      "end": 0.84,
+      "match": "exact"
+    },
+    {
+      "word": "trace",
+      "start": 0.84,
+      "end": 1.1,
+      "match": "exact"
+    },
+    {
+      "word": "what",
+      "start": 1.1,
+      "end": 1.3,
+      "match": "exact"
+    },
+    {
+      "word": "happens",
+      "start": 1.3,
+      "end": 1.6,
+      "match": "exact"
+    },
+    {
+      "word": "at",
+      "start": 1.6,
+      "end": 1.74,
+      "match": "exact"
+    },
+    {
+      "word": "runtime",
+      "start": 1.74,
+      "end": 1.98,
+      "match": "exact"
+    },
+    {
+      "word": "when",
+      "start": 1.98,
+      "end": 2.32,
+      "match": "exact"
+    },
+    {
+      "word": "your",
+      "start": 2.32,
+      "end": 2.4,
+      "match": "exact"
+    },
+    {
+      "word": "app",
+      "start": 2.4,
+      "end": 2.6,
+      "match": "exact"
+    },
+    {
+      "word": "sends",
+      "start": 2.6,
+      "end": 2.86,
+      "match": "exact"
+    },
+    {
+      "word": "our",
+      "start": 2.86,
+      "end": 3.06,
+      "match": "exact"
+    },
+    {
+      "word": "job",
+      "start": 3.06,
+      "end": 3.28,
+      "match": "exact"
+    },
+    {
+      "word": "scheduler",
+      "start": 3.28,
+      "end": 3.72,
+      "match": "exact"
+    },
+    {
+      "word": "bug",
+      "start": 3.72,
+      "end": 3.84,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 3.84,
+      "end": 4.08,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 4.08,
+      "end": 4.16,
+      "match": "exact"
+    },
+    {
+      "word": "reasoning",
+      "start": 4.16,
+      "end": 4.46,
+      "match": "exact"
+    },
+    {
+      "word": "model.",
+      "start": 4.46,
+      "end": 4.72,
+      "match": "exact"
+    },
+    {
+      "word": "Under",
+      "start": 5.02,
+      "end": 5.5,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 5.5,
+      "end": 5.64,
+      "match": "exact"
+    },
+    {
+      "word": "hood,",
+      "start": 5.64,
+      "end": 5.86,
+      "match": "exact"
+    },
+    {
+      "word": "it",
+      "start": 5.96,
+      "end": 6.12,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 6.12,
+      "end": 6.22,
+      "match": "exact"
+    },
+    {
+      "word": "still",
+      "start": 6.22,
+      "end": 6.4,
+      "match": "exact"
+    },
+    {
+      "word": "one",
+      "start": 6.4,
+      "end": 6.64,
+      "match": "exact"
+    },
+    {
+      "word": "continuous",
+      "start": 6.64,
+      "end": 7.04,
+      "match": "exact"
+    },
+    {
+      "word": "sequence",
+      "start": 7.04,
+      "end": 7.52,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 7.52,
+      "end": 7.74,
+      "match": "exact"
+    },
+    {
+      "word": "generated",
+      "start": 7.74,
+      "end": 8.0,
+      "match": "exact"
+    },
+    {
+      "word": "tokens,",
+      "start": 8.0,
+      "end": 8.44,
+      "match": "exact"
+    },
+    {
+      "word": "split",
+      "start": 8.66,
+      "end": 9.02,
+      "match": "exact"
+    },
+    {
+      "word": "by",
+      "start": 9.02,
+      "end": 9.2,
+      "match": "exact"
+    },
+    {
+      "word": "special",
+      "start": 9.2,
+      "end": 9.46,
+      "match": "exact"
+    },
+    {
+      "word": "markers",
+      "start": 9.46,
+      "end": 9.82,
+      "match": "exact"
+    },
+    {
+      "word": "into",
+      "start": 9.82,
+      "end": 10.12,
+      "match": "exact"
+    },
+    {
+      "word": "two",
+      "start": 10.12,
+      "end": 10.32,
+      "match": "exact"
+    },
+    {
+      "word": "zones.",
+      "start": 10.32,
+      "end": 10.62,
+      "match": "exact"
+    },
+    {
+      "word": "First",
+      "start": 11.14,
+      "end": 11.62,
+      "match": "exact"
+    },
+    {
+      "word": "comes",
+      "start": 11.62,
+      "end": 11.84,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 11.84,
+      "end": 11.96,
+      "match": "exact"
+    },
+    {
+      "word": "private",
+      "start": 11.96,
+      "end": 12.18,
+      "match": "exact"
+    },
+    {
+      "word": "scratchpad,",
+      "start": 12.18,
+      "end": 12.7,
+      "match": "exact"
+    },
+    {
+      "word": "where",
+      "start": 12.86,
+      "end": 13.12,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 13.12,
+      "end": 13.22,
+      "match": "exact"
+    },
+    {
+      "word": "model",
+      "start": 13.22,
+      "end": 13.48,
+      "match": "exact"
+    },
+    {
+      "word": "tests",
+      "start": 13.48,
+      "end": 13.72,
+      "match": "exact"
+    },
+    {
+      "word": "concrete",
+      "start": 13.72,
+      "end": 14.08,
+      "match": "exact"
+    },
+    {
+      "word": "numbers,",
+      "start": 14.08,
+      "end": 14.46,
+      "match": "exact"
+    },
+    {
+      "word": "spots",
+      "start": 14.72,
+      "end": 15.1,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 15.1,
+      "end": 15.38,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 15.38,
+      "end": 15.44,
+      "match": "exact"
+    },
+    {
+      "word": "job",
+      "start": 15.44,
+      "end": 15.64,
+      "match": "exact"
+    },
+    {
+      "word": "ending",
+      "start": 15.64,
+      "end": 15.88,
+      "match": "exact"
+    },
+    {
+      "word": "at",
+      "start": 15.88,
+      "end": 16.06,
+      "match": "exact"
+    },
+    {
+      "word": "fourteen",
+      "start": 16.06,
+      "end": 16.36,
+      "match": "exact"
+    },
+    {
+      "word": "plus",
+      "start": 16.36,
+      "end": 16.68,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 16.68,
+      "end": 16.94,
+      "match": "exact"
+    },
+    {
+      "word": "two",
+      "start": 16.94,
+      "end": 17.1,
+      "match": "exact"
+    },
+    {
+      "word": "minute",
+      "start": 17.1,
+      "end": 17.26,
+      "match": "exact"
+    },
+    {
+      "word": "cooldown",
+      "start": 17.26,
+      "end": 17.5,
+      "match": "exact"
+    },
+    {
+      "word": "blocks",
+      "start": 17.5,
+      "end": 18.1,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 18.1,
+      "end": 18.32,
+      "match": "exact"
+    },
+    {
+      "word": "task",
+      "start": 18.32,
+      "end": 18.6,
+      "match": "exact"
+    },
+    {
+      "word": "starting",
+      "start": 18.6,
+      "end": 18.86,
+      "match": "exact"
+    },
+    {
+      "word": "at",
+      "start": 18.86,
+      "end": 19.0,
+      "match": "exact"
+    },
+    {
+      "word": "fifteen,",
+      "start": 19.0,
+      "end": 19.26,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 19.52,
+      "end": 19.82,
+      "match": "exact"
+    },
+    {
+      "word": "writes",
+      "start": 19.82,
+      "end": 20.0,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 20.0,
+      "end": 20.16,
+      "match": "exact"
+    },
+    {
+      "word": "corrected",
+      "start": 20.16,
+      "end": 20.4,
+      "match": "exact"
+    },
+    {
+      "word": "check.",
+      "start": 20.4,
+      "end": 20.68,
+      "match": "exact"
+    },
+    {
+      "word": "Once",
+      "start": 21.06,
+      "end": 21.54,
+      "match": "exact"
+    },
+    {
+      "word": "it",
+      "start": 21.54,
+      "end": 21.64,
+      "match": "exact"
+    },
+    {
+      "word": "emits",
+      "start": 21.64,
+      "end": 21.92,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 21.92,
+      "end": 22.04,
+      "match": "exact"
+    },
+    {
+      "word": "closing",
+      "start": 22.04,
+      "end": 22.22,
+      "match": "exact"
+    },
+    {
+      "word": "thinking",
+      "start": 22.22,
+      "end": 22.48,
+      "match": "exact"
+    },
+    {
+      "word": "token,",
+      "start": 22.48,
+      "end": 22.8,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 23.02,
+      "end": 23.28,
+      "match": "exact"
+    },
+    {
+      "word": "visible",
+      "start": 23.28,
+      "end": 23.52,
+      "match": "exact"
+    },
+    {
+      "word": "reply",
+      "start": 23.52,
+      "end": 23.8,
+      "match": "exact"
+    },
+    {
+      "word": "streams",
+      "start": 23.8,
+      "end": 24.2,
+      "match": "exact"
+    },
+    {
+      "word": "cleanly",
+      "start": 24.2,
+      "end": 24.74,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 24.74,
+      "end": 24.86,
+      "match": "exact"
+    },
+    {
+      "word": "your",
+      "start": 24.86,
+      "end": 24.92,
+      "match": "exact"
+    },
+    {
+      "word": "user",
+      "start": 24.92,
+      "end": 25.22,
+      "match": "exact"
+    },
+    {
+      "word": "with",
+      "start": 25.22,
+      "end": 25.42,
+      "match": "exact"
+    },
+    {
+      "word": "just",
+      "start": 25.42,
+      "end": 25.58,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 25.58,
+      "end": 25.72,
+      "match": "exact"
+    },
+    {
+      "word": "crisp",
+      "start": 25.72,
+      "end": 25.9,
+      "match": "exact"
+    },
+    {
+      "word": "patch",
+      "start": 25.9,
+      "end": 26.16,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 26.16,
+      "end": 26.36,
+      "match": "exact"
+    },
+    {
+      "word": "explanation.",
+      "start": 26.36,
+      "end": 26.66,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "Now",
+      "start": 0.0,
+      "end": 0.58
+    },
+    {
+      "word": "let",
+      "start": 0.58,
+      "end": 0.68
+    },
+    {
+      "word": "us",
+      "start": 0.68,
+      "end": 0.84
+    },
+    {
+      "word": "trace",
+      "start": 0.84,
+      "end": 1.1
+    },
+    {
+      "word": "what",
+      "start": 1.1,
+      "end": 1.3
+    },
+    {
+      "word": "happens",
+      "start": 1.3,
+      "end": 1.6
+    },
+    {
+      "word": "at",
+      "start": 1.6,
+      "end": 1.74
+    },
+    {
+      "word": "runtime",
+      "start": 1.74,
+      "end": 1.98
+    },
+    {
+      "word": "when",
+      "start": 1.98,
+      "end": 2.32
+    },
+    {
+      "word": "your",
+      "start": 2.32,
+      "end": 2.4
+    },
+    {
+      "word": "app",
+      "start": 2.4,
+      "end": 2.6
+    },
+    {
+      "word": "sends",
+      "start": 2.6,
+      "end": 2.86
+    },
+    {
+      "word": "our",
+      "start": 2.86,
+      "end": 3.06
+    },
+    {
+      "word": "job",
+      "start": 3.06,
+      "end": 3.28
+    },
+    {
+      "word": "scheduler",
+      "start": 3.28,
+      "end": 3.72
+    },
+    {
+      "word": "bug",
+      "start": 3.72,
+      "end": 3.84
+    },
+    {
+      "word": "to",
+      "start": 3.84,
+      "end": 4.08
+    },
+    {
+      "word": "a",
+      "start": 4.08,
+      "end": 4.16
+    },
+    {
+      "word": "reasoning",
+      "start": 4.16,
+      "end": 4.46
+    },
+    {
+      "word": "model.",
+      "start": 4.46,
+      "end": 4.72
+    },
+    {
+      "word": "Under",
+      "start": 5.02,
+      "end": 5.5
+    },
+    {
+      "word": "the",
+      "start": 5.5,
+      "end": 5.64
+    },
+    {
+      "word": "hood,",
+      "start": 5.64,
+      "end": 5.86
+    },
+    {
+      "word": "it",
+      "start": 5.96,
+      "end": 6.12
+    },
+    {
+      "word": "is",
+      "start": 6.12,
+      "end": 6.22
+    },
+    {
+      "word": "still",
+      "start": 6.22,
+      "end": 6.4
+    },
+    {
+      "word": "one",
+      "start": 6.4,
+      "end": 6.64
+    },
+    {
+      "word": "continuous",
+      "start": 6.64,
+      "end": 7.04
+    },
+    {
+      "word": "sequence",
+      "start": 7.04,
+      "end": 7.52
+    },
+    {
+      "word": "of",
+      "start": 7.52,
+      "end": 7.74
+    },
+    {
+      "word": "generated",
+      "start": 7.74,
+      "end": 8.0
+    },
+    {
+      "word": "tokens,",
+      "start": 8.0,
+      "end": 8.44
+    },
+    {
+      "word": "split",
+      "start": 8.66,
+      "end": 9.02
+    },
+    {
+      "word": "by",
+      "start": 9.02,
+      "end": 9.2
+    },
+    {
+      "word": "special",
+      "start": 9.2,
+      "end": 9.46
+    },
+    {
+      "word": "markers",
+      "start": 9.46,
+      "end": 9.82
+    },
+    {
+      "word": "into",
+      "start": 9.82,
+      "end": 10.12
+    },
+    {
+      "word": "two",
+      "start": 10.12,
+      "end": 10.32
+    },
+    {
+      "word": "zones.",
+      "start": 10.32,
+      "end": 10.62
+    },
+    {
+      "word": "First",
+      "start": 11.14,
+      "end": 11.62
+    },
+    {
+      "word": "comes",
+      "start": 11.62,
+      "end": 11.84
+    },
+    {
+      "word": "the",
+      "start": 11.84,
+      "end": 11.96
+    },
+    {
+      "word": "private",
+      "start": 11.96,
+      "end": 12.18
+    },
+    {
+      "word": "scratchpad,",
+      "start": 12.18,
+      "end": 12.7
+    },
+    {
+      "word": "where",
+      "start": 12.86,
+      "end": 13.12
+    },
+    {
+      "word": "the",
+      "start": 13.12,
+      "end": 13.22
+    },
+    {
+      "word": "model",
+      "start": 13.22,
+      "end": 13.48
+    },
+    {
+      "word": "tests",
+      "start": 13.48,
+      "end": 13.72
+    },
+    {
+      "word": "concrete",
+      "start": 13.72,
+      "end": 14.08
+    },
+    {
+      "word": "numbers,",
+      "start": 14.08,
+      "end": 14.46
+    },
+    {
+      "word": "spots",
+      "start": 14.72,
+      "end": 15.1
+    },
+    {
+      "word": "that",
+      "start": 15.1,
+      "end": 15.38
+    },
+    {
+      "word": "a",
+      "start": 15.38,
+      "end": 15.44
+    },
+    {
+      "word": "job",
+      "start": 15.44,
+      "end": 15.64
+    },
+    {
+      "word": "ending",
+      "start": 15.64,
+      "end": 15.88
+    },
+    {
+      "word": "at",
+      "start": 15.88,
+      "end": 16.06
+    },
+    {
+      "word": "14",
+      "start": 16.06,
+      "end": 16.36
+    },
+    {
+      "word": "plus",
+      "start": 16.36,
+      "end": 16.68
+    },
+    {
+      "word": "a",
+      "start": 16.68,
+      "end": 16.94
+    },
+    {
+      "word": "2",
+      "start": 16.94,
+      "end": 17.1
+    },
+    {
+      "word": "-minute",
+      "start": 17.1,
+      "end": 17.26
+    },
+    {
+      "word": "cooldown",
+      "start": 17.26,
+      "end": 17.5
+    },
+    {
+      "word": "blocks",
+      "start": 17.5,
+      "end": 18.1
+    },
+    {
+      "word": "a",
+      "start": 18.1,
+      "end": 18.32
+    },
+    {
+      "word": "task",
+      "start": 18.32,
+      "end": 18.6
+    },
+    {
+      "word": "starting",
+      "start": 18.6,
+      "end": 18.86
+    },
+    {
+      "word": "at",
+      "start": 18.86,
+      "end": 19.0
+    },
+    {
+      "word": "15,",
+      "start": 19.0,
+      "end": 19.26
+    },
+    {
+      "word": "and",
+      "start": 19.52,
+      "end": 19.82
+    },
+    {
+      "word": "writes",
+      "start": 19.82,
+      "end": 20.0
+    },
+    {
+      "word": "the",
+      "start": 20.0,
+      "end": 20.16
+    },
+    {
+      "word": "corrected",
+      "start": 20.16,
+      "end": 20.4
+    },
+    {
+      "word": "check.",
+      "start": 20.4,
+      "end": 20.68
+    },
+    {
+      "word": "Once",
+      "start": 21.06,
+      "end": 21.54
+    },
+    {
+      "word": "it",
+      "start": 21.54,
+      "end": 21.64
+    },
+    {
+      "word": "emits",
+      "start": 21.64,
+      "end": 21.92
+    },
+    {
+      "word": "the",
+      "start": 21.92,
+      "end": 22.04
+    },
+    {
+      "word": "closing",
+      "start": 22.04,
+      "end": 22.22
+    },
+    {
+      "word": "thinking",
+      "start": 22.22,
+      "end": 22.48
+    },
+    {
+      "word": "token,",
+      "start": 22.48,
+      "end": 22.8
+    },
+    {
+      "word": "the",
+      "start": 23.02,
+      "end": 23.28
+    },
+    {
+      "word": "visible",
+      "start": 23.28,
+      "end": 23.52
+    },
+    {
+      "word": "reply",
+      "start": 23.52,
+      "end": 23.8
+    },
+    {
+      "word": "streams",
+      "start": 23.8,
+      "end": 24.2
+    },
+    {
+      "word": "cleanly",
+      "start": 24.2,
+      "end": 24.74
+    },
+    {
+      "word": "to",
+      "start": 24.74,
+      "end": 24.86
+    },
+    {
+      "word": "your",
+      "start": 24.86,
+      "end": 24.92
+    },
+    {
+      "word": "user",
+      "start": 24.92,
+      "end": 25.22
+    },
+    {
+      "word": "with",
+      "start": 25.22,
+      "end": 25.42
+    },
+    {
+      "word": "just",
+      "start": 25.42,
+      "end": 25.58
+    },
+    {
+      "word": "the",
+      "start": 25.58,
+      "end": 25.72
+    },
+    {
+      "word": "crisp",
+      "start": 25.72,
+      "end": 25.9
+    },
+    {
+      "word": "patch",
+      "start": 25.9,
+      "end": 26.16
+    },
+    {
+      "word": "and",
+      "start": 26.16,
+      "end": 26.36
+    },
+    {
+      "word": "explanation.",
+      "start": 26.36,
+      "end": 26.66
+    }
+  ]
+}

@@ -1,0 +1,1134 @@
+{
+  "audio": "008.one-algorithm-made.mp3",
+  "paragraph": 8,
+  "text": "One algorithm made this kind of training dramatically cheaper and simpler, called group relative policy optimization, or G R P O. Older reinforcement learning pipelines like P P O required a second massive neural network called a critic just to estimate how good each intermediate step looked, nearly doubling GPU memory. G R P O throws the critic away. For each prompt, the model simply samples a group of eight or sixteen full attempts in parallel, scores every final answer with the verifier, and compares each attempt against the group average. Winning traces above that baseline get reinforced, while weaker attempts get pushed down.",
+  "transcript": "One algorithm made this kind of training dramatically cheaper and simpler, called Group Relative Policy Optimization, or GRPO. Older reinforcement learning pipelines like PPO required a second massive neural network, called a critic, just to estimate how good each intermediate step looked, nearly doubling GPU memory. GRPO throws the critic away. For each prompt, the model simply samples a group of 8 or 16 full attempts in parallel, scores every final answer with a verifier, and compares each attempt against the group average. Winning traces above that baseline get reinforced, while weaker attempts get pushed down.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 1
+    }
+  ],
+  "duration": 33.6,
+  "failed_words": 1,
+  "failures": [
+    {
+      "index": 81,
+      "word": "the",
+      "match": "approx",
+      "heard": "a",
+      "start": 25.84
+    }
+  ],
+  "extra_heard": [],
+  "words": [
+    {
+      "word": "One",
+      "start": 0.0,
+      "end": 0.3,
+      "match": "exact"
+    },
+    {
+      "word": "algorithm",
+      "start": 0.3,
+      "end": 0.66,
+      "match": "exact"
+    },
+    {
+      "word": "made",
+      "start": 0.66,
+      "end": 0.94,
+      "match": "exact"
+    },
+    {
+      "word": "this",
+      "start": 0.94,
+      "end": 1.1,
+      "match": "exact"
+    },
+    {
+      "word": "kind",
+      "start": 1.1,
+      "end": 1.28,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 1.28,
+      "end": 1.42,
+      "match": "exact"
+    },
+    {
+      "word": "training",
+      "start": 1.42,
+      "end": 1.68,
+      "match": "exact"
+    },
+    {
+      "word": "dramatically",
+      "start": 1.68,
+      "end": 2.04,
+      "match": "exact"
+    },
+    {
+      "word": "cheaper",
+      "start": 2.04,
+      "end": 2.56,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 2.56,
+      "end": 2.84,
+      "match": "exact"
+    },
+    {
+      "word": "simpler,",
+      "start": 2.84,
+      "end": 3.18,
+      "match": "exact"
+    },
+    {
+      "word": "called",
+      "start": 3.36,
+      "end": 3.68,
+      "match": "exact"
+    },
+    {
+      "word": "group",
+      "start": 3.68,
+      "end": 3.96,
+      "match": "exact"
+    },
+    {
+      "word": "relative",
+      "start": 3.96,
+      "end": 4.4,
+      "match": "exact"
+    },
+    {
+      "word": "policy",
+      "start": 4.4,
+      "end": 4.64,
+      "match": "exact"
+    },
+    {
+      "word": "optimization,",
+      "start": 4.64,
+      "end": 5.48,
+      "match": "exact"
+    },
+    {
+      "word": "or",
+      "start": 5.7,
+      "end": 6.06,
+      "match": "exact"
+    },
+    {
+      "word": "G",
+      "start": 6.06,
+      "end": 6.22,
+      "match": "exact"
+    },
+    {
+      "word": "R",
+      "start": 6.22,
+      "end": 6.38,
+      "match": "exact"
+    },
+    {
+      "word": "P",
+      "start": 6.38,
+      "end": 6.54,
+      "match": "exact"
+    },
+    {
+      "word": "O.",
+      "start": 6.54,
+      "end": 6.7,
+      "match": "exact"
+    },
+    {
+      "word": "Older",
+      "start": 7.34,
+      "end": 7.94,
+      "match": "exact"
+    },
+    {
+      "word": "reinforcement",
+      "start": 7.94,
+      "end": 8.3,
+      "match": "exact"
+    },
+    {
+      "word": "learning",
+      "start": 8.3,
+      "end": 8.66,
+      "match": "exact"
+    },
+    {
+      "word": "pipelines",
+      "start": 8.66,
+      "end": 9.1,
+      "match": "exact"
+    },
+    {
+      "word": "like",
+      "start": 9.1,
+      "end": 9.5,
+      "match": "exact"
+    },
+    {
+      "word": "P",
+      "start": 9.5,
+      "end": 9.64,
+      "match": "exact"
+    },
+    {
+      "word": "P",
+      "start": 9.64,
+      "end": 9.78,
+      "match": "exact"
+    },
+    {
+      "word": "O",
+      "start": 9.78,
+      "end": 9.92,
+      "match": "exact"
+    },
+    {
+      "word": "required",
+      "start": 9.92,
+      "end": 10.28,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 10.28,
+      "end": 10.58,
+      "match": "exact"
+    },
+    {
+      "word": "second",
+      "start": 10.58,
+      "end": 10.82,
+      "match": "exact"
+    },
+    {
+      "word": "massive",
+      "start": 10.82,
+      "end": 11.18,
+      "match": "exact"
+    },
+    {
+      "word": "neural",
+      "start": 11.18,
+      "end": 11.42,
+      "match": "exact"
+    },
+    {
+      "word": "network",
+      "start": 11.42,
+      "end": 11.8,
+      "match": "exact"
+    },
+    {
+      "word": "called",
+      "start": 11.94,
+      "end": 12.12,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 12.12,
+      "end": 12.26,
+      "match": "exact"
+    },
+    {
+      "word": "critic",
+      "start": 12.26,
+      "end": 12.46,
+      "match": "exact"
+    },
+    {
+      "word": "just",
+      "start": 12.66,
+      "end": 13.0,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 13.0,
+      "end": 13.14,
+      "match": "exact"
+    },
+    {
+      "word": "estimate",
+      "start": 13.14,
+      "end": 13.44,
+      "match": "exact"
+    },
+    {
+      "word": "how",
+      "start": 13.44,
+      "end": 13.66,
+      "match": "exact"
+    },
+    {
+      "word": "good",
+      "start": 13.66,
+      "end": 13.92,
+      "match": "exact"
+    },
+    {
+      "word": "each",
+      "start": 13.92,
+      "end": 14.12,
+      "match": "exact"
+    },
+    {
+      "word": "intermediate",
+      "start": 14.12,
+      "end": 14.5,
+      "match": "exact"
+    },
+    {
+      "word": "step",
+      "start": 14.5,
+      "end": 14.86,
+      "match": "exact"
+    },
+    {
+      "word": "looked,",
+      "start": 14.86,
+      "end": 15.14,
+      "match": "exact"
+    },
+    {
+      "word": "nearly",
+      "start": 15.36,
+      "end": 15.74,
+      "match": "exact"
+    },
+    {
+      "word": "doubling",
+      "start": 15.74,
+      "end": 16.14,
+      "match": "exact"
+    },
+    {
+      "word": "GPU",
+      "start": 16.14,
+      "end": 16.48,
+      "match": "exact"
+    },
+    {
+      "word": "memory.",
+      "start": 16.48,
+      "end": 16.88,
+      "match": "exact"
+    },
+    {
+      "word": "G",
+      "start": 17.52,
+      "end": 17.67,
+      "match": "exact"
+    },
+    {
+      "word": "R",
+      "start": 17.67,
+      "end": 17.82,
+      "match": "exact"
+    },
+    {
+      "word": "P",
+      "start": 17.82,
+      "end": 17.97,
+      "match": "exact"
+    },
+    {
+      "word": "O",
+      "start": 17.97,
+      "end": 18.12,
+      "match": "exact"
+    },
+    {
+      "word": "throws",
+      "start": 18.12,
+      "end": 18.5,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 18.5,
+      "end": 18.7,
+      "match": "exact"
+    },
+    {
+      "word": "critic",
+      "start": 18.7,
+      "end": 18.86,
+      "match": "exact"
+    },
+    {
+      "word": "away.",
+      "start": 18.86,
+      "end": 19.08,
+      "match": "exact"
+    },
+    {
+      "word": "For",
+      "start": 19.4,
+      "end": 19.86,
+      "match": "exact"
+    },
+    {
+      "word": "each",
+      "start": 19.86,
+      "end": 20.02,
+      "match": "exact"
+    },
+    {
+      "word": "prompt,",
+      "start": 20.02,
+      "end": 20.34,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 20.54,
+      "end": 20.66,
+      "match": "exact"
+    },
+    {
+      "word": "model",
+      "start": 20.66,
+      "end": 20.92,
+      "match": "exact"
+    },
+    {
+      "word": "simply",
+      "start": 20.92,
+      "end": 21.14,
+      "match": "exact"
+    },
+    {
+      "word": "samples",
+      "start": 21.14,
+      "end": 21.64,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 21.64,
+      "end": 21.78,
+      "match": "exact"
+    },
+    {
+      "word": "group",
+      "start": 21.78,
+      "end": 21.9,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 21.9,
+      "end": 22.14,
+      "match": "exact"
+    },
+    {
+      "word": "eight",
+      "start": 22.14,
+      "end": 22.34,
+      "match": "exact"
+    },
+    {
+      "word": "or",
+      "start": 22.34,
+      "end": 22.48,
+      "match": "exact"
+    },
+    {
+      "word": "sixteen",
+      "start": 22.48,
+      "end": 22.82,
+      "match": "exact"
+    },
+    {
+      "word": "full",
+      "start": 22.82,
+      "end": 23.2,
+      "match": "exact"
+    },
+    {
+      "word": "attempts",
+      "start": 23.2,
+      "end": 23.52,
+      "match": "exact"
+    },
+    {
+      "word": "in",
+      "start": 23.52,
+      "end": 23.72,
+      "match": "exact"
+    },
+    {
+      "word": "parallel,",
+      "start": 23.72,
+      "end": 24.02,
+      "match": "exact"
+    },
+    {
+      "word": "scores",
+      "start": 24.28,
+      "end": 24.64,
+      "match": "exact"
+    },
+    {
+      "word": "every",
+      "start": 24.64,
+      "end": 25.0,
+      "match": "exact"
+    },
+    {
+      "word": "final",
+      "start": 25.0,
+      "end": 25.32,
+      "match": "exact"
+    },
+    {
+      "word": "answer",
+      "start": 25.32,
+      "end": 25.66,
+      "match": "exact"
+    },
+    {
+      "word": "with",
+      "start": 25.66,
+      "end": 25.84,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 25.84,
+      "end": 25.92,
+      "match": "approx",
+      "heard": "a"
+    },
+    {
+      "word": "verifier,",
+      "start": 25.92,
+      "end": 26.32,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 26.54,
+      "end": 26.7,
+      "match": "exact"
+    },
+    {
+      "word": "compares",
+      "start": 26.7,
+      "end": 27.0,
+      "match": "exact"
+    },
+    {
+      "word": "each",
+      "start": 27.0,
+      "end": 27.22,
+      "match": "exact"
+    },
+    {
+      "word": "attempt",
+      "start": 27.22,
+      "end": 27.5,
+      "match": "exact"
+    },
+    {
+      "word": "against",
+      "start": 27.5,
+      "end": 27.78,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 27.78,
+      "end": 28.0,
+      "match": "exact"
+    },
+    {
+      "word": "group",
+      "start": 28.0,
+      "end": 28.12,
+      "match": "exact"
+    },
+    {
+      "word": "average.",
+      "start": 28.12,
+      "end": 28.44,
+      "match": "exact"
+    },
+    {
+      "word": "Winning",
+      "start": 28.44,
+      "end": 29.48,
+      "match": "exact"
+    },
+    {
+      "word": "traces",
+      "start": 29.48,
+      "end": 29.64,
+      "match": "exact"
+    },
+    {
+      "word": "above",
+      "start": 29.64,
+      "end": 30.02,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 30.02,
+      "end": 30.26,
+      "match": "exact"
+    },
+    {
+      "word": "baseline",
+      "start": 30.26,
+      "end": 30.6,
+      "match": "exact"
+    },
+    {
+      "word": "get",
+      "start": 30.6,
+      "end": 30.92,
+      "match": "exact"
+    },
+    {
+      "word": "reinforced,",
+      "start": 30.92,
+      "end": 31.26,
+      "match": "exact"
+    },
+    {
+      "word": "while",
+      "start": 31.62,
+      "end": 31.86,
+      "match": "exact"
+    },
+    {
+      "word": "weaker",
+      "start": 31.86,
+      "end": 32.12,
+      "match": "exact"
+    },
+    {
+      "word": "attempts",
+      "start": 32.12,
+      "end": 32.42,
+      "match": "exact"
+    },
+    {
+      "word": "get",
+      "start": 32.42,
+      "end": 32.7,
+      "match": "exact"
+    },
+    {
+      "word": "pushed",
+      "start": 32.7,
+      "end": 32.92,
+      "match": "exact"
+    },
+    {
+      "word": "down.",
+      "start": 32.92,
+      "end": 33.16,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "One",
+      "start": 0.0,
+      "end": 0.3
+    },
+    {
+      "word": "algorithm",
+      "start": 0.3,
+      "end": 0.66
+    },
+    {
+      "word": "made",
+      "start": 0.66,
+      "end": 0.94
+    },
+    {
+      "word": "this",
+      "start": 0.94,
+      "end": 1.1
+    },
+    {
+      "word": "kind",
+      "start": 1.1,
+      "end": 1.28
+    },
+    {
+      "word": "of",
+      "start": 1.28,
+      "end": 1.42
+    },
+    {
+      "word": "training",
+      "start": 1.42,
+      "end": 1.68
+    },
+    {
+      "word": "dramatically",
+      "start": 1.68,
+      "end": 2.04
+    },
+    {
+      "word": "cheaper",
+      "start": 2.04,
+      "end": 2.56
+    },
+    {
+      "word": "and",
+      "start": 2.56,
+      "end": 2.84
+    },
+    {
+      "word": "simpler,",
+      "start": 2.84,
+      "end": 3.18
+    },
+    {
+      "word": "called",
+      "start": 3.36,
+      "end": 3.68
+    },
+    {
+      "word": "Group",
+      "start": 3.68,
+      "end": 3.96
+    },
+    {
+      "word": "Relative",
+      "start": 3.96,
+      "end": 4.4
+    },
+    {
+      "word": "Policy",
+      "start": 4.4,
+      "end": 4.64
+    },
+    {
+      "word": "Optimization,",
+      "start": 4.64,
+      "end": 5.48
+    },
+    {
+      "word": "or",
+      "start": 5.7,
+      "end": 6.06
+    },
+    {
+      "word": "GRPO.",
+      "start": 6.06,
+      "end": 6.7
+    },
+    {
+      "word": "Older",
+      "start": 7.34,
+      "end": 7.94
+    },
+    {
+      "word": "reinforcement",
+      "start": 7.94,
+      "end": 8.3
+    },
+    {
+      "word": "learning",
+      "start": 8.3,
+      "end": 8.66
+    },
+    {
+      "word": "pipelines",
+      "start": 8.66,
+      "end": 9.1
+    },
+    {
+      "word": "like",
+      "start": 9.1,
+      "end": 9.5
+    },
+    {
+      "word": "PPO",
+      "start": 9.5,
+      "end": 9.92
+    },
+    {
+      "word": "required",
+      "start": 9.92,
+      "end": 10.28
+    },
+    {
+      "word": "a",
+      "start": 10.28,
+      "end": 10.58
+    },
+    {
+      "word": "second",
+      "start": 10.58,
+      "end": 10.82
+    },
+    {
+      "word": "massive",
+      "start": 10.82,
+      "end": 11.18
+    },
+    {
+      "word": "neural",
+      "start": 11.18,
+      "end": 11.42
+    },
+    {
+      "word": "network,",
+      "start": 11.42,
+      "end": 11.8
+    },
+    {
+      "word": "called",
+      "start": 11.94,
+      "end": 12.12
+    },
+    {
+      "word": "a",
+      "start": 12.12,
+      "end": 12.26
+    },
+    {
+      "word": "critic,",
+      "start": 12.26,
+      "end": 12.46
+    },
+    {
+      "word": "just",
+      "start": 12.66,
+      "end": 13.0
+    },
+    {
+      "word": "to",
+      "start": 13.0,
+      "end": 13.14
+    },
+    {
+      "word": "estimate",
+      "start": 13.14,
+      "end": 13.44
+    },
+    {
+      "word": "how",
+      "start": 13.44,
+      "end": 13.66
+    },
+    {
+      "word": "good",
+      "start": 13.66,
+      "end": 13.92
+    },
+    {
+      "word": "each",
+      "start": 13.92,
+      "end": 14.12
+    },
+    {
+      "word": "intermediate",
+      "start": 14.12,
+      "end": 14.5
+    },
+    {
+      "word": "step",
+      "start": 14.5,
+      "end": 14.86
+    },
+    {
+      "word": "looked,",
+      "start": 14.86,
+      "end": 15.14
+    },
+    {
+      "word": "nearly",
+      "start": 15.36,
+      "end": 15.74
+    },
+    {
+      "word": "doubling",
+      "start": 15.74,
+      "end": 16.14
+    },
+    {
+      "word": "GPU",
+      "start": 16.14,
+      "end": 16.48
+    },
+    {
+      "word": "memory.",
+      "start": 16.48,
+      "end": 16.88
+    },
+    {
+      "word": "GRPO",
+      "start": 17.52,
+      "end": 18.12
+    },
+    {
+      "word": "throws",
+      "start": 18.12,
+      "end": 18.5
+    },
+    {
+      "word": "the",
+      "start": 18.5,
+      "end": 18.7
+    },
+    {
+      "word": "critic",
+      "start": 18.7,
+      "end": 18.86
+    },
+    {
+      "word": "away.",
+      "start": 18.86,
+      "end": 19.08
+    },
+    {
+      "word": "For",
+      "start": 19.4,
+      "end": 19.86
+    },
+    {
+      "word": "each",
+      "start": 19.86,
+      "end": 20.02
+    },
+    {
+      "word": "prompt,",
+      "start": 20.02,
+      "end": 20.34
+    },
+    {
+      "word": "the",
+      "start": 20.54,
+      "end": 20.66
+    },
+    {
+      "word": "model",
+      "start": 20.66,
+      "end": 20.92
+    },
+    {
+      "word": "simply",
+      "start": 20.92,
+      "end": 21.14
+    },
+    {
+      "word": "samples",
+      "start": 21.14,
+      "end": 21.64
+    },
+    {
+      "word": "a",
+      "start": 21.64,
+      "end": 21.78
+    },
+    {
+      "word": "group",
+      "start": 21.78,
+      "end": 21.9
+    },
+    {
+      "word": "of",
+      "start": 21.9,
+      "end": 22.14
+    },
+    {
+      "word": "8",
+      "start": 22.14,
+      "end": 22.34
+    },
+    {
+      "word": "or",
+      "start": 22.34,
+      "end": 22.48
+    },
+    {
+      "word": "16",
+      "start": 22.48,
+      "end": 22.82
+    },
+    {
+      "word": "full",
+      "start": 22.82,
+      "end": 23.2
+    },
+    {
+      "word": "attempts",
+      "start": 23.2,
+      "end": 23.52
+    },
+    {
+      "word": "in",
+      "start": 23.52,
+      "end": 23.72
+    },
+    {
+      "word": "parallel,",
+      "start": 23.72,
+      "end": 24.02
+    },
+    {
+      "word": "scores",
+      "start": 24.28,
+      "end": 24.64
+    },
+    {
+      "word": "every",
+      "start": 24.64,
+      "end": 25.0
+    },
+    {
+      "word": "final",
+      "start": 25.0,
+      "end": 25.32
+    },
+    {
+      "word": "answer",
+      "start": 25.32,
+      "end": 25.66
+    },
+    {
+      "word": "with",
+      "start": 25.66,
+      "end": 25.84
+    },
+    {
+      "word": "a",
+      "start": 25.84,
+      "end": 25.92
+    },
+    {
+      "word": "verifier,",
+      "start": 25.92,
+      "end": 26.32
+    },
+    {
+      "word": "and",
+      "start": 26.54,
+      "end": 26.7
+    },
+    {
+      "word": "compares",
+      "start": 26.7,
+      "end": 27.0
+    },
+    {
+      "word": "each",
+      "start": 27.0,
+      "end": 27.22
+    },
+    {
+      "word": "attempt",
+      "start": 27.22,
+      "end": 27.5
+    },
+    {
+      "word": "against",
+      "start": 27.5,
+      "end": 27.78
+    },
+    {
+      "word": "the",
+      "start": 27.78,
+      "end": 28.0
+    },
+    {
+      "word": "group",
+      "start": 28.0,
+      "end": 28.12
+    },
+    {
+      "word": "average.",
+      "start": 28.12,
+      "end": 28.44
+    },
+    {
+      "word": "Winning",
+      "start": 28.44,
+      "end": 29.48
+    },
+    {
+      "word": "traces",
+      "start": 29.48,
+      "end": 29.64
+    },
+    {
+      "word": "above",
+      "start": 29.64,
+      "end": 30.02
+    },
+    {
+      "word": "that",
+      "start": 30.02,
+      "end": 30.26
+    },
+    {
+      "word": "baseline",
+      "start": 30.26,
+      "end": 30.6
+    },
+    {
+      "word": "get",
+      "start": 30.6,
+      "end": 30.92
+    },
+    {
+      "word": "reinforced,",
+      "start": 30.92,
+      "end": 31.26
+    },
+    {
+      "word": "while",
+      "start": 31.62,
+      "end": 31.86
+    },
+    {
+      "word": "weaker",
+      "start": 31.86,
+      "end": 32.12
+    },
+    {
+      "word": "attempts",
+      "start": 32.12,
+      "end": 32.42
+    },
+    {
+      "word": "get",
+      "start": 32.42,
+      "end": 32.7
+    },
+    {
+      "word": "pushed",
+      "start": 32.7,
+      "end": 32.92
+    },
+    {
+      "word": "down.",
+      "start": 32.92,
+      "end": 33.16
+    }
+  ]
+}

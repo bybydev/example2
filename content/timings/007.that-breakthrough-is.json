@@ -1,0 +1,1009 @@
+{
+  "audio": "007.that-breakthrough-is.mp3",
+  "paragraph": 7,
+  "text": "That breakthrough is called reinforcement learning with verifiable rewards. Instead of asking a human judge whether a paragraph feels helpful, you train on problems with a crisp automated ground truth. For coding tasks, a sandbox runs real unit tests. For math problems, a symbolic checker verifies the final expression. For logic puzzles, a script validates every constraint. The model generates a full chain of thought plus a final answer, and the verifier hands back a clean binary score, pass or fail. No subjective grader to fool, just verifiable reality.",
+  "transcript": "That breakthrough is called reinforcement learning with verifiable rewards. Instead of asking a human judge whether a paragraph feels helpful, you train on problems with a crisp, automated ground truth. For coding tasks, a sandbox runs real unit tests. For math problems, a symbolic checker verifies the final expression. For logic puzzles, a script validates every constraint. The model generates a full chain of thought plus a final answer, and the verifier hands back a clean binary score, pass or fail. No subjective greater to fool, just verifiable reality.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 1
+    }
+  ],
+  "duration": 30.36,
+  "failed_words": 1,
+  "failures": [
+    {
+      "index": 83,
+      "word": "grader",
+      "match": "approx",
+      "heard": "greater",
+      "start": 27.62
+    }
+  ],
+  "extra_heard": [],
+  "words": [
+    {
+      "word": "That",
+      "start": 0.0,
+      "end": 0.4,
+      "match": "exact"
+    },
+    {
+      "word": "breakthrough",
+      "start": 0.4,
+      "end": 0.72,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 0.72,
+      "end": 0.98,
+      "match": "exact"
+    },
+    {
+      "word": "called",
+      "start": 0.98,
+      "end": 1.18,
+      "match": "exact"
+    },
+    {
+      "word": "reinforcement",
+      "start": 1.18,
+      "end": 1.58,
+      "match": "exact"
+    },
+    {
+      "word": "learning",
+      "start": 1.58,
+      "end": 2.06,
+      "match": "exact"
+    },
+    {
+      "word": "with",
+      "start": 2.06,
+      "end": 2.34,
+      "match": "exact"
+    },
+    {
+      "word": "verifiable",
+      "start": 2.34,
+      "end": 2.84,
+      "match": "exact"
+    },
+    {
+      "word": "rewards.",
+      "start": 2.84,
+      "end": 3.24,
+      "match": "exact"
+    },
+    {
+      "word": "Instead",
+      "start": 3.62,
+      "end": 4.14,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 4.14,
+      "end": 4.3,
+      "match": "exact"
+    },
+    {
+      "word": "asking",
+      "start": 4.3,
+      "end": 4.54,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 4.54,
+      "end": 4.72,
+      "match": "exact"
+    },
+    {
+      "word": "human",
+      "start": 4.72,
+      "end": 4.94,
+      "match": "exact"
+    },
+    {
+      "word": "judge",
+      "start": 4.94,
+      "end": 5.2,
+      "match": "exact"
+    },
+    {
+      "word": "whether",
+      "start": 5.2,
+      "end": 5.54,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 5.54,
+      "end": 5.7,
+      "match": "exact"
+    },
+    {
+      "word": "paragraph",
+      "start": 5.7,
+      "end": 6.02,
+      "match": "exact"
+    },
+    {
+      "word": "feels",
+      "start": 6.02,
+      "end": 6.28,
+      "match": "exact"
+    },
+    {
+      "word": "helpful,",
+      "start": 6.28,
+      "end": 6.64,
+      "match": "exact"
+    },
+    {
+      "word": "you",
+      "start": 6.84,
+      "end": 7.2,
+      "match": "exact"
+    },
+    {
+      "word": "train",
+      "start": 7.2,
+      "end": 7.38,
+      "match": "exact"
+    },
+    {
+      "word": "on",
+      "start": 7.38,
+      "end": 7.56,
+      "match": "exact"
+    },
+    {
+      "word": "problems",
+      "start": 7.56,
+      "end": 7.88,
+      "match": "exact"
+    },
+    {
+      "word": "with",
+      "start": 7.88,
+      "end": 8.12,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 8.12,
+      "end": 8.18,
+      "match": "exact"
+    },
+    {
+      "word": "crisp",
+      "start": 8.18,
+      "end": 8.5,
+      "match": "exact"
+    },
+    {
+      "word": "automated",
+      "start": 8.56,
+      "end": 8.94,
+      "match": "exact"
+    },
+    {
+      "word": "ground",
+      "start": 8.94,
+      "end": 9.22,
+      "match": "exact"
+    },
+    {
+      "word": "truth.",
+      "start": 9.22,
+      "end": 9.52,
+      "match": "exact"
+    },
+    {
+      "word": "For",
+      "start": 9.76,
+      "end": 10.26,
+      "match": "exact"
+    },
+    {
+      "word": "coding",
+      "start": 10.26,
+      "end": 10.5,
+      "match": "exact"
+    },
+    {
+      "word": "tasks,",
+      "start": 10.5,
+      "end": 10.7,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 11.06,
+      "end": 11.2,
+      "match": "exact"
+    },
+    {
+      "word": "sandbox",
+      "start": 11.2,
+      "end": 11.52,
+      "match": "exact"
+    },
+    {
+      "word": "runs",
+      "start": 11.52,
+      "end": 11.86,
+      "match": "exact"
+    },
+    {
+      "word": "real",
+      "start": 11.86,
+      "end": 12.18,
+      "match": "exact"
+    },
+    {
+      "word": "unit",
+      "start": 12.18,
+      "end": 12.46,
+      "match": "exact"
+    },
+    {
+      "word": "tests.",
+      "start": 12.46,
+      "end": 12.78,
+      "match": "exact"
+    },
+    {
+      "word": "For",
+      "start": 13.14,
+      "end": 13.66,
+      "match": "exact"
+    },
+    {
+      "word": "math",
+      "start": 13.66,
+      "end": 13.84,
+      "match": "exact"
+    },
+    {
+      "word": "problems,",
+      "start": 13.84,
+      "end": 14.18,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 14.42,
+      "end": 14.56,
+      "match": "exact"
+    },
+    {
+      "word": "symbolic",
+      "start": 14.56,
+      "end": 14.92,
+      "match": "exact"
+    },
+    {
+      "word": "checker",
+      "start": 14.92,
+      "end": 15.36,
+      "match": "exact"
+    },
+    {
+      "word": "verifies",
+      "start": 15.36,
+      "end": 15.72,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 15.72,
+      "end": 15.96,
+      "match": "exact"
+    },
+    {
+      "word": "final",
+      "start": 15.96,
+      "end": 16.18,
+      "match": "exact"
+    },
+    {
+      "word": "expression.",
+      "start": 16.18,
+      "end": 16.52,
+      "match": "exact"
+    },
+    {
+      "word": "For",
+      "start": 16.88,
+      "end": 17.38,
+      "match": "exact"
+    },
+    {
+      "word": "logic",
+      "start": 17.38,
+      "end": 17.68,
+      "match": "exact"
+    },
+    {
+      "word": "puzzles,",
+      "start": 17.68,
+      "end": 17.92,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 18.16,
+      "end": 18.3,
+      "match": "exact"
+    },
+    {
+      "word": "script",
+      "start": 18.3,
+      "end": 18.56,
+      "match": "exact"
+    },
+    {
+      "word": "validates",
+      "start": 18.56,
+      "end": 19.1,
+      "match": "exact"
+    },
+    {
+      "word": "every",
+      "start": 19.1,
+      "end": 19.34,
+      "match": "exact"
+    },
+    {
+      "word": "constraint.",
+      "start": 19.34,
+      "end": 19.78,
+      "match": "exact"
+    },
+    {
+      "word": "The",
+      "start": 19.96,
+      "end": 20.32,
+      "match": "exact"
+    },
+    {
+      "word": "model",
+      "start": 20.32,
+      "end": 20.54,
+      "match": "exact"
+    },
+    {
+      "word": "generates",
+      "start": 20.54,
+      "end": 20.86,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 20.86,
+      "end": 21.06,
+      "match": "exact"
+    },
+    {
+      "word": "full",
+      "start": 21.06,
+      "end": 21.22,
+      "match": "exact"
+    },
+    {
+      "word": "chain",
+      "start": 21.22,
+      "end": 21.42,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 21.42,
+      "end": 21.56,
+      "match": "exact"
+    },
+    {
+      "word": "thought",
+      "start": 21.56,
+      "end": 21.78,
+      "match": "exact"
+    },
+    {
+      "word": "plus",
+      "start": 21.78,
+      "end": 22.08,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 22.08,
+      "end": 22.24,
+      "match": "exact"
+    },
+    {
+      "word": "final",
+      "start": 22.24,
+      "end": 22.46,
+      "match": "exact"
+    },
+    {
+      "word": "answer,",
+      "start": 22.46,
+      "end": 22.78,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 22.9,
+      "end": 23.26,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 23.26,
+      "end": 23.36,
+      "match": "exact"
+    },
+    {
+      "word": "verifier",
+      "start": 23.36,
+      "end": 23.76,
+      "match": "exact"
+    },
+    {
+      "word": "hands",
+      "start": 23.76,
+      "end": 24.1,
+      "match": "exact"
+    },
+    {
+      "word": "back",
+      "start": 24.1,
+      "end": 24.32,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 24.32,
+      "end": 24.48,
+      "match": "exact"
+    },
+    {
+      "word": "clean",
+      "start": 24.48,
+      "end": 24.68,
+      "match": "exact"
+    },
+    {
+      "word": "binary",
+      "start": 24.68,
+      "end": 24.98,
+      "match": "exact"
+    },
+    {
+      "word": "score,",
+      "start": 24.98,
+      "end": 25.36,
+      "match": "exact"
+    },
+    {
+      "word": "pass",
+      "start": 25.58,
+      "end": 25.84,
+      "match": "exact"
+    },
+    {
+      "word": "or",
+      "start": 25.84,
+      "end": 26.06,
+      "match": "exact"
+    },
+    {
+      "word": "fail.",
+      "start": 26.06,
+      "end": 26.3,
+      "match": "exact"
+    },
+    {
+      "word": "No",
+      "start": 26.68,
+      "end": 27.2,
+      "match": "exact"
+    },
+    {
+      "word": "subjective",
+      "start": 27.2,
+      "end": 27.62,
+      "match": "exact"
+    },
+    {
+      "word": "grader",
+      "start": 27.62,
+      "end": 27.9,
+      "match": "approx",
+      "heard": "greater"
+    },
+    {
+      "word": "to",
+      "start": 27.9,
+      "end": 28.08,
+      "match": "exact"
+    },
+    {
+      "word": "fool,",
+      "start": 28.08,
+      "end": 28.28,
+      "match": "exact"
+    },
+    {
+      "word": "just",
+      "start": 28.44,
+      "end": 28.74,
+      "match": "exact"
+    },
+    {
+      "word": "verifiable",
+      "start": 28.74,
+      "end": 29.3,
+      "match": "exact"
+    },
+    {
+      "word": "reality.",
+      "start": 29.3,
+      "end": 29.7,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "That",
+      "start": 0.0,
+      "end": 0.4
+    },
+    {
+      "word": "breakthrough",
+      "start": 0.4,
+      "end": 0.72
+    },
+    {
+      "word": "is",
+      "start": 0.72,
+      "end": 0.98
+    },
+    {
+      "word": "called",
+      "start": 0.98,
+      "end": 1.18
+    },
+    {
+      "word": "reinforcement",
+      "start": 1.18,
+      "end": 1.58
+    },
+    {
+      "word": "learning",
+      "start": 1.58,
+      "end": 2.06
+    },
+    {
+      "word": "with",
+      "start": 2.06,
+      "end": 2.34
+    },
+    {
+      "word": "verifiable",
+      "start": 2.34,
+      "end": 2.84
+    },
+    {
+      "word": "rewards.",
+      "start": 2.84,
+      "end": 3.24
+    },
+    {
+      "word": "Instead",
+      "start": 3.62,
+      "end": 4.14
+    },
+    {
+      "word": "of",
+      "start": 4.14,
+      "end": 4.3
+    },
+    {
+      "word": "asking",
+      "start": 4.3,
+      "end": 4.54
+    },
+    {
+      "word": "a",
+      "start": 4.54,
+      "end": 4.72
+    },
+    {
+      "word": "human",
+      "start": 4.72,
+      "end": 4.94
+    },
+    {
+      "word": "judge",
+      "start": 4.94,
+      "end": 5.2
+    },
+    {
+      "word": "whether",
+      "start": 5.2,
+      "end": 5.54
+    },
+    {
+      "word": "a",
+      "start": 5.54,
+      "end": 5.7
+    },
+    {
+      "word": "paragraph",
+      "start": 5.7,
+      "end": 6.02
+    },
+    {
+      "word": "feels",
+      "start": 6.02,
+      "end": 6.28
+    },
+    {
+      "word": "helpful,",
+      "start": 6.28,
+      "end": 6.64
+    },
+    {
+      "word": "you",
+      "start": 6.84,
+      "end": 7.2
+    },
+    {
+      "word": "train",
+      "start": 7.2,
+      "end": 7.38
+    },
+    {
+      "word": "on",
+      "start": 7.38,
+      "end": 7.56
+    },
+    {
+      "word": "problems",
+      "start": 7.56,
+      "end": 7.88
+    },
+    {
+      "word": "with",
+      "start": 7.88,
+      "end": 8.12
+    },
+    {
+      "word": "a",
+      "start": 8.12,
+      "end": 8.18
+    },
+    {
+      "word": "crisp,",
+      "start": 8.18,
+      "end": 8.5
+    },
+    {
+      "word": "automated",
+      "start": 8.56,
+      "end": 8.94
+    },
+    {
+      "word": "ground",
+      "start": 8.94,
+      "end": 9.22
+    },
+    {
+      "word": "truth.",
+      "start": 9.22,
+      "end": 9.52
+    },
+    {
+      "word": "For",
+      "start": 9.76,
+      "end": 10.26
+    },
+    {
+      "word": "coding",
+      "start": 10.26,
+      "end": 10.5
+    },
+    {
+      "word": "tasks,",
+      "start": 10.5,
+      "end": 10.7
+    },
+    {
+      "word": "a",
+      "start": 11.06,
+      "end": 11.2
+    },
+    {
+      "word": "sandbox",
+      "start": 11.2,
+      "end": 11.52
+    },
+    {
+      "word": "runs",
+      "start": 11.52,
+      "end": 11.86
+    },
+    {
+      "word": "real",
+      "start": 11.86,
+      "end": 12.18
+    },
+    {
+      "word": "unit",
+      "start": 12.18,
+      "end": 12.46
+    },
+    {
+      "word": "tests.",
+      "start": 12.46,
+      "end": 12.78
+    },
+    {
+      "word": "For",
+      "start": 13.14,
+      "end": 13.66
+    },
+    {
+      "word": "math",
+      "start": 13.66,
+      "end": 13.84
+    },
+    {
+      "word": "problems,",
+      "start": 13.84,
+      "end": 14.18
+    },
+    {
+      "word": "a",
+      "start": 14.42,
+      "end": 14.56
+    },
+    {
+      "word": "symbolic",
+      "start": 14.56,
+      "end": 14.92
+    },
+    {
+      "word": "checker",
+      "start": 14.92,
+      "end": 15.36
+    },
+    {
+      "word": "verifies",
+      "start": 15.36,
+      "end": 15.72
+    },
+    {
+      "word": "the",
+      "start": 15.72,
+      "end": 15.96
+    },
+    {
+      "word": "final",
+      "start": 15.96,
+      "end": 16.18
+    },
+    {
+      "word": "expression.",
+      "start": 16.18,
+      "end": 16.52
+    },
+    {
+      "word": "For",
+      "start": 16.88,
+      "end": 17.38
+    },
+    {
+      "word": "logic",
+      "start": 17.38,
+      "end": 17.68
+    },
+    {
+      "word": "puzzles,",
+      "start": 17.68,
+      "end": 17.92
+    },
+    {
+      "word": "a",
+      "start": 18.16,
+      "end": 18.3
+    },
+    {
+      "word": "script",
+      "start": 18.3,
+      "end": 18.56
+    },
+    {
+      "word": "validates",
+      "start": 18.56,
+      "end": 19.1
+    },
+    {
+      "word": "every",
+      "start": 19.1,
+      "end": 19.34
+    },
+    {
+      "word": "constraint.",
+      "start": 19.34,
+      "end": 19.78
+    },
+    {
+      "word": "The",
+      "start": 19.96,
+      "end": 20.32
+    },
+    {
+      "word": "model",
+      "start": 20.32,
+      "end": 20.54
+    },
+    {
+      "word": "generates",
+      "start": 20.54,
+      "end": 20.86
+    },
+    {
+      "word": "a",
+      "start": 20.86,
+      "end": 21.06
+    },
+    {
+      "word": "full",
+      "start": 21.06,
+      "end": 21.22
+    },
+    {
+      "word": "chain",
+      "start": 21.22,
+      "end": 21.42
+    },
+    {
+      "word": "of",
+      "start": 21.42,
+      "end": 21.56
+    },
+    {
+      "word": "thought",
+      "start": 21.56,
+      "end": 21.78
+    },
+    {
+      "word": "plus",
+      "start": 21.78,
+      "end": 22.08
+    },
+    {
+      "word": "a",
+      "start": 22.08,
+      "end": 22.24
+    },
+    {
+      "word": "final",
+      "start": 22.24,
+      "end": 22.46
+    },
+    {
+      "word": "answer,",
+      "start": 22.46,
+      "end": 22.78
+    },
+    {
+      "word": "and",
+      "start": 22.9,
+      "end": 23.26
+    },
+    {
+      "word": "the",
+      "start": 23.26,
+      "end": 23.36
+    },
+    {
+      "word": "verifier",
+      "start": 23.36,
+      "end": 23.76
+    },
+    {
+      "word": "hands",
+      "start": 23.76,
+      "end": 24.1
+    },
+    {
+      "word": "back",
+      "start": 24.1,
+      "end": 24.32
+    },
+    {
+      "word": "a",
+      "start": 24.32,
+      "end": 24.48
+    },
+    {
+      "word": "clean",
+      "start": 24.48,
+      "end": 24.68
+    },
+    {
+      "word": "binary",
+      "start": 24.68,
+      "end": 24.98
+    },
+    {
+      "word": "score,",
+      "start": 24.98,
+      "end": 25.36
+    },
+    {
+      "word": "pass",
+      "start": 25.58,
+      "end": 25.84
+    },
+    {
+      "word": "or",
+      "start": 25.84,
+      "end": 26.06
+    },
+    {
+      "word": "fail.",
+      "start": 26.06,
+      "end": 26.3
+    },
+    {
+      "word": "No",
+      "start": 26.68,
+      "end": 27.2
+    },
+    {
+      "word": "subjective",
+      "start": 27.2,
+      "end": 27.62
+    },
+    {
+      "word": "greater",
+      "start": 27.62,
+      "end": 27.9
+    },
+    {
+      "word": "to",
+      "start": 27.9,
+      "end": 28.08
+    },
+    {
+      "word": "fool,",
+      "start": 28.08,
+      "end": 28.28
+    },
+    {
+      "word": "just",
+      "start": 28.44,
+      "end": 28.74
+    },
+    {
+      "word": "verifiable",
+      "start": 28.74,
+      "end": 29.3
+    },
+    {
+      "word": "reality.",
+      "start": 29.3,
+      "end": 29.7
+    }
+  ]
+}

@@ -1,0 +1,1062 @@
+{
+  "audio": "006.so-how-do.mp3",
+  "paragraph": 6,
+  "text": "So how do you actually train a model to think like that? The intuitive guess is supervised fine tuning, where teams hire experts to write thousands of detailed step by step solutions and teach the model to imitate them. That approach helps a little, yet it hits two brutal walls. First, writing high quality reasoning traces by hand is painfully slow and expensive. Second, imitation learning caps the model at whatever patterns humans bothered to write down. To go further, labs had to let models discover their own reasoning strategies through trial and error.",
+  "transcript": "So, how do you actually train a model to think like that? The intuitive guess is supervised fine-tuning, where teams hire experts to write thousands of detailed step-by-step solutions and teach the model to imitate them. That approach helps a little, yet it hits two brutal walls. First, writing high-quality reasoning traces by hand is painfully slow and expensive. Second, imitation learning caps the model at whatever patterns humans bothered to write down. To go further, labs had to let models discover their own reasoning strategies through trial trial and error.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 0
+    }
+  ],
+  "duration": 28.8,
+  "failed_words": 0,
+  "failures": [],
+  "extra_heard": [
+    "trial"
+  ],
+  "words": [
+    {
+      "word": "So",
+      "start": 0.0,
+      "end": 0.32,
+      "match": "exact"
+    },
+    {
+      "word": "how",
+      "start": 0.4,
+      "end": 0.7,
+      "match": "exact"
+    },
+    {
+      "word": "do",
+      "start": 0.7,
+      "end": 0.82,
+      "match": "exact"
+    },
+    {
+      "word": "you",
+      "start": 0.82,
+      "end": 0.94,
+      "match": "exact"
+    },
+    {
+      "word": "actually",
+      "start": 0.94,
+      "end": 1.2,
+      "match": "exact"
+    },
+    {
+      "word": "train",
+      "start": 1.2,
+      "end": 1.52,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 1.52,
+      "end": 1.6,
+      "match": "exact"
+    },
+    {
+      "word": "model",
+      "start": 1.6,
+      "end": 1.84,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 1.84,
+      "end": 2.0,
+      "match": "exact"
+    },
+    {
+      "word": "think",
+      "start": 2.0,
+      "end": 2.22,
+      "match": "exact"
+    },
+    {
+      "word": "like",
+      "start": 2.22,
+      "end": 2.42,
+      "match": "exact"
+    },
+    {
+      "word": "that?",
+      "start": 2.42,
+      "end": 2.68,
+      "match": "exact"
+    },
+    {
+      "word": "The",
+      "start": 2.9,
+      "end": 3.42,
+      "match": "exact"
+    },
+    {
+      "word": "intuitive",
+      "start": 3.42,
+      "end": 3.72,
+      "match": "exact"
+    },
+    {
+      "word": "guess",
+      "start": 3.72,
+      "end": 4.1,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 4.1,
+      "end": 4.34,
+      "match": "exact"
+    },
+    {
+      "word": "supervised",
+      "start": 4.34,
+      "end": 4.68,
+      "match": "exact"
+    },
+    {
+      "word": "fine",
+      "start": 4.68,
+      "end": 5.16,
+      "match": "exact"
+    },
+    {
+      "word": "tuning,",
+      "start": 5.16,
+      "end": 5.56,
+      "match": "exact"
+    },
+    {
+      "word": "where",
+      "start": 5.7,
+      "end": 5.96,
+      "match": "exact"
+    },
+    {
+      "word": "teams",
+      "start": 5.96,
+      "end": 6.26,
+      "match": "exact"
+    },
+    {
+      "word": "hire",
+      "start": 6.26,
+      "end": 6.46,
+      "match": "exact"
+    },
+    {
+      "word": "experts",
+      "start": 6.46,
+      "end": 6.92,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 6.92,
+      "end": 7.14,
+      "match": "exact"
+    },
+    {
+      "word": "write",
+      "start": 7.14,
+      "end": 7.34,
+      "match": "exact"
+    },
+    {
+      "word": "thousands",
+      "start": 7.34,
+      "end": 7.68,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 7.68,
+      "end": 7.92,
+      "match": "exact"
+    },
+    {
+      "word": "detailed",
+      "start": 7.92,
+      "end": 8.22,
+      "match": "exact"
+    },
+    {
+      "word": "step",
+      "start": 8.22,
+      "end": 8.56,
+      "match": "exact"
+    },
+    {
+      "word": "by",
+      "start": 8.56,
+      "end": 8.76,
+      "match": "exact"
+    },
+    {
+      "word": "step",
+      "start": 8.76,
+      "end": 8.9,
+      "match": "exact"
+    },
+    {
+      "word": "solutions",
+      "start": 8.9,
+      "end": 9.2,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 9.2,
+      "end": 9.72,
+      "match": "exact"
+    },
+    {
+      "word": "teach",
+      "start": 9.72,
+      "end": 9.92,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 9.92,
+      "end": 10.08,
+      "match": "exact"
+    },
+    {
+      "word": "model",
+      "start": 10.08,
+      "end": 10.32,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 10.32,
+      "end": 10.46,
+      "match": "exact"
+    },
+    {
+      "word": "imitate",
+      "start": 10.46,
+      "end": 10.7,
+      "match": "exact"
+    },
+    {
+      "word": "them.",
+      "start": 10.7,
+      "end": 11.0,
+      "match": "exact"
+    },
+    {
+      "word": "That",
+      "start": 11.28,
+      "end": 11.78,
+      "match": "exact"
+    },
+    {
+      "word": "approach",
+      "start": 11.78,
+      "end": 12.0,
+      "match": "exact"
+    },
+    {
+      "word": "helps",
+      "start": 12.0,
+      "end": 12.26,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 12.26,
+      "end": 12.44,
+      "match": "exact"
+    },
+    {
+      "word": "little,",
+      "start": 12.44,
+      "end": 12.62,
+      "match": "exact"
+    },
+    {
+      "word": "yet",
+      "start": 12.76,
+      "end": 13.18,
+      "match": "exact"
+    },
+    {
+      "word": "it",
+      "start": 13.18,
+      "end": 13.26,
+      "match": "exact"
+    },
+    {
+      "word": "hits",
+      "start": 13.26,
+      "end": 13.46,
+      "match": "exact"
+    },
+    {
+      "word": "two",
+      "start": 13.46,
+      "end": 13.6,
+      "match": "exact"
+    },
+    {
+      "word": "brutal",
+      "start": 13.6,
+      "end": 13.9,
+      "match": "exact"
+    },
+    {
+      "word": "walls.",
+      "start": 13.9,
+      "end": 14.2,
+      "match": "exact"
+    },
+    {
+      "word": "First,",
+      "start": 14.66,
+      "end": 15.18,
+      "match": "exact"
+    },
+    {
+      "word": "writing",
+      "start": 15.42,
+      "end": 15.66,
+      "match": "exact"
+    },
+    {
+      "word": "high",
+      "start": 15.66,
+      "end": 15.96,
+      "match": "exact"
+    },
+    {
+      "word": "quality",
+      "start": 15.96,
+      "end": 16.22,
+      "match": "exact"
+    },
+    {
+      "word": "reasoning",
+      "start": 16.22,
+      "end": 16.5,
+      "match": "exact"
+    },
+    {
+      "word": "traces",
+      "start": 16.5,
+      "end": 16.84,
+      "match": "exact"
+    },
+    {
+      "word": "by",
+      "start": 16.84,
+      "end": 17.08,
+      "match": "exact"
+    },
+    {
+      "word": "hand",
+      "start": 17.08,
+      "end": 17.36,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 17.36,
+      "end": 17.56,
+      "match": "exact"
+    },
+    {
+      "word": "painfully",
+      "start": 17.56,
+      "end": 17.9,
+      "match": "exact"
+    },
+    {
+      "word": "slow",
+      "start": 17.9,
+      "end": 18.18,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 18.18,
+      "end": 18.4,
+      "match": "exact"
+    },
+    {
+      "word": "expensive.",
+      "start": 18.4,
+      "end": 18.66,
+      "match": "exact"
+    },
+    {
+      "word": "Second,",
+      "start": 19.2,
+      "end": 19.72,
+      "match": "exact"
+    },
+    {
+      "word": "imitation",
+      "start": 19.96,
+      "end": 20.38,
+      "match": "exact"
+    },
+    {
+      "word": "learning",
+      "start": 20.38,
+      "end": 20.8,
+      "match": "exact"
+    },
+    {
+      "word": "caps",
+      "start": 20.8,
+      "end": 21.16,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 21.16,
+      "end": 21.28,
+      "match": "exact"
+    },
+    {
+      "word": "model",
+      "start": 21.28,
+      "end": 21.56,
+      "match": "exact"
+    },
+    {
+      "word": "at",
+      "start": 21.56,
+      "end": 21.7,
+      "match": "exact"
+    },
+    {
+      "word": "whatever",
+      "start": 21.7,
+      "end": 21.88,
+      "match": "exact"
+    },
+    {
+      "word": "patterns",
+      "start": 21.88,
+      "end": 22.3,
+      "match": "exact"
+    },
+    {
+      "word": "humans",
+      "start": 22.3,
+      "end": 22.52,
+      "match": "exact"
+    },
+    {
+      "word": "bothered",
+      "start": 22.52,
+      "end": 22.84,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 22.84,
+      "end": 23.04,
+      "match": "exact"
+    },
+    {
+      "word": "write",
+      "start": 23.04,
+      "end": 23.18,
+      "match": "exact"
+    },
+    {
+      "word": "down.",
+      "start": 23.18,
+      "end": 23.44,
+      "match": "exact"
+    },
+    {
+      "word": "To",
+      "start": 23.74,
+      "end": 24.26,
+      "match": "exact"
+    },
+    {
+      "word": "go",
+      "start": 24.26,
+      "end": 24.36,
+      "match": "exact"
+    },
+    {
+      "word": "further,",
+      "start": 24.36,
+      "end": 24.68,
+      "match": "exact"
+    },
+    {
+      "word": "labs",
+      "start": 24.9,
+      "end": 25.36,
+      "match": "exact"
+    },
+    {
+      "word": "had",
+      "start": 25.36,
+      "end": 25.48,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 25.48,
+      "end": 25.6,
+      "match": "exact"
+    },
+    {
+      "word": "let",
+      "start": 25.6,
+      "end": 25.7,
+      "match": "exact"
+    },
+    {
+      "word": "models",
+      "start": 25.7,
+      "end": 26.0,
+      "match": "exact"
+    },
+    {
+      "word": "discover",
+      "start": 26.0,
+      "end": 26.34,
+      "match": "exact"
+    },
+    {
+      "word": "their",
+      "start": 26.34,
+      "end": 26.58,
+      "match": "exact"
+    },
+    {
+      "word": "own",
+      "start": 26.58,
+      "end": 26.72,
+      "match": "exact"
+    },
+    {
+      "word": "reasoning",
+      "start": 26.72,
+      "end": 27.02,
+      "match": "exact"
+    },
+    {
+      "word": "strategies",
+      "start": 27.02,
+      "end": 27.44,
+      "match": "exact"
+    },
+    {
+      "word": "through",
+      "start": 27.44,
+      "end": 27.76,
+      "match": "exact"
+    },
+    {
+      "word": "trial",
+      "start": 27.76,
+      "end": 27.96,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 28.1,
+      "end": 28.18,
+      "match": "exact"
+    },
+    {
+      "word": "error.",
+      "start": 28.18,
+      "end": 28.38,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "So,",
+      "start": 0.0,
+      "end": 0.32
+    },
+    {
+      "word": "how",
+      "start": 0.4,
+      "end": 0.7
+    },
+    {
+      "word": "do",
+      "start": 0.7,
+      "end": 0.82
+    },
+    {
+      "word": "you",
+      "start": 0.82,
+      "end": 0.94
+    },
+    {
+      "word": "actually",
+      "start": 0.94,
+      "end": 1.2
+    },
+    {
+      "word": "train",
+      "start": 1.2,
+      "end": 1.52
+    },
+    {
+      "word": "a",
+      "start": 1.52,
+      "end": 1.6
+    },
+    {
+      "word": "model",
+      "start": 1.6,
+      "end": 1.84
+    },
+    {
+      "word": "to",
+      "start": 1.84,
+      "end": 2.0
+    },
+    {
+      "word": "think",
+      "start": 2.0,
+      "end": 2.22
+    },
+    {
+      "word": "like",
+      "start": 2.22,
+      "end": 2.42
+    },
+    {
+      "word": "that?",
+      "start": 2.42,
+      "end": 2.68
+    },
+    {
+      "word": "The",
+      "start": 2.9,
+      "end": 3.42
+    },
+    {
+      "word": "intuitive",
+      "start": 3.42,
+      "end": 3.72
+    },
+    {
+      "word": "guess",
+      "start": 3.72,
+      "end": 4.1
+    },
+    {
+      "word": "is",
+      "start": 4.1,
+      "end": 4.34
+    },
+    {
+      "word": "supervised",
+      "start": 4.34,
+      "end": 4.68
+    },
+    {
+      "word": "fine",
+      "start": 4.68,
+      "end": 5.16
+    },
+    {
+      "word": "-tuning,",
+      "start": 5.16,
+      "end": 5.56
+    },
+    {
+      "word": "where",
+      "start": 5.7,
+      "end": 5.96
+    },
+    {
+      "word": "teams",
+      "start": 5.96,
+      "end": 6.26
+    },
+    {
+      "word": "hire",
+      "start": 6.26,
+      "end": 6.46
+    },
+    {
+      "word": "experts",
+      "start": 6.46,
+      "end": 6.92
+    },
+    {
+      "word": "to",
+      "start": 6.92,
+      "end": 7.14
+    },
+    {
+      "word": "write",
+      "start": 7.14,
+      "end": 7.34
+    },
+    {
+      "word": "thousands",
+      "start": 7.34,
+      "end": 7.68
+    },
+    {
+      "word": "of",
+      "start": 7.68,
+      "end": 7.92
+    },
+    {
+      "word": "detailed",
+      "start": 7.92,
+      "end": 8.22
+    },
+    {
+      "word": "step",
+      "start": 8.22,
+      "end": 8.56
+    },
+    {
+      "word": "-by",
+      "start": 8.56,
+      "end": 8.76
+    },
+    {
+      "word": "-step",
+      "start": 8.76,
+      "end": 8.9
+    },
+    {
+      "word": "solutions",
+      "start": 8.9,
+      "end": 9.2
+    },
+    {
+      "word": "and",
+      "start": 9.2,
+      "end": 9.72
+    },
+    {
+      "word": "teach",
+      "start": 9.72,
+      "end": 9.92
+    },
+    {
+      "word": "the",
+      "start": 9.92,
+      "end": 10.08
+    },
+    {
+      "word": "model",
+      "start": 10.08,
+      "end": 10.32
+    },
+    {
+      "word": "to",
+      "start": 10.32,
+      "end": 10.46
+    },
+    {
+      "word": "imitate",
+      "start": 10.46,
+      "end": 10.7
+    },
+    {
+      "word": "them.",
+      "start": 10.7,
+      "end": 11.0
+    },
+    {
+      "word": "That",
+      "start": 11.28,
+      "end": 11.78
+    },
+    {
+      "word": "approach",
+      "start": 11.78,
+      "end": 12.0
+    },
+    {
+      "word": "helps",
+      "start": 12.0,
+      "end": 12.26
+    },
+    {
+      "word": "a",
+      "start": 12.26,
+      "end": 12.44
+    },
+    {
+      "word": "little,",
+      "start": 12.44,
+      "end": 12.62
+    },
+    {
+      "word": "yet",
+      "start": 12.76,
+      "end": 13.18
+    },
+    {
+      "word": "it",
+      "start": 13.18,
+      "end": 13.26
+    },
+    {
+      "word": "hits",
+      "start": 13.26,
+      "end": 13.46
+    },
+    {
+      "word": "two",
+      "start": 13.46,
+      "end": 13.6
+    },
+    {
+      "word": "brutal",
+      "start": 13.6,
+      "end": 13.9
+    },
+    {
+      "word": "walls.",
+      "start": 13.9,
+      "end": 14.2
+    },
+    {
+      "word": "First,",
+      "start": 14.66,
+      "end": 15.18
+    },
+    {
+      "word": "writing",
+      "start": 15.42,
+      "end": 15.66
+    },
+    {
+      "word": "high",
+      "start": 15.66,
+      "end": 15.96
+    },
+    {
+      "word": "-quality",
+      "start": 15.96,
+      "end": 16.22
+    },
+    {
+      "word": "reasoning",
+      "start": 16.22,
+      "end": 16.5
+    },
+    {
+      "word": "traces",
+      "start": 16.5,
+      "end": 16.84
+    },
+    {
+      "word": "by",
+      "start": 16.84,
+      "end": 17.08
+    },
+    {
+      "word": "hand",
+      "start": 17.08,
+      "end": 17.36
+    },
+    {
+      "word": "is",
+      "start": 17.36,
+      "end": 17.56
+    },
+    {
+      "word": "painfully",
+      "start": 17.56,
+      "end": 17.9
+    },
+    {
+      "word": "slow",
+      "start": 17.9,
+      "end": 18.18
+    },
+    {
+      "word": "and",
+      "start": 18.18,
+      "end": 18.4
+    },
+    {
+      "word": "expensive.",
+      "start": 18.4,
+      "end": 18.66
+    },
+    {
+      "word": "Second,",
+      "start": 19.2,
+      "end": 19.72
+    },
+    {
+      "word": "imitation",
+      "start": 19.96,
+      "end": 20.38
+    },
+    {
+      "word": "learning",
+      "start": 20.38,
+      "end": 20.8
+    },
+    {
+      "word": "caps",
+      "start": 20.8,
+      "end": 21.16
+    },
+    {
+      "word": "the",
+      "start": 21.16,
+      "end": 21.28
+    },
+    {
+      "word": "model",
+      "start": 21.28,
+      "end": 21.56
+    },
+    {
+      "word": "at",
+      "start": 21.56,
+      "end": 21.7
+    },
+    {
+      "word": "whatever",
+      "start": 21.7,
+      "end": 21.88
+    },
+    {
+      "word": "patterns",
+      "start": 21.88,
+      "end": 22.3
+    },
+    {
+      "word": "humans",
+      "start": 22.3,
+      "end": 22.52
+    },
+    {
+      "word": "bothered",
+      "start": 22.52,
+      "end": 22.84
+    },
+    {
+      "word": "to",
+      "start": 22.84,
+      "end": 23.04
+    },
+    {
+      "word": "write",
+      "start": 23.04,
+      "end": 23.18
+    },
+    {
+      "word": "down.",
+      "start": 23.18,
+      "end": 23.44
+    },
+    {
+      "word": "To",
+      "start": 23.74,
+      "end": 24.26
+    },
+    {
+      "word": "go",
+      "start": 24.26,
+      "end": 24.36
+    },
+    {
+      "word": "further,",
+      "start": 24.36,
+      "end": 24.68
+    },
+    {
+      "word": "labs",
+      "start": 24.9,
+      "end": 25.36
+    },
+    {
+      "word": "had",
+      "start": 25.36,
+      "end": 25.48
+    },
+    {
+      "word": "to",
+      "start": 25.48,
+      "end": 25.6
+    },
+    {
+      "word": "let",
+      "start": 25.6,
+      "end": 25.7
+    },
+    {
+      "word": "models",
+      "start": 25.7,
+      "end": 26.0
+    },
+    {
+      "word": "discover",
+      "start": 26.0,
+      "end": 26.34
+    },
+    {
+      "word": "their",
+      "start": 26.34,
+      "end": 26.58
+    },
+    {
+      "word": "own",
+      "start": 26.58,
+      "end": 26.72
+    },
+    {
+      "word": "reasoning",
+      "start": 26.72,
+      "end": 27.02
+    },
+    {
+      "word": "strategies",
+      "start": 27.02,
+      "end": 27.44
+    },
+    {
+      "word": "through",
+      "start": 27.44,
+      "end": 27.76
+    },
+    {
+      "word": "trial",
+      "start": 27.76,
+      "end": 27.96
+    },
+    {
+      "word": "trial",
+      "start": 27.96,
+      "end": 28.1
+    },
+    {
+      "word": "and",
+      "start": 28.1,
+      "end": 28.18
+    },
+    {
+      "word": "error.",
+      "start": 28.18,
+      "end": 28.38
+    }
+  ]
+}

@@ -1,0 +1,1033 @@
+{
+  "audio": "003.let-us-make.mp3",
+  "paragraph": 3,
+  "text": "Let us make this concrete with a classic engineering bug. Imagine a five line job scheduler that checks whether a new task overlaps existing jobs while respecting a mandatory cooldown window. A fast model sees the familiar overlap pattern and immediately streams a confident patch comparing start times against end times. It misses the hidden boundary case where a job ends right as the cooldown begins. Worse, because generation is left to right, once those wrong tokens land in the output, the model keeps justifying its own mistake instead of backing up.",
+  "transcript": "Let us make this concrete with a classic engineering bug. Imagine a five-line job scheduler that checks whether a new task overlaps existing jobs while respecting a mandatory cooldown window. A fast model sees the familiar overlap pattern and immediately streams a confident patch comparing start times against end times. It misses the hidden boundary case where a job ends right as the cooldown begins. Worse, because generation is left to right, once those wrong tokens land in the output, the model keeps justifying its own mistake instead of backing up.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 0
+    }
+  ],
+  "duration": 28.92,
+  "failed_words": 0,
+  "failures": [],
+  "extra_heard": [],
+  "words": [
+    {
+      "word": "Let",
+      "start": 0.0,
+      "end": 0.3,
+      "match": "exact"
+    },
+    {
+      "word": "us",
+      "start": 0.3,
+      "end": 0.42,
+      "match": "exact"
+    },
+    {
+      "word": "make",
+      "start": 0.42,
+      "end": 0.62,
+      "match": "exact"
+    },
+    {
+      "word": "this",
+      "start": 0.62,
+      "end": 0.78,
+      "match": "exact"
+    },
+    {
+      "word": "concrete",
+      "start": 0.78,
+      "end": 1.14,
+      "match": "exact"
+    },
+    {
+      "word": "with",
+      "start": 1.14,
+      "end": 1.5,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 1.5,
+      "end": 1.58,
+      "match": "exact"
+    },
+    {
+      "word": "classic",
+      "start": 1.58,
+      "end": 1.92,
+      "match": "exact"
+    },
+    {
+      "word": "engineering",
+      "start": 1.92,
+      "end": 2.24,
+      "match": "exact"
+    },
+    {
+      "word": "bug.",
+      "start": 2.24,
+      "end": 2.62,
+      "match": "exact"
+    },
+    {
+      "word": "Imagine",
+      "start": 3.3,
+      "end": 3.82,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 3.82,
+      "end": 4.02,
+      "match": "exact"
+    },
+    {
+      "word": "five",
+      "start": 4.02,
+      "end": 4.24,
+      "match": "exact"
+    },
+    {
+      "word": "line",
+      "start": 4.24,
+      "end": 4.44,
+      "match": "exact"
+    },
+    {
+      "word": "job",
+      "start": 4.44,
+      "end": 4.64,
+      "match": "exact"
+    },
+    {
+      "word": "scheduler",
+      "start": 4.64,
+      "end": 5.2,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 5.2,
+      "end": 5.34,
+      "match": "exact"
+    },
+    {
+      "word": "checks",
+      "start": 5.34,
+      "end": 5.58,
+      "match": "exact"
+    },
+    {
+      "word": "whether",
+      "start": 5.58,
+      "end": 5.82,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 5.82,
+      "end": 6.0,
+      "match": "exact"
+    },
+    {
+      "word": "new",
+      "start": 6.0,
+      "end": 6.14,
+      "match": "exact"
+    },
+    {
+      "word": "task",
+      "start": 6.14,
+      "end": 6.46,
+      "match": "exact"
+    },
+    {
+      "word": "overlaps",
+      "start": 6.46,
+      "end": 7.04,
+      "match": "exact"
+    },
+    {
+      "word": "existing",
+      "start": 7.04,
+      "end": 7.24,
+      "match": "exact"
+    },
+    {
+      "word": "jobs",
+      "start": 7.24,
+      "end": 7.76,
+      "match": "exact"
+    },
+    {
+      "word": "while",
+      "start": 7.76,
+      "end": 8.0,
+      "match": "exact"
+    },
+    {
+      "word": "respecting",
+      "start": 8.0,
+      "end": 8.36,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 8.36,
+      "end": 8.6,
+      "match": "exact"
+    },
+    {
+      "word": "mandatory",
+      "start": 8.6,
+      "end": 8.94,
+      "match": "exact"
+    },
+    {
+      "word": "cooldown",
+      "start": 8.94,
+      "end": 9.34,
+      "match": "exact"
+    },
+    {
+      "word": "window.",
+      "start": 9.34,
+      "end": 9.7,
+      "match": "exact"
+    },
+    {
+      "word": "A",
+      "start": 10.22,
+      "end": 10.74,
+      "match": "exact"
+    },
+    {
+      "word": "fast",
+      "start": 10.74,
+      "end": 10.98,
+      "match": "exact"
+    },
+    {
+      "word": "model",
+      "start": 10.98,
+      "end": 11.26,
+      "match": "exact"
+    },
+    {
+      "word": "sees",
+      "start": 11.26,
+      "end": 11.54,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 11.54,
+      "end": 11.7,
+      "match": "exact"
+    },
+    {
+      "word": "familiar",
+      "start": 11.7,
+      "end": 12.0,
+      "match": "exact"
+    },
+    {
+      "word": "overlap",
+      "start": 12.0,
+      "end": 12.4,
+      "match": "exact"
+    },
+    {
+      "word": "pattern",
+      "start": 12.4,
+      "end": 12.82,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 12.82,
+      "end": 13.08,
+      "match": "exact"
+    },
+    {
+      "word": "immediately",
+      "start": 13.08,
+      "end": 13.34,
+      "match": "exact"
+    },
+    {
+      "word": "streams",
+      "start": 13.34,
+      "end": 13.86,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 13.86,
+      "end": 14.02,
+      "match": "exact"
+    },
+    {
+      "word": "confident",
+      "start": 14.02,
+      "end": 14.32,
+      "match": "exact"
+    },
+    {
+      "word": "patch",
+      "start": 14.32,
+      "end": 14.66,
+      "match": "exact"
+    },
+    {
+      "word": "comparing",
+      "start": 14.66,
+      "end": 14.98,
+      "match": "exact"
+    },
+    {
+      "word": "start",
+      "start": 14.98,
+      "end": 15.38,
+      "match": "exact"
+    },
+    {
+      "word": "times",
+      "start": 15.38,
+      "end": 15.68,
+      "match": "exact"
+    },
+    {
+      "word": "against",
+      "start": 15.68,
+      "end": 15.92,
+      "match": "exact"
+    },
+    {
+      "word": "end",
+      "start": 15.92,
+      "end": 16.24,
+      "match": "exact"
+    },
+    {
+      "word": "times.",
+      "start": 16.24,
+      "end": 16.48,
+      "match": "exact"
+    },
+    {
+      "word": "It",
+      "start": 16.78,
+      "end": 17.3,
+      "match": "exact"
+    },
+    {
+      "word": "misses",
+      "start": 17.3,
+      "end": 17.6,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 17.6,
+      "end": 17.76,
+      "match": "exact"
+    },
+    {
+      "word": "hidden",
+      "start": 17.76,
+      "end": 17.94,
+      "match": "exact"
+    },
+    {
+      "word": "boundary",
+      "start": 17.94,
+      "end": 18.24,
+      "match": "exact"
+    },
+    {
+      "word": "case",
+      "start": 18.24,
+      "end": 18.56,
+      "match": "exact"
+    },
+    {
+      "word": "where",
+      "start": 18.56,
+      "end": 18.8,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 18.8,
+      "end": 18.92,
+      "match": "exact"
+    },
+    {
+      "word": "job",
+      "start": 18.92,
+      "end": 19.12,
+      "match": "exact"
+    },
+    {
+      "word": "ends",
+      "start": 19.12,
+      "end": 19.38,
+      "match": "exact"
+    },
+    {
+      "word": "right",
+      "start": 19.38,
+      "end": 19.64,
+      "match": "exact"
+    },
+    {
+      "word": "as",
+      "start": 19.64,
+      "end": 19.8,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 19.8,
+      "end": 19.9,
+      "match": "exact"
+    },
+    {
+      "word": "cooldown",
+      "start": 19.9,
+      "end": 20.14,
+      "match": "exact"
+    },
+    {
+      "word": "begins.",
+      "start": 20.14,
+      "end": 20.5,
+      "match": "exact"
+    },
+    {
+      "word": "Worse,",
+      "start": 21.12,
+      "end": 21.64,
+      "match": "exact"
+    },
+    {
+      "word": "because",
+      "start": 21.7,
+      "end": 22.04,
+      "match": "exact"
+    },
+    {
+      "word": "generation",
+      "start": 22.04,
+      "end": 22.42,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 22.42,
+      "end": 22.74,
+      "match": "exact"
+    },
+    {
+      "word": "left",
+      "start": 22.74,
+      "end": 22.88,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 22.88,
+      "end": 23.04,
+      "match": "exact"
+    },
+    {
+      "word": "right,",
+      "start": 23.04,
+      "end": 23.24,
+      "match": "exact"
+    },
+    {
+      "word": "once",
+      "start": 23.36,
+      "end": 23.72,
+      "match": "exact"
+    },
+    {
+      "word": "those",
+      "start": 23.72,
+      "end": 23.92,
+      "match": "exact"
+    },
+    {
+      "word": "wrong",
+      "start": 23.92,
+      "end": 24.14,
+      "match": "exact"
+    },
+    {
+      "word": "tokens",
+      "start": 24.14,
+      "end": 24.48,
+      "match": "exact"
+    },
+    {
+      "word": "land",
+      "start": 24.48,
+      "end": 24.78,
+      "match": "exact"
+    },
+    {
+      "word": "in",
+      "start": 24.78,
+      "end": 24.94,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 24.94,
+      "end": 24.98,
+      "match": "exact"
+    },
+    {
+      "word": "output,",
+      "start": 24.98,
+      "end": 25.26,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 25.5,
+      "end": 25.76,
+      "match": "exact"
+    },
+    {
+      "word": "model",
+      "start": 25.76,
+      "end": 26.0,
+      "match": "exact"
+    },
+    {
+      "word": "keeps",
+      "start": 26.0,
+      "end": 26.16,
+      "match": "exact"
+    },
+    {
+      "word": "justifying",
+      "start": 26.16,
+      "end": 26.8,
+      "match": "exact"
+    },
+    {
+      "word": "its",
+      "start": 26.8,
+      "end": 26.92,
+      "match": "exact"
+    },
+    {
+      "word": "own",
+      "start": 26.92,
+      "end": 27.04,
+      "match": "exact"
+    },
+    {
+      "word": "mistake",
+      "start": 27.04,
+      "end": 27.32,
+      "match": "exact"
+    },
+    {
+      "word": "instead",
+      "start": 27.32,
+      "end": 27.66,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 27.66,
+      "end": 27.86,
+      "match": "exact"
+    },
+    {
+      "word": "backing",
+      "start": 27.86,
+      "end": 28.0,
+      "match": "exact"
+    },
+    {
+      "word": "up.",
+      "start": 28.0,
+      "end": 28.28,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "Let",
+      "start": 0.0,
+      "end": 0.3
+    },
+    {
+      "word": "us",
+      "start": 0.3,
+      "end": 0.42
+    },
+    {
+      "word": "make",
+      "start": 0.42,
+      "end": 0.62
+    },
+    {
+      "word": "this",
+      "start": 0.62,
+      "end": 0.78
+    },
+    {
+      "word": "concrete",
+      "start": 0.78,
+      "end": 1.14
+    },
+    {
+      "word": "with",
+      "start": 1.14,
+      "end": 1.5
+    },
+    {
+      "word": "a",
+      "start": 1.5,
+      "end": 1.58
+    },
+    {
+      "word": "classic",
+      "start": 1.58,
+      "end": 1.92
+    },
+    {
+      "word": "engineering",
+      "start": 1.92,
+      "end": 2.24
+    },
+    {
+      "word": "bug.",
+      "start": 2.24,
+      "end": 2.62
+    },
+    {
+      "word": "Imagine",
+      "start": 3.3,
+      "end": 3.82
+    },
+    {
+      "word": "a",
+      "start": 3.82,
+      "end": 4.02
+    },
+    {
+      "word": "five",
+      "start": 4.02,
+      "end": 4.24
+    },
+    {
+      "word": "-line",
+      "start": 4.24,
+      "end": 4.44
+    },
+    {
+      "word": "job",
+      "start": 4.44,
+      "end": 4.64
+    },
+    {
+      "word": "scheduler",
+      "start": 4.64,
+      "end": 5.2
+    },
+    {
+      "word": "that",
+      "start": 5.2,
+      "end": 5.34
+    },
+    {
+      "word": "checks",
+      "start": 5.34,
+      "end": 5.58
+    },
+    {
+      "word": "whether",
+      "start": 5.58,
+      "end": 5.82
+    },
+    {
+      "word": "a",
+      "start": 5.82,
+      "end": 6.0
+    },
+    {
+      "word": "new",
+      "start": 6.0,
+      "end": 6.14
+    },
+    {
+      "word": "task",
+      "start": 6.14,
+      "end": 6.46
+    },
+    {
+      "word": "overlaps",
+      "start": 6.46,
+      "end": 7.04
+    },
+    {
+      "word": "existing",
+      "start": 7.04,
+      "end": 7.24
+    },
+    {
+      "word": "jobs",
+      "start": 7.24,
+      "end": 7.76
+    },
+    {
+      "word": "while",
+      "start": 7.76,
+      "end": 8.0
+    },
+    {
+      "word": "respecting",
+      "start": 8.0,
+      "end": 8.36
+    },
+    {
+      "word": "a",
+      "start": 8.36,
+      "end": 8.6
+    },
+    {
+      "word": "mandatory",
+      "start": 8.6,
+      "end": 8.94
+    },
+    {
+      "word": "cooldown",
+      "start": 8.94,
+      "end": 9.34
+    },
+    {
+      "word": "window.",
+      "start": 9.34,
+      "end": 9.7
+    },
+    {
+      "word": "A",
+      "start": 10.22,
+      "end": 10.74
+    },
+    {
+      "word": "fast",
+      "start": 10.74,
+      "end": 10.98
+    },
+    {
+      "word": "model",
+      "start": 10.98,
+      "end": 11.26
+    },
+    {
+      "word": "sees",
+      "start": 11.26,
+      "end": 11.54
+    },
+    {
+      "word": "the",
+      "start": 11.54,
+      "end": 11.7
+    },
+    {
+      "word": "familiar",
+      "start": 11.7,
+      "end": 12.0
+    },
+    {
+      "word": "overlap",
+      "start": 12.0,
+      "end": 12.4
+    },
+    {
+      "word": "pattern",
+      "start": 12.4,
+      "end": 12.82
+    },
+    {
+      "word": "and",
+      "start": 12.82,
+      "end": 13.08
+    },
+    {
+      "word": "immediately",
+      "start": 13.08,
+      "end": 13.34
+    },
+    {
+      "word": "streams",
+      "start": 13.34,
+      "end": 13.86
+    },
+    {
+      "word": "a",
+      "start": 13.86,
+      "end": 14.02
+    },
+    {
+      "word": "confident",
+      "start": 14.02,
+      "end": 14.32
+    },
+    {
+      "word": "patch",
+      "start": 14.32,
+      "end": 14.66
+    },
+    {
+      "word": "comparing",
+      "start": 14.66,
+      "end": 14.98
+    },
+    {
+      "word": "start",
+      "start": 14.98,
+      "end": 15.38
+    },
+    {
+      "word": "times",
+      "start": 15.38,
+      "end": 15.68
+    },
+    {
+      "word": "against",
+      "start": 15.68,
+      "end": 15.92
+    },
+    {
+      "word": "end",
+      "start": 15.92,
+      "end": 16.24
+    },
+    {
+      "word": "times.",
+      "start": 16.24,
+      "end": 16.48
+    },
+    {
+      "word": "It",
+      "start": 16.78,
+      "end": 17.3
+    },
+    {
+      "word": "misses",
+      "start": 17.3,
+      "end": 17.6
+    },
+    {
+      "word": "the",
+      "start": 17.6,
+      "end": 17.76
+    },
+    {
+      "word": "hidden",
+      "start": 17.76,
+      "end": 17.94
+    },
+    {
+      "word": "boundary",
+      "start": 17.94,
+      "end": 18.24
+    },
+    {
+      "word": "case",
+      "start": 18.24,
+      "end": 18.56
+    },
+    {
+      "word": "where",
+      "start": 18.56,
+      "end": 18.8
+    },
+    {
+      "word": "a",
+      "start": 18.8,
+      "end": 18.92
+    },
+    {
+      "word": "job",
+      "start": 18.92,
+      "end": 19.12
+    },
+    {
+      "word": "ends",
+      "start": 19.12,
+      "end": 19.38
+    },
+    {
+      "word": "right",
+      "start": 19.38,
+      "end": 19.64
+    },
+    {
+      "word": "as",
+      "start": 19.64,
+      "end": 19.8
+    },
+    {
+      "word": "the",
+      "start": 19.8,
+      "end": 19.9
+    },
+    {
+      "word": "cooldown",
+      "start": 19.9,
+      "end": 20.14
+    },
+    {
+      "word": "begins.",
+      "start": 20.14,
+      "end": 20.5
+    },
+    {
+      "word": "Worse,",
+      "start": 21.12,
+      "end": 21.64
+    },
+    {
+      "word": "because",
+      "start": 21.7,
+      "end": 22.04
+    },
+    {
+      "word": "generation",
+      "start": 22.04,
+      "end": 22.42
+    },
+    {
+      "word": "is",
+      "start": 22.42,
+      "end": 22.74
+    },
+    {
+      "word": "left",
+      "start": 22.74,
+      "end": 22.88
+    },
+    {
+      "word": "to",
+      "start": 22.88,
+      "end": 23.04
+    },
+    {
+      "word": "right,",
+      "start": 23.04,
+      "end": 23.24
+    },
+    {
+      "word": "once",
+      "start": 23.36,
+      "end": 23.72
+    },
+    {
+      "word": "those",
+      "start": 23.72,
+      "end": 23.92
+    },
+    {
+      "word": "wrong",
+      "start": 23.92,
+      "end": 24.14
+    },
+    {
+      "word": "tokens",
+      "start": 24.14,
+      "end": 24.48
+    },
+    {
+      "word": "land",
+      "start": 24.48,
+      "end": 24.78
+    },
+    {
+      "word": "in",
+      "start": 24.78,
+      "end": 24.94
+    },
+    {
+      "word": "the",
+      "start": 24.94,
+      "end": 24.98
+    },
+    {
+      "word": "output,",
+      "start": 24.98,
+      "end": 25.26
+    },
+    {
+      "word": "the",
+      "start": 25.5,
+      "end": 25.76
+    },
+    {
+      "word": "model",
+      "start": 25.76,
+      "end": 26.0
+    },
+    {
+      "word": "keeps",
+      "start": 26.0,
+      "end": 26.16
+    },
+    {
+      "word": "justifying",
+      "start": 26.16,
+      "end": 26.8
+    },
+    {
+      "word": "its",
+      "start": 26.8,
+      "end": 26.92
+    },
+    {
+      "word": "own",
+      "start": 26.92,
+      "end": 27.04
+    },
+    {
+      "word": "mistake",
+      "start": 27.04,
+      "end": 27.32
+    },
+    {
+      "word": "instead",
+      "start": 27.32,
+      "end": 27.66
+    },
+    {
+      "word": "of",
+      "start": 27.66,
+      "end": 27.86
+    },
+    {
+      "word": "backing",
+      "start": 27.86,
+      "end": 28.0
+    },
+    {
+      "word": "up.",
+      "start": 28.0,
+      "end": 28.28
+    }
+  ]
+}

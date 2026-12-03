@@ -1,0 +1,1044 @@
+{
+  "audio": "002.to-see-why.mp3",
+  "paragraph": 2,
+  "text": "To see why that pause matters, look at how a standard language model generates text. Every time it predicts the next token, your prompt passes once through a fixed stack of transformer layers. Whether the model is completing a casual greeting or debugging a subtle concurrency race, it spends the exact same amount of computation on that single token. There is no built in scratchpad and no way to pause mid layer to reconsider. When an answer takes five linked logical hops, the network must compress that entire chain into one forward pass.",
+  "transcript": "To see why that pause matters, look at how a standard language model generates text. Every time it predicts the next token, your prompt passes once through a fixed stack of transformer layers. Whether the model is completing a casual greeting or debugging a subtle concurrency race, it spends the exact same amount of computation on that single token. There is no built-in scratchpad and no way to pause mid-layer to reconsider. When an answer takes five linked logical hops, the network must compress that entire chain into one forward pass.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 0
+    }
+  ],
+  "duration": 28.56,
+  "failed_words": 0,
+  "failures": [],
+  "extra_heard": [],
+  "words": [
+    {
+      "word": "To",
+      "start": 0.0,
+      "end": 0.24,
+      "match": "exact"
+    },
+    {
+      "word": "see",
+      "start": 0.24,
+      "end": 0.4,
+      "match": "exact"
+    },
+    {
+      "word": "why",
+      "start": 0.4,
+      "end": 0.52,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 0.52,
+      "end": 0.72,
+      "match": "exact"
+    },
+    {
+      "word": "pause",
+      "start": 0.72,
+      "end": 0.94,
+      "match": "exact"
+    },
+    {
+      "word": "matters,",
+      "start": 0.94,
+      "end": 1.3,
+      "match": "exact"
+    },
+    {
+      "word": "look",
+      "start": 1.5,
+      "end": 1.92,
+      "match": "exact"
+    },
+    {
+      "word": "at",
+      "start": 1.92,
+      "end": 2.02,
+      "match": "exact"
+    },
+    {
+      "word": "how",
+      "start": 2.02,
+      "end": 2.12,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 2.12,
+      "end": 2.24,
+      "match": "exact"
+    },
+    {
+      "word": "standard",
+      "start": 2.24,
+      "end": 2.52,
+      "match": "exact"
+    },
+    {
+      "word": "language",
+      "start": 2.52,
+      "end": 2.82,
+      "match": "exact"
+    },
+    {
+      "word": "model",
+      "start": 2.82,
+      "end": 3.08,
+      "match": "exact"
+    },
+    {
+      "word": "generates",
+      "start": 3.08,
+      "end": 3.52,
+      "match": "exact"
+    },
+    {
+      "word": "text.",
+      "start": 3.52,
+      "end": 3.94,
+      "match": "exact"
+    },
+    {
+      "word": "Every",
+      "start": 4.42,
+      "end": 4.94,
+      "match": "exact"
+    },
+    {
+      "word": "time",
+      "start": 4.94,
+      "end": 5.18,
+      "match": "exact"
+    },
+    {
+      "word": "it",
+      "start": 5.18,
+      "end": 5.34,
+      "match": "exact"
+    },
+    {
+      "word": "predicts",
+      "start": 5.34,
+      "end": 5.7,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 5.7,
+      "end": 5.76,
+      "match": "exact"
+    },
+    {
+      "word": "next",
+      "start": 5.76,
+      "end": 5.9,
+      "match": "exact"
+    },
+    {
+      "word": "token,",
+      "start": 5.9,
+      "end": 6.22,
+      "match": "exact"
+    },
+    {
+      "word": "your",
+      "start": 6.4,
+      "end": 6.78,
+      "match": "exact"
+    },
+    {
+      "word": "prompt",
+      "start": 6.78,
+      "end": 7.04,
+      "match": "exact"
+    },
+    {
+      "word": "passes",
+      "start": 7.04,
+      "end": 7.32,
+      "match": "exact"
+    },
+    {
+      "word": "once",
+      "start": 7.32,
+      "end": 7.72,
+      "match": "exact"
+    },
+    {
+      "word": "through",
+      "start": 7.72,
+      "end": 8.12,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 8.12,
+      "end": 8.24,
+      "match": "exact"
+    },
+    {
+      "word": "fixed",
+      "start": 8.24,
+      "end": 8.48,
+      "match": "exact"
+    },
+    {
+      "word": "stack",
+      "start": 8.48,
+      "end": 8.76,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 8.76,
+      "end": 8.96,
+      "match": "exact"
+    },
+    {
+      "word": "transformer",
+      "start": 8.96,
+      "end": 9.28,
+      "match": "exact"
+    },
+    {
+      "word": "layers.",
+      "start": 9.28,
+      "end": 9.64,
+      "match": "exact"
+    },
+    {
+      "word": "Whether",
+      "start": 10.16,
+      "end": 10.68,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 10.68,
+      "end": 10.84,
+      "match": "exact"
+    },
+    {
+      "word": "model",
+      "start": 10.84,
+      "end": 11.12,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 11.12,
+      "end": 11.24,
+      "match": "exact"
+    },
+    {
+      "word": "completing",
+      "start": 11.24,
+      "end": 11.62,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 11.62,
+      "end": 11.76,
+      "match": "exact"
+    },
+    {
+      "word": "casual",
+      "start": 11.76,
+      "end": 12.06,
+      "match": "exact"
+    },
+    {
+      "word": "greeting",
+      "start": 12.06,
+      "end": 12.44,
+      "match": "exact"
+    },
+    {
+      "word": "or",
+      "start": 12.44,
+      "end": 12.74,
+      "match": "exact"
+    },
+    {
+      "word": "debugging",
+      "start": 12.74,
+      "end": 13.04,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 13.04,
+      "end": 13.32,
+      "match": "exact"
+    },
+    {
+      "word": "subtle",
+      "start": 13.32,
+      "end": 13.54,
+      "match": "exact"
+    },
+    {
+      "word": "concurrency",
+      "start": 13.54,
+      "end": 14.08,
+      "match": "exact"
+    },
+    {
+      "word": "race,",
+      "start": 14.08,
+      "end": 14.36,
+      "match": "exact"
+    },
+    {
+      "word": "it",
+      "start": 14.56,
+      "end": 14.92,
+      "match": "exact"
+    },
+    {
+      "word": "spends",
+      "start": 14.92,
+      "end": 15.28,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 15.28,
+      "end": 15.38,
+      "match": "exact"
+    },
+    {
+      "word": "exact",
+      "start": 15.38,
+      "end": 15.6,
+      "match": "exact"
+    },
+    {
+      "word": "same",
+      "start": 15.6,
+      "end": 15.88,
+      "match": "exact"
+    },
+    {
+      "word": "amount",
+      "start": 15.88,
+      "end": 16.14,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 16.14,
+      "end": 16.3,
+      "match": "exact"
+    },
+    {
+      "word": "computation",
+      "start": 16.3,
+      "end": 16.68,
+      "match": "exact"
+    },
+    {
+      "word": "on",
+      "start": 16.68,
+      "end": 17.02,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 17.02,
+      "end": 17.16,
+      "match": "exact"
+    },
+    {
+      "word": "single",
+      "start": 17.16,
+      "end": 17.42,
+      "match": "exact"
+    },
+    {
+      "word": "token.",
+      "start": 17.42,
+      "end": 17.78,
+      "match": "exact"
+    },
+    {
+      "word": "There",
+      "start": 18.28,
+      "end": 18.8,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 18.8,
+      "end": 18.92,
+      "match": "exact"
+    },
+    {
+      "word": "no",
+      "start": 18.92,
+      "end": 19.08,
+      "match": "exact"
+    },
+    {
+      "word": "built",
+      "start": 19.08,
+      "end": 19.32,
+      "match": "exact"
+    },
+    {
+      "word": "in",
+      "start": 19.32,
+      "end": 19.48,
+      "match": "exact"
+    },
+    {
+      "word": "scratchpad",
+      "start": 19.48,
+      "end": 19.98,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 19.98,
+      "end": 20.3,
+      "match": "exact"
+    },
+    {
+      "word": "no",
+      "start": 20.3,
+      "end": 20.48,
+      "match": "exact"
+    },
+    {
+      "word": "way",
+      "start": 20.48,
+      "end": 20.66,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 20.66,
+      "end": 20.76,
+      "match": "exact"
+    },
+    {
+      "word": "pause",
+      "start": 20.76,
+      "end": 20.98,
+      "match": "exact"
+    },
+    {
+      "word": "mid",
+      "start": 20.98,
+      "end": 21.24,
+      "match": "exact"
+    },
+    {
+      "word": "layer",
+      "start": 21.24,
+      "end": 21.52,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 21.52,
+      "end": 21.66,
+      "match": "exact"
+    },
+    {
+      "word": "reconsider.",
+      "start": 21.66,
+      "end": 21.9,
+      "match": "exact"
+    },
+    {
+      "word": "When",
+      "start": 22.38,
+      "end": 22.86,
+      "match": "exact"
+    },
+    {
+      "word": "an",
+      "start": 22.86,
+      "end": 22.94,
+      "match": "exact"
+    },
+    {
+      "word": "answer",
+      "start": 22.94,
+      "end": 23.18,
+      "match": "exact"
+    },
+    {
+      "word": "takes",
+      "start": 23.18,
+      "end": 23.38,
+      "match": "exact"
+    },
+    {
+      "word": "five",
+      "start": 23.38,
+      "end": 23.68,
+      "match": "exact"
+    },
+    {
+      "word": "linked",
+      "start": 23.68,
+      "end": 24.04,
+      "match": "exact"
+    },
+    {
+      "word": "logical",
+      "start": 24.04,
+      "end": 24.28,
+      "match": "exact"
+    },
+    {
+      "word": "hops,",
+      "start": 24.28,
+      "end": 24.74,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 24.94,
+      "end": 25.2,
+      "match": "exact"
+    },
+    {
+      "word": "network",
+      "start": 25.2,
+      "end": 25.48,
+      "match": "exact"
+    },
+    {
+      "word": "must",
+      "start": 25.48,
+      "end": 25.7,
+      "match": "exact"
+    },
+    {
+      "word": "compress",
+      "start": 25.7,
+      "end": 26.06,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 26.06,
+      "end": 26.32,
+      "match": "exact"
+    },
+    {
+      "word": "entire",
+      "start": 26.32,
+      "end": 26.54,
+      "match": "exact"
+    },
+    {
+      "word": "chain",
+      "start": 26.54,
+      "end": 26.94,
+      "match": "exact"
+    },
+    {
+      "word": "into",
+      "start": 26.94,
+      "end": 27.22,
+      "match": "exact"
+    },
+    {
+      "word": "one",
+      "start": 27.22,
+      "end": 27.42,
+      "match": "exact"
+    },
+    {
+      "word": "forward",
+      "start": 27.42,
+      "end": 27.8,
+      "match": "exact"
+    },
+    {
+      "word": "pass.",
+      "start": 27.8,
+      "end": 28.06,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "To",
+      "start": 0.0,
+      "end": 0.24
+    },
+    {
+      "word": "see",
+      "start": 0.24,
+      "end": 0.4
+    },
+    {
+      "word": "why",
+      "start": 0.4,
+      "end": 0.52
+    },
+    {
+      "word": "that",
+      "start": 0.52,
+      "end": 0.72
+    },
+    {
+      "word": "pause",
+      "start": 0.72,
+      "end": 0.94
+    },
+    {
+      "word": "matters,",
+      "start": 0.94,
+      "end": 1.3
+    },
+    {
+      "word": "look",
+      "start": 1.5,
+      "end": 1.92
+    },
+    {
+      "word": "at",
+      "start": 1.92,
+      "end": 2.02
+    },
+    {
+      "word": "how",
+      "start": 2.02,
+      "end": 2.12
+    },
+    {
+      "word": "a",
+      "start": 2.12,
+      "end": 2.24
+    },
+    {
+      "word": "standard",
+      "start": 2.24,
+      "end": 2.52
+    },
+    {
+      "word": "language",
+      "start": 2.52,
+      "end": 2.82
+    },
+    {
+      "word": "model",
+      "start": 2.82,
+      "end": 3.08
+    },
+    {
+      "word": "generates",
+      "start": 3.08,
+      "end": 3.52
+    },
+    {
+      "word": "text.",
+      "start": 3.52,
+      "end": 3.94
+    },
+    {
+      "word": "Every",
+      "start": 4.42,
+      "end": 4.94
+    },
+    {
+      "word": "time",
+      "start": 4.94,
+      "end": 5.18
+    },
+    {
+      "word": "it",
+      "start": 5.18,
+      "end": 5.34
+    },
+    {
+      "word": "predicts",
+      "start": 5.34,
+      "end": 5.7
+    },
+    {
+      "word": "the",
+      "start": 5.7,
+      "end": 5.76
+    },
+    {
+      "word": "next",
+      "start": 5.76,
+      "end": 5.9
+    },
+    {
+      "word": "token,",
+      "start": 5.9,
+      "end": 6.22
+    },
+    {
+      "word": "your",
+      "start": 6.4,
+      "end": 6.78
+    },
+    {
+      "word": "prompt",
+      "start": 6.78,
+      "end": 7.04
+    },
+    {
+      "word": "passes",
+      "start": 7.04,
+      "end": 7.32
+    },
+    {
+      "word": "once",
+      "start": 7.32,
+      "end": 7.72
+    },
+    {
+      "word": "through",
+      "start": 7.72,
+      "end": 8.12
+    },
+    {
+      "word": "a",
+      "start": 8.12,
+      "end": 8.24
+    },
+    {
+      "word": "fixed",
+      "start": 8.24,
+      "end": 8.48
+    },
+    {
+      "word": "stack",
+      "start": 8.48,
+      "end": 8.76
+    },
+    {
+      "word": "of",
+      "start": 8.76,
+      "end": 8.96
+    },
+    {
+      "word": "transformer",
+      "start": 8.96,
+      "end": 9.28
+    },
+    {
+      "word": "layers.",
+      "start": 9.28,
+      "end": 9.64
+    },
+    {
+      "word": "Whether",
+      "start": 10.16,
+      "end": 10.68
+    },
+    {
+      "word": "the",
+      "start": 10.68,
+      "end": 10.84
+    },
+    {
+      "word": "model",
+      "start": 10.84,
+      "end": 11.12
+    },
+    {
+      "word": "is",
+      "start": 11.12,
+      "end": 11.24
+    },
+    {
+      "word": "completing",
+      "start": 11.24,
+      "end": 11.62
+    },
+    {
+      "word": "a",
+      "start": 11.62,
+      "end": 11.76
+    },
+    {
+      "word": "casual",
+      "start": 11.76,
+      "end": 12.06
+    },
+    {
+      "word": "greeting",
+      "start": 12.06,
+      "end": 12.44
+    },
+    {
+      "word": "or",
+      "start": 12.44,
+      "end": 12.74
+    },
+    {
+      "word": "debugging",
+      "start": 12.74,
+      "end": 13.04
+    },
+    {
+      "word": "a",
+      "start": 13.04,
+      "end": 13.32
+    },
+    {
+      "word": "subtle",
+      "start": 13.32,
+      "end": 13.54
+    },
+    {
+      "word": "concurrency",
+      "start": 13.54,
+      "end": 14.08
+    },
+    {
+      "word": "race,",
+      "start": 14.08,
+      "end": 14.36
+    },
+    {
+      "word": "it",
+      "start": 14.56,
+      "end": 14.92
+    },
+    {
+      "word": "spends",
+      "start": 14.92,
+      "end": 15.28
+    },
+    {
+      "word": "the",
+      "start": 15.28,
+      "end": 15.38
+    },
+    {
+      "word": "exact",
+      "start": 15.38,
+      "end": 15.6
+    },
+    {
+      "word": "same",
+      "start": 15.6,
+      "end": 15.88
+    },
+    {
+      "word": "amount",
+      "start": 15.88,
+      "end": 16.14
+    },
+    {
+      "word": "of",
+      "start": 16.14,
+      "end": 16.3
+    },
+    {
+      "word": "computation",
+      "start": 16.3,
+      "end": 16.68
+    },
+    {
+      "word": "on",
+      "start": 16.68,
+      "end": 17.02
+    },
+    {
+      "word": "that",
+      "start": 17.02,
+      "end": 17.16
+    },
+    {
+      "word": "single",
+      "start": 17.16,
+      "end": 17.42
+    },
+    {
+      "word": "token.",
+      "start": 17.42,
+      "end": 17.78
+    },
+    {
+      "word": "There",
+      "start": 18.28,
+      "end": 18.8
+    },
+    {
+      "word": "is",
+      "start": 18.8,
+      "end": 18.92
+    },
+    {
+      "word": "no",
+      "start": 18.92,
+      "end": 19.08
+    },
+    {
+      "word": "built",
+      "start": 19.08,
+      "end": 19.32
+    },
+    {
+      "word": "-in",
+      "start": 19.32,
+      "end": 19.48
+    },
+    {
+      "word": "scratchpad",
+      "start": 19.48,
+      "end": 19.98
+    },
+    {
+      "word": "and",
+      "start": 19.98,
+      "end": 20.3
+    },
+    {
+      "word": "no",
+      "start": 20.3,
+      "end": 20.48
+    },
+    {
+      "word": "way",
+      "start": 20.48,
+      "end": 20.66
+    },
+    {
+      "word": "to",
+      "start": 20.66,
+      "end": 20.76
+    },
+    {
+      "word": "pause",
+      "start": 20.76,
+      "end": 20.98
+    },
+    {
+      "word": "mid",
+      "start": 20.98,
+      "end": 21.24
+    },
+    {
+      "word": "-layer",
+      "start": 21.24,
+      "end": 21.52
+    },
+    {
+      "word": "to",
+      "start": 21.52,
+      "end": 21.66
+    },
+    {
+      "word": "reconsider.",
+      "start": 21.66,
+      "end": 21.9
+    },
+    {
+      "word": "When",
+      "start": 22.38,
+      "end": 22.86
+    },
+    {
+      "word": "an",
+      "start": 22.86,
+      "end": 22.94
+    },
+    {
+      "word": "answer",
+      "start": 22.94,
+      "end": 23.18
+    },
+    {
+      "word": "takes",
+      "start": 23.18,
+      "end": 23.38
+    },
+    {
+      "word": "five",
+      "start": 23.38,
+      "end": 23.68
+    },
+    {
+      "word": "linked",
+      "start": 23.68,
+      "end": 24.04
+    },
+    {
+      "word": "logical",
+      "start": 24.04,
+      "end": 24.28
+    },
+    {
+      "word": "hops,",
+      "start": 24.28,
+      "end": 24.74
+    },
+    {
+      "word": "the",
+      "start": 24.94,
+      "end": 25.2
+    },
+    {
+      "word": "network",
+      "start": 25.2,
+      "end": 25.48
+    },
+    {
+      "word": "must",
+      "start": 25.48,
+      "end": 25.7
+    },
+    {
+      "word": "compress",
+      "start": 25.7,
+      "end": 26.06
+    },
+    {
+      "word": "that",
+      "start": 26.06,
+      "end": 26.32
+    },
+    {
+      "word": "entire",
+      "start": 26.32,
+      "end": 26.54
+    },
+    {
+      "word": "chain",
+      "start": 26.54,
+      "end": 26.94
+    },
+    {
+      "word": "into",
+      "start": 26.94,
+      "end": 27.22
+    },
+    {
+      "word": "one",
+      "start": 27.22,
+      "end": 27.42
+    },
+    {
+      "word": "forward",
+      "start": 27.42,
+      "end": 27.8
+    },
+    {
+      "word": "pass.",
+      "start": 27.8,
+      "end": 28.06
+    }
+  ]
+}
