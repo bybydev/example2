@@ -1,7 +1,34 @@
 RESULT: PASS
-Words: 64   Failed: 1 (1.56%)   Limit: 40 total, 25% per file
+Words: 1936   Failed: 9 (0.46%)   Limit: 40 total, 25% per file
 
-001.welcome-to-this.mp3: 0/13 failed   [large-v3 (0 failed)]
-002.here-is-the.mp3: 0/27 failed   [large-v3 (0 failed)]
-003.if-this-helped.mp3: 1/24 failed   [large-v3 (1 failed)]
-    word #7 "Spokio" @ 2.32s: heard "Spokeo"
+001.over-one-chaotic.mp3: 0/92 failed   [large-v3 (0 failed)]
+002.the-panic-started.mp3: 1/92 failed   [large-v3 (1 failed)]
+    word #63 "Claude" @ 21.98s: heard "clod"
+003.that-independent-review.mp3: 0/93 failed   [large-v3 (0 failed)]
+004.within-forty-eight.mp3: 0/89 failed   [large-v3 (0 failed)]
+005.to-see-why.mp3: 0/90 failed   [large-v3 (0 failed)]
+006.then-came-peter.mp3: 1/95 failed   [large-v3 (1 failed)]
+    word #81 "cancelling" @ 25.02s: heard "-canceling"
+007.before-we-go.mp3: 0/93 failed   [large-v3 (0 failed)]
+008.you-might-still.mp3: 1/92 failed   [large-v3 (1 failed)]
+    word #50 "Michele" @ 19.40s: heard "Michela"
+009.so-what-actually.mp3: 0/91 failed   [large-v3 (0 failed)]
+    extra words heard, not in script: angle.
+010.the-leading-replacement.mp3: 0/101 failed   [large-v3 (0 failed)]
+011.in-two-dimensions.mp3: 0/103 failed   [large-v3 (0 failed)]
+012.now-comes-the.mp3: 2/92 failed   [large-v3 (2 failed)]
+    word #11 "Anthropic's" @ 3.00s: heard "Anthropix"
+    word #77 "Anthropic's" @ 26.16s: heard "Anthropix"
+013.this-brings-us.mp3: 0/88 failed   [large-v3 (0 failed)]
+014.wait-a-second.mp3: 0/96 failed   [large-v3 (0 failed)]
+015.there-is-also.mp3: 0/93 failed   [large-v3 (0 failed)]
+    extra words heard, not in script: them.
+016.here-is-the.mp3: 2/95 failed   [large-v3 (2 failed)]
+    words #56-57 (2) "ML KEM." @ 18.46s: heard "MLChem."
+017.if-browsers-and.mp3: 0/91 failed   [large-v3 (0 failed)]
+018.there-is-another.mp3: 1/93 failed   [large-v3 (1 failed)]
+    word #30 "lattice" @ 10.56s: heard "-matus"
+019.put-all-of.mp3: 0/100 failed   [large-v3 (0 failed)]
+020.so-here-is.mp3: 1/87 failed   [large-v3 (1 failed)]
+    word #62 "lattice" @ 24.56s: heard "-latus"
+021.if-this-breakdown.mp3: 0/70 failed   [large-v3 (0 failed)]

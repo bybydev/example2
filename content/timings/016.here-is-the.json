@@ -1,0 +1,1078 @@
+{
+  "audio": "016.here-is-the.mp3",
+  "paragraph": 16,
+  "text": "Here is the good news. You do not have to bet the entire internet on brand new math alone. Right now, Chrome, Cloudflare, Apple, and Signal are rolling out hybrid encryption inside standard TLS connections. During a hybrid handshake, your browser negotiates two locks side by side, combining classic elliptic curve key exchange with post quantum ML KEM. An attacker would have to break both systems at once to spy on the session. Even better, that extra protection adds roughly one kilobyte to the opening handshake, so everyday users barely notice a millisecond of delay.",
+  "transcript": "Here is the good news. You do not have to bet the entire internet on brand new math alone. Right now, Chrome, Cloudflare, Apple, and Signal are rolling out hybrid encryption inside standard TLS connections. During a hybrid handshake, your browser negotiates two locks side by side, combining classic elliptic curve key exchange with post-quantum MLChem. An attacker would have to break both systems at once to spy on the session. Even better, that extra protection adds roughly one kilobyte to the opening handshake, so everyday users barely notice a millisecond of delay.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 2
+    }
+  ],
+  "duration": 30.52,
+  "failed_words": 2,
+  "failures": [
+    {
+      "index": 56,
+      "word": "ML",
+      "match": "approx",
+      "heard": "MLChem.",
+      "start": 18.46
+    },
+    {
+      "index": 57,
+      "word": "KEM.",
+      "match": "approx",
+      "heard": "MLChem.",
+      "start": 18.7
+    }
+  ],
+  "extra_heard": [],
+  "words": [
+    {
+      "word": "Here",
+      "start": 0.0,
+      "end": 0.28,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 0.28,
+      "end": 0.44,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 0.44,
+      "end": 0.54,
+      "match": "exact"
+    },
+    {
+      "word": "good",
+      "start": 0.54,
+      "end": 0.72,
+      "match": "exact"
+    },
+    {
+      "word": "news.",
+      "start": 0.72,
+      "end": 0.92,
+      "match": "exact"
+    },
+    {
+      "word": "You",
+      "start": 1.14,
+      "end": 1.5,
+      "match": "exact"
+    },
+    {
+      "word": "do",
+      "start": 1.5,
+      "end": 1.6,
+      "match": "exact"
+    },
+    {
+      "word": "not",
+      "start": 1.6,
+      "end": 1.76,
+      "match": "exact"
+    },
+    {
+      "word": "have",
+      "start": 1.76,
+      "end": 1.9,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 1.9,
+      "end": 2.06,
+      "match": "exact"
+    },
+    {
+      "word": "bet",
+      "start": 2.06,
+      "end": 2.24,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 2.24,
+      "end": 2.36,
+      "match": "exact"
+    },
+    {
+      "word": "entire",
+      "start": 2.36,
+      "end": 2.64,
+      "match": "exact"
+    },
+    {
+      "word": "internet",
+      "start": 2.64,
+      "end": 3.14,
+      "match": "exact"
+    },
+    {
+      "word": "on",
+      "start": 3.14,
+      "end": 3.36,
+      "match": "exact"
+    },
+    {
+      "word": "brand",
+      "start": 3.36,
+      "end": 3.58,
+      "match": "exact"
+    },
+    {
+      "word": "new",
+      "start": 3.58,
+      "end": 3.86,
+      "match": "exact"
+    },
+    {
+      "word": "math",
+      "start": 3.86,
+      "end": 4.1,
+      "match": "exact"
+    },
+    {
+      "word": "alone.",
+      "start": 4.1,
+      "end": 4.42,
+      "match": "exact"
+    },
+    {
+      "word": "Right",
+      "start": 4.72,
+      "end": 5.24,
+      "match": "exact"
+    },
+    {
+      "word": "now,",
+      "start": 5.24,
+      "end": 5.44,
+      "match": "exact"
+    },
+    {
+      "word": "Chrome,",
+      "start": 5.58,
+      "end": 5.84,
+      "match": "exact"
+    },
+    {
+      "word": "Cloudflare,",
+      "start": 6.08,
+      "end": 6.68,
+      "match": "exact"
+    },
+    {
+      "word": "Apple,",
+      "start": 6.78,
+      "end": 7.04,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 7.12,
+      "end": 7.26,
+      "match": "exact"
+    },
+    {
+      "word": "Signal",
+      "start": 7.26,
+      "end": 7.5,
+      "match": "exact"
+    },
+    {
+      "word": "are",
+      "start": 7.5,
+      "end": 7.76,
+      "match": "exact"
+    },
+    {
+      "word": "rolling",
+      "start": 7.76,
+      "end": 8.0,
+      "match": "exact"
+    },
+    {
+      "word": "out",
+      "start": 8.0,
+      "end": 8.22,
+      "match": "exact"
+    },
+    {
+      "word": "hybrid",
+      "start": 8.22,
+      "end": 8.48,
+      "match": "exact"
+    },
+    {
+      "word": "encryption",
+      "start": 8.48,
+      "end": 8.82,
+      "match": "exact"
+    },
+    {
+      "word": "inside",
+      "start": 8.82,
+      "end": 9.24,
+      "match": "exact"
+    },
+    {
+      "word": "standard",
+      "start": 9.24,
+      "end": 9.7,
+      "match": "exact"
+    },
+    {
+      "word": "TLS",
+      "start": 9.7,
+      "end": 10.1,
+      "match": "exact"
+    },
+    {
+      "word": "connections.",
+      "start": 10.1,
+      "end": 10.4,
+      "match": "exact"
+    },
+    {
+      "word": "During",
+      "start": 11.0,
+      "end": 11.52,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 11.52,
+      "end": 11.66,
+      "match": "exact"
+    },
+    {
+      "word": "hybrid",
+      "start": 11.66,
+      "end": 11.9,
+      "match": "exact"
+    },
+    {
+      "word": "handshake,",
+      "start": 11.9,
+      "end": 12.32,
+      "match": "exact"
+    },
+    {
+      "word": "your",
+      "start": 12.5,
+      "end": 12.76,
+      "match": "exact"
+    },
+    {
+      "word": "browser",
+      "start": 12.76,
+      "end": 13.02,
+      "match": "exact"
+    },
+    {
+      "word": "negotiates",
+      "start": 13.02,
+      "end": 13.66,
+      "match": "exact"
+    },
+    {
+      "word": "two",
+      "start": 13.66,
+      "end": 13.84,
+      "match": "exact"
+    },
+    {
+      "word": "locks",
+      "start": 13.84,
+      "end": 14.1,
+      "match": "exact"
+    },
+    {
+      "word": "side",
+      "start": 14.1,
+      "end": 14.38,
+      "match": "exact"
+    },
+    {
+      "word": "by",
+      "start": 14.38,
+      "end": 14.56,
+      "match": "exact"
+    },
+    {
+      "word": "side,",
+      "start": 14.56,
+      "end": 14.86,
+      "match": "exact"
+    },
+    {
+      "word": "combining",
+      "start": 15.0,
+      "end": 15.38,
+      "match": "exact"
+    },
+    {
+      "word": "classic",
+      "start": 15.38,
+      "end": 15.82,
+      "match": "exact"
+    },
+    {
+      "word": "elliptic",
+      "start": 15.82,
+      "end": 16.42,
+      "match": "exact"
+    },
+    {
+      "word": "curve",
+      "start": 16.42,
+      "end": 16.64,
+      "match": "exact"
+    },
+    {
+      "word": "key",
+      "start": 16.64,
+      "end": 16.84,
+      "match": "exact"
+    },
+    {
+      "word": "exchange",
+      "start": 16.84,
+      "end": 17.14,
+      "match": "exact"
+    },
+    {
+      "word": "with",
+      "start": 17.14,
+      "end": 17.62,
+      "match": "exact"
+    },
+    {
+      "word": "post",
+      "start": 17.62,
+      "end": 17.88,
+      "match": "exact"
+    },
+    {
+      "word": "quantum",
+      "start": 17.88,
+      "end": 18.46,
+      "match": "exact"
+    },
+    {
+      "word": "ML",
+      "start": 18.46,
+      "end": 18.7,
+      "match": "approx",
+      "heard": "MLChem."
+    },
+    {
+      "word": "KEM.",
+      "start": 18.7,
+      "end": 19.06,
+      "match": "approx",
+      "heard": "MLChem."
+    },
+    {
+      "word": "An",
+      "start": 19.44,
+      "end": 19.96,
+      "match": "exact"
+    },
+    {
+      "word": "attacker",
+      "start": 19.96,
+      "end": 20.26,
+      "match": "exact"
+    },
+    {
+      "word": "would",
+      "start": 20.26,
+      "end": 20.44,
+      "match": "exact"
+    },
+    {
+      "word": "have",
+      "start": 20.44,
+      "end": 20.56,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 20.56,
+      "end": 20.72,
+      "match": "exact"
+    },
+    {
+      "word": "break",
+      "start": 20.72,
+      "end": 20.82,
+      "match": "exact"
+    },
+    {
+      "word": "both",
+      "start": 20.82,
+      "end": 21.08,
+      "match": "exact"
+    },
+    {
+      "word": "systems",
+      "start": 21.08,
+      "end": 21.44,
+      "match": "exact"
+    },
+    {
+      "word": "at",
+      "start": 21.44,
+      "end": 21.62,
+      "match": "exact"
+    },
+    {
+      "word": "once",
+      "start": 21.62,
+      "end": 21.84,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 21.84,
+      "end": 22.0,
+      "match": "exact"
+    },
+    {
+      "word": "spy",
+      "start": 22.0,
+      "end": 22.18,
+      "match": "exact"
+    },
+    {
+      "word": "on",
+      "start": 22.18,
+      "end": 22.36,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 22.36,
+      "end": 22.42,
+      "match": "exact"
+    },
+    {
+      "word": "session.",
+      "start": 22.42,
+      "end": 22.68,
+      "match": "exact"
+    },
+    {
+      "word": "Even",
+      "start": 23.02,
+      "end": 23.54,
+      "match": "exact"
+    },
+    {
+      "word": "better,",
+      "start": 23.54,
+      "end": 23.82,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 23.96,
+      "end": 24.34,
+      "match": "exact"
+    },
+    {
+      "word": "extra",
+      "start": 24.34,
+      "end": 24.56,
+      "match": "exact"
+    },
+    {
+      "word": "protection",
+      "start": 24.56,
+      "end": 24.92,
+      "match": "exact"
+    },
+    {
+      "word": "adds",
+      "start": 24.92,
+      "end": 25.24,
+      "match": "exact"
+    },
+    {
+      "word": "roughly",
+      "start": 25.24,
+      "end": 25.52,
+      "match": "exact"
+    },
+    {
+      "word": "one",
+      "start": 25.52,
+      "end": 25.78,
+      "match": "exact"
+    },
+    {
+      "word": "kilobyte",
+      "start": 25.78,
+      "end": 26.28,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 26.28,
+      "end": 26.42,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 26.42,
+      "end": 26.46,
+      "match": "exact"
+    },
+    {
+      "word": "opening",
+      "start": 26.46,
+      "end": 26.74,
+      "match": "exact"
+    },
+    {
+      "word": "handshake,",
+      "start": 26.74,
+      "end": 27.22,
+      "match": "exact"
+    },
+    {
+      "word": "so",
+      "start": 27.22,
+      "end": 27.76,
+      "match": "exact"
+    },
+    {
+      "word": "everyday",
+      "start": 27.76,
+      "end": 28.04,
+      "match": "exact"
+    },
+    {
+      "word": "users",
+      "start": 28.04,
+      "end": 28.38,
+      "match": "exact"
+    },
+    {
+      "word": "barely",
+      "start": 28.38,
+      "end": 28.72,
+      "match": "exact"
+    },
+    {
+      "word": "notice",
+      "start": 28.72,
+      "end": 29.06,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 29.06,
+      "end": 29.2,
+      "match": "exact"
+    },
+    {
+      "word": "millisecond",
+      "start": 29.2,
+      "end": 29.68,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 29.68,
+      "end": 29.8,
+      "match": "exact"
+    },
+    {
+      "word": "delay.",
+      "start": 29.8,
+      "end": 29.96,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "Here",
+      "start": 0.0,
+      "end": 0.28
+    },
+    {
+      "word": "is",
+      "start": 0.28,
+      "end": 0.44
+    },
+    {
+      "word": "the",
+      "start": 0.44,
+      "end": 0.54
+    },
+    {
+      "word": "good",
+      "start": 0.54,
+      "end": 0.72
+    },
+    {
+      "word": "news.",
+      "start": 0.72,
+      "end": 0.92
+    },
+    {
+      "word": "You",
+      "start": 1.14,
+      "end": 1.5
+    },
+    {
+      "word": "do",
+      "start": 1.5,
+      "end": 1.6
+    },
+    {
+      "word": "not",
+      "start": 1.6,
+      "end": 1.76
+    },
+    {
+      "word": "have",
+      "start": 1.76,
+      "end": 1.9
+    },
+    {
+      "word": "to",
+      "start": 1.9,
+      "end": 2.06
+    },
+    {
+      "word": "bet",
+      "start": 2.06,
+      "end": 2.24
+    },
+    {
+      "word": "the",
+      "start": 2.24,
+      "end": 2.36
+    },
+    {
+      "word": "entire",
+      "start": 2.36,
+      "end": 2.64
+    },
+    {
+      "word": "internet",
+      "start": 2.64,
+      "end": 3.14
+    },
+    {
+      "word": "on",
+      "start": 3.14,
+      "end": 3.36
+    },
+    {
+      "word": "brand",
+      "start": 3.36,
+      "end": 3.58
+    },
+    {
+      "word": "new",
+      "start": 3.58,
+      "end": 3.86
+    },
+    {
+      "word": "math",
+      "start": 3.86,
+      "end": 4.1
+    },
+    {
+      "word": "alone.",
+      "start": 4.1,
+      "end": 4.42
+    },
+    {
+      "word": "Right",
+      "start": 4.72,
+      "end": 5.24
+    },
+    {
+      "word": "now,",
+      "start": 5.24,
+      "end": 5.44
+    },
+    {
+      "word": "Chrome,",
+      "start": 5.58,
+      "end": 5.84
+    },
+    {
+      "word": "Cloudflare,",
+      "start": 6.08,
+      "end": 6.68
+    },
+    {
+      "word": "Apple,",
+      "start": 6.78,
+      "end": 7.04
+    },
+    {
+      "word": "and",
+      "start": 7.12,
+      "end": 7.26
+    },
+    {
+      "word": "Signal",
+      "start": 7.26,
+      "end": 7.5
+    },
+    {
+      "word": "are",
+      "start": 7.5,
+      "end": 7.76
+    },
+    {
+      "word": "rolling",
+      "start": 7.76,
+      "end": 8.0
+    },
+    {
+      "word": "out",
+      "start": 8.0,
+      "end": 8.22
+    },
+    {
+      "word": "hybrid",
+      "start": 8.22,
+      "end": 8.48
+    },
+    {
+      "word": "encryption",
+      "start": 8.48,
+      "end": 8.82
+    },
+    {
+      "word": "inside",
+      "start": 8.82,
+      "end": 9.24
+    },
+    {
+      "word": "standard",
+      "start": 9.24,
+      "end": 9.7
+    },
+    {
+      "word": "TLS",
+      "start": 9.7,
+      "end": 10.1
+    },
+    {
+      "word": "connections.",
+      "start": 10.1,
+      "end": 10.4
+    },
+    {
+      "word": "During",
+      "start": 11.0,
+      "end": 11.52
+    },
+    {
+      "word": "a",
+      "start": 11.52,
+      "end": 11.66
+    },
+    {
+      "word": "hybrid",
+      "start": 11.66,
+      "end": 11.9
+    },
+    {
+      "word": "handshake,",
+      "start": 11.9,
+      "end": 12.32
+    },
+    {
+      "word": "your",
+      "start": 12.5,
+      "end": 12.76
+    },
+    {
+      "word": "browser",
+      "start": 12.76,
+      "end": 13.02
+    },
+    {
+      "word": "negotiates",
+      "start": 13.02,
+      "end": 13.66
+    },
+    {
+      "word": "two",
+      "start": 13.66,
+      "end": 13.84
+    },
+    {
+      "word": "locks",
+      "start": 13.84,
+      "end": 14.1
+    },
+    {
+      "word": "side",
+      "start": 14.1,
+      "end": 14.38
+    },
+    {
+      "word": "by",
+      "start": 14.38,
+      "end": 14.56
+    },
+    {
+      "word": "side,",
+      "start": 14.56,
+      "end": 14.86
+    },
+    {
+      "word": "combining",
+      "start": 15.0,
+      "end": 15.38
+    },
+    {
+      "word": "classic",
+      "start": 15.38,
+      "end": 15.82
+    },
+    {
+      "word": "elliptic",
+      "start": 15.82,
+      "end": 16.42
+    },
+    {
+      "word": "curve",
+      "start": 16.42,
+      "end": 16.64
+    },
+    {
+      "word": "key",
+      "start": 16.64,
+      "end": 16.84
+    },
+    {
+      "word": "exchange",
+      "start": 16.84,
+      "end": 17.14
+    },
+    {
+      "word": "with",
+      "start": 17.14,
+      "end": 17.62
+    },
+    {
+      "word": "post",
+      "start": 17.62,
+      "end": 17.88
+    },
+    {
+      "word": "-quantum",
+      "start": 17.88,
+      "end": 18.46
+    },
+    {
+      "word": "MLChem.",
+      "start": 18.46,
+      "end": 19.06
+    },
+    {
+      "word": "An",
+      "start": 19.44,
+      "end": 19.96
+    },
+    {
+      "word": "attacker",
+      "start": 19.96,
+      "end": 20.26
+    },
+    {
+      "word": "would",
+      "start": 20.26,
+      "end": 20.44
+    },
+    {
+      "word": "have",
+      "start": 20.44,
+      "end": 20.56
+    },
+    {
+      "word": "to",
+      "start": 20.56,
+      "end": 20.72
+    },
+    {
+      "word": "break",
+      "start": 20.72,
+      "end": 20.82
+    },
+    {
+      "word": "both",
+      "start": 20.82,
+      "end": 21.08
+    },
+    {
+      "word": "systems",
+      "start": 21.08,
+      "end": 21.44
+    },
+    {
+      "word": "at",
+      "start": 21.44,
+      "end": 21.62
+    },
+    {
+      "word": "once",
+      "start": 21.62,
+      "end": 21.84
+    },
+    {
+      "word": "to",
+      "start": 21.84,
+      "end": 22.0
+    },
+    {
+      "word": "spy",
+      "start": 22.0,
+      "end": 22.18
+    },
+    {
+      "word": "on",
+      "start": 22.18,
+      "end": 22.36
+    },
+    {
+      "word": "the",
+      "start": 22.36,
+      "end": 22.42
+    },
+    {
+      "word": "session.",
+      "start": 22.42,
+      "end": 22.68
+    },
+    {
+      "word": "Even",
+      "start": 23.02,
+      "end": 23.54
+    },
+    {
+      "word": "better,",
+      "start": 23.54,
+      "end": 23.82
+    },
+    {
+      "word": "that",
+      "start": 23.96,
+      "end": 24.34
+    },
+    {
+      "word": "extra",
+      "start": 24.34,
+      "end": 24.56
+    },
+    {
+      "word": "protection",
+      "start": 24.56,
+      "end": 24.92
+    },
+    {
+      "word": "adds",
+      "start": 24.92,
+      "end": 25.24
+    },
+    {
+      "word": "roughly",
+      "start": 25.24,
+      "end": 25.52
+    },
+    {
+      "word": "one",
+      "start": 25.52,
+      "end": 25.78
+    },
+    {
+      "word": "kilobyte",
+      "start": 25.78,
+      "end": 26.28
+    },
+    {
+      "word": "to",
+      "start": 26.28,
+      "end": 26.42
+    },
+    {
+      "word": "the",
+      "start": 26.42,
+      "end": 26.46
+    },
+    {
+      "word": "opening",
+      "start": 26.46,
+      "end": 26.74
+    },
+    {
+      "word": "handshake,",
+      "start": 26.74,
+      "end": 27.22
+    },
+    {
+      "word": "so",
+      "start": 27.22,
+      "end": 27.76
+    },
+    {
+      "word": "everyday",
+      "start": 27.76,
+      "end": 28.04
+    },
+    {
+      "word": "users",
+      "start": 28.04,
+      "end": 28.38
+    },
+    {
+      "word": "barely",
+      "start": 28.38,
+      "end": 28.72
+    },
+    {
+      "word": "notice",
+      "start": 28.72,
+      "end": 29.06
+    },
+    {
+      "word": "a",
+      "start": 29.06,
+      "end": 29.2
+    },
+    {
+      "word": "millisecond",
+      "start": 29.2,
+      "end": 29.68
+    },
+    {
+      "word": "of",
+      "start": 29.68,
+      "end": 29.8
+    },
+    {
+      "word": "delay.",
+      "start": 29.8,
+      "end": 29.96
+    }
+  ]
+}
