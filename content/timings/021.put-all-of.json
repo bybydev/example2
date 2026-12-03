@@ -1,0 +1,1063 @@
+{
+  "audio": "021.put-all-of.mp3",
+  "paragraph": 21,
+  "text": "Put all of these families side by side, and you immediately see why no single algorithm wins every category. Classical elliptic curves sit off in their own corner with thirty two byte keys, gorgeous until a quantum computer erases them. ML-KEM and ML-DSA sit right in the sweet spot, around one to three kilobytes and blazingly fast. HQC trades slightly larger payloads for non-lattice independence. Classic McEliece offers fifty years of confidence at the cost of massive public keys. And SLH-DSA flips the script completely with tiny keys and hefty, rock-solid signatures.",
+  "transcript": "Put all of these families side by side, and you immediately see why no single algorithm wins every category. Classical elliptic curves sit off in their own corner with 32-byte keys, gorgeous until a quantum computer erases them. MLChem and MLDSA sit right in the sweet spot, around 1-3 kilobytes and blazingly fast. HQC trades slightly larger payloads for non-lattice independence. Classic McElyse offers 50 years of confidence at the cost of massive public keys. and SLH DSA flips the script completely with tiny keys and hefty rock-solid signatures.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 3
+    }
+  ],
+  "duration": 30.64,
+  "failed_words": 3,
+  "failures": [
+    {
+      "index": 40,
+      "word": "ML-KEM",
+      "match": "approx",
+      "heard": "MLChem",
+      "start": 12.24
+    },
+    {
+      "index": 51,
+      "word": "to",
+      "match": "interpolated",
+      "heard": "",
+      "start": 15.58
+    },
+    {
+      "index": 66,
+      "word": "McEliece",
+      "match": "approx",
+      "heard": "McElyse",
+      "start": 22.1
+    }
+  ],
+  "extra_heard": [],
+  "words": [
+    {
+      "word": "Put",
+      "start": 0.0,
+      "end": 0.24,
+      "match": "exact"
+    },
+    {
+      "word": "all",
+      "start": 0.24,
+      "end": 0.5,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 0.5,
+      "end": 0.7,
+      "match": "exact"
+    },
+    {
+      "word": "these",
+      "start": 0.7,
+      "end": 0.84,
+      "match": "exact"
+    },
+    {
+      "word": "families",
+      "start": 0.84,
+      "end": 1.2,
+      "match": "exact"
+    },
+    {
+      "word": "side",
+      "start": 1.2,
+      "end": 1.46,
+      "match": "exact"
+    },
+    {
+      "word": "by",
+      "start": 1.46,
+      "end": 1.6,
+      "match": "exact"
+    },
+    {
+      "word": "side,",
+      "start": 1.6,
+      "end": 1.92,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 2.02,
+      "end": 2.42,
+      "match": "exact"
+    },
+    {
+      "word": "you",
+      "start": 2.42,
+      "end": 2.5,
+      "match": "exact"
+    },
+    {
+      "word": "immediately",
+      "start": 2.5,
+      "end": 2.84,
+      "match": "exact"
+    },
+    {
+      "word": "see",
+      "start": 2.84,
+      "end": 3.26,
+      "match": "exact"
+    },
+    {
+      "word": "why",
+      "start": 3.26,
+      "end": 3.48,
+      "match": "exact"
+    },
+    {
+      "word": "no",
+      "start": 3.48,
+      "end": 3.64,
+      "match": "exact"
+    },
+    {
+      "word": "single",
+      "start": 3.64,
+      "end": 3.94,
+      "match": "exact"
+    },
+    {
+      "word": "algorithm",
+      "start": 3.94,
+      "end": 4.26,
+      "match": "exact"
+    },
+    {
+      "word": "wins",
+      "start": 4.26,
+      "end": 4.58,
+      "match": "exact"
+    },
+    {
+      "word": "every",
+      "start": 4.58,
+      "end": 4.84,
+      "match": "exact"
+    },
+    {
+      "word": "category.",
+      "start": 4.84,
+      "end": 5.24,
+      "match": "exact"
+    },
+    {
+      "word": "Classical",
+      "start": 5.92,
+      "end": 6.42,
+      "match": "exact"
+    },
+    {
+      "word": "elliptic",
+      "start": 6.42,
+      "end": 6.8,
+      "match": "exact"
+    },
+    {
+      "word": "curves",
+      "start": 6.8,
+      "end": 7.04,
+      "match": "exact"
+    },
+    {
+      "word": "sit",
+      "start": 7.04,
+      "end": 7.32,
+      "match": "exact"
+    },
+    {
+      "word": "off",
+      "start": 7.32,
+      "end": 7.46,
+      "match": "exact"
+    },
+    {
+      "word": "in",
+      "start": 7.46,
+      "end": 7.62,
+      "match": "exact"
+    },
+    {
+      "word": "their",
+      "start": 7.62,
+      "end": 7.72,
+      "match": "exact"
+    },
+    {
+      "word": "own",
+      "start": 7.72,
+      "end": 7.88,
+      "match": "exact"
+    },
+    {
+      "word": "corner",
+      "start": 7.88,
+      "end": 8.2,
+      "match": "exact"
+    },
+    {
+      "word": "with",
+      "start": 8.2,
+      "end": 8.38,
+      "match": "exact"
+    },
+    {
+      "word": "thirty",
+      "start": 8.38,
+      "end": 8.58,
+      "match": "exact"
+    },
+    {
+      "word": "two",
+      "start": 8.58,
+      "end": 8.68,
+      "match": "exact"
+    },
+    {
+      "word": "byte",
+      "start": 8.68,
+      "end": 8.98,
+      "match": "exact"
+    },
+    {
+      "word": "keys,",
+      "start": 8.98,
+      "end": 9.24,
+      "match": "exact"
+    },
+    {
+      "word": "gorgeous",
+      "start": 9.46,
+      "end": 9.86,
+      "match": "exact"
+    },
+    {
+      "word": "until",
+      "start": 9.86,
+      "end": 10.16,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 10.16,
+      "end": 10.32,
+      "match": "exact"
+    },
+    {
+      "word": "quantum",
+      "start": 10.32,
+      "end": 10.54,
+      "match": "exact"
+    },
+    {
+      "word": "computer",
+      "start": 10.54,
+      "end": 10.94,
+      "match": "exact"
+    },
+    {
+      "word": "erases",
+      "start": 10.94,
+      "end": 11.34,
+      "match": "exact"
+    },
+    {
+      "word": "them.",
+      "start": 11.34,
+      "end": 11.56,
+      "match": "exact"
+    },
+    {
+      "word": "ML-KEM",
+      "start": 12.24,
+      "end": 12.78,
+      "match": "approx",
+      "heard": "MLChem"
+    },
+    {
+      "word": "and",
+      "start": 12.78,
+      "end": 12.96,
+      "match": "exact"
+    },
+    {
+      "word": "ML-DSA",
+      "start": 12.96,
+      "end": 13.52,
+      "match": "exact"
+    },
+    {
+      "word": "sit",
+      "start": 13.52,
+      "end": 13.86,
+      "match": "exact"
+    },
+    {
+      "word": "right",
+      "start": 13.86,
+      "end": 14.08,
+      "match": "exact"
+    },
+    {
+      "word": "in",
+      "start": 14.08,
+      "end": 14.24,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 14.24,
+      "end": 14.28,
+      "match": "exact"
+    },
+    {
+      "word": "sweet",
+      "start": 14.28,
+      "end": 14.48,
+      "match": "exact"
+    },
+    {
+      "word": "spot,",
+      "start": 14.48,
+      "end": 14.7,
+      "match": "exact"
+    },
+    {
+      "word": "around",
+      "start": 14.9,
+      "end": 15.28,
+      "match": "exact"
+    },
+    {
+      "word": "one",
+      "start": 15.28,
+      "end": 15.58,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 15.58,
+      "end": 15.58,
+      "match": "interpolated",
+      "heard": ""
+    },
+    {
+      "word": "three",
+      "start": 15.58,
+      "end": 15.84,
+      "match": "exact"
+    },
+    {
+      "word": "kilobytes",
+      "start": 15.84,
+      "end": 16.36,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 16.36,
+      "end": 16.54,
+      "match": "exact"
+    },
+    {
+      "word": "blazingly",
+      "start": 16.54,
+      "end": 17.02,
+      "match": "exact"
+    },
+    {
+      "word": "fast.",
+      "start": 17.02,
+      "end": 17.2,
+      "match": "exact"
+    },
+    {
+      "word": "HQC",
+      "start": 18.1,
+      "end": 18.64,
+      "match": "exact"
+    },
+    {
+      "word": "trades",
+      "start": 18.64,
+      "end": 18.96,
+      "match": "exact"
+    },
+    {
+      "word": "slightly",
+      "start": 18.96,
+      "end": 19.16,
+      "match": "exact"
+    },
+    {
+      "word": "larger",
+      "start": 19.16,
+      "end": 19.5,
+      "match": "exact"
+    },
+    {
+      "word": "payloads",
+      "start": 19.5,
+      "end": 20.08,
+      "match": "exact"
+    },
+    {
+      "word": "for",
+      "start": 20.08,
+      "end": 20.14,
+      "match": "exact"
+    },
+    {
+      "word": "non-lattice",
+      "start": 20.14,
+      "end": 20.58,
+      "match": "exact"
+    },
+    {
+      "word": "independence.",
+      "start": 20.58,
+      "end": 20.78,
+      "match": "exact"
+    },
+    {
+      "word": "Classic",
+      "start": 21.56,
+      "end": 22.1,
+      "match": "exact"
+    },
+    {
+      "word": "McEliece",
+      "start": 22.1,
+      "end": 22.58,
+      "match": "approx",
+      "heard": "McElyse"
+    },
+    {
+      "word": "offers",
+      "start": 22.58,
+      "end": 22.82,
+      "match": "exact"
+    },
+    {
+      "word": "fifty",
+      "start": 22.82,
+      "end": 23.18,
+      "match": "exact"
+    },
+    {
+      "word": "years",
+      "start": 23.18,
+      "end": 23.42,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 23.42,
+      "end": 23.58,
+      "match": "exact"
+    },
+    {
+      "word": "confidence",
+      "start": 23.58,
+      "end": 23.9,
+      "match": "exact"
+    },
+    {
+      "word": "at",
+      "start": 23.9,
+      "end": 24.2,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 24.2,
+      "end": 24.24,
+      "match": "exact"
+    },
+    {
+      "word": "cost",
+      "start": 24.24,
+      "end": 24.52,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 24.52,
+      "end": 24.66,
+      "match": "exact"
+    },
+    {
+      "word": "massive",
+      "start": 24.66,
+      "end": 24.84,
+      "match": "exact"
+    },
+    {
+      "word": "public",
+      "start": 24.84,
+      "end": 25.14,
+      "match": "exact"
+    },
+    {
+      "word": "keys.",
+      "start": 25.14,
+      "end": 25.5,
+      "match": "exact"
+    },
+    {
+      "word": "And",
+      "start": 25.5,
+      "end": 26.2,
+      "match": "exact"
+    },
+    {
+      "word": "SLH-DSA",
+      "start": 26.2,
+      "end": 27.02,
+      "match": "exact"
+    },
+    {
+      "word": "flips",
+      "start": 27.02,
+      "end": 27.32,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 27.32,
+      "end": 27.54,
+      "match": "exact"
+    },
+    {
+      "word": "script",
+      "start": 27.54,
+      "end": 27.7,
+      "match": "exact"
+    },
+    {
+      "word": "completely",
+      "start": 27.7,
+      "end": 28.06,
+      "match": "exact"
+    },
+    {
+      "word": "with",
+      "start": 28.06,
+      "end": 28.32,
+      "match": "exact"
+    },
+    {
+      "word": "tiny",
+      "start": 28.32,
+      "end": 28.54,
+      "match": "exact"
+    },
+    {
+      "word": "keys",
+      "start": 28.54,
+      "end": 28.86,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 28.86,
+      "end": 29.02,
+      "match": "exact"
+    },
+    {
+      "word": "hefty,",
+      "start": 29.02,
+      "end": 29.4,
+      "match": "exact"
+    },
+    {
+      "word": "rock-solid",
+      "start": 29.4,
+      "end": 29.9,
+      "match": "exact"
+    },
+    {
+      "word": "signatures.",
+      "start": 29.9,
+      "end": 30.06,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "Put",
+      "start": 0.0,
+      "end": 0.24
+    },
+    {
+      "word": "all",
+      "start": 0.24,
+      "end": 0.5
+    },
+    {
+      "word": "of",
+      "start": 0.5,
+      "end": 0.7
+    },
+    {
+      "word": "these",
+      "start": 0.7,
+      "end": 0.84
+    },
+    {
+      "word": "families",
+      "start": 0.84,
+      "end": 1.2
+    },
+    {
+      "word": "side",
+      "start": 1.2,
+      "end": 1.46
+    },
+    {
+      "word": "by",
+      "start": 1.46,
+      "end": 1.6
+    },
+    {
+      "word": "side,",
+      "start": 1.6,
+      "end": 1.92
+    },
+    {
+      "word": "and",
+      "start": 2.02,
+      "end": 2.42
+    },
+    {
+      "word": "you",
+      "start": 2.42,
+      "end": 2.5
+    },
+    {
+      "word": "immediately",
+      "start": 2.5,
+      "end": 2.84
+    },
+    {
+      "word": "see",
+      "start": 2.84,
+      "end": 3.26
+    },
+    {
+      "word": "why",
+      "start": 3.26,
+      "end": 3.48
+    },
+    {
+      "word": "no",
+      "start": 3.48,
+      "end": 3.64
+    },
+    {
+      "word": "single",
+      "start": 3.64,
+      "end": 3.94
+    },
+    {
+      "word": "algorithm",
+      "start": 3.94,
+      "end": 4.26
+    },
+    {
+      "word": "wins",
+      "start": 4.26,
+      "end": 4.58
+    },
+    {
+      "word": "every",
+      "start": 4.58,
+      "end": 4.84
+    },
+    {
+      "word": "category.",
+      "start": 4.84,
+      "end": 5.24
+    },
+    {
+      "word": "Classical",
+      "start": 5.92,
+      "end": 6.42
+    },
+    {
+      "word": "elliptic",
+      "start": 6.42,
+      "end": 6.8
+    },
+    {
+      "word": "curves",
+      "start": 6.8,
+      "end": 7.04
+    },
+    {
+      "word": "sit",
+      "start": 7.04,
+      "end": 7.32
+    },
+    {
+      "word": "off",
+      "start": 7.32,
+      "end": 7.46
+    },
+    {
+      "word": "in",
+      "start": 7.46,
+      "end": 7.62
+    },
+    {
+      "word": "their",
+      "start": 7.62,
+      "end": 7.72
+    },
+    {
+      "word": "own",
+      "start": 7.72,
+      "end": 7.88
+    },
+    {
+      "word": "corner",
+      "start": 7.88,
+      "end": 8.2
+    },
+    {
+      "word": "with",
+      "start": 8.2,
+      "end": 8.38
+    },
+    {
+      "word": "32",
+      "start": 8.38,
+      "end": 8.68
+    },
+    {
+      "word": "-byte",
+      "start": 8.68,
+      "end": 8.98
+    },
+    {
+      "word": "keys,",
+      "start": 8.98,
+      "end": 9.24
+    },
+    {
+      "word": "gorgeous",
+      "start": 9.46,
+      "end": 9.86
+    },
+    {
+      "word": "until",
+      "start": 9.86,
+      "end": 10.16
+    },
+    {
+      "word": "a",
+      "start": 10.16,
+      "end": 10.32
+    },
+    {
+      "word": "quantum",
+      "start": 10.32,
+      "end": 10.54
+    },
+    {
+      "word": "computer",
+      "start": 10.54,
+      "end": 10.94
+    },
+    {
+      "word": "erases",
+      "start": 10.94,
+      "end": 11.34
+    },
+    {
+      "word": "them.",
+      "start": 11.34,
+      "end": 11.56
+    },
+    {
+      "word": "MLChem",
+      "start": 12.24,
+      "end": 12.78
+    },
+    {
+      "word": "and",
+      "start": 12.78,
+      "end": 12.96
+    },
+    {
+      "word": "MLDSA",
+      "start": 12.96,
+      "end": 13.52
+    },
+    {
+      "word": "sit",
+      "start": 13.52,
+      "end": 13.86
+    },
+    {
+      "word": "right",
+      "start": 13.86,
+      "end": 14.08
+    },
+    {
+      "word": "in",
+      "start": 14.08,
+      "end": 14.24
+    },
+    {
+      "word": "the",
+      "start": 14.24,
+      "end": 14.28
+    },
+    {
+      "word": "sweet",
+      "start": 14.28,
+      "end": 14.48
+    },
+    {
+      "word": "spot,",
+      "start": 14.48,
+      "end": 14.7
+    },
+    {
+      "word": "around",
+      "start": 14.9,
+      "end": 15.28
+    },
+    {
+      "word": "1",
+      "start": 15.28,
+      "end": 15.58
+    },
+    {
+      "word": "-3",
+      "start": 15.58,
+      "end": 15.84
+    },
+    {
+      "word": "kilobytes",
+      "start": 15.84,
+      "end": 16.36
+    },
+    {
+      "word": "and",
+      "start": 16.36,
+      "end": 16.54
+    },
+    {
+      "word": "blazingly",
+      "start": 16.54,
+      "end": 17.02
+    },
+    {
+      "word": "fast.",
+      "start": 17.02,
+      "end": 17.2
+    },
+    {
+      "word": "HQC",
+      "start": 18.1,
+      "end": 18.64
+    },
+    {
+      "word": "trades",
+      "start": 18.64,
+      "end": 18.96
+    },
+    {
+      "word": "slightly",
+      "start": 18.96,
+      "end": 19.16
+    },
+    {
+      "word": "larger",
+      "start": 19.16,
+      "end": 19.5
+    },
+    {
+      "word": "payloads",
+      "start": 19.5,
+      "end": 20.08
+    },
+    {
+      "word": "for",
+      "start": 20.08,
+      "end": 20.14
+    },
+    {
+      "word": "non",
+      "start": 20.14,
+      "end": 20.3
+    },
+    {
+      "word": "-lattice",
+      "start": 20.3,
+      "end": 20.58
+    },
+    {
+      "word": "independence.",
+      "start": 20.58,
+      "end": 20.78
+    },
+    {
+      "word": "Classic",
+      "start": 21.56,
+      "end": 22.1
+    },
+    {
+      "word": "McElyse",
+      "start": 22.1,
+      "end": 22.58
+    },
+    {
+      "word": "offers",
+      "start": 22.58,
+      "end": 22.82
+    },
+    {
+      "word": "50",
+      "start": 22.82,
+      "end": 23.18
+    },
+    {
+      "word": "years",
+      "start": 23.18,
+      "end": 23.42
+    },
+    {
+      "word": "of",
+      "start": 23.42,
+      "end": 23.58
+    },
+    {
+      "word": "confidence",
+      "start": 23.58,
+      "end": 23.9
+    },
+    {
+      "word": "at",
+      "start": 23.9,
+      "end": 24.2
+    },
+    {
+      "word": "the",
+      "start": 24.2,
+      "end": 24.24
+    },
+    {
+      "word": "cost",
+      "start": 24.24,
+      "end": 24.52
+    },
+    {
+      "word": "of",
+      "start": 24.52,
+      "end": 24.66
+    },
+    {
+      "word": "massive",
+      "start": 24.66,
+      "end": 24.84
+    },
+    {
+      "word": "public",
+      "start": 24.84,
+      "end": 25.14
+    },
+    {
+      "word": "keys.",
+      "start": 25.14,
+      "end": 25.5
+    },
+    {
+      "word": "and",
+      "start": 25.5,
+      "end": 26.2
+    },
+    {
+      "word": "SLH",
+      "start": 26.2,
+      "end": 26.72
+    },
+    {
+      "word": "DSA",
+      "start": 26.72,
+      "end": 27.02
+    },
+    {
+      "word": "flips",
+      "start": 27.02,
+      "end": 27.32
+    },
+    {
+      "word": "the",
+      "start": 27.32,
+      "end": 27.54
+    },
+    {
+      "word": "script",
+      "start": 27.54,
+      "end": 27.7
+    },
+    {
+      "word": "completely",
+      "start": 27.7,
+      "end": 28.06
+    },
+    {
+      "word": "with",
+      "start": 28.06,
+      "end": 28.32
+    },
+    {
+      "word": "tiny",
+      "start": 28.32,
+      "end": 28.54
+    },
+    {
+      "word": "keys",
+      "start": 28.54,
+      "end": 28.86
+    },
+    {
+      "word": "and",
+      "start": 28.86,
+      "end": 29.02
+    },
+    {
+      "word": "hefty",
+      "start": 29.02,
+      "end": 29.4
+    },
+    {
+      "word": "rock",
+      "start": 29.4,
+      "end": 29.56
+    },
+    {
+      "word": "-solid",
+      "start": 29.56,
+      "end": 29.9
+    },
+    {
+      "word": "signatures.",
+      "start": 29.9,
+      "end": 30.06
+    }
+  ]
+}

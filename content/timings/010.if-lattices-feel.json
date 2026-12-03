@@ -1,0 +1,946 @@
+{
+  "audio": "010.if-lattices-feel.mp3",
+  "paragraph": 10,
+  "text": "If lattices feel too clever for comfort, hash-based signatures go the opposite direction. They rely on zero exotic algebra, no lattices, no elliptic curves, just a plain cryptographic hash function like SHA two fifty six. The core idea dates back to nineteen seventy nine. Generate random secret values, hash each one down a one-way chain, and publish the final endpoints as your public key. To sign a message, reveal intermediate links along those chains. Anyone can hash forward to verify, yet nobody can invert backward.",
+  "transcript": "If lattices feel too clever for comfort, hash-based signatures go the opposite direction. They rely on zero exotic algebra, no lattices, no elliptic curves, just a plain cryptographic hash function like SHA-256. The core idea dates back to 1979. Generate random secret values, hash each one down a one-way chain, and publish the final endpoints as your public key. To sign a message, reveal intermediate links along those chains. Anyone can hash forward to verify, yet nobody can invert backward.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 0
+    }
+  ],
+  "duration": 28.0,
+  "failed_words": 0,
+  "failures": [],
+  "extra_heard": [],
+  "words": [
+    {
+      "word": "If",
+      "start": 0.0,
+      "end": 0.32,
+      "match": "exact"
+    },
+    {
+      "word": "lattices",
+      "start": 0.32,
+      "end": 0.64,
+      "match": "exact"
+    },
+    {
+      "word": "feel",
+      "start": 0.64,
+      "end": 0.88,
+      "match": "exact"
+    },
+    {
+      "word": "too",
+      "start": 0.88,
+      "end": 1.06,
+      "match": "exact"
+    },
+    {
+      "word": "clever",
+      "start": 1.06,
+      "end": 1.42,
+      "match": "exact"
+    },
+    {
+      "word": "for",
+      "start": 1.42,
+      "end": 1.58,
+      "match": "exact"
+    },
+    {
+      "word": "comfort,",
+      "start": 1.58,
+      "end": 1.92,
+      "match": "exact"
+    },
+    {
+      "word": "hash-based",
+      "start": 2.18,
+      "end": 2.84,
+      "match": "exact"
+    },
+    {
+      "word": "signatures",
+      "start": 2.84,
+      "end": 3.18,
+      "match": "exact"
+    },
+    {
+      "word": "go",
+      "start": 3.18,
+      "end": 3.5,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 3.5,
+      "end": 3.6,
+      "match": "exact"
+    },
+    {
+      "word": "opposite",
+      "start": 3.6,
+      "end": 3.9,
+      "match": "exact"
+    },
+    {
+      "word": "direction.",
+      "start": 3.9,
+      "end": 4.2,
+      "match": "exact"
+    },
+    {
+      "word": "They",
+      "start": 4.6,
+      "end": 5.08,
+      "match": "exact"
+    },
+    {
+      "word": "rely",
+      "start": 5.08,
+      "end": 5.28,
+      "match": "exact"
+    },
+    {
+      "word": "on",
+      "start": 5.28,
+      "end": 5.56,
+      "match": "exact"
+    },
+    {
+      "word": "zero",
+      "start": 5.56,
+      "end": 5.76,
+      "match": "exact"
+    },
+    {
+      "word": "exotic",
+      "start": 5.76,
+      "end": 6.14,
+      "match": "exact"
+    },
+    {
+      "word": "algebra,",
+      "start": 6.14,
+      "end": 6.52,
+      "match": "exact"
+    },
+    {
+      "word": "no",
+      "start": 6.72,
+      "end": 6.88,
+      "match": "exact"
+    },
+    {
+      "word": "lattices,",
+      "start": 6.88,
+      "end": 7.3,
+      "match": "exact"
+    },
+    {
+      "word": "no",
+      "start": 7.46,
+      "end": 7.62,
+      "match": "exact"
+    },
+    {
+      "word": "elliptic",
+      "start": 7.62,
+      "end": 8.02,
+      "match": "exact"
+    },
+    {
+      "word": "curves,",
+      "start": 8.02,
+      "end": 8.28,
+      "match": "exact"
+    },
+    {
+      "word": "just",
+      "start": 8.46,
+      "end": 8.62,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 8.62,
+      "end": 8.76,
+      "match": "exact"
+    },
+    {
+      "word": "plain",
+      "start": 8.76,
+      "end": 8.98,
+      "match": "exact"
+    },
+    {
+      "word": "cryptographic",
+      "start": 8.98,
+      "end": 9.6,
+      "match": "exact"
+    },
+    {
+      "word": "hash",
+      "start": 9.6,
+      "end": 9.84,
+      "match": "exact"
+    },
+    {
+      "word": "function",
+      "start": 9.84,
+      "end": 10.06,
+      "match": "exact"
+    },
+    {
+      "word": "like",
+      "start": 10.06,
+      "end": 10.42,
+      "match": "exact"
+    },
+    {
+      "word": "SHA",
+      "start": 10.42,
+      "end": 10.82,
+      "match": "exact"
+    },
+    {
+      "word": "two",
+      "start": 10.82,
+      "end": 10.995,
+      "match": "exact"
+    },
+    {
+      "word": "fifty",
+      "start": 10.995,
+      "end": 11.345,
+      "match": "exact"
+    },
+    {
+      "word": "six.",
+      "start": 11.345,
+      "end": 11.52,
+      "match": "exact"
+    },
+    {
+      "word": "The",
+      "start": 12.1,
+      "end": 12.58,
+      "match": "exact"
+    },
+    {
+      "word": "core",
+      "start": 12.58,
+      "end": 12.76,
+      "match": "exact"
+    },
+    {
+      "word": "idea",
+      "start": 12.76,
+      "end": 13.0,
+      "match": "exact"
+    },
+    {
+      "word": "dates",
+      "start": 13.0,
+      "end": 13.26,
+      "match": "exact"
+    },
+    {
+      "word": "back",
+      "start": 13.26,
+      "end": 13.48,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 13.48,
+      "end": 13.66,
+      "match": "exact"
+    },
+    {
+      "word": "nineteen",
+      "start": 13.66,
+      "end": 13.828,
+      "match": "exact"
+    },
+    {
+      "word": "seventy",
+      "start": 13.828,
+      "end": 13.996,
+      "match": "exact"
+    },
+    {
+      "word": "nine.",
+      "start": 13.996,
+      "end": 14.08,
+      "match": "exact"
+    },
+    {
+      "word": "Generate",
+      "start": 14.94,
+      "end": 15.42,
+      "match": "exact"
+    },
+    {
+      "word": "random",
+      "start": 15.42,
+      "end": 15.66,
+      "match": "exact"
+    },
+    {
+      "word": "secret",
+      "start": 15.66,
+      "end": 15.9,
+      "match": "exact"
+    },
+    {
+      "word": "values,",
+      "start": 15.9,
+      "end": 16.26,
+      "match": "exact"
+    },
+    {
+      "word": "hash",
+      "start": 16.52,
+      "end": 16.66,
+      "match": "exact"
+    },
+    {
+      "word": "each",
+      "start": 16.66,
+      "end": 16.9,
+      "match": "exact"
+    },
+    {
+      "word": "one",
+      "start": 16.9,
+      "end": 17.1,
+      "match": "exact"
+    },
+    {
+      "word": "down",
+      "start": 17.1,
+      "end": 17.36,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 17.36,
+      "end": 17.52,
+      "match": "exact"
+    },
+    {
+      "word": "one-way",
+      "start": 17.52,
+      "end": 17.8,
+      "match": "exact"
+    },
+    {
+      "word": "chain,",
+      "start": 17.8,
+      "end": 18.04,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 18.24,
+      "end": 18.58,
+      "match": "exact"
+    },
+    {
+      "word": "publish",
+      "start": 18.58,
+      "end": 18.82,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 18.82,
+      "end": 19.0,
+      "match": "exact"
+    },
+    {
+      "word": "final",
+      "start": 19.0,
+      "end": 19.24,
+      "match": "exact"
+    },
+    {
+      "word": "endpoints",
+      "start": 19.24,
+      "end": 19.66,
+      "match": "exact"
+    },
+    {
+      "word": "as",
+      "start": 19.66,
+      "end": 19.84,
+      "match": "exact"
+    },
+    {
+      "word": "your",
+      "start": 19.84,
+      "end": 19.94,
+      "match": "exact"
+    },
+    {
+      "word": "public",
+      "start": 19.94,
+      "end": 20.18,
+      "match": "exact"
+    },
+    {
+      "word": "key.",
+      "start": 20.18,
+      "end": 20.42,
+      "match": "exact"
+    },
+    {
+      "word": "To",
+      "start": 20.72,
+      "end": 21.2,
+      "match": "exact"
+    },
+    {
+      "word": "sign",
+      "start": 21.2,
+      "end": 21.36,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 21.36,
+      "end": 21.52,
+      "match": "exact"
+    },
+    {
+      "word": "message,",
+      "start": 21.52,
+      "end": 21.76,
+      "match": "exact"
+    },
+    {
+      "word": "reveal",
+      "start": 21.94,
+      "end": 22.16,
+      "match": "exact"
+    },
+    {
+      "word": "intermediate",
+      "start": 22.16,
+      "end": 22.6,
+      "match": "exact"
+    },
+    {
+      "word": "links",
+      "start": 22.6,
+      "end": 23.02,
+      "match": "exact"
+    },
+    {
+      "word": "along",
+      "start": 23.02,
+      "end": 23.28,
+      "match": "exact"
+    },
+    {
+      "word": "those",
+      "start": 23.28,
+      "end": 23.54,
+      "match": "exact"
+    },
+    {
+      "word": "chains.",
+      "start": 23.54,
+      "end": 23.82,
+      "match": "exact"
+    },
+    {
+      "word": "Anyone",
+      "start": 24.22,
+      "end": 24.66,
+      "match": "exact"
+    },
+    {
+      "word": "can",
+      "start": 24.66,
+      "end": 24.94,
+      "match": "exact"
+    },
+    {
+      "word": "hash",
+      "start": 24.94,
+      "end": 25.16,
+      "match": "exact"
+    },
+    {
+      "word": "forward",
+      "start": 25.16,
+      "end": 25.44,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 25.44,
+      "end": 25.66,
+      "match": "exact"
+    },
+    {
+      "word": "verify,",
+      "start": 25.66,
+      "end": 25.9,
+      "match": "exact"
+    },
+    {
+      "word": "yet",
+      "start": 26.18,
+      "end": 26.48,
+      "match": "exact"
+    },
+    {
+      "word": "nobody",
+      "start": 26.48,
+      "end": 26.74,
+      "match": "exact"
+    },
+    {
+      "word": "can",
+      "start": 26.74,
+      "end": 26.94,
+      "match": "exact"
+    },
+    {
+      "word": "invert",
+      "start": 26.94,
+      "end": 27.2,
+      "match": "exact"
+    },
+    {
+      "word": "backward.",
+      "start": 27.2,
+      "end": 27.52,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "If",
+      "start": 0.0,
+      "end": 0.32
+    },
+    {
+      "word": "lattices",
+      "start": 0.32,
+      "end": 0.64
+    },
+    {
+      "word": "feel",
+      "start": 0.64,
+      "end": 0.88
+    },
+    {
+      "word": "too",
+      "start": 0.88,
+      "end": 1.06
+    },
+    {
+      "word": "clever",
+      "start": 1.06,
+      "end": 1.42
+    },
+    {
+      "word": "for",
+      "start": 1.42,
+      "end": 1.58
+    },
+    {
+      "word": "comfort,",
+      "start": 1.58,
+      "end": 1.92
+    },
+    {
+      "word": "hash",
+      "start": 2.18,
+      "end": 2.64
+    },
+    {
+      "word": "-based",
+      "start": 2.64,
+      "end": 2.84
+    },
+    {
+      "word": "signatures",
+      "start": 2.84,
+      "end": 3.18
+    },
+    {
+      "word": "go",
+      "start": 3.18,
+      "end": 3.5
+    },
+    {
+      "word": "the",
+      "start": 3.5,
+      "end": 3.6
+    },
+    {
+      "word": "opposite",
+      "start": 3.6,
+      "end": 3.9
+    },
+    {
+      "word": "direction.",
+      "start": 3.9,
+      "end": 4.2
+    },
+    {
+      "word": "They",
+      "start": 4.6,
+      "end": 5.08
+    },
+    {
+      "word": "rely",
+      "start": 5.08,
+      "end": 5.28
+    },
+    {
+      "word": "on",
+      "start": 5.28,
+      "end": 5.56
+    },
+    {
+      "word": "zero",
+      "start": 5.56,
+      "end": 5.76
+    },
+    {
+      "word": "exotic",
+      "start": 5.76,
+      "end": 6.14
+    },
+    {
+      "word": "algebra,",
+      "start": 6.14,
+      "end": 6.52
+    },
+    {
+      "word": "no",
+      "start": 6.72,
+      "end": 6.88
+    },
+    {
+      "word": "lattices,",
+      "start": 6.88,
+      "end": 7.3
+    },
+    {
+      "word": "no",
+      "start": 7.46,
+      "end": 7.62
+    },
+    {
+      "word": "elliptic",
+      "start": 7.62,
+      "end": 8.02
+    },
+    {
+      "word": "curves,",
+      "start": 8.02,
+      "end": 8.28
+    },
+    {
+      "word": "just",
+      "start": 8.46,
+      "end": 8.62
+    },
+    {
+      "word": "a",
+      "start": 8.62,
+      "end": 8.76
+    },
+    {
+      "word": "plain",
+      "start": 8.76,
+      "end": 8.98
+    },
+    {
+      "word": "cryptographic",
+      "start": 8.98,
+      "end": 9.6
+    },
+    {
+      "word": "hash",
+      "start": 9.6,
+      "end": 9.84
+    },
+    {
+      "word": "function",
+      "start": 9.84,
+      "end": 10.06
+    },
+    {
+      "word": "like",
+      "start": 10.06,
+      "end": 10.42
+    },
+    {
+      "word": "SHA",
+      "start": 10.42,
+      "end": 10.82
+    },
+    {
+      "word": "-256.",
+      "start": 10.82,
+      "end": 11.52
+    },
+    {
+      "word": "The",
+      "start": 12.1,
+      "end": 12.58
+    },
+    {
+      "word": "core",
+      "start": 12.58,
+      "end": 12.76
+    },
+    {
+      "word": "idea",
+      "start": 12.76,
+      "end": 13.0
+    },
+    {
+      "word": "dates",
+      "start": 13.0,
+      "end": 13.26
+    },
+    {
+      "word": "back",
+      "start": 13.26,
+      "end": 13.48
+    },
+    {
+      "word": "to",
+      "start": 13.48,
+      "end": 13.66
+    },
+    {
+      "word": "1979.",
+      "start": 13.66,
+      "end": 14.08
+    },
+    {
+      "word": "Generate",
+      "start": 14.94,
+      "end": 15.42
+    },
+    {
+      "word": "random",
+      "start": 15.42,
+      "end": 15.66
+    },
+    {
+      "word": "secret",
+      "start": 15.66,
+      "end": 15.9
+    },
+    {
+      "word": "values,",
+      "start": 15.9,
+      "end": 16.26
+    },
+    {
+      "word": "hash",
+      "start": 16.52,
+      "end": 16.66
+    },
+    {
+      "word": "each",
+      "start": 16.66,
+      "end": 16.9
+    },
+    {
+      "word": "one",
+      "start": 16.9,
+      "end": 17.1
+    },
+    {
+      "word": "down",
+      "start": 17.1,
+      "end": 17.36
+    },
+    {
+      "word": "a",
+      "start": 17.36,
+      "end": 17.52
+    },
+    {
+      "word": "one",
+      "start": 17.52,
+      "end": 17.7
+    },
+    {
+      "word": "-way",
+      "start": 17.7,
+      "end": 17.8
+    },
+    {
+      "word": "chain,",
+      "start": 17.8,
+      "end": 18.04
+    },
+    {
+      "word": "and",
+      "start": 18.24,
+      "end": 18.58
+    },
+    {
+      "word": "publish",
+      "start": 18.58,
+      "end": 18.82
+    },
+    {
+      "word": "the",
+      "start": 18.82,
+      "end": 19.0
+    },
+    {
+      "word": "final",
+      "start": 19.0,
+      "end": 19.24
+    },
+    {
+      "word": "endpoints",
+      "start": 19.24,
+      "end": 19.66
+    },
+    {
+      "word": "as",
+      "start": 19.66,
+      "end": 19.84
+    },
+    {
+      "word": "your",
+      "start": 19.84,
+      "end": 19.94
+    },
+    {
+      "word": "public",
+      "start": 19.94,
+      "end": 20.18
+    },
+    {
+      "word": "key.",
+      "start": 20.18,
+      "end": 20.42
+    },
+    {
+      "word": "To",
+      "start": 20.72,
+      "end": 21.2
+    },
+    {
+      "word": "sign",
+      "start": 21.2,
+      "end": 21.36
+    },
+    {
+      "word": "a",
+      "start": 21.36,
+      "end": 21.52
+    },
+    {
+      "word": "message,",
+      "start": 21.52,
+      "end": 21.76
+    },
+    {
+      "word": "reveal",
+      "start": 21.94,
+      "end": 22.16
+    },
+    {
+      "word": "intermediate",
+      "start": 22.16,
+      "end": 22.6
+    },
+    {
+      "word": "links",
+      "start": 22.6,
+      "end": 23.02
+    },
+    {
+      "word": "along",
+      "start": 23.02,
+      "end": 23.28
+    },
+    {
+      "word": "those",
+      "start": 23.28,
+      "end": 23.54
+    },
+    {
+      "word": "chains.",
+      "start": 23.54,
+      "end": 23.82
+    },
+    {
+      "word": "Anyone",
+      "start": 24.22,
+      "end": 24.66
+    },
+    {
+      "word": "can",
+      "start": 24.66,
+      "end": 24.94
+    },
+    {
+      "word": "hash",
+      "start": 24.94,
+      "end": 25.16
+    },
+    {
+      "word": "forward",
+      "start": 25.16,
+      "end": 25.44
+    },
+    {
+      "word": "to",
+      "start": 25.44,
+      "end": 25.66
+    },
+    {
+      "word": "verify,",
+      "start": 25.66,
+      "end": 25.9
+    },
+    {
+      "word": "yet",
+      "start": 26.18,
+      "end": 26.48
+    },
+    {
+      "word": "nobody",
+      "start": 26.48,
+      "end": 26.74
+    },
+    {
+      "word": "can",
+      "start": 26.74,
+      "end": 26.94
+    },
+    {
+      "word": "invert",
+      "start": 26.94,
+      "end": 27.2
+    },
+    {
+      "word": "backward.",
+      "start": 27.2,
+      "end": 27.52
+    }
+  ]
+}

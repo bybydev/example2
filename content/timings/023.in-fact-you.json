@@ -1,0 +1,1024 @@
+{
+  "audio": "023.in-fact-you.mp3",
+  "paragraph": 23,
+  "text": "In fact, you are probably already using post-quantum cryptography without noticing. Chrome and Cloudflare already negotiate hybrid ML-KEM over TLS for a massive share of global web traffic, while Apple's iMessage and Signal protect private chats with post-quantum protocols of their own. Larger keys and signatures still create real headaches for certificate chains and older network gear, which is why modern teams focus on crypto-agility, designing systems so algorithms can be swapped cleanly whenever the math shifts. The harvest clock is ticking, yet the mathematical replacement is already live.",
+  "transcript": "In fact, you are probably already using post-quantum cryptography without noticing. Chrome and Cloudflare already negotiate hybrid MLChem over TLS for a massive share of global web traffic, while Apple's iMessage and Signal protect private chats with post-quantum protocols of their own. Larger keys and signatures still create real headaches for certificate chains and older network gear, which is why modern teams focus on crypto agility. Designing systems so algorithms can be swapped cleanly whenever the math shifts. The harvest clock is ticking, yet the mathematical replacement is already live.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 1
+    }
+  ],
+  "duration": 31.76,
+  "failed_words": 1,
+  "failures": [
+    {
+      "index": 17,
+      "word": "ML-KEM",
+      "match": "approx",
+      "heard": "MLChem",
+      "start": 6.82
+    }
+  ],
+  "extra_heard": [],
+  "words": [
+    {
+      "word": "In",
+      "start": 0.0,
+      "end": 0.3,
+      "match": "exact"
+    },
+    {
+      "word": "fact,",
+      "start": 0.3,
+      "end": 0.58,
+      "match": "exact"
+    },
+    {
+      "word": "you",
+      "start": 0.58,
+      "end": 0.72,
+      "match": "exact"
+    },
+    {
+      "word": "are",
+      "start": 0.72,
+      "end": 0.8,
+      "match": "exact"
+    },
+    {
+      "word": "probably",
+      "start": 0.8,
+      "end": 1.08,
+      "match": "exact"
+    },
+    {
+      "word": "already",
+      "start": 1.08,
+      "end": 1.48,
+      "match": "exact"
+    },
+    {
+      "word": "using",
+      "start": 1.48,
+      "end": 1.9,
+      "match": "exact"
+    },
+    {
+      "word": "post-quantum",
+      "start": 1.9,
+      "end": 2.56,
+      "match": "exact"
+    },
+    {
+      "word": "cryptography",
+      "start": 2.56,
+      "end": 3.06,
+      "match": "exact"
+    },
+    {
+      "word": "without",
+      "start": 3.06,
+      "end": 3.36,
+      "match": "exact"
+    },
+    {
+      "word": "noticing.",
+      "start": 3.36,
+      "end": 3.76,
+      "match": "exact"
+    },
+    {
+      "word": "Chrome",
+      "start": 4.36,
+      "end": 4.92,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 4.92,
+      "end": 5.1,
+      "match": "exact"
+    },
+    {
+      "word": "Cloudflare",
+      "start": 5.1,
+      "end": 5.58,
+      "match": "exact"
+    },
+    {
+      "word": "already",
+      "start": 5.58,
+      "end": 5.9,
+      "match": "exact"
+    },
+    {
+      "word": "negotiate",
+      "start": 5.9,
+      "end": 6.44,
+      "match": "exact"
+    },
+    {
+      "word": "hybrid",
+      "start": 6.44,
+      "end": 6.82,
+      "match": "exact"
+    },
+    {
+      "word": "ML-KEM",
+      "start": 6.82,
+      "end": 7.44,
+      "match": "approx",
+      "heard": "MLChem"
+    },
+    {
+      "word": "over",
+      "start": 7.44,
+      "end": 7.62,
+      "match": "exact"
+    },
+    {
+      "word": "TLS",
+      "start": 7.62,
+      "end": 8.06,
+      "match": "exact"
+    },
+    {
+      "word": "for",
+      "start": 8.06,
+      "end": 8.32,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 8.32,
+      "end": 8.44,
+      "match": "exact"
+    },
+    {
+      "word": "massive",
+      "start": 8.44,
+      "end": 8.72,
+      "match": "exact"
+    },
+    {
+      "word": "share",
+      "start": 8.72,
+      "end": 9.0,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 9.0,
+      "end": 9.2,
+      "match": "exact"
+    },
+    {
+      "word": "global",
+      "start": 9.2,
+      "end": 9.36,
+      "match": "exact"
+    },
+    {
+      "word": "web",
+      "start": 9.36,
+      "end": 9.62,
+      "match": "exact"
+    },
+    {
+      "word": "traffic,",
+      "start": 9.62,
+      "end": 9.96,
+      "match": "exact"
+    },
+    {
+      "word": "while",
+      "start": 10.16,
+      "end": 10.6,
+      "match": "exact"
+    },
+    {
+      "word": "Apple's",
+      "start": 10.6,
+      "end": 11.0,
+      "match": "exact"
+    },
+    {
+      "word": "iMessage",
+      "start": 11.0,
+      "end": 11.48,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 11.48,
+      "end": 11.64,
+      "match": "exact"
+    },
+    {
+      "word": "Signal",
+      "start": 11.64,
+      "end": 11.94,
+      "match": "exact"
+    },
+    {
+      "word": "protect",
+      "start": 11.94,
+      "end": 12.2,
+      "match": "exact"
+    },
+    {
+      "word": "private",
+      "start": 12.2,
+      "end": 12.62,
+      "match": "exact"
+    },
+    {
+      "word": "chats",
+      "start": 12.62,
+      "end": 12.94,
+      "match": "exact"
+    },
+    {
+      "word": "with",
+      "start": 12.94,
+      "end": 13.18,
+      "match": "exact"
+    },
+    {
+      "word": "post-quantum",
+      "start": 13.18,
+      "end": 13.76,
+      "match": "exact"
+    },
+    {
+      "word": "protocols",
+      "start": 13.76,
+      "end": 14.0,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 14.0,
+      "end": 14.4,
+      "match": "exact"
+    },
+    {
+      "word": "their",
+      "start": 14.4,
+      "end": 14.52,
+      "match": "exact"
+    },
+    {
+      "word": "own.",
+      "start": 14.52,
+      "end": 14.76,
+      "match": "exact"
+    },
+    {
+      "word": "Larger",
+      "start": 15.48,
+      "end": 16.04,
+      "match": "exact"
+    },
+    {
+      "word": "keys",
+      "start": 16.04,
+      "end": 16.24,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 16.24,
+      "end": 16.44,
+      "match": "exact"
+    },
+    {
+      "word": "signatures",
+      "start": 16.44,
+      "end": 16.8,
+      "match": "exact"
+    },
+    {
+      "word": "still",
+      "start": 16.8,
+      "end": 17.16,
+      "match": "exact"
+    },
+    {
+      "word": "create",
+      "start": 17.16,
+      "end": 17.48,
+      "match": "exact"
+    },
+    {
+      "word": "real",
+      "start": 17.48,
+      "end": 17.74,
+      "match": "exact"
+    },
+    {
+      "word": "headaches",
+      "start": 17.74,
+      "end": 18.02,
+      "match": "exact"
+    },
+    {
+      "word": "for",
+      "start": 18.02,
+      "end": 18.22,
+      "match": "exact"
+    },
+    {
+      "word": "certificate",
+      "start": 18.22,
+      "end": 18.5,
+      "match": "exact"
+    },
+    {
+      "word": "chains",
+      "start": 18.5,
+      "end": 18.9,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 18.9,
+      "end": 19.18,
+      "match": "exact"
+    },
+    {
+      "word": "older",
+      "start": 19.18,
+      "end": 19.4,
+      "match": "exact"
+    },
+    {
+      "word": "network",
+      "start": 19.4,
+      "end": 19.66,
+      "match": "exact"
+    },
+    {
+      "word": "gear,",
+      "start": 19.66,
+      "end": 19.96,
+      "match": "exact"
+    },
+    {
+      "word": "which",
+      "start": 20.12,
+      "end": 20.56,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 20.56,
+      "end": 20.64,
+      "match": "exact"
+    },
+    {
+      "word": "why",
+      "start": 20.64,
+      "end": 20.76,
+      "match": "exact"
+    },
+    {
+      "word": "modern",
+      "start": 20.76,
+      "end": 21.1,
+      "match": "exact"
+    },
+    {
+      "word": "teams",
+      "start": 21.1,
+      "end": 21.38,
+      "match": "exact"
+    },
+    {
+      "word": "focus",
+      "start": 21.38,
+      "end": 21.68,
+      "match": "exact"
+    },
+    {
+      "word": "on",
+      "start": 21.68,
+      "end": 21.94,
+      "match": "exact"
+    },
+    {
+      "word": "crypto-agility,",
+      "start": 21.94,
+      "end": 22.46,
+      "match": "exact"
+    },
+    {
+      "word": "designing",
+      "start": 22.84,
+      "end": 23.4,
+      "match": "exact"
+    },
+    {
+      "word": "systems",
+      "start": 23.4,
+      "end": 23.76,
+      "match": "exact"
+    },
+    {
+      "word": "so",
+      "start": 23.76,
+      "end": 24.08,
+      "match": "exact"
+    },
+    {
+      "word": "algorithms",
+      "start": 24.08,
+      "end": 24.5,
+      "match": "exact"
+    },
+    {
+      "word": "can",
+      "start": 24.5,
+      "end": 24.84,
+      "match": "exact"
+    },
+    {
+      "word": "be",
+      "start": 24.84,
+      "end": 24.98,
+      "match": "exact"
+    },
+    {
+      "word": "swapped",
+      "start": 24.98,
+      "end": 25.22,
+      "match": "exact"
+    },
+    {
+      "word": "cleanly",
+      "start": 25.22,
+      "end": 25.74,
+      "match": "exact"
+    },
+    {
+      "word": "whenever",
+      "start": 25.74,
+      "end": 25.92,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 25.92,
+      "end": 26.14,
+      "match": "exact"
+    },
+    {
+      "word": "math",
+      "start": 26.14,
+      "end": 26.3,
+      "match": "exact"
+    },
+    {
+      "word": "shifts.",
+      "start": 26.3,
+      "end": 26.62,
+      "match": "exact"
+    },
+    {
+      "word": "The",
+      "start": 26.96,
+      "end": 27.52,
+      "match": "exact"
+    },
+    {
+      "word": "harvest",
+      "start": 27.52,
+      "end": 27.8,
+      "match": "exact"
+    },
+    {
+      "word": "clock",
+      "start": 27.8,
+      "end": 28.02,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 28.02,
+      "end": 28.24,
+      "match": "exact"
+    },
+    {
+      "word": "ticking,",
+      "start": 28.24,
+      "end": 28.52,
+      "match": "exact"
+    },
+    {
+      "word": "yet",
+      "start": 28.52,
+      "end": 29.0,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 29.0,
+      "end": 29.18,
+      "match": "exact"
+    },
+    {
+      "word": "mathematical",
+      "start": 29.18,
+      "end": 29.48,
+      "match": "exact"
+    },
+    {
+      "word": "replacement",
+      "start": 29.48,
+      "end": 30.04,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 30.04,
+      "end": 30.42,
+      "match": "exact"
+    },
+    {
+      "word": "already",
+      "start": 30.42,
+      "end": 30.7,
+      "match": "exact"
+    },
+    {
+      "word": "live.",
+      "start": 30.7,
+      "end": 31.02,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "In",
+      "start": 0.0,
+      "end": 0.3
+    },
+    {
+      "word": "fact,",
+      "start": 0.3,
+      "end": 0.58
+    },
+    {
+      "word": "you",
+      "start": 0.58,
+      "end": 0.72
+    },
+    {
+      "word": "are",
+      "start": 0.72,
+      "end": 0.8
+    },
+    {
+      "word": "probably",
+      "start": 0.8,
+      "end": 1.08
+    },
+    {
+      "word": "already",
+      "start": 1.08,
+      "end": 1.48
+    },
+    {
+      "word": "using",
+      "start": 1.48,
+      "end": 1.9
+    },
+    {
+      "word": "post",
+      "start": 1.9,
+      "end": 2.18
+    },
+    {
+      "word": "-quantum",
+      "start": 2.18,
+      "end": 2.56
+    },
+    {
+      "word": "cryptography",
+      "start": 2.56,
+      "end": 3.06
+    },
+    {
+      "word": "without",
+      "start": 3.06,
+      "end": 3.36
+    },
+    {
+      "word": "noticing.",
+      "start": 3.36,
+      "end": 3.76
+    },
+    {
+      "word": "Chrome",
+      "start": 4.36,
+      "end": 4.92
+    },
+    {
+      "word": "and",
+      "start": 4.92,
+      "end": 5.1
+    },
+    {
+      "word": "Cloudflare",
+      "start": 5.1,
+      "end": 5.58
+    },
+    {
+      "word": "already",
+      "start": 5.58,
+      "end": 5.9
+    },
+    {
+      "word": "negotiate",
+      "start": 5.9,
+      "end": 6.44
+    },
+    {
+      "word": "hybrid",
+      "start": 6.44,
+      "end": 6.82
+    },
+    {
+      "word": "MLChem",
+      "start": 6.82,
+      "end": 7.44
+    },
+    {
+      "word": "over",
+      "start": 7.44,
+      "end": 7.62
+    },
+    {
+      "word": "TLS",
+      "start": 7.62,
+      "end": 8.06
+    },
+    {
+      "word": "for",
+      "start": 8.06,
+      "end": 8.32
+    },
+    {
+      "word": "a",
+      "start": 8.32,
+      "end": 8.44
+    },
+    {
+      "word": "massive",
+      "start": 8.44,
+      "end": 8.72
+    },
+    {
+      "word": "share",
+      "start": 8.72,
+      "end": 9.0
+    },
+    {
+      "word": "of",
+      "start": 9.0,
+      "end": 9.2
+    },
+    {
+      "word": "global",
+      "start": 9.2,
+      "end": 9.36
+    },
+    {
+      "word": "web",
+      "start": 9.36,
+      "end": 9.62
+    },
+    {
+      "word": "traffic,",
+      "start": 9.62,
+      "end": 9.96
+    },
+    {
+      "word": "while",
+      "start": 10.16,
+      "end": 10.6
+    },
+    {
+      "word": "Apple's",
+      "start": 10.6,
+      "end": 11.0
+    },
+    {
+      "word": "iMessage",
+      "start": 11.0,
+      "end": 11.48
+    },
+    {
+      "word": "and",
+      "start": 11.48,
+      "end": 11.64
+    },
+    {
+      "word": "Signal",
+      "start": 11.64,
+      "end": 11.94
+    },
+    {
+      "word": "protect",
+      "start": 11.94,
+      "end": 12.2
+    },
+    {
+      "word": "private",
+      "start": 12.2,
+      "end": 12.62
+    },
+    {
+      "word": "chats",
+      "start": 12.62,
+      "end": 12.94
+    },
+    {
+      "word": "with",
+      "start": 12.94,
+      "end": 13.18
+    },
+    {
+      "word": "post",
+      "start": 13.18,
+      "end": 13.38
+    },
+    {
+      "word": "-quantum",
+      "start": 13.38,
+      "end": 13.76
+    },
+    {
+      "word": "protocols",
+      "start": 13.76,
+      "end": 14.0
+    },
+    {
+      "word": "of",
+      "start": 14.0,
+      "end": 14.4
+    },
+    {
+      "word": "their",
+      "start": 14.4,
+      "end": 14.52
+    },
+    {
+      "word": "own.",
+      "start": 14.52,
+      "end": 14.76
+    },
+    {
+      "word": "Larger",
+      "start": 15.48,
+      "end": 16.04
+    },
+    {
+      "word": "keys",
+      "start": 16.04,
+      "end": 16.24
+    },
+    {
+      "word": "and",
+      "start": 16.24,
+      "end": 16.44
+    },
+    {
+      "word": "signatures",
+      "start": 16.44,
+      "end": 16.8
+    },
+    {
+      "word": "still",
+      "start": 16.8,
+      "end": 17.16
+    },
+    {
+      "word": "create",
+      "start": 17.16,
+      "end": 17.48
+    },
+    {
+      "word": "real",
+      "start": 17.48,
+      "end": 17.74
+    },
+    {
+      "word": "headaches",
+      "start": 17.74,
+      "end": 18.02
+    },
+    {
+      "word": "for",
+      "start": 18.02,
+      "end": 18.22
+    },
+    {
+      "word": "certificate",
+      "start": 18.22,
+      "end": 18.5
+    },
+    {
+      "word": "chains",
+      "start": 18.5,
+      "end": 18.9
+    },
+    {
+      "word": "and",
+      "start": 18.9,
+      "end": 19.18
+    },
+    {
+      "word": "older",
+      "start": 19.18,
+      "end": 19.4
+    },
+    {
+      "word": "network",
+      "start": 19.4,
+      "end": 19.66
+    },
+    {
+      "word": "gear,",
+      "start": 19.66,
+      "end": 19.96
+    },
+    {
+      "word": "which",
+      "start": 20.12,
+      "end": 20.56
+    },
+    {
+      "word": "is",
+      "start": 20.56,
+      "end": 20.64
+    },
+    {
+      "word": "why",
+      "start": 20.64,
+      "end": 20.76
+    },
+    {
+      "word": "modern",
+      "start": 20.76,
+      "end": 21.1
+    },
+    {
+      "word": "teams",
+      "start": 21.1,
+      "end": 21.38
+    },
+    {
+      "word": "focus",
+      "start": 21.38,
+      "end": 21.68
+    },
+    {
+      "word": "on",
+      "start": 21.68,
+      "end": 21.94
+    },
+    {
+      "word": "crypto",
+      "start": 21.94,
+      "end": 22.14
+    },
+    {
+      "word": "agility.",
+      "start": 22.14,
+      "end": 22.46
+    },
+    {
+      "word": "Designing",
+      "start": 22.84,
+      "end": 23.4
+    },
+    {
+      "word": "systems",
+      "start": 23.4,
+      "end": 23.76
+    },
+    {
+      "word": "so",
+      "start": 23.76,
+      "end": 24.08
+    },
+    {
+      "word": "algorithms",
+      "start": 24.08,
+      "end": 24.5
+    },
+    {
+      "word": "can",
+      "start": 24.5,
+      "end": 24.84
+    },
+    {
+      "word": "be",
+      "start": 24.84,
+      "end": 24.98
+    },
+    {
+      "word": "swapped",
+      "start": 24.98,
+      "end": 25.22
+    },
+    {
+      "word": "cleanly",
+      "start": 25.22,
+      "end": 25.74
+    },
+    {
+      "word": "whenever",
+      "start": 25.74,
+      "end": 25.92
+    },
+    {
+      "word": "the",
+      "start": 25.92,
+      "end": 26.14
+    },
+    {
+      "word": "math",
+      "start": 26.14,
+      "end": 26.3
+    },
+    {
+      "word": "shifts.",
+      "start": 26.3,
+      "end": 26.62
+    },
+    {
+      "word": "The",
+      "start": 26.96,
+      "end": 27.52
+    },
+    {
+      "word": "harvest",
+      "start": 27.52,
+      "end": 27.8
+    },
+    {
+      "word": "clock",
+      "start": 27.8,
+      "end": 28.02
+    },
+    {
+      "word": "is",
+      "start": 28.02,
+      "end": 28.24
+    },
+    {
+      "word": "ticking,",
+      "start": 28.24,
+      "end": 28.52
+    },
+    {
+      "word": "yet",
+      "start": 28.52,
+      "end": 29.0
+    },
+    {
+      "word": "the",
+      "start": 29.0,
+      "end": 29.18
+    },
+    {
+      "word": "mathematical",
+      "start": 29.18,
+      "end": 29.48
+    },
+    {
+      "word": "replacement",
+      "start": 29.48,
+      "end": 30.04
+    },
+    {
+      "word": "is",
+      "start": 30.04,
+      "end": 30.42
+    },
+    {
+      "word": "already",
+      "start": 30.42,
+      "end": 30.7
+    },
+    {
+      "word": "live.",
+      "start": 30.7,
+      "end": 31.02
+    }
+  ]
+}

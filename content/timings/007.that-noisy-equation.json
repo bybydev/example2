@@ -1,0 +1,944 @@
+{
+  "audio": "007.that-noisy-equation.mp3",
+  "paragraph": 7,
+  "text": "That noisy equation trick powers ML-KEM, originally called Kyber, which NIST standardized as FIPS two hundred three for key encapsulation. Here is how it works. Alice builds a public key from a random matrix plus her secret mixed with slight error. Bob combines his own small secret and noise to wrap a shared key inside a noisy lattice point and returns the ciphertext. Because Alice holds the original secret, the big terms cancel out, letting her round away the fuzz and recover the key.",
+  "transcript": "That noisy equation trick powers NLKEM, originally called Kyber, which NIST standardized as FIPS 203 for key encapsulation. Here is how it works. Alice builds a public key from a random matrix plus her secret mixed with slight error. Bob combines his own small secret and noise to wrap a shared key inside a noisy lattice point, and returns the ciphertext. Because Alice holds the original secret, the big terms cancel out, letting her round away the fuzz and recover the key.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 1
+    }
+  ],
+  "duration": 25.12,
+  "failed_words": 1,
+  "failures": [
+    {
+      "index": 5,
+      "word": "ML-KEM,",
+      "match": "approx",
+      "heard": "NLKEM,",
+      "start": 1.6
+    }
+  ],
+  "extra_heard": [],
+  "words": [
+    {
+      "word": "That",
+      "start": 0.0,
+      "end": 0.26,
+      "match": "exact"
+    },
+    {
+      "word": "noisy",
+      "start": 0.26,
+      "end": 0.52,
+      "match": "exact"
+    },
+    {
+      "word": "equation",
+      "start": 0.52,
+      "end": 0.78,
+      "match": "exact"
+    },
+    {
+      "word": "trick",
+      "start": 0.78,
+      "end": 1.2,
+      "match": "exact"
+    },
+    {
+      "word": "powers",
+      "start": 1.2,
+      "end": 1.6,
+      "match": "exact"
+    },
+    {
+      "word": "ML-KEM,",
+      "start": 1.6,
+      "end": 2.42,
+      "match": "approx",
+      "heard": "NLKEM,"
+    },
+    {
+      "word": "originally",
+      "start": 2.48,
+      "end": 2.84,
+      "match": "exact"
+    },
+    {
+      "word": "called",
+      "start": 2.84,
+      "end": 3.2,
+      "match": "exact"
+    },
+    {
+      "word": "Kyber,",
+      "start": 3.2,
+      "end": 3.76,
+      "match": "exact"
+    },
+    {
+      "word": "which",
+      "start": 3.84,
+      "end": 4.26,
+      "match": "exact"
+    },
+    {
+      "word": "NIST",
+      "start": 4.26,
+      "end": 4.48,
+      "match": "exact"
+    },
+    {
+      "word": "standardized",
+      "start": 4.48,
+      "end": 4.88,
+      "match": "exact"
+    },
+    {
+      "word": "as",
+      "start": 4.88,
+      "end": 5.26,
+      "match": "exact"
+    },
+    {
+      "word": "FIPS",
+      "start": 5.26,
+      "end": 5.5,
+      "match": "exact"
+    },
+    {
+      "word": "two",
+      "start": 5.5,
+      "end": 5.558,
+      "match": "exact"
+    },
+    {
+      "word": "hundred",
+      "start": 5.558,
+      "end": 5.962,
+      "match": "exact"
+    },
+    {
+      "word": "three",
+      "start": 5.962,
+      "end": 6.02,
+      "match": "exact"
+    },
+    {
+      "word": "for",
+      "start": 6.02,
+      "end": 6.4,
+      "match": "exact"
+    },
+    {
+      "word": "key",
+      "start": 6.4,
+      "end": 6.56,
+      "match": "exact"
+    },
+    {
+      "word": "encapsulation.",
+      "start": 6.56,
+      "end": 7.12,
+      "match": "exact"
+    },
+    {
+      "word": "Here",
+      "start": 7.58,
+      "end": 8.06,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 8.06,
+      "end": 8.22,
+      "match": "exact"
+    },
+    {
+      "word": "how",
+      "start": 8.22,
+      "end": 8.32,
+      "match": "exact"
+    },
+    {
+      "word": "it",
+      "start": 8.32,
+      "end": 8.44,
+      "match": "exact"
+    },
+    {
+      "word": "works.",
+      "start": 8.44,
+      "end": 8.7,
+      "match": "exact"
+    },
+    {
+      "word": "Alice",
+      "start": 9.12,
+      "end": 9.34,
+      "match": "exact"
+    },
+    {
+      "word": "builds",
+      "start": 9.34,
+      "end": 9.58,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 9.58,
+      "end": 9.78,
+      "match": "exact"
+    },
+    {
+      "word": "public",
+      "start": 9.78,
+      "end": 10.0,
+      "match": "exact"
+    },
+    {
+      "word": "key",
+      "start": 10.0,
+      "end": 10.24,
+      "match": "exact"
+    },
+    {
+      "word": "from",
+      "start": 10.24,
+      "end": 10.46,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 10.46,
+      "end": 10.56,
+      "match": "exact"
+    },
+    {
+      "word": "random",
+      "start": 10.56,
+      "end": 10.86,
+      "match": "exact"
+    },
+    {
+      "word": "matrix",
+      "start": 10.86,
+      "end": 11.16,
+      "match": "exact"
+    },
+    {
+      "word": "plus",
+      "start": 11.16,
+      "end": 11.58,
+      "match": "exact"
+    },
+    {
+      "word": "her",
+      "start": 11.58,
+      "end": 11.76,
+      "match": "exact"
+    },
+    {
+      "word": "secret",
+      "start": 11.76,
+      "end": 12.06,
+      "match": "exact"
+    },
+    {
+      "word": "mixed",
+      "start": 12.06,
+      "end": 12.3,
+      "match": "exact"
+    },
+    {
+      "word": "with",
+      "start": 12.3,
+      "end": 12.56,
+      "match": "exact"
+    },
+    {
+      "word": "slight",
+      "start": 12.56,
+      "end": 12.72,
+      "match": "exact"
+    },
+    {
+      "word": "error.",
+      "start": 12.72,
+      "end": 13.0,
+      "match": "exact"
+    },
+    {
+      "word": "Bob",
+      "start": 13.36,
+      "end": 13.84,
+      "match": "exact"
+    },
+    {
+      "word": "combines",
+      "start": 13.84,
+      "end": 14.26,
+      "match": "exact"
+    },
+    {
+      "word": "his",
+      "start": 14.26,
+      "end": 14.4,
+      "match": "exact"
+    },
+    {
+      "word": "own",
+      "start": 14.4,
+      "end": 14.56,
+      "match": "exact"
+    },
+    {
+      "word": "small",
+      "start": 14.56,
+      "end": 14.76,
+      "match": "exact"
+    },
+    {
+      "word": "secret",
+      "start": 14.76,
+      "end": 15.14,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 15.14,
+      "end": 15.36,
+      "match": "exact"
+    },
+    {
+      "word": "noise",
+      "start": 15.36,
+      "end": 15.62,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 15.62,
+      "end": 15.84,
+      "match": "exact"
+    },
+    {
+      "word": "wrap",
+      "start": 15.84,
+      "end": 16.02,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 16.02,
+      "end": 16.14,
+      "match": "exact"
+    },
+    {
+      "word": "shared",
+      "start": 16.14,
+      "end": 16.32,
+      "match": "exact"
+    },
+    {
+      "word": "key",
+      "start": 16.32,
+      "end": 16.56,
+      "match": "exact"
+    },
+    {
+      "word": "inside",
+      "start": 16.56,
+      "end": 16.86,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 16.86,
+      "end": 17.06,
+      "match": "exact"
+    },
+    {
+      "word": "noisy",
+      "start": 17.06,
+      "end": 17.26,
+      "match": "exact"
+    },
+    {
+      "word": "lattice",
+      "start": 17.26,
+      "end": 17.54,
+      "match": "exact"
+    },
+    {
+      "word": "point",
+      "start": 17.54,
+      "end": 17.86,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 18.0,
+      "end": 18.16,
+      "match": "exact"
+    },
+    {
+      "word": "returns",
+      "start": 18.16,
+      "end": 18.4,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 18.4,
+      "end": 18.64,
+      "match": "exact"
+    },
+    {
+      "word": "ciphertext.",
+      "start": 18.64,
+      "end": 19.06,
+      "match": "exact"
+    },
+    {
+      "word": "Because",
+      "start": 19.48,
+      "end": 19.96,
+      "match": "exact"
+    },
+    {
+      "word": "Alice",
+      "start": 19.96,
+      "end": 20.26,
+      "match": "exact"
+    },
+    {
+      "word": "holds",
+      "start": 20.26,
+      "end": 20.52,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 20.52,
+      "end": 20.72,
+      "match": "exact"
+    },
+    {
+      "word": "original",
+      "start": 20.72,
+      "end": 20.9,
+      "match": "exact"
+    },
+    {
+      "word": "secret,",
+      "start": 20.9,
+      "end": 21.24,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 21.5,
+      "end": 21.64,
+      "match": "exact"
+    },
+    {
+      "word": "big",
+      "start": 21.64,
+      "end": 21.8,
+      "match": "exact"
+    },
+    {
+      "word": "terms",
+      "start": 21.8,
+      "end": 22.04,
+      "match": "exact"
+    },
+    {
+      "word": "cancel",
+      "start": 22.04,
+      "end": 22.3,
+      "match": "exact"
+    },
+    {
+      "word": "out,",
+      "start": 22.3,
+      "end": 22.62,
+      "match": "exact"
+    },
+    {
+      "word": "letting",
+      "start": 22.7,
+      "end": 22.98,
+      "match": "exact"
+    },
+    {
+      "word": "her",
+      "start": 22.98,
+      "end": 23.12,
+      "match": "exact"
+    },
+    {
+      "word": "round",
+      "start": 23.12,
+      "end": 23.34,
+      "match": "exact"
+    },
+    {
+      "word": "away",
+      "start": 23.34,
+      "end": 23.5,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 23.5,
+      "end": 23.68,
+      "match": "exact"
+    },
+    {
+      "word": "fuzz",
+      "start": 23.68,
+      "end": 24.0,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 24.0,
+      "end": 24.12,
+      "match": "exact"
+    },
+    {
+      "word": "recover",
+      "start": 24.12,
+      "end": 24.32,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 24.32,
+      "end": 24.52,
+      "match": "exact"
+    },
+    {
+      "word": "key.",
+      "start": 24.52,
+      "end": 24.68,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "That",
+      "start": 0.0,
+      "end": 0.26
+    },
+    {
+      "word": "noisy",
+      "start": 0.26,
+      "end": 0.52
+    },
+    {
+      "word": "equation",
+      "start": 0.52,
+      "end": 0.78
+    },
+    {
+      "word": "trick",
+      "start": 0.78,
+      "end": 1.2
+    },
+    {
+      "word": "powers",
+      "start": 1.2,
+      "end": 1.6
+    },
+    {
+      "word": "NLKEM,",
+      "start": 1.6,
+      "end": 2.42
+    },
+    {
+      "word": "originally",
+      "start": 2.48,
+      "end": 2.84
+    },
+    {
+      "word": "called",
+      "start": 2.84,
+      "end": 3.2
+    },
+    {
+      "word": "Kyber,",
+      "start": 3.2,
+      "end": 3.76
+    },
+    {
+      "word": "which",
+      "start": 3.84,
+      "end": 4.26
+    },
+    {
+      "word": "NIST",
+      "start": 4.26,
+      "end": 4.48
+    },
+    {
+      "word": "standardized",
+      "start": 4.48,
+      "end": 4.88
+    },
+    {
+      "word": "as",
+      "start": 4.88,
+      "end": 5.26
+    },
+    {
+      "word": "FIPS",
+      "start": 5.26,
+      "end": 5.5
+    },
+    {
+      "word": "203",
+      "start": 5.5,
+      "end": 6.02
+    },
+    {
+      "word": "for",
+      "start": 6.02,
+      "end": 6.4
+    },
+    {
+      "word": "key",
+      "start": 6.4,
+      "end": 6.56
+    },
+    {
+      "word": "encapsulation.",
+      "start": 6.56,
+      "end": 7.12
+    },
+    {
+      "word": "Here",
+      "start": 7.58,
+      "end": 8.06
+    },
+    {
+      "word": "is",
+      "start": 8.06,
+      "end": 8.22
+    },
+    {
+      "word": "how",
+      "start": 8.22,
+      "end": 8.32
+    },
+    {
+      "word": "it",
+      "start": 8.32,
+      "end": 8.44
+    },
+    {
+      "word": "works.",
+      "start": 8.44,
+      "end": 8.7
+    },
+    {
+      "word": "Alice",
+      "start": 9.12,
+      "end": 9.34
+    },
+    {
+      "word": "builds",
+      "start": 9.34,
+      "end": 9.58
+    },
+    {
+      "word": "a",
+      "start": 9.58,
+      "end": 9.78
+    },
+    {
+      "word": "public",
+      "start": 9.78,
+      "end": 10.0
+    },
+    {
+      "word": "key",
+      "start": 10.0,
+      "end": 10.24
+    },
+    {
+      "word": "from",
+      "start": 10.24,
+      "end": 10.46
+    },
+    {
+      "word": "a",
+      "start": 10.46,
+      "end": 10.56
+    },
+    {
+      "word": "random",
+      "start": 10.56,
+      "end": 10.86
+    },
+    {
+      "word": "matrix",
+      "start": 10.86,
+      "end": 11.16
+    },
+    {
+      "word": "plus",
+      "start": 11.16,
+      "end": 11.58
+    },
+    {
+      "word": "her",
+      "start": 11.58,
+      "end": 11.76
+    },
+    {
+      "word": "secret",
+      "start": 11.76,
+      "end": 12.06
+    },
+    {
+      "word": "mixed",
+      "start": 12.06,
+      "end": 12.3
+    },
+    {
+      "word": "with",
+      "start": 12.3,
+      "end": 12.56
+    },
+    {
+      "word": "slight",
+      "start": 12.56,
+      "end": 12.72
+    },
+    {
+      "word": "error.",
+      "start": 12.72,
+      "end": 13.0
+    },
+    {
+      "word": "Bob",
+      "start": 13.36,
+      "end": 13.84
+    },
+    {
+      "word": "combines",
+      "start": 13.84,
+      "end": 14.26
+    },
+    {
+      "word": "his",
+      "start": 14.26,
+      "end": 14.4
+    },
+    {
+      "word": "own",
+      "start": 14.4,
+      "end": 14.56
+    },
+    {
+      "word": "small",
+      "start": 14.56,
+      "end": 14.76
+    },
+    {
+      "word": "secret",
+      "start": 14.76,
+      "end": 15.14
+    },
+    {
+      "word": "and",
+      "start": 15.14,
+      "end": 15.36
+    },
+    {
+      "word": "noise",
+      "start": 15.36,
+      "end": 15.62
+    },
+    {
+      "word": "to",
+      "start": 15.62,
+      "end": 15.84
+    },
+    {
+      "word": "wrap",
+      "start": 15.84,
+      "end": 16.02
+    },
+    {
+      "word": "a",
+      "start": 16.02,
+      "end": 16.14
+    },
+    {
+      "word": "shared",
+      "start": 16.14,
+      "end": 16.32
+    },
+    {
+      "word": "key",
+      "start": 16.32,
+      "end": 16.56
+    },
+    {
+      "word": "inside",
+      "start": 16.56,
+      "end": 16.86
+    },
+    {
+      "word": "a",
+      "start": 16.86,
+      "end": 17.06
+    },
+    {
+      "word": "noisy",
+      "start": 17.06,
+      "end": 17.26
+    },
+    {
+      "word": "lattice",
+      "start": 17.26,
+      "end": 17.54
+    },
+    {
+      "word": "point,",
+      "start": 17.54,
+      "end": 17.86
+    },
+    {
+      "word": "and",
+      "start": 18.0,
+      "end": 18.16
+    },
+    {
+      "word": "returns",
+      "start": 18.16,
+      "end": 18.4
+    },
+    {
+      "word": "the",
+      "start": 18.4,
+      "end": 18.64
+    },
+    {
+      "word": "ciphertext.",
+      "start": 18.64,
+      "end": 19.06
+    },
+    {
+      "word": "Because",
+      "start": 19.48,
+      "end": 19.96
+    },
+    {
+      "word": "Alice",
+      "start": 19.96,
+      "end": 20.26
+    },
+    {
+      "word": "holds",
+      "start": 20.26,
+      "end": 20.52
+    },
+    {
+      "word": "the",
+      "start": 20.52,
+      "end": 20.72
+    },
+    {
+      "word": "original",
+      "start": 20.72,
+      "end": 20.9
+    },
+    {
+      "word": "secret,",
+      "start": 20.9,
+      "end": 21.24
+    },
+    {
+      "word": "the",
+      "start": 21.5,
+      "end": 21.64
+    },
+    {
+      "word": "big",
+      "start": 21.64,
+      "end": 21.8
+    },
+    {
+      "word": "terms",
+      "start": 21.8,
+      "end": 22.04
+    },
+    {
+      "word": "cancel",
+      "start": 22.04,
+      "end": 22.3
+    },
+    {
+      "word": "out,",
+      "start": 22.3,
+      "end": 22.62
+    },
+    {
+      "word": "letting",
+      "start": 22.7,
+      "end": 22.98
+    },
+    {
+      "word": "her",
+      "start": 22.98,
+      "end": 23.12
+    },
+    {
+      "word": "round",
+      "start": 23.12,
+      "end": 23.34
+    },
+    {
+      "word": "away",
+      "start": 23.34,
+      "end": 23.5
+    },
+    {
+      "word": "the",
+      "start": 23.5,
+      "end": 23.68
+    },
+    {
+      "word": "fuzz",
+      "start": 23.68,
+      "end": 24.0
+    },
+    {
+      "word": "and",
+      "start": 24.0,
+      "end": 24.12
+    },
+    {
+      "word": "recover",
+      "start": 24.12,
+      "end": 24.32
+    },
+    {
+      "word": "the",
+      "start": 24.32,
+      "end": 24.52
+    },
+    {
+      "word": "key.",
+      "start": 24.52,
+      "end": 24.68
+    }
+  ]
+}

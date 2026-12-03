@@ -1,0 +1,1019 @@
+{
+  "audio": "024.let-s-pull-the.mp3",
+  "paragraph": 24,
+  "text": "Let's pull the big picture together. First, quantum computers do not destroy all cryptography equally. Shor's algorithm breaks public-key math like RSA and elliptic curves, while AES two fifty six and modern hashes hold strong. Second, post-quantum security is a portfolio, not a single winner. Lattices bring everyday speed, error-correcting codes provide an independent key exchange backup, and hash trees give us ultra-conservative signatures. Third, as the collapse of SIKE reminded us, hybrid deployments and mathematical diversity are what keep our data safe long before quantum hardware catches up.",
+  "transcript": "Let's pull the big picture together. First, quantum computers do not destroy all cryptography equally. Shor's algorithm breaks public key math like RSA and elliptic curves, while AES-256 and modern hashes hold strong. Second, post-quantum security is a portfolio, not a single winner. Lattices bring everyday speed, error-correcting codes provide an independent key exchange backup, and hash trees give us ultra-conservative signatures. Third, as the collapse of Psyche reminded us, hybrid deployments and mathematical diversity are what keep our data safe long before quantum hardware catches up.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 1
+    }
+  ],
+  "duration": 31.8,
+  "failed_words": 1,
+  "failures": [
+    {
+      "index": 69,
+      "word": "SIKE",
+      "match": "approx",
+      "heard": "Psyche",
+      "start": 25.44
+    }
+  ],
+  "extra_heard": [],
+  "words": [
+    {
+      "word": "Let's",
+      "start": 0.0,
+      "end": 0.34,
+      "match": "exact"
+    },
+    {
+      "word": "pull",
+      "start": 0.34,
+      "end": 0.46,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 0.46,
+      "end": 0.56,
+      "match": "exact"
+    },
+    {
+      "word": "big",
+      "start": 0.56,
+      "end": 0.7,
+      "match": "exact"
+    },
+    {
+      "word": "picture",
+      "start": 0.7,
+      "end": 0.94,
+      "match": "exact"
+    },
+    {
+      "word": "together.",
+      "start": 0.94,
+      "end": 1.16,
+      "match": "exact"
+    },
+    {
+      "word": "First,",
+      "start": 1.48,
+      "end": 1.96,
+      "match": "exact"
+    },
+    {
+      "word": "quantum",
+      "start": 2.2,
+      "end": 2.48,
+      "match": "exact"
+    },
+    {
+      "word": "computers",
+      "start": 2.48,
+      "end": 2.9,
+      "match": "exact"
+    },
+    {
+      "word": "do",
+      "start": 2.9,
+      "end": 3.14,
+      "match": "exact"
+    },
+    {
+      "word": "not",
+      "start": 3.14,
+      "end": 3.32,
+      "match": "exact"
+    },
+    {
+      "word": "destroy",
+      "start": 3.32,
+      "end": 3.62,
+      "match": "exact"
+    },
+    {
+      "word": "all",
+      "start": 3.62,
+      "end": 3.88,
+      "match": "exact"
+    },
+    {
+      "word": "cryptography",
+      "start": 3.88,
+      "end": 4.44,
+      "match": "exact"
+    },
+    {
+      "word": "equally.",
+      "start": 4.44,
+      "end": 4.76,
+      "match": "exact"
+    },
+    {
+      "word": "Shor's",
+      "start": 5.36,
+      "end": 5.84,
+      "match": "exact"
+    },
+    {
+      "word": "algorithm",
+      "start": 5.84,
+      "end": 6.26,
+      "match": "exact"
+    },
+    {
+      "word": "breaks",
+      "start": 6.26,
+      "end": 6.6,
+      "match": "exact"
+    },
+    {
+      "word": "public-key",
+      "start": 6.6,
+      "end": 7.16,
+      "match": "exact"
+    },
+    {
+      "word": "math",
+      "start": 7.16,
+      "end": 7.42,
+      "match": "exact"
+    },
+    {
+      "word": "like",
+      "start": 7.42,
+      "end": 7.78,
+      "match": "exact"
+    },
+    {
+      "word": "RSA",
+      "start": 7.78,
+      "end": 8.18,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 8.18,
+      "end": 8.46,
+      "match": "exact"
+    },
+    {
+      "word": "elliptic",
+      "start": 8.46,
+      "end": 8.82,
+      "match": "exact"
+    },
+    {
+      "word": "curves,",
+      "start": 8.82,
+      "end": 9.08,
+      "match": "exact"
+    },
+    {
+      "word": "while",
+      "start": 9.32,
+      "end": 9.54,
+      "match": "exact"
+    },
+    {
+      "word": "AES",
+      "start": 9.54,
+      "end": 9.98,
+      "match": "exact"
+    },
+    {
+      "word": "two",
+      "start": 9.98,
+      "end": 10.125,
+      "match": "exact"
+    },
+    {
+      "word": "fifty",
+      "start": 10.125,
+      "end": 10.415,
+      "match": "exact"
+    },
+    {
+      "word": "six",
+      "start": 10.415,
+      "end": 10.56,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 10.56,
+      "end": 10.88,
+      "match": "exact"
+    },
+    {
+      "word": "modern",
+      "start": 10.88,
+      "end": 11.16,
+      "match": "exact"
+    },
+    {
+      "word": "hashes",
+      "start": 11.16,
+      "end": 11.52,
+      "match": "exact"
+    },
+    {
+      "word": "hold",
+      "start": 11.52,
+      "end": 11.7,
+      "match": "exact"
+    },
+    {
+      "word": "strong.",
+      "start": 11.7,
+      "end": 12.06,
+      "match": "exact"
+    },
+    {
+      "word": "Second,",
+      "start": 12.44,
+      "end": 13.02,
+      "match": "exact"
+    },
+    {
+      "word": "post-quantum",
+      "start": 13.32,
+      "end": 13.96,
+      "match": "exact"
+    },
+    {
+      "word": "security",
+      "start": 13.96,
+      "end": 14.2,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 14.2,
+      "end": 14.5,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 14.5,
+      "end": 14.56,
+      "match": "exact"
+    },
+    {
+      "word": "portfolio,",
+      "start": 14.56,
+      "end": 14.86,
+      "match": "exact"
+    },
+    {
+      "word": "not",
+      "start": 15.2,
+      "end": 15.36,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 15.36,
+      "end": 15.48,
+      "match": "exact"
+    },
+    {
+      "word": "single",
+      "start": 15.48,
+      "end": 15.72,
+      "match": "exact"
+    },
+    {
+      "word": "winner.",
+      "start": 15.72,
+      "end": 15.94,
+      "match": "exact"
+    },
+    {
+      "word": "Lattices",
+      "start": 16.38,
+      "end": 16.74,
+      "match": "exact"
+    },
+    {
+      "word": "bring",
+      "start": 16.74,
+      "end": 16.94,
+      "match": "exact"
+    },
+    {
+      "word": "everyday",
+      "start": 16.94,
+      "end": 17.3,
+      "match": "exact"
+    },
+    {
+      "word": "speed,",
+      "start": 17.3,
+      "end": 17.66,
+      "match": "exact"
+    },
+    {
+      "word": "error-correcting",
+      "start": 17.92,
+      "end": 18.7,
+      "match": "exact"
+    },
+    {
+      "word": "codes",
+      "start": 18.7,
+      "end": 18.92,
+      "match": "exact"
+    },
+    {
+      "word": "provide",
+      "start": 18.92,
+      "end": 19.28,
+      "match": "exact"
+    },
+    {
+      "word": "an",
+      "start": 19.28,
+      "end": 19.5,
+      "match": "exact"
+    },
+    {
+      "word": "independent",
+      "start": 19.5,
+      "end": 19.86,
+      "match": "exact"
+    },
+    {
+      "word": "key",
+      "start": 19.86,
+      "end": 20.22,
+      "match": "exact"
+    },
+    {
+      "word": "exchange",
+      "start": 20.22,
+      "end": 20.46,
+      "match": "exact"
+    },
+    {
+      "word": "backup,",
+      "start": 20.46,
+      "end": 20.94,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 21.22,
+      "end": 21.54,
+      "match": "exact"
+    },
+    {
+      "word": "hash",
+      "start": 21.54,
+      "end": 21.74,
+      "match": "exact"
+    },
+    {
+      "word": "trees",
+      "start": 21.74,
+      "end": 21.94,
+      "match": "exact"
+    },
+    {
+      "word": "give",
+      "start": 21.94,
+      "end": 22.22,
+      "match": "exact"
+    },
+    {
+      "word": "us",
+      "start": 22.22,
+      "end": 22.36,
+      "match": "exact"
+    },
+    {
+      "word": "ultra-conservative",
+      "start": 22.36,
+      "end": 23.06,
+      "match": "exact"
+    },
+    {
+      "word": "signatures.",
+      "start": 23.06,
+      "end": 23.36,
+      "match": "exact"
+    },
+    {
+      "word": "Third,",
+      "start": 23.88,
+      "end": 24.46,
+      "match": "exact"
+    },
+    {
+      "word": "as",
+      "start": 24.68,
+      "end": 24.84,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 24.84,
+      "end": 24.96,
+      "match": "exact"
+    },
+    {
+      "word": "collapse",
+      "start": 24.96,
+      "end": 25.24,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 25.24,
+      "end": 25.44,
+      "match": "exact"
+    },
+    {
+      "word": "SIKE",
+      "start": 25.44,
+      "end": 25.66,
+      "match": "approx",
+      "heard": "Psyche"
+    },
+    {
+      "word": "reminded",
+      "start": 25.66,
+      "end": 25.94,
+      "match": "exact"
+    },
+    {
+      "word": "us,",
+      "start": 25.94,
+      "end": 26.32,
+      "match": "exact"
+    },
+    {
+      "word": "hybrid",
+      "start": 26.46,
+      "end": 26.7,
+      "match": "exact"
+    },
+    {
+      "word": "deployments",
+      "start": 26.7,
+      "end": 27.34,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 27.34,
+      "end": 27.46,
+      "match": "exact"
+    },
+    {
+      "word": "mathematical",
+      "start": 27.46,
+      "end": 27.72,
+      "match": "exact"
+    },
+    {
+      "word": "diversity",
+      "start": 27.72,
+      "end": 28.32,
+      "match": "exact"
+    },
+    {
+      "word": "are",
+      "start": 28.32,
+      "end": 28.64,
+      "match": "exact"
+    },
+    {
+      "word": "what",
+      "start": 28.64,
+      "end": 28.76,
+      "match": "exact"
+    },
+    {
+      "word": "keep",
+      "start": 28.76,
+      "end": 28.94,
+      "match": "exact"
+    },
+    {
+      "word": "our",
+      "start": 28.94,
+      "end": 29.08,
+      "match": "exact"
+    },
+    {
+      "word": "data",
+      "start": 29.08,
+      "end": 29.26,
+      "match": "exact"
+    },
+    {
+      "word": "safe",
+      "start": 29.26,
+      "end": 29.58,
+      "match": "exact"
+    },
+    {
+      "word": "long",
+      "start": 29.58,
+      "end": 29.88,
+      "match": "exact"
+    },
+    {
+      "word": "before",
+      "start": 29.88,
+      "end": 30.16,
+      "match": "exact"
+    },
+    {
+      "word": "quantum",
+      "start": 30.16,
+      "end": 30.5,
+      "match": "exact"
+    },
+    {
+      "word": "hardware",
+      "start": 30.5,
+      "end": 30.76,
+      "match": "exact"
+    },
+    {
+      "word": "catches",
+      "start": 30.76,
+      "end": 31.1,
+      "match": "exact"
+    },
+    {
+      "word": "up.",
+      "start": 31.1,
+      "end": 31.38,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "Let's",
+      "start": 0.0,
+      "end": 0.34
+    },
+    {
+      "word": "pull",
+      "start": 0.34,
+      "end": 0.46
+    },
+    {
+      "word": "the",
+      "start": 0.46,
+      "end": 0.56
+    },
+    {
+      "word": "big",
+      "start": 0.56,
+      "end": 0.7
+    },
+    {
+      "word": "picture",
+      "start": 0.7,
+      "end": 0.94
+    },
+    {
+      "word": "together.",
+      "start": 0.94,
+      "end": 1.16
+    },
+    {
+      "word": "First,",
+      "start": 1.48,
+      "end": 1.96
+    },
+    {
+      "word": "quantum",
+      "start": 2.2,
+      "end": 2.48
+    },
+    {
+      "word": "computers",
+      "start": 2.48,
+      "end": 2.9
+    },
+    {
+      "word": "do",
+      "start": 2.9,
+      "end": 3.14
+    },
+    {
+      "word": "not",
+      "start": 3.14,
+      "end": 3.32
+    },
+    {
+      "word": "destroy",
+      "start": 3.32,
+      "end": 3.62
+    },
+    {
+      "word": "all",
+      "start": 3.62,
+      "end": 3.88
+    },
+    {
+      "word": "cryptography",
+      "start": 3.88,
+      "end": 4.44
+    },
+    {
+      "word": "equally.",
+      "start": 4.44,
+      "end": 4.76
+    },
+    {
+      "word": "Shor's",
+      "start": 5.36,
+      "end": 5.84
+    },
+    {
+      "word": "algorithm",
+      "start": 5.84,
+      "end": 6.26
+    },
+    {
+      "word": "breaks",
+      "start": 6.26,
+      "end": 6.6
+    },
+    {
+      "word": "public",
+      "start": 6.6,
+      "end": 6.96
+    },
+    {
+      "word": "key",
+      "start": 6.96,
+      "end": 7.16
+    },
+    {
+      "word": "math",
+      "start": 7.16,
+      "end": 7.42
+    },
+    {
+      "word": "like",
+      "start": 7.42,
+      "end": 7.78
+    },
+    {
+      "word": "RSA",
+      "start": 7.78,
+      "end": 8.18
+    },
+    {
+      "word": "and",
+      "start": 8.18,
+      "end": 8.46
+    },
+    {
+      "word": "elliptic",
+      "start": 8.46,
+      "end": 8.82
+    },
+    {
+      "word": "curves,",
+      "start": 8.82,
+      "end": 9.08
+    },
+    {
+      "word": "while",
+      "start": 9.32,
+      "end": 9.54
+    },
+    {
+      "word": "AES",
+      "start": 9.54,
+      "end": 9.98
+    },
+    {
+      "word": "-256",
+      "start": 9.98,
+      "end": 10.56
+    },
+    {
+      "word": "and",
+      "start": 10.56,
+      "end": 10.88
+    },
+    {
+      "word": "modern",
+      "start": 10.88,
+      "end": 11.16
+    },
+    {
+      "word": "hashes",
+      "start": 11.16,
+      "end": 11.52
+    },
+    {
+      "word": "hold",
+      "start": 11.52,
+      "end": 11.7
+    },
+    {
+      "word": "strong.",
+      "start": 11.7,
+      "end": 12.06
+    },
+    {
+      "word": "Second,",
+      "start": 12.44,
+      "end": 13.02
+    },
+    {
+      "word": "post",
+      "start": 13.32,
+      "end": 13.62
+    },
+    {
+      "word": "-quantum",
+      "start": 13.62,
+      "end": 13.96
+    },
+    {
+      "word": "security",
+      "start": 13.96,
+      "end": 14.2
+    },
+    {
+      "word": "is",
+      "start": 14.2,
+      "end": 14.5
+    },
+    {
+      "word": "a",
+      "start": 14.5,
+      "end": 14.56
+    },
+    {
+      "word": "portfolio,",
+      "start": 14.56,
+      "end": 14.86
+    },
+    {
+      "word": "not",
+      "start": 15.2,
+      "end": 15.36
+    },
+    {
+      "word": "a",
+      "start": 15.36,
+      "end": 15.48
+    },
+    {
+      "word": "single",
+      "start": 15.48,
+      "end": 15.72
+    },
+    {
+      "word": "winner.",
+      "start": 15.72,
+      "end": 15.94
+    },
+    {
+      "word": "Lattices",
+      "start": 16.38,
+      "end": 16.74
+    },
+    {
+      "word": "bring",
+      "start": 16.74,
+      "end": 16.94
+    },
+    {
+      "word": "everyday",
+      "start": 16.94,
+      "end": 17.3
+    },
+    {
+      "word": "speed,",
+      "start": 17.3,
+      "end": 17.66
+    },
+    {
+      "word": "error",
+      "start": 17.92,
+      "end": 18.24
+    },
+    {
+      "word": "-correcting",
+      "start": 18.24,
+      "end": 18.7
+    },
+    {
+      "word": "codes",
+      "start": 18.7,
+      "end": 18.92
+    },
+    {
+      "word": "provide",
+      "start": 18.92,
+      "end": 19.28
+    },
+    {
+      "word": "an",
+      "start": 19.28,
+      "end": 19.5
+    },
+    {
+      "word": "independent",
+      "start": 19.5,
+      "end": 19.86
+    },
+    {
+      "word": "key",
+      "start": 19.86,
+      "end": 20.22
+    },
+    {
+      "word": "exchange",
+      "start": 20.22,
+      "end": 20.46
+    },
+    {
+      "word": "backup,",
+      "start": 20.46,
+      "end": 20.94
+    },
+    {
+      "word": "and",
+      "start": 21.22,
+      "end": 21.54
+    },
+    {
+      "word": "hash",
+      "start": 21.54,
+      "end": 21.74
+    },
+    {
+      "word": "trees",
+      "start": 21.74,
+      "end": 21.94
+    },
+    {
+      "word": "give",
+      "start": 21.94,
+      "end": 22.22
+    },
+    {
+      "word": "us",
+      "start": 22.22,
+      "end": 22.36
+    },
+    {
+      "word": "ultra",
+      "start": 22.36,
+      "end": 22.58
+    },
+    {
+      "word": "-conservative",
+      "start": 22.58,
+      "end": 23.06
+    },
+    {
+      "word": "signatures.",
+      "start": 23.06,
+      "end": 23.36
+    },
+    {
+      "word": "Third,",
+      "start": 23.88,
+      "end": 24.46
+    },
+    {
+      "word": "as",
+      "start": 24.68,
+      "end": 24.84
+    },
+    {
+      "word": "the",
+      "start": 24.84,
+      "end": 24.96
+    },
+    {
+      "word": "collapse",
+      "start": 24.96,
+      "end": 25.24
+    },
+    {
+      "word": "of",
+      "start": 25.24,
+      "end": 25.44
+    },
+    {
+      "word": "Psyche",
+      "start": 25.44,
+      "end": 25.66
+    },
+    {
+      "word": "reminded",
+      "start": 25.66,
+      "end": 25.94
+    },
+    {
+      "word": "us,",
+      "start": 25.94,
+      "end": 26.32
+    },
+    {
+      "word": "hybrid",
+      "start": 26.46,
+      "end": 26.7
+    },
+    {
+      "word": "deployments",
+      "start": 26.7,
+      "end": 27.34
+    },
+    {
+      "word": "and",
+      "start": 27.34,
+      "end": 27.46
+    },
+    {
+      "word": "mathematical",
+      "start": 27.46,
+      "end": 27.72
+    },
+    {
+      "word": "diversity",
+      "start": 27.72,
+      "end": 28.32
+    },
+    {
+      "word": "are",
+      "start": 28.32,
+      "end": 28.64
+    },
+    {
+      "word": "what",
+      "start": 28.64,
+      "end": 28.76
+    },
+    {
+      "word": "keep",
+      "start": 28.76,
+      "end": 28.94
+    },
+    {
+      "word": "our",
+      "start": 28.94,
+      "end": 29.08
+    },
+    {
+      "word": "data",
+      "start": 29.08,
+      "end": 29.26
+    },
+    {
+      "word": "safe",
+      "start": 29.26,
+      "end": 29.58
+    },
+    {
+      "word": "long",
+      "start": 29.58,
+      "end": 29.88
+    },
+    {
+      "word": "before",
+      "start": 29.88,
+      "end": 30.16
+    },
+    {
+      "word": "quantum",
+      "start": 30.16,
+      "end": 30.5
+    },
+    {
+      "word": "hardware",
+      "start": 30.5,
+      "end": 30.76
+    },
+    {
+      "word": "catches",
+      "start": 30.76,
+      "end": 31.1
+    },
+    {
+      "word": "up.",
+      "start": 31.1,
+      "end": 31.38
+    }
+  ]
+}

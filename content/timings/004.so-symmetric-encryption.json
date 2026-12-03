@@ -1,0 +1,900 @@
+{
+  "audio": "004.so-symmetric-encryption.mp3",
+  "paragraph": 4,
+  "text": "So symmetric encryption and hashing are mostly fine. The real emergency is public-key cryptography, specifically two core jobs holding the internet together. Job one is key encapsulation, letting two strangers agree on a shared secret across an untrusted network. Job two is digital signatures, proving that a software update or web certificate truly came from its author. Every post-quantum family we are about to explore replaces these pillars using math that resists both classical supercomputers and quantum period finding.",
+  "transcript": "So, symmetric encryption and hashing are mostly fine. The real emergency is public-key cryptography, specifically two core jobs holding the internet together. Job 1 is key encapsulation, letting two strangers agree on a shared secret across an untrusted network. Job 2 is digital signatures, proving that a software update or web certificate truly came from its author. Every post-quantum family we are about to explore replaces these pillars using math that resists both classical supercomputers and quantum period finding.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 0
+    }
+  ],
+  "duration": 28.0,
+  "failed_words": 0,
+  "failures": [],
+  "extra_heard": [],
+  "words": [
+    {
+      "word": "So",
+      "start": 0.0,
+      "end": 0.4,
+      "match": "exact"
+    },
+    {
+      "word": "symmetric",
+      "start": 0.46,
+      "end": 0.76,
+      "match": "exact"
+    },
+    {
+      "word": "encryption",
+      "start": 0.76,
+      "end": 1.2,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 1.2,
+      "end": 1.58,
+      "match": "exact"
+    },
+    {
+      "word": "hashing",
+      "start": 1.58,
+      "end": 1.92,
+      "match": "exact"
+    },
+    {
+      "word": "are",
+      "start": 1.92,
+      "end": 2.04,
+      "match": "exact"
+    },
+    {
+      "word": "mostly",
+      "start": 2.04,
+      "end": 2.24,
+      "match": "exact"
+    },
+    {
+      "word": "fine.",
+      "start": 2.24,
+      "end": 2.62,
+      "match": "exact"
+    },
+    {
+      "word": "The",
+      "start": 2.8,
+      "end": 3.12,
+      "match": "exact"
+    },
+    {
+      "word": "real",
+      "start": 3.12,
+      "end": 3.3,
+      "match": "exact"
+    },
+    {
+      "word": "emergency",
+      "start": 3.3,
+      "end": 3.64,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 3.64,
+      "end": 4.0,
+      "match": "exact"
+    },
+    {
+      "word": "public-key",
+      "start": 4.0,
+      "end": 4.52,
+      "match": "exact"
+    },
+    {
+      "word": "cryptography,",
+      "start": 4.52,
+      "end": 5.2,
+      "match": "exact"
+    },
+    {
+      "word": "specifically",
+      "start": 5.34,
+      "end": 5.8,
+      "match": "exact"
+    },
+    {
+      "word": "two",
+      "start": 5.8,
+      "end": 6.18,
+      "match": "exact"
+    },
+    {
+      "word": "core",
+      "start": 6.18,
+      "end": 6.42,
+      "match": "exact"
+    },
+    {
+      "word": "jobs",
+      "start": 6.42,
+      "end": 6.7,
+      "match": "exact"
+    },
+    {
+      "word": "holding",
+      "start": 6.7,
+      "end": 7.02,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 7.02,
+      "end": 7.22,
+      "match": "exact"
+    },
+    {
+      "word": "internet",
+      "start": 7.22,
+      "end": 7.42,
+      "match": "exact"
+    },
+    {
+      "word": "together.",
+      "start": 7.42,
+      "end": 7.7,
+      "match": "exact"
+    },
+    {
+      "word": "Job",
+      "start": 8.34,
+      "end": 8.72,
+      "match": "exact"
+    },
+    {
+      "word": "one",
+      "start": 8.72,
+      "end": 8.9,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 8.9,
+      "end": 9.2,
+      "match": "exact"
+    },
+    {
+      "word": "key",
+      "start": 9.2,
+      "end": 9.38,
+      "match": "exact"
+    },
+    {
+      "word": "encapsulation,",
+      "start": 9.38,
+      "end": 9.98,
+      "match": "exact"
+    },
+    {
+      "word": "letting",
+      "start": 10.2,
+      "end": 10.58,
+      "match": "exact"
+    },
+    {
+      "word": "two",
+      "start": 10.58,
+      "end": 10.78,
+      "match": "exact"
+    },
+    {
+      "word": "strangers",
+      "start": 10.78,
+      "end": 11.12,
+      "match": "exact"
+    },
+    {
+      "word": "agree",
+      "start": 11.12,
+      "end": 11.46,
+      "match": "exact"
+    },
+    {
+      "word": "on",
+      "start": 11.46,
+      "end": 11.7,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 11.7,
+      "end": 11.8,
+      "match": "exact"
+    },
+    {
+      "word": "shared",
+      "start": 11.8,
+      "end": 12.02,
+      "match": "exact"
+    },
+    {
+      "word": "secret",
+      "start": 12.02,
+      "end": 12.3,
+      "match": "exact"
+    },
+    {
+      "word": "across",
+      "start": 12.3,
+      "end": 12.62,
+      "match": "exact"
+    },
+    {
+      "word": "an",
+      "start": 12.62,
+      "end": 12.86,
+      "match": "exact"
+    },
+    {
+      "word": "untrusted",
+      "start": 12.86,
+      "end": 13.34,
+      "match": "exact"
+    },
+    {
+      "word": "network.",
+      "start": 13.34,
+      "end": 13.6,
+      "match": "exact"
+    },
+    {
+      "word": "Job",
+      "start": 14.02,
+      "end": 14.44,
+      "match": "exact"
+    },
+    {
+      "word": "two",
+      "start": 14.44,
+      "end": 14.66,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 14.66,
+      "end": 14.92,
+      "match": "exact"
+    },
+    {
+      "word": "digital",
+      "start": 14.92,
+      "end": 15.2,
+      "match": "exact"
+    },
+    {
+      "word": "signatures,",
+      "start": 15.2,
+      "end": 15.64,
+      "match": "exact"
+    },
+    {
+      "word": "proving",
+      "start": 15.92,
+      "end": 16.32,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 16.32,
+      "end": 16.56,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 16.56,
+      "end": 16.64,
+      "match": "exact"
+    },
+    {
+      "word": "software",
+      "start": 16.64,
+      "end": 16.92,
+      "match": "exact"
+    },
+    {
+      "word": "update",
+      "start": 16.92,
+      "end": 17.22,
+      "match": "exact"
+    },
+    {
+      "word": "or",
+      "start": 17.22,
+      "end": 17.54,
+      "match": "exact"
+    },
+    {
+      "word": "web",
+      "start": 17.54,
+      "end": 17.72,
+      "match": "exact"
+    },
+    {
+      "word": "certificate",
+      "start": 17.72,
+      "end": 18.06,
+      "match": "exact"
+    },
+    {
+      "word": "truly",
+      "start": 18.06,
+      "end": 18.48,
+      "match": "exact"
+    },
+    {
+      "word": "came",
+      "start": 18.48,
+      "end": 18.76,
+      "match": "exact"
+    },
+    {
+      "word": "from",
+      "start": 18.76,
+      "end": 19.02,
+      "match": "exact"
+    },
+    {
+      "word": "its",
+      "start": 19.02,
+      "end": 19.14,
+      "match": "exact"
+    },
+    {
+      "word": "author.",
+      "start": 19.14,
+      "end": 19.38,
+      "match": "exact"
+    },
+    {
+      "word": "Every",
+      "start": 19.62,
+      "end": 20.18,
+      "match": "exact"
+    },
+    {
+      "word": "post-quantum",
+      "start": 20.18,
+      "end": 20.9,
+      "match": "exact"
+    },
+    {
+      "word": "family",
+      "start": 20.9,
+      "end": 21.08,
+      "match": "exact"
+    },
+    {
+      "word": "we",
+      "start": 21.08,
+      "end": 21.4,
+      "match": "exact"
+    },
+    {
+      "word": "are",
+      "start": 21.4,
+      "end": 21.46,
+      "match": "exact"
+    },
+    {
+      "word": "about",
+      "start": 21.46,
+      "end": 21.64,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 21.64,
+      "end": 21.82,
+      "match": "exact"
+    },
+    {
+      "word": "explore",
+      "start": 21.82,
+      "end": 22.14,
+      "match": "exact"
+    },
+    {
+      "word": "replaces",
+      "start": 22.14,
+      "end": 22.72,
+      "match": "exact"
+    },
+    {
+      "word": "these",
+      "start": 22.72,
+      "end": 23.12,
+      "match": "exact"
+    },
+    {
+      "word": "pillars",
+      "start": 23.12,
+      "end": 23.42,
+      "match": "exact"
+    },
+    {
+      "word": "using",
+      "start": 23.42,
+      "end": 23.74,
+      "match": "exact"
+    },
+    {
+      "word": "math",
+      "start": 23.74,
+      "end": 24.06,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 24.06,
+      "end": 24.28,
+      "match": "exact"
+    },
+    {
+      "word": "resists",
+      "start": 24.28,
+      "end": 24.76,
+      "match": "exact"
+    },
+    {
+      "word": "both",
+      "start": 24.76,
+      "end": 24.94,
+      "match": "exact"
+    },
+    {
+      "word": "classical",
+      "start": 24.94,
+      "end": 25.32,
+      "match": "exact"
+    },
+    {
+      "word": "supercomputers",
+      "start": 25.32,
+      "end": 26.24,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 26.24,
+      "end": 26.56,
+      "match": "exact"
+    },
+    {
+      "word": "quantum",
+      "start": 26.56,
+      "end": 26.82,
+      "match": "exact"
+    },
+    {
+      "word": "period",
+      "start": 26.82,
+      "end": 27.22,
+      "match": "exact"
+    },
+    {
+      "word": "finding.",
+      "start": 27.22,
+      "end": 27.58,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "So,",
+      "start": 0.0,
+      "end": 0.4
+    },
+    {
+      "word": "symmetric",
+      "start": 0.46,
+      "end": 0.76
+    },
+    {
+      "word": "encryption",
+      "start": 0.76,
+      "end": 1.2
+    },
+    {
+      "word": "and",
+      "start": 1.2,
+      "end": 1.58
+    },
+    {
+      "word": "hashing",
+      "start": 1.58,
+      "end": 1.92
+    },
+    {
+      "word": "are",
+      "start": 1.92,
+      "end": 2.04
+    },
+    {
+      "word": "mostly",
+      "start": 2.04,
+      "end": 2.24
+    },
+    {
+      "word": "fine.",
+      "start": 2.24,
+      "end": 2.62
+    },
+    {
+      "word": "The",
+      "start": 2.8,
+      "end": 3.12
+    },
+    {
+      "word": "real",
+      "start": 3.12,
+      "end": 3.3
+    },
+    {
+      "word": "emergency",
+      "start": 3.3,
+      "end": 3.64
+    },
+    {
+      "word": "is",
+      "start": 3.64,
+      "end": 4.0
+    },
+    {
+      "word": "public",
+      "start": 4.0,
+      "end": 4.3
+    },
+    {
+      "word": "-key",
+      "start": 4.3,
+      "end": 4.52
+    },
+    {
+      "word": "cryptography,",
+      "start": 4.52,
+      "end": 5.2
+    },
+    {
+      "word": "specifically",
+      "start": 5.34,
+      "end": 5.8
+    },
+    {
+      "word": "two",
+      "start": 5.8,
+      "end": 6.18
+    },
+    {
+      "word": "core",
+      "start": 6.18,
+      "end": 6.42
+    },
+    {
+      "word": "jobs",
+      "start": 6.42,
+      "end": 6.7
+    },
+    {
+      "word": "holding",
+      "start": 6.7,
+      "end": 7.02
+    },
+    {
+      "word": "the",
+      "start": 7.02,
+      "end": 7.22
+    },
+    {
+      "word": "internet",
+      "start": 7.22,
+      "end": 7.42
+    },
+    {
+      "word": "together.",
+      "start": 7.42,
+      "end": 7.7
+    },
+    {
+      "word": "Job",
+      "start": 8.34,
+      "end": 8.72
+    },
+    {
+      "word": "1",
+      "start": 8.72,
+      "end": 8.9
+    },
+    {
+      "word": "is",
+      "start": 8.9,
+      "end": 9.2
+    },
+    {
+      "word": "key",
+      "start": 9.2,
+      "end": 9.38
+    },
+    {
+      "word": "encapsulation,",
+      "start": 9.38,
+      "end": 9.98
+    },
+    {
+      "word": "letting",
+      "start": 10.2,
+      "end": 10.58
+    },
+    {
+      "word": "two",
+      "start": 10.58,
+      "end": 10.78
+    },
+    {
+      "word": "strangers",
+      "start": 10.78,
+      "end": 11.12
+    },
+    {
+      "word": "agree",
+      "start": 11.12,
+      "end": 11.46
+    },
+    {
+      "word": "on",
+      "start": 11.46,
+      "end": 11.7
+    },
+    {
+      "word": "a",
+      "start": 11.7,
+      "end": 11.8
+    },
+    {
+      "word": "shared",
+      "start": 11.8,
+      "end": 12.02
+    },
+    {
+      "word": "secret",
+      "start": 12.02,
+      "end": 12.3
+    },
+    {
+      "word": "across",
+      "start": 12.3,
+      "end": 12.62
+    },
+    {
+      "word": "an",
+      "start": 12.62,
+      "end": 12.86
+    },
+    {
+      "word": "untrusted",
+      "start": 12.86,
+      "end": 13.34
+    },
+    {
+      "word": "network.",
+      "start": 13.34,
+      "end": 13.6
+    },
+    {
+      "word": "Job",
+      "start": 14.02,
+      "end": 14.44
+    },
+    {
+      "word": "2",
+      "start": 14.44,
+      "end": 14.66
+    },
+    {
+      "word": "is",
+      "start": 14.66,
+      "end": 14.92
+    },
+    {
+      "word": "digital",
+      "start": 14.92,
+      "end": 15.2
+    },
+    {
+      "word": "signatures,",
+      "start": 15.2,
+      "end": 15.64
+    },
+    {
+      "word": "proving",
+      "start": 15.92,
+      "end": 16.32
+    },
+    {
+      "word": "that",
+      "start": 16.32,
+      "end": 16.56
+    },
+    {
+      "word": "a",
+      "start": 16.56,
+      "end": 16.64
+    },
+    {
+      "word": "software",
+      "start": 16.64,
+      "end": 16.92
+    },
+    {
+      "word": "update",
+      "start": 16.92,
+      "end": 17.22
+    },
+    {
+      "word": "or",
+      "start": 17.22,
+      "end": 17.54
+    },
+    {
+      "word": "web",
+      "start": 17.54,
+      "end": 17.72
+    },
+    {
+      "word": "certificate",
+      "start": 17.72,
+      "end": 18.06
+    },
+    {
+      "word": "truly",
+      "start": 18.06,
+      "end": 18.48
+    },
+    {
+      "word": "came",
+      "start": 18.48,
+      "end": 18.76
+    },
+    {
+      "word": "from",
+      "start": 18.76,
+      "end": 19.02
+    },
+    {
+      "word": "its",
+      "start": 19.02,
+      "end": 19.14
+    },
+    {
+      "word": "author.",
+      "start": 19.14,
+      "end": 19.38
+    },
+    {
+      "word": "Every",
+      "start": 19.62,
+      "end": 20.18
+    },
+    {
+      "word": "post",
+      "start": 20.18,
+      "end": 20.46
+    },
+    {
+      "word": "-quantum",
+      "start": 20.46,
+      "end": 20.9
+    },
+    {
+      "word": "family",
+      "start": 20.9,
+      "end": 21.08
+    },
+    {
+      "word": "we",
+      "start": 21.08,
+      "end": 21.4
+    },
+    {
+      "word": "are",
+      "start": 21.4,
+      "end": 21.46
+    },
+    {
+      "word": "about",
+      "start": 21.46,
+      "end": 21.64
+    },
+    {
+      "word": "to",
+      "start": 21.64,
+      "end": 21.82
+    },
+    {
+      "word": "explore",
+      "start": 21.82,
+      "end": 22.14
+    },
+    {
+      "word": "replaces",
+      "start": 22.14,
+      "end": 22.72
+    },
+    {
+      "word": "these",
+      "start": 22.72,
+      "end": 23.12
+    },
+    {
+      "word": "pillars",
+      "start": 23.12,
+      "end": 23.42
+    },
+    {
+      "word": "using",
+      "start": 23.42,
+      "end": 23.74
+    },
+    {
+      "word": "math",
+      "start": 23.74,
+      "end": 24.06
+    },
+    {
+      "word": "that",
+      "start": 24.06,
+      "end": 24.28
+    },
+    {
+      "word": "resists",
+      "start": 24.28,
+      "end": 24.76
+    },
+    {
+      "word": "both",
+      "start": 24.76,
+      "end": 24.94
+    },
+    {
+      "word": "classical",
+      "start": 24.94,
+      "end": 25.32
+    },
+    {
+      "word": "supercomputers",
+      "start": 25.32,
+      "end": 26.24
+    },
+    {
+      "word": "and",
+      "start": 26.24,
+      "end": 26.56
+    },
+    {
+      "word": "quantum",
+      "start": 26.56,
+      "end": 26.82
+    },
+    {
+      "word": "period",
+      "start": 26.82,
+      "end": 27.22
+    },
+    {
+      "word": "finding.",
+      "start": 27.22,
+      "end": 27.58
+    }
+  ]
+}

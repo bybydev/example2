@@ -1,7 +1,62 @@
 RESULT: PASS
-Words: 64   Failed: 1 (1.56%)   Limit: 40 total, 25% per file
+Words: 2089   Failed: 36 (1.72%)   Limit: 40 total, 25% per file
 
-001.welcome-to-this.mp3: 0/13 failed   [large-v3 (0 failed)]
-002.here-is-the.mp3: 0/27 failed   [large-v3 (0 failed)]
-003.if-this-helped.mp3: 1/24 failed   [large-v3 (1 failed)]
-    word #7 "Spokio" @ 2.32s: heard "Spokeo"
+001.right-now-no.mp3: 0/85 failed   [large-v3 (0 failed)]
+002.first-forget-the.mp3: 0/78 failed   [large-v3 (0 failed)]
+003.now-compare-that.mp3: 3/95 failed   [large-v3 (3 failed)]
+    words #59-61 (3) "toward sixty four" @ 19.30s: heard "towards 64"
+004.so-symmetric-encryption.mp3: 0/79 failed   [large-v3 (0 failed)]
+005.start-with-the.mp3: 0/78 failed   [large-v3 (0 failed)]
+006.with-a-good.mp3: 0/80 failed   [large-v3 (0 failed)]
+007.that-noisy-equation.mp3: 1/84 failed   [large-v3 (1 failed)]
+    word #5 "ML-KEM," @ 1.60s: heard "NLKEM,"
+008.lattices-also-anchor.mp3: 1/75 failed   [large-v3 (1 failed)]
+    word #62 "a" @ 21.24s: heard "the"
+009.what-makes-lattices.mp3: 2/81 failed   [large-v3 (2 failed)]
+    word #10 "ML-KEM" @ 3.74s: heard "NLKM"
+    word #12 "ML-DSA" @ 4.64s: heard "NLDSA"
+010.if-lattices-feel.mp3: 0/85 failed   [large-v3 (0 failed)]
+011.there-is-one.mp3: 0/84 failed   [large-v3 (0 failed)]
+012.early-merkle-schemes.mp3: 0/77 failed   [large-v3 (0 failed)]
+013.that-pure-hash.mp3: 0/88 failed   [large-v3 (0 failed)]
+014.hash-functions-give.mp3: 2/80 failed   [large-v3 (2 failed)]
+    word #23 "ML-KEM," @ 8.26s: heard "MLKM,"
+    word #25 "turned" @ 9.78s: heard "turn"
+    extra words heard, not in script: Thank you.
+015.without-knowing-the.mp3: 0/86 failed   [large-v3 (0 failed)]
+016.the-grandfather-of.mp3: 5/89 failed   [large-v3 (5 failed)]
+    word #8 "McEliece," @ 2.56s: heard "McElyse,"
+    word #12 "McEliece" @ 4.28s: heard "McElyse"
+    words #35-36 (2) "Goppa code" @ 11.88s: heard "Gopacode"
+    word #72 "McEliece" @ 24.38s: heard "McElyse"
+017.that-giant-key.mp3: 5/86 failed   [large-v3 (5 failed)]
+    word #6 "McEliece" @ 1.80s: heard "McKeelys"
+    word #44 "Goppa" @ 17.08s: heard "GAPA"
+    word #65 "point" @ 23.48s: not heard (timing estimated)
+    word #72 "point" @ 25.94s: not heard (timing estimated)
+    word #79 "ML-KEM," @ 27.98s: heard "MLChem"
+018.wait-if-lattices.mp3: 1/94 failed   [large-v3 (1 failed)]
+    word #43 "SIKE." @ 14.64s: heard "Syke."
+019.sike-made-it.mp3: 5/97 failed   [large-v3 (5 failed)]
+    word #0 "SIKE" @ 0.00s: heard "Psyche"
+    word #34 "Castryck" @ 10.94s: heard "Kastrick"
+    word #37 "Decru" @ 11.90s: heard "de Crewe"
+    word #63 "SIKE" @ 19.56s: heard "Psyche"
+    word #87 "SIKE" @ 27.56s: heard "Psyche"
+020.notice-the-twist.mp3: 2/93 failed   [large-v3 (2 failed)]
+    word #14 "SIKE." @ 4.70s: heard "Psyche."
+    word #51 "SIKE" @ 17.28s: heard "Psyche"
+021.put-all-of.mp3: 3/92 failed   [large-v3 (3 failed)]
+    word #40 "ML-KEM" @ 12.24s: heard "MLChem"
+    word #51 "to" @ 15.58s: not heard (timing estimated)
+    word #66 "McEliece" @ 22.10s: heard "McElyse"
+022.so-how-do.mp3: 3/91 failed   [large-v3 (3 failed)]
+    word #13 "SIKE" @ 3.58s: heard "psych"
+    word #47 "ML-KEM" @ 15.26s: heard "MLChem"
+    word #70 "ML-KEM" @ 22.62s: heard "MLChem"
+023.in-fact-you.mp3: 1/89 failed   [large-v3 (1 failed)]
+    word #17 "ML-KEM" @ 6.82s: heard "MLChem"
+024.let-s-pull-the.mp3: 1/89 failed   [large-v3 (1 failed)]
+    word #69 "SIKE" @ 25.44s: heard "Psyche"
+025.if-this-breakdown.mp3: 1/34 failed   [large-v3 (1 failed)]
+    word #11 "Spokio" @ 4.46s: heard "Spokeo"

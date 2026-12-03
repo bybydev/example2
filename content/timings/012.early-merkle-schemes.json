@@ -1,0 +1,878 @@
+{
+  "audio": "012.early-merkle-schemes.mp3",
+  "paragraph": 12,
+  "text": "Early Merkle schemes had one scary operational flaw. They were stateful. Restore a server backup and reuse an old leaf index, and your security evaporates instantly. NIST's standardized stateless hash signature, originally named Sphinx Plus, eliminates state completely. It builds an enormous hypertree of stacked Merkle trees with trillions of bottom leaves, paired with small few-time signature sets at the base. Each message hashes pseudo randomly to a fresh leaf, avoiding accidental reuse without tracking any counter.",
+  "transcript": "Early Merkle schemes had one scary operational flaw. They were stateful. Restore a server backup and reuse an old leaf index, and your security evaporates instantly. NIST's standardized stateless hash signature, originally named Sphinx Plus, eliminates state completely. It builds an enormous hyper-tree of stacked Merkle trees with trillions of bottom leaves, paired with small, few-time signature sets at the base. Each message hashes pseudo-randomly to a fresh leaf, avoiding accidental reuse without tracking any counter.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 0
+    }
+  ],
+  "duration": 26.48,
+  "failed_words": 0,
+  "failures": [],
+  "extra_heard": [],
+  "words": [
+    {
+      "word": "Early",
+      "start": 0.0,
+      "end": 0.36,
+      "match": "exact"
+    },
+    {
+      "word": "Merkle",
+      "start": 0.36,
+      "end": 0.68,
+      "match": "exact"
+    },
+    {
+      "word": "schemes",
+      "start": 0.68,
+      "end": 0.84,
+      "match": "exact"
+    },
+    {
+      "word": "had",
+      "start": 0.84,
+      "end": 1.24,
+      "match": "exact"
+    },
+    {
+      "word": "one",
+      "start": 1.24,
+      "end": 1.44,
+      "match": "exact"
+    },
+    {
+      "word": "scary",
+      "start": 1.44,
+      "end": 1.74,
+      "match": "exact"
+    },
+    {
+      "word": "operational",
+      "start": 1.74,
+      "end": 2.2,
+      "match": "exact"
+    },
+    {
+      "word": "flaw.",
+      "start": 2.2,
+      "end": 2.6,
+      "match": "exact"
+    },
+    {
+      "word": "They",
+      "start": 2.92,
+      "end": 3.24,
+      "match": "exact"
+    },
+    {
+      "word": "were",
+      "start": 3.24,
+      "end": 3.38,
+      "match": "exact"
+    },
+    {
+      "word": "stateful.",
+      "start": 3.38,
+      "end": 3.78,
+      "match": "exact"
+    },
+    {
+      "word": "Restore",
+      "start": 4.06,
+      "end": 4.62,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 4.62,
+      "end": 4.66,
+      "match": "exact"
+    },
+    {
+      "word": "server",
+      "start": 4.66,
+      "end": 4.84,
+      "match": "exact"
+    },
+    {
+      "word": "backup",
+      "start": 4.84,
+      "end": 5.14,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 5.14,
+      "end": 5.5,
+      "match": "exact"
+    },
+    {
+      "word": "reuse",
+      "start": 5.5,
+      "end": 5.8,
+      "match": "exact"
+    },
+    {
+      "word": "an",
+      "start": 5.8,
+      "end": 5.94,
+      "match": "exact"
+    },
+    {
+      "word": "old",
+      "start": 5.94,
+      "end": 6.08,
+      "match": "exact"
+    },
+    {
+      "word": "leaf",
+      "start": 6.08,
+      "end": 6.26,
+      "match": "exact"
+    },
+    {
+      "word": "index,",
+      "start": 6.26,
+      "end": 6.56,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 6.74,
+      "end": 6.88,
+      "match": "exact"
+    },
+    {
+      "word": "your",
+      "start": 6.88,
+      "end": 6.96,
+      "match": "exact"
+    },
+    {
+      "word": "security",
+      "start": 6.96,
+      "end": 7.24,
+      "match": "exact"
+    },
+    {
+      "word": "evaporates",
+      "start": 7.24,
+      "end": 7.84,
+      "match": "exact"
+    },
+    {
+      "word": "instantly.",
+      "start": 7.84,
+      "end": 8.12,
+      "match": "exact"
+    },
+    {
+      "word": "NIST's",
+      "start": 9.16,
+      "end": 9.72,
+      "match": "exact"
+    },
+    {
+      "word": "standardized",
+      "start": 9.72,
+      "end": 10.12,
+      "match": "exact"
+    },
+    {
+      "word": "stateless",
+      "start": 10.12,
+      "end": 10.76,
+      "match": "exact"
+    },
+    {
+      "word": "hash",
+      "start": 10.76,
+      "end": 10.96,
+      "match": "exact"
+    },
+    {
+      "word": "signature,",
+      "start": 10.96,
+      "end": 11.38,
+      "match": "exact"
+    },
+    {
+      "word": "originally",
+      "start": 11.6,
+      "end": 11.96,
+      "match": "exact"
+    },
+    {
+      "word": "named",
+      "start": 11.96,
+      "end": 12.24,
+      "match": "exact"
+    },
+    {
+      "word": "Sphinx",
+      "start": 12.24,
+      "end": 12.58,
+      "match": "exact"
+    },
+    {
+      "word": "Plus,",
+      "start": 12.58,
+      "end": 12.82,
+      "match": "exact"
+    },
+    {
+      "word": "eliminates",
+      "start": 13.08,
+      "end": 13.36,
+      "match": "exact"
+    },
+    {
+      "word": "state",
+      "start": 13.36,
+      "end": 13.7,
+      "match": "exact"
+    },
+    {
+      "word": "completely.",
+      "start": 13.7,
+      "end": 14.0,
+      "match": "exact"
+    },
+    {
+      "word": "It",
+      "start": 14.38,
+      "end": 14.88,
+      "match": "exact"
+    },
+    {
+      "word": "builds",
+      "start": 14.88,
+      "end": 15.1,
+      "match": "exact"
+    },
+    {
+      "word": "an",
+      "start": 15.1,
+      "end": 15.22,
+      "match": "exact"
+    },
+    {
+      "word": "enormous",
+      "start": 15.22,
+      "end": 15.5,
+      "match": "exact"
+    },
+    {
+      "word": "hypertree",
+      "start": 15.5,
+      "end": 16.08,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 16.08,
+      "end": 16.18,
+      "match": "exact"
+    },
+    {
+      "word": "stacked",
+      "start": 16.18,
+      "end": 16.38,
+      "match": "exact"
+    },
+    {
+      "word": "Merkle",
+      "start": 16.38,
+      "end": 16.74,
+      "match": "exact"
+    },
+    {
+      "word": "trees",
+      "start": 16.74,
+      "end": 16.98,
+      "match": "exact"
+    },
+    {
+      "word": "with",
+      "start": 16.98,
+      "end": 17.26,
+      "match": "exact"
+    },
+    {
+      "word": "trillions",
+      "start": 17.26,
+      "end": 17.64,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 17.64,
+      "end": 17.82,
+      "match": "exact"
+    },
+    {
+      "word": "bottom",
+      "start": 17.82,
+      "end": 17.98,
+      "match": "exact"
+    },
+    {
+      "word": "leaves,",
+      "start": 17.98,
+      "end": 18.28,
+      "match": "exact"
+    },
+    {
+      "word": "paired",
+      "start": 18.5,
+      "end": 18.7,
+      "match": "exact"
+    },
+    {
+      "word": "with",
+      "start": 18.7,
+      "end": 18.88,
+      "match": "exact"
+    },
+    {
+      "word": "small",
+      "start": 18.88,
+      "end": 19.1,
+      "match": "exact"
+    },
+    {
+      "word": "few-time",
+      "start": 19.24,
+      "end": 19.6,
+      "match": "exact"
+    },
+    {
+      "word": "signature",
+      "start": 19.6,
+      "end": 19.9,
+      "match": "exact"
+    },
+    {
+      "word": "sets",
+      "start": 19.9,
+      "end": 20.22,
+      "match": "exact"
+    },
+    {
+      "word": "at",
+      "start": 20.22,
+      "end": 20.42,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 20.42,
+      "end": 20.46,
+      "match": "exact"
+    },
+    {
+      "word": "base.",
+      "start": 20.46,
+      "end": 20.68,
+      "match": "exact"
+    },
+    {
+      "word": "Each",
+      "start": 20.92,
+      "end": 21.48,
+      "match": "exact"
+    },
+    {
+      "word": "message",
+      "start": 21.48,
+      "end": 21.78,
+      "match": "exact"
+    },
+    {
+      "word": "hashes",
+      "start": 21.78,
+      "end": 22.22,
+      "match": "exact"
+    },
+    {
+      "word": "pseudo",
+      "start": 22.22,
+      "end": 22.48,
+      "match": "exact"
+    },
+    {
+      "word": "randomly",
+      "start": 22.48,
+      "end": 22.94,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 22.94,
+      "end": 23.08,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 23.08,
+      "end": 23.16,
+      "match": "exact"
+    },
+    {
+      "word": "fresh",
+      "start": 23.16,
+      "end": 23.34,
+      "match": "exact"
+    },
+    {
+      "word": "leaf,",
+      "start": 23.34,
+      "end": 23.6,
+      "match": "exact"
+    },
+    {
+      "word": "avoiding",
+      "start": 23.78,
+      "end": 24.02,
+      "match": "exact"
+    },
+    {
+      "word": "accidental",
+      "start": 24.02,
+      "end": 24.42,
+      "match": "exact"
+    },
+    {
+      "word": "reuse",
+      "start": 24.42,
+      "end": 24.88,
+      "match": "exact"
+    },
+    {
+      "word": "without",
+      "start": 24.88,
+      "end": 25.18,
+      "match": "exact"
+    },
+    {
+      "word": "tracking",
+      "start": 25.18,
+      "end": 25.54,
+      "match": "exact"
+    },
+    {
+      "word": "any",
+      "start": 25.54,
+      "end": 25.82,
+      "match": "exact"
+    },
+    {
+      "word": "counter.",
+      "start": 25.82,
+      "end": 26.08,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "Early",
+      "start": 0.0,
+      "end": 0.36
+    },
+    {
+      "word": "Merkle",
+      "start": 0.36,
+      "end": 0.68
+    },
+    {
+      "word": "schemes",
+      "start": 0.68,
+      "end": 0.84
+    },
+    {
+      "word": "had",
+      "start": 0.84,
+      "end": 1.24
+    },
+    {
+      "word": "one",
+      "start": 1.24,
+      "end": 1.44
+    },
+    {
+      "word": "scary",
+      "start": 1.44,
+      "end": 1.74
+    },
+    {
+      "word": "operational",
+      "start": 1.74,
+      "end": 2.2
+    },
+    {
+      "word": "flaw.",
+      "start": 2.2,
+      "end": 2.6
+    },
+    {
+      "word": "They",
+      "start": 2.92,
+      "end": 3.24
+    },
+    {
+      "word": "were",
+      "start": 3.24,
+      "end": 3.38
+    },
+    {
+      "word": "stateful.",
+      "start": 3.38,
+      "end": 3.78
+    },
+    {
+      "word": "Restore",
+      "start": 4.06,
+      "end": 4.62
+    },
+    {
+      "word": "a",
+      "start": 4.62,
+      "end": 4.66
+    },
+    {
+      "word": "server",
+      "start": 4.66,
+      "end": 4.84
+    },
+    {
+      "word": "backup",
+      "start": 4.84,
+      "end": 5.14
+    },
+    {
+      "word": "and",
+      "start": 5.14,
+      "end": 5.5
+    },
+    {
+      "word": "reuse",
+      "start": 5.5,
+      "end": 5.8
+    },
+    {
+      "word": "an",
+      "start": 5.8,
+      "end": 5.94
+    },
+    {
+      "word": "old",
+      "start": 5.94,
+      "end": 6.08
+    },
+    {
+      "word": "leaf",
+      "start": 6.08,
+      "end": 6.26
+    },
+    {
+      "word": "index,",
+      "start": 6.26,
+      "end": 6.56
+    },
+    {
+      "word": "and",
+      "start": 6.74,
+      "end": 6.88
+    },
+    {
+      "word": "your",
+      "start": 6.88,
+      "end": 6.96
+    },
+    {
+      "word": "security",
+      "start": 6.96,
+      "end": 7.24
+    },
+    {
+      "word": "evaporates",
+      "start": 7.24,
+      "end": 7.84
+    },
+    {
+      "word": "instantly.",
+      "start": 7.84,
+      "end": 8.12
+    },
+    {
+      "word": "NIST's",
+      "start": 9.16,
+      "end": 9.72
+    },
+    {
+      "word": "standardized",
+      "start": 9.72,
+      "end": 10.12
+    },
+    {
+      "word": "stateless",
+      "start": 10.12,
+      "end": 10.76
+    },
+    {
+      "word": "hash",
+      "start": 10.76,
+      "end": 10.96
+    },
+    {
+      "word": "signature,",
+      "start": 10.96,
+      "end": 11.38
+    },
+    {
+      "word": "originally",
+      "start": 11.6,
+      "end": 11.96
+    },
+    {
+      "word": "named",
+      "start": 11.96,
+      "end": 12.24
+    },
+    {
+      "word": "Sphinx",
+      "start": 12.24,
+      "end": 12.58
+    },
+    {
+      "word": "Plus,",
+      "start": 12.58,
+      "end": 12.82
+    },
+    {
+      "word": "eliminates",
+      "start": 13.08,
+      "end": 13.36
+    },
+    {
+      "word": "state",
+      "start": 13.36,
+      "end": 13.7
+    },
+    {
+      "word": "completely.",
+      "start": 13.7,
+      "end": 14.0
+    },
+    {
+      "word": "It",
+      "start": 14.38,
+      "end": 14.88
+    },
+    {
+      "word": "builds",
+      "start": 14.88,
+      "end": 15.1
+    },
+    {
+      "word": "an",
+      "start": 15.1,
+      "end": 15.22
+    },
+    {
+      "word": "enormous",
+      "start": 15.22,
+      "end": 15.5
+    },
+    {
+      "word": "hyper",
+      "start": 15.5,
+      "end": 15.8
+    },
+    {
+      "word": "-tree",
+      "start": 15.8,
+      "end": 16.08
+    },
+    {
+      "word": "of",
+      "start": 16.08,
+      "end": 16.18
+    },
+    {
+      "word": "stacked",
+      "start": 16.18,
+      "end": 16.38
+    },
+    {
+      "word": "Merkle",
+      "start": 16.38,
+      "end": 16.74
+    },
+    {
+      "word": "trees",
+      "start": 16.74,
+      "end": 16.98
+    },
+    {
+      "word": "with",
+      "start": 16.98,
+      "end": 17.26
+    },
+    {
+      "word": "trillions",
+      "start": 17.26,
+      "end": 17.64
+    },
+    {
+      "word": "of",
+      "start": 17.64,
+      "end": 17.82
+    },
+    {
+      "word": "bottom",
+      "start": 17.82,
+      "end": 17.98
+    },
+    {
+      "word": "leaves,",
+      "start": 17.98,
+      "end": 18.28
+    },
+    {
+      "word": "paired",
+      "start": 18.5,
+      "end": 18.7
+    },
+    {
+      "word": "with",
+      "start": 18.7,
+      "end": 18.88
+    },
+    {
+      "word": "small,",
+      "start": 18.88,
+      "end": 19.1
+    },
+    {
+      "word": "few",
+      "start": 19.24,
+      "end": 19.38
+    },
+    {
+      "word": "-time",
+      "start": 19.38,
+      "end": 19.6
+    },
+    {
+      "word": "signature",
+      "start": 19.6,
+      "end": 19.9
+    },
+    {
+      "word": "sets",
+      "start": 19.9,
+      "end": 20.22
+    },
+    {
+      "word": "at",
+      "start": 20.22,
+      "end": 20.42
+    },
+    {
+      "word": "the",
+      "start": 20.42,
+      "end": 20.46
+    },
+    {
+      "word": "base.",
+      "start": 20.46,
+      "end": 20.68
+    },
+    {
+      "word": "Each",
+      "start": 20.92,
+      "end": 21.48
+    },
+    {
+      "word": "message",
+      "start": 21.48,
+      "end": 21.78
+    },
+    {
+      "word": "hashes",
+      "start": 21.78,
+      "end": 22.22
+    },
+    {
+      "word": "pseudo",
+      "start": 22.22,
+      "end": 22.48
+    },
+    {
+      "word": "-randomly",
+      "start": 22.48,
+      "end": 22.94
+    },
+    {
+      "word": "to",
+      "start": 22.94,
+      "end": 23.08
+    },
+    {
+      "word": "a",
+      "start": 23.08,
+      "end": 23.16
+    },
+    {
+      "word": "fresh",
+      "start": 23.16,
+      "end": 23.34
+    },
+    {
+      "word": "leaf,",
+      "start": 23.34,
+      "end": 23.6
+    },
+    {
+      "word": "avoiding",
+      "start": 23.78,
+      "end": 24.02
+    },
+    {
+      "word": "accidental",
+      "start": 24.02,
+      "end": 24.42
+    },
+    {
+      "word": "reuse",
+      "start": 24.42,
+      "end": 24.88
+    },
+    {
+      "word": "without",
+      "start": 24.88,
+      "end": 25.18
+    },
+    {
+      "word": "tracking",
+      "start": 25.18,
+      "end": 25.54
+    },
+    {
+      "word": "any",
+      "start": 25.54,
+      "end": 25.82
+    },
+    {
+      "word": "counter.",
+      "start": 25.82,
+      "end": 26.08
+    }
+  ]
+}

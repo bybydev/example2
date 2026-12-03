@@ -1,0 +1,924 @@
+{
+  "audio": "009.what-makes-lattices.mp3",
+  "paragraph": 9,
+  "text": "What makes lattices so attractive to engineers is balance. Both ML-KEM and ML-DSA run blistering fast on ordinary CPUs, accelerated by polynomial math called the Number Theoretic Transform. NIST is also finalizing a third lattice signature called FN-DSA, born from Falcon, shrinking signatures under seven hundred bytes for tight networks, though its delicate floating point sampling is hard to code without side channels. Still, putting every cryptographic egg in one lattice basket carries real risk, bringing us to our second family.",
+  "transcript": "What makes lattices so attractive to engineers is balance. Both NLKM and NLDSA run blistering fast on ordinary CPUs, accelerated by polynomial math called the Number Theoretic Transform. NIST is also finalizing a third lattice signature called FNDSA, born from Falcon, shrinking signatures under 700 bytes for tight networks, though its delicate floating-point sampling is hard to code without side channels. Still, putting every cryptographic egg in one lattice basket carries real risk, bringing us to our second family.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 2
+    }
+  ],
+  "duration": 29.48,
+  "failed_words": 2,
+  "failures": [
+    {
+      "index": 10,
+      "word": "ML-KEM",
+      "match": "approx",
+      "heard": "NLKM",
+      "start": 3.74
+    },
+    {
+      "index": 12,
+      "word": "ML-DSA",
+      "match": "approx",
+      "heard": "NLDSA",
+      "start": 4.64
+    }
+  ],
+  "extra_heard": [],
+  "words": [
+    {
+      "word": "What",
+      "start": 0.0,
+      "end": 0.26,
+      "match": "exact"
+    },
+    {
+      "word": "makes",
+      "start": 0.26,
+      "end": 0.5,
+      "match": "exact"
+    },
+    {
+      "word": "lattices",
+      "start": 0.5,
+      "end": 0.86,
+      "match": "exact"
+    },
+    {
+      "word": "so",
+      "start": 0.86,
+      "end": 1.08,
+      "match": "exact"
+    },
+    {
+      "word": "attractive",
+      "start": 1.08,
+      "end": 1.5,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 1.5,
+      "end": 1.76,
+      "match": "exact"
+    },
+    {
+      "word": "engineers",
+      "start": 1.76,
+      "end": 2.12,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 2.12,
+      "end": 2.48,
+      "match": "exact"
+    },
+    {
+      "word": "balance.",
+      "start": 2.48,
+      "end": 2.8,
+      "match": "exact"
+    },
+    {
+      "word": "Both",
+      "start": 3.12,
+      "end": 3.74,
+      "match": "exact"
+    },
+    {
+      "word": "ML-KEM",
+      "start": 3.74,
+      "end": 4.38,
+      "match": "approx",
+      "heard": "NLKM"
+    },
+    {
+      "word": "and",
+      "start": 4.38,
+      "end": 4.64,
+      "match": "exact"
+    },
+    {
+      "word": "ML-DSA",
+      "start": 4.64,
+      "end": 5.28,
+      "match": "approx",
+      "heard": "NLDSA"
+    },
+    {
+      "word": "run",
+      "start": 5.28,
+      "end": 5.62,
+      "match": "exact"
+    },
+    {
+      "word": "blistering",
+      "start": 5.62,
+      "end": 6.12,
+      "match": "exact"
+    },
+    {
+      "word": "fast",
+      "start": 6.12,
+      "end": 6.34,
+      "match": "exact"
+    },
+    {
+      "word": "on",
+      "start": 6.34,
+      "end": 6.68,
+      "match": "exact"
+    },
+    {
+      "word": "ordinary",
+      "start": 6.68,
+      "end": 7.02,
+      "match": "exact"
+    },
+    {
+      "word": "CPUs,",
+      "start": 7.02,
+      "end": 7.82,
+      "match": "exact"
+    },
+    {
+      "word": "accelerated",
+      "start": 7.84,
+      "end": 8.38,
+      "match": "exact"
+    },
+    {
+      "word": "by",
+      "start": 8.38,
+      "end": 8.72,
+      "match": "exact"
+    },
+    {
+      "word": "polynomial",
+      "start": 8.72,
+      "end": 9.08,
+      "match": "exact"
+    },
+    {
+      "word": "math",
+      "start": 9.08,
+      "end": 9.48,
+      "match": "exact"
+    },
+    {
+      "word": "called",
+      "start": 9.48,
+      "end": 9.84,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 9.84,
+      "end": 9.98,
+      "match": "exact"
+    },
+    {
+      "word": "Number",
+      "start": 9.98,
+      "end": 10.18,
+      "match": "exact"
+    },
+    {
+      "word": "Theoretic",
+      "start": 10.18,
+      "end": 10.72,
+      "match": "exact"
+    },
+    {
+      "word": "Transform.",
+      "start": 10.72,
+      "end": 10.96,
+      "match": "exact"
+    },
+    {
+      "word": "NIST",
+      "start": 11.64,
+      "end": 12.28,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 12.28,
+      "end": 12.44,
+      "match": "exact"
+    },
+    {
+      "word": "also",
+      "start": 12.44,
+      "end": 12.64,
+      "match": "exact"
+    },
+    {
+      "word": "finalizing",
+      "start": 12.64,
+      "end": 13.26,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 13.26,
+      "end": 13.4,
+      "match": "exact"
+    },
+    {
+      "word": "third",
+      "start": 13.4,
+      "end": 13.6,
+      "match": "exact"
+    },
+    {
+      "word": "lattice",
+      "start": 13.6,
+      "end": 13.9,
+      "match": "exact"
+    },
+    {
+      "word": "signature",
+      "start": 13.9,
+      "end": 14.14,
+      "match": "exact"
+    },
+    {
+      "word": "called",
+      "start": 14.14,
+      "end": 14.56,
+      "match": "exact"
+    },
+    {
+      "word": "FN-DSA,",
+      "start": 14.56,
+      "end": 15.46,
+      "match": "exact"
+    },
+    {
+      "word": "born",
+      "start": 15.68,
+      "end": 16.06,
+      "match": "exact"
+    },
+    {
+      "word": "from",
+      "start": 16.06,
+      "end": 16.32,
+      "match": "exact"
+    },
+    {
+      "word": "Falcon,",
+      "start": 16.32,
+      "end": 16.64,
+      "match": "exact"
+    },
+    {
+      "word": "shrinking",
+      "start": 16.8,
+      "end": 17.08,
+      "match": "exact"
+    },
+    {
+      "word": "signatures",
+      "start": 17.08,
+      "end": 17.64,
+      "match": "exact"
+    },
+    {
+      "word": "under",
+      "start": 17.64,
+      "end": 17.96,
+      "match": "exact"
+    },
+    {
+      "word": "seven",
+      "start": 17.96,
+      "end": 18.01,
+      "match": "exact"
+    },
+    {
+      "word": "hundred",
+      "start": 18.01,
+      "end": 18.36,
+      "match": "exact"
+    },
+    {
+      "word": "bytes",
+      "start": 18.36,
+      "end": 18.76,
+      "match": "exact"
+    },
+    {
+      "word": "for",
+      "start": 18.76,
+      "end": 18.98,
+      "match": "exact"
+    },
+    {
+      "word": "tight",
+      "start": 18.98,
+      "end": 19.14,
+      "match": "exact"
+    },
+    {
+      "word": "networks,",
+      "start": 19.14,
+      "end": 19.42,
+      "match": "exact"
+    },
+    {
+      "word": "though",
+      "start": 19.7,
+      "end": 20.08,
+      "match": "exact"
+    },
+    {
+      "word": "its",
+      "start": 20.08,
+      "end": 20.2,
+      "match": "exact"
+    },
+    {
+      "word": "delicate",
+      "start": 20.2,
+      "end": 20.56,
+      "match": "exact"
+    },
+    {
+      "word": "floating",
+      "start": 20.56,
+      "end": 20.82,
+      "match": "exact"
+    },
+    {
+      "word": "point",
+      "start": 20.82,
+      "end": 21.04,
+      "match": "exact"
+    },
+    {
+      "word": "sampling",
+      "start": 21.04,
+      "end": 21.44,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 21.44,
+      "end": 21.72,
+      "match": "exact"
+    },
+    {
+      "word": "hard",
+      "start": 21.72,
+      "end": 21.9,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 21.9,
+      "end": 22.02,
+      "match": "exact"
+    },
+    {
+      "word": "code",
+      "start": 22.02,
+      "end": 22.32,
+      "match": "exact"
+    },
+    {
+      "word": "without",
+      "start": 22.32,
+      "end": 22.48,
+      "match": "exact"
+    },
+    {
+      "word": "side",
+      "start": 22.48,
+      "end": 22.72,
+      "match": "exact"
+    },
+    {
+      "word": "channels.",
+      "start": 22.72,
+      "end": 23.06,
+      "match": "exact"
+    },
+    {
+      "word": "Still,",
+      "start": 23.48,
+      "end": 24.12,
+      "match": "exact"
+    },
+    {
+      "word": "putting",
+      "start": 24.28,
+      "end": 24.7,
+      "match": "exact"
+    },
+    {
+      "word": "every",
+      "start": 24.7,
+      "end": 24.94,
+      "match": "exact"
+    },
+    {
+      "word": "cryptographic",
+      "start": 24.94,
+      "end": 25.4,
+      "match": "exact"
+    },
+    {
+      "word": "egg",
+      "start": 25.4,
+      "end": 25.78,
+      "match": "exact"
+    },
+    {
+      "word": "in",
+      "start": 25.78,
+      "end": 25.98,
+      "match": "exact"
+    },
+    {
+      "word": "one",
+      "start": 25.98,
+      "end": 26.1,
+      "match": "exact"
+    },
+    {
+      "word": "lattice",
+      "start": 26.1,
+      "end": 26.38,
+      "match": "exact"
+    },
+    {
+      "word": "basket",
+      "start": 26.38,
+      "end": 26.68,
+      "match": "exact"
+    },
+    {
+      "word": "carries",
+      "start": 26.68,
+      "end": 27.14,
+      "match": "exact"
+    },
+    {
+      "word": "real",
+      "start": 27.14,
+      "end": 27.42,
+      "match": "exact"
+    },
+    {
+      "word": "risk,",
+      "start": 27.42,
+      "end": 27.76,
+      "match": "exact"
+    },
+    {
+      "word": "bringing",
+      "start": 27.76,
+      "end": 28.2,
+      "match": "exact"
+    },
+    {
+      "word": "us",
+      "start": 28.2,
+      "end": 28.42,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 28.42,
+      "end": 28.52,
+      "match": "exact"
+    },
+    {
+      "word": "our",
+      "start": 28.52,
+      "end": 28.62,
+      "match": "exact"
+    },
+    {
+      "word": "second",
+      "start": 28.62,
+      "end": 28.86,
+      "match": "exact"
+    },
+    {
+      "word": "family.",
+      "start": 28.86,
+      "end": 29.16,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "What",
+      "start": 0.0,
+      "end": 0.26
+    },
+    {
+      "word": "makes",
+      "start": 0.26,
+      "end": 0.5
+    },
+    {
+      "word": "lattices",
+      "start": 0.5,
+      "end": 0.86
+    },
+    {
+      "word": "so",
+      "start": 0.86,
+      "end": 1.08
+    },
+    {
+      "word": "attractive",
+      "start": 1.08,
+      "end": 1.5
+    },
+    {
+      "word": "to",
+      "start": 1.5,
+      "end": 1.76
+    },
+    {
+      "word": "engineers",
+      "start": 1.76,
+      "end": 2.12
+    },
+    {
+      "word": "is",
+      "start": 2.12,
+      "end": 2.48
+    },
+    {
+      "word": "balance.",
+      "start": 2.48,
+      "end": 2.8
+    },
+    {
+      "word": "Both",
+      "start": 3.12,
+      "end": 3.74
+    },
+    {
+      "word": "NLKM",
+      "start": 3.74,
+      "end": 4.38
+    },
+    {
+      "word": "and",
+      "start": 4.38,
+      "end": 4.64
+    },
+    {
+      "word": "NLDSA",
+      "start": 4.64,
+      "end": 5.28
+    },
+    {
+      "word": "run",
+      "start": 5.28,
+      "end": 5.62
+    },
+    {
+      "word": "blistering",
+      "start": 5.62,
+      "end": 6.12
+    },
+    {
+      "word": "fast",
+      "start": 6.12,
+      "end": 6.34
+    },
+    {
+      "word": "on",
+      "start": 6.34,
+      "end": 6.68
+    },
+    {
+      "word": "ordinary",
+      "start": 6.68,
+      "end": 7.02
+    },
+    {
+      "word": "CPUs,",
+      "start": 7.02,
+      "end": 7.82
+    },
+    {
+      "word": "accelerated",
+      "start": 7.84,
+      "end": 8.38
+    },
+    {
+      "word": "by",
+      "start": 8.38,
+      "end": 8.72
+    },
+    {
+      "word": "polynomial",
+      "start": 8.72,
+      "end": 9.08
+    },
+    {
+      "word": "math",
+      "start": 9.08,
+      "end": 9.48
+    },
+    {
+      "word": "called",
+      "start": 9.48,
+      "end": 9.84
+    },
+    {
+      "word": "the",
+      "start": 9.84,
+      "end": 9.98
+    },
+    {
+      "word": "Number",
+      "start": 9.98,
+      "end": 10.18
+    },
+    {
+      "word": "Theoretic",
+      "start": 10.18,
+      "end": 10.72
+    },
+    {
+      "word": "Transform.",
+      "start": 10.72,
+      "end": 10.96
+    },
+    {
+      "word": "NIST",
+      "start": 11.64,
+      "end": 12.28
+    },
+    {
+      "word": "is",
+      "start": 12.28,
+      "end": 12.44
+    },
+    {
+      "word": "also",
+      "start": 12.44,
+      "end": 12.64
+    },
+    {
+      "word": "finalizing",
+      "start": 12.64,
+      "end": 13.26
+    },
+    {
+      "word": "a",
+      "start": 13.26,
+      "end": 13.4
+    },
+    {
+      "word": "third",
+      "start": 13.4,
+      "end": 13.6
+    },
+    {
+      "word": "lattice",
+      "start": 13.6,
+      "end": 13.9
+    },
+    {
+      "word": "signature",
+      "start": 13.9,
+      "end": 14.14
+    },
+    {
+      "word": "called",
+      "start": 14.14,
+      "end": 14.56
+    },
+    {
+      "word": "FNDSA,",
+      "start": 14.56,
+      "end": 15.46
+    },
+    {
+      "word": "born",
+      "start": 15.68,
+      "end": 16.06
+    },
+    {
+      "word": "from",
+      "start": 16.06,
+      "end": 16.32
+    },
+    {
+      "word": "Falcon,",
+      "start": 16.32,
+      "end": 16.64
+    },
+    {
+      "word": "shrinking",
+      "start": 16.8,
+      "end": 17.08
+    },
+    {
+      "word": "signatures",
+      "start": 17.08,
+      "end": 17.64
+    },
+    {
+      "word": "under",
+      "start": 17.64,
+      "end": 17.96
+    },
+    {
+      "word": "700",
+      "start": 17.96,
+      "end": 18.36
+    },
+    {
+      "word": "bytes",
+      "start": 18.36,
+      "end": 18.76
+    },
+    {
+      "word": "for",
+      "start": 18.76,
+      "end": 18.98
+    },
+    {
+      "word": "tight",
+      "start": 18.98,
+      "end": 19.14
+    },
+    {
+      "word": "networks,",
+      "start": 19.14,
+      "end": 19.42
+    },
+    {
+      "word": "though",
+      "start": 19.7,
+      "end": 20.08
+    },
+    {
+      "word": "its",
+      "start": 20.08,
+      "end": 20.2
+    },
+    {
+      "word": "delicate",
+      "start": 20.2,
+      "end": 20.56
+    },
+    {
+      "word": "floating",
+      "start": 20.56,
+      "end": 20.82
+    },
+    {
+      "word": "-point",
+      "start": 20.82,
+      "end": 21.04
+    },
+    {
+      "word": "sampling",
+      "start": 21.04,
+      "end": 21.44
+    },
+    {
+      "word": "is",
+      "start": 21.44,
+      "end": 21.72
+    },
+    {
+      "word": "hard",
+      "start": 21.72,
+      "end": 21.9
+    },
+    {
+      "word": "to",
+      "start": 21.9,
+      "end": 22.02
+    },
+    {
+      "word": "code",
+      "start": 22.02,
+      "end": 22.32
+    },
+    {
+      "word": "without",
+      "start": 22.32,
+      "end": 22.48
+    },
+    {
+      "word": "side",
+      "start": 22.48,
+      "end": 22.72
+    },
+    {
+      "word": "channels.",
+      "start": 22.72,
+      "end": 23.06
+    },
+    {
+      "word": "Still,",
+      "start": 23.48,
+      "end": 24.12
+    },
+    {
+      "word": "putting",
+      "start": 24.28,
+      "end": 24.7
+    },
+    {
+      "word": "every",
+      "start": 24.7,
+      "end": 24.94
+    },
+    {
+      "word": "cryptographic",
+      "start": 24.94,
+      "end": 25.4
+    },
+    {
+      "word": "egg",
+      "start": 25.4,
+      "end": 25.78
+    },
+    {
+      "word": "in",
+      "start": 25.78,
+      "end": 25.98
+    },
+    {
+      "word": "one",
+      "start": 25.98,
+      "end": 26.1
+    },
+    {
+      "word": "lattice",
+      "start": 26.1,
+      "end": 26.38
+    },
+    {
+      "word": "basket",
+      "start": 26.38,
+      "end": 26.68
+    },
+    {
+      "word": "carries",
+      "start": 26.68,
+      "end": 27.14
+    },
+    {
+      "word": "real",
+      "start": 27.14,
+      "end": 27.42
+    },
+    {
+      "word": "risk,",
+      "start": 27.42,
+      "end": 27.76
+    },
+    {
+      "word": "bringing",
+      "start": 27.76,
+      "end": 28.2
+    },
+    {
+      "word": "us",
+      "start": 28.2,
+      "end": 28.42
+    },
+    {
+      "word": "to",
+      "start": 28.42,
+      "end": 28.52
+    },
+    {
+      "word": "our",
+      "start": 28.52,
+      "end": 28.62
+    },
+    {
+      "word": "second",
+      "start": 28.62,
+      "end": 28.86
+    },
+    {
+      "word": "family.",
+      "start": 28.86,
+      "end": 29.16
+    }
+  ]
+}

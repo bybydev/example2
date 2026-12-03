@@ -1,0 +1,1047 @@
+{
+  "audio": "022.so-how-do.mp3",
+  "paragraph": 22,
+  "text": "So how do engineers actually roll out these bigger algorithms without risking a SIKE style surprise? The answer is hybrid mode, a belt and suspenders approach already running across the web today. Instead of trusting a brand new lattice algorithm alone, protocols combine classical elliptic curves with ML-KEM inside a single handshake. Both secrets get mixed together into the final session key. Even if a clever classical attack somehow cracked ML-KEM tomorrow, the classical curve still protects you. And if a quantum computer arrives later, the lattice lock holds the door.",
+  "transcript": "So how do engineers actually roll out these bigger algorithms without risking a psych-style surprise? The answer is hybrid mode, a belt and suspenders approach already running across the web today. Instead of trusting a brand new lattice algorithm alone, protocols combine classical elliptic curves with MLChem inside a single handshake. Both secrets get mixed together into the final session key. Even if a clever classical attack somehow cracked MLChem tomorrow, the classical curve still protects you. And if a quantum computer arrives later, the lattice lock holds the door.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 3
+    }
+  ],
+  "duration": 29.32,
+  "failed_words": 3,
+  "failures": [
+    {
+      "index": 13,
+      "word": "SIKE",
+      "match": "approx",
+      "heard": "psych",
+      "start": 3.58
+    },
+    {
+      "index": 47,
+      "word": "ML-KEM",
+      "match": "approx",
+      "heard": "MLChem",
+      "start": 15.26
+    },
+    {
+      "index": 70,
+      "word": "ML-KEM",
+      "match": "approx",
+      "heard": "MLChem",
+      "start": 22.62
+    }
+  ],
+  "extra_heard": [],
+  "words": [
+    {
+      "word": "So",
+      "start": 0.0,
+      "end": 0.28,
+      "match": "exact"
+    },
+    {
+      "word": "how",
+      "start": 0.28,
+      "end": 0.44,
+      "match": "exact"
+    },
+    {
+      "word": "do",
+      "start": 0.44,
+      "end": 0.56,
+      "match": "exact"
+    },
+    {
+      "word": "engineers",
+      "start": 0.56,
+      "end": 0.96,
+      "match": "exact"
+    },
+    {
+      "word": "actually",
+      "start": 0.96,
+      "end": 1.28,
+      "match": "exact"
+    },
+    {
+      "word": "roll",
+      "start": 1.28,
+      "end": 1.62,
+      "match": "exact"
+    },
+    {
+      "word": "out",
+      "start": 1.62,
+      "end": 1.84,
+      "match": "exact"
+    },
+    {
+      "word": "these",
+      "start": 1.84,
+      "end": 2.02,
+      "match": "exact"
+    },
+    {
+      "word": "bigger",
+      "start": 2.02,
+      "end": 2.24,
+      "match": "exact"
+    },
+    {
+      "word": "algorithms",
+      "start": 2.24,
+      "end": 2.72,
+      "match": "exact"
+    },
+    {
+      "word": "without",
+      "start": 2.72,
+      "end": 3.04,
+      "match": "exact"
+    },
+    {
+      "word": "risking",
+      "start": 3.04,
+      "end": 3.38,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 3.38,
+      "end": 3.58,
+      "match": "exact"
+    },
+    {
+      "word": "SIKE",
+      "start": 3.58,
+      "end": 3.74,
+      "match": "approx",
+      "heard": "psych"
+    },
+    {
+      "word": "style",
+      "start": 3.74,
+      "end": 3.96,
+      "match": "exact"
+    },
+    {
+      "word": "surprise?",
+      "start": 3.96,
+      "end": 4.32,
+      "match": "exact"
+    },
+    {
+      "word": "The",
+      "start": 4.68,
+      "end": 5.24,
+      "match": "exact"
+    },
+    {
+      "word": "answer",
+      "start": 5.24,
+      "end": 5.54,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 5.54,
+      "end": 5.84,
+      "match": "exact"
+    },
+    {
+      "word": "hybrid",
+      "start": 5.84,
+      "end": 6.28,
+      "match": "exact"
+    },
+    {
+      "word": "mode,",
+      "start": 6.28,
+      "end": 6.56,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 6.76,
+      "end": 7.12,
+      "match": "exact"
+    },
+    {
+      "word": "belt",
+      "start": 7.12,
+      "end": 7.4,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 7.4,
+      "end": 7.58,
+      "match": "exact"
+    },
+    {
+      "word": "suspenders",
+      "start": 7.58,
+      "end": 8.0,
+      "match": "exact"
+    },
+    {
+      "word": "approach",
+      "start": 8.0,
+      "end": 8.24,
+      "match": "exact"
+    },
+    {
+      "word": "already",
+      "start": 8.24,
+      "end": 8.72,
+      "match": "exact"
+    },
+    {
+      "word": "running",
+      "start": 8.72,
+      "end": 9.02,
+      "match": "exact"
+    },
+    {
+      "word": "across",
+      "start": 9.02,
+      "end": 9.26,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 9.26,
+      "end": 9.54,
+      "match": "exact"
+    },
+    {
+      "word": "web",
+      "start": 9.54,
+      "end": 9.7,
+      "match": "exact"
+    },
+    {
+      "word": "today.",
+      "start": 9.7,
+      "end": 9.94,
+      "match": "exact"
+    },
+    {
+      "word": "Instead",
+      "start": 10.32,
+      "end": 10.88,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 10.88,
+      "end": 11.04,
+      "match": "exact"
+    },
+    {
+      "word": "trusting",
+      "start": 11.04,
+      "end": 11.36,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 11.36,
+      "end": 11.5,
+      "match": "exact"
+    },
+    {
+      "word": "brand",
+      "start": 11.5,
+      "end": 11.6,
+      "match": "exact"
+    },
+    {
+      "word": "new",
+      "start": 11.6,
+      "end": 11.8,
+      "match": "exact"
+    },
+    {
+      "word": "lattice",
+      "start": 11.8,
+      "end": 12.02,
+      "match": "exact"
+    },
+    {
+      "word": "algorithm",
+      "start": 12.02,
+      "end": 12.34,
+      "match": "exact"
+    },
+    {
+      "word": "alone,",
+      "start": 12.34,
+      "end": 12.72,
+      "match": "exact"
+    },
+    {
+      "word": "protocols",
+      "start": 12.96,
+      "end": 13.3,
+      "match": "exact"
+    },
+    {
+      "word": "combine",
+      "start": 13.3,
+      "end": 13.76,
+      "match": "exact"
+    },
+    {
+      "word": "classical",
+      "start": 13.76,
+      "end": 14.28,
+      "match": "exact"
+    },
+    {
+      "word": "elliptic",
+      "start": 14.28,
+      "end": 14.76,
+      "match": "exact"
+    },
+    {
+      "word": "curves",
+      "start": 14.76,
+      "end": 14.98,
+      "match": "exact"
+    },
+    {
+      "word": "with",
+      "start": 14.98,
+      "end": 15.26,
+      "match": "exact"
+    },
+    {
+      "word": "ML-KEM",
+      "start": 15.26,
+      "end": 15.8,
+      "match": "approx",
+      "heard": "MLChem"
+    },
+    {
+      "word": "inside",
+      "start": 15.8,
+      "end": 16.08,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 16.08,
+      "end": 16.3,
+      "match": "exact"
+    },
+    {
+      "word": "single",
+      "start": 16.3,
+      "end": 16.52,
+      "match": "exact"
+    },
+    {
+      "word": "handshake.",
+      "start": 16.52,
+      "end": 16.98,
+      "match": "exact"
+    },
+    {
+      "word": "Both",
+      "start": 17.18,
+      "end": 17.7,
+      "match": "exact"
+    },
+    {
+      "word": "secrets",
+      "start": 17.7,
+      "end": 18.04,
+      "match": "exact"
+    },
+    {
+      "word": "get",
+      "start": 18.04,
+      "end": 18.3,
+      "match": "exact"
+    },
+    {
+      "word": "mixed",
+      "start": 18.3,
+      "end": 18.52,
+      "match": "exact"
+    },
+    {
+      "word": "together",
+      "start": 18.52,
+      "end": 18.78,
+      "match": "exact"
+    },
+    {
+      "word": "into",
+      "start": 18.78,
+      "end": 19.02,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 19.02,
+      "end": 19.14,
+      "match": "exact"
+    },
+    {
+      "word": "final",
+      "start": 19.14,
+      "end": 19.38,
+      "match": "exact"
+    },
+    {
+      "word": "session",
+      "start": 19.38,
+      "end": 19.62,
+      "match": "exact"
+    },
+    {
+      "word": "key.",
+      "start": 19.62,
+      "end": 19.9,
+      "match": "exact"
+    },
+    {
+      "word": "Even",
+      "start": 20.36,
+      "end": 20.74,
+      "match": "exact"
+    },
+    {
+      "word": "if",
+      "start": 20.74,
+      "end": 20.88,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 20.88,
+      "end": 21.0,
+      "match": "exact"
+    },
+    {
+      "word": "clever",
+      "start": 21.0,
+      "end": 21.2,
+      "match": "exact"
+    },
+    {
+      "word": "classical",
+      "start": 21.2,
+      "end": 21.54,
+      "match": "exact"
+    },
+    {
+      "word": "attack",
+      "start": 21.54,
+      "end": 21.86,
+      "match": "exact"
+    },
+    {
+      "word": "somehow",
+      "start": 21.86,
+      "end": 22.24,
+      "match": "exact"
+    },
+    {
+      "word": "cracked",
+      "start": 22.24,
+      "end": 22.62,
+      "match": "exact"
+    },
+    {
+      "word": "ML-KEM",
+      "start": 22.62,
+      "end": 23.1,
+      "match": "approx",
+      "heard": "MLChem"
+    },
+    {
+      "word": "tomorrow,",
+      "start": 23.1,
+      "end": 23.34,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 23.64,
+      "end": 23.82,
+      "match": "exact"
+    },
+    {
+      "word": "classical",
+      "start": 23.82,
+      "end": 24.12,
+      "match": "exact"
+    },
+    {
+      "word": "curve",
+      "start": 24.12,
+      "end": 24.44,
+      "match": "exact"
+    },
+    {
+      "word": "still",
+      "start": 24.44,
+      "end": 24.68,
+      "match": "exact"
+    },
+    {
+      "word": "protects",
+      "start": 24.68,
+      "end": 24.98,
+      "match": "exact"
+    },
+    {
+      "word": "you.",
+      "start": 24.98,
+      "end": 25.22,
+      "match": "exact"
+    },
+    {
+      "word": "And",
+      "start": 25.42,
+      "end": 25.92,
+      "match": "exact"
+    },
+    {
+      "word": "if",
+      "start": 25.92,
+      "end": 26.02,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 26.02,
+      "end": 26.12,
+      "match": "exact"
+    },
+    {
+      "word": "quantum",
+      "start": 26.12,
+      "end": 26.3,
+      "match": "exact"
+    },
+    {
+      "word": "computer",
+      "start": 26.3,
+      "end": 26.66,
+      "match": "exact"
+    },
+    {
+      "word": "arrives",
+      "start": 26.66,
+      "end": 26.96,
+      "match": "exact"
+    },
+    {
+      "word": "later,",
+      "start": 26.96,
+      "end": 27.3,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 27.52,
+      "end": 27.74,
+      "match": "exact"
+    },
+    {
+      "word": "lattice",
+      "start": 27.74,
+      "end": 27.98,
+      "match": "exact"
+    },
+    {
+      "word": "lock",
+      "start": 27.98,
+      "end": 28.2,
+      "match": "exact"
+    },
+    {
+      "word": "holds",
+      "start": 28.2,
+      "end": 28.44,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 28.44,
+      "end": 28.64,
+      "match": "exact"
+    },
+    {
+      "word": "door.",
+      "start": 28.64,
+      "end": 28.82,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "So",
+      "start": 0.0,
+      "end": 0.28
+    },
+    {
+      "word": "how",
+      "start": 0.28,
+      "end": 0.44
+    },
+    {
+      "word": "do",
+      "start": 0.44,
+      "end": 0.56
+    },
+    {
+      "word": "engineers",
+      "start": 0.56,
+      "end": 0.96
+    },
+    {
+      "word": "actually",
+      "start": 0.96,
+      "end": 1.28
+    },
+    {
+      "word": "roll",
+      "start": 1.28,
+      "end": 1.62
+    },
+    {
+      "word": "out",
+      "start": 1.62,
+      "end": 1.84
+    },
+    {
+      "word": "these",
+      "start": 1.84,
+      "end": 2.02
+    },
+    {
+      "word": "bigger",
+      "start": 2.02,
+      "end": 2.24
+    },
+    {
+      "word": "algorithms",
+      "start": 2.24,
+      "end": 2.72
+    },
+    {
+      "word": "without",
+      "start": 2.72,
+      "end": 3.04
+    },
+    {
+      "word": "risking",
+      "start": 3.04,
+      "end": 3.38
+    },
+    {
+      "word": "a",
+      "start": 3.38,
+      "end": 3.58
+    },
+    {
+      "word": "psych",
+      "start": 3.58,
+      "end": 3.74
+    },
+    {
+      "word": "-style",
+      "start": 3.74,
+      "end": 3.96
+    },
+    {
+      "word": "surprise?",
+      "start": 3.96,
+      "end": 4.32
+    },
+    {
+      "word": "The",
+      "start": 4.68,
+      "end": 5.24
+    },
+    {
+      "word": "answer",
+      "start": 5.24,
+      "end": 5.54
+    },
+    {
+      "word": "is",
+      "start": 5.54,
+      "end": 5.84
+    },
+    {
+      "word": "hybrid",
+      "start": 5.84,
+      "end": 6.28
+    },
+    {
+      "word": "mode,",
+      "start": 6.28,
+      "end": 6.56
+    },
+    {
+      "word": "a",
+      "start": 6.76,
+      "end": 7.12
+    },
+    {
+      "word": "belt",
+      "start": 7.12,
+      "end": 7.4
+    },
+    {
+      "word": "and",
+      "start": 7.4,
+      "end": 7.58
+    },
+    {
+      "word": "suspenders",
+      "start": 7.58,
+      "end": 8.0
+    },
+    {
+      "word": "approach",
+      "start": 8.0,
+      "end": 8.24
+    },
+    {
+      "word": "already",
+      "start": 8.24,
+      "end": 8.72
+    },
+    {
+      "word": "running",
+      "start": 8.72,
+      "end": 9.02
+    },
+    {
+      "word": "across",
+      "start": 9.02,
+      "end": 9.26
+    },
+    {
+      "word": "the",
+      "start": 9.26,
+      "end": 9.54
+    },
+    {
+      "word": "web",
+      "start": 9.54,
+      "end": 9.7
+    },
+    {
+      "word": "today.",
+      "start": 9.7,
+      "end": 9.94
+    },
+    {
+      "word": "Instead",
+      "start": 10.32,
+      "end": 10.88
+    },
+    {
+      "word": "of",
+      "start": 10.88,
+      "end": 11.04
+    },
+    {
+      "word": "trusting",
+      "start": 11.04,
+      "end": 11.36
+    },
+    {
+      "word": "a",
+      "start": 11.36,
+      "end": 11.5
+    },
+    {
+      "word": "brand",
+      "start": 11.5,
+      "end": 11.6
+    },
+    {
+      "word": "new",
+      "start": 11.6,
+      "end": 11.8
+    },
+    {
+      "word": "lattice",
+      "start": 11.8,
+      "end": 12.02
+    },
+    {
+      "word": "algorithm",
+      "start": 12.02,
+      "end": 12.34
+    },
+    {
+      "word": "alone,",
+      "start": 12.34,
+      "end": 12.72
+    },
+    {
+      "word": "protocols",
+      "start": 12.96,
+      "end": 13.3
+    },
+    {
+      "word": "combine",
+      "start": 13.3,
+      "end": 13.76
+    },
+    {
+      "word": "classical",
+      "start": 13.76,
+      "end": 14.28
+    },
+    {
+      "word": "elliptic",
+      "start": 14.28,
+      "end": 14.76
+    },
+    {
+      "word": "curves",
+      "start": 14.76,
+      "end": 14.98
+    },
+    {
+      "word": "with",
+      "start": 14.98,
+      "end": 15.26
+    },
+    {
+      "word": "MLChem",
+      "start": 15.26,
+      "end": 15.8
+    },
+    {
+      "word": "inside",
+      "start": 15.8,
+      "end": 16.08
+    },
+    {
+      "word": "a",
+      "start": 16.08,
+      "end": 16.3
+    },
+    {
+      "word": "single",
+      "start": 16.3,
+      "end": 16.52
+    },
+    {
+      "word": "handshake.",
+      "start": 16.52,
+      "end": 16.98
+    },
+    {
+      "word": "Both",
+      "start": 17.18,
+      "end": 17.7
+    },
+    {
+      "word": "secrets",
+      "start": 17.7,
+      "end": 18.04
+    },
+    {
+      "word": "get",
+      "start": 18.04,
+      "end": 18.3
+    },
+    {
+      "word": "mixed",
+      "start": 18.3,
+      "end": 18.52
+    },
+    {
+      "word": "together",
+      "start": 18.52,
+      "end": 18.78
+    },
+    {
+      "word": "into",
+      "start": 18.78,
+      "end": 19.02
+    },
+    {
+      "word": "the",
+      "start": 19.02,
+      "end": 19.14
+    },
+    {
+      "word": "final",
+      "start": 19.14,
+      "end": 19.38
+    },
+    {
+      "word": "session",
+      "start": 19.38,
+      "end": 19.62
+    },
+    {
+      "word": "key.",
+      "start": 19.62,
+      "end": 19.9
+    },
+    {
+      "word": "Even",
+      "start": 20.36,
+      "end": 20.74
+    },
+    {
+      "word": "if",
+      "start": 20.74,
+      "end": 20.88
+    },
+    {
+      "word": "a",
+      "start": 20.88,
+      "end": 21.0
+    },
+    {
+      "word": "clever",
+      "start": 21.0,
+      "end": 21.2
+    },
+    {
+      "word": "classical",
+      "start": 21.2,
+      "end": 21.54
+    },
+    {
+      "word": "attack",
+      "start": 21.54,
+      "end": 21.86
+    },
+    {
+      "word": "somehow",
+      "start": 21.86,
+      "end": 22.24
+    },
+    {
+      "word": "cracked",
+      "start": 22.24,
+      "end": 22.62
+    },
+    {
+      "word": "MLChem",
+      "start": 22.62,
+      "end": 23.1
+    },
+    {
+      "word": "tomorrow,",
+      "start": 23.1,
+      "end": 23.34
+    },
+    {
+      "word": "the",
+      "start": 23.64,
+      "end": 23.82
+    },
+    {
+      "word": "classical",
+      "start": 23.82,
+      "end": 24.12
+    },
+    {
+      "word": "curve",
+      "start": 24.12,
+      "end": 24.44
+    },
+    {
+      "word": "still",
+      "start": 24.44,
+      "end": 24.68
+    },
+    {
+      "word": "protects",
+      "start": 24.68,
+      "end": 24.98
+    },
+    {
+      "word": "you.",
+      "start": 24.98,
+      "end": 25.22
+    },
+    {
+      "word": "And",
+      "start": 25.42,
+      "end": 25.92
+    },
+    {
+      "word": "if",
+      "start": 25.92,
+      "end": 26.02
+    },
+    {
+      "word": "a",
+      "start": 26.02,
+      "end": 26.12
+    },
+    {
+      "word": "quantum",
+      "start": 26.12,
+      "end": 26.3
+    },
+    {
+      "word": "computer",
+      "start": 26.3,
+      "end": 26.66
+    },
+    {
+      "word": "arrives",
+      "start": 26.66,
+      "end": 26.96
+    },
+    {
+      "word": "later,",
+      "start": 26.96,
+      "end": 27.3
+    },
+    {
+      "word": "the",
+      "start": 27.52,
+      "end": 27.74
+    },
+    {
+      "word": "lattice",
+      "start": 27.74,
+      "end": 27.98
+    },
+    {
+      "word": "lock",
+      "start": 27.98,
+      "end": 28.2
+    },
+    {
+      "word": "holds",
+      "start": 28.2,
+      "end": 28.44
+    },
+    {
+      "word": "the",
+      "start": 28.44,
+      "end": 28.64
+    },
+    {
+      "word": "door.",
+      "start": 28.64,
+      "end": 28.82
+    }
+  ]
+}

@@ -1,0 +1,1008 @@
+{
+  "audio": "017.that-giant-key.mp3",
+  "paragraph": 17,
+  "text": "That giant key size made Classic McEliece awkward for fast internet handshakes, so NIST hunted for a sleeker code-based option. In March twenty twenty five, NIST selected HQC, short for Hamming Quasi-Cyclic, as its official non-lattice backup key encapsulation standard. Instead of hiding a Goppa code inside a giant random matrix, HQC uses repeating quasi-cyclic blocks that shrink the public key down to roughly two point two kilobytes, with ciphertexts near four point five. It is slightly larger than ML-KEM, while giving us true mathematical diversity.",
+  "transcript": "That giant key size made Classic McKeelys awkward for fast internet handshakes, so NIST hunted for a sleeker code-based option. In March 2025, NIST selected HQC, short for Hamming Quasi-Cyclic, as its official non-lattice backup key encapsulation standard. Instead of hiding a GAPA code inside a giant random matrix, HQC uses repeating quasi-cyclic blocks that shrink the public key down to roughly 2.2 kilobytes, with ciphertexts near 4.5. It is slightly larger than MLChem while giving us true mathematical diversity.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 5
+    }
+  ],
+  "duration": 30.8,
+  "failed_words": 5,
+  "failures": [
+    {
+      "index": 6,
+      "word": "McEliece",
+      "match": "approx",
+      "heard": "McKeelys",
+      "start": 1.8
+    },
+    {
+      "index": 44,
+      "word": "Goppa",
+      "match": "approx",
+      "heard": "GAPA",
+      "start": 17.08
+    },
+    {
+      "index": 65,
+      "word": "point",
+      "match": "interpolated",
+      "heard": "",
+      "start": 23.48
+    },
+    {
+      "index": 72,
+      "word": "point",
+      "match": "interpolated",
+      "heard": "",
+      "start": 25.94
+    },
+    {
+      "index": 79,
+      "word": "ML-KEM,",
+      "match": "approx",
+      "heard": "MLChem",
+      "start": 27.98
+    }
+  ],
+  "extra_heard": [],
+  "words": [
+    {
+      "word": "That",
+      "start": 0.0,
+      "end": 0.36,
+      "match": "exact"
+    },
+    {
+      "word": "giant",
+      "start": 0.36,
+      "end": 0.62,
+      "match": "exact"
+    },
+    {
+      "word": "key",
+      "start": 0.62,
+      "end": 0.86,
+      "match": "exact"
+    },
+    {
+      "word": "size",
+      "start": 0.86,
+      "end": 1.14,
+      "match": "exact"
+    },
+    {
+      "word": "made",
+      "start": 1.14,
+      "end": 1.42,
+      "match": "exact"
+    },
+    {
+      "word": "Classic",
+      "start": 1.42,
+      "end": 1.8,
+      "match": "exact"
+    },
+    {
+      "word": "McEliece",
+      "start": 1.8,
+      "end": 2.28,
+      "match": "approx",
+      "heard": "McKeelys"
+    },
+    {
+      "word": "awkward",
+      "start": 2.28,
+      "end": 2.54,
+      "match": "exact"
+    },
+    {
+      "word": "for",
+      "start": 2.54,
+      "end": 2.9,
+      "match": "exact"
+    },
+    {
+      "word": "fast",
+      "start": 2.9,
+      "end": 3.16,
+      "match": "exact"
+    },
+    {
+      "word": "internet",
+      "start": 3.16,
+      "end": 3.46,
+      "match": "exact"
+    },
+    {
+      "word": "handshakes,",
+      "start": 3.46,
+      "end": 4.08,
+      "match": "exact"
+    },
+    {
+      "word": "so",
+      "start": 4.2,
+      "end": 4.66,
+      "match": "exact"
+    },
+    {
+      "word": "NIST",
+      "start": 4.66,
+      "end": 4.9,
+      "match": "exact"
+    },
+    {
+      "word": "hunted",
+      "start": 4.9,
+      "end": 5.1,
+      "match": "exact"
+    },
+    {
+      "word": "for",
+      "start": 5.1,
+      "end": 5.36,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 5.36,
+      "end": 5.48,
+      "match": "exact"
+    },
+    {
+      "word": "sleeker",
+      "start": 5.48,
+      "end": 5.78,
+      "match": "exact"
+    },
+    {
+      "word": "code-based",
+      "start": 5.78,
+      "end": 6.26,
+      "match": "exact"
+    },
+    {
+      "word": "option.",
+      "start": 6.26,
+      "end": 6.62,
+      "match": "exact"
+    },
+    {
+      "word": "In",
+      "start": 7.02,
+      "end": 7.56,
+      "match": "exact"
+    },
+    {
+      "word": "March",
+      "start": 7.56,
+      "end": 7.72,
+      "match": "exact"
+    },
+    {
+      "word": "twenty",
+      "start": 7.72,
+      "end": 7.872,
+      "match": "exact"
+    },
+    {
+      "word": "twenty",
+      "start": 7.872,
+      "end": 8.024,
+      "match": "exact"
+    },
+    {
+      "word": "five,",
+      "start": 8.024,
+      "end": 8.1,
+      "match": "exact"
+    },
+    {
+      "word": "NIST",
+      "start": 8.68,
+      "end": 9.52,
+      "match": "exact"
+    },
+    {
+      "word": "selected",
+      "start": 9.52,
+      "end": 9.96,
+      "match": "exact"
+    },
+    {
+      "word": "HQC,",
+      "start": 9.96,
+      "end": 10.72,
+      "match": "exact"
+    },
+    {
+      "word": "short",
+      "start": 10.84,
+      "end": 11.16,
+      "match": "exact"
+    },
+    {
+      "word": "for",
+      "start": 11.16,
+      "end": 11.3,
+      "match": "exact"
+    },
+    {
+      "word": "Hamming",
+      "start": 11.3,
+      "end": 11.64,
+      "match": "exact"
+    },
+    {
+      "word": "Quasi-Cyclic,",
+      "start": 11.64,
+      "end": 12.4,
+      "match": "exact"
+    },
+    {
+      "word": "as",
+      "start": 12.52,
+      "end": 12.84,
+      "match": "exact"
+    },
+    {
+      "word": "its",
+      "start": 12.84,
+      "end": 12.96,
+      "match": "exact"
+    },
+    {
+      "word": "official",
+      "start": 12.96,
+      "end": 13.3,
+      "match": "exact"
+    },
+    {
+      "word": "non-lattice",
+      "start": 13.3,
+      "end": 13.88,
+      "match": "exact"
+    },
+    {
+      "word": "backup",
+      "start": 13.88,
+      "end": 14.1,
+      "match": "exact"
+    },
+    {
+      "word": "key",
+      "start": 14.1,
+      "end": 14.44,
+      "match": "exact"
+    },
+    {
+      "word": "encapsulation",
+      "start": 14.44,
+      "end": 14.9,
+      "match": "exact"
+    },
+    {
+      "word": "standard.",
+      "start": 14.9,
+      "end": 15.4,
+      "match": "exact"
+    },
+    {
+      "word": "Instead",
+      "start": 16.0,
+      "end": 16.56,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 16.56,
+      "end": 16.76,
+      "match": "exact"
+    },
+    {
+      "word": "hiding",
+      "start": 16.76,
+      "end": 16.96,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 16.96,
+      "end": 17.08,
+      "match": "exact"
+    },
+    {
+      "word": "Goppa",
+      "start": 17.08,
+      "end": 17.28,
+      "match": "approx",
+      "heard": "GAPA"
+    },
+    {
+      "word": "code",
+      "start": 17.28,
+      "end": 17.5,
+      "match": "exact"
+    },
+    {
+      "word": "inside",
+      "start": 17.5,
+      "end": 17.76,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 17.76,
+      "end": 17.98,
+      "match": "exact"
+    },
+    {
+      "word": "giant",
+      "start": 17.98,
+      "end": 18.22,
+      "match": "exact"
+    },
+    {
+      "word": "random",
+      "start": 18.22,
+      "end": 18.5,
+      "match": "exact"
+    },
+    {
+      "word": "matrix,",
+      "start": 18.5,
+      "end": 18.78,
+      "match": "exact"
+    },
+    {
+      "word": "HQC",
+      "start": 19.22,
+      "end": 19.94,
+      "match": "exact"
+    },
+    {
+      "word": "uses",
+      "start": 19.94,
+      "end": 20.2,
+      "match": "exact"
+    },
+    {
+      "word": "repeating",
+      "start": 20.2,
+      "end": 20.66,
+      "match": "exact"
+    },
+    {
+      "word": "quasi-cyclic",
+      "start": 20.66,
+      "end": 21.42,
+      "match": "exact"
+    },
+    {
+      "word": "blocks",
+      "start": 21.42,
+      "end": 21.66,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 21.66,
+      "end": 21.92,
+      "match": "exact"
+    },
+    {
+      "word": "shrink",
+      "start": 21.92,
+      "end": 22.12,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 22.12,
+      "end": 22.26,
+      "match": "exact"
+    },
+    {
+      "word": "public",
+      "start": 22.26,
+      "end": 22.46,
+      "match": "exact"
+    },
+    {
+      "word": "key",
+      "start": 22.46,
+      "end": 22.74,
+      "match": "exact"
+    },
+    {
+      "word": "down",
+      "start": 22.74,
+      "end": 22.9,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 22.9,
+      "end": 23.04,
+      "match": "exact"
+    },
+    {
+      "word": "roughly",
+      "start": 23.04,
+      "end": 23.24,
+      "match": "exact"
+    },
+    {
+      "word": "two",
+      "start": 23.24,
+      "end": 23.48,
+      "match": "exact"
+    },
+    {
+      "word": "point",
+      "start": 23.48,
+      "end": 23.48,
+      "match": "interpolated",
+      "heard": ""
+    },
+    {
+      "word": "two",
+      "start": 23.48,
+      "end": 23.9,
+      "match": "exact"
+    },
+    {
+      "word": "kilobytes,",
+      "start": 23.9,
+      "end": 24.4,
+      "match": "exact"
+    },
+    {
+      "word": "with",
+      "start": 24.48,
+      "end": 24.9,
+      "match": "exact"
+    },
+    {
+      "word": "ciphertexts",
+      "start": 24.9,
+      "end": 25.62,
+      "match": "exact"
+    },
+    {
+      "word": "near",
+      "start": 25.62,
+      "end": 25.76,
+      "match": "exact"
+    },
+    {
+      "word": "four",
+      "start": 25.76,
+      "end": 25.94,
+      "match": "exact"
+    },
+    {
+      "word": "point",
+      "start": 25.94,
+      "end": 25.94,
+      "match": "interpolated",
+      "heard": ""
+    },
+    {
+      "word": "five.",
+      "start": 25.94,
+      "end": 26.42,
+      "match": "exact"
+    },
+    {
+      "word": "It",
+      "start": 26.42,
+      "end": 27.12,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 27.12,
+      "end": 27.24,
+      "match": "exact"
+    },
+    {
+      "word": "slightly",
+      "start": 27.24,
+      "end": 27.42,
+      "match": "exact"
+    },
+    {
+      "word": "larger",
+      "start": 27.42,
+      "end": 27.74,
+      "match": "exact"
+    },
+    {
+      "word": "than",
+      "start": 27.74,
+      "end": 27.98,
+      "match": "exact"
+    },
+    {
+      "word": "ML-KEM,",
+      "start": 27.98,
+      "end": 28.48,
+      "match": "approx",
+      "heard": "MLChem"
+    },
+    {
+      "word": "while",
+      "start": 28.48,
+      "end": 28.78,
+      "match": "exact"
+    },
+    {
+      "word": "giving",
+      "start": 28.78,
+      "end": 29.0,
+      "match": "exact"
+    },
+    {
+      "word": "us",
+      "start": 29.0,
+      "end": 29.2,
+      "match": "exact"
+    },
+    {
+      "word": "true",
+      "start": 29.2,
+      "end": 29.4,
+      "match": "exact"
+    },
+    {
+      "word": "mathematical",
+      "start": 29.4,
+      "end": 29.72,
+      "match": "exact"
+    },
+    {
+      "word": "diversity.",
+      "start": 29.72,
+      "end": 30.22,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "That",
+      "start": 0.0,
+      "end": 0.36
+    },
+    {
+      "word": "giant",
+      "start": 0.36,
+      "end": 0.62
+    },
+    {
+      "word": "key",
+      "start": 0.62,
+      "end": 0.86
+    },
+    {
+      "word": "size",
+      "start": 0.86,
+      "end": 1.14
+    },
+    {
+      "word": "made",
+      "start": 1.14,
+      "end": 1.42
+    },
+    {
+      "word": "Classic",
+      "start": 1.42,
+      "end": 1.8
+    },
+    {
+      "word": "McKeelys",
+      "start": 1.8,
+      "end": 2.28
+    },
+    {
+      "word": "awkward",
+      "start": 2.28,
+      "end": 2.54
+    },
+    {
+      "word": "for",
+      "start": 2.54,
+      "end": 2.9
+    },
+    {
+      "word": "fast",
+      "start": 2.9,
+      "end": 3.16
+    },
+    {
+      "word": "internet",
+      "start": 3.16,
+      "end": 3.46
+    },
+    {
+      "word": "handshakes,",
+      "start": 3.46,
+      "end": 4.08
+    },
+    {
+      "word": "so",
+      "start": 4.2,
+      "end": 4.66
+    },
+    {
+      "word": "NIST",
+      "start": 4.66,
+      "end": 4.9
+    },
+    {
+      "word": "hunted",
+      "start": 4.9,
+      "end": 5.1
+    },
+    {
+      "word": "for",
+      "start": 5.1,
+      "end": 5.36
+    },
+    {
+      "word": "a",
+      "start": 5.36,
+      "end": 5.48
+    },
+    {
+      "word": "sleeker",
+      "start": 5.48,
+      "end": 5.78
+    },
+    {
+      "word": "code",
+      "start": 5.78,
+      "end": 6.02
+    },
+    {
+      "word": "-based",
+      "start": 6.02,
+      "end": 6.26
+    },
+    {
+      "word": "option.",
+      "start": 6.26,
+      "end": 6.62
+    },
+    {
+      "word": "In",
+      "start": 7.02,
+      "end": 7.56
+    },
+    {
+      "word": "March",
+      "start": 7.56,
+      "end": 7.72
+    },
+    {
+      "word": "2025,",
+      "start": 7.72,
+      "end": 8.1
+    },
+    {
+      "word": "NIST",
+      "start": 8.68,
+      "end": 9.52
+    },
+    {
+      "word": "selected",
+      "start": 9.52,
+      "end": 9.96
+    },
+    {
+      "word": "HQC,",
+      "start": 9.96,
+      "end": 10.72
+    },
+    {
+      "word": "short",
+      "start": 10.84,
+      "end": 11.16
+    },
+    {
+      "word": "for",
+      "start": 11.16,
+      "end": 11.3
+    },
+    {
+      "word": "Hamming",
+      "start": 11.3,
+      "end": 11.64
+    },
+    {
+      "word": "Quasi",
+      "start": 11.64,
+      "end": 11.98
+    },
+    {
+      "word": "-Cyclic,",
+      "start": 11.98,
+      "end": 12.4
+    },
+    {
+      "word": "as",
+      "start": 12.52,
+      "end": 12.84
+    },
+    {
+      "word": "its",
+      "start": 12.84,
+      "end": 12.96
+    },
+    {
+      "word": "official",
+      "start": 12.96,
+      "end": 13.3
+    },
+    {
+      "word": "non",
+      "start": 13.3,
+      "end": 13.54
+    },
+    {
+      "word": "-lattice",
+      "start": 13.54,
+      "end": 13.88
+    },
+    {
+      "word": "backup",
+      "start": 13.88,
+      "end": 14.1
+    },
+    {
+      "word": "key",
+      "start": 14.1,
+      "end": 14.44
+    },
+    {
+      "word": "encapsulation",
+      "start": 14.44,
+      "end": 14.9
+    },
+    {
+      "word": "standard.",
+      "start": 14.9,
+      "end": 15.4
+    },
+    {
+      "word": "Instead",
+      "start": 16.0,
+      "end": 16.56
+    },
+    {
+      "word": "of",
+      "start": 16.56,
+      "end": 16.76
+    },
+    {
+      "word": "hiding",
+      "start": 16.76,
+      "end": 16.96
+    },
+    {
+      "word": "a",
+      "start": 16.96,
+      "end": 17.08
+    },
+    {
+      "word": "GAPA",
+      "start": 17.08,
+      "end": 17.28
+    },
+    {
+      "word": "code",
+      "start": 17.28,
+      "end": 17.5
+    },
+    {
+      "word": "inside",
+      "start": 17.5,
+      "end": 17.76
+    },
+    {
+      "word": "a",
+      "start": 17.76,
+      "end": 17.98
+    },
+    {
+      "word": "giant",
+      "start": 17.98,
+      "end": 18.22
+    },
+    {
+      "word": "random",
+      "start": 18.22,
+      "end": 18.5
+    },
+    {
+      "word": "matrix,",
+      "start": 18.5,
+      "end": 18.78
+    },
+    {
+      "word": "HQC",
+      "start": 19.22,
+      "end": 19.94
+    },
+    {
+      "word": "uses",
+      "start": 19.94,
+      "end": 20.2
+    },
+    {
+      "word": "repeating",
+      "start": 20.2,
+      "end": 20.66
+    },
+    {
+      "word": "quasi",
+      "start": 20.66,
+      "end": 20.96
+    },
+    {
+      "word": "-cyclic",
+      "start": 20.96,
+      "end": 21.42
+    },
+    {
+      "word": "blocks",
+      "start": 21.42,
+      "end": 21.66
+    },
+    {
+      "word": "that",
+      "start": 21.66,
+      "end": 21.92
+    },
+    {
+      "word": "shrink",
+      "start": 21.92,
+      "end": 22.12
+    },
+    {
+      "word": "the",
+      "start": 22.12,
+      "end": 22.26
+    },
+    {
+      "word": "public",
+      "start": 22.26,
+      "end": 22.46
+    },
+    {
+      "word": "key",
+      "start": 22.46,
+      "end": 22.74
+    },
+    {
+      "word": "down",
+      "start": 22.74,
+      "end": 22.9
+    },
+    {
+      "word": "to",
+      "start": 22.9,
+      "end": 23.04
+    },
+    {
+      "word": "roughly",
+      "start": 23.04,
+      "end": 23.24
+    },
+    {
+      "word": "2",
+      "start": 23.24,
+      "end": 23.48
+    },
+    {
+      "word": ".2",
+      "start": 23.48,
+      "end": 23.9
+    },
+    {
+      "word": "kilobytes,",
+      "start": 23.9,
+      "end": 24.4
+    },
+    {
+      "word": "with",
+      "start": 24.48,
+      "end": 24.9
+    },
+    {
+      "word": "ciphertexts",
+      "start": 24.9,
+      "end": 25.62
+    },
+    {
+      "word": "near",
+      "start": 25.62,
+      "end": 25.76
+    },
+    {
+      "word": "4",
+      "start": 25.76,
+      "end": 25.94
+    },
+    {
+      "word": ".5.",
+      "start": 25.94,
+      "end": 26.42
+    },
+    {
+      "word": "It",
+      "start": 26.42,
+      "end": 27.12
+    },
+    {
+      "word": "is",
+      "start": 27.12,
+      "end": 27.24
+    },
+    {
+      "word": "slightly",
+      "start": 27.24,
+      "end": 27.42
+    },
+    {
+      "word": "larger",
+      "start": 27.42,
+      "end": 27.74
+    },
+    {
+      "word": "than",
+      "start": 27.74,
+      "end": 27.98
+    },
+    {
+      "word": "MLChem",
+      "start": 27.98,
+      "end": 28.48
+    },
+    {
+      "word": "while",
+      "start": 28.48,
+      "end": 28.78
+    },
+    {
+      "word": "giving",
+      "start": 28.78,
+      "end": 29.0
+    },
+    {
+      "word": "us",
+      "start": 29.0,
+      "end": 29.2
+    },
+    {
+      "word": "true",
+      "start": 29.2,
+      "end": 29.4
+    },
+    {
+      "word": "mathematical",
+      "start": 29.4,
+      "end": 29.72
+    },
+    {
+      "word": "diversity.",
+      "start": 29.72,
+      "end": 30.22
+    }
+  ]
+}

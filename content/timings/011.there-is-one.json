@@ -1,0 +1,945 @@
+{
+  "audio": "011.there-is-one.mp3",
+  "paragraph": 11,
+  "text": "There is one huge catch with a simple hash signature. You can only use a key pair once. Sign a second message with the same chain, and you expose enough extra links for an attacker to forge signatures freely. Ralph Merkle solved this by stacking thousands of one-time public keys as leaves of a binary hash tree. Pair neighboring leaves and hash them upward layer by layer until a single tiny root remains. Now a single thirty two byte key commits to millions underneath.",
+  "transcript": "There is one huge catch with a simple hash signature. You can only use a key pair once. Sign a second message with the same chain, and you expose enough extra links for an attacker to forge signatures freely. Ralph Merkle solved this by stacking thousands of one-time public keys as leaves of a binary hash tree. Pair neighboring leaves and hash them upward layer by layer until a single tiny root remains. Now a single 32 byte key commits to millions underneath.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 0
+    }
+  ],
+  "duration": 24.28,
+  "failed_words": 0,
+  "failures": [],
+  "extra_heard": [],
+  "words": [
+    {
+      "word": "There",
+      "start": 0.0,
+      "end": 0.26,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 0.26,
+      "end": 0.36,
+      "match": "exact"
+    },
+    {
+      "word": "one",
+      "start": 0.36,
+      "end": 0.52,
+      "match": "exact"
+    },
+    {
+      "word": "huge",
+      "start": 0.52,
+      "end": 0.82,
+      "match": "exact"
+    },
+    {
+      "word": "catch",
+      "start": 0.82,
+      "end": 1.14,
+      "match": "exact"
+    },
+    {
+      "word": "with",
+      "start": 1.14,
+      "end": 1.44,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 1.44,
+      "end": 1.54,
+      "match": "exact"
+    },
+    {
+      "word": "simple",
+      "start": 1.54,
+      "end": 1.78,
+      "match": "exact"
+    },
+    {
+      "word": "hash",
+      "start": 1.78,
+      "end": 1.98,
+      "match": "exact"
+    },
+    {
+      "word": "signature.",
+      "start": 1.98,
+      "end": 2.34,
+      "match": "exact"
+    },
+    {
+      "word": "You",
+      "start": 2.66,
+      "end": 3.12,
+      "match": "exact"
+    },
+    {
+      "word": "can",
+      "start": 3.12,
+      "end": 3.2,
+      "match": "exact"
+    },
+    {
+      "word": "only",
+      "start": 3.2,
+      "end": 3.42,
+      "match": "exact"
+    },
+    {
+      "word": "use",
+      "start": 3.42,
+      "end": 3.58,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 3.58,
+      "end": 3.7,
+      "match": "exact"
+    },
+    {
+      "word": "key",
+      "start": 3.7,
+      "end": 3.82,
+      "match": "exact"
+    },
+    {
+      "word": "pair",
+      "start": 3.82,
+      "end": 3.98,
+      "match": "exact"
+    },
+    {
+      "word": "once.",
+      "start": 3.98,
+      "end": 4.32,
+      "match": "exact"
+    },
+    {
+      "word": "Sign",
+      "start": 4.54,
+      "end": 5.0,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 5.0,
+      "end": 5.14,
+      "match": "exact"
+    },
+    {
+      "word": "second",
+      "start": 5.14,
+      "end": 5.28,
+      "match": "exact"
+    },
+    {
+      "word": "message",
+      "start": 5.28,
+      "end": 5.6,
+      "match": "exact"
+    },
+    {
+      "word": "with",
+      "start": 5.6,
+      "end": 5.86,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 5.86,
+      "end": 5.96,
+      "match": "exact"
+    },
+    {
+      "word": "same",
+      "start": 5.96,
+      "end": 6.14,
+      "match": "exact"
+    },
+    {
+      "word": "chain,",
+      "start": 6.14,
+      "end": 6.44,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 6.6,
+      "end": 6.9,
+      "match": "exact"
+    },
+    {
+      "word": "you",
+      "start": 6.9,
+      "end": 6.98,
+      "match": "exact"
+    },
+    {
+      "word": "expose",
+      "start": 6.98,
+      "end": 7.3,
+      "match": "exact"
+    },
+    {
+      "word": "enough",
+      "start": 7.3,
+      "end": 7.6,
+      "match": "exact"
+    },
+    {
+      "word": "extra",
+      "start": 7.6,
+      "end": 7.96,
+      "match": "exact"
+    },
+    {
+      "word": "links",
+      "start": 7.96,
+      "end": 8.22,
+      "match": "exact"
+    },
+    {
+      "word": "for",
+      "start": 8.22,
+      "end": 8.42,
+      "match": "exact"
+    },
+    {
+      "word": "an",
+      "start": 8.42,
+      "end": 8.5,
+      "match": "exact"
+    },
+    {
+      "word": "attacker",
+      "start": 8.5,
+      "end": 8.78,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 8.78,
+      "end": 8.98,
+      "match": "exact"
+    },
+    {
+      "word": "forge",
+      "start": 8.98,
+      "end": 9.22,
+      "match": "exact"
+    },
+    {
+      "word": "signatures",
+      "start": 9.22,
+      "end": 9.56,
+      "match": "exact"
+    },
+    {
+      "word": "freely.",
+      "start": 9.56,
+      "end": 9.98,
+      "match": "exact"
+    },
+    {
+      "word": "Ralph",
+      "start": 10.52,
+      "end": 10.94,
+      "match": "exact"
+    },
+    {
+      "word": "Merkle",
+      "start": 10.94,
+      "end": 11.28,
+      "match": "exact"
+    },
+    {
+      "word": "solved",
+      "start": 11.28,
+      "end": 11.52,
+      "match": "exact"
+    },
+    {
+      "word": "this",
+      "start": 11.52,
+      "end": 11.74,
+      "match": "exact"
+    },
+    {
+      "word": "by",
+      "start": 11.74,
+      "end": 11.9,
+      "match": "exact"
+    },
+    {
+      "word": "stacking",
+      "start": 11.9,
+      "end": 12.16,
+      "match": "exact"
+    },
+    {
+      "word": "thousands",
+      "start": 12.16,
+      "end": 12.64,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 12.64,
+      "end": 12.98,
+      "match": "exact"
+    },
+    {
+      "word": "one-time",
+      "start": 12.98,
+      "end": 13.38,
+      "match": "exact"
+    },
+    {
+      "word": "public",
+      "start": 13.38,
+      "end": 13.6,
+      "match": "exact"
+    },
+    {
+      "word": "keys",
+      "start": 13.6,
+      "end": 13.94,
+      "match": "exact"
+    },
+    {
+      "word": "as",
+      "start": 13.94,
+      "end": 14.22,
+      "match": "exact"
+    },
+    {
+      "word": "leaves",
+      "start": 14.22,
+      "end": 14.46,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 14.46,
+      "end": 14.66,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 14.66,
+      "end": 14.76,
+      "match": "exact"
+    },
+    {
+      "word": "binary",
+      "start": 14.76,
+      "end": 15.04,
+      "match": "exact"
+    },
+    {
+      "word": "hash",
+      "start": 15.04,
+      "end": 15.32,
+      "match": "exact"
+    },
+    {
+      "word": "tree.",
+      "start": 15.32,
+      "end": 15.6,
+      "match": "exact"
+    },
+    {
+      "word": "Pair",
+      "start": 16.14,
+      "end": 16.66,
+      "match": "exact"
+    },
+    {
+      "word": "neighboring",
+      "start": 16.66,
+      "end": 16.92,
+      "match": "exact"
+    },
+    {
+      "word": "leaves",
+      "start": 16.92,
+      "end": 17.28,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 17.28,
+      "end": 17.46,
+      "match": "exact"
+    },
+    {
+      "word": "hash",
+      "start": 17.46,
+      "end": 17.66,
+      "match": "exact"
+    },
+    {
+      "word": "them",
+      "start": 17.66,
+      "end": 17.84,
+      "match": "exact"
+    },
+    {
+      "word": "upward",
+      "start": 17.84,
+      "end": 18.1,
+      "match": "exact"
+    },
+    {
+      "word": "layer",
+      "start": 18.1,
+      "end": 18.4,
+      "match": "exact"
+    },
+    {
+      "word": "by",
+      "start": 18.4,
+      "end": 18.6,
+      "match": "exact"
+    },
+    {
+      "word": "layer",
+      "start": 18.6,
+      "end": 18.88,
+      "match": "exact"
+    },
+    {
+      "word": "until",
+      "start": 18.88,
+      "end": 19.12,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 19.12,
+      "end": 19.28,
+      "match": "exact"
+    },
+    {
+      "word": "single",
+      "start": 19.28,
+      "end": 19.54,
+      "match": "exact"
+    },
+    {
+      "word": "tiny",
+      "start": 19.54,
+      "end": 19.78,
+      "match": "exact"
+    },
+    {
+      "word": "root",
+      "start": 19.78,
+      "end": 20.08,
+      "match": "exact"
+    },
+    {
+      "word": "remains.",
+      "start": 20.08,
+      "end": 20.36,
+      "match": "exact"
+    },
+    {
+      "word": "Now",
+      "start": 20.7,
+      "end": 21.14,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 21.14,
+      "end": 21.26,
+      "match": "exact"
+    },
+    {
+      "word": "single",
+      "start": 21.26,
+      "end": 21.52,
+      "match": "exact"
+    },
+    {
+      "word": "thirty",
+      "start": 21.52,
+      "end": 21.773,
+      "match": "exact"
+    },
+    {
+      "word": "two",
+      "start": 21.773,
+      "end": 21.9,
+      "match": "exact"
+    },
+    {
+      "word": "byte",
+      "start": 21.9,
+      "end": 22.2,
+      "match": "exact"
+    },
+    {
+      "word": "key",
+      "start": 22.2,
+      "end": 22.44,
+      "match": "exact"
+    },
+    {
+      "word": "commits",
+      "start": 22.44,
+      "end": 22.74,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 22.74,
+      "end": 22.94,
+      "match": "exact"
+    },
+    {
+      "word": "millions",
+      "start": 22.94,
+      "end": 23.22,
+      "match": "exact"
+    },
+    {
+      "word": "underneath.",
+      "start": 23.22,
+      "end": 23.6,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "There",
+      "start": 0.0,
+      "end": 0.26
+    },
+    {
+      "word": "is",
+      "start": 0.26,
+      "end": 0.36
+    },
+    {
+      "word": "one",
+      "start": 0.36,
+      "end": 0.52
+    },
+    {
+      "word": "huge",
+      "start": 0.52,
+      "end": 0.82
+    },
+    {
+      "word": "catch",
+      "start": 0.82,
+      "end": 1.14
+    },
+    {
+      "word": "with",
+      "start": 1.14,
+      "end": 1.44
+    },
+    {
+      "word": "a",
+      "start": 1.44,
+      "end": 1.54
+    },
+    {
+      "word": "simple",
+      "start": 1.54,
+      "end": 1.78
+    },
+    {
+      "word": "hash",
+      "start": 1.78,
+      "end": 1.98
+    },
+    {
+      "word": "signature.",
+      "start": 1.98,
+      "end": 2.34
+    },
+    {
+      "word": "You",
+      "start": 2.66,
+      "end": 3.12
+    },
+    {
+      "word": "can",
+      "start": 3.12,
+      "end": 3.2
+    },
+    {
+      "word": "only",
+      "start": 3.2,
+      "end": 3.42
+    },
+    {
+      "word": "use",
+      "start": 3.42,
+      "end": 3.58
+    },
+    {
+      "word": "a",
+      "start": 3.58,
+      "end": 3.7
+    },
+    {
+      "word": "key",
+      "start": 3.7,
+      "end": 3.82
+    },
+    {
+      "word": "pair",
+      "start": 3.82,
+      "end": 3.98
+    },
+    {
+      "word": "once.",
+      "start": 3.98,
+      "end": 4.32
+    },
+    {
+      "word": "Sign",
+      "start": 4.54,
+      "end": 5.0
+    },
+    {
+      "word": "a",
+      "start": 5.0,
+      "end": 5.14
+    },
+    {
+      "word": "second",
+      "start": 5.14,
+      "end": 5.28
+    },
+    {
+      "word": "message",
+      "start": 5.28,
+      "end": 5.6
+    },
+    {
+      "word": "with",
+      "start": 5.6,
+      "end": 5.86
+    },
+    {
+      "word": "the",
+      "start": 5.86,
+      "end": 5.96
+    },
+    {
+      "word": "same",
+      "start": 5.96,
+      "end": 6.14
+    },
+    {
+      "word": "chain,",
+      "start": 6.14,
+      "end": 6.44
+    },
+    {
+      "word": "and",
+      "start": 6.6,
+      "end": 6.9
+    },
+    {
+      "word": "you",
+      "start": 6.9,
+      "end": 6.98
+    },
+    {
+      "word": "expose",
+      "start": 6.98,
+      "end": 7.3
+    },
+    {
+      "word": "enough",
+      "start": 7.3,
+      "end": 7.6
+    },
+    {
+      "word": "extra",
+      "start": 7.6,
+      "end": 7.96
+    },
+    {
+      "word": "links",
+      "start": 7.96,
+      "end": 8.22
+    },
+    {
+      "word": "for",
+      "start": 8.22,
+      "end": 8.42
+    },
+    {
+      "word": "an",
+      "start": 8.42,
+      "end": 8.5
+    },
+    {
+      "word": "attacker",
+      "start": 8.5,
+      "end": 8.78
+    },
+    {
+      "word": "to",
+      "start": 8.78,
+      "end": 8.98
+    },
+    {
+      "word": "forge",
+      "start": 8.98,
+      "end": 9.22
+    },
+    {
+      "word": "signatures",
+      "start": 9.22,
+      "end": 9.56
+    },
+    {
+      "word": "freely.",
+      "start": 9.56,
+      "end": 9.98
+    },
+    {
+      "word": "Ralph",
+      "start": 10.52,
+      "end": 10.94
+    },
+    {
+      "word": "Merkle",
+      "start": 10.94,
+      "end": 11.28
+    },
+    {
+      "word": "solved",
+      "start": 11.28,
+      "end": 11.52
+    },
+    {
+      "word": "this",
+      "start": 11.52,
+      "end": 11.74
+    },
+    {
+      "word": "by",
+      "start": 11.74,
+      "end": 11.9
+    },
+    {
+      "word": "stacking",
+      "start": 11.9,
+      "end": 12.16
+    },
+    {
+      "word": "thousands",
+      "start": 12.16,
+      "end": 12.64
+    },
+    {
+      "word": "of",
+      "start": 12.64,
+      "end": 12.98
+    },
+    {
+      "word": "one",
+      "start": 12.98,
+      "end": 13.1
+    },
+    {
+      "word": "-time",
+      "start": 13.1,
+      "end": 13.38
+    },
+    {
+      "word": "public",
+      "start": 13.38,
+      "end": 13.6
+    },
+    {
+      "word": "keys",
+      "start": 13.6,
+      "end": 13.94
+    },
+    {
+      "word": "as",
+      "start": 13.94,
+      "end": 14.22
+    },
+    {
+      "word": "leaves",
+      "start": 14.22,
+      "end": 14.46
+    },
+    {
+      "word": "of",
+      "start": 14.46,
+      "end": 14.66
+    },
+    {
+      "word": "a",
+      "start": 14.66,
+      "end": 14.76
+    },
+    {
+      "word": "binary",
+      "start": 14.76,
+      "end": 15.04
+    },
+    {
+      "word": "hash",
+      "start": 15.04,
+      "end": 15.32
+    },
+    {
+      "word": "tree.",
+      "start": 15.32,
+      "end": 15.6
+    },
+    {
+      "word": "Pair",
+      "start": 16.14,
+      "end": 16.66
+    },
+    {
+      "word": "neighboring",
+      "start": 16.66,
+      "end": 16.92
+    },
+    {
+      "word": "leaves",
+      "start": 16.92,
+      "end": 17.28
+    },
+    {
+      "word": "and",
+      "start": 17.28,
+      "end": 17.46
+    },
+    {
+      "word": "hash",
+      "start": 17.46,
+      "end": 17.66
+    },
+    {
+      "word": "them",
+      "start": 17.66,
+      "end": 17.84
+    },
+    {
+      "word": "upward",
+      "start": 17.84,
+      "end": 18.1
+    },
+    {
+      "word": "layer",
+      "start": 18.1,
+      "end": 18.4
+    },
+    {
+      "word": "by",
+      "start": 18.4,
+      "end": 18.6
+    },
+    {
+      "word": "layer",
+      "start": 18.6,
+      "end": 18.88
+    },
+    {
+      "word": "until",
+      "start": 18.88,
+      "end": 19.12
+    },
+    {
+      "word": "a",
+      "start": 19.12,
+      "end": 19.28
+    },
+    {
+      "word": "single",
+      "start": 19.28,
+      "end": 19.54
+    },
+    {
+      "word": "tiny",
+      "start": 19.54,
+      "end": 19.78
+    },
+    {
+      "word": "root",
+      "start": 19.78,
+      "end": 20.08
+    },
+    {
+      "word": "remains.",
+      "start": 20.08,
+      "end": 20.36
+    },
+    {
+      "word": "Now",
+      "start": 20.7,
+      "end": 21.14
+    },
+    {
+      "word": "a",
+      "start": 21.14,
+      "end": 21.26
+    },
+    {
+      "word": "single",
+      "start": 21.26,
+      "end": 21.52
+    },
+    {
+      "word": "32",
+      "start": 21.52,
+      "end": 21.9
+    },
+    {
+      "word": "byte",
+      "start": 21.9,
+      "end": 22.2
+    },
+    {
+      "word": "key",
+      "start": 22.2,
+      "end": 22.44
+    },
+    {
+      "word": "commits",
+      "start": 22.44,
+      "end": 22.74
+    },
+    {
+      "word": "to",
+      "start": 22.74,
+      "end": 22.94
+    },
+    {
+      "word": "millions",
+      "start": 22.94,
+      "end": 23.22
+    },
+    {
+      "word": "underneath.",
+      "start": 23.22,
+      "end": 23.6
+    }
+  ]
+}
