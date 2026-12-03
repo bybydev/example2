@@ -1,8 +1,8 @@
 {
   "audio": "020.so-here-is.mp3",
   "paragraph": 20,
-  "text": "So here is the real story behind the headlines. First, internet encryption did not collapse, and Anthropic's theoretical lattice attack stays strictly in the galactic chalkboard zone. Second, artificial intelligence just compressed the timeline for mathematical surprises, proving we cannot procrastinate on retiring vulnerable legacy RSA and elliptic curves. And third, the path forward is already running today through hybrid TLS, non lattice backups, and crypto agile software built to adapt. The panic was a false alarm, yet the wake up call could not be more real.",
-  "transcript": "So, here is the real story behind the headlines. First, internet encryption did not collapse, and Anthropic's theoretical lattice attack stays strictly in the galactic chalkboard zone. Second, artificial intelligence just compressed the timeline for mathematical surprises, proving we cannot procrastinate on retiring vulnerable legacy, RSA, and elliptic curves. And third, the path forward is already running today through hybrid TLS, non-latus backups, and crypto-agile software built to adapt. The panic was a false alarm, yet the wake-up call could not be more real.",
+  "text": "So here is the real story behind the headlines. First, internet encryption did not collapse, and Anthropic's theoretical lattice attack stays strictly in the galactic chalkboard zone. Second, artificial intelligence just compressed the timeline for mathematical surprises, proving we cannot procrastinate on retiring vulnerable legacy RSA and elliptic curves. And third, the path forward is already running today through hybrid TLS, independent backups, and crypto agile software built to adapt. The panic was a false alarm, yet the wake up call could not be more real.",
+  "transcript": "So here is the real story behind the headlines. First, internet encryption did not collapse, and Andropik's theoretical lattice attack stays strictly in the galactic chalkboard zone. Second, artificial intelligence just compressed the timeline for mathematical surprises, proving we cannot procrastinate on retiring vulnerable legacy, RSA, and elliptic curves. And third, the path forward is already running today through hybrid TLS, independent backups, and crypto-agile software built to adapt. The panic was a false alarm, yet the wake-up call could not be more real.",
   "model": "large-v3",
   "attempts": [
     {
@@ -10,15 +10,15 @@
       "failed": 1
     }
   ],
-  "duration": 31.8,
+  "duration": 32.64,
   "failed_words": 1,
   "failures": [
     {
-      "index": 62,
-      "word": "lattice",
+      "index": 16,
+      "word": "Anthropic's",
       "match": "approx",
-      "heard": "-latus",
-      "start": 24.56
+      "heard": "Andropik's",
+      "start": 5.88
     }
   ],
   "extra_heard": [],
@@ -26,962 +26,951 @@
     {
       "word": "So",
       "start": 0.0,
-      "end": 0.32,
+      "end": 0.34,
       "match": "exact"
     },
     {
       "word": "here",
-      "start": 0.4,
-      "end": 0.72,
+      "start": 0.34,
+      "end": 0.54,
       "match": "exact"
     },
     {
       "word": "is",
-      "start": 0.72,
-      "end": 0.86,
+      "start": 0.54,
+      "end": 0.82,
       "match": "exact"
     },
     {
       "word": "the",
-      "start": 0.86,
-      "end": 0.98,
+      "start": 0.82,
+      "end": 0.96,
       "match": "exact"
     },
     {
       "word": "real",
-      "start": 0.98,
-      "end": 1.14,
+      "start": 0.96,
+      "end": 1.16,
       "match": "exact"
     },
     {
       "word": "story",
-      "start": 1.14,
-      "end": 1.38,
+      "start": 1.16,
+      "end": 1.44,
       "match": "exact"
     },
     {
       "word": "behind",
-      "start": 1.38,
-      "end": 1.72,
+      "start": 1.44,
+      "end": 1.76,
       "match": "exact"
     },
     {
       "word": "the",
-      "start": 1.72,
-      "end": 1.88,
+      "start": 1.76,
+      "end": 1.94,
       "match": "exact"
     },
     {
       "word": "headlines.",
-      "start": 1.88,
-      "end": 2.1,
+      "start": 1.94,
+      "end": 2.16,
       "match": "exact"
     },
     {
       "word": "First,",
-      "start": 2.46,
-      "end": 2.98,
+      "start": 2.6,
+      "end": 3.24,
       "match": "exact"
     },
     {
       "word": "internet",
-      "start": 3.26,
-      "end": 3.68,
+      "start": 3.56,
+      "end": 4.02,
       "match": "exact"
     },
     {
       "word": "encryption",
-      "start": 3.68,
-      "end": 4.04,
+      "start": 4.02,
+      "end": 4.34,
       "match": "exact"
     },
     {
       "word": "did",
-      "start": 4.04,
-      "end": 4.54,
+      "start": 4.34,
+      "end": 4.72,
       "match": "exact"
     },
     {
       "word": "not",
-      "start": 4.54,
-      "end": 4.74,
+      "start": 4.72,
+      "end": 4.88,
       "match": "exact"
     },
     {
       "word": "collapse,",
-      "start": 4.74,
-      "end": 5.28,
+      "start": 4.88,
+      "end": 5.36,
       "match": "exact"
     },
     {
       "word": "and",
-      "start": 5.42,
-      "end": 5.74,
+      "start": 5.5,
+      "end": 5.88,
       "match": "exact"
     },
     {
       "word": "Anthropic's",
-      "start": 5.74,
+      "start": 5.88,
       "end": 6.34,
-      "match": "exact"
+      "match": "approx",
+      "heard": "Andropik's"
     },
     {
       "word": "theoretical",
       "start": 6.34,
-      "end": 6.62,
+      "end": 6.7,
       "match": "exact"
     },
     {
       "word": "lattice",
-      "start": 6.62,
-      "end": 7.08,
+      "start": 6.7,
+      "end": 7.12,
       "match": "exact"
     },
     {
       "word": "attack",
-      "start": 7.08,
+      "start": 7.12,
       "end": 7.46,
       "match": "exact"
     },
     {
       "word": "stays",
       "start": 7.46,
-      "end": 7.9,
+      "end": 7.78,
       "match": "exact"
     },
     {
       "word": "strictly",
-      "start": 7.9,
-      "end": 8.26,
+      "start": 7.78,
+      "end": 8.16,
       "match": "exact"
     },
     {
       "word": "in",
-      "start": 8.26,
-      "end": 8.58,
+      "start": 8.16,
+      "end": 8.44,
       "match": "exact"
     },
     {
       "word": "the",
-      "start": 8.58,
-      "end": 8.62,
+      "start": 8.44,
+      "end": 8.5,
       "match": "exact"
     },
     {
       "word": "galactic",
-      "start": 8.62,
-      "end": 9.0,
+      "start": 8.5,
+      "end": 8.86,
       "match": "exact"
     },
     {
       "word": "chalkboard",
-      "start": 9.0,
-      "end": 9.5,
+      "start": 8.86,
+      "end": 9.32,
       "match": "exact"
     },
     {
       "word": "zone.",
-      "start": 9.5,
-      "end": 9.74,
+      "start": 9.32,
+      "end": 9.56,
       "match": "exact"
     },
     {
       "word": "Second,",
-      "start": 10.08,
-      "end": 10.72,
+      "start": 10.2,
+      "end": 10.84,
       "match": "exact"
     },
     {
       "word": "artificial",
-      "start": 10.96,
-      "end": 11.38,
+      "start": 11.06,
+      "end": 11.66,
       "match": "exact"
     },
     {
       "word": "intelligence",
-      "start": 11.38,
-      "end": 12.02,
+      "start": 11.66,
+      "end": 12.28,
       "match": "exact"
     },
     {
       "word": "just",
-      "start": 12.02,
-      "end": 12.4,
+      "start": 12.28,
+      "end": 12.64,
       "match": "exact"
     },
     {
       "word": "compressed",
-      "start": 12.4,
-      "end": 12.78,
-      "match": "exact"
-    },
-    {
-      "word": "the",
-      "start": 12.78,
+      "start": 12.64,
       "end": 12.96,
       "match": "exact"
     },
     {
-      "word": "timeline",
+      "word": "the",
       "start": 12.96,
-      "end": 13.26,
+      "end": 13.18,
+      "match": "exact"
+    },
+    {
+      "word": "timeline",
+      "start": 13.18,
+      "end": 13.46,
       "match": "exact"
     },
     {
       "word": "for",
-      "start": 13.26,
-      "end": 13.58,
+      "start": 13.46,
+      "end": 13.76,
       "match": "exact"
     },
     {
       "word": "mathematical",
-      "start": 13.58,
-      "end": 13.88,
+      "start": 13.76,
+      "end": 14.06,
       "match": "exact"
     },
     {
       "word": "surprises,",
-      "start": 13.88,
-      "end": 14.46,
+      "start": 14.06,
+      "end": 14.62,
       "match": "exact"
     },
     {
       "word": "proving",
-      "start": 14.8,
-      "end": 15.24,
-      "match": "exact"
-    },
-    {
-      "word": "we",
-      "start": 15.24,
+      "start": 14.94,
       "end": 15.48,
       "match": "exact"
     },
     {
-      "word": "cannot",
+      "word": "we",
       "start": 15.48,
-      "end": 15.64,
+      "end": 15.72,
+      "match": "exact"
+    },
+    {
+      "word": "cannot",
+      "start": 15.72,
+      "end": 15.9,
       "match": "exact"
     },
     {
       "word": "procrastinate",
-      "start": 15.64,
-      "end": 16.38,
+      "start": 15.9,
+      "end": 16.6,
       "match": "exact"
     },
     {
       "word": "on",
-      "start": 16.38,
-      "end": 16.62,
+      "start": 16.6,
+      "end": 16.84,
       "match": "exact"
     },
     {
       "word": "retiring",
-      "start": 16.62,
-      "end": 16.94,
+      "start": 16.84,
+      "end": 17.16,
       "match": "exact"
     },
     {
       "word": "vulnerable",
-      "start": 16.94,
-      "end": 17.38,
+      "start": 17.16,
+      "end": 17.58,
       "match": "exact"
     },
     {
       "word": "legacy",
-      "start": 17.38,
-      "end": 17.84,
+      "start": 17.58,
+      "end": 18.06,
       "match": "exact"
     },
     {
       "word": "RSA",
-      "start": 18.12,
-      "end": 18.7,
+      "start": 18.36,
+      "end": 19.0,
       "match": "exact"
     },
     {
       "word": "and",
-      "start": 18.88,
-      "end": 19.02,
+      "start": 19.2,
+      "end": 19.36,
       "match": "exact"
     },
     {
       "word": "elliptic",
-      "start": 19.02,
-      "end": 19.38,
+      "start": 19.36,
+      "end": 19.7,
       "match": "exact"
     },
     {
       "word": "curves.",
-      "start": 19.38,
-      "end": 19.6,
+      "start": 19.7,
+      "end": 19.94,
       "match": "exact"
     },
     {
       "word": "And",
-      "start": 19.84,
-      "end": 20.4,
+      "start": 20.34,
+      "end": 20.98,
       "match": "exact"
     },
     {
       "word": "third,",
-      "start": 20.4,
-      "end": 20.62,
+      "start": 20.98,
+      "end": 21.16,
       "match": "exact"
     },
     {
       "word": "the",
-      "start": 20.86,
-      "end": 21.0,
+      "start": 21.42,
+      "end": 21.68,
       "match": "exact"
     },
     {
       "word": "path",
-      "start": 21.0,
-      "end": 21.2,
+      "start": 21.68,
+      "end": 21.88,
       "match": "exact"
     },
     {
       "word": "forward",
-      "start": 21.2,
-      "end": 21.58,
+      "start": 21.88,
+      "end": 22.2,
       "match": "exact"
     },
     {
       "word": "is",
-      "start": 21.58,
-      "end": 21.8,
+      "start": 22.2,
+      "end": 22.44,
       "match": "exact"
     },
     {
       "word": "already",
-      "start": 21.8,
-      "end": 22.06,
+      "start": 22.44,
+      "end": 22.7,
       "match": "exact"
     },
     {
       "word": "running",
-      "start": 22.06,
-      "end": 22.34,
+      "start": 22.7,
+      "end": 23.0,
       "match": "exact"
     },
     {
       "word": "today",
-      "start": 22.34,
-      "end": 22.64,
+      "start": 23.0,
+      "end": 23.28,
       "match": "exact"
     },
     {
       "word": "through",
-      "start": 22.64,
-      "end": 23.04,
+      "start": 23.28,
+      "end": 23.6,
       "match": "exact"
     },
     {
       "word": "hybrid",
-      "start": 23.04,
-      "end": 23.34,
+      "start": 23.6,
+      "end": 23.92,
       "match": "exact"
     },
     {
       "word": "TLS,",
-      "start": 23.34,
-      "end": 23.86,
+      "start": 23.92,
+      "end": 24.48,
       "match": "exact"
     },
     {
-      "word": "non",
-      "start": 24.18,
-      "end": 24.56,
-      "match": "exact"
-    },
-    {
-      "word": "lattice",
-      "start": 24.56,
-      "end": 24.9,
-      "match": "approx",
-      "heard": "-latus"
-    },
-    {
-      "word": "backups,",
-      "start": 24.9,
+      "word": "independent",
+      "start": 24.78,
       "end": 25.22,
       "match": "exact"
     },
     {
+      "word": "backups,",
+      "start": 25.22,
+      "end": 25.78,
+      "match": "exact"
+    },
+    {
       "word": "and",
-      "start": 25.38,
-      "end": 25.58,
+      "start": 26.0,
+      "end": 26.18,
       "match": "exact"
     },
     {
       "word": "crypto",
-      "start": 25.58,
-      "end": 25.86,
+      "start": 26.18,
+      "end": 26.48,
       "match": "exact"
     },
     {
       "word": "agile",
-      "start": 25.86,
-      "end": 26.26,
+      "start": 26.48,
+      "end": 26.88,
       "match": "exact"
     },
     {
       "word": "software",
-      "start": 26.26,
-      "end": 26.62,
+      "start": 26.88,
+      "end": 27.2,
       "match": "exact"
     },
     {
       "word": "built",
-      "start": 26.62,
-      "end": 26.96,
+      "start": 27.2,
+      "end": 27.6,
       "match": "exact"
     },
     {
       "word": "to",
-      "start": 26.96,
-      "end": 27.12,
+      "start": 27.6,
+      "end": 27.82,
       "match": "exact"
     },
     {
       "word": "adapt.",
-      "start": 27.12,
-      "end": 27.36,
+      "start": 27.82,
+      "end": 28.06,
       "match": "exact"
     },
     {
       "word": "The",
-      "start": 27.36,
-      "end": 28.08,
+      "start": 28.62,
+      "end": 28.96,
       "match": "exact"
     },
     {
       "word": "panic",
-      "start": 28.08,
-      "end": 28.44,
+      "start": 28.96,
+      "end": 29.3,
       "match": "exact"
     },
     {
       "word": "was",
-      "start": 28.44,
-      "end": 28.62,
+      "start": 29.3,
+      "end": 29.46,
       "match": "exact"
     },
     {
       "word": "a",
-      "start": 28.62,
-      "end": 28.74,
+      "start": 29.46,
+      "end": 29.58,
       "match": "exact"
     },
     {
       "word": "false",
-      "start": 28.74,
-      "end": 28.98,
+      "start": 29.58,
+      "end": 29.76,
       "match": "exact"
     },
     {
       "word": "alarm,",
-      "start": 28.98,
-      "end": 29.24,
+      "start": 29.76,
+      "end": 30.06,
       "match": "exact"
     },
     {
       "word": "yet",
-      "start": 29.46,
-      "end": 29.78,
+      "start": 30.2,
+      "end": 30.5,
       "match": "exact"
     },
     {
       "word": "the",
-      "start": 29.78,
-      "end": 29.92,
+      "start": 30.5,
+      "end": 30.62,
       "match": "exact"
     },
     {
       "word": "wake",
-      "start": 29.92,
-      "end": 30.08,
-      "match": "exact"
-    },
-    {
-      "word": "up",
-      "start": 30.08,
-      "end": 30.24,
-      "match": "exact"
-    },
-    {
-      "word": "call",
-      "start": 30.24,
-      "end": 30.38,
-      "match": "exact"
-    },
-    {
-      "word": "could",
-      "start": 30.38,
-      "end": 30.58,
-      "match": "exact"
-    },
-    {
-      "word": "not",
-      "start": 30.58,
+      "start": 30.62,
       "end": 30.78,
       "match": "exact"
     },
     {
-      "word": "be",
+      "word": "up",
       "start": 30.78,
-      "end": 30.94,
+      "end": 30.92,
+      "match": "exact"
+    },
+    {
+      "word": "call",
+      "start": 30.92,
+      "end": 31.08,
+      "match": "exact"
+    },
+    {
+      "word": "could",
+      "start": 31.08,
+      "end": 31.3,
+      "match": "exact"
+    },
+    {
+      "word": "not",
+      "start": 31.3,
+      "end": 31.5,
+      "match": "exact"
+    },
+    {
+      "word": "be",
+      "start": 31.5,
+      "end": 31.64,
       "match": "exact"
     },
     {
       "word": "more",
-      "start": 30.94,
-      "end": 31.12,
+      "start": 31.64,
+      "end": 31.84,
       "match": "exact"
     },
     {
       "word": "real.",
-      "start": 31.12,
-      "end": 31.36,
+      "start": 31.84,
+      "end": 32.06,
       "match": "exact"
     }
   ],
   "whisper_words": [
     {
-      "word": "So,",
+      "word": "So",
       "start": 0.0,
-      "end": 0.32
+      "end": 0.34
     },
     {
       "word": "here",
-      "start": 0.4,
-      "end": 0.72
+      "start": 0.34,
+      "end": 0.54
     },
     {
       "word": "is",
-      "start": 0.72,
-      "end": 0.86
+      "start": 0.54,
+      "end": 0.82
     },
     {
       "word": "the",
-      "start": 0.86,
-      "end": 0.98
+      "start": 0.82,
+      "end": 0.96
     },
     {
       "word": "real",
-      "start": 0.98,
-      "end": 1.14
+      "start": 0.96,
+      "end": 1.16
     },
     {
       "word": "story",
-      "start": 1.14,
-      "end": 1.38
+      "start": 1.16,
+      "end": 1.44
     },
     {
       "word": "behind",
-      "start": 1.38,
-      "end": 1.72
+      "start": 1.44,
+      "end": 1.76
     },
     {
       "word": "the",
-      "start": 1.72,
-      "end": 1.88
+      "start": 1.76,
+      "end": 1.94
     },
     {
       "word": "headlines.",
-      "start": 1.88,
-      "end": 2.1
+      "start": 1.94,
+      "end": 2.16
     },
     {
       "word": "First,",
-      "start": 2.46,
-      "end": 2.98
+      "start": 2.6,
+      "end": 3.24
     },
     {
       "word": "internet",
-      "start": 3.26,
-      "end": 3.68
+      "start": 3.56,
+      "end": 4.02
     },
     {
       "word": "encryption",
-      "start": 3.68,
-      "end": 4.04
+      "start": 4.02,
+      "end": 4.34
     },
     {
       "word": "did",
-      "start": 4.04,
-      "end": 4.54
+      "start": 4.34,
+      "end": 4.72
     },
     {
       "word": "not",
-      "start": 4.54,
-      "end": 4.74
+      "start": 4.72,
+      "end": 4.88
     },
     {
       "word": "collapse,",
-      "start": 4.74,
-      "end": 5.28
+      "start": 4.88,
+      "end": 5.36
     },
     {
       "word": "and",
-      "start": 5.42,
-      "end": 5.74
+      "start": 5.5,
+      "end": 5.88
     },
     {
-      "word": "Anthropic's",
-      "start": 5.74,
+      "word": "Andropik's",
+      "start": 5.88,
       "end": 6.34
     },
     {
       "word": "theoretical",
       "start": 6.34,
-      "end": 6.62
+      "end": 6.7
     },
     {
       "word": "lattice",
-      "start": 6.62,
-      "end": 7.08
+      "start": 6.7,
+      "end": 7.12
     },
     {
       "word": "attack",
-      "start": 7.08,
+      "start": 7.12,
       "end": 7.46
     },
     {
       "word": "stays",
       "start": 7.46,
-      "end": 7.9
+      "end": 7.78
     },
     {
       "word": "strictly",
-      "start": 7.9,
-      "end": 8.26
+      "start": 7.78,
+      "end": 8.16
     },
     {
       "word": "in",
-      "start": 8.26,
-      "end": 8.58
+      "start": 8.16,
+      "end": 8.44
     },
     {
       "word": "the",
-      "start": 8.58,
-      "end": 8.62
+      "start": 8.44,
+      "end": 8.5
     },
     {
       "word": "galactic",
-      "start": 8.62,
-      "end": 9.0
+      "start": 8.5,
+      "end": 8.86
     },
     {
       "word": "chalkboard",
-      "start": 9.0,
-      "end": 9.5
+      "start": 8.86,
+      "end": 9.32
     },
     {
       "word": "zone.",
-      "start": 9.5,
-      "end": 9.74
+      "start": 9.32,
+      "end": 9.56
     },
     {
       "word": "Second,",
-      "start": 10.08,
-      "end": 10.72
+      "start": 10.2,
+      "end": 10.84
     },
     {
       "word": "artificial",
-      "start": 10.96,
-      "end": 11.38
+      "start": 11.06,
+      "end": 11.66
     },
     {
       "word": "intelligence",
-      "start": 11.38,
-      "end": 12.02
+      "start": 11.66,
+      "end": 12.28
     },
     {
       "word": "just",
-      "start": 12.02,
-      "end": 12.4
+      "start": 12.28,
+      "end": 12.64
     },
     {
       "word": "compressed",
-      "start": 12.4,
-      "end": 12.78
-    },
-    {
-      "word": "the",
-      "start": 12.78,
+      "start": 12.64,
       "end": 12.96
     },
     {
-      "word": "timeline",
+      "word": "the",
       "start": 12.96,
-      "end": 13.26
+      "end": 13.18
+    },
+    {
+      "word": "timeline",
+      "start": 13.18,
+      "end": 13.46
     },
     {
       "word": "for",
-      "start": 13.26,
-      "end": 13.58
+      "start": 13.46,
+      "end": 13.76
     },
     {
       "word": "mathematical",
-      "start": 13.58,
-      "end": 13.88
+      "start": 13.76,
+      "end": 14.06
     },
     {
       "word": "surprises,",
-      "start": 13.88,
-      "end": 14.46
+      "start": 14.06,
+      "end": 14.62
     },
     {
       "word": "proving",
-      "start": 14.8,
-      "end": 15.24
-    },
-    {
-      "word": "we",
-      "start": 15.24,
+      "start": 14.94,
       "end": 15.48
     },
     {
-      "word": "cannot",
+      "word": "we",
       "start": 15.48,
-      "end": 15.64
+      "end": 15.72
+    },
+    {
+      "word": "cannot",
+      "start": 15.72,
+      "end": 15.9
     },
     {
       "word": "procrastinate",
-      "start": 15.64,
-      "end": 16.38
+      "start": 15.9,
+      "end": 16.6
     },
     {
       "word": "on",
-      "start": 16.38,
-      "end": 16.62
+      "start": 16.6,
+      "end": 16.84
     },
     {
       "word": "retiring",
-      "start": 16.62,
-      "end": 16.94
+      "start": 16.84,
+      "end": 17.16
     },
     {
       "word": "vulnerable",
-      "start": 16.94,
-      "end": 17.38
+      "start": 17.16,
+      "end": 17.58
     },
     {
       "word": "legacy,",
-      "start": 17.38,
-      "end": 17.84
+      "start": 17.58,
+      "end": 18.06
     },
     {
       "word": "RSA,",
-      "start": 18.12,
-      "end": 18.7
+      "start": 18.36,
+      "end": 19.0
     },
     {
       "word": "and",
-      "start": 18.88,
-      "end": 19.02
+      "start": 19.2,
+      "end": 19.36
     },
     {
       "word": "elliptic",
-      "start": 19.02,
-      "end": 19.38
+      "start": 19.36,
+      "end": 19.7
     },
     {
       "word": "curves.",
-      "start": 19.38,
-      "end": 19.6
+      "start": 19.7,
+      "end": 19.94
     },
     {
       "word": "And",
-      "start": 19.84,
-      "end": 20.4
+      "start": 20.34,
+      "end": 20.98
     },
     {
       "word": "third,",
-      "start": 20.4,
-      "end": 20.62
+      "start": 20.98,
+      "end": 21.16
     },
     {
       "word": "the",
-      "start": 20.86,
-      "end": 21.0
+      "start": 21.42,
+      "end": 21.68
     },
     {
       "word": "path",
-      "start": 21.0,
-      "end": 21.2
+      "start": 21.68,
+      "end": 21.88
     },
     {
       "word": "forward",
-      "start": 21.2,
-      "end": 21.58
+      "start": 21.88,
+      "end": 22.2
     },
     {
       "word": "is",
-      "start": 21.58,
-      "end": 21.8
+      "start": 22.2,
+      "end": 22.44
     },
     {
       "word": "already",
-      "start": 21.8,
-      "end": 22.06
+      "start": 22.44,
+      "end": 22.7
     },
     {
       "word": "running",
-      "start": 22.06,
-      "end": 22.34
+      "start": 22.7,
+      "end": 23.0
     },
     {
       "word": "today",
-      "start": 22.34,
-      "end": 22.64
+      "start": 23.0,
+      "end": 23.28
     },
     {
       "word": "through",
-      "start": 22.64,
-      "end": 23.04
+      "start": 23.28,
+      "end": 23.6
     },
     {
       "word": "hybrid",
-      "start": 23.04,
-      "end": 23.34
+      "start": 23.6,
+      "end": 23.92
     },
     {
       "word": "TLS,",
-      "start": 23.34,
-      "end": 23.86
+      "start": 23.92,
+      "end": 24.48
     },
     {
-      "word": "non",
-      "start": 24.18,
-      "end": 24.56
-    },
-    {
-      "word": "-latus",
-      "start": 24.56,
-      "end": 24.9
-    },
-    {
-      "word": "backups,",
-      "start": 24.9,
+      "word": "independent",
+      "start": 24.78,
       "end": 25.22
     },
     {
+      "word": "backups,",
+      "start": 25.22,
+      "end": 25.78
+    },
+    {
       "word": "and",
-      "start": 25.38,
-      "end": 25.58
+      "start": 26.0,
+      "end": 26.18
     },
     {
       "word": "crypto",
-      "start": 25.58,
-      "end": 25.86
+      "start": 26.18,
+      "end": 26.48
     },
     {
       "word": "-agile",
-      "start": 25.86,
-      "end": 26.26
+      "start": 26.48,
+      "end": 26.88
     },
     {
       "word": "software",
-      "start": 26.26,
-      "end": 26.62
+      "start": 26.88,
+      "end": 27.2
     },
     {
       "word": "built",
-      "start": 26.62,
-      "end": 26.96
+      "start": 27.2,
+      "end": 27.6
     },
     {
       "word": "to",
-      "start": 26.96,
-      "end": 27.12
+      "start": 27.6,
+      "end": 27.82
     },
     {
       "word": "adapt.",
-      "start": 27.12,
-      "end": 27.36
+      "start": 27.82,
+      "end": 28.06
     },
     {
       "word": "The",
-      "start": 27.36,
-      "end": 28.08
+      "start": 28.62,
+      "end": 28.96
     },
     {
       "word": "panic",
-      "start": 28.08,
-      "end": 28.44
+      "start": 28.96,
+      "end": 29.3
     },
     {
       "word": "was",
-      "start": 28.44,
-      "end": 28.62
+      "start": 29.3,
+      "end": 29.46
     },
     {
       "word": "a",
-      "start": 28.62,
-      "end": 28.74
+      "start": 29.46,
+      "end": 29.58
     },
     {
       "word": "false",
-      "start": 28.74,
-      "end": 28.98
+      "start": 29.58,
+      "end": 29.76
     },
     {
       "word": "alarm,",
-      "start": 28.98,
-      "end": 29.24
+      "start": 29.76,
+      "end": 30.06
     },
     {
       "word": "yet",
-      "start": 29.46,
-      "end": 29.78
+      "start": 30.2,
+      "end": 30.5
     },
     {
       "word": "the",
-      "start": 29.78,
-      "end": 29.92
+      "start": 30.5,
+      "end": 30.62
     },
     {
       "word": "wake",
-      "start": 29.92,
-      "end": 30.08
-    },
-    {
-      "word": "-up",
-      "start": 30.08,
-      "end": 30.24
-    },
-    {
-      "word": "call",
-      "start": 30.24,
-      "end": 30.38
-    },
-    {
-      "word": "could",
-      "start": 30.38,
-      "end": 30.58
-    },
-    {
-      "word": "not",
-      "start": 30.58,
+      "start": 30.62,
       "end": 30.78
     },
     {
-      "word": "be",
+      "word": "-up",
       "start": 30.78,
-      "end": 30.94
+      "end": 30.92
+    },
+    {
+      "word": "call",
+      "start": 30.92,
+      "end": 31.08
+    },
+    {
+      "word": "could",
+      "start": 31.08,
+      "end": 31.3
+    },
+    {
+      "word": "not",
+      "start": 31.3,
+      "end": 31.5
+    },
+    {
+      "word": "be",
+      "start": 31.5,
+      "end": 31.64
     },
     {
       "word": "more",
-      "start": 30.94,
-      "end": 31.12
+      "start": 31.64,
+      "end": 31.84
     },
     {
       "word": "real.",
-      "start": 31.12,
-      "end": 31.36
+      "start": 31.84,
+      "end": 32.06
     }
   ]
 }

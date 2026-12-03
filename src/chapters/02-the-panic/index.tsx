@@ -115,7 +115,7 @@ export const ThePanicChapter: React.FC<ChapterComponentProps> = ({ chapter, clip
               opacity: realityActive ? 0.52 : 1,
             }}
           >
-            <Pill tone="rose" size="lg">
+            <Pill tone="rose" size="lg" style={{ alignSelf: "flex-start" }}>
               <OctagonAlert size={22} /> THE VIRAL RUMOR
             </Pill>
 
@@ -314,60 +314,52 @@ export const ThePanicChapter: React.FC<ChapterComponentProps> = ({ chapter, clip
               })}
             </div>
 
-            {/* Target callout circled on "lattices" */}
-            <div style={{ position: "relative", padding: "14px 20px", marginTop: 4 }}>
+            {/* Target callout highlighted cleanly around text on "lattices" */}
+            <div style={{ padding: "8px 0", marginTop: 6 }}>
               <div
                 style={{
                   fontFamily: TOKENS.fonts.mono,
                   fontSize: 15,
                   color: TOKENS.colors.textMuted,
-                  marginBottom: 4,
+                  marginBottom: 10,
+                  letterSpacing: "0.08em",
                 }}
               >
                 ACTUAL TARGET
               </div>
-              <div style={{ display: "flex", alignItems: "center", gap: 18 }}>
+              <div style={{ display: "flex", alignItems: "center", gap: 18, flexWrap: "wrap" }}>
                 <span
                   style={{
+                    position: "relative",
+                    display: "inline-block",
+                    padding: "8px 18px",
                     fontFamily: TOKENS.fonts.display,
-                    fontSize: 38,
+                    fontSize: 36,
                     fontWeight: 700,
                     color: TOKENS.colors.accent,
+                    lineHeight: 1.15,
                   }}
                 >
                   Structured Lattices (PQC)
+                  {latticeCircle > 0 ? (
+                    <span
+                      style={{
+                        position: "absolute",
+                        inset: 0,
+                        borderRadius: 16,
+                        border: `3px solid ${TOKENS.colors.accent}`,
+                        backgroundColor: "rgba(56, 189, 248, 0.08)",
+                        boxShadow: `0 0 24px ${TOKENS.colors.accentGlow}`,
+                        clipPath: `inset(0 ${(1 - latticeCircle) * 100}% 0 0 round 16px)`,
+                        pointerEvents: "none",
+                      }}
+                    />
+                  ) : null}
                 </span>
                 <Pill tone="emerald" size="sm">
                   RSA Untouched
                 </Pill>
               </div>
-              {latticeCircle > 0 ? (
-                <svg
-                  width={490}
-                  height={92}
-                  viewBox="0 0 490 92"
-                  style={{
-                    position: "absolute",
-                    left: 2,
-                    top: 16,
-                    pointerEvents: "none",
-                  }}
-                >
-                  <rect
-                    x={4}
-                    y={6}
-                    width={462}
-                    height={74}
-                    rx={18}
-                    fill="none"
-                    stroke={TOKENS.colors.accent}
-                    strokeWidth={3}
-                    pathLength={1}
-                    strokeDasharray={1}
-                    strokeDashoffset={1 - latticeCircle}
-                  />
-                </svg>
-              ) : null}
             </div>
           </div>
         </div>

@@ -989,38 +989,21 @@ export const LatticeMathChapter: React.FC<ChapterComponentProps> = ({ chapter, c
                   />
                 ) : null}
               </svg>
-
-              {frame >= c12Seam ? (
-                <div
-                  style={{
-                    position: "absolute",
-                    right: -24,
-                    bottom: 42,
-                    padding: "10px 16px",
-                    borderRadius: 14,
-                    backgroundColor: TOKENS.colors.surfaceElevated,
-                    border: `2px solid ${TOKENS.colors.accentWarm}`,
-                    display: "flex",
-                    alignItems: "center",
-                    gap: 8,
-                    fontFamily: TOKENS.fonts.mono,
-                    fontSize: 16,
-                    fontWeight: 800,
-                    color: TOKENS.colors.accentWarm,
-                    boxShadow: `0 0 28px ${TOKENS.colors.accentWarmGlow}`,
-                  }}
-                >
-                  <Search size={18} /> Seam Probed by Paper 1
-                </div>
-              ) : null}
             </div>
 
             <div style={{ display: "flex", gap: 14, alignItems: "center" }}>
               <Pill tone="cyan" size="md">
                 1 Row → Full Grid (~1.2 KB!)
               </Pill>
-              <Pill tone="amber" size="md">
-                Galactic Quantum Target
+              <Pill
+                tone="amber"
+                size="md"
+                style={{
+                  boxShadow:
+                    frame >= c12Seam ? `0 0 24px ${TOKENS.colors.accentWarmGlow}` : "none",
+                }}
+              >
+                <Search size={18} /> {frame >= c12Seam ? "Seam Probed by Paper 1" : "Galactic Quantum Target"}
               </Pill>
             </div>
           </div>

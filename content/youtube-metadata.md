@@ -26,11 +26,11 @@ In this visual deep dive, we separate viral rumor from mathematical reality: how
 Chapters:
 00:00 Hook
 00:36 The Panic
-02:12 The Quantum Cliff
-04:15 Inside Lattice Math
-06:31 AI Meets Cryptanalysis
-08:15 Upgrading the Internet
-10:34 Recap & Outro
+02:08 The Quantum Cliff
+04:12 Inside Lattice Math
+06:29 AI Meets Cryptanalysis
+08:12 Upgrading the Internet
+10:31 Recap & Outro
 
 Key Takeaways:
 • Internet encryption did not collapse — CIRG assessed Anthropic's structured-lattice quantum algorithm as "galactic" (impractical in the real universe), while companion Lean 4 proofs strengthened unstructured lattices.

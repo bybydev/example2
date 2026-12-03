@@ -684,14 +684,15 @@ export const QuantumCliffChapter: React.FC<ChapterComponentProps> = ({ chapter, 
                 style={{
                   position: "absolute",
                   left: "50%",
-                  top: 38,
-                  bottom: -24,
-                  borderLeft: `2px dashed ${TOKENS.colors.accentEmerald}`,
+                  top: 40,
+                  height: 44,
+                  borderLeft: `2.5px dashed ${TOKENS.colors.accentEmerald}`,
+                  pointerEvents: "none",
                 }}
               />
               <div
                 style={{
-                  marginTop: 10,
+                  marginTop: 14,
                   fontFamily: TOKENS.fonts.mono,
                   fontSize: 16,
                   color: TOKENS.colors.accentEmerald,
@@ -1048,8 +1049,8 @@ export const QuantumCliffChapter: React.FC<ChapterComponentProps> = ({ chapter, 
                   style={{
                     position: "absolute",
                     left: "68%",
-                    top: -6,
-                    bottom: 6,
+                    top: 0,
+                    bottom: 18,
                     borderLeft: `4px dashed ${TOKENS.colors.accentRose}`,
                     opacity: zLine,
                     pointerEvents: "none",
@@ -1058,8 +1059,8 @@ export const QuantumCliffChapter: React.FC<ChapterComponentProps> = ({ chapter, 
                   <div
                     style={{
                       position: "absolute",
-                      top: -12,
-                      left: 14,
+                      bottom: 14,
+                      left: 18,
                       fontFamily: TOKENS.fonts.handwritten,
                       fontSize: 34,
                       fontWeight: 700,
