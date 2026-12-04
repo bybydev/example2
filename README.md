@@ -45,6 +45,7 @@ Configured in `src/shared/presets.ts`:
 
 - `BYOKchat_macOS_1.0` (`src/apps/BYOKchat/macOS/1.0/index.ts`) — variants: `light`, `dark`, `fancy` (5 slides each)
 - `BYOKchat_iOS_1.4` (`src/apps/BYOKchat/iOS/1.4/index.ts`) — default variant (3 slides)
+- `Spokio_macOS_1.14` (`src/apps/Spokio/macOS/1.14/index.ts`) — variants: `light`, `dark` (7 slides each)
 
 ## Variant Raw-Image Fallback
 
