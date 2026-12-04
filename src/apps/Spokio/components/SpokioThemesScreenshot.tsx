@@ -53,11 +53,11 @@ export const SpokioThemesScreenshot: React.FC<SpokioThemesScreenshotProps> = ({
 
   const cardBaseShadow = styles.isDark
     ? "0 38px 104px rgba(0, 0, 0, 0.72), 0 12px 30px rgba(0, 0, 0, 0.45)"
-    : "0 36px 96px rgba(31, 29, 43, 0.22), 0 10px 28px rgba(31, 29, 43, 0.12)";
+    : "0 42px 112px rgba(10, 4, 34, 0.54), 0 14px 34px rgba(10, 4, 34, 0.34)";
 
   const frontHeroShadow = styles.isDark
     ? "0 54px 148px rgba(0, 0, 0, 0.84), 0 0 0 1.5px rgba(176, 130, 255, 0.34)"
-    : "0 52px 140px rgba(31, 29, 43, 0.28), 0 0 0 1.5px rgba(109, 60, 235, 0.26)";
+    : "0 58px 156px rgba(10, 4, 34, 0.68), 0 0 0 2px rgba(255, 255, 255, 0.42)";
 
   const renderCascadeWindow = (
     src: string,
@@ -70,15 +70,11 @@ export const SpokioThemesScreenshot: React.FC<SpokioThemesScreenshotProps> = ({
         borderRadius: isHero ? 26 : 22,
         overflow: "hidden",
         border: isHero
-          ? `2px solid ${
-              styles.isDark
-                ? "rgba(176, 130, 255, 0.36)"
-                : "rgba(109, 60, 235, 0.24)"
-            }`
+          ? `2px solid ${styles.elevatedBorder}`
           : `1.5px solid ${
               styles.isDark
                 ? "rgba(255, 255, 255, 0.16)"
-                : "rgba(31, 29, 43, 0.14)"
+                : "rgba(255, 255, 255, 0.26)"
             }`,
         boxShadow: isHero ? frontHeroShadow : cardBaseShadow,
         backgroundColor: styles.windowSurfaceBg,

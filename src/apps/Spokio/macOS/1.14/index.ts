@@ -34,11 +34,11 @@ export function buildSpokioMacOS114Target(
         slug: "hero",
         component: SpokioMacScreenshot,
         props: {
-          layout: "hero-centered",
+          layout: "split-left",
           variant,
           showAppIcon: true,
           eyebrow: "Spokio for macOS",
-          headline: "Offline Text-to-Speech for Mac.",
+          headline: "Offline\nText-to-Speech\nfor Mac.",
           subtitle:
             "Turn text, docs, PDFs, and books into natural audio—100% on your device.",
           badges: ["100% Offline", "On-Device AI", "Zero Cloud Uploads"],
@@ -52,10 +52,10 @@ export function buildSpokioMacOS114Target(
         slug: "projects",
         component: SpokioMacScreenshot,
         props: {
-          layout: "split-left",
+          layout: "hero-centered",
           variant,
           eyebrow: "Long-Form Projects",
-          headline: "Turn Books,\nPDFs & Docs\nInto Audio.",
+          headline: "Turn Books, PDFs & Docs Into Audio.",
           subtitle:
             "Organize EPUBs, PDFs, web articles, and bulk files inside portable .spokio projects.",
           badges: ["PDF & EPUB", "Bulk Files", "Web Articles", "Free to Try"],

@@ -42,17 +42,18 @@ export const SPOKIO_THEME = {
   bodyFontFamily: '"Inter", -apple-system, BlinkMacSystemFont, sans-serif',
   appIconFile: "apps/Spokio/shared/app-icon.png",
   colors: {
-    // Authentic Spokio Light lavender palette (from Spokio/Models/Theme.swift)
+    // Vibrant Spokio Brand-Violet studio backdrop for Light UI captures (inspired by Spokio app icon)
     lightAccent: "#6D3CEB",
     lightAccentDeep: "#5425C7",
-    lightCanvasStart: "#FAF9FE",
-    lightCanvasMid: "#F1EEFB",
-    lightCanvasEnd: "#E6DFFA",
-    lightInk: "#1F1D2B",
-    lightSecondary: "#5A566C",
-    lightSurface: "rgba(255, 255, 255, 0.88)",
-    lightBorder: "rgba(109, 60, 235, 0.16)",
-    lightWindowBorder: "rgba(109, 60, 235, 0.18)",
+    lightCanvasStart: "#1D1042",
+    lightCanvasMid: "#3B1C8A",
+    lightCanvasHighlight: "#5C2DD2",
+    lightCanvasEnd: "#2A1363",
+    lightInk: "#FFFFFF",
+    lightSecondary: "rgba(237, 233, 254, 0.86)",
+    lightSurface: "rgba(255, 255, 255, 0.13)",
+    lightBorder: "rgba(255, 255, 255, 0.26)",
+    lightWindowBorder: "rgba(255, 255, 255, 0.34)",
 
     // Authentic Spokio Dark plum-obsidian palette (from Spokio/Models/Theme.swift)
     darkAccent: "#9A63F5",

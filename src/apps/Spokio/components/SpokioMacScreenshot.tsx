@@ -106,7 +106,7 @@ export const SpokioMacScreenshot: React.FC<SpokioMacScreenshotProps> = ({
             zIndex: 1,
             width: "100%",
             height: "100%",
-            padding: "74px 120px 0 120px",
+            padding: "64px 120px 0 120px",
             display: "flex",
             flexDirection: "column",
             alignItems: "center",
@@ -156,7 +156,7 @@ export const SpokioMacScreenshot: React.FC<SpokioMacScreenshotProps> = ({
             />
           </div>
 
-          {renderWindow(primarySrc, 2040, 28, { marginTop: 42 })}
+          {renderWindow(primarySrc, 1940, 28, { marginTop: 34 })}
         </div>
       ) : null}
 
@@ -183,7 +183,12 @@ export const SpokioMacScreenshot: React.FC<SpokioMacScreenshotProps> = ({
               alignItems: "flex-start",
             }}
           >
-            <EyebrowPill label={eyebrow} styles={styles} marginBottom={28} />
+            <EyebrowPill
+              label={eyebrow}
+              styles={styles}
+              showAppIcon={showAppIcon}
+              marginBottom={28}
+            />
 
             <h1
               style={{
@@ -260,7 +265,12 @@ export const SpokioMacScreenshot: React.FC<SpokioMacScreenshotProps> = ({
               alignItems: "flex-start",
             }}
           >
-            <EyebrowPill label={eyebrow} styles={styles} marginBottom={28} />
+            <EyebrowPill
+              label={eyebrow}
+              styles={styles}
+              showAppIcon={showAppIcon}
+              marginBottom={28}
+            />
 
             <h1
               style={{
@@ -385,10 +395,8 @@ export const SpokioMacScreenshot: React.FC<SpokioMacScreenshotProps> = ({
                 style={{
                   borderRadius: 24,
                   overflow: "hidden",
-                  border: `2.5px solid ${styles.accent}`,
-                  boxShadow: styles.isDark
-                    ? "0 36px 96px rgba(0, 0, 0, 0.78), 0 0 0 6px rgba(154, 99, 245, 0.18)"
-                    : "0 36px 92px rgba(31, 29, 43, 0.28), 0 0 0 6px rgba(109, 60, 235, 0.14)",
+                  border: `2.5px solid ${styles.calloutBorder}`,
+                  boxShadow: styles.calloutShadow,
                   backgroundColor: styles.windowSurfaceBg,
                 }}
               >
@@ -428,7 +436,7 @@ export const SpokioMacScreenshot: React.FC<SpokioMacScreenshotProps> = ({
                 overflow: "hidden",
                 border: `1.5px solid ${styles.windowBorder}`,
                 boxShadow: styles.windowShadow,
-                opacity: styles.isDark ? 0.44 : 0.56,
+                opacity: styles.recessedOpacity,
                 filter: "blur(1.5px)",
               }}
             >
@@ -453,14 +461,8 @@ export const SpokioMacScreenshot: React.FC<SpokioMacScreenshotProps> = ({
               zIndex: 3,
               borderRadius: 28,
               overflow: "hidden",
-              border: `2px solid ${
-                styles.isDark
-                  ? "rgba(176, 130, 255, 0.34)"
-                  : "rgba(109, 60, 235, 0.24)"
-              }`,
-              boxShadow: styles.isDark
-                ? "0 54px 140px rgba(0, 0, 0, 0.78), 0 18px 44px rgba(0, 0, 0, 0.52)"
-                : "0 48px 130px rgba(31, 29, 43, 0.26), 0 16px 40px rgba(109, 60, 235, 0.14)",
+              border: `2px solid ${styles.elevatedBorder}`,
+              boxShadow: styles.elevatedShadow,
               backgroundColor: styles.windowSurfaceBg,
             }}
           >
@@ -488,7 +490,12 @@ export const SpokioMacScreenshot: React.FC<SpokioMacScreenshotProps> = ({
               alignItems: "flex-start",
             }}
           >
-            <EyebrowPill label={eyebrow} styles={styles} marginBottom={28} />
+            <EyebrowPill
+              label={eyebrow}
+              styles={styles}
+              showAppIcon={showAppIcon}
+              marginBottom={28}
+            />
 
             <h1
               style={{
@@ -552,7 +559,12 @@ export const SpokioMacScreenshot: React.FC<SpokioMacScreenshotProps> = ({
               alignItems: "flex-start",
             }}
           >
-            <EyebrowPill label={eyebrow} styles={styles} marginBottom={28} />
+            <EyebrowPill
+              label={eyebrow}
+              styles={styles}
+              showAppIcon={showAppIcon}
+              marginBottom={28}
+            />
 
             <h1
               style={{
@@ -600,14 +612,8 @@ export const SpokioMacScreenshot: React.FC<SpokioMacScreenshotProps> = ({
               transform: "translateY(-50%)",
               borderRadius: 30,
               overflow: "hidden",
-              border: `2px solid ${
-                styles.isDark
-                  ? "rgba(176, 130, 255, 0.30)"
-                  : "rgba(109, 60, 235, 0.22)"
-              }`,
-              boxShadow: styles.isDark
-                ? "0 54px 150px rgba(0, 0, 0, 0.74), 0 18px 44px rgba(0, 0, 0, 0.48)"
-                : "0 48px 134px rgba(31, 29, 43, 0.22), 0 16px 38px rgba(109, 60, 235, 0.14)",
+              border: `2px solid ${styles.elevatedBorder}`,
+              boxShadow: styles.elevatedShadow,
               backgroundColor: styles.windowSurfaceBg,
             }}
           >
