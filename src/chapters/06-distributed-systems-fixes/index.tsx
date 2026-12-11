@@ -211,6 +211,45 @@ export const DistributedSystemsFixesChapter: React.FC<ChapterComponentProps> = (
           </div>
 
           <div style={{ position: "absolute", right: 40, top: 110, width: 800 }}>
+            {failP <= 0.01 ? (
+              <div
+                style={{
+                  position: "relative",
+                  height: 276,
+                  borderRadius: 18,
+                  border: `2px dashed ${TOKENS.colors.borderStrong}`,
+                  padding: "20px 24px",
+                  overflow: "hidden",
+                }}
+              >
+                <div style={{ fontFamily: TOKENS.fonts.mono, fontSize: 18, color: TOKENS.colors.textMuted, letterSpacing: "0.06em" }}>
+                  feature_list.json — initializer output lands here
+                </div>
+                {[0, 1, 2, 3].map((i) => (
+                  <div
+                    key={i}
+                    style={{
+                      marginTop: 22,
+                      height: 2,
+                      width: `${72 - i * 9}%`,
+                      borderTop: `2px dashed ${TOKENS.colors.borderStrong}`,
+                    }}
+                  />
+                ))}
+                <div
+                  style={{
+                    position: "absolute",
+                    left: 24,
+                    top: 64 + ((frame % 90) / 90) * 170,
+                    width: 10,
+                    height: 10,
+                    borderRadius: 999,
+                    backgroundColor: CYAN,
+                    opacity: 0.8,
+                  }}
+                />
+              </div>
+            ) : null}
             {failP > 0.01 ? (
               <div style={{ opacity: failP, transform: `translateX(${interpolate(failP, [0, 1], [50, 0])}px)` }}>
                 <CodePanel
@@ -289,6 +328,23 @@ export const DistributedSystemsFixesChapter: React.FC<ChapterComponentProps> = (
             ) : null}
           </div>
 
+          {frame >= decouplingCue + 30 ? (
+            <div
+              style={{
+                position: "absolute",
+                left: 260,
+                top: 140,
+                width: 1240,
+                textAlign: "center",
+                opacity: springAt(frame, fps, decouplingCue + 30),
+              }}
+            >
+              <Pill tone="cyan" size="lg">
+                FIX 2 · DECOUPLE THE RUNTIME — THREE INDEPENDENT PIECES
+              </Pill>
+            </div>
+          ) : null}
+
           {decP > 0.01 ? (
             <div style={{ position: "absolute", left: 260, top: 210, width: 1240 }}>
               <div style={{ display: "flex", flexDirection: "column", gap: 20 }}>
@@ -315,7 +371,7 @@ export const DistributedSystemsFixesChapter: React.FC<ChapterComponentProps> = (
                         <span style={{ fontFamily: TOKENS.fonts.mono, fontSize: 24, fontWeight: 900, color: CYAN }}>
                           0{i + 1}
                         </span>
-                        <span>
+                        <span style={{ opacity: springAt(frame, fps, stagger(disposableCue, i, 10)) }}>
                           <span style={{ display: "block", fontFamily: TOKENS.fonts.display, fontSize: 32, fontWeight: 800, color: TOKENS.colors.textPrimary }}>
                             {layer.title}
                           </span>
@@ -380,7 +436,18 @@ export const DistributedSystemsFixesChapter: React.FC<ChapterComponentProps> = (
       {/* ---- P15: fix 3 verifiers ---- */}
       <SceneBeat window={w15}>
         <div style={{ position: "relative", width: 1760, height: 880 }}>
-          <div style={{ position: "absolute", left: 40, top: 190, width: 500, transform: `translateX(${interpolate(scoutP, [0, 1], [180, 0])}px)` }}>
+          <svg width={1760} height={880} viewBox="0 0 1760 880" style={{ position: "absolute", inset: 0 }}>
+            <circle
+              cx={500 + ((frame % 130) / 130) * 140}
+              cy={375}
+              r={10}
+              fill={CYAN}
+              stroke={TOKENS.colors.textPrimary}
+              strokeWidth={2}
+              opacity={Math.sin(((frame % 130) / 130) * Math.PI)}
+            />
+          </svg>
+          <div style={{ position: "absolute", left: 40, top: 260, width: 500, transform: `translateX(${interpolate(scoutP, [0, 1], [180, 0])}px)` }}>
             <NodeBox title="Builder agent" subtitle="messy working context · wrote the patch" tag="GENERATION" tone="cyan" glow style={{ height: 230 }} />
             <div style={{ marginTop: 22, fontFamily: TOKENS.fonts.mono, fontSize: 19, color: TOKENS.colors.textMuted }}>
               never grades its own work
@@ -392,9 +459,9 @@ export const DistributedSystemsFixesChapter: React.FC<ChapterComponentProps> = (
               style={{
                 position: "absolute",
                 left: 560,
-                top: 150,
+                top: 260,
                 width: 44,
-                height: 430,
+                height: 360,
                 borderRadius: 999,
                 background: `linear-gradient(180deg, ${EMERALD}, ${CYAN})`,
                 boxShadow: `0 0 34px ${TONE_STYLES.emerald.glow}`,
@@ -420,7 +487,7 @@ export const DistributedSystemsFixesChapter: React.FC<ChapterComponentProps> = (
             </div>
           ) : null}
 
-          <div style={{ position: "absolute", left: 640, top: 190, width: 520 }}>
+          <div style={{ position: "absolute", left: 640, top: 260, width: 520 }}>
             <NodeBox title="Independent verifier" subtitle="clean context window · fresh eyes" tag="VERIFICATION" tone="emerald" glow style={{ height: 230 }} />
             {probesP > 0.01 ? (
               <div style={{ display: "flex", flexDirection: "column", gap: 12, marginTop: 24 }}>
@@ -437,7 +504,7 @@ export const DistributedSystemsFixesChapter: React.FC<ChapterComponentProps> = (
           </div>
 
           {scoutP > 0.01 ? (
-            <div style={{ position: "absolute", right: 40, top: 190, width: 520, opacity: scoutP, transform: `translateX(${interpolate(scoutP, [0, 1], [60, 0])}px)` }}>
+            <div style={{ position: "absolute", right: 40, top: 260, width: 520, opacity: scoutP, transform: `translateX(${interpolate(scoutP, [0, 1], [60, 0])}px)` }}>
               <div
                 style={{
                   borderRadius: 20,
@@ -553,6 +620,32 @@ export const DistributedSystemsFixesChapter: React.FC<ChapterComponentProps> = (
               </div>
             ) : null}
           </div>
+
+          {keysP <= 0.01 ? (
+            <div
+              style={{
+                position: "absolute",
+                right: 40,
+                top: 90,
+                width: 780,
+                height: 430,
+                borderRadius: 20,
+                border: `2px dashed ${TOKENS.colors.borderStrong}`,
+                display: "flex",
+                flexDirection: "column",
+                alignItems: "center",
+                justifyContent: "center",
+                gap: 14,
+              }}
+            >
+              <span style={{ fontFamily: TOKENS.fonts.mono, fontSize: 24, fontWeight: 800, color: TOKENS.colors.textMuted, letterSpacing: "0.06em" }}>
+                SIDE EFFECTS →
+              </span>
+              <span style={{ fontFamily: TOKENS.fonts.mono, fontSize: 19, color: TOKENS.colors.textMuted }}>
+                every external write needs a guard
+              </span>
+            </div>
+          ) : null}
 
           {keysP > 0.01 ? (
             <div style={{ position: "absolute", right: 40, top: 90, width: 780, opacity: keysP, transform: `translateX(${interpolate(keysP, [0, 1], [70, 0])}px)` }}>

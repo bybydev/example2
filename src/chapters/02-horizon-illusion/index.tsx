@@ -142,14 +142,14 @@ export const HorizonIllusionChapter: React.FC<ChapterComponentProps> = ({ chapte
   const collapseP = progressBetween(frame, collapsesCue, collapsesCue + 55);
   const messyP = springAt(frame, fps, messinessCue);
   const stripP = springAt(frame, fps, celebrateCue);
-  const bar1X = interpolate(printP, [0, 1], [0, -420]);
-  const bar2Height = interpolate(collapseP, [0, 1], [520, 68]);
+  const bar1X = interpolate(printP, [0, 1], [0, -290]);
+  const bar2Height = interpolate(collapseP, [0, 1], [470, 59]);
 
   const curveP = progressBetween(frame, accuracyCue, accuracyCue + 70);
   const pinsP = springAt(frame, fps, dropsCue);
   const statefulP = springAt(frame, fps, statefulCue);
-  const mathX = interpolate(statefulP, [0, 1], [0, -330]);
-  const mathScale = interpolate(statefulP, [0, 1], [1, 0.86]);
+  const mathX = interpolate(statefulP, [0, 1], [0, -30]);
+  const mathScale = interpolate(statefulP, [0, 1], [1, 0.88]);
 
   return (
     <Stage chapterIndex="02" chapterTitle={chapter.title} tone="amber">
@@ -183,8 +183,8 @@ export const HorizonIllusionChapter: React.FC<ChapterComponentProps> = ({ chapte
             <span style={{ opacity: 0.45 + 0.55 * Math.abs(Math.sin(frame / 16)), marginLeft: 18 }}>↓</span>
           </div>
           <Bar
-            left={330 + bar1X}
-            height={520}
+            left={765 + bar1X}
+            height={470}
             color={EMERALD}
             label="12 hours"
             sub="Claude Opus 4.6"
@@ -194,7 +194,7 @@ export const HorizonIllusionChapter: React.FC<ChapterComponentProps> = ({ chapte
           />
           {collapseP > 0.01 ? (
             <Bar
-              left={620}
+              left={765}
               height={bar2Height}
               color={AMBER}
               label="1.5 hours"
@@ -206,8 +206,8 @@ export const HorizonIllusionChapter: React.FC<ChapterComponentProps> = ({ chapte
           ) : null}
           {messyP > 0.01 ? (
             <Bar
-              left={910}
-              height={Math.max(2, 290 * messyP)}
+              left={1055}
+              height={Math.max(2, 251 * messyP)}
               color={ROSE}
               label="~6.4 hours"
               sub="high-messiness tasks"
@@ -219,8 +219,8 @@ export const HorizonIllusionChapter: React.FC<ChapterComponentProps> = ({ chapte
           <div
             style={{
               position: "absolute",
-              left: 250,
-              right: 250,
+              left: 475,
+              right: 475,
               bottom: 232,
               height: 2,
               backgroundColor: TOKENS.colors.borderStrong,
@@ -327,7 +327,7 @@ export const HorizonIllusionChapter: React.FC<ChapterComponentProps> = ({ chapte
               style={{
                 position: "absolute",
                 right: 30,
-                top: 120,
+                top: 200,
                 width: 820,
                 opacity: statefulP,
                 transform: `translateX(${interpolate(statefulP, [0, 1], [60, 0])}px)`,
@@ -389,13 +389,13 @@ export const HorizonIllusionChapter: React.FC<ChapterComponentProps> = ({ chapte
                 })}
               </div>
               <svg width={820} height={300} viewBox="0 0 820 300" style={{ marginTop: 6 }}>
-                <SvgLink x1={120} y1={0} x2={120} y2={70} progress={statefulP} tone="cyan" arrow />
-                <SvgLink x1={300} y1={0} x2={300} y2={70} progress={statefulP} tone="cyan" arrow />
-                <SvgLink x1={480} y1={0} x2={480} y2={70} progress={statefulP} tone="cyan" arrow />
-                <SvgLink x1={660} y1={0} x2={660} y2={70} progress={statefulP} tone="cyan" arrow />
+                <SvgLink x1={75} y1={0} x2={180} y2={70} progress={statefulP} tone="cyan" arrow />
+                <SvgLink x1={271} y1={0} x2={380} y2={70} progress={statefulP} tone="cyan" arrow />
+                <SvgLink x1={467} y1={0} x2={580} y2={70} progress={statefulP} tone="cyan" arrow />
+                <SvgLink x1={663} y1={0} x2={690} y2={70} progress={statefulP} tone="cyan" arrow />
                 {["FILES", "DATABASE", "CONTEXT LOG"].map((label, i) => {
                   const poisoned = frame >= stagger(poisonsCue, i, 14);
-                  const x = [30, 270, 500][i];
+                  const x = [70, 270, 470][i];
                   return (
                     <g key={label} opacity={statefulP}>
                       <rect

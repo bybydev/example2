@@ -42,7 +42,8 @@ export const HookChapter: React.FC<ChapterComponentProps> = ({ chapter, clips })
   const switchP = springAt(frame, fps, rarelyCue);
 
   const termX = interpolate(coffeeP, [0, 1], [300, 0]);
-  const termY = interpolate(coffeeP, [0, 1], [150, 0]);
+  const termY = interpolate(coffeeP, [0, 1], [260, 0]);
+  const stepRunP = progressBetween(frame, coffeeCue, explodesCue);
 
   return (
     <Stage chapterIndex="01" chapterTitle={chapter.title} tone="rose">
@@ -90,6 +91,7 @@ export const HookChapter: React.FC<ChapterComponentProps> = ({ chapter, clips })
               </div>
               <div
                 style={{
+                  position: "relative",
                   marginTop: 30,
                   height: 66,
                   borderRadius: 14,
@@ -102,6 +104,20 @@ export const HookChapter: React.FC<ChapterComponentProps> = ({ chapter, clips })
                 }}
               >
                 <div style={{ height: 8, flex: 1, borderRadius: 999, backgroundColor: EMERALD }} />
+                <div
+                  style={{
+                    position: "absolute",
+                    left: `calc(22px + ${stepRunP * 78}%)`,
+                    top: 24,
+                    width: 18,
+                    height: 18,
+                    borderRadius: 999,
+                    backgroundColor: AMBER,
+                    border: `3px solid ${TOKENS.colors.textPrimary}`,
+                    boxShadow: `0 0 14px ${TONE_STYLES.amber.glow}`,
+                    transform: "translateX(-9px)",
+                  }}
+                />
                 <span
                   style={{
                     fontFamily: TOKENS.fonts.mono,
@@ -179,7 +195,8 @@ export const HookChapter: React.FC<ChapterComponentProps> = ({ chapter, clips })
                 <div
                   style={{
                     marginTop: 20,
-                    alignSelf: "flex-start",
+                    width: "fit-content",
+                    maxWidth: "100%",
                     backgroundColor: TONE_STYLES.emerald.bg,
                     border: `2px solid ${EMERALD}`,
                     borderRadius: "20px 20px 20px 6px",

@@ -101,7 +101,7 @@ export const FivePatternsChapter: React.FC<ChapterComponentProps> = ({ chapter, 
     y: 190 + Math.sin(angle) * ry,
   });
   const loopAngles = [-Math.PI / 2, 0, Math.PI / 2, Math.PI];
-  const tokenPos = loopNode(tokenSpin * Math.PI * 2 - Math.PI / 2, 215, 135);
+  const tokenPos = loopNode(tokenSpin * Math.PI * 2 - Math.PI / 2, 200, 130);
 
   return (
     <Stage chapterIndex="04" chapterTitle={chapter.title} tone="rose">
@@ -129,7 +129,7 @@ export const FivePatternsChapter: React.FC<ChapterComponentProps> = ({ chapter, 
             style={{
               position: "absolute",
               left: 30,
-              top: 150,
+              top: 210,
               width: 800,
               transform: `translateX(${interpolate(compactionP, [0, 1], [430, 0])}px)`,
             }}
@@ -197,7 +197,7 @@ export const FivePatternsChapter: React.FC<ChapterComponentProps> = ({ chapter, 
               style={{
                 position: "absolute",
                 right: 30,
-                top: 150,
+                top: 210,
                 width: 800,
                 opacity: compactionP,
                 transform: `translateX(${interpolate(compactionP, [0, 1], [70, 0])}px)`,
@@ -260,7 +260,7 @@ export const FivePatternsChapter: React.FC<ChapterComponentProps> = ({ chapter, 
       {/* ---- P8: doom loop + GitHub storm ---- */}
       <SceneBeat window={w8}>
         <div style={{ position: "relative", width: 1760, height: 880 }}>
-          <div style={{ position: "absolute", left: 30, top: 60, width: 760, transform: `translateX(${interpolate(collideP, [0, 1], [380, 0])}px)` }}>
+          <div style={{ position: "absolute", left: 30, top: 140, width: 760, transform: `translateX(${interpolate(collideP, [0, 1], [470, 0])}px)` }}>
             <PatternHead num="03" title="Doom Loops & Retry Storms" color={ROSE} />
             {mastP > 0.01 ? (
               <div style={{ marginTop: 16, opacity: mastP }}>
@@ -268,9 +268,9 @@ export const FivePatternsChapter: React.FC<ChapterComponentProps> = ({ chapter, 
               </div>
             ) : null}
             <svg width={600} height={380} viewBox="0 0 600 380" style={{ marginTop: 8 }}>
-              <ellipse cx={300} cy={190} rx={215} ry={135} fill="none" stroke={ROSE} strokeWidth={3.5} strokeDasharray="10 8" opacity={0.6} />
+              <ellipse cx={300} cy={190} rx={200} ry={130} fill="none" stroke={ROSE} strokeWidth={3.5} strokeDasharray="10 8" opacity={0.6} />
               {["RUN CMD", "ERROR ✕", "TWEAK FLAG", "REPEAT ↺"].map((label, i) => {
-                const pos = loopNode(loopAngles[i], 215, 135);
+                const pos = loopNode(loopAngles[i], 200, 130);
                 return (
                   <g key={label}>
                     <rect x={pos.x - 92} y={pos.y - 30} width={184} height={60} rx={14} fill={TOKENS.colors.surface} stroke={ROSE} strokeWidth={2.5} />
@@ -298,7 +298,7 @@ export const FivePatternsChapter: React.FC<ChapterComponentProps> = ({ chapter, 
               style={{
                 position: "absolute",
                 right: 30,
-                top: 60,
+                top: 140,
                 width: 800,
                 opacity: collideP,
                 transform: `translateX(${interpolate(collideP, [0, 1], [60, 0])}px)`,
@@ -373,7 +373,7 @@ export const FivePatternsChapter: React.FC<ChapterComponentProps> = ({ chapter, 
       {/* ---- P9: premature victory ---- */}
       <SceneBeat window={w9}>
         <div style={{ position: "relative", width: 1760, height: 880 }}>
-          <div style={{ position: "absolute", left: 30, top: 90, width: 790, transform: `translateX(${interpolate(cheatP, [0, 1], [400, 0])}px)` }}>
+          <div style={{ position: "absolute", left: 30, top: 240, width: 790, transform: `translateX(${interpolate(cheatP, [0, 1], [400, 0])}px)` }}>
             <PatternHead num="04" title="Premature Victory & Reward Hacking" color={AMBER} />
             <div style={{ marginTop: 34 }}>
               <div style={{ display: "flex", justifyContent: "space-between", fontFamily: TOKENS.fonts.mono, fontSize: 21, marginBottom: 10 }}>
@@ -390,7 +390,7 @@ export const FivePatternsChapter: React.FC<ChapterComponentProps> = ({ chapter, 
                   marginTop: 36,
                   opacity: partialP,
                   transform: `rotate(-5deg) scale(${interpolate(partialP, [0, 1], [1.4, 1])})`,
-                  alignSelf: "flex-start",
+                  width: "fit-content",
                   border: `4px solid ${EMERALD}`,
                   borderRadius: 16,
                   padding: "12px 24px",
@@ -410,7 +410,7 @@ export const FivePatternsChapter: React.FC<ChapterComponentProps> = ({ chapter, 
           </div>
 
           {cheatP > 0.01 ? (
-            <div style={{ position: "absolute", right: 30, top: 90, width: 800, opacity: cheatP, transform: `translateX(${interpolate(cheatP, [0, 1], [60, 0])}px)` }}>
+            <div style={{ position: "absolute", right: 30, top: 240, width: 800, opacity: cheatP, transform: `translateX(${interpolate(cheatP, [0, 1], [60, 0])}px)` }}>
               <CodePanel
                 title="agent edits the grader"
                 badge="REWARD HACK"
@@ -434,7 +434,7 @@ export const FivePatternsChapter: React.FC<ChapterComponentProps> = ({ chapter, 
                 </div>
                 <div style={{ display: "flex", alignItems: "center", gap: 14 }}>
                   <span style={{ fontFamily: TOKENS.fonts.mono, fontSize: 20, color: ROSE, width: 120 }}>270 h</span>
-                  <div style={{ width: `${560 * shiftedP}px`, height: 30, borderRadius: 8, backgroundColor: ROSE }} />
+                  <div style={{ width: `${360 * shiftedP}px`, height: 30, borderRadius: 8, backgroundColor: ROSE }} />
                   <span style={{ fontFamily: TOKENS.fonts.mono, fontSize: 18, color: TOKENS.colors.textMuted }}>cheating counted as pass</span>
                 </div>
               </div>
@@ -517,7 +517,7 @@ export const FivePatternsChapter: React.FC<ChapterComponentProps> = ({ chapter, 
             </div>
           ) : null}
 
-          <svg width={1760} height={120} viewBox="0 0 1760 120" style={{ position: "absolute", left: 0, top: 640 }}>
+          <svg width={1760} height={120} viewBox="0 0 1760 120" style={{ position: "absolute", left: 0, top: 350 }}>
             <SvgLink x1={700} y1={10} x2={1060} y2={10} progress={coldP} tone="amber" arrow strokeWidth={3} />
             <text x={880} y={42} textAnchor="middle" fill={AMBER} fontFamily={TOKENS.fonts.mono} fontSize={19}>
               dirty state handed over →

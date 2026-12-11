@@ -81,39 +81,46 @@ export const RecapOutroChapter: React.FC<ChapterComponentProps> = ({ chapter, cl
                     right: 0,
                     top: i * 116,
                     height: 100,
-                    opacity: p,
-                    transform: `translateX(${interpolate(p, [0, 1], [44, 0])}px)`,
                     borderRadius: 18,
-                    backgroundColor: TOKENS.colors.surface,
-                    border: `2px solid ${tone.border}`,
+                    backgroundColor: p > 0.01 ? TOKENS.colors.surface : "rgba(255,255,255,0.02)",
+                    border: `2px solid ${p > 0.01 ? tone.border : TOKENS.colors.border}`,
                     padding: "0 28px",
                     display: "flex",
                     alignItems: "center",
-                    gap: 24,
                   }}
                 >
-                  <span
+                  <div
                     style={{
-                      fontFamily: TOKENS.fonts.mono,
-                      fontSize: 26,
-                      fontWeight: 900,
-                      color: TOKENS.colors.background,
-                      backgroundColor: tone.main,
-                      borderRadius: 12,
-                      padding: "6px 14px",
-                      flexShrink: 0,
+                      display: "flex",
+                      alignItems: "center",
+                      gap: 24,
+                      opacity: p,
+                      transform: `translateX(${interpolate(p, [0, 1], [44, 0])}px)`,
                     }}
                   >
-                    L{i + 1}
-                  </span>
-                  <span>
-                    <span style={{ display: "block", fontFamily: TOKENS.fonts.display, fontSize: 30, fontWeight: 800, color: TOKENS.colors.textPrimary }}>
-                      {row.title}
+                    <span
+                      style={{
+                        fontFamily: TOKENS.fonts.mono,
+                        fontSize: 26,
+                        fontWeight: 900,
+                        color: TOKENS.colors.background,
+                        backgroundColor: tone.main,
+                        borderRadius: 12,
+                        padding: "6px 14px",
+                        flexShrink: 0,
+                      }}
+                    >
+                      L{i + 1}
                     </span>
-                    <span style={{ display: "block", fontFamily: TOKENS.fonts.mono, fontSize: 19, color: TOKENS.colors.textSecondary, marginTop: 4 }}>
-                      {row.detail}
+                    <span>
+                      <span style={{ display: "block", fontFamily: TOKENS.fonts.display, fontSize: 30, fontWeight: 800, color: TOKENS.colors.textPrimary }}>
+                        {row.title}
+                      </span>
+                      <span style={{ display: "block", fontFamily: TOKENS.fonts.mono, fontSize: 19, color: TOKENS.colors.textSecondary, marginTop: 4 }}>
+                        {row.detail}
+                      </span>
                     </span>
-                  </span>
+                  </div>
                 </div>
               );
             })}

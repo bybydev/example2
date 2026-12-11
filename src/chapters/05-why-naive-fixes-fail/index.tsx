@@ -11,7 +11,7 @@ import {
   stagger,
 } from "../../ui/motion";
 import { Card, MeterBar, Pill, SceneBeat, StackedBar } from "../../ui/primitives";
-import { SvgLink, SvgPathDraw } from "../../ui/diagrams";
+import { CodePanel, SvgLink, SvgPathDraw } from "../../ui/diagrams";
 import { Stage } from "../../ui/Stage";
 import type { ChapterComponentProps } from "../index";
 
@@ -121,6 +121,22 @@ export const NaiveFixesChapter: React.FC<ChapterComponentProps> = ({ chapter, cl
                     reflection loop ↺ same agent, same blind spot
                   </div>
                 </Card>
+                <div style={{ marginTop: 22, opacity: reflectionP, transform: `translateY(${interpolate(reflectionP, [0, 1], [24, 0])}px)` }}>
+                  <CodePanel
+                    title="frontier judge · scanning the trace"
+                    badge="100 STEPS"
+                    tone="amber"
+                    lines={[
+                      { text: "  step 001 · read repo ✓", tone: "neutral" },
+                      { text: "  step 018 · assumption: schema v1", tone: "amber", highlight: true },
+                      { text: "  step 042 · migration applied", tone: "neutral" },
+                      { text: "  step 077 · tests still green?", tone: "neutral" },
+                      { text: "  step 100 · “done” declared", tone: "neutral" },
+                    ]}
+                    revealProgress={reflectionP}
+                    fontSize={19}
+                  />
+                </div>
               </div>
             ) : null}
           </div>

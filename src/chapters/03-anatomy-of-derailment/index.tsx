@@ -5,6 +5,7 @@ import { TOKENS, TONE_STYLES } from "../../theme/tokens";
 import {
   clipRange,
   cueFrame,
+  fadeIn,
   progressBetween,
   sceneWindow,
   springAt,
@@ -80,7 +81,7 @@ export const AnatomyChapter: React.FC<ChapterComponentProps> = ({ chapter, clips
   const jumpedP = progressBetween(frame, jumpedCue, jumpedCue + 40);
   const sweRoseP = progressBetween(frame, stickinessCue + 6, stickinessCue + 46);
   const meterP = progressBetween(frame, plowingCue, plowingCue + 60);
-  const badgeX = interpolate(stickP, [0, 1], [0, -560]);
+  const badgeX = interpolate(stickP, [0, 1], [0, -380]);
   const badgeY = interpolate(stickP, [0, 1], [0, -120]);
   const badgeScale = interpolate(stickP, [0, 1], [1, 0.82]);
 
@@ -174,17 +175,17 @@ export const AnatomyChapter: React.FC<ChapterComponentProps> = ({ chapter, clips
               <div style={{ position: "absolute", left: 250, top: 330, fontFamily: TOKENS.fonts.display, fontSize: 28, fontWeight: 800, color: TOKENS.colors.textPrimary }}>
                 SWE tasks
               </div>
-              <div style={{ position: "absolute", left: 900, top: 330, fontFamily: TOKENS.fonts.display, fontSize: 28, fontWeight: 800, color: TOKENS.colors.textPrimary }}>
+              <div style={{ position: "absolute", left: 880, top: 330, fontFamily: TOKENS.fonts.display, fontSize: 28, fontWeight: 800, color: TOKENS.colors.textPrimary }}>
                 Computer use
               </div>
               <VBar left={250} height={28} color={EMERALD} topLabel="3.0%" bottomLabel="after a clean step" />
               <VBar left={430} height={Math.max(4, 330 * sweRoseP)} color={ROSE} topLabel="40.4%" bottomLabel="after one mistake" />
-              <div style={{ position: "absolute", left: 600, bottom: 470, fontFamily: TOKENS.fonts.mono, fontSize: 30, fontWeight: 900, color: ROSE, opacity: sweRoseP }}>
+              <div style={{ position: "absolute", left: 600, bottom: 470, fontFamily: TOKENS.fonts.mono, fontSize: 30, fontWeight: 900, color: ROSE, opacity: sweRoseP * (0.6 + 0.4 * Math.abs(Math.sin(frame / 13))) }}>
                 13.5×
               </div>
               <VBar left={900} height={44} color={EMERALD} topLabel="5.3%" bottomLabel="after a clean move" />
-              <VBar left={1080} height={Math.max(4, 480 * jumpedP)} color={ROSE} topLabel="58.1%" bottomLabel="right after a failure" />
-              <div style={{ position: "absolute", left: 1260, bottom: 510, fontFamily: TOKENS.fonts.mono, fontSize: 30, fontWeight: 900, color: ROSE, opacity: jumpedP }}>
+              <VBar left={1090} height={Math.max(4, 480 * jumpedP)} color={ROSE} topLabel="58.1%" bottomLabel="right after a failure" />
+              <div style={{ position: "absolute", left: 1270, bottom: 510, fontFamily: TOKENS.fonts.mono, fontSize: 30, fontWeight: 900, color: ROSE, opacity: jumpedP * (0.6 + 0.4 * Math.abs(Math.sin(frame / 13))) }}>
                 11×
               </div>
               <div style={{ position: "absolute", left: 200, right: 200, bottom: 252, height: 2, backgroundColor: TOKENS.colors.borderStrong }} />
@@ -236,7 +237,7 @@ export const AnatomyChapter: React.FC<ChapterComponentProps> = ({ chapter, clips
               <g opacity={medianP}>
                 <line x1={120 + 1580 * 0.18} y1={255} x2={120 + 1580 * 0.18} y2={340} stroke={AMBER} strokeWidth={4} />
                 <polygon points={`${120 + 1580 * 0.18 - 13},340 ${120 + 1580 * 0.18 + 13},340 ${120 + 1580 * 0.18},366`} fill={AMBER} />
-                <text x={120 + 1580 * 0.18} y={398} textAnchor="middle" fill={AMBER} fontFamily={TOKENS.fonts.mono} fontSize={23} fontWeight={800}>
+                <text x={120 + 1580 * 0.18 - 24} y={344} textAnchor="end" fill={AMBER} fontFamily={TOKENS.fonts.mono} fontSize={23} fontWeight={800}>
                   ORIGIN FAULT · 18% (MEDIAN)
                 </text>
               </g>
@@ -266,8 +267,24 @@ export const AnatomyChapter: React.FC<ChapterComponentProps> = ({ chapter, clips
             ) : null}
           </svg>
 
+          {/* connector from origin pin down to the cracked stack */}
+          <svg width={1760} height={880} viewBox="0 0 1760 880" style={{ position: "absolute", inset: 0 }}>
+            {crackedP > 0.01 ? (
+              <line
+                x1={120 + 1580 * 0.18}
+                y1={516}
+                x2={470}
+                y2={780}
+                stroke={AMBER}
+                strokeWidth={3}
+                strokeDasharray="9 8"
+                opacity={crackedP * 0.8}
+              />
+            ) : null}
+          </svg>
+
           {/* cracked foundation + stacked blocks */}
-          <div style={{ position: "absolute", left: 300, bottom: 120, width: 340 }}>
+          <div style={{ position: "absolute", left: 300, bottom: 24, width: 340 }}>
             <div style={{ display: "flex", flexDirection: "column-reverse", alignItems: "center", gap: 10 }}>
               <div
                 style={{
@@ -289,7 +306,7 @@ export const AnatomyChapter: React.FC<ChapterComponentProps> = ({ chapter, clips
               </div>
               {(crackedP > 0.01) &&
                 (["plausible code", "migration", "workarounds"] as const).map((label, i) => {
-                  const p = springAt(frame, fps, stagger(crackedCue + 4, i, 8));
+                  const p = fadeIn(frame, stagger(crackedCue, i, 6), 10);
                   return (
                     <div
                       key={label}
