@@ -1,0 +1,1170 @@
+{
+  "audio": "011.most-teams-try.mp3",
+  "paragraph": 11,
+  "text": "Most teams try to fix these derailments with two intuitive patches. First, they add a reflection prompt telling the agent to double check its own work, or they drop in a separate judge model to inspect the transcript. Surprisingly, both struggle badly on long trajectories. In the Traverse benchmark, even top frontier judges correctly pinpointed the exact first mistake in less than one third of complex coding runs, scoring around twenty seven to thirty two percent. Reading a sprawling hundred step trace and spotting the single quiet assumption that poisoned everything downstream turns out to be dramatically harder than writing the next line of code.",
+  "transcript": "Most teams try to fix these derailments with two intuitive patches. First, they add a reflection prompt telling the agent to double-check its own work, or they drop in a separate judge model to inspect the transcript. Surprisingly, both struggle badly on long trajectories. In the Traverse benchmark, even top Frontier judges correctly pinpointed the exact first mistake in less than one-third of complex coding runs, scoring around 27 to 32%. Reading a sprawling 100-step trace and spotting the single quiet assumption that poisoned everything downstream turns out to be dramatically harder than writing the next line of code.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 1
+    }
+  ],
+  "duration": 32.04,
+  "failed_words": 1,
+  "failures": [
+    {
+      "index": 79,
+      "word": "hundred",
+      "match": "approx",
+      "heard": "100",
+      "start": 25.22
+    }
+  ],
+  "extra_heard": [],
+  "words": [
+    {
+      "word": "Most",
+      "start": 0.0,
+      "end": 0.54,
+      "match": "exact"
+    },
+    {
+      "word": "teams",
+      "start": 0.54,
+      "end": 0.82,
+      "match": "exact"
+    },
+    {
+      "word": "try",
+      "start": 0.82,
+      "end": 0.96,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 0.96,
+      "end": 1.1,
+      "match": "exact"
+    },
+    {
+      "word": "fix",
+      "start": 1.1,
+      "end": 1.32,
+      "match": "exact"
+    },
+    {
+      "word": "these",
+      "start": 1.32,
+      "end": 1.5,
+      "match": "exact"
+    },
+    {
+      "word": "derailments",
+      "start": 1.5,
+      "end": 2.0,
+      "match": "exact"
+    },
+    {
+      "word": "with",
+      "start": 2.0,
+      "end": 2.22,
+      "match": "exact"
+    },
+    {
+      "word": "two",
+      "start": 2.22,
+      "end": 2.46,
+      "match": "exact"
+    },
+    {
+      "word": "intuitive",
+      "start": 2.46,
+      "end": 2.88,
+      "match": "exact"
+    },
+    {
+      "word": "patches.",
+      "start": 2.88,
+      "end": 3.22,
+      "match": "exact"
+    },
+    {
+      "word": "First,",
+      "start": 3.82,
+      "end": 4.34,
+      "match": "exact"
+    },
+    {
+      "word": "they",
+      "start": 4.58,
+      "end": 4.84,
+      "match": "exact"
+    },
+    {
+      "word": "add",
+      "start": 4.84,
+      "end": 4.98,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 4.98,
+      "end": 5.08,
+      "match": "exact"
+    },
+    {
+      "word": "reflection",
+      "start": 5.08,
+      "end": 5.34,
+      "match": "exact"
+    },
+    {
+      "word": "prompt",
+      "start": 5.34,
+      "end": 5.74,
+      "match": "exact"
+    },
+    {
+      "word": "telling",
+      "start": 5.74,
+      "end": 6.16,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 6.16,
+      "end": 6.36,
+      "match": "exact"
+    },
+    {
+      "word": "agent",
+      "start": 6.36,
+      "end": 6.62,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 6.62,
+      "end": 6.78,
+      "match": "exact"
+    },
+    {
+      "word": "double",
+      "start": 6.78,
+      "end": 7.02,
+      "match": "exact"
+    },
+    {
+      "word": "check",
+      "start": 7.02,
+      "end": 7.18,
+      "match": "exact"
+    },
+    {
+      "word": "its",
+      "start": 7.18,
+      "end": 7.34,
+      "match": "exact"
+    },
+    {
+      "word": "own",
+      "start": 7.34,
+      "end": 7.52,
+      "match": "exact"
+    },
+    {
+      "word": "work,",
+      "start": 7.52,
+      "end": 7.78,
+      "match": "exact"
+    },
+    {
+      "word": "or",
+      "start": 7.92,
+      "end": 8.26,
+      "match": "exact"
+    },
+    {
+      "word": "they",
+      "start": 8.26,
+      "end": 8.36,
+      "match": "exact"
+    },
+    {
+      "word": "drop",
+      "start": 8.36,
+      "end": 8.58,
+      "match": "exact"
+    },
+    {
+      "word": "in",
+      "start": 8.58,
+      "end": 8.72,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 8.72,
+      "end": 8.82,
+      "match": "exact"
+    },
+    {
+      "word": "separate",
+      "start": 8.82,
+      "end": 9.06,
+      "match": "exact"
+    },
+    {
+      "word": "judge",
+      "start": 9.06,
+      "end": 9.28,
+      "match": "exact"
+    },
+    {
+      "word": "model",
+      "start": 9.28,
+      "end": 9.52,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 9.52,
+      "end": 9.78,
+      "match": "exact"
+    },
+    {
+      "word": "inspect",
+      "start": 9.78,
+      "end": 10.06,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 10.06,
+      "end": 10.28,
+      "match": "exact"
+    },
+    {
+      "word": "transcript.",
+      "start": 10.28,
+      "end": 10.6,
+      "match": "exact"
+    },
+    {
+      "word": "Surprisingly,",
+      "start": 11.34,
+      "end": 11.86,
+      "match": "exact"
+    },
+    {
+      "word": "both",
+      "start": 12.14,
+      "end": 12.38,
+      "match": "exact"
+    },
+    {
+      "word": "struggle",
+      "start": 12.38,
+      "end": 12.66,
+      "match": "exact"
+    },
+    {
+      "word": "badly",
+      "start": 12.66,
+      "end": 12.94,
+      "match": "exact"
+    },
+    {
+      "word": "on",
+      "start": 12.94,
+      "end": 13.18,
+      "match": "exact"
+    },
+    {
+      "word": "long",
+      "start": 13.18,
+      "end": 13.4,
+      "match": "exact"
+    },
+    {
+      "word": "trajectories.",
+      "start": 13.4,
+      "end": 13.96,
+      "match": "exact"
+    },
+    {
+      "word": "In",
+      "start": 14.22,
+      "end": 14.58,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 14.58,
+      "end": 14.66,
+      "match": "exact"
+    },
+    {
+      "word": "Traverse",
+      "start": 14.66,
+      "end": 14.92,
+      "match": "exact"
+    },
+    {
+      "word": "benchmark,",
+      "start": 14.92,
+      "end": 15.18,
+      "match": "exact"
+    },
+    {
+      "word": "even",
+      "start": 15.58,
+      "end": 15.78,
+      "match": "exact"
+    },
+    {
+      "word": "top",
+      "start": 15.78,
+      "end": 16.06,
+      "match": "exact"
+    },
+    {
+      "word": "frontier",
+      "start": 16.06,
+      "end": 16.42,
+      "match": "exact"
+    },
+    {
+      "word": "judges",
+      "start": 16.42,
+      "end": 16.64,
+      "match": "exact"
+    },
+    {
+      "word": "correctly",
+      "start": 16.64,
+      "end": 17.06,
+      "match": "exact"
+    },
+    {
+      "word": "pinpointed",
+      "start": 17.06,
+      "end": 17.78,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 17.78,
+      "end": 17.88,
+      "match": "exact"
+    },
+    {
+      "word": "exact",
+      "start": 17.88,
+      "end": 18.08,
+      "match": "exact"
+    },
+    {
+      "word": "first",
+      "start": 18.08,
+      "end": 18.5,
+      "match": "exact"
+    },
+    {
+      "word": "mistake",
+      "start": 18.5,
+      "end": 18.96,
+      "match": "exact"
+    },
+    {
+      "word": "in",
+      "start": 18.96,
+      "end": 19.22,
+      "match": "exact"
+    },
+    {
+      "word": "less",
+      "start": 19.22,
+      "end": 19.34,
+      "match": "exact"
+    },
+    {
+      "word": "than",
+      "start": 19.34,
+      "end": 19.52,
+      "match": "exact"
+    },
+    {
+      "word": "one",
+      "start": 19.52,
+      "end": 19.76,
+      "match": "exact"
+    },
+    {
+      "word": "third",
+      "start": 19.76,
+      "end": 20.02,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 20.02,
+      "end": 20.2,
+      "match": "exact"
+    },
+    {
+      "word": "complex",
+      "start": 20.2,
+      "end": 20.52,
+      "match": "exact"
+    },
+    {
+      "word": "coding",
+      "start": 20.52,
+      "end": 20.82,
+      "match": "exact"
+    },
+    {
+      "word": "runs,",
+      "start": 20.82,
+      "end": 21.06,
+      "match": "exact"
+    },
+    {
+      "word": "scoring",
+      "start": 21.32,
+      "end": 21.78,
+      "match": "exact"
+    },
+    {
+      "word": "around",
+      "start": 21.78,
+      "end": 22.04,
+      "match": "exact"
+    },
+    {
+      "word": "twenty",
+      "start": 22.04,
+      "end": 22.28,
+      "match": "exact"
+    },
+    {
+      "word": "seven",
+      "start": 22.28,
+      "end": 22.4,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 22.4,
+      "end": 22.8,
+      "match": "exact"
+    },
+    {
+      "word": "thirty",
+      "start": 22.8,
+      "end": 23.04,
+      "match": "exact"
+    },
+    {
+      "word": "two",
+      "start": 23.04,
+      "end": 23.16,
+      "match": "exact"
+    },
+    {
+      "word": "percent.",
+      "start": 23.16,
+      "end": 23.52,
+      "match": "exact"
+    },
+    {
+      "word": "Reading",
+      "start": 24.16,
+      "end": 24.64,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 24.64,
+      "end": 24.82,
+      "match": "exact"
+    },
+    {
+      "word": "sprawling",
+      "start": 24.82,
+      "end": 25.22,
+      "match": "exact"
+    },
+    {
+      "word": "hundred",
+      "start": 25.22,
+      "end": 25.38,
+      "match": "approx",
+      "heard": "100"
+    },
+    {
+      "word": "step",
+      "start": 25.38,
+      "end": 25.64,
+      "match": "exact"
+    },
+    {
+      "word": "trace",
+      "start": 25.64,
+      "end": 25.9,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 25.9,
+      "end": 26.16,
+      "match": "exact"
+    },
+    {
+      "word": "spotting",
+      "start": 26.16,
+      "end": 26.52,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 26.52,
+      "end": 26.6,
+      "match": "exact"
+    },
+    {
+      "word": "single",
+      "start": 26.6,
+      "end": 26.82,
+      "match": "exact"
+    },
+    {
+      "word": "quiet",
+      "start": 26.82,
+      "end": 27.08,
+      "match": "exact"
+    },
+    {
+      "word": "assumption",
+      "start": 27.08,
+      "end": 27.38,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 27.38,
+      "end": 27.76,
+      "match": "exact"
+    },
+    {
+      "word": "poisoned",
+      "start": 27.76,
+      "end": 28.04,
+      "match": "exact"
+    },
+    {
+      "word": "everything",
+      "start": 28.04,
+      "end": 28.4,
+      "match": "exact"
+    },
+    {
+      "word": "downstream",
+      "start": 28.4,
+      "end": 28.86,
+      "match": "exact"
+    },
+    {
+      "word": "turns",
+      "start": 28.86,
+      "end": 29.36,
+      "match": "exact"
+    },
+    {
+      "word": "out",
+      "start": 29.36,
+      "end": 29.52,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 29.52,
+      "end": 29.66,
+      "match": "exact"
+    },
+    {
+      "word": "be",
+      "start": 29.66,
+      "end": 29.74,
+      "match": "exact"
+    },
+    {
+      "word": "dramatically",
+      "start": 29.74,
+      "end": 30.02,
+      "match": "exact"
+    },
+    {
+      "word": "harder",
+      "start": 30.02,
+      "end": 30.44,
+      "match": "exact"
+    },
+    {
+      "word": "than",
+      "start": 30.44,
+      "end": 30.66,
+      "match": "exact"
+    },
+    {
+      "word": "writing",
+      "start": 30.66,
+      "end": 30.88,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 30.88,
+      "end": 31.02,
+      "match": "exact"
+    },
+    {
+      "word": "next",
+      "start": 31.02,
+      "end": 31.18,
+      "match": "exact"
+    },
+    {
+      "word": "line",
+      "start": 31.18,
+      "end": 31.34,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 31.34,
+      "end": 31.46,
+      "match": "exact"
+    },
+    {
+      "word": "code.",
+      "start": 31.46,
+      "end": 31.64,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "Most",
+      "start": 0.0,
+      "end": 0.54
+    },
+    {
+      "word": "teams",
+      "start": 0.54,
+      "end": 0.82
+    },
+    {
+      "word": "try",
+      "start": 0.82,
+      "end": 0.96
+    },
+    {
+      "word": "to",
+      "start": 0.96,
+      "end": 1.1
+    },
+    {
+      "word": "fix",
+      "start": 1.1,
+      "end": 1.32
+    },
+    {
+      "word": "these",
+      "start": 1.32,
+      "end": 1.5
+    },
+    {
+      "word": "derailments",
+      "start": 1.5,
+      "end": 2.0
+    },
+    {
+      "word": "with",
+      "start": 2.0,
+      "end": 2.22
+    },
+    {
+      "word": "two",
+      "start": 2.22,
+      "end": 2.46
+    },
+    {
+      "word": "intuitive",
+      "start": 2.46,
+      "end": 2.88
+    },
+    {
+      "word": "patches.",
+      "start": 2.88,
+      "end": 3.22
+    },
+    {
+      "word": "First,",
+      "start": 3.82,
+      "end": 4.34
+    },
+    {
+      "word": "they",
+      "start": 4.58,
+      "end": 4.84
+    },
+    {
+      "word": "add",
+      "start": 4.84,
+      "end": 4.98
+    },
+    {
+      "word": "a",
+      "start": 4.98,
+      "end": 5.08
+    },
+    {
+      "word": "reflection",
+      "start": 5.08,
+      "end": 5.34
+    },
+    {
+      "word": "prompt",
+      "start": 5.34,
+      "end": 5.74
+    },
+    {
+      "word": "telling",
+      "start": 5.74,
+      "end": 6.16
+    },
+    {
+      "word": "the",
+      "start": 6.16,
+      "end": 6.36
+    },
+    {
+      "word": "agent",
+      "start": 6.36,
+      "end": 6.62
+    },
+    {
+      "word": "to",
+      "start": 6.62,
+      "end": 6.78
+    },
+    {
+      "word": "double",
+      "start": 6.78,
+      "end": 7.02
+    },
+    {
+      "word": "-check",
+      "start": 7.02,
+      "end": 7.18
+    },
+    {
+      "word": "its",
+      "start": 7.18,
+      "end": 7.34
+    },
+    {
+      "word": "own",
+      "start": 7.34,
+      "end": 7.52
+    },
+    {
+      "word": "work,",
+      "start": 7.52,
+      "end": 7.78
+    },
+    {
+      "word": "or",
+      "start": 7.92,
+      "end": 8.26
+    },
+    {
+      "word": "they",
+      "start": 8.26,
+      "end": 8.36
+    },
+    {
+      "word": "drop",
+      "start": 8.36,
+      "end": 8.58
+    },
+    {
+      "word": "in",
+      "start": 8.58,
+      "end": 8.72
+    },
+    {
+      "word": "a",
+      "start": 8.72,
+      "end": 8.82
+    },
+    {
+      "word": "separate",
+      "start": 8.82,
+      "end": 9.06
+    },
+    {
+      "word": "judge",
+      "start": 9.06,
+      "end": 9.28
+    },
+    {
+      "word": "model",
+      "start": 9.28,
+      "end": 9.52
+    },
+    {
+      "word": "to",
+      "start": 9.52,
+      "end": 9.78
+    },
+    {
+      "word": "inspect",
+      "start": 9.78,
+      "end": 10.06
+    },
+    {
+      "word": "the",
+      "start": 10.06,
+      "end": 10.28
+    },
+    {
+      "word": "transcript.",
+      "start": 10.28,
+      "end": 10.6
+    },
+    {
+      "word": "Surprisingly,",
+      "start": 11.34,
+      "end": 11.86
+    },
+    {
+      "word": "both",
+      "start": 12.14,
+      "end": 12.38
+    },
+    {
+      "word": "struggle",
+      "start": 12.38,
+      "end": 12.66
+    },
+    {
+      "word": "badly",
+      "start": 12.66,
+      "end": 12.94
+    },
+    {
+      "word": "on",
+      "start": 12.94,
+      "end": 13.18
+    },
+    {
+      "word": "long",
+      "start": 13.18,
+      "end": 13.4
+    },
+    {
+      "word": "trajectories.",
+      "start": 13.4,
+      "end": 13.96
+    },
+    {
+      "word": "In",
+      "start": 14.22,
+      "end": 14.58
+    },
+    {
+      "word": "the",
+      "start": 14.58,
+      "end": 14.66
+    },
+    {
+      "word": "Traverse",
+      "start": 14.66,
+      "end": 14.92
+    },
+    {
+      "word": "benchmark,",
+      "start": 14.92,
+      "end": 15.18
+    },
+    {
+      "word": "even",
+      "start": 15.58,
+      "end": 15.78
+    },
+    {
+      "word": "top",
+      "start": 15.78,
+      "end": 16.06
+    },
+    {
+      "word": "Frontier",
+      "start": 16.06,
+      "end": 16.42
+    },
+    {
+      "word": "judges",
+      "start": 16.42,
+      "end": 16.64
+    },
+    {
+      "word": "correctly",
+      "start": 16.64,
+      "end": 17.06
+    },
+    {
+      "word": "pinpointed",
+      "start": 17.06,
+      "end": 17.78
+    },
+    {
+      "word": "the",
+      "start": 17.78,
+      "end": 17.88
+    },
+    {
+      "word": "exact",
+      "start": 17.88,
+      "end": 18.08
+    },
+    {
+      "word": "first",
+      "start": 18.08,
+      "end": 18.5
+    },
+    {
+      "word": "mistake",
+      "start": 18.5,
+      "end": 18.96
+    },
+    {
+      "word": "in",
+      "start": 18.96,
+      "end": 19.22
+    },
+    {
+      "word": "less",
+      "start": 19.22,
+      "end": 19.34
+    },
+    {
+      "word": "than",
+      "start": 19.34,
+      "end": 19.52
+    },
+    {
+      "word": "one",
+      "start": 19.52,
+      "end": 19.76
+    },
+    {
+      "word": "-third",
+      "start": 19.76,
+      "end": 20.02
+    },
+    {
+      "word": "of",
+      "start": 20.02,
+      "end": 20.2
+    },
+    {
+      "word": "complex",
+      "start": 20.2,
+      "end": 20.52
+    },
+    {
+      "word": "coding",
+      "start": 20.52,
+      "end": 20.82
+    },
+    {
+      "word": "runs,",
+      "start": 20.82,
+      "end": 21.06
+    },
+    {
+      "word": "scoring",
+      "start": 21.32,
+      "end": 21.78
+    },
+    {
+      "word": "around",
+      "start": 21.78,
+      "end": 22.04
+    },
+    {
+      "word": "27",
+      "start": 22.04,
+      "end": 22.4
+    },
+    {
+      "word": "to",
+      "start": 22.4,
+      "end": 22.8
+    },
+    {
+      "word": "32%.",
+      "start": 22.8,
+      "end": 23.52
+    },
+    {
+      "word": "Reading",
+      "start": 24.16,
+      "end": 24.64
+    },
+    {
+      "word": "a",
+      "start": 24.64,
+      "end": 24.82
+    },
+    {
+      "word": "sprawling",
+      "start": 24.82,
+      "end": 25.22
+    },
+    {
+      "word": "100",
+      "start": 25.22,
+      "end": 25.38
+    },
+    {
+      "word": "-step",
+      "start": 25.38,
+      "end": 25.64
+    },
+    {
+      "word": "trace",
+      "start": 25.64,
+      "end": 25.9
+    },
+    {
+      "word": "and",
+      "start": 25.9,
+      "end": 26.16
+    },
+    {
+      "word": "spotting",
+      "start": 26.16,
+      "end": 26.52
+    },
+    {
+      "word": "the",
+      "start": 26.52,
+      "end": 26.6
+    },
+    {
+      "word": "single",
+      "start": 26.6,
+      "end": 26.82
+    },
+    {
+      "word": "quiet",
+      "start": 26.82,
+      "end": 27.08
+    },
+    {
+      "word": "assumption",
+      "start": 27.08,
+      "end": 27.38
+    },
+    {
+      "word": "that",
+      "start": 27.38,
+      "end": 27.76
+    },
+    {
+      "word": "poisoned",
+      "start": 27.76,
+      "end": 28.04
+    },
+    {
+      "word": "everything",
+      "start": 28.04,
+      "end": 28.4
+    },
+    {
+      "word": "downstream",
+      "start": 28.4,
+      "end": 28.86
+    },
+    {
+      "word": "turns",
+      "start": 28.86,
+      "end": 29.36
+    },
+    {
+      "word": "out",
+      "start": 29.36,
+      "end": 29.52
+    },
+    {
+      "word": "to",
+      "start": 29.52,
+      "end": 29.66
+    },
+    {
+      "word": "be",
+      "start": 29.66,
+      "end": 29.74
+    },
+    {
+      "word": "dramatically",
+      "start": 29.74,
+      "end": 30.02
+    },
+    {
+      "word": "harder",
+      "start": 30.02,
+      "end": 30.44
+    },
+    {
+      "word": "than",
+      "start": 30.44,
+      "end": 30.66
+    },
+    {
+      "word": "writing",
+      "start": 30.66,
+      "end": 30.88
+    },
+    {
+      "word": "the",
+      "start": 30.88,
+      "end": 31.02
+    },
+    {
+      "word": "next",
+      "start": 31.02,
+      "end": 31.18
+    },
+    {
+      "word": "line",
+      "start": 31.18,
+      "end": 31.34
+    },
+    {
+      "word": "of",
+      "start": 31.34,
+      "end": 31.46
+    },
+    {
+      "word": "code.",
+      "start": 31.46,
+      "end": 31.64
+    }
+  ]
+}

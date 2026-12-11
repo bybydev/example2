@@ -1,0 +1,1147 @@
+{
+  "audio": "002.if-you-follow.mp3",
+  "paragraph": 2,
+  "text": "If you follow recent AI benchmarks, that fragility can feel surprising. Evaluations from Metr show frontier models now hitting a twelve hour time horizon on software engineering tasks. The catch sits inside the fine print. That headline number measures a fifty percent success rate, meaning a coin flip on a long assignment. Raise the reliability bar to eighty percent, which still fails one job in five, and that usable window collapses down to ninety minutes. Add realistic workplace messiness like ambiguous tickets or quirky legacy setups, and endurance drops nearly in half again. Public leaderboards celebrate peak sprints, not dependable production marathons.",
+  "transcript": "If you follow recent AI benchmarks, that fragility can feel surprising. Evaluations from METER show frontier models now hitting a 12-hour time horizon on software engineering tasks. The catch sits inside the fine print. That headline number measures a 50% success rate, meaning a coin flip on a long assignment. Raise the reliability bar to 80%, which still fails one job in five, and that usable window collapses down to 90 minutes. Add realistic workplace messiness like ambiguous tickets or quirky legacy setups, and endurance drops nearly in half again. Public leaderboards celebrate peak sprints, not dependable production marathons.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 1
+    }
+  ],
+  "duration": 34.76,
+  "failed_words": 1,
+  "failures": [
+    {
+      "index": 13,
+      "word": "Metr",
+      "match": "approx",
+      "heard": "METER",
+      "start": 4.9
+    }
+  ],
+  "extra_heard": [],
+  "words": [
+    {
+      "word": "If",
+      "start": 0.0,
+      "end": 0.28,
+      "match": "exact"
+    },
+    {
+      "word": "you",
+      "start": 0.28,
+      "end": 0.38,
+      "match": "exact"
+    },
+    {
+      "word": "follow",
+      "start": 0.38,
+      "end": 0.58,
+      "match": "exact"
+    },
+    {
+      "word": "recent",
+      "start": 0.58,
+      "end": 0.88,
+      "match": "exact"
+    },
+    {
+      "word": "AI",
+      "start": 0.88,
+      "end": 1.14,
+      "match": "exact"
+    },
+    {
+      "word": "benchmarks,",
+      "start": 1.14,
+      "end": 1.54,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 1.92,
+      "end": 2.14,
+      "match": "exact"
+    },
+    {
+      "word": "fragility",
+      "start": 2.14,
+      "end": 2.62,
+      "match": "exact"
+    },
+    {
+      "word": "can",
+      "start": 2.62,
+      "end": 2.8,
+      "match": "exact"
+    },
+    {
+      "word": "feel",
+      "start": 2.8,
+      "end": 2.96,
+      "match": "exact"
+    },
+    {
+      "word": "surprising.",
+      "start": 2.96,
+      "end": 3.38,
+      "match": "exact"
+    },
+    {
+      "word": "Evaluations",
+      "start": 4.16,
+      "end": 4.68,
+      "match": "exact"
+    },
+    {
+      "word": "from",
+      "start": 4.68,
+      "end": 4.9,
+      "match": "exact"
+    },
+    {
+      "word": "Metr",
+      "start": 4.9,
+      "end": 5.16,
+      "match": "approx",
+      "heard": "METER"
+    },
+    {
+      "word": "show",
+      "start": 5.16,
+      "end": 5.32,
+      "match": "exact"
+    },
+    {
+      "word": "frontier",
+      "start": 5.32,
+      "end": 5.72,
+      "match": "exact"
+    },
+    {
+      "word": "models",
+      "start": 5.72,
+      "end": 6.04,
+      "match": "exact"
+    },
+    {
+      "word": "now",
+      "start": 6.04,
+      "end": 6.38,
+      "match": "exact"
+    },
+    {
+      "word": "hitting",
+      "start": 6.38,
+      "end": 6.58,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 6.58,
+      "end": 6.74,
+      "match": "exact"
+    },
+    {
+      "word": "twelve",
+      "start": 6.74,
+      "end": 6.92,
+      "match": "exact"
+    },
+    {
+      "word": "hour",
+      "start": 6.92,
+      "end": 7.18,
+      "match": "exact"
+    },
+    {
+      "word": "time",
+      "start": 7.18,
+      "end": 7.34,
+      "match": "exact"
+    },
+    {
+      "word": "horizon",
+      "start": 7.34,
+      "end": 7.7,
+      "match": "exact"
+    },
+    {
+      "word": "on",
+      "start": 7.7,
+      "end": 7.96,
+      "match": "exact"
+    },
+    {
+      "word": "software",
+      "start": 7.96,
+      "end": 8.26,
+      "match": "exact"
+    },
+    {
+      "word": "engineering",
+      "start": 8.26,
+      "end": 8.5,
+      "match": "exact"
+    },
+    {
+      "word": "tasks.",
+      "start": 8.5,
+      "end": 8.94,
+      "match": "exact"
+    },
+    {
+      "word": "The",
+      "start": 9.3,
+      "end": 9.66,
+      "match": "exact"
+    },
+    {
+      "word": "catch",
+      "start": 9.66,
+      "end": 9.88,
+      "match": "exact"
+    },
+    {
+      "word": "sits",
+      "start": 9.88,
+      "end": 10.16,
+      "match": "exact"
+    },
+    {
+      "word": "inside",
+      "start": 10.16,
+      "end": 10.54,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 10.54,
+      "end": 10.72,
+      "match": "exact"
+    },
+    {
+      "word": "fine",
+      "start": 10.72,
+      "end": 10.9,
+      "match": "exact"
+    },
+    {
+      "word": "print.",
+      "start": 10.9,
+      "end": 11.1,
+      "match": "exact"
+    },
+    {
+      "word": "That",
+      "start": 11.42,
+      "end": 11.94,
+      "match": "exact"
+    },
+    {
+      "word": "headline",
+      "start": 11.94,
+      "end": 12.24,
+      "match": "exact"
+    },
+    {
+      "word": "number",
+      "start": 12.24,
+      "end": 12.52,
+      "match": "exact"
+    },
+    {
+      "word": "measures",
+      "start": 12.52,
+      "end": 12.9,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 12.9,
+      "end": 13.06,
+      "match": "exact"
+    },
+    {
+      "word": "fifty",
+      "start": 13.06,
+      "end": 13.32,
+      "match": "exact"
+    },
+    {
+      "word": "percent",
+      "start": 13.32,
+      "end": 13.54,
+      "match": "exact"
+    },
+    {
+      "word": "success",
+      "start": 13.54,
+      "end": 13.86,
+      "match": "exact"
+    },
+    {
+      "word": "rate,",
+      "start": 13.86,
+      "end": 14.26,
+      "match": "exact"
+    },
+    {
+      "word": "meaning",
+      "start": 14.44,
+      "end": 14.82,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 14.82,
+      "end": 14.98,
+      "match": "exact"
+    },
+    {
+      "word": "coin",
+      "start": 14.98,
+      "end": 15.18,
+      "match": "exact"
+    },
+    {
+      "word": "flip",
+      "start": 15.18,
+      "end": 15.38,
+      "match": "exact"
+    },
+    {
+      "word": "on",
+      "start": 15.38,
+      "end": 15.58,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 15.58,
+      "end": 15.64,
+      "match": "exact"
+    },
+    {
+      "word": "long",
+      "start": 15.64,
+      "end": 15.8,
+      "match": "exact"
+    },
+    {
+      "word": "assignment.",
+      "start": 15.8,
+      "end": 16.16,
+      "match": "exact"
+    },
+    {
+      "word": "Raise",
+      "start": 16.84,
+      "end": 17.16,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 17.16,
+      "end": 17.32,
+      "match": "exact"
+    },
+    {
+      "word": "reliability",
+      "start": 17.32,
+      "end": 17.64,
+      "match": "exact"
+    },
+    {
+      "word": "bar",
+      "start": 17.64,
+      "end": 18.08,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 18.08,
+      "end": 18.26,
+      "match": "exact"
+    },
+    {
+      "word": "eighty",
+      "start": 18.26,
+      "end": 18.46,
+      "match": "exact"
+    },
+    {
+      "word": "percent,",
+      "start": 18.46,
+      "end": 18.76,
+      "match": "exact"
+    },
+    {
+      "word": "which",
+      "start": 18.76,
+      "end": 19.18,
+      "match": "exact"
+    },
+    {
+      "word": "still",
+      "start": 19.18,
+      "end": 19.4,
+      "match": "exact"
+    },
+    {
+      "word": "fails",
+      "start": 19.4,
+      "end": 19.74,
+      "match": "exact"
+    },
+    {
+      "word": "one",
+      "start": 19.74,
+      "end": 19.9,
+      "match": "exact"
+    },
+    {
+      "word": "job",
+      "start": 19.9,
+      "end": 20.16,
+      "match": "exact"
+    },
+    {
+      "word": "in",
+      "start": 20.16,
+      "end": 20.3,
+      "match": "exact"
+    },
+    {
+      "word": "five,",
+      "start": 20.3,
+      "end": 20.54,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 20.76,
+      "end": 21.06,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 21.06,
+      "end": 21.16,
+      "match": "exact"
+    },
+    {
+      "word": "usable",
+      "start": 21.16,
+      "end": 21.48,
+      "match": "exact"
+    },
+    {
+      "word": "window",
+      "start": 21.48,
+      "end": 21.84,
+      "match": "exact"
+    },
+    {
+      "word": "collapses",
+      "start": 21.84,
+      "end": 22.26,
+      "match": "exact"
+    },
+    {
+      "word": "down",
+      "start": 22.26,
+      "end": 22.56,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 22.56,
+      "end": 22.72,
+      "match": "exact"
+    },
+    {
+      "word": "ninety",
+      "start": 22.72,
+      "end": 22.96,
+      "match": "exact"
+    },
+    {
+      "word": "minutes.",
+      "start": 22.96,
+      "end": 23.22,
+      "match": "exact"
+    },
+    {
+      "word": "Add",
+      "start": 23.22,
+      "end": 24.08,
+      "match": "exact"
+    },
+    {
+      "word": "realistic",
+      "start": 24.08,
+      "end": 24.56,
+      "match": "exact"
+    },
+    {
+      "word": "workplace",
+      "start": 24.56,
+      "end": 24.96,
+      "match": "exact"
+    },
+    {
+      "word": "messiness",
+      "start": 24.96,
+      "end": 25.52,
+      "match": "exact"
+    },
+    {
+      "word": "like",
+      "start": 25.52,
+      "end": 25.76,
+      "match": "exact"
+    },
+    {
+      "word": "ambiguous",
+      "start": 25.76,
+      "end": 26.0,
+      "match": "exact"
+    },
+    {
+      "word": "tickets",
+      "start": 26.0,
+      "end": 26.54,
+      "match": "exact"
+    },
+    {
+      "word": "or",
+      "start": 26.54,
+      "end": 26.82,
+      "match": "exact"
+    },
+    {
+      "word": "quirky",
+      "start": 26.82,
+      "end": 27.08,
+      "match": "exact"
+    },
+    {
+      "word": "legacy",
+      "start": 27.08,
+      "end": 27.38,
+      "match": "exact"
+    },
+    {
+      "word": "setups,",
+      "start": 27.38,
+      "end": 27.82,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 28.04,
+      "end": 28.36,
+      "match": "exact"
+    },
+    {
+      "word": "endurance",
+      "start": 28.36,
+      "end": 28.68,
+      "match": "exact"
+    },
+    {
+      "word": "drops",
+      "start": 28.68,
+      "end": 28.98,
+      "match": "exact"
+    },
+    {
+      "word": "nearly",
+      "start": 28.98,
+      "end": 29.26,
+      "match": "exact"
+    },
+    {
+      "word": "in",
+      "start": 29.26,
+      "end": 29.46,
+      "match": "exact"
+    },
+    {
+      "word": "half",
+      "start": 29.46,
+      "end": 29.62,
+      "match": "exact"
+    },
+    {
+      "word": "again.",
+      "start": 29.62,
+      "end": 29.84,
+      "match": "exact"
+    },
+    {
+      "word": "Public",
+      "start": 30.26,
+      "end": 30.9,
+      "match": "exact"
+    },
+    {
+      "word": "leaderboards",
+      "start": 30.9,
+      "end": 31.4,
+      "match": "exact"
+    },
+    {
+      "word": "celebrate",
+      "start": 31.4,
+      "end": 31.72,
+      "match": "exact"
+    },
+    {
+      "word": "peak",
+      "start": 31.72,
+      "end": 32.1,
+      "match": "exact"
+    },
+    {
+      "word": "sprints,",
+      "start": 32.1,
+      "end": 32.58,
+      "match": "exact"
+    },
+    {
+      "word": "not",
+      "start": 32.62,
+      "end": 33.04,
+      "match": "exact"
+    },
+    {
+      "word": "dependable",
+      "start": 33.04,
+      "end": 33.56,
+      "match": "exact"
+    },
+    {
+      "word": "production",
+      "start": 33.56,
+      "end": 33.76,
+      "match": "exact"
+    },
+    {
+      "word": "marathons.",
+      "start": 33.76,
+      "end": 34.48,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "If",
+      "start": 0.0,
+      "end": 0.28
+    },
+    {
+      "word": "you",
+      "start": 0.28,
+      "end": 0.38
+    },
+    {
+      "word": "follow",
+      "start": 0.38,
+      "end": 0.58
+    },
+    {
+      "word": "recent",
+      "start": 0.58,
+      "end": 0.88
+    },
+    {
+      "word": "AI",
+      "start": 0.88,
+      "end": 1.14
+    },
+    {
+      "word": "benchmarks,",
+      "start": 1.14,
+      "end": 1.54
+    },
+    {
+      "word": "that",
+      "start": 1.92,
+      "end": 2.14
+    },
+    {
+      "word": "fragility",
+      "start": 2.14,
+      "end": 2.62
+    },
+    {
+      "word": "can",
+      "start": 2.62,
+      "end": 2.8
+    },
+    {
+      "word": "feel",
+      "start": 2.8,
+      "end": 2.96
+    },
+    {
+      "word": "surprising.",
+      "start": 2.96,
+      "end": 3.38
+    },
+    {
+      "word": "Evaluations",
+      "start": 4.16,
+      "end": 4.68
+    },
+    {
+      "word": "from",
+      "start": 4.68,
+      "end": 4.9
+    },
+    {
+      "word": "METER",
+      "start": 4.9,
+      "end": 5.16
+    },
+    {
+      "word": "show",
+      "start": 5.16,
+      "end": 5.32
+    },
+    {
+      "word": "frontier",
+      "start": 5.32,
+      "end": 5.72
+    },
+    {
+      "word": "models",
+      "start": 5.72,
+      "end": 6.04
+    },
+    {
+      "word": "now",
+      "start": 6.04,
+      "end": 6.38
+    },
+    {
+      "word": "hitting",
+      "start": 6.38,
+      "end": 6.58
+    },
+    {
+      "word": "a",
+      "start": 6.58,
+      "end": 6.74
+    },
+    {
+      "word": "12",
+      "start": 6.74,
+      "end": 6.92
+    },
+    {
+      "word": "-hour",
+      "start": 6.92,
+      "end": 7.18
+    },
+    {
+      "word": "time",
+      "start": 7.18,
+      "end": 7.34
+    },
+    {
+      "word": "horizon",
+      "start": 7.34,
+      "end": 7.7
+    },
+    {
+      "word": "on",
+      "start": 7.7,
+      "end": 7.96
+    },
+    {
+      "word": "software",
+      "start": 7.96,
+      "end": 8.26
+    },
+    {
+      "word": "engineering",
+      "start": 8.26,
+      "end": 8.5
+    },
+    {
+      "word": "tasks.",
+      "start": 8.5,
+      "end": 8.94
+    },
+    {
+      "word": "The",
+      "start": 9.3,
+      "end": 9.66
+    },
+    {
+      "word": "catch",
+      "start": 9.66,
+      "end": 9.88
+    },
+    {
+      "word": "sits",
+      "start": 9.88,
+      "end": 10.16
+    },
+    {
+      "word": "inside",
+      "start": 10.16,
+      "end": 10.54
+    },
+    {
+      "word": "the",
+      "start": 10.54,
+      "end": 10.72
+    },
+    {
+      "word": "fine",
+      "start": 10.72,
+      "end": 10.9
+    },
+    {
+      "word": "print.",
+      "start": 10.9,
+      "end": 11.1
+    },
+    {
+      "word": "That",
+      "start": 11.42,
+      "end": 11.94
+    },
+    {
+      "word": "headline",
+      "start": 11.94,
+      "end": 12.24
+    },
+    {
+      "word": "number",
+      "start": 12.24,
+      "end": 12.52
+    },
+    {
+      "word": "measures",
+      "start": 12.52,
+      "end": 12.9
+    },
+    {
+      "word": "a",
+      "start": 12.9,
+      "end": 13.06
+    },
+    {
+      "word": "50",
+      "start": 13.06,
+      "end": 13.32
+    },
+    {
+      "word": "%",
+      "start": 13.32,
+      "end": 13.54
+    },
+    {
+      "word": "success",
+      "start": 13.54,
+      "end": 13.86
+    },
+    {
+      "word": "rate,",
+      "start": 13.86,
+      "end": 14.26
+    },
+    {
+      "word": "meaning",
+      "start": 14.44,
+      "end": 14.82
+    },
+    {
+      "word": "a",
+      "start": 14.82,
+      "end": 14.98
+    },
+    {
+      "word": "coin",
+      "start": 14.98,
+      "end": 15.18
+    },
+    {
+      "word": "flip",
+      "start": 15.18,
+      "end": 15.38
+    },
+    {
+      "word": "on",
+      "start": 15.38,
+      "end": 15.58
+    },
+    {
+      "word": "a",
+      "start": 15.58,
+      "end": 15.64
+    },
+    {
+      "word": "long",
+      "start": 15.64,
+      "end": 15.8
+    },
+    {
+      "word": "assignment.",
+      "start": 15.8,
+      "end": 16.16
+    },
+    {
+      "word": "Raise",
+      "start": 16.84,
+      "end": 17.16
+    },
+    {
+      "word": "the",
+      "start": 17.16,
+      "end": 17.32
+    },
+    {
+      "word": "reliability",
+      "start": 17.32,
+      "end": 17.64
+    },
+    {
+      "word": "bar",
+      "start": 17.64,
+      "end": 18.08
+    },
+    {
+      "word": "to",
+      "start": 18.08,
+      "end": 18.26
+    },
+    {
+      "word": "80%,",
+      "start": 18.26,
+      "end": 18.76
+    },
+    {
+      "word": "which",
+      "start": 18.76,
+      "end": 19.18
+    },
+    {
+      "word": "still",
+      "start": 19.18,
+      "end": 19.4
+    },
+    {
+      "word": "fails",
+      "start": 19.4,
+      "end": 19.74
+    },
+    {
+      "word": "one",
+      "start": 19.74,
+      "end": 19.9
+    },
+    {
+      "word": "job",
+      "start": 19.9,
+      "end": 20.16
+    },
+    {
+      "word": "in",
+      "start": 20.16,
+      "end": 20.3
+    },
+    {
+      "word": "five,",
+      "start": 20.3,
+      "end": 20.54
+    },
+    {
+      "word": "and",
+      "start": 20.76,
+      "end": 21.06
+    },
+    {
+      "word": "that",
+      "start": 21.06,
+      "end": 21.16
+    },
+    {
+      "word": "usable",
+      "start": 21.16,
+      "end": 21.48
+    },
+    {
+      "word": "window",
+      "start": 21.48,
+      "end": 21.84
+    },
+    {
+      "word": "collapses",
+      "start": 21.84,
+      "end": 22.26
+    },
+    {
+      "word": "down",
+      "start": 22.26,
+      "end": 22.56
+    },
+    {
+      "word": "to",
+      "start": 22.56,
+      "end": 22.72
+    },
+    {
+      "word": "90",
+      "start": 22.72,
+      "end": 22.96
+    },
+    {
+      "word": "minutes.",
+      "start": 22.96,
+      "end": 23.22
+    },
+    {
+      "word": "Add",
+      "start": 23.22,
+      "end": 24.08
+    },
+    {
+      "word": "realistic",
+      "start": 24.08,
+      "end": 24.56
+    },
+    {
+      "word": "workplace",
+      "start": 24.56,
+      "end": 24.96
+    },
+    {
+      "word": "messiness",
+      "start": 24.96,
+      "end": 25.52
+    },
+    {
+      "word": "like",
+      "start": 25.52,
+      "end": 25.76
+    },
+    {
+      "word": "ambiguous",
+      "start": 25.76,
+      "end": 26.0
+    },
+    {
+      "word": "tickets",
+      "start": 26.0,
+      "end": 26.54
+    },
+    {
+      "word": "or",
+      "start": 26.54,
+      "end": 26.82
+    },
+    {
+      "word": "quirky",
+      "start": 26.82,
+      "end": 27.08
+    },
+    {
+      "word": "legacy",
+      "start": 27.08,
+      "end": 27.38
+    },
+    {
+      "word": "setups,",
+      "start": 27.38,
+      "end": 27.82
+    },
+    {
+      "word": "and",
+      "start": 28.04,
+      "end": 28.36
+    },
+    {
+      "word": "endurance",
+      "start": 28.36,
+      "end": 28.68
+    },
+    {
+      "word": "drops",
+      "start": 28.68,
+      "end": 28.98
+    },
+    {
+      "word": "nearly",
+      "start": 28.98,
+      "end": 29.26
+    },
+    {
+      "word": "in",
+      "start": 29.26,
+      "end": 29.46
+    },
+    {
+      "word": "half",
+      "start": 29.46,
+      "end": 29.62
+    },
+    {
+      "word": "again.",
+      "start": 29.62,
+      "end": 29.84
+    },
+    {
+      "word": "Public",
+      "start": 30.26,
+      "end": 30.9
+    },
+    {
+      "word": "leaderboards",
+      "start": 30.9,
+      "end": 31.4
+    },
+    {
+      "word": "celebrate",
+      "start": 31.4,
+      "end": 31.72
+    },
+    {
+      "word": "peak",
+      "start": 31.72,
+      "end": 32.1
+    },
+    {
+      "word": "sprints,",
+      "start": 32.1,
+      "end": 32.58
+    },
+    {
+      "word": "not",
+      "start": 32.62,
+      "end": 33.04
+    },
+    {
+      "word": "dependable",
+      "start": 33.04,
+      "end": 33.56
+    },
+    {
+      "word": "production",
+      "start": 33.56,
+      "end": 33.76
+    },
+    {
+      "word": "marathons.",
+      "start": 33.76,
+      "end": 34.48
+    }
+  ]
+}

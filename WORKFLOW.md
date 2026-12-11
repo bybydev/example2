@@ -10,14 +10,14 @@ Follow **Steps 0 → 7** in order (**Step 8 is optional** — only run it if the
 
 ## Progress Checklist
 
-- [ ] **Step 0:** Research topic & propose concrete video plan — *AI (Normal: wait for approval; Auto: lock defaults & proceed)*
-- [ ] **Step 1:** Draft storyboard with voiceover & choreography (`content/storyboard.md`) — *Both (Normal: wait for approval; Auto: lint with `doctor --storyboard` & proceed)*
-- [ ] **Step 2:** Configure video (`video.config.json`) & extract TTS-friendly narration (`content/voiceover.md`) — *Both (Normal: wait for approval; Auto: proceed)*
-- [ ] **Step 3:** Sync voiceover, Whisper timings, timeline & SRT (`mycli remotion sync -s tts --keep-session`) — *Both (Normal: ask permission & stop before Step 4; Auto: autonomous verify/rephrase/resync loop up to 4 passes)*
-- [ ] **Step 4:** Implement chapter visuals, diagrams & SFX (`src/chapters/`) + mandatory post-Step-4 audit — *AI (Normal: stop for review; Auto: proceed once audit is clean)*
-- [ ] **Step 5:** Design YouTube thumbnail(s) (`src/Thumbnail.tsx`) — *Both (Normal: propose & confirm; Auto: implement 3 A/B/C variants & proceed)*
-- [ ] **Step 6:** Finalize YouTube publishing metadata (`content/youtube-metadata.md`) — *Both (Normal: draft & confirm; Auto: finalize & proceed)*
-- [ ] **Step 7:** Run preflight health check (`mycli remotion doctor`) & local commit — *Both (Normal: wait to commit; Auto: commit locally & report summary)*
+- [x] **Step 0:** Research topic & propose concrete video plan — *AI (Normal: wait for approval; Auto: lock defaults & proceed)*
+- [x] **Step 1:** Draft storyboard with voiceover & choreography (`content/storyboard.md`) — *Both (Normal: wait for approval; Auto: lint with `doctor --storyboard` & proceed)*
+- [x] **Step 2:** Configure video (`video.config.json`) & extract TTS-friendly narration (`content/voiceover.md`) — *Both (Normal: wait for approval; Auto: proceed)*
+- [x] **Step 3:** Sync voiceover, Whisper timings, timeline & SRT (`mycli remotion sync -s tts --keep-session`) — *Both (Normal: ask permission & stop before Step 4; Auto: autonomous verify/rephrase/resync loop up to 4 passes)*
+- [x] **Step 4:** Implement chapter visuals, diagrams & SFX (`src/chapters/`) + mandatory post-Step-4 audit — *AI (Normal: stop for review; Auto: proceed once audit is clean)*
+- [x] **Step 5:** Design YouTube thumbnail(s) (`src/Thumbnail.tsx`) — *Both (Normal: propose & confirm; Auto: implement 3 A/B/C variants & proceed)*
+- [x] **Step 6:** Finalize YouTube publishing metadata (`content/youtube-metadata.md`) — *Both (Normal: draft & confirm; Auto: finalize & proceed)*
+- [x] **Step 7:** Run preflight health check (`mycli remotion doctor`) & local commit — *Both (Normal: wait to commit; Auto: commit locally & report summary)*
 - [ ] **Step 8 *(Optional — only if user explicitly asks)*:** Social launch kit (`content/social-assets.json`, `src/social/shorts/`, `content/social-launch.md`) — *Both*
 
 ---

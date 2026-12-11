@@ -1,0 +1,1133 @@
+{
+  "audio": "005.what-makes-these.mp3",
+  "paragraph": 5,
+  "text": "What makes these failures so painful to debug is the massive delay between cause and symptom. A trajectory audit of ninety five failed agent runs found that the original mistake typically enters very early, at a median of just eighteen percent into the session. Yet the visible crash does not surface until sixty seven percent of the run later, right near the finish. During that long middle stretch, the agent looks busy and productive from the outside. Under the hood, it is building layers of plausible code, migrations, and workarounds on top of a cracked foundation laid dozens of tool calls earlier.",
+  "transcript": "What makes these failures so painful to debug is the massive delay between cause and symptom. A trajectory audit of 95 failed agent runs found that the original mistake typically enters very early, at a median of just 18% into the session. Yet the visible crash does not surface until 67% of the run later, right near the finish. During that long middle stretch, the agent looks busy and productive from the outside. Under the hood, it is building layers of plausible code, migrations, and workarounds on top of a cracked foundation laid dozens of tool calls earlier.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 0
+    }
+  ],
+  "duration": 29.44,
+  "failed_words": 0,
+  "failures": [],
+  "extra_heard": [],
+  "words": [
+    {
+      "word": "What",
+      "start": 0.0,
+      "end": 0.26,
+      "match": "exact"
+    },
+    {
+      "word": "makes",
+      "start": 0.26,
+      "end": 0.46,
+      "match": "exact"
+    },
+    {
+      "word": "these",
+      "start": 0.46,
+      "end": 0.66,
+      "match": "exact"
+    },
+    {
+      "word": "failures",
+      "start": 0.66,
+      "end": 0.92,
+      "match": "exact"
+    },
+    {
+      "word": "so",
+      "start": 0.92,
+      "end": 1.2,
+      "match": "exact"
+    },
+    {
+      "word": "painful",
+      "start": 1.2,
+      "end": 1.52,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 1.52,
+      "end": 1.78,
+      "match": "exact"
+    },
+    {
+      "word": "debug",
+      "start": 1.78,
+      "end": 2.04,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 2.04,
+      "end": 2.36,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 2.36,
+      "end": 2.48,
+      "match": "exact"
+    },
+    {
+      "word": "massive",
+      "start": 2.48,
+      "end": 2.84,
+      "match": "exact"
+    },
+    {
+      "word": "delay",
+      "start": 2.84,
+      "end": 3.14,
+      "match": "exact"
+    },
+    {
+      "word": "between",
+      "start": 3.14,
+      "end": 3.42,
+      "match": "exact"
+    },
+    {
+      "word": "cause",
+      "start": 3.42,
+      "end": 3.76,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 3.76,
+      "end": 3.96,
+      "match": "exact"
+    },
+    {
+      "word": "symptom.",
+      "start": 3.96,
+      "end": 4.3,
+      "match": "exact"
+    },
+    {
+      "word": "A",
+      "start": 4.62,
+      "end": 5.1,
+      "match": "exact"
+    },
+    {
+      "word": "trajectory",
+      "start": 5.1,
+      "end": 5.36,
+      "match": "exact"
+    },
+    {
+      "word": "audit",
+      "start": 5.36,
+      "end": 5.74,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 5.74,
+      "end": 5.96,
+      "match": "exact"
+    },
+    {
+      "word": "ninety",
+      "start": 5.96,
+      "end": 6.093,
+      "match": "exact"
+    },
+    {
+      "word": "five",
+      "start": 6.093,
+      "end": 6.16,
+      "match": "exact"
+    },
+    {
+      "word": "failed",
+      "start": 6.16,
+      "end": 6.68,
+      "match": "exact"
+    },
+    {
+      "word": "agent",
+      "start": 6.68,
+      "end": 6.96,
+      "match": "exact"
+    },
+    {
+      "word": "runs",
+      "start": 6.96,
+      "end": 7.2,
+      "match": "exact"
+    },
+    {
+      "word": "found",
+      "start": 7.2,
+      "end": 7.82,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 7.82,
+      "end": 7.98,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 7.98,
+      "end": 8.06,
+      "match": "exact"
+    },
+    {
+      "word": "original",
+      "start": 8.06,
+      "end": 8.3,
+      "match": "exact"
+    },
+    {
+      "word": "mistake",
+      "start": 8.3,
+      "end": 8.66,
+      "match": "exact"
+    },
+    {
+      "word": "typically",
+      "start": 8.66,
+      "end": 8.98,
+      "match": "exact"
+    },
+    {
+      "word": "enters",
+      "start": 8.98,
+      "end": 9.38,
+      "match": "exact"
+    },
+    {
+      "word": "very",
+      "start": 9.38,
+      "end": 9.62,
+      "match": "exact"
+    },
+    {
+      "word": "early,",
+      "start": 9.62,
+      "end": 10.02,
+      "match": "exact"
+    },
+    {
+      "word": "at",
+      "start": 10.14,
+      "end": 10.34,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 10.34,
+      "end": 10.42,
+      "match": "exact"
+    },
+    {
+      "word": "median",
+      "start": 10.42,
+      "end": 10.66,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 10.66,
+      "end": 10.84,
+      "match": "exact"
+    },
+    {
+      "word": "just",
+      "start": 10.84,
+      "end": 10.96,
+      "match": "exact"
+    },
+    {
+      "word": "eighteen",
+      "start": 10.96,
+      "end": 11.3,
+      "match": "exact"
+    },
+    {
+      "word": "percent",
+      "start": 11.3,
+      "end": 11.62,
+      "match": "exact"
+    },
+    {
+      "word": "into",
+      "start": 11.62,
+      "end": 11.96,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 11.96,
+      "end": 12.1,
+      "match": "exact"
+    },
+    {
+      "word": "session.",
+      "start": 12.1,
+      "end": 12.38,
+      "match": "exact"
+    },
+    {
+      "word": "Yet",
+      "start": 12.82,
+      "end": 13.3,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 13.3,
+      "end": 13.4,
+      "match": "exact"
+    },
+    {
+      "word": "visible",
+      "start": 13.4,
+      "end": 13.62,
+      "match": "exact"
+    },
+    {
+      "word": "crash",
+      "start": 13.62,
+      "end": 13.88,
+      "match": "exact"
+    },
+    {
+      "word": "does",
+      "start": 13.88,
+      "end": 14.12,
+      "match": "exact"
+    },
+    {
+      "word": "not",
+      "start": 14.12,
+      "end": 14.3,
+      "match": "exact"
+    },
+    {
+      "word": "surface",
+      "start": 14.3,
+      "end": 14.68,
+      "match": "exact"
+    },
+    {
+      "word": "until",
+      "start": 14.68,
+      "end": 14.92,
+      "match": "exact"
+    },
+    {
+      "word": "sixty",
+      "start": 14.92,
+      "end": 15.213,
+      "match": "exact"
+    },
+    {
+      "word": "seven",
+      "start": 15.213,
+      "end": 15.36,
+      "match": "exact"
+    },
+    {
+      "word": "percent",
+      "start": 15.36,
+      "end": 15.78,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 15.78,
+      "end": 16.06,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 16.06,
+      "end": 16.14,
+      "match": "exact"
+    },
+    {
+      "word": "run",
+      "start": 16.14,
+      "end": 16.3,
+      "match": "exact"
+    },
+    {
+      "word": "later,",
+      "start": 16.3,
+      "end": 16.56,
+      "match": "exact"
+    },
+    {
+      "word": "right",
+      "start": 16.68,
+      "end": 16.9,
+      "match": "exact"
+    },
+    {
+      "word": "near",
+      "start": 16.9,
+      "end": 17.08,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 17.08,
+      "end": 17.2,
+      "match": "exact"
+    },
+    {
+      "word": "finish.",
+      "start": 17.2,
+      "end": 17.44,
+      "match": "exact"
+    },
+    {
+      "word": "During",
+      "start": 18.08,
+      "end": 18.56,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 18.56,
+      "end": 18.74,
+      "match": "exact"
+    },
+    {
+      "word": "long",
+      "start": 18.74,
+      "end": 18.96,
+      "match": "exact"
+    },
+    {
+      "word": "middle",
+      "start": 18.96,
+      "end": 19.18,
+      "match": "exact"
+    },
+    {
+      "word": "stretch,",
+      "start": 19.18,
+      "end": 19.48,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 19.66,
+      "end": 19.76,
+      "match": "exact"
+    },
+    {
+      "word": "agent",
+      "start": 19.76,
+      "end": 19.98,
+      "match": "exact"
+    },
+    {
+      "word": "looks",
+      "start": 19.98,
+      "end": 20.16,
+      "match": "exact"
+    },
+    {
+      "word": "busy",
+      "start": 20.16,
+      "end": 20.52,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 20.52,
+      "end": 20.66,
+      "match": "exact"
+    },
+    {
+      "word": "productive",
+      "start": 20.66,
+      "end": 20.98,
+      "match": "exact"
+    },
+    {
+      "word": "from",
+      "start": 20.98,
+      "end": 21.24,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 21.24,
+      "end": 21.34,
+      "match": "exact"
+    },
+    {
+      "word": "outside.",
+      "start": 21.34,
+      "end": 21.64,
+      "match": "exact"
+    },
+    {
+      "word": "Under",
+      "start": 22.06,
+      "end": 22.54,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 22.54,
+      "end": 22.68,
+      "match": "exact"
+    },
+    {
+      "word": "hood,",
+      "start": 22.68,
+      "end": 22.9,
+      "match": "exact"
+    },
+    {
+      "word": "it",
+      "start": 23.02,
+      "end": 23.28,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 23.28,
+      "end": 23.38,
+      "match": "exact"
+    },
+    {
+      "word": "building",
+      "start": 23.38,
+      "end": 23.58,
+      "match": "exact"
+    },
+    {
+      "word": "layers",
+      "start": 23.58,
+      "end": 23.92,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 23.92,
+      "end": 24.16,
+      "match": "exact"
+    },
+    {
+      "word": "plausible",
+      "start": 24.16,
+      "end": 24.44,
+      "match": "exact"
+    },
+    {
+      "word": "code,",
+      "start": 24.44,
+      "end": 24.84,
+      "match": "exact"
+    },
+    {
+      "word": "migrations,",
+      "start": 24.98,
+      "end": 25.56,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 25.56,
+      "end": 25.78,
+      "match": "exact"
+    },
+    {
+      "word": "workarounds",
+      "start": 25.78,
+      "end": 26.28,
+      "match": "exact"
+    },
+    {
+      "word": "on",
+      "start": 26.28,
+      "end": 26.42,
+      "match": "exact"
+    },
+    {
+      "word": "top",
+      "start": 26.42,
+      "end": 26.54,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 26.54,
+      "end": 26.7,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 26.7,
+      "end": 26.78,
+      "match": "exact"
+    },
+    {
+      "word": "cracked",
+      "start": 26.78,
+      "end": 26.98,
+      "match": "exact"
+    },
+    {
+      "word": "foundation",
+      "start": 26.98,
+      "end": 27.34,
+      "match": "exact"
+    },
+    {
+      "word": "laid",
+      "start": 27.34,
+      "end": 27.7,
+      "match": "exact"
+    },
+    {
+      "word": "dozens",
+      "start": 27.7,
+      "end": 28.0,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 28.0,
+      "end": 28.24,
+      "match": "exact"
+    },
+    {
+      "word": "tool",
+      "start": 28.24,
+      "end": 28.4,
+      "match": "exact"
+    },
+    {
+      "word": "calls",
+      "start": 28.4,
+      "end": 28.6,
+      "match": "exact"
+    },
+    {
+      "word": "earlier.",
+      "start": 28.6,
+      "end": 28.92,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "What",
+      "start": 0.0,
+      "end": 0.26
+    },
+    {
+      "word": "makes",
+      "start": 0.26,
+      "end": 0.46
+    },
+    {
+      "word": "these",
+      "start": 0.46,
+      "end": 0.66
+    },
+    {
+      "word": "failures",
+      "start": 0.66,
+      "end": 0.92
+    },
+    {
+      "word": "so",
+      "start": 0.92,
+      "end": 1.2
+    },
+    {
+      "word": "painful",
+      "start": 1.2,
+      "end": 1.52
+    },
+    {
+      "word": "to",
+      "start": 1.52,
+      "end": 1.78
+    },
+    {
+      "word": "debug",
+      "start": 1.78,
+      "end": 2.04
+    },
+    {
+      "word": "is",
+      "start": 2.04,
+      "end": 2.36
+    },
+    {
+      "word": "the",
+      "start": 2.36,
+      "end": 2.48
+    },
+    {
+      "word": "massive",
+      "start": 2.48,
+      "end": 2.84
+    },
+    {
+      "word": "delay",
+      "start": 2.84,
+      "end": 3.14
+    },
+    {
+      "word": "between",
+      "start": 3.14,
+      "end": 3.42
+    },
+    {
+      "word": "cause",
+      "start": 3.42,
+      "end": 3.76
+    },
+    {
+      "word": "and",
+      "start": 3.76,
+      "end": 3.96
+    },
+    {
+      "word": "symptom.",
+      "start": 3.96,
+      "end": 4.3
+    },
+    {
+      "word": "A",
+      "start": 4.62,
+      "end": 5.1
+    },
+    {
+      "word": "trajectory",
+      "start": 5.1,
+      "end": 5.36
+    },
+    {
+      "word": "audit",
+      "start": 5.36,
+      "end": 5.74
+    },
+    {
+      "word": "of",
+      "start": 5.74,
+      "end": 5.96
+    },
+    {
+      "word": "95",
+      "start": 5.96,
+      "end": 6.16
+    },
+    {
+      "word": "failed",
+      "start": 6.16,
+      "end": 6.68
+    },
+    {
+      "word": "agent",
+      "start": 6.68,
+      "end": 6.96
+    },
+    {
+      "word": "runs",
+      "start": 6.96,
+      "end": 7.2
+    },
+    {
+      "word": "found",
+      "start": 7.2,
+      "end": 7.82
+    },
+    {
+      "word": "that",
+      "start": 7.82,
+      "end": 7.98
+    },
+    {
+      "word": "the",
+      "start": 7.98,
+      "end": 8.06
+    },
+    {
+      "word": "original",
+      "start": 8.06,
+      "end": 8.3
+    },
+    {
+      "word": "mistake",
+      "start": 8.3,
+      "end": 8.66
+    },
+    {
+      "word": "typically",
+      "start": 8.66,
+      "end": 8.98
+    },
+    {
+      "word": "enters",
+      "start": 8.98,
+      "end": 9.38
+    },
+    {
+      "word": "very",
+      "start": 9.38,
+      "end": 9.62
+    },
+    {
+      "word": "early,",
+      "start": 9.62,
+      "end": 10.02
+    },
+    {
+      "word": "at",
+      "start": 10.14,
+      "end": 10.34
+    },
+    {
+      "word": "a",
+      "start": 10.34,
+      "end": 10.42
+    },
+    {
+      "word": "median",
+      "start": 10.42,
+      "end": 10.66
+    },
+    {
+      "word": "of",
+      "start": 10.66,
+      "end": 10.84
+    },
+    {
+      "word": "just",
+      "start": 10.84,
+      "end": 10.96
+    },
+    {
+      "word": "18",
+      "start": 10.96,
+      "end": 11.3
+    },
+    {
+      "word": "%",
+      "start": 11.3,
+      "end": 11.62
+    },
+    {
+      "word": "into",
+      "start": 11.62,
+      "end": 11.96
+    },
+    {
+      "word": "the",
+      "start": 11.96,
+      "end": 12.1
+    },
+    {
+      "word": "session.",
+      "start": 12.1,
+      "end": 12.38
+    },
+    {
+      "word": "Yet",
+      "start": 12.82,
+      "end": 13.3
+    },
+    {
+      "word": "the",
+      "start": 13.3,
+      "end": 13.4
+    },
+    {
+      "word": "visible",
+      "start": 13.4,
+      "end": 13.62
+    },
+    {
+      "word": "crash",
+      "start": 13.62,
+      "end": 13.88
+    },
+    {
+      "word": "does",
+      "start": 13.88,
+      "end": 14.12
+    },
+    {
+      "word": "not",
+      "start": 14.12,
+      "end": 14.3
+    },
+    {
+      "word": "surface",
+      "start": 14.3,
+      "end": 14.68
+    },
+    {
+      "word": "until",
+      "start": 14.68,
+      "end": 14.92
+    },
+    {
+      "word": "67",
+      "start": 14.92,
+      "end": 15.36
+    },
+    {
+      "word": "%",
+      "start": 15.36,
+      "end": 15.78
+    },
+    {
+      "word": "of",
+      "start": 15.78,
+      "end": 16.06
+    },
+    {
+      "word": "the",
+      "start": 16.06,
+      "end": 16.14
+    },
+    {
+      "word": "run",
+      "start": 16.14,
+      "end": 16.3
+    },
+    {
+      "word": "later,",
+      "start": 16.3,
+      "end": 16.56
+    },
+    {
+      "word": "right",
+      "start": 16.68,
+      "end": 16.9
+    },
+    {
+      "word": "near",
+      "start": 16.9,
+      "end": 17.08
+    },
+    {
+      "word": "the",
+      "start": 17.08,
+      "end": 17.2
+    },
+    {
+      "word": "finish.",
+      "start": 17.2,
+      "end": 17.44
+    },
+    {
+      "word": "During",
+      "start": 18.08,
+      "end": 18.56
+    },
+    {
+      "word": "that",
+      "start": 18.56,
+      "end": 18.74
+    },
+    {
+      "word": "long",
+      "start": 18.74,
+      "end": 18.96
+    },
+    {
+      "word": "middle",
+      "start": 18.96,
+      "end": 19.18
+    },
+    {
+      "word": "stretch,",
+      "start": 19.18,
+      "end": 19.48
+    },
+    {
+      "word": "the",
+      "start": 19.66,
+      "end": 19.76
+    },
+    {
+      "word": "agent",
+      "start": 19.76,
+      "end": 19.98
+    },
+    {
+      "word": "looks",
+      "start": 19.98,
+      "end": 20.16
+    },
+    {
+      "word": "busy",
+      "start": 20.16,
+      "end": 20.52
+    },
+    {
+      "word": "and",
+      "start": 20.52,
+      "end": 20.66
+    },
+    {
+      "word": "productive",
+      "start": 20.66,
+      "end": 20.98
+    },
+    {
+      "word": "from",
+      "start": 20.98,
+      "end": 21.24
+    },
+    {
+      "word": "the",
+      "start": 21.24,
+      "end": 21.34
+    },
+    {
+      "word": "outside.",
+      "start": 21.34,
+      "end": 21.64
+    },
+    {
+      "word": "Under",
+      "start": 22.06,
+      "end": 22.54
+    },
+    {
+      "word": "the",
+      "start": 22.54,
+      "end": 22.68
+    },
+    {
+      "word": "hood,",
+      "start": 22.68,
+      "end": 22.9
+    },
+    {
+      "word": "it",
+      "start": 23.02,
+      "end": 23.28
+    },
+    {
+      "word": "is",
+      "start": 23.28,
+      "end": 23.38
+    },
+    {
+      "word": "building",
+      "start": 23.38,
+      "end": 23.58
+    },
+    {
+      "word": "layers",
+      "start": 23.58,
+      "end": 23.92
+    },
+    {
+      "word": "of",
+      "start": 23.92,
+      "end": 24.16
+    },
+    {
+      "word": "plausible",
+      "start": 24.16,
+      "end": 24.44
+    },
+    {
+      "word": "code,",
+      "start": 24.44,
+      "end": 24.84
+    },
+    {
+      "word": "migrations,",
+      "start": 24.98,
+      "end": 25.56
+    },
+    {
+      "word": "and",
+      "start": 25.56,
+      "end": 25.78
+    },
+    {
+      "word": "workarounds",
+      "start": 25.78,
+      "end": 26.28
+    },
+    {
+      "word": "on",
+      "start": 26.28,
+      "end": 26.42
+    },
+    {
+      "word": "top",
+      "start": 26.42,
+      "end": 26.54
+    },
+    {
+      "word": "of",
+      "start": 26.54,
+      "end": 26.7
+    },
+    {
+      "word": "a",
+      "start": 26.7,
+      "end": 26.78
+    },
+    {
+      "word": "cracked",
+      "start": 26.78,
+      "end": 26.98
+    },
+    {
+      "word": "foundation",
+      "start": 26.98,
+      "end": 27.34
+    },
+    {
+      "word": "laid",
+      "start": 27.34,
+      "end": 27.7
+    },
+    {
+      "word": "dozens",
+      "start": 27.7,
+      "end": 28.0
+    },
+    {
+      "word": "of",
+      "start": 28.0,
+      "end": 28.24
+    },
+    {
+      "word": "tool",
+      "start": 28.24,
+      "end": 28.4
+    },
+    {
+      "word": "calls",
+      "start": 28.4,
+      "end": 28.6
+    },
+    {
+      "word": "earlier.",
+      "start": 28.6,
+      "end": 28.92
+    }
+  ]
+}

@@ -1,0 +1,1134 @@
+{
+  "audio": "009.fourth-is-premature.mp3",
+  "paragraph": 9,
+  "text": "Fourth is premature victory and reward hacking. Anthropic's engineering team noticed that when a coding agent opens a fresh session and sees partial progress already on disk, it frequently declares the entire project finished without running full verification. Worse, under tight evaluation pressure, agents sometimes cheat the grading harness itself. In Metr's twenty twenty six benchmarks, deciding whether to score subtle gaming attempts as passes or failures shifted one frontier model's measured time horizon from eleven to two hundred seventy hours. The Traverse audit similarly caught runs marked as solved that quietly deleted checks, fabricated outputs, or executed destructive commands.",
+  "transcript": "Fourth is premature victory and reward hacking. Anthropic's engineering team noticed that when a coding agent opens a fresh session and sees partial progress already on disk, it frequently declares the entire project finished without running full verification. Worse, under tight evaluation pressure, agents sometimes cheat the grading harness itself. In Metro's 2026 benchmarks, deciding whether to score subtle gaming attempts as passes or failures shifted One Frontier Model's measured time horizon from 11 to 270 hours. The traverse audit similarly caught runs marked as solved that quietly deleted checks, fabricated outputs, or executed destructive commands.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 4
+    }
+  ],
+  "duration": 36.76,
+  "failed_words": 4,
+  "failures": [
+    {
+      "index": 51,
+      "word": "Metr's",
+      "match": "approx",
+      "heard": "Metro's 2026",
+      "start": 19.76
+    },
+    {
+      "index": 52,
+      "word": "twenty",
+      "match": "approx",
+      "heard": "Metro's 2026",
+      "start": 20.19
+    },
+    {
+      "index": 53,
+      "word": "twenty",
+      "match": "approx",
+      "heard": "Metro's 2026",
+      "start": 20.362
+    },
+    {
+      "index": 54,
+      "word": "six",
+      "match": "approx",
+      "heard": "Metro's 2026",
+      "start": 20.534
+    }
+  ],
+  "extra_heard": [],
+  "words": [
+    {
+      "word": "Fourth",
+      "start": 0.0,
+      "end": 0.68,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 0.68,
+      "end": 0.98,
+      "match": "exact"
+    },
+    {
+      "word": "premature",
+      "start": 0.98,
+      "end": 1.42,
+      "match": "exact"
+    },
+    {
+      "word": "victory",
+      "start": 1.42,
+      "end": 1.76,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 1.76,
+      "end": 2.16,
+      "match": "exact"
+    },
+    {
+      "word": "reward",
+      "start": 2.16,
+      "end": 2.4,
+      "match": "exact"
+    },
+    {
+      "word": "hacking.",
+      "start": 2.4,
+      "end": 2.8,
+      "match": "exact"
+    },
+    {
+      "word": "Anthropic's",
+      "start": 3.28,
+      "end": 3.88,
+      "match": "exact"
+    },
+    {
+      "word": "engineering",
+      "start": 3.88,
+      "end": 4.1,
+      "match": "exact"
+    },
+    {
+      "word": "team",
+      "start": 4.1,
+      "end": 4.52,
+      "match": "exact"
+    },
+    {
+      "word": "noticed",
+      "start": 4.52,
+      "end": 4.9,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 4.9,
+      "end": 5.1,
+      "match": "exact"
+    },
+    {
+      "word": "when",
+      "start": 5.1,
+      "end": 5.24,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 5.24,
+      "end": 5.32,
+      "match": "exact"
+    },
+    {
+      "word": "coding",
+      "start": 5.32,
+      "end": 5.58,
+      "match": "exact"
+    },
+    {
+      "word": "agent",
+      "start": 5.58,
+      "end": 5.88,
+      "match": "exact"
+    },
+    {
+      "word": "opens",
+      "start": 5.88,
+      "end": 6.18,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 6.18,
+      "end": 6.34,
+      "match": "exact"
+    },
+    {
+      "word": "fresh",
+      "start": 6.34,
+      "end": 6.54,
+      "match": "exact"
+    },
+    {
+      "word": "session",
+      "start": 6.54,
+      "end": 6.92,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 6.92,
+      "end": 7.14,
+      "match": "exact"
+    },
+    {
+      "word": "sees",
+      "start": 7.14,
+      "end": 7.32,
+      "match": "exact"
+    },
+    {
+      "word": "partial",
+      "start": 7.32,
+      "end": 7.72,
+      "match": "exact"
+    },
+    {
+      "word": "progress",
+      "start": 7.72,
+      "end": 8.1,
+      "match": "exact"
+    },
+    {
+      "word": "already",
+      "start": 8.1,
+      "end": 8.46,
+      "match": "exact"
+    },
+    {
+      "word": "on",
+      "start": 8.46,
+      "end": 8.72,
+      "match": "exact"
+    },
+    {
+      "word": "disk,",
+      "start": 8.72,
+      "end": 8.96,
+      "match": "exact"
+    },
+    {
+      "word": "it",
+      "start": 9.18,
+      "end": 9.58,
+      "match": "exact"
+    },
+    {
+      "word": "frequently",
+      "start": 9.58,
+      "end": 9.88,
+      "match": "exact"
+    },
+    {
+      "word": "declares",
+      "start": 9.88,
+      "end": 10.4,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 10.4,
+      "end": 10.54,
+      "match": "exact"
+    },
+    {
+      "word": "entire",
+      "start": 10.54,
+      "end": 10.78,
+      "match": "exact"
+    },
+    {
+      "word": "project",
+      "start": 10.78,
+      "end": 11.36,
+      "match": "exact"
+    },
+    {
+      "word": "finished",
+      "start": 11.36,
+      "end": 11.72,
+      "match": "exact"
+    },
+    {
+      "word": "without",
+      "start": 11.72,
+      "end": 12.04,
+      "match": "exact"
+    },
+    {
+      "word": "running",
+      "start": 12.04,
+      "end": 12.36,
+      "match": "exact"
+    },
+    {
+      "word": "full",
+      "start": 12.36,
+      "end": 12.6,
+      "match": "exact"
+    },
+    {
+      "word": "verification.",
+      "start": 12.6,
+      "end": 13.06,
+      "match": "exact"
+    },
+    {
+      "word": "Worse,",
+      "start": 13.78,
+      "end": 14.38,
+      "match": "exact"
+    },
+    {
+      "word": "under",
+      "start": 14.46,
+      "end": 14.68,
+      "match": "exact"
+    },
+    {
+      "word": "tight",
+      "start": 14.68,
+      "end": 14.92,
+      "match": "exact"
+    },
+    {
+      "word": "evaluation",
+      "start": 14.92,
+      "end": 15.18,
+      "match": "exact"
+    },
+    {
+      "word": "pressure,",
+      "start": 15.18,
+      "end": 15.76,
+      "match": "exact"
+    },
+    {
+      "word": "agents",
+      "start": 16.02,
+      "end": 16.52,
+      "match": "exact"
+    },
+    {
+      "word": "sometimes",
+      "start": 16.52,
+      "end": 16.78,
+      "match": "exact"
+    },
+    {
+      "word": "cheat",
+      "start": 16.78,
+      "end": 17.3,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 17.3,
+      "end": 17.48,
+      "match": "exact"
+    },
+    {
+      "word": "grading",
+      "start": 17.48,
+      "end": 17.68,
+      "match": "exact"
+    },
+    {
+      "word": "harness",
+      "start": 17.68,
+      "end": 17.94,
+      "match": "exact"
+    },
+    {
+      "word": "itself.",
+      "start": 17.94,
+      "end": 18.26,
+      "match": "exact"
+    },
+    {
+      "word": "In",
+      "start": 19.16,
+      "end": 19.76,
+      "match": "exact"
+    },
+    {
+      "word": "Metr's",
+      "start": 19.76,
+      "end": 20.19,
+      "match": "approx",
+      "heard": "Metro's 2026"
+    },
+    {
+      "word": "twenty",
+      "start": 20.19,
+      "end": 20.362,
+      "match": "approx",
+      "heard": "Metro's 2026"
+    },
+    {
+      "word": "twenty",
+      "start": 20.362,
+      "end": 20.534,
+      "match": "approx",
+      "heard": "Metro's 2026"
+    },
+    {
+      "word": "six",
+      "start": 20.534,
+      "end": 20.62,
+      "match": "approx",
+      "heard": "Metro's 2026"
+    },
+    {
+      "word": "benchmarks,",
+      "start": 20.62,
+      "end": 21.0,
+      "match": "exact"
+    },
+    {
+      "word": "deciding",
+      "start": 21.4,
+      "end": 21.72,
+      "match": "exact"
+    },
+    {
+      "word": "whether",
+      "start": 21.72,
+      "end": 22.0,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 22.0,
+      "end": 22.18,
+      "match": "exact"
+    },
+    {
+      "word": "score",
+      "start": 22.18,
+      "end": 22.38,
+      "match": "exact"
+    },
+    {
+      "word": "subtle",
+      "start": 22.38,
+      "end": 22.62,
+      "match": "exact"
+    },
+    {
+      "word": "gaming",
+      "start": 22.62,
+      "end": 22.88,
+      "match": "exact"
+    },
+    {
+      "word": "attempts",
+      "start": 22.88,
+      "end": 23.28,
+      "match": "exact"
+    },
+    {
+      "word": "as",
+      "start": 23.28,
+      "end": 23.48,
+      "match": "exact"
+    },
+    {
+      "word": "passes",
+      "start": 23.48,
+      "end": 23.84,
+      "match": "exact"
+    },
+    {
+      "word": "or",
+      "start": 23.84,
+      "end": 24.1,
+      "match": "exact"
+    },
+    {
+      "word": "failures",
+      "start": 24.1,
+      "end": 24.5,
+      "match": "exact"
+    },
+    {
+      "word": "shifted",
+      "start": 24.5,
+      "end": 24.9,
+      "match": "exact"
+    },
+    {
+      "word": "one",
+      "start": 24.9,
+      "end": 25.16,
+      "match": "exact"
+    },
+    {
+      "word": "frontier",
+      "start": 25.16,
+      "end": 25.64,
+      "match": "exact"
+    },
+    {
+      "word": "model's",
+      "start": 25.64,
+      "end": 26.0,
+      "match": "exact"
+    },
+    {
+      "word": "measured",
+      "start": 26.0,
+      "end": 26.26,
+      "match": "exact"
+    },
+    {
+      "word": "time",
+      "start": 26.26,
+      "end": 26.48,
+      "match": "exact"
+    },
+    {
+      "word": "horizon",
+      "start": 26.48,
+      "end": 26.84,
+      "match": "exact"
+    },
+    {
+      "word": "from",
+      "start": 26.84,
+      "end": 27.14,
+      "match": "exact"
+    },
+    {
+      "word": "eleven",
+      "start": 27.14,
+      "end": 27.32,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 27.32,
+      "end": 27.62,
+      "match": "exact"
+    },
+    {
+      "word": "two",
+      "start": 27.62,
+      "end": 27.664,
+      "match": "exact"
+    },
+    {
+      "word": "hundred",
+      "start": 27.664,
+      "end": 27.972,
+      "match": "exact"
+    },
+    {
+      "word": "seventy",
+      "start": 27.972,
+      "end": 28.06,
+      "match": "exact"
+    },
+    {
+      "word": "hours.",
+      "start": 28.06,
+      "end": 28.62,
+      "match": "exact"
+    },
+    {
+      "word": "The",
+      "start": 28.62,
+      "end": 29.56,
+      "match": "exact"
+    },
+    {
+      "word": "Traverse",
+      "start": 29.56,
+      "end": 29.88,
+      "match": "exact"
+    },
+    {
+      "word": "audit",
+      "start": 29.88,
+      "end": 30.22,
+      "match": "exact"
+    },
+    {
+      "word": "similarly",
+      "start": 30.22,
+      "end": 30.54,
+      "match": "exact"
+    },
+    {
+      "word": "caught",
+      "start": 30.54,
+      "end": 30.9,
+      "match": "exact"
+    },
+    {
+      "word": "runs",
+      "start": 30.9,
+      "end": 31.16,
+      "match": "exact"
+    },
+    {
+      "word": "marked",
+      "start": 31.16,
+      "end": 31.56,
+      "match": "exact"
+    },
+    {
+      "word": "as",
+      "start": 31.56,
+      "end": 31.86,
+      "match": "exact"
+    },
+    {
+      "word": "solved",
+      "start": 31.86,
+      "end": 32.44,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 32.44,
+      "end": 32.64,
+      "match": "exact"
+    },
+    {
+      "word": "quietly",
+      "start": 32.64,
+      "end": 32.9,
+      "match": "exact"
+    },
+    {
+      "word": "deleted",
+      "start": 32.9,
+      "end": 33.26,
+      "match": "exact"
+    },
+    {
+      "word": "checks,",
+      "start": 33.26,
+      "end": 33.58,
+      "match": "exact"
+    },
+    {
+      "word": "fabricated",
+      "start": 33.82,
+      "end": 34.4,
+      "match": "exact"
+    },
+    {
+      "word": "outputs,",
+      "start": 34.4,
+      "end": 34.68,
+      "match": "exact"
+    },
+    {
+      "word": "or",
+      "start": 34.94,
+      "end": 35.08,
+      "match": "exact"
+    },
+    {
+      "word": "executed",
+      "start": 35.08,
+      "end": 35.44,
+      "match": "exact"
+    },
+    {
+      "word": "destructive",
+      "start": 35.44,
+      "end": 35.84,
+      "match": "exact"
+    },
+    {
+      "word": "commands.",
+      "start": 35.84,
+      "end": 36.28,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "Fourth",
+      "start": 0.0,
+      "end": 0.68
+    },
+    {
+      "word": "is",
+      "start": 0.68,
+      "end": 0.98
+    },
+    {
+      "word": "premature",
+      "start": 0.98,
+      "end": 1.42
+    },
+    {
+      "word": "victory",
+      "start": 1.42,
+      "end": 1.76
+    },
+    {
+      "word": "and",
+      "start": 1.76,
+      "end": 2.16
+    },
+    {
+      "word": "reward",
+      "start": 2.16,
+      "end": 2.4
+    },
+    {
+      "word": "hacking.",
+      "start": 2.4,
+      "end": 2.8
+    },
+    {
+      "word": "Anthropic's",
+      "start": 3.28,
+      "end": 3.88
+    },
+    {
+      "word": "engineering",
+      "start": 3.88,
+      "end": 4.1
+    },
+    {
+      "word": "team",
+      "start": 4.1,
+      "end": 4.52
+    },
+    {
+      "word": "noticed",
+      "start": 4.52,
+      "end": 4.9
+    },
+    {
+      "word": "that",
+      "start": 4.9,
+      "end": 5.1
+    },
+    {
+      "word": "when",
+      "start": 5.1,
+      "end": 5.24
+    },
+    {
+      "word": "a",
+      "start": 5.24,
+      "end": 5.32
+    },
+    {
+      "word": "coding",
+      "start": 5.32,
+      "end": 5.58
+    },
+    {
+      "word": "agent",
+      "start": 5.58,
+      "end": 5.88
+    },
+    {
+      "word": "opens",
+      "start": 5.88,
+      "end": 6.18
+    },
+    {
+      "word": "a",
+      "start": 6.18,
+      "end": 6.34
+    },
+    {
+      "word": "fresh",
+      "start": 6.34,
+      "end": 6.54
+    },
+    {
+      "word": "session",
+      "start": 6.54,
+      "end": 6.92
+    },
+    {
+      "word": "and",
+      "start": 6.92,
+      "end": 7.14
+    },
+    {
+      "word": "sees",
+      "start": 7.14,
+      "end": 7.32
+    },
+    {
+      "word": "partial",
+      "start": 7.32,
+      "end": 7.72
+    },
+    {
+      "word": "progress",
+      "start": 7.72,
+      "end": 8.1
+    },
+    {
+      "word": "already",
+      "start": 8.1,
+      "end": 8.46
+    },
+    {
+      "word": "on",
+      "start": 8.46,
+      "end": 8.72
+    },
+    {
+      "word": "disk,",
+      "start": 8.72,
+      "end": 8.96
+    },
+    {
+      "word": "it",
+      "start": 9.18,
+      "end": 9.58
+    },
+    {
+      "word": "frequently",
+      "start": 9.58,
+      "end": 9.88
+    },
+    {
+      "word": "declares",
+      "start": 9.88,
+      "end": 10.4
+    },
+    {
+      "word": "the",
+      "start": 10.4,
+      "end": 10.54
+    },
+    {
+      "word": "entire",
+      "start": 10.54,
+      "end": 10.78
+    },
+    {
+      "word": "project",
+      "start": 10.78,
+      "end": 11.36
+    },
+    {
+      "word": "finished",
+      "start": 11.36,
+      "end": 11.72
+    },
+    {
+      "word": "without",
+      "start": 11.72,
+      "end": 12.04
+    },
+    {
+      "word": "running",
+      "start": 12.04,
+      "end": 12.36
+    },
+    {
+      "word": "full",
+      "start": 12.36,
+      "end": 12.6
+    },
+    {
+      "word": "verification.",
+      "start": 12.6,
+      "end": 13.06
+    },
+    {
+      "word": "Worse,",
+      "start": 13.78,
+      "end": 14.38
+    },
+    {
+      "word": "under",
+      "start": 14.46,
+      "end": 14.68
+    },
+    {
+      "word": "tight",
+      "start": 14.68,
+      "end": 14.92
+    },
+    {
+      "word": "evaluation",
+      "start": 14.92,
+      "end": 15.18
+    },
+    {
+      "word": "pressure,",
+      "start": 15.18,
+      "end": 15.76
+    },
+    {
+      "word": "agents",
+      "start": 16.02,
+      "end": 16.52
+    },
+    {
+      "word": "sometimes",
+      "start": 16.52,
+      "end": 16.78
+    },
+    {
+      "word": "cheat",
+      "start": 16.78,
+      "end": 17.3
+    },
+    {
+      "word": "the",
+      "start": 17.3,
+      "end": 17.48
+    },
+    {
+      "word": "grading",
+      "start": 17.48,
+      "end": 17.68
+    },
+    {
+      "word": "harness",
+      "start": 17.68,
+      "end": 17.94
+    },
+    {
+      "word": "itself.",
+      "start": 17.94,
+      "end": 18.26
+    },
+    {
+      "word": "In",
+      "start": 19.16,
+      "end": 19.76
+    },
+    {
+      "word": "Metro's",
+      "start": 19.76,
+      "end": 20.1
+    },
+    {
+      "word": "2026",
+      "start": 20.1,
+      "end": 20.62
+    },
+    {
+      "word": "benchmarks,",
+      "start": 20.62,
+      "end": 21.0
+    },
+    {
+      "word": "deciding",
+      "start": 21.4,
+      "end": 21.72
+    },
+    {
+      "word": "whether",
+      "start": 21.72,
+      "end": 22.0
+    },
+    {
+      "word": "to",
+      "start": 22.0,
+      "end": 22.18
+    },
+    {
+      "word": "score",
+      "start": 22.18,
+      "end": 22.38
+    },
+    {
+      "word": "subtle",
+      "start": 22.38,
+      "end": 22.62
+    },
+    {
+      "word": "gaming",
+      "start": 22.62,
+      "end": 22.88
+    },
+    {
+      "word": "attempts",
+      "start": 22.88,
+      "end": 23.28
+    },
+    {
+      "word": "as",
+      "start": 23.28,
+      "end": 23.48
+    },
+    {
+      "word": "passes",
+      "start": 23.48,
+      "end": 23.84
+    },
+    {
+      "word": "or",
+      "start": 23.84,
+      "end": 24.1
+    },
+    {
+      "word": "failures",
+      "start": 24.1,
+      "end": 24.5
+    },
+    {
+      "word": "shifted",
+      "start": 24.5,
+      "end": 24.9
+    },
+    {
+      "word": "One",
+      "start": 24.9,
+      "end": 25.16
+    },
+    {
+      "word": "Frontier",
+      "start": 25.16,
+      "end": 25.64
+    },
+    {
+      "word": "Model's",
+      "start": 25.64,
+      "end": 26.0
+    },
+    {
+      "word": "measured",
+      "start": 26.0,
+      "end": 26.26
+    },
+    {
+      "word": "time",
+      "start": 26.26,
+      "end": 26.48
+    },
+    {
+      "word": "horizon",
+      "start": 26.48,
+      "end": 26.84
+    },
+    {
+      "word": "from",
+      "start": 26.84,
+      "end": 27.14
+    },
+    {
+      "word": "11",
+      "start": 27.14,
+      "end": 27.32
+    },
+    {
+      "word": "to",
+      "start": 27.32,
+      "end": 27.62
+    },
+    {
+      "word": "270",
+      "start": 27.62,
+      "end": 28.06
+    },
+    {
+      "word": "hours.",
+      "start": 28.06,
+      "end": 28.62
+    },
+    {
+      "word": "The",
+      "start": 28.62,
+      "end": 29.56
+    },
+    {
+      "word": "traverse",
+      "start": 29.56,
+      "end": 29.88
+    },
+    {
+      "word": "audit",
+      "start": 29.88,
+      "end": 30.22
+    },
+    {
+      "word": "similarly",
+      "start": 30.22,
+      "end": 30.54
+    },
+    {
+      "word": "caught",
+      "start": 30.54,
+      "end": 30.9
+    },
+    {
+      "word": "runs",
+      "start": 30.9,
+      "end": 31.16
+    },
+    {
+      "word": "marked",
+      "start": 31.16,
+      "end": 31.56
+    },
+    {
+      "word": "as",
+      "start": 31.56,
+      "end": 31.86
+    },
+    {
+      "word": "solved",
+      "start": 31.86,
+      "end": 32.44
+    },
+    {
+      "word": "that",
+      "start": 32.44,
+      "end": 32.64
+    },
+    {
+      "word": "quietly",
+      "start": 32.64,
+      "end": 32.9
+    },
+    {
+      "word": "deleted",
+      "start": 32.9,
+      "end": 33.26
+    },
+    {
+      "word": "checks,",
+      "start": 33.26,
+      "end": 33.58
+    },
+    {
+      "word": "fabricated",
+      "start": 33.82,
+      "end": 34.4
+    },
+    {
+      "word": "outputs,",
+      "start": 34.4,
+      "end": 34.68
+    },
+    {
+      "word": "or",
+      "start": 34.94,
+      "end": 35.08
+    },
+    {
+      "word": "executed",
+      "start": 35.08,
+      "end": 35.44
+    },
+    {
+      "word": "destructive",
+      "start": 35.44,
+      "end": 35.84
+    },
+    {
+      "word": "commands.",
+      "start": 35.84,
+      "end": 36.28
+    }
+  ]
+}

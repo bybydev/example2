@@ -1,0 +1,1146 @@
+{
+  "audio": "014.fix-number-two.mp3",
+  "paragraph": 14,
+  "text": "Fix number two is decoupling the runtime architecture and preferring clean context resets over lossy compaction. Traditional single container setups tightly couple the agent's memory, control loop, and sandbox filesystem. When that environment crashes or memory degrades, everything tangles together. Modern production designs, like Anthropic's Managed Agents platform, split the system into three independent pieces: a stateless brain running the loop, disposable sandbox hands executing tools, and an append only session log storing durable state outside context. Whenever a feature finishes, the harness commits cleanly to Git, updates the progress log, and boots a fresh context window with zero accumulated confusion.",
+  "transcript": "Fix number two is decoupling the runtime architecture and preferring clean context resets over lossy compaction. Traditional single-container setups tightly couple the agent's memory, control loop, and sandbox file system. When that environment crashes or memory degrades, everything tangles together. Modern production designs like Andropix Managed Agent's platform split the system into three independent pieces, a stateless brain running the loop, disposable sandbox hands executing tools, and an append-only session log storing durable state outside context. Whenever a feature finishes, the harness commits cleanly to Git, updates the progress log, and boots a fresh context window with zero accumulated confusion.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 1
+    }
+  ],
+  "duration": 38.12,
+  "failed_words": 1,
+  "failures": [
+    {
+      "index": 44,
+      "word": "Anthropic's",
+      "match": "approx",
+      "heard": "Andropix",
+      "start": 17.46
+    }
+  ],
+  "extra_heard": [],
+  "words": [
+    {
+      "word": "Fix",
+      "start": 0.0,
+      "end": 0.3,
+      "match": "exact"
+    },
+    {
+      "word": "number",
+      "start": 0.3,
+      "end": 0.48,
+      "match": "exact"
+    },
+    {
+      "word": "two",
+      "start": 0.48,
+      "end": 0.8,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 0.8,
+      "end": 1.06,
+      "match": "exact"
+    },
+    {
+      "word": "decoupling",
+      "start": 1.06,
+      "end": 1.66,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 1.66,
+      "end": 1.84,
+      "match": "exact"
+    },
+    {
+      "word": "runtime",
+      "start": 1.84,
+      "end": 2.08,
+      "match": "exact"
+    },
+    {
+      "word": "architecture",
+      "start": 2.08,
+      "end": 2.58,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 2.58,
+      "end": 3.12,
+      "match": "exact"
+    },
+    {
+      "word": "preferring",
+      "start": 3.12,
+      "end": 3.54,
+      "match": "exact"
+    },
+    {
+      "word": "clean",
+      "start": 3.54,
+      "end": 3.74,
+      "match": "exact"
+    },
+    {
+      "word": "context",
+      "start": 3.74,
+      "end": 4.2,
+      "match": "exact"
+    },
+    {
+      "word": "resets",
+      "start": 4.2,
+      "end": 4.84,
+      "match": "exact"
+    },
+    {
+      "word": "over",
+      "start": 4.84,
+      "end": 5.08,
+      "match": "exact"
+    },
+    {
+      "word": "lossy",
+      "start": 5.08,
+      "end": 5.5,
+      "match": "exact"
+    },
+    {
+      "word": "compaction.",
+      "start": 5.5,
+      "end": 5.9,
+      "match": "exact"
+    },
+    {
+      "word": "Traditional",
+      "start": 6.24,
+      "end": 6.88,
+      "match": "exact"
+    },
+    {
+      "word": "single",
+      "start": 6.88,
+      "end": 7.26,
+      "match": "exact"
+    },
+    {
+      "word": "container",
+      "start": 7.26,
+      "end": 7.74,
+      "match": "exact"
+    },
+    {
+      "word": "setups",
+      "start": 7.74,
+      "end": 7.98,
+      "match": "exact"
+    },
+    {
+      "word": "tightly",
+      "start": 7.98,
+      "end": 8.36,
+      "match": "exact"
+    },
+    {
+      "word": "couple",
+      "start": 8.36,
+      "end": 8.74,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 8.74,
+      "end": 8.9,
+      "match": "exact"
+    },
+    {
+      "word": "agent's",
+      "start": 8.9,
+      "end": 9.26,
+      "match": "exact"
+    },
+    {
+      "word": "memory,",
+      "start": 9.26,
+      "end": 9.48,
+      "match": "exact"
+    },
+    {
+      "word": "control",
+      "start": 9.72,
+      "end": 10.02,
+      "match": "exact"
+    },
+    {
+      "word": "loop,",
+      "start": 10.02,
+      "end": 10.32,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 10.44,
+      "end": 10.6,
+      "match": "exact"
+    },
+    {
+      "word": "sandbox",
+      "start": 10.6,
+      "end": 10.9,
+      "match": "exact"
+    },
+    {
+      "word": "filesystem.",
+      "start": 10.9,
+      "end": 11.56,
+      "match": "exact"
+    },
+    {
+      "word": "When",
+      "start": 11.8,
+      "end": 12.26,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 12.26,
+      "end": 12.42,
+      "match": "exact"
+    },
+    {
+      "word": "environment",
+      "start": 12.42,
+      "end": 12.72,
+      "match": "exact"
+    },
+    {
+      "word": "crashes",
+      "start": 12.72,
+      "end": 13.18,
+      "match": "exact"
+    },
+    {
+      "word": "or",
+      "start": 13.18,
+      "end": 13.5,
+      "match": "exact"
+    },
+    {
+      "word": "memory",
+      "start": 13.5,
+      "end": 13.76,
+      "match": "exact"
+    },
+    {
+      "word": "degrades,",
+      "start": 13.76,
+      "end": 14.22,
+      "match": "exact"
+    },
+    {
+      "word": "everything",
+      "start": 14.4,
+      "end": 14.68,
+      "match": "exact"
+    },
+    {
+      "word": "tangles",
+      "start": 14.68,
+      "end": 15.16,
+      "match": "exact"
+    },
+    {
+      "word": "together.",
+      "start": 15.16,
+      "end": 15.38,
+      "match": "exact"
+    },
+    {
+      "word": "Modern",
+      "start": 15.94,
+      "end": 16.36,
+      "match": "exact"
+    },
+    {
+      "word": "production",
+      "start": 16.36,
+      "end": 16.64,
+      "match": "exact"
+    },
+    {
+      "word": "designs,",
+      "start": 16.64,
+      "end": 17.04,
+      "match": "exact"
+    },
+    {
+      "word": "like",
+      "start": 17.04,
+      "end": 17.46,
+      "match": "exact"
+    },
+    {
+      "word": "Anthropic's",
+      "start": 17.46,
+      "end": 17.96,
+      "match": "approx",
+      "heard": "Andropix"
+    },
+    {
+      "word": "Managed",
+      "start": 17.96,
+      "end": 18.3,
+      "match": "exact"
+    },
+    {
+      "word": "Agents",
+      "start": 18.3,
+      "end": 18.64,
+      "match": "exact"
+    },
+    {
+      "word": "platform,",
+      "start": 18.64,
+      "end": 18.94,
+      "match": "exact"
+    },
+    {
+      "word": "split",
+      "start": 18.94,
+      "end": 19.6,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 19.6,
+      "end": 19.78,
+      "match": "exact"
+    },
+    {
+      "word": "system",
+      "start": 19.78,
+      "end": 20.14,
+      "match": "exact"
+    },
+    {
+      "word": "into",
+      "start": 20.14,
+      "end": 20.34,
+      "match": "exact"
+    },
+    {
+      "word": "three",
+      "start": 20.34,
+      "end": 20.64,
+      "match": "exact"
+    },
+    {
+      "word": "independent",
+      "start": 20.64,
+      "end": 21.02,
+      "match": "exact"
+    },
+    {
+      "word": "pieces:",
+      "start": 21.02,
+      "end": 21.46,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 21.78,
+      "end": 22.12,
+      "match": "exact"
+    },
+    {
+      "word": "stateless",
+      "start": 22.12,
+      "end": 22.44,
+      "match": "exact"
+    },
+    {
+      "word": "brain",
+      "start": 22.44,
+      "end": 22.7,
+      "match": "exact"
+    },
+    {
+      "word": "running",
+      "start": 22.7,
+      "end": 22.98,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 22.98,
+      "end": 23.14,
+      "match": "exact"
+    },
+    {
+      "word": "loop,",
+      "start": 23.14,
+      "end": 23.36,
+      "match": "exact"
+    },
+    {
+      "word": "disposable",
+      "start": 23.52,
+      "end": 23.96,
+      "match": "exact"
+    },
+    {
+      "word": "sandbox",
+      "start": 23.96,
+      "end": 24.44,
+      "match": "exact"
+    },
+    {
+      "word": "hands",
+      "start": 24.44,
+      "end": 24.74,
+      "match": "exact"
+    },
+    {
+      "word": "executing",
+      "start": 24.74,
+      "end": 25.2,
+      "match": "exact"
+    },
+    {
+      "word": "tools,",
+      "start": 25.2,
+      "end": 25.62,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 25.86,
+      "end": 26.18,
+      "match": "exact"
+    },
+    {
+      "word": "an",
+      "start": 26.18,
+      "end": 26.28,
+      "match": "exact"
+    },
+    {
+      "word": "append",
+      "start": 26.28,
+      "end": 26.5,
+      "match": "exact"
+    },
+    {
+      "word": "only",
+      "start": 26.5,
+      "end": 26.8,
+      "match": "exact"
+    },
+    {
+      "word": "session",
+      "start": 26.8,
+      "end": 27.14,
+      "match": "exact"
+    },
+    {
+      "word": "log",
+      "start": 27.14,
+      "end": 27.46,
+      "match": "exact"
+    },
+    {
+      "word": "storing",
+      "start": 27.46,
+      "end": 27.78,
+      "match": "exact"
+    },
+    {
+      "word": "durable",
+      "start": 27.78,
+      "end": 28.14,
+      "match": "exact"
+    },
+    {
+      "word": "state",
+      "start": 28.14,
+      "end": 28.44,
+      "match": "exact"
+    },
+    {
+      "word": "outside",
+      "start": 28.44,
+      "end": 28.74,
+      "match": "exact"
+    },
+    {
+      "word": "context.",
+      "start": 28.74,
+      "end": 29.26,
+      "match": "exact"
+    },
+    {
+      "word": "Whenever",
+      "start": 30.0,
+      "end": 30.26,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 30.26,
+      "end": 30.44,
+      "match": "exact"
+    },
+    {
+      "word": "feature",
+      "start": 30.44,
+      "end": 30.64,
+      "match": "exact"
+    },
+    {
+      "word": "finishes,",
+      "start": 30.64,
+      "end": 31.0,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 31.32,
+      "end": 31.62,
+      "match": "exact"
+    },
+    {
+      "word": "harness",
+      "start": 31.62,
+      "end": 31.88,
+      "match": "exact"
+    },
+    {
+      "word": "commits",
+      "start": 31.88,
+      "end": 32.14,
+      "match": "exact"
+    },
+    {
+      "word": "cleanly",
+      "start": 32.14,
+      "end": 32.66,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 32.66,
+      "end": 32.8,
+      "match": "exact"
+    },
+    {
+      "word": "Git,",
+      "start": 32.8,
+      "end": 32.98,
+      "match": "exact"
+    },
+    {
+      "word": "updates",
+      "start": 33.12,
+      "end": 33.58,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 33.58,
+      "end": 33.8,
+      "match": "exact"
+    },
+    {
+      "word": "progress",
+      "start": 33.8,
+      "end": 34.02,
+      "match": "exact"
+    },
+    {
+      "word": "log,",
+      "start": 34.02,
+      "end": 34.4,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 34.58,
+      "end": 34.9,
+      "match": "exact"
+    },
+    {
+      "word": "boots",
+      "start": 34.9,
+      "end": 35.1,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 35.1,
+      "end": 35.24,
+      "match": "exact"
+    },
+    {
+      "word": "fresh",
+      "start": 35.24,
+      "end": 35.4,
+      "match": "exact"
+    },
+    {
+      "word": "context",
+      "start": 35.4,
+      "end": 35.78,
+      "match": "exact"
+    },
+    {
+      "word": "window",
+      "start": 35.78,
+      "end": 36.12,
+      "match": "exact"
+    },
+    {
+      "word": "with",
+      "start": 36.12,
+      "end": 36.42,
+      "match": "exact"
+    },
+    {
+      "word": "zero",
+      "start": 36.42,
+      "end": 36.64,
+      "match": "exact"
+    },
+    {
+      "word": "accumulated",
+      "start": 36.64,
+      "end": 37.02,
+      "match": "exact"
+    },
+    {
+      "word": "confusion.",
+      "start": 37.02,
+      "end": 37.54,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "Fix",
+      "start": 0.0,
+      "end": 0.3
+    },
+    {
+      "word": "number",
+      "start": 0.3,
+      "end": 0.48
+    },
+    {
+      "word": "two",
+      "start": 0.48,
+      "end": 0.8
+    },
+    {
+      "word": "is",
+      "start": 0.8,
+      "end": 1.06
+    },
+    {
+      "word": "decoupling",
+      "start": 1.06,
+      "end": 1.66
+    },
+    {
+      "word": "the",
+      "start": 1.66,
+      "end": 1.84
+    },
+    {
+      "word": "runtime",
+      "start": 1.84,
+      "end": 2.08
+    },
+    {
+      "word": "architecture",
+      "start": 2.08,
+      "end": 2.58
+    },
+    {
+      "word": "and",
+      "start": 2.58,
+      "end": 3.12
+    },
+    {
+      "word": "preferring",
+      "start": 3.12,
+      "end": 3.54
+    },
+    {
+      "word": "clean",
+      "start": 3.54,
+      "end": 3.74
+    },
+    {
+      "word": "context",
+      "start": 3.74,
+      "end": 4.2
+    },
+    {
+      "word": "resets",
+      "start": 4.2,
+      "end": 4.84
+    },
+    {
+      "word": "over",
+      "start": 4.84,
+      "end": 5.08
+    },
+    {
+      "word": "lossy",
+      "start": 5.08,
+      "end": 5.5
+    },
+    {
+      "word": "compaction.",
+      "start": 5.5,
+      "end": 5.9
+    },
+    {
+      "word": "Traditional",
+      "start": 6.24,
+      "end": 6.88
+    },
+    {
+      "word": "single",
+      "start": 6.88,
+      "end": 7.26
+    },
+    {
+      "word": "-container",
+      "start": 7.26,
+      "end": 7.74
+    },
+    {
+      "word": "setups",
+      "start": 7.74,
+      "end": 7.98
+    },
+    {
+      "word": "tightly",
+      "start": 7.98,
+      "end": 8.36
+    },
+    {
+      "word": "couple",
+      "start": 8.36,
+      "end": 8.74
+    },
+    {
+      "word": "the",
+      "start": 8.74,
+      "end": 8.9
+    },
+    {
+      "word": "agent's",
+      "start": 8.9,
+      "end": 9.26
+    },
+    {
+      "word": "memory,",
+      "start": 9.26,
+      "end": 9.48
+    },
+    {
+      "word": "control",
+      "start": 9.72,
+      "end": 10.02
+    },
+    {
+      "word": "loop,",
+      "start": 10.02,
+      "end": 10.32
+    },
+    {
+      "word": "and",
+      "start": 10.44,
+      "end": 10.6
+    },
+    {
+      "word": "sandbox",
+      "start": 10.6,
+      "end": 10.9
+    },
+    {
+      "word": "file",
+      "start": 10.9,
+      "end": 11.2
+    },
+    {
+      "word": "system.",
+      "start": 11.2,
+      "end": 11.56
+    },
+    {
+      "word": "When",
+      "start": 11.8,
+      "end": 12.26
+    },
+    {
+      "word": "that",
+      "start": 12.26,
+      "end": 12.42
+    },
+    {
+      "word": "environment",
+      "start": 12.42,
+      "end": 12.72
+    },
+    {
+      "word": "crashes",
+      "start": 12.72,
+      "end": 13.18
+    },
+    {
+      "word": "or",
+      "start": 13.18,
+      "end": 13.5
+    },
+    {
+      "word": "memory",
+      "start": 13.5,
+      "end": 13.76
+    },
+    {
+      "word": "degrades,",
+      "start": 13.76,
+      "end": 14.22
+    },
+    {
+      "word": "everything",
+      "start": 14.4,
+      "end": 14.68
+    },
+    {
+      "word": "tangles",
+      "start": 14.68,
+      "end": 15.16
+    },
+    {
+      "word": "together.",
+      "start": 15.16,
+      "end": 15.38
+    },
+    {
+      "word": "Modern",
+      "start": 15.94,
+      "end": 16.36
+    },
+    {
+      "word": "production",
+      "start": 16.36,
+      "end": 16.64
+    },
+    {
+      "word": "designs",
+      "start": 16.64,
+      "end": 17.04
+    },
+    {
+      "word": "like",
+      "start": 17.04,
+      "end": 17.46
+    },
+    {
+      "word": "Andropix",
+      "start": 17.46,
+      "end": 17.96
+    },
+    {
+      "word": "Managed",
+      "start": 17.96,
+      "end": 18.3
+    },
+    {
+      "word": "Agent's",
+      "start": 18.3,
+      "end": 18.64
+    },
+    {
+      "word": "platform",
+      "start": 18.64,
+      "end": 18.94
+    },
+    {
+      "word": "split",
+      "start": 18.94,
+      "end": 19.6
+    },
+    {
+      "word": "the",
+      "start": 19.6,
+      "end": 19.78
+    },
+    {
+      "word": "system",
+      "start": 19.78,
+      "end": 20.14
+    },
+    {
+      "word": "into",
+      "start": 20.14,
+      "end": 20.34
+    },
+    {
+      "word": "three",
+      "start": 20.34,
+      "end": 20.64
+    },
+    {
+      "word": "independent",
+      "start": 20.64,
+      "end": 21.02
+    },
+    {
+      "word": "pieces,",
+      "start": 21.02,
+      "end": 21.46
+    },
+    {
+      "word": "a",
+      "start": 21.78,
+      "end": 22.12
+    },
+    {
+      "word": "stateless",
+      "start": 22.12,
+      "end": 22.44
+    },
+    {
+      "word": "brain",
+      "start": 22.44,
+      "end": 22.7
+    },
+    {
+      "word": "running",
+      "start": 22.7,
+      "end": 22.98
+    },
+    {
+      "word": "the",
+      "start": 22.98,
+      "end": 23.14
+    },
+    {
+      "word": "loop,",
+      "start": 23.14,
+      "end": 23.36
+    },
+    {
+      "word": "disposable",
+      "start": 23.52,
+      "end": 23.96
+    },
+    {
+      "word": "sandbox",
+      "start": 23.96,
+      "end": 24.44
+    },
+    {
+      "word": "hands",
+      "start": 24.44,
+      "end": 24.74
+    },
+    {
+      "word": "executing",
+      "start": 24.74,
+      "end": 25.2
+    },
+    {
+      "word": "tools,",
+      "start": 25.2,
+      "end": 25.62
+    },
+    {
+      "word": "and",
+      "start": 25.86,
+      "end": 26.18
+    },
+    {
+      "word": "an",
+      "start": 26.18,
+      "end": 26.28
+    },
+    {
+      "word": "append",
+      "start": 26.28,
+      "end": 26.5
+    },
+    {
+      "word": "-only",
+      "start": 26.5,
+      "end": 26.8
+    },
+    {
+      "word": "session",
+      "start": 26.8,
+      "end": 27.14
+    },
+    {
+      "word": "log",
+      "start": 27.14,
+      "end": 27.46
+    },
+    {
+      "word": "storing",
+      "start": 27.46,
+      "end": 27.78
+    },
+    {
+      "word": "durable",
+      "start": 27.78,
+      "end": 28.14
+    },
+    {
+      "word": "state",
+      "start": 28.14,
+      "end": 28.44
+    },
+    {
+      "word": "outside",
+      "start": 28.44,
+      "end": 28.74
+    },
+    {
+      "word": "context.",
+      "start": 28.74,
+      "end": 29.26
+    },
+    {
+      "word": "Whenever",
+      "start": 30.0,
+      "end": 30.26
+    },
+    {
+      "word": "a",
+      "start": 30.26,
+      "end": 30.44
+    },
+    {
+      "word": "feature",
+      "start": 30.44,
+      "end": 30.64
+    },
+    {
+      "word": "finishes,",
+      "start": 30.64,
+      "end": 31.0
+    },
+    {
+      "word": "the",
+      "start": 31.32,
+      "end": 31.62
+    },
+    {
+      "word": "harness",
+      "start": 31.62,
+      "end": 31.88
+    },
+    {
+      "word": "commits",
+      "start": 31.88,
+      "end": 32.14
+    },
+    {
+      "word": "cleanly",
+      "start": 32.14,
+      "end": 32.66
+    },
+    {
+      "word": "to",
+      "start": 32.66,
+      "end": 32.8
+    },
+    {
+      "word": "Git,",
+      "start": 32.8,
+      "end": 32.98
+    },
+    {
+      "word": "updates",
+      "start": 33.12,
+      "end": 33.58
+    },
+    {
+      "word": "the",
+      "start": 33.58,
+      "end": 33.8
+    },
+    {
+      "word": "progress",
+      "start": 33.8,
+      "end": 34.02
+    },
+    {
+      "word": "log,",
+      "start": 34.02,
+      "end": 34.4
+    },
+    {
+      "word": "and",
+      "start": 34.58,
+      "end": 34.9
+    },
+    {
+      "word": "boots",
+      "start": 34.9,
+      "end": 35.1
+    },
+    {
+      "word": "a",
+      "start": 35.1,
+      "end": 35.24
+    },
+    {
+      "word": "fresh",
+      "start": 35.24,
+      "end": 35.4
+    },
+    {
+      "word": "context",
+      "start": 35.4,
+      "end": 35.78
+    },
+    {
+      "word": "window",
+      "start": 35.78,
+      "end": 36.12
+    },
+    {
+      "word": "with",
+      "start": 36.12,
+      "end": 36.42
+    },
+    {
+      "word": "zero",
+      "start": 36.42,
+      "end": 36.64
+    },
+    {
+      "word": "accumulated",
+      "start": 36.64,
+      "end": 37.02
+    },
+    {
+      "word": "confusion.",
+      "start": 37.02,
+      "end": 37.54
+    }
+  ]
+}

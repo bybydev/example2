@@ -1,0 +1,1193 @@
+{
+  "audio": "017.putting-the-whole.mp3",
+  "paragraph": 17,
+  "text": "Putting the whole blueprint together, long agent runs rarely collapse from a single dramatic hallucination at the end. They derail because small early mistakes stick, compound across stateful turns, and hide behind confirmation bias. Keeping multi hour workflows dependable comes down to five systems layers. Anchor goals in machine readable done conditions on disk. Decouple your brain, sandbox hands, and durable event log with clean context resets. Grade outcomes through independent verifiers and real environment checks. Enforce strict circuit breakers with plan aware rollbacks. And protect every external action with idempotency keys. Treat long agents like distributed systems, and they finally start shipping like them.",
+  "transcript": "Putting the whole blueprint together, long agent runs rarely collapse from a single dramatic hallucination at the end. They derail because small early mistakes stick, compound across stateful turns, and hide behind confirmation bias. Keeping multi-hour workflows dependable comes down to five systems layers. Anchor goals and machine-readable done conditions on disk. Decouple your brain, sandbox hands, and durable event log with clean context resets. Great outcomes through independent verifiers and real environment checks. Enforce strict circuit breakers with plan-aware rollbacks and protect every external action with idempotency keys treat long agents like distributed systems and they finally start shipping like them",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 2
+    }
+  ],
+  "duration": 34.4,
+  "failed_words": 2,
+  "failures": [
+    {
+      "index": 47,
+      "word": "in",
+      "match": "approx",
+      "heard": "and",
+      "start": 15.06
+    },
+    {
+      "index": 67,
+      "word": "Grade",
+      "match": "approx",
+      "heard": "Great",
+      "start": 21.74
+    }
+  ],
+  "extra_heard": [],
+  "words": [
+    {
+      "word": "Putting",
+      "start": 0.0,
+      "end": 0.24,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 0.24,
+      "end": 0.44,
+      "match": "exact"
+    },
+    {
+      "word": "whole",
+      "start": 0.44,
+      "end": 0.54,
+      "match": "exact"
+    },
+    {
+      "word": "blueprint",
+      "start": 0.54,
+      "end": 0.8,
+      "match": "exact"
+    },
+    {
+      "word": "together,",
+      "start": 0.8,
+      "end": 1.1,
+      "match": "exact"
+    },
+    {
+      "word": "long",
+      "start": 1.36,
+      "end": 1.54,
+      "match": "exact"
+    },
+    {
+      "word": "agent",
+      "start": 1.54,
+      "end": 1.82,
+      "match": "exact"
+    },
+    {
+      "word": "runs",
+      "start": 1.82,
+      "end": 2.02,
+      "match": "exact"
+    },
+    {
+      "word": "rarely",
+      "start": 2.02,
+      "end": 2.36,
+      "match": "exact"
+    },
+    {
+      "word": "collapse",
+      "start": 2.36,
+      "end": 2.8,
+      "match": "exact"
+    },
+    {
+      "word": "from",
+      "start": 2.8,
+      "end": 3.06,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 3.06,
+      "end": 3.16,
+      "match": "exact"
+    },
+    {
+      "word": "single",
+      "start": 3.16,
+      "end": 3.4,
+      "match": "exact"
+    },
+    {
+      "word": "dramatic",
+      "start": 3.4,
+      "end": 3.72,
+      "match": "exact"
+    },
+    {
+      "word": "hallucination",
+      "start": 3.72,
+      "end": 4.32,
+      "match": "exact"
+    },
+    {
+      "word": "at",
+      "start": 4.32,
+      "end": 4.5,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 4.5,
+      "end": 4.54,
+      "match": "exact"
+    },
+    {
+      "word": "end.",
+      "start": 4.54,
+      "end": 4.78,
+      "match": "exact"
+    },
+    {
+      "word": "They",
+      "start": 4.9,
+      "end": 5.34,
+      "match": "exact"
+    },
+    {
+      "word": "derail",
+      "start": 5.34,
+      "end": 5.7,
+      "match": "exact"
+    },
+    {
+      "word": "because",
+      "start": 5.7,
+      "end": 5.9,
+      "match": "exact"
+    },
+    {
+      "word": "small",
+      "start": 5.9,
+      "end": 6.16,
+      "match": "exact"
+    },
+    {
+      "word": "early",
+      "start": 6.16,
+      "end": 6.4,
+      "match": "exact"
+    },
+    {
+      "word": "mistakes",
+      "start": 6.4,
+      "end": 6.74,
+      "match": "exact"
+    },
+    {
+      "word": "stick,",
+      "start": 6.74,
+      "end": 7.1,
+      "match": "exact"
+    },
+    {
+      "word": "compound",
+      "start": 7.24,
+      "end": 7.62,
+      "match": "exact"
+    },
+    {
+      "word": "across",
+      "start": 7.62,
+      "end": 7.86,
+      "match": "exact"
+    },
+    {
+      "word": "stateful",
+      "start": 7.86,
+      "end": 8.3,
+      "match": "exact"
+    },
+    {
+      "word": "turns,",
+      "start": 8.3,
+      "end": 8.64,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 8.8,
+      "end": 9.12,
+      "match": "exact"
+    },
+    {
+      "word": "hide",
+      "start": 9.12,
+      "end": 9.36,
+      "match": "exact"
+    },
+    {
+      "word": "behind",
+      "start": 9.36,
+      "end": 9.6,
+      "match": "exact"
+    },
+    {
+      "word": "confirmation",
+      "start": 9.6,
+      "end": 9.94,
+      "match": "exact"
+    },
+    {
+      "word": "bias.",
+      "start": 9.94,
+      "end": 10.38,
+      "match": "exact"
+    },
+    {
+      "word": "Keeping",
+      "start": 10.84,
+      "end": 11.36,
+      "match": "exact"
+    },
+    {
+      "word": "multi",
+      "start": 11.36,
+      "end": 11.68,
+      "match": "exact"
+    },
+    {
+      "word": "hour",
+      "start": 11.68,
+      "end": 11.84,
+      "match": "exact"
+    },
+    {
+      "word": "workflows",
+      "start": 11.84,
+      "end": 12.12,
+      "match": "exact"
+    },
+    {
+      "word": "dependable",
+      "start": 12.12,
+      "end": 12.68,
+      "match": "exact"
+    },
+    {
+      "word": "comes",
+      "start": 12.68,
+      "end": 12.88,
+      "match": "exact"
+    },
+    {
+      "word": "down",
+      "start": 12.88,
+      "end": 13.08,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 13.08,
+      "end": 13.22,
+      "match": "exact"
+    },
+    {
+      "word": "five",
+      "start": 13.22,
+      "end": 13.42,
+      "match": "exact"
+    },
+    {
+      "word": "systems",
+      "start": 13.42,
+      "end": 13.76,
+      "match": "exact"
+    },
+    {
+      "word": "layers.",
+      "start": 13.76,
+      "end": 14.0,
+      "match": "exact"
+    },
+    {
+      "word": "Anchor",
+      "start": 14.34,
+      "end": 14.86,
+      "match": "exact"
+    },
+    {
+      "word": "goals",
+      "start": 14.86,
+      "end": 15.06,
+      "match": "exact"
+    },
+    {
+      "word": "in",
+      "start": 15.06,
+      "end": 15.22,
+      "match": "approx",
+      "heard": "and"
+    },
+    {
+      "word": "machine",
+      "start": 15.22,
+      "end": 15.44,
+      "match": "exact"
+    },
+    {
+      "word": "readable",
+      "start": 15.44,
+      "end": 15.84,
+      "match": "exact"
+    },
+    {
+      "word": "done",
+      "start": 15.84,
+      "end": 15.98,
+      "match": "exact"
+    },
+    {
+      "word": "conditions",
+      "start": 15.98,
+      "end": 16.38,
+      "match": "exact"
+    },
+    {
+      "word": "on",
+      "start": 16.38,
+      "end": 16.62,
+      "match": "exact"
+    },
+    {
+      "word": "disk.",
+      "start": 16.62,
+      "end": 16.86,
+      "match": "exact"
+    },
+    {
+      "word": "Decouple",
+      "start": 17.36,
+      "end": 17.78,
+      "match": "exact"
+    },
+    {
+      "word": "your",
+      "start": 17.78,
+      "end": 17.88,
+      "match": "exact"
+    },
+    {
+      "word": "brain,",
+      "start": 17.88,
+      "end": 18.18,
+      "match": "exact"
+    },
+    {
+      "word": "sandbox",
+      "start": 18.4,
+      "end": 18.72,
+      "match": "exact"
+    },
+    {
+      "word": "hands,",
+      "start": 18.72,
+      "end": 19.1,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 19.32,
+      "end": 19.42,
+      "match": "exact"
+    },
+    {
+      "word": "durable",
+      "start": 19.42,
+      "end": 19.68,
+      "match": "exact"
+    },
+    {
+      "word": "event",
+      "start": 19.68,
+      "end": 19.96,
+      "match": "exact"
+    },
+    {
+      "word": "log",
+      "start": 19.96,
+      "end": 20.18,
+      "match": "exact"
+    },
+    {
+      "word": "with",
+      "start": 20.18,
+      "end": 20.42,
+      "match": "exact"
+    },
+    {
+      "word": "clean",
+      "start": 20.42,
+      "end": 20.62,
+      "match": "exact"
+    },
+    {
+      "word": "context",
+      "start": 20.62,
+      "end": 21.0,
+      "match": "exact"
+    },
+    {
+      "word": "resets.",
+      "start": 21.0,
+      "end": 21.54,
+      "match": "exact"
+    },
+    {
+      "word": "Grade",
+      "start": 21.74,
+      "end": 22.24,
+      "match": "approx",
+      "heard": "Great"
+    },
+    {
+      "word": "outcomes",
+      "start": 22.24,
+      "end": 22.66,
+      "match": "exact"
+    },
+    {
+      "word": "through",
+      "start": 22.66,
+      "end": 22.92,
+      "match": "exact"
+    },
+    {
+      "word": "independent",
+      "start": 22.92,
+      "end": 23.2,
+      "match": "exact"
+    },
+    {
+      "word": "verifiers",
+      "start": 23.2,
+      "end": 23.74,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 23.74,
+      "end": 24.02,
+      "match": "exact"
+    },
+    {
+      "word": "real",
+      "start": 24.02,
+      "end": 24.16,
+      "match": "exact"
+    },
+    {
+      "word": "environment",
+      "start": 24.16,
+      "end": 24.46,
+      "match": "exact"
+    },
+    {
+      "word": "checks.",
+      "start": 24.46,
+      "end": 24.8,
+      "match": "exact"
+    },
+    {
+      "word": "Enforce",
+      "start": 25.06,
+      "end": 25.5,
+      "match": "exact"
+    },
+    {
+      "word": "strict",
+      "start": 25.5,
+      "end": 25.8,
+      "match": "exact"
+    },
+    {
+      "word": "circuit",
+      "start": 25.8,
+      "end": 26.02,
+      "match": "exact"
+    },
+    {
+      "word": "breakers",
+      "start": 26.02,
+      "end": 26.52,
+      "match": "exact"
+    },
+    {
+      "word": "with",
+      "start": 26.52,
+      "end": 26.64,
+      "match": "exact"
+    },
+    {
+      "word": "plan",
+      "start": 26.64,
+      "end": 26.86,
+      "match": "exact"
+    },
+    {
+      "word": "aware",
+      "start": 26.86,
+      "end": 27.0,
+      "match": "exact"
+    },
+    {
+      "word": "rollbacks.",
+      "start": 27.0,
+      "end": 27.46,
+      "match": "exact"
+    },
+    {
+      "word": "And",
+      "start": 27.46,
+      "end": 27.92,
+      "match": "exact"
+    },
+    {
+      "word": "protect",
+      "start": 27.92,
+      "end": 28.26,
+      "match": "exact"
+    },
+    {
+      "word": "every",
+      "start": 28.26,
+      "end": 28.58,
+      "match": "exact"
+    },
+    {
+      "word": "external",
+      "start": 28.58,
+      "end": 28.9,
+      "match": "exact"
+    },
+    {
+      "word": "action",
+      "start": 28.9,
+      "end": 29.28,
+      "match": "exact"
+    },
+    {
+      "word": "with",
+      "start": 29.28,
+      "end": 29.5,
+      "match": "exact"
+    },
+    {
+      "word": "idempotency",
+      "start": 29.5,
+      "end": 30.0,
+      "match": "exact"
+    },
+    {
+      "word": "keys.",
+      "start": 30.0,
+      "end": 30.3,
+      "match": "exact"
+    },
+    {
+      "word": "Treat",
+      "start": 30.3,
+      "end": 31.04,
+      "match": "exact"
+    },
+    {
+      "word": "long",
+      "start": 31.04,
+      "end": 31.28,
+      "match": "exact"
+    },
+    {
+      "word": "agents",
+      "start": 31.28,
+      "end": 31.6,
+      "match": "exact"
+    },
+    {
+      "word": "like",
+      "start": 31.6,
+      "end": 31.78,
+      "match": "exact"
+    },
+    {
+      "word": "distributed",
+      "start": 31.78,
+      "end": 32.06,
+      "match": "exact"
+    },
+    {
+      "word": "systems,",
+      "start": 32.06,
+      "end": 32.56,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 32.56,
+      "end": 32.8,
+      "match": "exact"
+    },
+    {
+      "word": "they",
+      "start": 32.8,
+      "end": 32.88,
+      "match": "exact"
+    },
+    {
+      "word": "finally",
+      "start": 32.88,
+      "end": 33.14,
+      "match": "exact"
+    },
+    {
+      "word": "start",
+      "start": 33.14,
+      "end": 33.34,
+      "match": "exact"
+    },
+    {
+      "word": "shipping",
+      "start": 33.34,
+      "end": 33.62,
+      "match": "exact"
+    },
+    {
+      "word": "like",
+      "start": 33.62,
+      "end": 33.8,
+      "match": "exact"
+    },
+    {
+      "word": "them.",
+      "start": 33.8,
+      "end": 33.98,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "Putting",
+      "start": 0.0,
+      "end": 0.24
+    },
+    {
+      "word": "the",
+      "start": 0.24,
+      "end": 0.44
+    },
+    {
+      "word": "whole",
+      "start": 0.44,
+      "end": 0.54
+    },
+    {
+      "word": "blueprint",
+      "start": 0.54,
+      "end": 0.8
+    },
+    {
+      "word": "together,",
+      "start": 0.8,
+      "end": 1.1
+    },
+    {
+      "word": "long",
+      "start": 1.36,
+      "end": 1.54
+    },
+    {
+      "word": "agent",
+      "start": 1.54,
+      "end": 1.82
+    },
+    {
+      "word": "runs",
+      "start": 1.82,
+      "end": 2.02
+    },
+    {
+      "word": "rarely",
+      "start": 2.02,
+      "end": 2.36
+    },
+    {
+      "word": "collapse",
+      "start": 2.36,
+      "end": 2.8
+    },
+    {
+      "word": "from",
+      "start": 2.8,
+      "end": 3.06
+    },
+    {
+      "word": "a",
+      "start": 3.06,
+      "end": 3.16
+    },
+    {
+      "word": "single",
+      "start": 3.16,
+      "end": 3.4
+    },
+    {
+      "word": "dramatic",
+      "start": 3.4,
+      "end": 3.72
+    },
+    {
+      "word": "hallucination",
+      "start": 3.72,
+      "end": 4.32
+    },
+    {
+      "word": "at",
+      "start": 4.32,
+      "end": 4.5
+    },
+    {
+      "word": "the",
+      "start": 4.5,
+      "end": 4.54
+    },
+    {
+      "word": "end.",
+      "start": 4.54,
+      "end": 4.78
+    },
+    {
+      "word": "They",
+      "start": 4.9,
+      "end": 5.34
+    },
+    {
+      "word": "derail",
+      "start": 5.34,
+      "end": 5.7
+    },
+    {
+      "word": "because",
+      "start": 5.7,
+      "end": 5.9
+    },
+    {
+      "word": "small",
+      "start": 5.9,
+      "end": 6.16
+    },
+    {
+      "word": "early",
+      "start": 6.16,
+      "end": 6.4
+    },
+    {
+      "word": "mistakes",
+      "start": 6.4,
+      "end": 6.74
+    },
+    {
+      "word": "stick,",
+      "start": 6.74,
+      "end": 7.1
+    },
+    {
+      "word": "compound",
+      "start": 7.24,
+      "end": 7.62
+    },
+    {
+      "word": "across",
+      "start": 7.62,
+      "end": 7.86
+    },
+    {
+      "word": "stateful",
+      "start": 7.86,
+      "end": 8.3
+    },
+    {
+      "word": "turns,",
+      "start": 8.3,
+      "end": 8.64
+    },
+    {
+      "word": "and",
+      "start": 8.8,
+      "end": 9.12
+    },
+    {
+      "word": "hide",
+      "start": 9.12,
+      "end": 9.36
+    },
+    {
+      "word": "behind",
+      "start": 9.36,
+      "end": 9.6
+    },
+    {
+      "word": "confirmation",
+      "start": 9.6,
+      "end": 9.94
+    },
+    {
+      "word": "bias.",
+      "start": 9.94,
+      "end": 10.38
+    },
+    {
+      "word": "Keeping",
+      "start": 10.84,
+      "end": 11.36
+    },
+    {
+      "word": "multi",
+      "start": 11.36,
+      "end": 11.68
+    },
+    {
+      "word": "-hour",
+      "start": 11.68,
+      "end": 11.84
+    },
+    {
+      "word": "workflows",
+      "start": 11.84,
+      "end": 12.12
+    },
+    {
+      "word": "dependable",
+      "start": 12.12,
+      "end": 12.68
+    },
+    {
+      "word": "comes",
+      "start": 12.68,
+      "end": 12.88
+    },
+    {
+      "word": "down",
+      "start": 12.88,
+      "end": 13.08
+    },
+    {
+      "word": "to",
+      "start": 13.08,
+      "end": 13.22
+    },
+    {
+      "word": "five",
+      "start": 13.22,
+      "end": 13.42
+    },
+    {
+      "word": "systems",
+      "start": 13.42,
+      "end": 13.76
+    },
+    {
+      "word": "layers.",
+      "start": 13.76,
+      "end": 14.0
+    },
+    {
+      "word": "Anchor",
+      "start": 14.34,
+      "end": 14.86
+    },
+    {
+      "word": "goals",
+      "start": 14.86,
+      "end": 15.06
+    },
+    {
+      "word": "and",
+      "start": 15.06,
+      "end": 15.22
+    },
+    {
+      "word": "machine",
+      "start": 15.22,
+      "end": 15.44
+    },
+    {
+      "word": "-readable",
+      "start": 15.44,
+      "end": 15.84
+    },
+    {
+      "word": "done",
+      "start": 15.84,
+      "end": 15.98
+    },
+    {
+      "word": "conditions",
+      "start": 15.98,
+      "end": 16.38
+    },
+    {
+      "word": "on",
+      "start": 16.38,
+      "end": 16.62
+    },
+    {
+      "word": "disk.",
+      "start": 16.62,
+      "end": 16.86
+    },
+    {
+      "word": "Decouple",
+      "start": 17.36,
+      "end": 17.78
+    },
+    {
+      "word": "your",
+      "start": 17.78,
+      "end": 17.88
+    },
+    {
+      "word": "brain,",
+      "start": 17.88,
+      "end": 18.18
+    },
+    {
+      "word": "sandbox",
+      "start": 18.4,
+      "end": 18.72
+    },
+    {
+      "word": "hands,",
+      "start": 18.72,
+      "end": 19.1
+    },
+    {
+      "word": "and",
+      "start": 19.32,
+      "end": 19.42
+    },
+    {
+      "word": "durable",
+      "start": 19.42,
+      "end": 19.68
+    },
+    {
+      "word": "event",
+      "start": 19.68,
+      "end": 19.96
+    },
+    {
+      "word": "log",
+      "start": 19.96,
+      "end": 20.18
+    },
+    {
+      "word": "with",
+      "start": 20.18,
+      "end": 20.42
+    },
+    {
+      "word": "clean",
+      "start": 20.42,
+      "end": 20.62
+    },
+    {
+      "word": "context",
+      "start": 20.62,
+      "end": 21.0
+    },
+    {
+      "word": "resets.",
+      "start": 21.0,
+      "end": 21.54
+    },
+    {
+      "word": "Great",
+      "start": 21.74,
+      "end": 22.24
+    },
+    {
+      "word": "outcomes",
+      "start": 22.24,
+      "end": 22.66
+    },
+    {
+      "word": "through",
+      "start": 22.66,
+      "end": 22.92
+    },
+    {
+      "word": "independent",
+      "start": 22.92,
+      "end": 23.2
+    },
+    {
+      "word": "verifiers",
+      "start": 23.2,
+      "end": 23.74
+    },
+    {
+      "word": "and",
+      "start": 23.74,
+      "end": 24.02
+    },
+    {
+      "word": "real",
+      "start": 24.02,
+      "end": 24.16
+    },
+    {
+      "word": "environment",
+      "start": 24.16,
+      "end": 24.46
+    },
+    {
+      "word": "checks.",
+      "start": 24.46,
+      "end": 24.8
+    },
+    {
+      "word": "Enforce",
+      "start": 25.06,
+      "end": 25.5
+    },
+    {
+      "word": "strict",
+      "start": 25.5,
+      "end": 25.8
+    },
+    {
+      "word": "circuit",
+      "start": 25.8,
+      "end": 26.02
+    },
+    {
+      "word": "breakers",
+      "start": 26.02,
+      "end": 26.52
+    },
+    {
+      "word": "with",
+      "start": 26.52,
+      "end": 26.64
+    },
+    {
+      "word": "plan",
+      "start": 26.64,
+      "end": 26.86
+    },
+    {
+      "word": "-aware",
+      "start": 26.86,
+      "end": 27.0
+    },
+    {
+      "word": "rollbacks",
+      "start": 27.0,
+      "end": 27.46
+    },
+    {
+      "word": "and",
+      "start": 27.46,
+      "end": 27.92
+    },
+    {
+      "word": "protect",
+      "start": 27.92,
+      "end": 28.26
+    },
+    {
+      "word": "every",
+      "start": 28.26,
+      "end": 28.58
+    },
+    {
+      "word": "external",
+      "start": 28.58,
+      "end": 28.9
+    },
+    {
+      "word": "action",
+      "start": 28.9,
+      "end": 29.28
+    },
+    {
+      "word": "with",
+      "start": 29.28,
+      "end": 29.5
+    },
+    {
+      "word": "idempotency",
+      "start": 29.5,
+      "end": 30.0
+    },
+    {
+      "word": "keys",
+      "start": 30.0,
+      "end": 30.3
+    },
+    {
+      "word": "treat",
+      "start": 30.3,
+      "end": 31.04
+    },
+    {
+      "word": "long",
+      "start": 31.04,
+      "end": 31.28
+    },
+    {
+      "word": "agents",
+      "start": 31.28,
+      "end": 31.6
+    },
+    {
+      "word": "like",
+      "start": 31.6,
+      "end": 31.78
+    },
+    {
+      "word": "distributed",
+      "start": 31.78,
+      "end": 32.06
+    },
+    {
+      "word": "systems",
+      "start": 32.06,
+      "end": 32.56
+    },
+    {
+      "word": "and",
+      "start": 32.56,
+      "end": 32.8
+    },
+    {
+      "word": "they",
+      "start": 32.8,
+      "end": 32.88
+    },
+    {
+      "word": "finally",
+      "start": 32.88,
+      "end": 33.14
+    },
+    {
+      "word": "start",
+      "start": 33.14,
+      "end": 33.34
+    },
+    {
+      "word": "shipping",
+      "start": 33.34,
+      "end": 33.62
+    },
+    {
+      "word": "like",
+      "start": 33.62,
+      "end": 33.8
+    },
+    {
+      "word": "them",
+      "start": 33.8,
+      "end": 33.98
+    }
+  ]
+}

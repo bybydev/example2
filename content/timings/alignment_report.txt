@@ -1,7 +1,35 @@
 RESULT: PASS
-Words: 64   Failed: 1 (1.56%)   Limit: 40 total, 25% per file
+Words: 1746   Failed: 19 (1.09%)   Limit: 40 total, 25% per file
 
-001.welcome-to-this.mp3: 0/13 failed   [large-v3 (0 failed)]
-002.here-is-the.mp3: 0/27 failed   [large-v3 (0 failed)]
-003.if-this-helped.mp3: 1/24 failed   [large-v3 (1 failed)]
-    word #7 "Spokio" @ 2.32s: heard "Spokeo"
+001.you-launch-an.mp3: 3/102 failed   [large-v3 (3 failed)]
+    words #36-38 (3) "thousand five hundred" @ 11.28s: heard ",500"
+002.if-you-follow.mp3: 1/102 failed   [large-v3 (1 failed)]
+    word #13 "Metr" @ 4.90s: heard "METER"
+003.at-first-glance.mp3: 0/96 failed   [large-v3 (0 failed)]
+004.to-see-how.mp3: 5/101 failed   [large-v3 (5 failed)]
+    words #15-17 (3) "thousand five hundred" @ 5.00s: heard ",500"
+    word #37 "thousand" @ 13.28s: heard ",000"
+    word #91 "ahead" @ 29.28s: not heard (timing estimated)
+005.what-makes-these.mp3: 0/102 failed   [large-v3 (0 failed)]
+006.even-more-unsettling.mp3: 0/94 failed   [large-v3 (0 failed)]
+    extra words heard, not in script: output,
+007.across-production-postmortems.mp3: 0/101 failed   [large-v3 (0 failed)]
+008.third-are-doom.mp3: 0/103 failed   [large-v3 (0 failed)]
+009.fourth-is-premature.mp3: 4/100 failed   [large-v3 (4 failed)]
+    words #51-54 (4) "Metr's twenty twenty six" @ 19.76s: heard "Metro's 2026"
+010.fifth-is-silent.mp3: 0/86 failed   [large-v3 (0 failed)]
+011.most-teams-try.mp3: 1/105 failed   [large-v3 (1 failed)]
+    word #79 "hundred" @ 25.22s: heard "100"
+012.the-second-intuitive.mp3: 0/103 failed   [large-v3 (0 failed)]
+013.so-how-do.mp3: 1/102 failed   [large-v3 (1 failed)]
+    word #37 "Anthropic's" @ 13.44s: heard "Ambropix's"
+014.fix-number-two.mp3: 1/101 failed   [large-v3 (1 failed)]
+    word #44 "Anthropic's" @ 17.46s: heard "Andropix"
+015.fix-number-three.mp3: 1/96 failed   [large-v3 (1 failed)]
+    word #25 "finished" @ 8.46s: heard "-finish"
+    extra words heard, not in script: candidate
+016.fixes-four-and.mp3: 0/98 failed   [large-v3 (0 failed)]
+017.putting-the-whole.mp3: 2/105 failed   [large-v3 (2 failed)]
+    word #47 "in" @ 15.06s: heard "and"
+    word #67 "Grade" @ 21.74s: heard "Great"
+018.if-this-deep.mp3: 0/49 failed   [large-v3 (0 failed)]

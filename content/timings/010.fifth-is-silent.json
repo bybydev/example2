@@ -1,0 +1,967 @@
+{
+  "audio": "010.fifth-is-silent.mp3",
+  "paragraph": 10,
+  "text": "Fifth is silent workspace corruption. When an agent runs out of context mid feature, it often leaves behind untracked temp files, half migrated schemas, dangling background servers, or uncommitted code that fails to compile. Once the next session boots up cold, it has no clean starting contract. Instead of building new functionality, the fresh agent wastes precious turns playing detective, guessing what broke and patching symptoms blindly. Left unchecked, every handoff leaves the environment dirtier than before until no model on earth can untangle the repository.",
+  "transcript": "Fifth is silent workspace corruption. When an agent runs out of context mid-feature, it often leaves behind untracked temp files, half-migrated schemas, dangling background servers, or uncommitted code that fails to compile. Once the next session boots up cold, it has no clean starting contract. Instead of building new functionality, the fresh agent wastes precious turns playing detective, guessing what broke and patching symptoms blindly. Left unchecked, every handoff leaves the environment dirtier than before until no model on earth can untangle the repository.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 0
+    }
+  ],
+  "duration": 30.52,
+  "failed_words": 0,
+  "failures": [],
+  "extra_heard": [],
+  "words": [
+    {
+      "word": "Fifth",
+      "start": 0.0,
+      "end": 0.38,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 0.38,
+      "end": 0.68,
+      "match": "exact"
+    },
+    {
+      "word": "silent",
+      "start": 0.68,
+      "end": 1.12,
+      "match": "exact"
+    },
+    {
+      "word": "workspace",
+      "start": 1.12,
+      "end": 1.4,
+      "match": "exact"
+    },
+    {
+      "word": "corruption.",
+      "start": 1.4,
+      "end": 1.88,
+      "match": "exact"
+    },
+    {
+      "word": "When",
+      "start": 2.22,
+      "end": 2.74,
+      "match": "exact"
+    },
+    {
+      "word": "an",
+      "start": 2.74,
+      "end": 2.84,
+      "match": "exact"
+    },
+    {
+      "word": "agent",
+      "start": 2.84,
+      "end": 3.1,
+      "match": "exact"
+    },
+    {
+      "word": "runs",
+      "start": 3.1,
+      "end": 3.26,
+      "match": "exact"
+    },
+    {
+      "word": "out",
+      "start": 3.26,
+      "end": 3.48,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 3.48,
+      "end": 3.6,
+      "match": "exact"
+    },
+    {
+      "word": "context",
+      "start": 3.6,
+      "end": 3.94,
+      "match": "exact"
+    },
+    {
+      "word": "mid",
+      "start": 3.94,
+      "end": 4.22,
+      "match": "exact"
+    },
+    {
+      "word": "feature,",
+      "start": 4.22,
+      "end": 4.56,
+      "match": "exact"
+    },
+    {
+      "word": "it",
+      "start": 4.72,
+      "end": 5.04,
+      "match": "exact"
+    },
+    {
+      "word": "often",
+      "start": 5.04,
+      "end": 5.28,
+      "match": "exact"
+    },
+    {
+      "word": "leaves",
+      "start": 5.28,
+      "end": 5.48,
+      "match": "exact"
+    },
+    {
+      "word": "behind",
+      "start": 5.48,
+      "end": 5.86,
+      "match": "exact"
+    },
+    {
+      "word": "untracked",
+      "start": 5.86,
+      "end": 6.5,
+      "match": "exact"
+    },
+    {
+      "word": "temp",
+      "start": 6.5,
+      "end": 6.72,
+      "match": "exact"
+    },
+    {
+      "word": "files,",
+      "start": 6.72,
+      "end": 7.02,
+      "match": "exact"
+    },
+    {
+      "word": "half",
+      "start": 7.24,
+      "end": 7.46,
+      "match": "exact"
+    },
+    {
+      "word": "migrated",
+      "start": 7.46,
+      "end": 7.84,
+      "match": "exact"
+    },
+    {
+      "word": "schemas,",
+      "start": 7.84,
+      "end": 8.38,
+      "match": "exact"
+    },
+    {
+      "word": "dangling",
+      "start": 8.44,
+      "end": 8.94,
+      "match": "exact"
+    },
+    {
+      "word": "background",
+      "start": 8.94,
+      "end": 9.16,
+      "match": "exact"
+    },
+    {
+      "word": "servers,",
+      "start": 9.16,
+      "end": 9.64,
+      "match": "exact"
+    },
+    {
+      "word": "or",
+      "start": 9.82,
+      "end": 10.02,
+      "match": "exact"
+    },
+    {
+      "word": "uncommitted",
+      "start": 10.02,
+      "end": 10.5,
+      "match": "exact"
+    },
+    {
+      "word": "code",
+      "start": 10.5,
+      "end": 10.78,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 10.78,
+      "end": 11.06,
+      "match": "exact"
+    },
+    {
+      "word": "fails",
+      "start": 11.06,
+      "end": 11.3,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 11.3,
+      "end": 11.46,
+      "match": "exact"
+    },
+    {
+      "word": "compile.",
+      "start": 11.46,
+      "end": 11.74,
+      "match": "exact"
+    },
+    {
+      "word": "Once",
+      "start": 12.4,
+      "end": 12.96,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 12.96,
+      "end": 13.1,
+      "match": "exact"
+    },
+    {
+      "word": "next",
+      "start": 13.1,
+      "end": 13.24,
+      "match": "exact"
+    },
+    {
+      "word": "session",
+      "start": 13.24,
+      "end": 13.54,
+      "match": "exact"
+    },
+    {
+      "word": "boots",
+      "start": 13.54,
+      "end": 13.82,
+      "match": "exact"
+    },
+    {
+      "word": "up",
+      "start": 13.82,
+      "end": 14.02,
+      "match": "exact"
+    },
+    {
+      "word": "cold,",
+      "start": 14.02,
+      "end": 14.28,
+      "match": "exact"
+    },
+    {
+      "word": "it",
+      "start": 14.44,
+      "end": 14.56,
+      "match": "exact"
+    },
+    {
+      "word": "has",
+      "start": 14.56,
+      "end": 14.7,
+      "match": "exact"
+    },
+    {
+      "word": "no",
+      "start": 14.7,
+      "end": 14.9,
+      "match": "exact"
+    },
+    {
+      "word": "clean",
+      "start": 14.9,
+      "end": 15.22,
+      "match": "exact"
+    },
+    {
+      "word": "starting",
+      "start": 15.22,
+      "end": 15.52,
+      "match": "exact"
+    },
+    {
+      "word": "contract.",
+      "start": 15.52,
+      "end": 16.0,
+      "match": "exact"
+    },
+    {
+      "word": "Instead",
+      "start": 16.42,
+      "end": 16.92,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 16.92,
+      "end": 17.12,
+      "match": "exact"
+    },
+    {
+      "word": "building",
+      "start": 17.12,
+      "end": 17.32,
+      "match": "exact"
+    },
+    {
+      "word": "new",
+      "start": 17.32,
+      "end": 17.52,
+      "match": "exact"
+    },
+    {
+      "word": "functionality,",
+      "start": 17.52,
+      "end": 17.94,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 18.34,
+      "end": 18.6,
+      "match": "exact"
+    },
+    {
+      "word": "fresh",
+      "start": 18.6,
+      "end": 18.74,
+      "match": "exact"
+    },
+    {
+      "word": "agent",
+      "start": 18.74,
+      "end": 19.06,
+      "match": "exact"
+    },
+    {
+      "word": "wastes",
+      "start": 19.06,
+      "end": 19.48,
+      "match": "exact"
+    },
+    {
+      "word": "precious",
+      "start": 19.48,
+      "end": 19.72,
+      "match": "exact"
+    },
+    {
+      "word": "turns",
+      "start": 19.72,
+      "end": 20.1,
+      "match": "exact"
+    },
+    {
+      "word": "playing",
+      "start": 20.1,
+      "end": 20.36,
+      "match": "exact"
+    },
+    {
+      "word": "detective,",
+      "start": 20.36,
+      "end": 20.68,
+      "match": "exact"
+    },
+    {
+      "word": "guessing",
+      "start": 20.98,
+      "end": 21.44,
+      "match": "exact"
+    },
+    {
+      "word": "what",
+      "start": 21.44,
+      "end": 21.64,
+      "match": "exact"
+    },
+    {
+      "word": "broke",
+      "start": 21.64,
+      "end": 21.84,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 21.84,
+      "end": 22.1,
+      "match": "exact"
+    },
+    {
+      "word": "patching",
+      "start": 22.1,
+      "end": 22.46,
+      "match": "exact"
+    },
+    {
+      "word": "symptoms",
+      "start": 22.46,
+      "end": 22.66,
+      "match": "exact"
+    },
+    {
+      "word": "blindly.",
+      "start": 22.66,
+      "end": 23.12,
+      "match": "exact"
+    },
+    {
+      "word": "Left",
+      "start": 23.68,
+      "end": 24.24,
+      "match": "exact"
+    },
+    {
+      "word": "unchecked,",
+      "start": 24.24,
+      "end": 24.86,
+      "match": "exact"
+    },
+    {
+      "word": "every",
+      "start": 24.86,
+      "end": 25.12,
+      "match": "exact"
+    },
+    {
+      "word": "handoff",
+      "start": 25.12,
+      "end": 25.54,
+      "match": "exact"
+    },
+    {
+      "word": "leaves",
+      "start": 25.54,
+      "end": 25.76,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 25.76,
+      "end": 25.96,
+      "match": "exact"
+    },
+    {
+      "word": "environment",
+      "start": 25.96,
+      "end": 26.28,
+      "match": "exact"
+    },
+    {
+      "word": "dirtier",
+      "start": 26.28,
+      "end": 26.76,
+      "match": "exact"
+    },
+    {
+      "word": "than",
+      "start": 26.76,
+      "end": 26.92,
+      "match": "exact"
+    },
+    {
+      "word": "before",
+      "start": 26.92,
+      "end": 27.16,
+      "match": "exact"
+    },
+    {
+      "word": "until",
+      "start": 27.16,
+      "end": 27.54,
+      "match": "exact"
+    },
+    {
+      "word": "no",
+      "start": 27.54,
+      "end": 27.78,
+      "match": "exact"
+    },
+    {
+      "word": "model",
+      "start": 27.78,
+      "end": 28.14,
+      "match": "exact"
+    },
+    {
+      "word": "on",
+      "start": 28.14,
+      "end": 28.28,
+      "match": "exact"
+    },
+    {
+      "word": "earth",
+      "start": 28.28,
+      "end": 28.48,
+      "match": "exact"
+    },
+    {
+      "word": "can",
+      "start": 28.48,
+      "end": 28.68,
+      "match": "exact"
+    },
+    {
+      "word": "untangle",
+      "start": 28.68,
+      "end": 29.2,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 29.2,
+      "end": 29.28,
+      "match": "exact"
+    },
+    {
+      "word": "repository.",
+      "start": 29.28,
+      "end": 29.58,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "Fifth",
+      "start": 0.0,
+      "end": 0.38
+    },
+    {
+      "word": "is",
+      "start": 0.38,
+      "end": 0.68
+    },
+    {
+      "word": "silent",
+      "start": 0.68,
+      "end": 1.12
+    },
+    {
+      "word": "workspace",
+      "start": 1.12,
+      "end": 1.4
+    },
+    {
+      "word": "corruption.",
+      "start": 1.4,
+      "end": 1.88
+    },
+    {
+      "word": "When",
+      "start": 2.22,
+      "end": 2.74
+    },
+    {
+      "word": "an",
+      "start": 2.74,
+      "end": 2.84
+    },
+    {
+      "word": "agent",
+      "start": 2.84,
+      "end": 3.1
+    },
+    {
+      "word": "runs",
+      "start": 3.1,
+      "end": 3.26
+    },
+    {
+      "word": "out",
+      "start": 3.26,
+      "end": 3.48
+    },
+    {
+      "word": "of",
+      "start": 3.48,
+      "end": 3.6
+    },
+    {
+      "word": "context",
+      "start": 3.6,
+      "end": 3.94
+    },
+    {
+      "word": "mid",
+      "start": 3.94,
+      "end": 4.22
+    },
+    {
+      "word": "-feature,",
+      "start": 4.22,
+      "end": 4.56
+    },
+    {
+      "word": "it",
+      "start": 4.72,
+      "end": 5.04
+    },
+    {
+      "word": "often",
+      "start": 5.04,
+      "end": 5.28
+    },
+    {
+      "word": "leaves",
+      "start": 5.28,
+      "end": 5.48
+    },
+    {
+      "word": "behind",
+      "start": 5.48,
+      "end": 5.86
+    },
+    {
+      "word": "untracked",
+      "start": 5.86,
+      "end": 6.5
+    },
+    {
+      "word": "temp",
+      "start": 6.5,
+      "end": 6.72
+    },
+    {
+      "word": "files,",
+      "start": 6.72,
+      "end": 7.02
+    },
+    {
+      "word": "half",
+      "start": 7.24,
+      "end": 7.46
+    },
+    {
+      "word": "-migrated",
+      "start": 7.46,
+      "end": 7.84
+    },
+    {
+      "word": "schemas,",
+      "start": 7.84,
+      "end": 8.38
+    },
+    {
+      "word": "dangling",
+      "start": 8.44,
+      "end": 8.94
+    },
+    {
+      "word": "background",
+      "start": 8.94,
+      "end": 9.16
+    },
+    {
+      "word": "servers,",
+      "start": 9.16,
+      "end": 9.64
+    },
+    {
+      "word": "or",
+      "start": 9.82,
+      "end": 10.02
+    },
+    {
+      "word": "uncommitted",
+      "start": 10.02,
+      "end": 10.5
+    },
+    {
+      "word": "code",
+      "start": 10.5,
+      "end": 10.78
+    },
+    {
+      "word": "that",
+      "start": 10.78,
+      "end": 11.06
+    },
+    {
+      "word": "fails",
+      "start": 11.06,
+      "end": 11.3
+    },
+    {
+      "word": "to",
+      "start": 11.3,
+      "end": 11.46
+    },
+    {
+      "word": "compile.",
+      "start": 11.46,
+      "end": 11.74
+    },
+    {
+      "word": "Once",
+      "start": 12.4,
+      "end": 12.96
+    },
+    {
+      "word": "the",
+      "start": 12.96,
+      "end": 13.1
+    },
+    {
+      "word": "next",
+      "start": 13.1,
+      "end": 13.24
+    },
+    {
+      "word": "session",
+      "start": 13.24,
+      "end": 13.54
+    },
+    {
+      "word": "boots",
+      "start": 13.54,
+      "end": 13.82
+    },
+    {
+      "word": "up",
+      "start": 13.82,
+      "end": 14.02
+    },
+    {
+      "word": "cold,",
+      "start": 14.02,
+      "end": 14.28
+    },
+    {
+      "word": "it",
+      "start": 14.44,
+      "end": 14.56
+    },
+    {
+      "word": "has",
+      "start": 14.56,
+      "end": 14.7
+    },
+    {
+      "word": "no",
+      "start": 14.7,
+      "end": 14.9
+    },
+    {
+      "word": "clean",
+      "start": 14.9,
+      "end": 15.22
+    },
+    {
+      "word": "starting",
+      "start": 15.22,
+      "end": 15.52
+    },
+    {
+      "word": "contract.",
+      "start": 15.52,
+      "end": 16.0
+    },
+    {
+      "word": "Instead",
+      "start": 16.42,
+      "end": 16.92
+    },
+    {
+      "word": "of",
+      "start": 16.92,
+      "end": 17.12
+    },
+    {
+      "word": "building",
+      "start": 17.12,
+      "end": 17.32
+    },
+    {
+      "word": "new",
+      "start": 17.32,
+      "end": 17.52
+    },
+    {
+      "word": "functionality,",
+      "start": 17.52,
+      "end": 17.94
+    },
+    {
+      "word": "the",
+      "start": 18.34,
+      "end": 18.6
+    },
+    {
+      "word": "fresh",
+      "start": 18.6,
+      "end": 18.74
+    },
+    {
+      "word": "agent",
+      "start": 18.74,
+      "end": 19.06
+    },
+    {
+      "word": "wastes",
+      "start": 19.06,
+      "end": 19.48
+    },
+    {
+      "word": "precious",
+      "start": 19.48,
+      "end": 19.72
+    },
+    {
+      "word": "turns",
+      "start": 19.72,
+      "end": 20.1
+    },
+    {
+      "word": "playing",
+      "start": 20.1,
+      "end": 20.36
+    },
+    {
+      "word": "detective,",
+      "start": 20.36,
+      "end": 20.68
+    },
+    {
+      "word": "guessing",
+      "start": 20.98,
+      "end": 21.44
+    },
+    {
+      "word": "what",
+      "start": 21.44,
+      "end": 21.64
+    },
+    {
+      "word": "broke",
+      "start": 21.64,
+      "end": 21.84
+    },
+    {
+      "word": "and",
+      "start": 21.84,
+      "end": 22.1
+    },
+    {
+      "word": "patching",
+      "start": 22.1,
+      "end": 22.46
+    },
+    {
+      "word": "symptoms",
+      "start": 22.46,
+      "end": 22.66
+    },
+    {
+      "word": "blindly.",
+      "start": 22.66,
+      "end": 23.12
+    },
+    {
+      "word": "Left",
+      "start": 23.68,
+      "end": 24.24
+    },
+    {
+      "word": "unchecked,",
+      "start": 24.24,
+      "end": 24.86
+    },
+    {
+      "word": "every",
+      "start": 24.86,
+      "end": 25.12
+    },
+    {
+      "word": "handoff",
+      "start": 25.12,
+      "end": 25.54
+    },
+    {
+      "word": "leaves",
+      "start": 25.54,
+      "end": 25.76
+    },
+    {
+      "word": "the",
+      "start": 25.76,
+      "end": 25.96
+    },
+    {
+      "word": "environment",
+      "start": 25.96,
+      "end": 26.28
+    },
+    {
+      "word": "dirtier",
+      "start": 26.28,
+      "end": 26.76
+    },
+    {
+      "word": "than",
+      "start": 26.76,
+      "end": 26.92
+    },
+    {
+      "word": "before",
+      "start": 26.92,
+      "end": 27.16
+    },
+    {
+      "word": "until",
+      "start": 27.16,
+      "end": 27.54
+    },
+    {
+      "word": "no",
+      "start": 27.54,
+      "end": 27.78
+    },
+    {
+      "word": "model",
+      "start": 27.78,
+      "end": 28.14
+    },
+    {
+      "word": "on",
+      "start": 28.14,
+      "end": 28.28
+    },
+    {
+      "word": "earth",
+      "start": 28.28,
+      "end": 28.48
+    },
+    {
+      "word": "can",
+      "start": 28.48,
+      "end": 28.68
+    },
+    {
+      "word": "untangle",
+      "start": 28.68,
+      "end": 29.2
+    },
+    {
+      "word": "the",
+      "start": 29.2,
+      "end": 29.28
+    },
+    {
+      "word": "repository.",
+      "start": 29.28,
+      "end": 29.58
+    }
+  ]
+}

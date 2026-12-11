@@ -1,0 +1,1153 @@
+{
+  "audio": "001.you-launch-an.mp3",
+  "paragraph": 1,
+  "text": "You launch an autonomous coding agent on a big refactor, grab coffee, and come back forty minutes later to broken tests, half finished files, and a cheerful message declaring everything complete. A study of over two thousand five hundred long trajectories explains why this keeps happening. After a clean step, an agent makes a mistake only three percent of the time. Following one bad step, that error rate explodes to forty percent, more than thirteen times higher, and nearly seventy percent of those sessions never recover. Long runs rarely fail right at the end. They quietly jump the tracks near the start.",
+  "transcript": "You launch an autonomous coding agent on a big refactor, grab coffee, and come back 40 minutes later to broken tests, half-finished files, and a cheerful message declaring everything complete. A study of over 2,500 long trajectories explains why this keeps happening. After a clean step, an agent makes a mistake only 3% of the time. Following one bad step, that error rate explodes to 40%, more than 13 times higher, and nearly 70% of those sessions never recover. Long runs rarely fail right at the end. They quietly jump the tracks near the start.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 3
+    }
+  ],
+  "duration": 31.0,
+  "failed_words": 3,
+  "failures": [
+    {
+      "index": 36,
+      "word": "thousand",
+      "match": "approx",
+      "heard": ",500",
+      "start": 11.28
+    },
+    {
+      "index": 37,
+      "word": "five",
+      "match": "approx",
+      "heard": ",500",
+      "start": 11.59
+    },
+    {
+      "index": 38,
+      "word": "hundred",
+      "match": "approx",
+      "heard": ",500",
+      "start": 11.629
+    }
+  ],
+  "extra_heard": [],
+  "words": [
+    {
+      "word": "You",
+      "start": 0.0,
+      "end": 0.28,
+      "match": "exact"
+    },
+    {
+      "word": "launch",
+      "start": 0.28,
+      "end": 0.48,
+      "match": "exact"
+    },
+    {
+      "word": "an",
+      "start": 0.48,
+      "end": 0.62,
+      "match": "exact"
+    },
+    {
+      "word": "autonomous",
+      "start": 0.62,
+      "end": 0.96,
+      "match": "exact"
+    },
+    {
+      "word": "coding",
+      "start": 0.96,
+      "end": 1.22,
+      "match": "exact"
+    },
+    {
+      "word": "agent",
+      "start": 1.22,
+      "end": 1.6,
+      "match": "exact"
+    },
+    {
+      "word": "on",
+      "start": 1.6,
+      "end": 1.82,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 1.82,
+      "end": 1.9,
+      "match": "exact"
+    },
+    {
+      "word": "big",
+      "start": 1.9,
+      "end": 2.08,
+      "match": "exact"
+    },
+    {
+      "word": "refactor,",
+      "start": 2.08,
+      "end": 2.6,
+      "match": "exact"
+    },
+    {
+      "word": "grab",
+      "start": 2.74,
+      "end": 2.96,
+      "match": "exact"
+    },
+    {
+      "word": "coffee,",
+      "start": 2.96,
+      "end": 3.36,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 3.52,
+      "end": 3.72,
+      "match": "exact"
+    },
+    {
+      "word": "come",
+      "start": 3.72,
+      "end": 3.84,
+      "match": "exact"
+    },
+    {
+      "word": "back",
+      "start": 3.84,
+      "end": 4.02,
+      "match": "exact"
+    },
+    {
+      "word": "forty",
+      "start": 4.02,
+      "end": 4.26,
+      "match": "exact"
+    },
+    {
+      "word": "minutes",
+      "start": 4.26,
+      "end": 4.5,
+      "match": "exact"
+    },
+    {
+      "word": "later",
+      "start": 4.5,
+      "end": 4.8,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 4.8,
+      "end": 5.02,
+      "match": "exact"
+    },
+    {
+      "word": "broken",
+      "start": 5.02,
+      "end": 5.22,
+      "match": "exact"
+    },
+    {
+      "word": "tests,",
+      "start": 5.22,
+      "end": 5.6,
+      "match": "exact"
+    },
+    {
+      "word": "half",
+      "start": 5.88,
+      "end": 6.1,
+      "match": "exact"
+    },
+    {
+      "word": "finished",
+      "start": 6.1,
+      "end": 6.36,
+      "match": "exact"
+    },
+    {
+      "word": "files,",
+      "start": 6.36,
+      "end": 6.6,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 6.88,
+      "end": 7.16,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 7.16,
+      "end": 7.24,
+      "match": "exact"
+    },
+    {
+      "word": "cheerful",
+      "start": 7.24,
+      "end": 7.48,
+      "match": "exact"
+    },
+    {
+      "word": "message",
+      "start": 7.48,
+      "end": 7.84,
+      "match": "exact"
+    },
+    {
+      "word": "declaring",
+      "start": 7.84,
+      "end": 8.18,
+      "match": "exact"
+    },
+    {
+      "word": "everything",
+      "start": 8.18,
+      "end": 8.6,
+      "match": "exact"
+    },
+    {
+      "word": "complete.",
+      "start": 8.6,
+      "end": 9.0,
+      "match": "exact"
+    },
+    {
+      "word": "A",
+      "start": 10.1,
+      "end": 10.58,
+      "match": "exact"
+    },
+    {
+      "word": "study",
+      "start": 10.58,
+      "end": 10.82,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 10.82,
+      "end": 10.96,
+      "match": "exact"
+    },
+    {
+      "word": "over",
+      "start": 10.96,
+      "end": 11.14,
+      "match": "exact"
+    },
+    {
+      "word": "two",
+      "start": 11.14,
+      "end": 11.28,
+      "match": "exact"
+    },
+    {
+      "word": "thousand",
+      "start": 11.28,
+      "end": 11.59,
+      "match": "approx",
+      "heard": ",500"
+    },
+    {
+      "word": "five",
+      "start": 11.59,
+      "end": 11.629,
+      "match": "approx",
+      "heard": ",500"
+    },
+    {
+      "word": "hundred",
+      "start": 11.629,
+      "end": 11.9,
+      "match": "approx",
+      "heard": ",500"
+    },
+    {
+      "word": "long",
+      "start": 11.9,
+      "end": 12.28,
+      "match": "exact"
+    },
+    {
+      "word": "trajectories",
+      "start": 12.28,
+      "end": 12.88,
+      "match": "exact"
+    },
+    {
+      "word": "explains",
+      "start": 12.88,
+      "end": 13.2,
+      "match": "exact"
+    },
+    {
+      "word": "why",
+      "start": 13.2,
+      "end": 13.56,
+      "match": "exact"
+    },
+    {
+      "word": "this",
+      "start": 13.56,
+      "end": 13.74,
+      "match": "exact"
+    },
+    {
+      "word": "keeps",
+      "start": 13.74,
+      "end": 13.92,
+      "match": "exact"
+    },
+    {
+      "word": "happening.",
+      "start": 13.92,
+      "end": 14.26,
+      "match": "exact"
+    },
+    {
+      "word": "After",
+      "start": 14.78,
+      "end": 15.26,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 15.26,
+      "end": 15.4,
+      "match": "exact"
+    },
+    {
+      "word": "clean",
+      "start": 15.4,
+      "end": 15.58,
+      "match": "exact"
+    },
+    {
+      "word": "step,",
+      "start": 15.58,
+      "end": 15.84,
+      "match": "exact"
+    },
+    {
+      "word": "an",
+      "start": 16.06,
+      "end": 16.32,
+      "match": "exact"
+    },
+    {
+      "word": "agent",
+      "start": 16.32,
+      "end": 16.58,
+      "match": "exact"
+    },
+    {
+      "word": "makes",
+      "start": 16.58,
+      "end": 16.78,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 16.78,
+      "end": 16.88,
+      "match": "exact"
+    },
+    {
+      "word": "mistake",
+      "start": 16.88,
+      "end": 17.1,
+      "match": "exact"
+    },
+    {
+      "word": "only",
+      "start": 17.1,
+      "end": 17.46,
+      "match": "exact"
+    },
+    {
+      "word": "three",
+      "start": 17.46,
+      "end": 17.66,
+      "match": "exact"
+    },
+    {
+      "word": "percent",
+      "start": 17.66,
+      "end": 17.9,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 17.9,
+      "end": 18.12,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 18.12,
+      "end": 18.14,
+      "match": "exact"
+    },
+    {
+      "word": "time.",
+      "start": 18.14,
+      "end": 18.42,
+      "match": "exact"
+    },
+    {
+      "word": "Following",
+      "start": 18.84,
+      "end": 19.32,
+      "match": "exact"
+    },
+    {
+      "word": "one",
+      "start": 19.32,
+      "end": 19.52,
+      "match": "exact"
+    },
+    {
+      "word": "bad",
+      "start": 19.52,
+      "end": 19.76,
+      "match": "exact"
+    },
+    {
+      "word": "step,",
+      "start": 19.76,
+      "end": 20.04,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 20.28,
+      "end": 20.56,
+      "match": "exact"
+    },
+    {
+      "word": "error",
+      "start": 20.56,
+      "end": 20.76,
+      "match": "exact"
+    },
+    {
+      "word": "rate",
+      "start": 20.76,
+      "end": 20.98,
+      "match": "exact"
+    },
+    {
+      "word": "explodes",
+      "start": 20.98,
+      "end": 21.34,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 21.34,
+      "end": 21.6,
+      "match": "exact"
+    },
+    {
+      "word": "forty",
+      "start": 21.6,
+      "end": 21.816,
+      "match": "exact"
+    },
+    {
+      "word": "percent,",
+      "start": 21.816,
+      "end": 22.14,
+      "match": "exact"
+    },
+    {
+      "word": "more",
+      "start": 22.14,
+      "end": 22.56,
+      "match": "exact"
+    },
+    {
+      "word": "than",
+      "start": 22.56,
+      "end": 22.66,
+      "match": "exact"
+    },
+    {
+      "word": "thirteen",
+      "start": 22.66,
+      "end": 22.92,
+      "match": "exact"
+    },
+    {
+      "word": "times",
+      "start": 22.92,
+      "end": 23.16,
+      "match": "exact"
+    },
+    {
+      "word": "higher,",
+      "start": 23.16,
+      "end": 23.54,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 23.68,
+      "end": 24.02,
+      "match": "exact"
+    },
+    {
+      "word": "nearly",
+      "start": 24.02,
+      "end": 24.16,
+      "match": "exact"
+    },
+    {
+      "word": "seventy",
+      "start": 24.16,
+      "end": 24.5,
+      "match": "exact"
+    },
+    {
+      "word": "percent",
+      "start": 24.5,
+      "end": 24.82,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 24.82,
+      "end": 25.02,
+      "match": "exact"
+    },
+    {
+      "word": "those",
+      "start": 25.02,
+      "end": 25.16,
+      "match": "exact"
+    },
+    {
+      "word": "sessions",
+      "start": 25.16,
+      "end": 25.46,
+      "match": "exact"
+    },
+    {
+      "word": "never",
+      "start": 25.46,
+      "end": 25.76,
+      "match": "exact"
+    },
+    {
+      "word": "recover.",
+      "start": 25.76,
+      "end": 26.1,
+      "match": "exact"
+    },
+    {
+      "word": "Long",
+      "start": 26.48,
+      "end": 26.96,
+      "match": "exact"
+    },
+    {
+      "word": "runs",
+      "start": 26.96,
+      "end": 27.26,
+      "match": "exact"
+    },
+    {
+      "word": "rarely",
+      "start": 27.26,
+      "end": 27.5,
+      "match": "exact"
+    },
+    {
+      "word": "fail",
+      "start": 27.5,
+      "end": 27.9,
+      "match": "exact"
+    },
+    {
+      "word": "right",
+      "start": 27.9,
+      "end": 28.12,
+      "match": "exact"
+    },
+    {
+      "word": "at",
+      "start": 28.12,
+      "end": 28.26,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 28.26,
+      "end": 28.34,
+      "match": "exact"
+    },
+    {
+      "word": "end.",
+      "start": 28.34,
+      "end": 28.62,
+      "match": "exact"
+    },
+    {
+      "word": "They",
+      "start": 28.74,
+      "end": 29.2,
+      "match": "exact"
+    },
+    {
+      "word": "quietly",
+      "start": 29.2,
+      "end": 29.54,
+      "match": "exact"
+    },
+    {
+      "word": "jump",
+      "start": 29.54,
+      "end": 29.8,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 29.8,
+      "end": 29.96,
+      "match": "exact"
+    },
+    {
+      "word": "tracks",
+      "start": 29.96,
+      "end": 30.14,
+      "match": "exact"
+    },
+    {
+      "word": "near",
+      "start": 30.14,
+      "end": 30.44,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 30.44,
+      "end": 30.56,
+      "match": "exact"
+    },
+    {
+      "word": "start.",
+      "start": 30.56,
+      "end": 30.74,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "You",
+      "start": 0.0,
+      "end": 0.28
+    },
+    {
+      "word": "launch",
+      "start": 0.28,
+      "end": 0.48
+    },
+    {
+      "word": "an",
+      "start": 0.48,
+      "end": 0.62
+    },
+    {
+      "word": "autonomous",
+      "start": 0.62,
+      "end": 0.96
+    },
+    {
+      "word": "coding",
+      "start": 0.96,
+      "end": 1.22
+    },
+    {
+      "word": "agent",
+      "start": 1.22,
+      "end": 1.6
+    },
+    {
+      "word": "on",
+      "start": 1.6,
+      "end": 1.82
+    },
+    {
+      "word": "a",
+      "start": 1.82,
+      "end": 1.9
+    },
+    {
+      "word": "big",
+      "start": 1.9,
+      "end": 2.08
+    },
+    {
+      "word": "refactor,",
+      "start": 2.08,
+      "end": 2.6
+    },
+    {
+      "word": "grab",
+      "start": 2.74,
+      "end": 2.96
+    },
+    {
+      "word": "coffee,",
+      "start": 2.96,
+      "end": 3.36
+    },
+    {
+      "word": "and",
+      "start": 3.52,
+      "end": 3.72
+    },
+    {
+      "word": "come",
+      "start": 3.72,
+      "end": 3.84
+    },
+    {
+      "word": "back",
+      "start": 3.84,
+      "end": 4.02
+    },
+    {
+      "word": "40",
+      "start": 4.02,
+      "end": 4.26
+    },
+    {
+      "word": "minutes",
+      "start": 4.26,
+      "end": 4.5
+    },
+    {
+      "word": "later",
+      "start": 4.5,
+      "end": 4.8
+    },
+    {
+      "word": "to",
+      "start": 4.8,
+      "end": 5.02
+    },
+    {
+      "word": "broken",
+      "start": 5.02,
+      "end": 5.22
+    },
+    {
+      "word": "tests,",
+      "start": 5.22,
+      "end": 5.6
+    },
+    {
+      "word": "half",
+      "start": 5.88,
+      "end": 6.1
+    },
+    {
+      "word": "-finished",
+      "start": 6.1,
+      "end": 6.36
+    },
+    {
+      "word": "files,",
+      "start": 6.36,
+      "end": 6.6
+    },
+    {
+      "word": "and",
+      "start": 6.88,
+      "end": 7.16
+    },
+    {
+      "word": "a",
+      "start": 7.16,
+      "end": 7.24
+    },
+    {
+      "word": "cheerful",
+      "start": 7.24,
+      "end": 7.48
+    },
+    {
+      "word": "message",
+      "start": 7.48,
+      "end": 7.84
+    },
+    {
+      "word": "declaring",
+      "start": 7.84,
+      "end": 8.18
+    },
+    {
+      "word": "everything",
+      "start": 8.18,
+      "end": 8.6
+    },
+    {
+      "word": "complete.",
+      "start": 8.6,
+      "end": 9.0
+    },
+    {
+      "word": "A",
+      "start": 10.1,
+      "end": 10.58
+    },
+    {
+      "word": "study",
+      "start": 10.58,
+      "end": 10.82
+    },
+    {
+      "word": "of",
+      "start": 10.82,
+      "end": 10.96
+    },
+    {
+      "word": "over",
+      "start": 10.96,
+      "end": 11.14
+    },
+    {
+      "word": "2",
+      "start": 11.14,
+      "end": 11.28
+    },
+    {
+      "word": ",500",
+      "start": 11.28,
+      "end": 11.9
+    },
+    {
+      "word": "long",
+      "start": 11.9,
+      "end": 12.28
+    },
+    {
+      "word": "trajectories",
+      "start": 12.28,
+      "end": 12.88
+    },
+    {
+      "word": "explains",
+      "start": 12.88,
+      "end": 13.2
+    },
+    {
+      "word": "why",
+      "start": 13.2,
+      "end": 13.56
+    },
+    {
+      "word": "this",
+      "start": 13.56,
+      "end": 13.74
+    },
+    {
+      "word": "keeps",
+      "start": 13.74,
+      "end": 13.92
+    },
+    {
+      "word": "happening.",
+      "start": 13.92,
+      "end": 14.26
+    },
+    {
+      "word": "After",
+      "start": 14.78,
+      "end": 15.26
+    },
+    {
+      "word": "a",
+      "start": 15.26,
+      "end": 15.4
+    },
+    {
+      "word": "clean",
+      "start": 15.4,
+      "end": 15.58
+    },
+    {
+      "word": "step,",
+      "start": 15.58,
+      "end": 15.84
+    },
+    {
+      "word": "an",
+      "start": 16.06,
+      "end": 16.32
+    },
+    {
+      "word": "agent",
+      "start": 16.32,
+      "end": 16.58
+    },
+    {
+      "word": "makes",
+      "start": 16.58,
+      "end": 16.78
+    },
+    {
+      "word": "a",
+      "start": 16.78,
+      "end": 16.88
+    },
+    {
+      "word": "mistake",
+      "start": 16.88,
+      "end": 17.1
+    },
+    {
+      "word": "only",
+      "start": 17.1,
+      "end": 17.46
+    },
+    {
+      "word": "3",
+      "start": 17.46,
+      "end": 17.66
+    },
+    {
+      "word": "%",
+      "start": 17.66,
+      "end": 17.9
+    },
+    {
+      "word": "of",
+      "start": 17.9,
+      "end": 18.12
+    },
+    {
+      "word": "the",
+      "start": 18.12,
+      "end": 18.14
+    },
+    {
+      "word": "time.",
+      "start": 18.14,
+      "end": 18.42
+    },
+    {
+      "word": "Following",
+      "start": 18.84,
+      "end": 19.32
+    },
+    {
+      "word": "one",
+      "start": 19.32,
+      "end": 19.52
+    },
+    {
+      "word": "bad",
+      "start": 19.52,
+      "end": 19.76
+    },
+    {
+      "word": "step,",
+      "start": 19.76,
+      "end": 20.04
+    },
+    {
+      "word": "that",
+      "start": 20.28,
+      "end": 20.56
+    },
+    {
+      "word": "error",
+      "start": 20.56,
+      "end": 20.76
+    },
+    {
+      "word": "rate",
+      "start": 20.76,
+      "end": 20.98
+    },
+    {
+      "word": "explodes",
+      "start": 20.98,
+      "end": 21.34
+    },
+    {
+      "word": "to",
+      "start": 21.34,
+      "end": 21.6
+    },
+    {
+      "word": "40%,",
+      "start": 21.6,
+      "end": 22.14
+    },
+    {
+      "word": "more",
+      "start": 22.14,
+      "end": 22.56
+    },
+    {
+      "word": "than",
+      "start": 22.56,
+      "end": 22.66
+    },
+    {
+      "word": "13",
+      "start": 22.66,
+      "end": 22.92
+    },
+    {
+      "word": "times",
+      "start": 22.92,
+      "end": 23.16
+    },
+    {
+      "word": "higher,",
+      "start": 23.16,
+      "end": 23.54
+    },
+    {
+      "word": "and",
+      "start": 23.68,
+      "end": 24.02
+    },
+    {
+      "word": "nearly",
+      "start": 24.02,
+      "end": 24.16
+    },
+    {
+      "word": "70",
+      "start": 24.16,
+      "end": 24.5
+    },
+    {
+      "word": "%",
+      "start": 24.5,
+      "end": 24.82
+    },
+    {
+      "word": "of",
+      "start": 24.82,
+      "end": 25.02
+    },
+    {
+      "word": "those",
+      "start": 25.02,
+      "end": 25.16
+    },
+    {
+      "word": "sessions",
+      "start": 25.16,
+      "end": 25.46
+    },
+    {
+      "word": "never",
+      "start": 25.46,
+      "end": 25.76
+    },
+    {
+      "word": "recover.",
+      "start": 25.76,
+      "end": 26.1
+    },
+    {
+      "word": "Long",
+      "start": 26.48,
+      "end": 26.96
+    },
+    {
+      "word": "runs",
+      "start": 26.96,
+      "end": 27.26
+    },
+    {
+      "word": "rarely",
+      "start": 27.26,
+      "end": 27.5
+    },
+    {
+      "word": "fail",
+      "start": 27.5,
+      "end": 27.9
+    },
+    {
+      "word": "right",
+      "start": 27.9,
+      "end": 28.12
+    },
+    {
+      "word": "at",
+      "start": 28.12,
+      "end": 28.26
+    },
+    {
+      "word": "the",
+      "start": 28.26,
+      "end": 28.34
+    },
+    {
+      "word": "end.",
+      "start": 28.34,
+      "end": 28.62
+    },
+    {
+      "word": "They",
+      "start": 28.74,
+      "end": 29.2
+    },
+    {
+      "word": "quietly",
+      "start": 29.2,
+      "end": 29.54
+    },
+    {
+      "word": "jump",
+      "start": 29.54,
+      "end": 29.8
+    },
+    {
+      "word": "the",
+      "start": 29.8,
+      "end": 29.96
+    },
+    {
+      "word": "tracks",
+      "start": 29.96,
+      "end": 30.14
+    },
+    {
+      "word": "near",
+      "start": 30.14,
+      "end": 30.44
+    },
+    {
+      "word": "the",
+      "start": 30.44,
+      "end": 30.56
+    },
+    {
+      "word": "start.",
+      "start": 30.56,
+      "end": 30.74
+    }
+  ]
+}

@@ -1,0 +1,1088 @@
+{
+  "audio": "015.fix-number-three.mp3",
+  "paragraph": 15,
+  "text": "Fix number three separates generation from verification completely. Never ask the same reasoning thread that wrote a patch to grade whether it works. Instead, hand finished changes to an independent verifier running inside a clean context window, backed by deterministic checks and real environment probes like automated browser testing. Specialized verification models do not even need frontier scale to make a huge dent. In the Traverse study, a compact four billion parameter verifier named Scout lifted candidate selection on Terminal Bench from roughly eighty two percent to over ninety percent simply by spotting hidden mistakes early.",
+  "transcript": "Fix number three separates generation from verification completely. Never ask the same reasoning thread that wrote a patch to grade whether it works. Instead, hand-finish changes to an independent verifier running inside a clean context window, backed by deterministic checks and real environment probes like automated browser testing. Specialized verification models do not even need frontier scale to make a huge dent. In the Traverse study, a compact 4 billion parameter verifier named Scout lifted candidate candidate selection on Terminal Bench from roughly 82% to over 90% simply by spotting hidden mistakes early.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 1
+    }
+  ],
+  "duration": 31.48,
+  "failed_words": 1,
+  "failures": [
+    {
+      "index": 25,
+      "word": "finished",
+      "match": "approx",
+      "heard": "-finish",
+      "start": 8.46
+    }
+  ],
+  "extra_heard": [
+    "candidate"
+  ],
+  "words": [
+    {
+      "word": "Fix",
+      "start": 0.0,
+      "end": 0.3,
+      "match": "exact"
+    },
+    {
+      "word": "number",
+      "start": 0.3,
+      "end": 0.48,
+      "match": "exact"
+    },
+    {
+      "word": "three",
+      "start": 0.48,
+      "end": 0.8,
+      "match": "exact"
+    },
+    {
+      "word": "separates",
+      "start": 0.8,
+      "end": 1.14,
+      "match": "exact"
+    },
+    {
+      "word": "generation",
+      "start": 1.14,
+      "end": 1.66,
+      "match": "exact"
+    },
+    {
+      "word": "from",
+      "start": 1.66,
+      "end": 2.08,
+      "match": "exact"
+    },
+    {
+      "word": "verification",
+      "start": 2.08,
+      "end": 2.42,
+      "match": "exact"
+    },
+    {
+      "word": "completely.",
+      "start": 2.42,
+      "end": 2.98,
+      "match": "exact"
+    },
+    {
+      "word": "Never",
+      "start": 3.38,
+      "end": 3.92,
+      "match": "exact"
+    },
+    {
+      "word": "ask",
+      "start": 3.92,
+      "end": 4.18,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 4.18,
+      "end": 4.34,
+      "match": "exact"
+    },
+    {
+      "word": "same",
+      "start": 4.34,
+      "end": 4.54,
+      "match": "exact"
+    },
+    {
+      "word": "reasoning",
+      "start": 4.54,
+      "end": 4.92,
+      "match": "exact"
+    },
+    {
+      "word": "thread",
+      "start": 4.92,
+      "end": 5.16,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 5.16,
+      "end": 5.44,
+      "match": "exact"
+    },
+    {
+      "word": "wrote",
+      "start": 5.44,
+      "end": 5.58,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 5.58,
+      "end": 5.7,
+      "match": "exact"
+    },
+    {
+      "word": "patch",
+      "start": 5.7,
+      "end": 5.98,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 5.98,
+      "end": 6.14,
+      "match": "exact"
+    },
+    {
+      "word": "grade",
+      "start": 6.14,
+      "end": 6.32,
+      "match": "exact"
+    },
+    {
+      "word": "whether",
+      "start": 6.32,
+      "end": 6.5,
+      "match": "exact"
+    },
+    {
+      "word": "it",
+      "start": 6.5,
+      "end": 6.7,
+      "match": "exact"
+    },
+    {
+      "word": "works.",
+      "start": 6.7,
+      "end": 6.96,
+      "match": "exact"
+    },
+    {
+      "word": "Instead,",
+      "start": 7.22,
+      "end": 7.72,
+      "match": "exact"
+    },
+    {
+      "word": "hand",
+      "start": 7.98,
+      "end": 8.46,
+      "match": "exact"
+    },
+    {
+      "word": "finished",
+      "start": 8.46,
+      "end": 8.66,
+      "match": "approx",
+      "heard": "-finish"
+    },
+    {
+      "word": "changes",
+      "start": 8.66,
+      "end": 8.92,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 8.92,
+      "end": 9.24,
+      "match": "exact"
+    },
+    {
+      "word": "an",
+      "start": 9.24,
+      "end": 9.34,
+      "match": "exact"
+    },
+    {
+      "word": "independent",
+      "start": 9.34,
+      "end": 9.62,
+      "match": "exact"
+    },
+    {
+      "word": "verifier",
+      "start": 9.62,
+      "end": 10.12,
+      "match": "exact"
+    },
+    {
+      "word": "running",
+      "start": 10.12,
+      "end": 10.44,
+      "match": "exact"
+    },
+    {
+      "word": "inside",
+      "start": 10.44,
+      "end": 10.72,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 10.72,
+      "end": 10.9,
+      "match": "exact"
+    },
+    {
+      "word": "clean",
+      "start": 10.9,
+      "end": 11.08,
+      "match": "exact"
+    },
+    {
+      "word": "context",
+      "start": 11.08,
+      "end": 11.44,
+      "match": "exact"
+    },
+    {
+      "word": "window,",
+      "start": 11.44,
+      "end": 11.8,
+      "match": "exact"
+    },
+    {
+      "word": "backed",
+      "start": 12.06,
+      "end": 12.42,
+      "match": "exact"
+    },
+    {
+      "word": "by",
+      "start": 12.42,
+      "end": 12.62,
+      "match": "exact"
+    },
+    {
+      "word": "deterministic",
+      "start": 12.62,
+      "end": 13.16,
+      "match": "exact"
+    },
+    {
+      "word": "checks",
+      "start": 13.16,
+      "end": 13.46,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 13.46,
+      "end": 13.72,
+      "match": "exact"
+    },
+    {
+      "word": "real",
+      "start": 13.72,
+      "end": 13.92,
+      "match": "exact"
+    },
+    {
+      "word": "environment",
+      "start": 13.92,
+      "end": 14.2,
+      "match": "exact"
+    },
+    {
+      "word": "probes",
+      "start": 14.2,
+      "end": 14.74,
+      "match": "exact"
+    },
+    {
+      "word": "like",
+      "start": 14.74,
+      "end": 14.84,
+      "match": "exact"
+    },
+    {
+      "word": "automated",
+      "start": 14.84,
+      "end": 15.2,
+      "match": "exact"
+    },
+    {
+      "word": "browser",
+      "start": 15.2,
+      "end": 15.48,
+      "match": "exact"
+    },
+    {
+      "word": "testing.",
+      "start": 15.48,
+      "end": 15.92,
+      "match": "exact"
+    },
+    {
+      "word": "Specialized",
+      "start": 16.68,
+      "end": 17.22,
+      "match": "exact"
+    },
+    {
+      "word": "verification",
+      "start": 17.22,
+      "end": 17.48,
+      "match": "exact"
+    },
+    {
+      "word": "models",
+      "start": 17.48,
+      "end": 18.04,
+      "match": "exact"
+    },
+    {
+      "word": "do",
+      "start": 18.04,
+      "end": 18.32,
+      "match": "exact"
+    },
+    {
+      "word": "not",
+      "start": 18.32,
+      "end": 18.46,
+      "match": "exact"
+    },
+    {
+      "word": "even",
+      "start": 18.46,
+      "end": 18.66,
+      "match": "exact"
+    },
+    {
+      "word": "need",
+      "start": 18.66,
+      "end": 18.84,
+      "match": "exact"
+    },
+    {
+      "word": "frontier",
+      "start": 18.84,
+      "end": 19.1,
+      "match": "exact"
+    },
+    {
+      "word": "scale",
+      "start": 19.1,
+      "end": 19.46,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 19.46,
+      "end": 19.72,
+      "match": "exact"
+    },
+    {
+      "word": "make",
+      "start": 19.72,
+      "end": 19.88,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 19.88,
+      "end": 20.0,
+      "match": "exact"
+    },
+    {
+      "word": "huge",
+      "start": 20.0,
+      "end": 20.18,
+      "match": "exact"
+    },
+    {
+      "word": "dent.",
+      "start": 20.18,
+      "end": 20.46,
+      "match": "exact"
+    },
+    {
+      "word": "In",
+      "start": 20.64,
+      "end": 21.06,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 21.06,
+      "end": 21.14,
+      "match": "exact"
+    },
+    {
+      "word": "Traverse",
+      "start": 21.14,
+      "end": 21.4,
+      "match": "exact"
+    },
+    {
+      "word": "study,",
+      "start": 21.4,
+      "end": 21.64,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 21.86,
+      "end": 22.04,
+      "match": "exact"
+    },
+    {
+      "word": "compact",
+      "start": 22.04,
+      "end": 22.32,
+      "match": "exact"
+    },
+    {
+      "word": "four",
+      "start": 22.32,
+      "end": 22.64,
+      "match": "exact"
+    },
+    {
+      "word": "billion",
+      "start": 22.64,
+      "end": 22.9,
+      "match": "exact"
+    },
+    {
+      "word": "parameter",
+      "start": 22.9,
+      "end": 23.18,
+      "match": "exact"
+    },
+    {
+      "word": "verifier",
+      "start": 23.18,
+      "end": 23.84,
+      "match": "exact"
+    },
+    {
+      "word": "named",
+      "start": 23.84,
+      "end": 24.1,
+      "match": "exact"
+    },
+    {
+      "word": "Scout",
+      "start": 24.1,
+      "end": 24.4,
+      "match": "exact"
+    },
+    {
+      "word": "lifted",
+      "start": 24.4,
+      "end": 24.66,
+      "match": "exact"
+    },
+    {
+      "word": "candidate",
+      "start": 24.66,
+      "end": 25.1,
+      "match": "exact"
+    },
+    {
+      "word": "selection",
+      "start": 25.26,
+      "end": 25.42,
+      "match": "exact"
+    },
+    {
+      "word": "on",
+      "start": 25.42,
+      "end": 25.84,
+      "match": "exact"
+    },
+    {
+      "word": "Terminal",
+      "start": 25.84,
+      "end": 26.2,
+      "match": "exact"
+    },
+    {
+      "word": "Bench",
+      "start": 26.2,
+      "end": 26.54,
+      "match": "exact"
+    },
+    {
+      "word": "from",
+      "start": 26.54,
+      "end": 26.66,
+      "match": "exact"
+    },
+    {
+      "word": "roughly",
+      "start": 26.66,
+      "end": 26.94,
+      "match": "exact"
+    },
+    {
+      "word": "eighty",
+      "start": 26.94,
+      "end": 27.153,
+      "match": "exact"
+    },
+    {
+      "word": "two",
+      "start": 27.153,
+      "end": 27.26,
+      "match": "exact"
+    },
+    {
+      "word": "percent",
+      "start": 27.26,
+      "end": 27.58,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 27.58,
+      "end": 28.0,
+      "match": "exact"
+    },
+    {
+      "word": "over",
+      "start": 28.0,
+      "end": 28.18,
+      "match": "exact"
+    },
+    {
+      "word": "ninety",
+      "start": 28.18,
+      "end": 28.48,
+      "match": "exact"
+    },
+    {
+      "word": "percent",
+      "start": 28.48,
+      "end": 28.68,
+      "match": "exact"
+    },
+    {
+      "word": "simply",
+      "start": 28.68,
+      "end": 29.36,
+      "match": "exact"
+    },
+    {
+      "word": "by",
+      "start": 29.36,
+      "end": 29.54,
+      "match": "exact"
+    },
+    {
+      "word": "spotting",
+      "start": 29.54,
+      "end": 29.96,
+      "match": "exact"
+    },
+    {
+      "word": "hidden",
+      "start": 29.96,
+      "end": 30.06,
+      "match": "exact"
+    },
+    {
+      "word": "mistakes",
+      "start": 30.06,
+      "end": 30.36,
+      "match": "exact"
+    },
+    {
+      "word": "early.",
+      "start": 30.36,
+      "end": 30.82,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "Fix",
+      "start": 0.0,
+      "end": 0.3
+    },
+    {
+      "word": "number",
+      "start": 0.3,
+      "end": 0.48
+    },
+    {
+      "word": "three",
+      "start": 0.48,
+      "end": 0.8
+    },
+    {
+      "word": "separates",
+      "start": 0.8,
+      "end": 1.14
+    },
+    {
+      "word": "generation",
+      "start": 1.14,
+      "end": 1.66
+    },
+    {
+      "word": "from",
+      "start": 1.66,
+      "end": 2.08
+    },
+    {
+      "word": "verification",
+      "start": 2.08,
+      "end": 2.42
+    },
+    {
+      "word": "completely.",
+      "start": 2.42,
+      "end": 2.98
+    },
+    {
+      "word": "Never",
+      "start": 3.38,
+      "end": 3.92
+    },
+    {
+      "word": "ask",
+      "start": 3.92,
+      "end": 4.18
+    },
+    {
+      "word": "the",
+      "start": 4.18,
+      "end": 4.34
+    },
+    {
+      "word": "same",
+      "start": 4.34,
+      "end": 4.54
+    },
+    {
+      "word": "reasoning",
+      "start": 4.54,
+      "end": 4.92
+    },
+    {
+      "word": "thread",
+      "start": 4.92,
+      "end": 5.16
+    },
+    {
+      "word": "that",
+      "start": 5.16,
+      "end": 5.44
+    },
+    {
+      "word": "wrote",
+      "start": 5.44,
+      "end": 5.58
+    },
+    {
+      "word": "a",
+      "start": 5.58,
+      "end": 5.7
+    },
+    {
+      "word": "patch",
+      "start": 5.7,
+      "end": 5.98
+    },
+    {
+      "word": "to",
+      "start": 5.98,
+      "end": 6.14
+    },
+    {
+      "word": "grade",
+      "start": 6.14,
+      "end": 6.32
+    },
+    {
+      "word": "whether",
+      "start": 6.32,
+      "end": 6.5
+    },
+    {
+      "word": "it",
+      "start": 6.5,
+      "end": 6.7
+    },
+    {
+      "word": "works.",
+      "start": 6.7,
+      "end": 6.96
+    },
+    {
+      "word": "Instead,",
+      "start": 7.22,
+      "end": 7.72
+    },
+    {
+      "word": "hand",
+      "start": 7.98,
+      "end": 8.46
+    },
+    {
+      "word": "-finish",
+      "start": 8.46,
+      "end": 8.66
+    },
+    {
+      "word": "changes",
+      "start": 8.66,
+      "end": 8.92
+    },
+    {
+      "word": "to",
+      "start": 8.92,
+      "end": 9.24
+    },
+    {
+      "word": "an",
+      "start": 9.24,
+      "end": 9.34
+    },
+    {
+      "word": "independent",
+      "start": 9.34,
+      "end": 9.62
+    },
+    {
+      "word": "verifier",
+      "start": 9.62,
+      "end": 10.12
+    },
+    {
+      "word": "running",
+      "start": 10.12,
+      "end": 10.44
+    },
+    {
+      "word": "inside",
+      "start": 10.44,
+      "end": 10.72
+    },
+    {
+      "word": "a",
+      "start": 10.72,
+      "end": 10.9
+    },
+    {
+      "word": "clean",
+      "start": 10.9,
+      "end": 11.08
+    },
+    {
+      "word": "context",
+      "start": 11.08,
+      "end": 11.44
+    },
+    {
+      "word": "window,",
+      "start": 11.44,
+      "end": 11.8
+    },
+    {
+      "word": "backed",
+      "start": 12.06,
+      "end": 12.42
+    },
+    {
+      "word": "by",
+      "start": 12.42,
+      "end": 12.62
+    },
+    {
+      "word": "deterministic",
+      "start": 12.62,
+      "end": 13.16
+    },
+    {
+      "word": "checks",
+      "start": 13.16,
+      "end": 13.46
+    },
+    {
+      "word": "and",
+      "start": 13.46,
+      "end": 13.72
+    },
+    {
+      "word": "real",
+      "start": 13.72,
+      "end": 13.92
+    },
+    {
+      "word": "environment",
+      "start": 13.92,
+      "end": 14.2
+    },
+    {
+      "word": "probes",
+      "start": 14.2,
+      "end": 14.74
+    },
+    {
+      "word": "like",
+      "start": 14.74,
+      "end": 14.84
+    },
+    {
+      "word": "automated",
+      "start": 14.84,
+      "end": 15.2
+    },
+    {
+      "word": "browser",
+      "start": 15.2,
+      "end": 15.48
+    },
+    {
+      "word": "testing.",
+      "start": 15.48,
+      "end": 15.92
+    },
+    {
+      "word": "Specialized",
+      "start": 16.68,
+      "end": 17.22
+    },
+    {
+      "word": "verification",
+      "start": 17.22,
+      "end": 17.48
+    },
+    {
+      "word": "models",
+      "start": 17.48,
+      "end": 18.04
+    },
+    {
+      "word": "do",
+      "start": 18.04,
+      "end": 18.32
+    },
+    {
+      "word": "not",
+      "start": 18.32,
+      "end": 18.46
+    },
+    {
+      "word": "even",
+      "start": 18.46,
+      "end": 18.66
+    },
+    {
+      "word": "need",
+      "start": 18.66,
+      "end": 18.84
+    },
+    {
+      "word": "frontier",
+      "start": 18.84,
+      "end": 19.1
+    },
+    {
+      "word": "scale",
+      "start": 19.1,
+      "end": 19.46
+    },
+    {
+      "word": "to",
+      "start": 19.46,
+      "end": 19.72
+    },
+    {
+      "word": "make",
+      "start": 19.72,
+      "end": 19.88
+    },
+    {
+      "word": "a",
+      "start": 19.88,
+      "end": 20.0
+    },
+    {
+      "word": "huge",
+      "start": 20.0,
+      "end": 20.18
+    },
+    {
+      "word": "dent.",
+      "start": 20.18,
+      "end": 20.46
+    },
+    {
+      "word": "In",
+      "start": 20.64,
+      "end": 21.06
+    },
+    {
+      "word": "the",
+      "start": 21.06,
+      "end": 21.14
+    },
+    {
+      "word": "Traverse",
+      "start": 21.14,
+      "end": 21.4
+    },
+    {
+      "word": "study,",
+      "start": 21.4,
+      "end": 21.64
+    },
+    {
+      "word": "a",
+      "start": 21.86,
+      "end": 22.04
+    },
+    {
+      "word": "compact",
+      "start": 22.04,
+      "end": 22.32
+    },
+    {
+      "word": "4",
+      "start": 22.32,
+      "end": 22.64
+    },
+    {
+      "word": "billion",
+      "start": 22.64,
+      "end": 22.9
+    },
+    {
+      "word": "parameter",
+      "start": 22.9,
+      "end": 23.18
+    },
+    {
+      "word": "verifier",
+      "start": 23.18,
+      "end": 23.84
+    },
+    {
+      "word": "named",
+      "start": 23.84,
+      "end": 24.1
+    },
+    {
+      "word": "Scout",
+      "start": 24.1,
+      "end": 24.4
+    },
+    {
+      "word": "lifted",
+      "start": 24.4,
+      "end": 24.66
+    },
+    {
+      "word": "candidate",
+      "start": 24.66,
+      "end": 25.1
+    },
+    {
+      "word": "candidate",
+      "start": 25.1,
+      "end": 25.26
+    },
+    {
+      "word": "selection",
+      "start": 25.26,
+      "end": 25.42
+    },
+    {
+      "word": "on",
+      "start": 25.42,
+      "end": 25.84
+    },
+    {
+      "word": "Terminal",
+      "start": 25.84,
+      "end": 26.2
+    },
+    {
+      "word": "Bench",
+      "start": 26.2,
+      "end": 26.54
+    },
+    {
+      "word": "from",
+      "start": 26.54,
+      "end": 26.66
+    },
+    {
+      "word": "roughly",
+      "start": 26.66,
+      "end": 26.94
+    },
+    {
+      "word": "82",
+      "start": 26.94,
+      "end": 27.26
+    },
+    {
+      "word": "%",
+      "start": 27.26,
+      "end": 27.58
+    },
+    {
+      "word": "to",
+      "start": 27.58,
+      "end": 28.0
+    },
+    {
+      "word": "over",
+      "start": 28.0,
+      "end": 28.18
+    },
+    {
+      "word": "90",
+      "start": 28.18,
+      "end": 28.48
+    },
+    {
+      "word": "%",
+      "start": 28.48,
+      "end": 28.68
+    },
+    {
+      "word": "simply",
+      "start": 28.68,
+      "end": 29.36
+    },
+    {
+      "word": "by",
+      "start": 29.36,
+      "end": 29.54
+    },
+    {
+      "word": "spotting",
+      "start": 29.54,
+      "end": 29.96
+    },
+    {
+      "word": "hidden",
+      "start": 29.96,
+      "end": 30.06
+    },
+    {
+      "word": "mistakes",
+      "start": 30.06,
+      "end": 30.36
+    },
+    {
+      "word": "early.",
+      "start": 30.36,
+      "end": 30.82
+    }
+  ]
+}

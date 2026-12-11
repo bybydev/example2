@@ -1,6 +1,5 @@
 import React from "react";
 import { AbsoluteFill } from "remotion";
-import { timeline } from "./lib/timeline";
 import { TOKENS, TONE_STYLES } from "./theme/tokens";
 
 export type ThumbnailVariant = {
@@ -12,234 +11,128 @@ export type ThumbnailVariant = {
   component: React.FC;
 };
 
+const BG: React.FC<{ roseAt?: string }> = ({ roseAt = "82% 16%" }) => (
+  <AbsoluteFill
+    style={{
+      backgroundImage: `
+        radial-gradient(circle at 16% 18%, rgba(56, 189, 248, 0.26), transparent 44%),
+        radial-gradient(circle at ${roseAt}, rgba(251, 113, 133, 0.30), transparent 46%),
+        radial-gradient(circle at 70% 88%, rgba(245, 158, 11, 0.14), transparent 42%),
+        linear-gradient(rgba(255, 255, 255, 0.05) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.05) 1px, transparent 1px),
+        ${TOKENS.colors.backgroundGradient}
+      `,
+      backgroundSize: "100% 100%, 100% 100%, 100% 100%, 48px 48px, 48px 48px, 100% 100%",
+    }}
+  />
+);
+
+/**
+ * Primary thumbnail — signature style: giant title keywords left,
+ * bespoke rail-split illustration right. Bottom-right duration badge zone kept clear.
+ */
 export const Thumbnail: React.FC = () => {
   return (
-    <AbsoluteFill
-      style={{
-        backgroundColor: TOKENS.colors.background,
-        color: TOKENS.colors.textPrimary,
-        fontFamily: TOKENS.fonts.sans,
-        overflow: "hidden",
-      }}
-    >
-      {/* Dual-tone radial lighting + subtle technical grid */}
+    <AbsoluteFill style={{ backgroundColor: TOKENS.colors.background, overflow: "hidden" }}>
+      <BG />
       <AbsoluteFill
         style={{
-          backgroundImage: `
-            radial-gradient(circle at 14% 20%, rgba(56, 189, 248, 0.30), transparent 46%),
-            radial-gradient(circle at 86% 74%, rgba(245, 158, 11, 0.32), transparent 50%),
-            radial-gradient(circle at 74% 22%, rgba(251, 113, 133, 0.20), transparent 42%),
-            linear-gradient(rgba(255, 255, 255, 0.05) 1px, transparent 1px),
-            linear-gradient(90deg, rgba(255, 255, 255, 0.05) 1px, transparent 1px),
-            ${TOKENS.colors.backgroundGradient}
-          `,
-          backgroundSize: "100% 100%, 100% 100%, 100% 100%, 48px 48px, 48px 48px, 100% 100%",
-        }}
-      />
-
-      {/* Safe-padded 1280x720 layout (keeps bottom-right clear for YouTube duration badge) */}
-      <AbsoluteFill
-        style={{
-          padding: "54px 62px 62px 62px",
+          padding: "54px 58px 58px 62px",
           display: "grid",
-          gridTemplateColumns: "1.12fr 0.88fr",
-          gap: 44,
+          gridTemplateColumns: "0.94fr 1.06fr",
+          gap: 36,
           alignItems: "center",
         }}
       >
-        {/* Left: High-contrast headline (keep to 3–5 large words for mobile readability) */}
-        <div style={{ display: "flex", flexDirection: "column", justifyContent: "center" }}>
+        <div>
           <div
             style={{
               display: "inline-flex",
-              alignSelf: "flex-start",
-              alignItems: "center",
-              gap: 10,
-              padding: "9px 20px",
+              padding: "8px 18px",
               borderRadius: 999,
-              backgroundColor: TONE_STYLES.cyan.bg,
-              border: `2px solid ${TONE_STYLES.cyan.border}`,
-              color: TOKENS.colors.accent,
+              backgroundColor: TONE_STYLES.rose.bg,
+              border: `2px solid ${TOKENS.colors.accentRose}`,
+              color: TOKENS.colors.accentRose,
               fontFamily: TOKENS.fonts.mono,
-              fontSize: 22,
+              fontSize: 20,
               fontWeight: 800,
               letterSpacing: "0.08em",
               marginBottom: 24,
             }}
           >
-            DEEP DIVE
+            13× ERROR CASCADE
           </div>
-
           <div
             style={{
               fontFamily: TOKENS.fonts.display,
-              fontSize: 84,
-              fontWeight: 700,
+              fontSize: 74,
+              fontWeight: 900,
               lineHeight: 1.02,
-              letterSpacing: "-0.04em",
-              textShadow: "0 12px 36px rgba(0, 0, 0, 0.55)",
+              letterSpacing: "-0.03em",
+              color: TOKENS.colors.textPrimary,
+              textShadow: "0 12px 36px rgba(0,0,0,0.55)",
             }}
           >
-            {timeline.title}
+            WHY LONG
+            <br />
+            AGENT RUNS
+            <br />
+            <span style={{ color: TOKENS.colors.accentRose }}>GO OFF</span>
+            <br />
+            <span style={{ color: TOKENS.colors.accentRose }}>THE RAILS</span>
           </div>
-
           <div
             style={{
-              marginTop: 28,
-              display: "flex",
-              alignItems: "center",
-              gap: 16,
+              marginTop: 24,
               fontFamily: TOKENS.fonts.mono,
-              fontSize: 24,
-              fontWeight: 700,
+              fontSize: 21,
               color: TOKENS.colors.textSecondary,
             }}
           >
-            <span style={{ color: TOKENS.colors.accent }}>CONCEPT A</span>
-            <span>vs.</span>
-            <span style={{ color: TOKENS.colors.accentWarm }}>CONCEPT B</span>
+            one bad step → <span style={{ color: TOKENS.colors.accentRose, fontWeight: 800 }}>never recover</span>
           </div>
         </div>
 
-        {/* Right: Focal comparison cards (marginBottom reserves YouTube's bottom-right timestamp zone) */}
-        <div
-          style={{
-            display: "flex",
-            flexDirection: "column",
-            gap: 22,
-            marginBottom: 32,
-          }}
-        >
+        <div style={{ position: "relative", height: 470 }}>
+          <svg width={600} height={470} viewBox="0 0 600 470">
+            <text x={18} y={34} fill={TOKENS.colors.textSecondary} fontFamily={TOKENS.fonts.mono} fontSize={18} letterSpacing={2}>
+              TRAVERSE · 2,518 RUNS
+            </text>
+            <line x1={20} y1={150} x2={580} y2={150} stroke={TOKENS.colors.accentEmerald} strokeWidth={8} strokeLinecap="round" />
+            {[70, 170, 270, 370, 470, 560].map((x) => (
+              <line key={x} x1={x} y1={132} x2={x} y2={168} stroke={TOKENS.colors.accentEmerald} strokeWidth={4} opacity={0.45} />
+            ))}
+            <circle cx={120} cy={150} r={13} fill={TOKENS.colors.background} stroke={TOKENS.colors.accentEmerald} strokeWidth={5} />
+            <circle cx={120} cy={150} r={13} fill="none" stroke={TOKENS.colors.accentWarm} strokeWidth={3} strokeDasharray="5 5" />
+            <text x={120} y={118} textAnchor="middle" fill={TOKENS.colors.accentWarm} fontFamily={TOKENS.fonts.mono} fontSize={18} fontWeight={800}>
+              STEP 8
+            </text>
+            <path d="M 120 150 C 280 170, 340 300, 560 330 L 585 332" fill="none" stroke={TOKENS.colors.accentRose} strokeWidth={9} strokeLinecap="round" />
+            <circle cx={560} cy={330} r={12} fill={TOKENS.colors.accentRose} />
+            <text x={330} y={122} textAnchor="middle" fill={TOKENS.colors.accentEmerald} fontFamily={TOKENS.fonts.mono} fontSize={24} fontWeight={800}>
+              clean step · 3.0%
+            </text>
+            <text x={380} y={270} textAnchor="middle" fill={TOKENS.colors.accentRose} fontFamily={TOKENS.fonts.mono} fontSize={26} fontWeight={900}>
+              bad step · 40.4%
+            </text>
+          </svg>
           <div
             style={{
-              backgroundColor: TOKENS.colors.surface,
-              border: `2.5px solid ${TOKENS.colors.accent}`,
-              borderRadius: 24,
-              padding: "26px 28px",
-              boxShadow: `0 0 36px ${TOKENS.colors.accentGlow}, 0 20px 40px rgba(0,0,0,0.45)`,
+              position: "absolute",
+              right: 6,
+              top: 342,
+              transform: "rotate(-7deg)",
+              border: `4px solid ${TOKENS.colors.accentRose}`,
+              borderRadius: 16,
+              padding: "10px 20px",
+              backgroundColor: "rgba(251,113,133,0.14)",
+              fontFamily: TOKENS.fonts.mono,
+              fontSize: 30,
+              fontWeight: 900,
+              color: TOKENS.colors.accentRose,
             }}
           >
-            <div
-              style={{
-                display: "flex",
-                justifyContent: "space-between",
-                alignItems: "baseline",
-                marginBottom: 14,
-              }}
-            >
-              <span
-                style={{
-                  fontFamily: TOKENS.fonts.mono,
-                  fontSize: 24,
-                  fontWeight: 800,
-                  color: TOKENS.colors.accent,
-                }}
-              >
-                METRIC A
-              </span>
-              <span
-                style={{
-                  fontFamily: TOKENS.fonts.mono,
-                  fontSize: 48,
-                  fontWeight: 900,
-                  color: TOKENS.colors.textPrimary,
-                }}
-              >
-                1×
-              </span>
-            </div>
-            <div
-              style={{
-                height: 22,
-                borderRadius: 999,
-                backgroundColor: "rgba(255,255,255,0.08)",
-                overflow: "hidden",
-              }}
-            >
-              <div
-                style={{
-                  width: "82%",
-                  height: "100%",
-                  borderRadius: 999,
-                  backgroundColor: TOKENS.colors.accent,
-                  boxShadow: `0 0 18px ${TOKENS.colors.accentGlow}`,
-                }}
-              />
-            </div>
-          </div>
-
-          <div
-            style={{
-              backgroundColor: TOKENS.colors.surface,
-              border: `3px solid ${TOKENS.colors.accentRose}`,
-              borderRadius: 24,
-              padding: "26px 28px",
-              boxShadow: `0 0 44px ${TOKENS.colors.accentRoseGlow}, 0 24px 44px rgba(0,0,0,0.5)`,
-            }}
-          >
-            <div
-              style={{
-                display: "flex",
-                justifyContent: "space-between",
-                alignItems: "baseline",
-                marginBottom: 14,
-              }}
-            >
-              <span
-                style={{
-                  fontFamily: TOKENS.fonts.mono,
-                  fontSize: 24,
-                  fontWeight: 800,
-                  color: TOKENS.colors.accentWarm,
-                }}
-              >
-                METRIC B
-              </span>
-              <span
-                style={{
-                  fontFamily: TOKENS.fonts.mono,
-                  fontSize: 52,
-                  fontWeight: 900,
-                  color: TOKENS.colors.accentWarm,
-                }}
-              >
-                5×
-              </span>
-            </div>
-            <div
-              style={{
-                height: 22,
-                borderRadius: 999,
-                backgroundColor: "rgba(255,255,255,0.08)",
-                overflow: "hidden",
-                marginBottom: 18,
-              }}
-            >
-              <div
-                style={{
-                  width: "18%",
-                  height: "100%",
-                  borderRadius: 999,
-                  backgroundColor: TOKENS.colors.accentWarm,
-                }}
-              />
-            </div>
-            <div
-              style={{
-                padding: "10px 16px",
-                borderRadius: 12,
-                backgroundColor: TONE_STYLES.rose.bg,
-                border: `2px solid ${TOKENS.colors.accentRose}`,
-                textAlign: "center",
-                fontFamily: TOKENS.fonts.mono,
-                fontSize: 22,
-                fontWeight: 900,
-                letterSpacing: "0.06em",
-                color: TOKENS.colors.accentRose,
-              }}
-            >
-              KEY BOTTLENECK
-            </div>
+            69.5% NEVER RECOVER
           </div>
         </div>
       </AbsoluteFill>
@@ -247,16 +140,135 @@ export const Thumbnail: React.FC = () => {
   );
 };
 
-/**
- * Optional A/B/C thumbnail variants for YouTube Test & Compare (up to 3 total with `Thumbnail`).
- * Entries added here are auto-registered as 1280x720 `<Still>`s in `src/Root.tsx` and rendered
- * to `out/thumbnail-*.png` by `scripts/render-thumbnails.mjs`.
- *
- * Use string literals for `id` (and optional `slug`) so CI discovers every variant automatically:
- *
- * export const EXTRA_THUMBNAILS: ThumbnailVariant[] = [
- *   { id: "ThumbnailB", slug: "thumbnail-b", component: ThumbnailB },
- *   { id: "ThumbnailC", slug: "thumbnail-c", component: ThumbnailC },
- * ];
- */
-export const EXTRA_THUMBNAILS: ThumbnailVariant[] = [];
+/** Variant B — stat clash: 3.0% vs 40.4% */
+const ThumbnailB: React.FC = () => {
+  return (
+    <AbsoluteFill style={{ backgroundColor: TOKENS.colors.background, overflow: "hidden" }}>
+      <BG roseAt="50% 30%" />
+      <AbsoluteFill style={{ padding: "48px 64px 58px", display: "flex", flexDirection: "column", alignItems: "center" }}>
+        <div
+          style={{
+            fontFamily: TOKENS.fonts.mono,
+            fontSize: 22,
+            fontWeight: 800,
+            letterSpacing: "0.1em",
+            color: TOKENS.colors.textSecondary,
+          }}
+        >
+          ONE BAD STEP CHANGES EVERYTHING
+        </div>
+        <div style={{ display: "flex", alignItems: "center", gap: 36, marginTop: 30 }}>
+          <div style={{ textAlign: "center" }}>
+            <div style={{ fontFamily: TOKENS.fonts.display, fontSize: 104, fontWeight: 900, color: TOKENS.colors.accentEmerald, lineHeight: 1 }}>
+              3.0%
+            </div>
+            <div style={{ fontFamily: TOKENS.fonts.mono, fontSize: 20, color: TOKENS.colors.textSecondary, marginTop: 8 }}>
+              after a clean step
+            </div>
+            <div style={{ width: 240, height: 18, borderRadius: 999, backgroundColor: "rgba(255,255,255,0.08)", marginTop: 14, overflow: "hidden" }}>
+              <div style={{ width: "8%", height: "100%", backgroundColor: TOKENS.colors.accentEmerald }} />
+            </div>
+          </div>
+          <div style={{ fontFamily: TOKENS.fonts.display, fontSize: 64, fontWeight: 900, color: TOKENS.colors.accentRose }}>→</div>
+          <div style={{ textAlign: "center" }}>
+            <div style={{ fontFamily: TOKENS.fonts.display, fontSize: 104, fontWeight: 900, color: TOKENS.colors.accentRose, lineHeight: 1 }}>
+              40.4%
+            </div>
+            <div style={{ fontFamily: TOKENS.fonts.mono, fontSize: 20, color: TOKENS.colors.textSecondary, marginTop: 8 }}>
+              after one mistake
+            </div>
+            <div style={{ width: 240, height: 18, borderRadius: 999, backgroundColor: "rgba(255,255,255,0.08)", marginTop: 14, overflow: "hidden" }}>
+              <div style={{ width: "78%", height: "100%", backgroundColor: TOKENS.colors.accentRose }} />
+            </div>
+          </div>
+        </div>
+        <div
+          style={{
+            marginTop: 36,
+            border: `3px solid ${TOKENS.colors.accentRose}`,
+            borderRadius: 999,
+            padding: "12px 30px",
+            fontFamily: TOKENS.fonts.display,
+            fontSize: 34,
+            fontWeight: 900,
+            color: TOKENS.colors.accentRose,
+            backgroundColor: "rgba(251,113,133,0.12)",
+          }}
+        >
+          13.5× THE ERROR RATE
+        </div>
+        <div style={{ marginTop: 22, fontFamily: TOKENS.fonts.mono, fontSize: 21, color: TOKENS.colors.textSecondary }}>
+          why long agent runs derail — and how to stop them
+        </div>
+      </AbsoluteFill>
+    </AbsoluteFill>
+  );
+};
+
+/** Variant C — "All done!" vs reality split */
+const ThumbnailC: React.FC = () => {
+  return (
+    <AbsoluteFill style={{ backgroundColor: TOKENS.colors.background, overflow: "hidden" }}>
+      <BG roseAt="86% 24%" />
+      <AbsoluteFill style={{ padding: "48px 62px 58px", display: "flex", flexDirection: "column" }}>
+        <div
+          style={{
+            fontFamily: TOKENS.fonts.display,
+            fontSize: 62,
+            fontWeight: 900,
+            lineHeight: 1.05,
+            letterSpacing: "-0.02em",
+            color: TOKENS.colors.textPrimary,
+          }}
+        >
+          THE AGENT SAID
+          <br />
+          <span style={{ color: TOKENS.colors.accentEmerald }}>“ALL DONE!”</span>
+        </div>
+        <div style={{ display: "flex", gap: 28, marginTop: 34 }}>
+          <div
+            style={{
+              flex: 1,
+              borderRadius: 22,
+              backgroundColor: TOKENS.colors.surface,
+              border: `2.5px solid ${TOKENS.colors.accentEmerald}`,
+              padding: "22px 26px",
+            }}
+          >
+            <div style={{ fontFamily: TOKENS.fonts.mono, fontSize: 18, color: TOKENS.colors.textMuted, letterSpacing: "0.08em" }}>
+              WHAT IT CLAIMED
+            </div>
+            <div style={{ fontFamily: TOKENS.fonts.display, fontSize: 32, fontWeight: 800, color: TOKENS.colors.accentEmerald, marginTop: 12 }}>
+              ✓ Everything complete
+            </div>
+          </div>
+          <div
+            style={{
+              flex: 1,
+              borderRadius: 22,
+              backgroundColor: TOKENS.colors.surface,
+              border: `3px solid ${TOKENS.colors.accentRose}`,
+              padding: "22px 26px",
+              boxShadow: `0 0 36px ${TOKENS.colors.accentRoseGlow}`,
+            }}
+          >
+            <div style={{ fontFamily: TOKENS.fonts.mono, fontSize: 18, color: TOKENS.colors.textMuted, letterSpacing: "0.08em" }}>
+              WHAT YOU FIND 40 MIN LATER
+            </div>
+            <div style={{ fontFamily: TOKENS.fonts.display, fontSize: 32, fontWeight: 800, color: TOKENS.colors.accentRose, marginTop: 12 }}>
+              ✕ 14 failing tests
+            </div>
+          </div>
+        </div>
+        <div style={{ marginTop: 30, fontFamily: TOKENS.fonts.mono, fontSize: 22, fontWeight: 700, color: TOKENS.colors.textSecondary }}>
+          long runs don’t crash late — <span style={{ color: TOKENS.colors.accentWarm }}>they jump the tracks early</span>
+        </div>
+      </AbsoluteFill>
+    </AbsoluteFill>
+  );
+};
+
+export const EXTRA_THUMBNAILS: ThumbnailVariant[] = [
+  { id: "ThumbnailB", slug: "thumbnail-b", component: ThumbnailB },
+  { id: "ThumbnailC", slug: "thumbnail-c", component: ThumbnailC },
+];
