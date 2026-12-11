@@ -65,6 +65,7 @@ export const OrgVsDevChapter: React.FC<ChapterComponentProps> = ({ chapter, clip
 
   // P2 cues (Shapiro sub-chips land on the name mention, ahead of "individual")
   const shapiroCue = cueFrame(clipA, "Shapiro", 236, chapter.startFrame);
+  const individualCue = cueFrame(clipA, "individual", 357, chapter.startFrame);
   const biggerCue = cueFrame(clipA, "bigger", 589, chapter.startFrame);
   const intakeCue = cueFrame(clipA, "intake", 713, chapter.startFrame);
   const parallelCue = cueFrame(clipA, "parallel", 881, chapter.startFrame);
@@ -101,6 +102,7 @@ export const OrgVsDevChapter: React.FC<ChapterComponentProps> = ({ chapter, clip
   return (
     <Stage chapterIndex="02" chapterTitle={chapter.title} tone="cyan">
       <Sfx name="click-subtle" from={shapiroCue} volume={0.3} />
+      <Sfx name="pop-in" from={individualCue} volume={0.18} />
       <Sfx name="scale-up" from={biggerCue} volume={0.26} />
       <Sfx name="data-blip" from={intakeCue} volume={0.28} />
       <Sfx name="data-blip" from={intakeCue + 36} volume={0.2} />
@@ -299,6 +301,15 @@ export const OrgVsDevChapter: React.FC<ChapterComponentProps> = ({ chapter, clip
             ) : (
               <div style={{ height: 62 }} />
             )}
+            <div style={{ height: 44, marginTop: 14 }}>
+              {frame >= individualCue ? (
+                <Reveal frame={frame} fps={fps} start={individualCue} distance={12}>
+                  <Tag tone="amber" size={18}>
+                    same laptop · same pipeline
+                  </Tag>
+                </Reveal>
+              ) : null}
+            </div>
           </div>
         </div>
       </SceneBeat>
@@ -444,9 +455,11 @@ export const OrgVsDevChapter: React.FC<ChapterComponentProps> = ({ chapter, clip
             </div>
           </div>
 
-          <div style={{ position: "absolute", left: 0, bottom: 0, width: 1680, textAlign: "center" }}>
-            <Pill tone="cyan">typing syntax → shaping constraints</Pill>
-          </div>
+          {frame >= designersCue ? (
+            <Reveal frame={frame} fps={fps} start={designersCue} distance={14} style={{ position: "absolute", left: 0, bottom: 0, width: 1680, textAlign: "center" }}>
+              <Pill tone="cyan">typing syntax → shaping constraints</Pill>
+            </Reveal>
+          ) : null}
         </div>
       </SceneBeat>
     </Stage>

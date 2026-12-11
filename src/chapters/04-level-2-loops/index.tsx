@@ -320,23 +320,32 @@ export const Level2LoopsChapter: React.FC<ChapterComponentProps> = ({ chapter, c
                       borderRadius: 16,
                       border: `1.5px solid ${TOKENS.colors.borderStrong}`,
                       backgroundColor: TOKENS.colors.surfaceMuted,
-                      padding: "16px 20px",
+                      padding: "12px 20px",
                       display: "flex",
-                      alignItems: "center",
-                      gap: 14,
+                      flexDirection: "column",
+                      gap: 10,
+                      minHeight: 104,
                     }}
                   >
-                    <Bot size={30} color={TOKENS.colors.accentWarm} />
-                    <span style={{ fontSize: 23, fontWeight: 700, color: TOKENS.colors.textPrimary }}>
-                      3 agents · one laptop
-                    </span>
-                    <span style={{ fontFamily: TOKENS.fonts.mono, fontSize: 17, color: TOKENS.colors.textMuted }}>
-                      shared DB · shared ports · shared secrets
-                    </span>
+                    <div style={{ display: "flex", alignItems: "center", gap: 14 }}>
+                      <Bot size={30} color={TOKENS.colors.accentWarm} />
+                      <span style={{ fontSize: 23, fontWeight: 700, color: TOKENS.colors.textPrimary }}>
+                        3 agents · one laptop
+                      </span>
+                    </div>
+                    <div style={{ height: 32 }}>
+                      {frame >= ephemeralCue ? (
+                        <Reveal frame={frame} fps={fps} start={ephemeralCue} distance={8}>
+                          <span style={{ fontFamily: TOKENS.fonts.mono, fontSize: 17, color: TOKENS.colors.textMuted }}>
+                            shared DB · shared ports · shared secrets
+                          </span>
+                        </Reveal>
+                      ) : null}
+                    </div>
                   </div>
                 </Reveal>
               ) : (
-                <div style={{ height: 84 }} />
+                <div style={{ height: 104 }} />
               )}
 
               {frame >= collideCue ? (
@@ -362,11 +371,11 @@ export const Level2LoopsChapter: React.FC<ChapterComponentProps> = ({ chapter, c
                     >
                       <div
                         style={{
-                          height: 150,
+                          height: 120,
                           borderRadius: 16,
                           border: `2px solid ${TOKENS.colors.accent}`,
                           backgroundColor: "rgba(56,189,248,0.10)",
-                          padding: "16px 18px",
+                          padding: "14px 18px",
                           display: "flex",
                           flexDirection: "column",
                           gap: 8,
@@ -384,8 +393,18 @@ export const Level2LoopsChapter: React.FC<ChapterComponentProps> = ({ chapter, c
                   ))}
                 </div>
               ) : (
-                <div style={{ height: 150 }} />
+                <div style={{ height: 120 }} />
               )}
+
+              <div style={{ height: 40 }}>
+                {frame >= collideCue + 96 ? (
+                  <Reveal frame={frame} fps={fps} start={collideCue + 96} distance={10}>
+                    <Tag tone="cyan" size={19}>
+                      clean experiments · nothing shared gets damaged
+                    </Tag>
+                  </Reveal>
+                ) : null}
+              </div>
             </div>
           </div>
 
@@ -528,7 +547,7 @@ export const Level2LoopsChapter: React.FC<ChapterComponentProps> = ({ chapter, c
                     color: TOKENS.colors.textMuted,
                   }}
                 >
-                  every repeated review comment is a platform bug
+                  incoming PR feedback…
                   <span style={{ display: "flex", gap: 10 }}>
                     {[0, 1, 2].map((i) => (
                       <span
@@ -570,6 +589,12 @@ export const Level2LoopsChapter: React.FC<ChapterComponentProps> = ({ chapter, c
                 →
               </div>
             </>
+          ) : null}
+
+          {frame >= promotedCue ? (
+            <svg width={1680} height={880} viewBox="0 0 1680 880" style={{ position: "absolute", left: 0, top: 0, overflow: "visible" }}>
+              <SvgPacket x1={880} y1={315} x2={1154} y2={315} progress={pulse(frame, promotedCue + 30, 64)} tone="cyan" radius={9} />
+            </svg>
           ) : null}
 
           {/* reviewer focus shift bars */}

@@ -8,7 +8,7 @@ import { clipRange, cueFrame, progressBetween, pulse, sceneWindow } from "../../
 import { SceneBeat, SectionTitle } from "../../ui/primitives";
 import { Stage } from "../../ui/Stage";
 import type { ChapterComponentProps } from "../index";
-import { BOX_STYLE, glideX, Reveal, Tag } from "../shared";
+import { BOX_STYLE, Reveal, Tag } from "../shared";
 
 const MANUAL_STEPS = ["Open ticket", "Gather context", "Prompt edits", "Open PR"];
 
@@ -44,7 +44,6 @@ export const Level1WallChapter: React.FC<ChapterComponentProps> = ({ chapter, cl
 
   const badgeY = interpolate(progressBetween(frame, pluginCue, pluginCue + 36), [0, 1], [0, -70]);
   const perimeterProgress = progressBetween(frame, untouchedCue, untouchedCue + 48);
-  const diagramGlideX = glideX(frame, amplifiesCue, amplifiesCue + 44, -300);
   const surgeSize = interpolate(progressBetween(frame, surgesCue, surgesCue + 30), [0, 1], [7, 13]);
   const curveBase = progressBetween(frame, beatC.start + 6, simultaneouslyCue);
   const curvePlunge = progressBetween(frame, simultaneouslyCue + 10, valleyCue + 30);
@@ -92,6 +91,19 @@ export const Level1WallChapter: React.FC<ChapterComponentProps> = ({ chapter, cl
               transform: `translateY(${badgeY}px)`,
             }}
           >
+            <div
+              style={{
+                position: "absolute",
+                left: -30,
+                top: -24,
+                width: 800,
+                height: 200,
+                borderRadius: 28,
+                border: `2px solid ${TOKENS.colors.accentWarm}`,
+                opacity: 0.5 * (1 - pulse(frame, beatA.start + 8, 60)),
+                transform: `scale(${0.98 + 0.04 * pulse(frame, beatA.start + 8, 60)})`,
+              }}
+            />
             <div style={{ display: "flex", gap: 16, alignItems: "center" }}>
               <span
                 style={{
@@ -221,7 +233,6 @@ export const Level1WallChapter: React.FC<ChapterComponentProps> = ({ chapter, cl
               top: 0,
               width: 1680,
               height: 880,
-              transform: `translateX(${diagramGlideX}px)`,
             }}
           >
             {/* agents */}
@@ -295,7 +306,7 @@ export const Level1WallChapter: React.FC<ChapterComponentProps> = ({ chapter, cl
               {frame >= rubberCue ? (
                 <>
                   <SvgPathDraw
-                    d="M 220 525 C 420 720, 1180 720, 1260 530"
+                    d="M 220 525 C 420 645, 1050 645, 1240 530"
                     progress={progressBetween(frame, rubberCue, rubberCue + 50)}
                     tone="rose"
                     strokeWidth={4}
@@ -367,7 +378,7 @@ export const Level1WallChapter: React.FC<ChapterComponentProps> = ({ chapter, cl
               fps={fps}
               start={amplifiesCue}
               distance={24}
-              style={{ position: "absolute", left: 1130, top: 190, width: 520, height: 420 }}
+              style={{ position: "absolute", left: 1000, top: 600, width: 640, height: 250 }}
             >
               <div
                 style={{
@@ -376,19 +387,19 @@ export const Level1WallChapter: React.FC<ChapterComponentProps> = ({ chapter, cl
                   border: `2.5px solid ${TOKENS.colors.accentRose}`,
                   backgroundColor: TOKENS.colors.surface,
                   boxShadow: `0 0 40px ${TOKENS.colors.accentRoseGlow}`,
-                  padding: "32px 34px",
+                  padding: "24px 28px",
                   display: "flex",
                   flexDirection: "column",
-                  gap: 18,
+                  gap: 12,
                 }}
               >
                 <Tag tone="rose" size={19}>
                   DORA 2025 · n = 5,000
                 </Tag>
-                <div style={{ fontFamily: TOKENS.fonts.display, fontSize: 40, fontWeight: 700, lineHeight: 1.25, color: TOKENS.colors.textPrimary }}>
+                <div style={{ fontFamily: TOKENS.fonts.display, fontSize: 34, fontWeight: 700, lineHeight: 1.25, color: TOKENS.colors.textPrimary }}>
                   AI speed × <span style={{ color: TOKENS.colors.accentRose }}>fragile pipeline</span>
                 </div>
-                <div style={{ fontSize: 26, color: TOKENS.colors.textSecondary, lineHeight: 1.4 }}>
+                <div style={{ fontSize: 23, color: TOKENS.colors.textSecondary, lineHeight: 1.4 }}>
                   = delivery instability, not shipping velocity
                 </div>
                 <div style={{ marginTop: "auto", fontFamily: TOKENS.fonts.mono, fontSize: 17, color: TOKENS.colors.textMuted }}>

@@ -119,6 +119,17 @@ export const RecapOutroChapter: React.FC<ChapterComponentProps> = ({ chapter, cl
                           {row.name}
                         </span>
                         <span style={{ fontSize: 23, color: TOKENS.colors.textSecondary }}>{row.detail}</span>
+                        <span
+                          style={{
+                            marginLeft: "auto",
+                            width: 16,
+                            height: 16,
+                            borderRadius: "50%",
+                            backgroundColor: t.main,
+                            opacity: 0.35 + 0.65 * pulse(frame, rowCues[i] + 24, 54),
+                            flexShrink: 0,
+                          }}
+                        />
                       </div>
                     </Reveal>
                   ) : null}

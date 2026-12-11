@@ -98,7 +98,7 @@ export const DarkFactoryChapter: React.FC<ChapterComponentProps> = ({ chapter, c
           >
             <div style={{ display: "flex", alignItems: "center", gap: 24, width: 1000 }}>
               <NodeBox tag="INPUT" title="Specifications" subtitle="behavior, stated plainly" tone="cyan" style={{ flex: 1, height: 150 }} />
-              <span style={{ fontSize: 46, color: TOKENS.colors.accentEmerald, fontFamily: TOKENS.fonts.mono }}>→</span>
+              <span style={{ fontSize: 46, color: TOKENS.colors.accentEmerald, fontFamily: TOKENS.fonts.mono, opacity: 0.55 + 0.45 * pulse(frame, beatA.start + 8, 48) }}>→</span>
               <NodeBox tag="OUTPUT" title="Verified software" subtitle="minimal human review" tone="emerald" glow={frame >= plantsCue} style={{ flex: 1, height: 150 }} />
             </div>
 
@@ -269,6 +269,20 @@ export const DarkFactoryChapter: React.FC<ChapterComponentProps> = ({ chapter, c
                 <div style={{ fontSize: 24, lineHeight: 1.45, color: TOKENS.colors.textSecondary }}>
                   …including the unit tests that grade its own output
                 </div>
+                <span style={{ display: "flex", gap: 10 }}>
+                  {[0, 1, 2].map((i) => (
+                    <span
+                      key={i}
+                      style={{
+                        width: 12,
+                        height: 12,
+                        borderRadius: "50%",
+                        backgroundColor: TOKENS.colors.accentRose,
+                        opacity: 0.3 + 0.7 * pulse(frame, barredCue + 30 + i * 16, 48),
+                      }}
+                    />
+                  ))}
+                </span>
               </div>
             </Reveal>
           ) : null}
@@ -410,7 +424,15 @@ export const DarkFactoryChapter: React.FC<ChapterComponentProps> = ({ chapter, c
             </NodeBox>
           </div>
 
-          {/* live external APIs (lift away on "clones") */}
+          {frame >= relentlesslyCue ? (
+            <Reveal frame={frame} fps={fps} start={relentlesslyCue} distance={12} style={{ position: "absolute", left: 40, top: 575, width: 420 }}>
+              <Tag tone="emerald" size={19}>
+                relentless edge-case testing
+              </Tag>
+            </Reveal>
+          ) : null}
+
+          {/* live external APIs (exit right on "clones") */}
           <div
             style={{
               position: "absolute",

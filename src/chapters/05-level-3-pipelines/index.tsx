@@ -300,6 +300,7 @@ export const Level3PipelinesChapter: React.FC<ChapterComponentProps> = ({ chapte
                 MINIONS
               </div>
             ) : (
+              <span style={{ opacity: 0.86 + 0.14 * pulse(frame, mergingCue + 74, 54) }}>
               <AnimatedNumber
                 to={1300}
                 progress={progressBetween(frame, mergingCue, mergingCue + 70)}
@@ -307,13 +308,20 @@ export const Level3PipelinesChapter: React.FC<ChapterComponentProps> = ({ chapte
                 tone="emerald"
                 size={130}
               />
+              </span>
             )}
             <div style={{ fontFamily: TOKENS.fonts.display, fontSize: 36, fontWeight: 700, color: TOKENS.colors.textPrimary }}>
               agent-generated PRs merged weekly
             </div>
-            <Tag tone="cyan" size={20}>
-              0 human-typed lines · still 100% human-reviewed
-            </Tag>
+            <div style={{ height: 48 }}>
+              {frame >= mergingCue ? (
+                <Reveal frame={frame} fps={fps} start={mergingCue} distance={12}>
+                  <Tag tone="cyan" size={20}>
+                    0 human-typed lines · still 100% human-reviewed
+                  </Tag>
+                </Reveal>
+              ) : null}
+            </div>
           </div>
 
           {/* warm devbox + blueprint pipeline on "boxes"/"alternates" */}
@@ -323,7 +331,7 @@ export const Level3PipelinesChapter: React.FC<ChapterComponentProps> = ({ chapte
               fps={fps}
               start={boxesCue}
               distance={24}
-              style={{ position: "absolute", left: 90, top: 410, width: 1500, height: 360 }}
+              style={{ position: "absolute", left: 90, top: 390, width: 1500, height: 360 }}
             >
               <div
                 style={{
@@ -393,13 +401,19 @@ export const Level3PipelinesChapter: React.FC<ChapterComponentProps> = ({ chapte
             </Reveal>
           ) : null}
 
+          {frame >= boxesCue && frame < alternatesCue ? (
+            <svg width={1680} height={880} viewBox="0 0 1680 880" style={{ position: "absolute", left: 0, top: 0, overflow: "visible" }}>
+              <SvgPacket x1={230} y1={539} x2={1460} y2={539} progress={pulse(frame, boxesCue + 30, 72)} tone="cyan" radius={10} />
+            </svg>
+          ) : null}
+
           {frame >= focusedCue ? (
             <svg width={1680} height={880} viewBox="0 0 1680 880" style={{ position: "absolute", left: 0, top: 0, overflow: "visible" }}>
               <SvgPacket
                 x1={230}
-                y1={559}
+                y1={539}
                 x2={1460}
-                y2={559}
+                y2={539}
                 progress={progressBetween(frame, focusedCue + 10, focusedCue + 170)}
                 tone="emerald"
                 radius={12}
@@ -502,26 +516,31 @@ export const Level3PipelinesChapter: React.FC<ChapterComponentProps> = ({ chapte
                       Vague ticket → <span style={{ color: TOKENS.colors.accentWarm, fontWeight: 800 }}>12 confidently wrong PRs</span>
                     </div>
                     <div style={{ display: "flex", gap: 8, flexWrap: "wrap" }}>
-                      {Array.from({ length: 12 }, (_, i) => (
-                        <span
-                          key={i}
-                          style={{
-                            width: 44,
-                            height: 34,
-                            borderRadius: 9,
-                            border: `1.5px solid ${TOKENS.colors.accentWarm}`,
-                            backgroundColor: "rgba(245,158,11,0.12)",
-                            display: "inline-flex",
-                            alignItems: "center",
-                            justifyContent: "center",
-                            fontFamily: TOKENS.fonts.mono,
-                            fontSize: 14,
-                            color: TOKENS.colors.accentWarm,
-                          }}
-                        >
-                          PR
-                        </span>
-                      ))}
+                      {Array.from({ length: 12 }, (_, i) =>
+                        frame >= ambiguousCue + i * 10 ? (
+                          <span
+                            key={i}
+                            style={{
+                              width: 44,
+                              height: 34,
+                              borderRadius: 9,
+                              border: `1.5px solid ${TOKENS.colors.accentWarm}`,
+                              backgroundColor: "rgba(245,158,11,0.12)",
+                              display: "inline-flex",
+                              alignItems: "center",
+                              justifyContent: "center",
+                              fontFamily: TOKENS.fonts.mono,
+                              fontSize: 14,
+                              color: TOKENS.colors.accentWarm,
+                              opacity: 0.55 + 0.45 * pulse(frame, ambiguousCue + i * 10, 54),
+                            }}
+                          >
+                            PR
+                          </span>
+                        ) : (
+                          <span key={i} style={{ width: 44, height: 34 }} />
+                        )
+                      )}
                     </div>
                   </>
                 ) : (

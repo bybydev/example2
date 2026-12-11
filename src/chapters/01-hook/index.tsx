@@ -34,7 +34,7 @@ export const HookChapter: React.FC<ChapterComponentProps> = ({ chapter, clips })
   const clusterGlide = interpolate(
     progressBetween(frame, fasterCue, fasterCue + 34),
     [0, 1],
-    [0, -350]
+    [0, -470]
   );
   const telemetryProgress = progressBetween(frame, contradictionCue, contradictionCue + 46);
   const prSizeProgress = progressBetween(frame, contradictionCue + 6, contradictionCue + 56);
@@ -94,7 +94,7 @@ export const HookChapter: React.FC<ChapterComponentProps> = ({ chapter, clips })
               fps={fps}
               start={contradictionCue}
               distance={30}
-              style={{ position: "absolute", left: 950, top: 150, width: 690, height: 540 }}
+              style={{ position: "absolute", left: 920, top: 150, width: 680, height: 540 }}
             >
               <div
                 style={{

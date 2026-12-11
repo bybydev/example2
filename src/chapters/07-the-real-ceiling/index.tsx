@@ -4,7 +4,7 @@ import { Bot, CheckCircle2 } from "lucide-react";
 import { Sfx } from "../../lib/audio";
 import { TOKENS } from "../../theme/tokens";
 import { NodeBox, SvgPathDraw } from "../../ui/diagrams";
-import { clipRange, cueFrame, progressBetween, sceneWindow } from "../../ui/motion";
+import { clipRange, cueFrame, progressBetween, pulse, sceneWindow } from "../../ui/motion";
 import { MeterBar, SceneBeat, SectionTitle } from "../../ui/primitives";
 import { Stage } from "../../ui/Stage";
 import type { ChapterComponentProps } from "../index";
@@ -104,6 +104,15 @@ export const RealCeilingChapter: React.FC<ChapterComponentProps> = ({ chapter, c
             ) : (
               <span style={{ height: 48 }} />
             )}
+            <div style={{ height: 48 }}>
+              {frame >= midnightCue + 36 ? (
+                <Reveal frame={frame} fps={fps} start={midnightCue + 36} distance={12}>
+                  <Tag tone="rose" size={20}>
+                    green checks ≠ understood system
+                  </Tag>
+                </Reveal>
+              ) : null}
+            </div>
           </div>
 
           {frame >= maintainabilityCue ? (
@@ -210,9 +219,11 @@ export const RealCeilingChapter: React.FC<ChapterComponentProps> = ({ chapter, c
                     {frame >= upgradesCue ? (
                       <Reveal frame={frame} fps={fps} start={upgradesCue} distance={16}>
                         <div style={{ display: "flex", flexDirection: "column", gap: 10 }}>
-                          <Tag tone="emerald" size={20}>
-                            <CheckCircle2 size={20} /> L3–L4 ZONE
-                          </Tag>
+                          <span style={{ opacity: 0.8 + 0.2 * pulse(frame, upgradesCue + 24, 54) }}>
+                            <Tag tone="emerald" size={20}>
+                              <CheckCircle2 size={20} /> L3–L4 ZONE
+                            </Tag>
+                          </span>
                           {["Dependency upgrades", "Schema migrations", "Flaky-test repairs"].map((item) => (
                             <span key={item} style={{ fontSize: 22, color: TOKENS.colors.textPrimary }}>
                               · {item}
