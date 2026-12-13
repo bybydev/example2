@@ -620,9 +620,15 @@ export const BotsChapter: React.FC<ChapterComponentProps> = ({ chapter, clips })
 
       {/* BEAT 9: Two New Automation Traps (symmetrical 820 + 60 + 760 = 1640px, separated SVG lanes) */}
       <SceneBeat window={window9}>
-        <div style={{ width: 1640, margin: "0 auto" }}>
+        <div
+          style={{
+            width: 1640,
+            margin: "0 auto",
+            transform: `translateY(${interpolate(filtersP, [0, 1], [56, 0])}px)`,
+          }}
+        >
           <div style={slideUpStyle(frame, fps, beat9.start + 6, 16)}>
-            <SectionTitle title="Two New Automation Traps" tone="amber" style={{ marginBottom: 24 }} />
+            <SectionTitle title="Two New Automation Traps" tone="amber" align="center" style={{ marginBottom: 24 }} />
           </div>
 
           <div style={{ position: "relative", width: 1640, height: 390 }}>

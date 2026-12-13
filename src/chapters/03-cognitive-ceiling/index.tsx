@@ -718,9 +718,15 @@ export const CognitiveCeilingChapter: React.FC<ChapterComponentProps> = ({ chapt
 
       {/* BEAT 6: Accountability Without Authorship */}
       <SceneBeat window={window6}>
-        <div style={{ width: 1580, margin: "0 auto" }}>
+        <div
+          style={{
+            width: 1580,
+            margin: "0 auto",
+            transform: `translateY(${interpolate(trustP, [0, 1], [44, 0]) + interpolate(hesitateP, [0, 1], [68, 0])}px)`,
+          }}
+        >
           <div style={slideUpStyle(frame, fps, beat6.start + 6, 16)}>
-            <SectionTitle title="Accountability Without Authorship" tone="rose" style={{ marginBottom: 28 }} />
+            <SectionTitle title="Accountability Without Authorship" tone="rose" align="center" style={{ marginBottom: 28 }} />
           </div>
 
           {/* Explicit-height 3-column transfer diagram (580 + 420 + 580 = 1580) */}

@@ -369,9 +369,15 @@ export const DataGapChapter: React.FC<ChapterComponentProps> = ({ chapter, clips
 
       {/* BEAT 3: Qodo Industry Consensus + 3.7% GaugeRing + 50%+ Manual Effort */}
       <SceneBeat window={window3}>
-        <div style={{ width: 1620, margin: "0 auto" }}>
+        <div
+          style={{
+            width: 1620,
+            margin: "0 auto",
+            transform: `translateY(${interpolate(halfBarP, [0, 1], [64, 0])}px)`,
+          }}
+        >
           <div style={slideUpStyle(frame, fps, beat3.start + 6, 16)}>
-            <SectionTitle title="The #1 Delivery Constraint" tone="cyan" style={{ marginBottom: 24 }} />
+            <SectionTitle title="The #1 Delivery Constraint" tone="cyan" align="center" style={{ marginBottom: 24 }} />
           </div>
 
           <div style={{ position: "relative", width: 1620, height: 430 }}>

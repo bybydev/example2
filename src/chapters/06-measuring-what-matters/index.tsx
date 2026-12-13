@@ -202,15 +202,21 @@ export const MeasuringChapter: React.FC<ChapterComponentProps> = ({ chapter, cli
 
       {/* BEAT 14: Stop Celebrating Inventory at the Gate (Conveyor Belt -> Human QC Gate) */}
       <SceneBeat window={window14}>
-        <div style={{ width: 1580, margin: "0 auto" }}>
+        <div
+          style={{
+            width: 1580,
+            margin: "0 auto",
+            transform: `translateY(${interpolate(stat1P, [0, 1], [236, 180]) - interpolate(conveyorP, [0, 1], [0, 180])}px)`,
+          }}
+        >
           <div style={slideUpStyle(frame, fps, beat14.start + 6, 16)}>
-            <SectionTitle title="Measure Flow, Not Unreviewed Inventory" tone="amber" style={{ marginBottom: 22 }} />
+            <SectionTitle title="Measure Flow, Not Unreviewed Inventory" tone="amber" align="center" style={{ marginBottom: 24 }} />
           </div>
 
           {/* Row 1: Measurement Gap Stat Cards (210px fixed slot) */}
           <div style={{ height: 210, position: "relative" }}>
             {frame < fortyCue ? (
-              <div style={{ height: "100%", display: "flex", alignItems: "center", justifyContent: "center" }}>
+              <div style={{ display: "flex", alignItems: "flex-start", justifyContent: "center", paddingTop: 10 }}>
                 <div style={slideUpStyle(frame, fps, beat14.start + 14, 18)}>
                   <div
                     style={{
@@ -604,9 +610,15 @@ export const MeasuringChapter: React.FC<ChapterComponentProps> = ({ chapter, cli
 
       {/* BEAT 16: The Real Job of Human Review (Compact Auto Left 560px -> Hero Human Mandate Right 920px!) */}
       <SceneBeat window={window16}>
-        <div style={{ width: 1580, margin: "0 auto" }}>
+        <div
+          style={{
+            width: 1580,
+            margin: "0 auto",
+            transform: `translateY(${interpolate(questionP, [0, 1], [68, 0])}px)`,
+          }}
+        >
           <div style={slideUpStyle(frame, fps, beat16.start + 6, 16)}>
-            <SectionTitle title="The Real Job of Human Review" tone="emerald" style={{ marginBottom: 24 }} />
+            <SectionTitle title="The Real Job of Human Review" tone="emerald" align="center" style={{ marginBottom: 24 }} />
           </div>
 
           <div style={{ position: "relative", width: 1580, height: 420 }}>

@@ -86,8 +86,10 @@ export const RecapOutroChapter: React.FC<ChapterComponentProps> = ({ chapter, cl
   const enterCues = ROWS.map((r) => cueFrame(recapClip, r.enterWord, r.enterFallback, chapter.startFrame, r.enterNth ?? 0));
   const checkCues = ROWS.map((r) => cueFrame(recapClip, r.checkWord, r.checkFallback, chapter.startFrame));
   const cappedCue = cueFrame(recapClip, "capped", 889, chapter.startFrame);
+  const rowsLiftP = springAt(frame, fps, enterCues[0], { damping: 20, stiffness: 120 });
   const bannerP = springAt(frame, fps, cappedCue);
   const spineProgress = progressBetween(frame, enterCues[0], enterCues[3] + 18);
+  const blockOffsetY = interpolate(rowsLiftP, [0, 1], [248, 54]) - interpolate(bannerP, [0, 1], [0, 54]);
 
   return (
     <Stage chapterIndex="07" chapterTitle={chapter.title} tone="emerald">
@@ -98,20 +100,21 @@ export const RecapOutroChapter: React.FC<ChapterComponentProps> = ({ chapter, cl
       <Sfx name="success-ding" from={cappedCue} volume={0.3} />
 
       <SceneBeat window={window}>
-        <div style={{ width: 1460, margin: "0 auto" }}>
+        <div style={{ width: 1460, margin: "0 auto", transform: `translateY(${blockOffsetY}px)` }}>
           <div style={slideUpStyle(frame, fps, beat.start + 6, 16)}>
-            <SectionTitle title="The Modern Review Playbook" tone="emerald" style={{ marginBottom: 26 }} />
+            <SectionTitle title="The Modern Review Playbook" tone="emerald" align="center" style={{ marginBottom: 26 }} />
           </div>
 
           <div style={{ position: "relative", minHeight: 516 }}>
-            {/* Centered opening sub-beat before Row 1 enters on "First" (4.3s) */}
+            {/* Centered opening sub-beat tightly grouped below the title before Row 1 enters on "First" (4.3s) */}
             {frame < enterCues[0] ? (
               <div
                 style={{
                   position: "absolute",
-                  inset: 0,
+                  left: 0,
+                  right: 0,
+                  top: 8,
                   display: "flex",
-                  alignItems: "center",
                   justifyContent: "center",
                   opacity: 1 - progressBetween(frame, enterCues[0] - 16, enterCues[0]),
                 }}
