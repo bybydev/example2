@@ -1,14 +1,15 @@
 import React from "react";
 import { interpolate, useCurrentFrame, useVideoConfig } from "remotion";
-import { Bot, CheckCircle2, GitPullRequest, User } from "lucide-react";
+import { AlertTriangle, Bot, CheckCircle2, GitPullRequest, User } from "lucide-react";
 import { Sfx } from "../../lib/audio";
 import { TOKENS, TONE_STYLES } from "../../theme/tokens";
 import { NodeBox, SvgLink, SvgPacket, SvgPathDraw } from "../../ui/diagrams";
-import { clipRange, cueFrame, progressBetween, pulse, sceneWindow } from "../../ui/motion";
+import { BrandChip } from "../../ui/logos";
+import { clipRange, cueFrame, pulse, sceneWindow } from "../../ui/motion";
 import { SceneBeat, SectionTitle } from "../../ui/primitives";
 import { Stage } from "../../ui/Stage";
 import type { ChapterComponentProps } from "../index";
-import { BOX_STYLE, Reveal, Tag } from "../shared";
+import { BOX_STYLE, easeBetween, Reveal, SvgBezierPacket, Tag } from "../shared";
 
 const MANUAL_STEPS = ["Open ticket", "Gather context", "Prompt edits", "Open PR"];
 
@@ -22,44 +23,66 @@ export const Level1WallChapter: React.FC<ChapterComponentProps> = ({ chapter, cl
   const beatB = clipRange(clipB, chapter.startFrame, beatA.end, chapter.durationInFrames);
   const beatC = clipRange(clipC, chapter.startFrame, beatB.end, chapter.durationInFrames);
 
-  // P4
+  // P4 cues
+  const seatsCue = cueFrame(clipA, "seats", 175, chapter.startFrame);
   const infraCue = cueFrame(clipA, "infrastructure", 304, chapter.startFrame);
   const pluginCue = cueFrame(clipA, "plugin", 448, chapter.startFrame);
+  const ticketCue = cueFrame(clipA, "ticket", 648, chapter.startFrame);
   const tribalCue = cueFrame(clipA, "tribal", 679, chapter.startFrame);
+  const editsCue = cueFrame(clipA, "edits", 753, chapter.startFrame);
+  const pullCue = cueFrame(clipA, "pull", 791, chapter.startFrame);
   const untouchedCue = cueFrame(clipA, "untouched", 892, chapter.startFrame);
-  // P5
+  const manualStepCues = [ticketCue, tribalCue, editsCue, pullCue];
+
+  // P5 cues
   const surgesCue = cueFrame(clipB, "surges", 222, chapter.startFrame);
   const backlogsCue = cueFrame(clipB, "backlogs", 331, chapter.startFrame);
   const rubberCue = cueFrame(clipB, "rubber", 440, chapter.startFrame);
+  const doraCue = cueFrame(clipB, "DORA", 762, chapter.startFrame);
   const amplifiesCue = cueFrame(clipB, "amplifies", 878, chapter.startFrame);
-  // P6
+
+  // P6 cues
   const simultaneouslyCue = cueFrame(clipC, "simultaneously", 206, chapter.startFrame);
   const saturateCue = cueFrame(clipC, "saturate", 404, chapter.startFrame);
   const valleyCue = cueFrame(clipC, "valley", 628, chapter.startFrame);
+  const managersCue = cueFrame(clipC, "managers", 667, chapter.startFrame);
+  const rethinkingCue = cueFrame(clipC, "rethinking", 856, chapter.startFrame);
   const isolatedCue = cueFrame(clipC, "isolated", 894, chapter.startFrame);
 
   const windowA = sceneWindow(frame, beatA.start, beatA.end);
   const windowB = sceneWindow(frame, beatB.start, beatB.end);
   const windowC = sceneWindow(frame, beatC.start, beatC.end, { keepAtEnd: true });
 
-  const badgeY = interpolate(progressBetween(frame, pluginCue, pluginCue + 36), [0, 1], [0, -70]);
-  const perimeterProgress = progressBetween(frame, untouchedCue, untouchedCue + 48);
-  const surgeSize = interpolate(progressBetween(frame, surgesCue, surgesCue + 30), [0, 1], [7, 13]);
-  const curveBase = progressBetween(frame, beatC.start + 6, simultaneouslyCue);
-  const curvePlunge = progressBetween(frame, simultaneouslyCue + 10, valleyCue + 30);
-  const curveRecover = progressBetween(frame, valleyCue + 24, isolatedCue + 70);
+  // P4 smooth vertical reframe: title + badge start grouped in vertical center, lift on "plugin"
+  const p4Lift = easeBetween(frame, pluginCue, pluginCue + 34);
+  const p4HeaderY = interpolate(p4Lift, [0, 1], [160, 0]);
+  const perimeterProgress = easeBetween(frame, untouchedCue, untouchedCue + 40);
+
+  // P5 smooth motion
+  const surgeSize = interpolate(easeBetween(frame, surgesCue, surgesCue + 28), [0, 1], [7, 12]);
+  const doraShift = easeBetween(frame, doraCue, doraCue + 34);
+  const wallScale = interpolate(doraShift, [0, 1], [1, 0.88]);
+  const wallShiftY = interpolate(doraShift, [0, 1], [55, -18]);
+  const bypassProgress = easeBetween(frame, rubberCue, rubberCue + 46);
+
+  // P6 J-curve segments (synced strictly to narration — recovery waits until "rethinking"/"isolated")
+  const curveBase = easeBetween(frame, beatC.start + 8, simultaneouslyCue);
+  const curvePlunge = easeBetween(frame, saturateCue - 20, valleyCue + 24);
+  const curveRecover = easeBetween(frame, rethinkingCue, isolatedCue + 75);
+  const retreatArrow = easeBetween(frame, managersCue, managersCue + 36);
 
   return (
     <Stage chapterIndex="03" chapterTitle={chapter.title} tone="amber">
+      <Sfx name="click-subtle" from={seatsCue} volume={0.22} />
       <Sfx name="toggle-on" from={infraCue} volume={0.26} />
       <Sfx name="pop-in" from={pluginCue} volume={0.3} />
-      <Sfx name="tick-digital" from={tribalCue} volume={0.32} />
-      <Sfx name="tick-digital" from={tribalCue + 44} volume={0.22} />
+      <Sfx name="tick-digital" from={ticketCue} volume={0.28} />
+      <Sfx name="tick-digital" from={editsCue} volume={0.22} />
       <Sfx name="marker-draw" from={untouchedCue} volume={0.26} />
       <Sfx name="riser-short" from={surgesCue} durationInFrames={36} volume={0.16} />
       <Sfx name="thud-low" from={backlogsCue} volume={0.3} />
       <Sfx name="error-buzz" from={rubberCue} volume={0.28} />
-      <Sfx name="slide" from={amplifiesCue} volume={0.24} />
+      <Sfx name="slide" from={doraCue} volume={0.24} />
       <Sfx name="bubble-pop" from={simultaneouslyCue} volume={0.3} />
       <Sfx name="glitch-short" from={saturateCue} volume={0.28} />
       <Sfx name="power-down" from={valleyCue} durationInFrames={40} volume={0.22} />
@@ -68,156 +91,235 @@ export const Level1WallChapter: React.FC<ChapterComponentProps> = ({ chapter, cl
       {/* ---------- P4: why teams default to Level 1 (spacious thesis) ---------- */}
       <SceneBeat window={windowA}>
         <div style={BOX_STYLE}>
-          <div style={{ position: "absolute", left: 0, top: 0, width: 1680 }}>
+          {/* Title + LEVEL 1 badge grouped tightly; starts centered, lifts cleanly on "plugin" */}
+          <div
+            style={{
+              position: "absolute",
+              left: 0,
+              top: 0,
+              width: 1680,
+              display: "flex",
+              flexDirection: "column",
+              alignItems: "center",
+              gap: 22,
+              transform: `translateY(${p4HeaderY}px)`,
+            }}
+          >
             <SectionTitle
               eyebrow="LEVEL 1 · THE DEFAULT SETTING"
               title="Level 1: Assisted Coding"
               tone="amber"
               style={{ marginBottom: 0 }}
             />
-          </div>
 
-          {/* Level badge cluster lifts on "plugin" */}
-          <div
-            style={{
-              position: "absolute",
-              left: 470,
-              top: 210,
-              width: 740,
-              display: "flex",
-              flexDirection: "column",
-              alignItems: "center",
-              gap: 18,
-              transform: `translateY(${badgeY}px)`,
-            }}
-          >
-            <div
-              style={{
-                position: "absolute",
-                left: -30,
-                top: -24,
-                width: 800,
-                height: 200,
-                borderRadius: 28,
-                border: `2px solid ${TOKENS.colors.accentWarm}`,
-                opacity: 0.5 * (1 - pulse(frame, beatA.start + 8, 60)),
-                transform: `scale(${0.98 + 0.04 * pulse(frame, beatA.start + 8, 60)})`,
-              }}
-            />
-            <div style={{ display: "flex", gap: 16, alignItems: "center" }}>
+            <div style={{ display: "flex", gap: 16, alignItems: "center", justifyContent: "center" }}>
               <span
                 style={{
-                  padding: "14px 30px",
+                  padding: "12px 28px",
                   borderRadius: 16,
                   border: `3px solid ${TOKENS.colors.accentWarm}`,
                   backgroundColor: "rgba(245,158,11,0.14)",
+                  boxShadow: `0 0 28px ${TOKENS.colors.accentWarmGlow}`,
                   fontFamily: TOKENS.fonts.mono,
-                  fontSize: 40,
+                  fontSize: 36,
                   fontWeight: 800,
                   color: TOKENS.colors.accentWarm,
                 }}
               >
                 LEVEL 1
               </span>
-              <Tag tone="amber" size={22}>
+              <Tag tone="amber" size={21}>
                 Enterprise AI seats
               </Tag>
+              {frame >= infraCue ? (
+                <Reveal frame={frame} fps={fps} start={infraCue} distance={14}>
+                  <Tag tone="emerald" size={21}>
+                    <CheckCircle2 size={20} /> 0 infrastructure changes
+                  </Tag>
+                </Reveal>
+              ) : null}
             </div>
-            {frame >= infraCue ? (
-              <Reveal frame={frame} fps={fps} start={infraCue} distance={14}>
-                <Tag tone="emerald" size={22}>
-                  <CheckCircle2 size={22} /> 0 infrastructure changes
-                </Tag>
-              </Reveal>
-            ) : (
-              <span style={{ height: 46 }} />
-            )}
+
+            {/* Tool brand chips on "seats" (fades out softly once lower tiers mount to keep canvas clean) */}
+            {frame >= seatsCue ? (
+              <div
+                style={{
+                  display: "flex",
+                  gap: 14,
+                  opacity: interpolate(p4Lift, [0, 0.85], [1, 0], {
+                    extrapolateLeft: "clamp",
+                    extrapolateRight: "clamp",
+                  }),
+                }}
+              >
+                <Reveal frame={frame} fps={fps} start={seatsCue} distance={12}>
+                  <BrandChip name="cursor" size={22} />
+                </Reveal>
+                <Reveal frame={frame} fps={fps} start={seatsCue + 10} distance={12}>
+                  <BrandChip name="github-copilot" size={22} />
+                </Reveal>
+                <Reveal frame={frame} fps={fps} start={seatsCue + 20} distance={12}>
+                  <BrandChip name="claude-code" size={22} />
+                </Reveal>
+              </div>
+            ) : null}
           </div>
 
           {/* Local workstation loop on "plugin" */}
           {frame >= pluginCue ? (
-            <div
-              style={{
-                position: "absolute",
-                left: 240,
-                top: 420,
-                width: 1200,
-                display: "flex",
-                alignItems: "center",
-                gap: 26,
-              }}
-            >
-              <Reveal frame={frame} fps={fps} start={pluginCue} style={{ flex: 1 }}>
-                <NodeBox tag="STEP 1" title="IDE plugin / CLI agent" subtitle="installed on your machine" tone="cyan" style={{ height: 150 }} />
-              </Reveal>
-              <span style={{ fontSize: 44, color: TOKENS.colors.accent, fontFamily: TOKENS.fonts.mono }}>→</span>
-              <Reveal frame={frame} fps={fps} start={pluginCue + 22} style={{ flex: 1 }}>
-                <NodeBox tag="STEP 2" title="Local machine" subtitle="prompts run here, alone" tone="amber" style={{ height: 150 }} />
-              </Reveal>
-              <span style={{ fontSize: 44, color: TOKENS.colors.accentWarm, fontFamily: TOKENS.fonts.mono }}>→</span>
-              <Reveal frame={frame} fps={fps} start={pluginCue + 44} style={{ flex: 1 }}>
-                <NodeBox tag="STEP 3" title="Open a PR" subtitle="into the same old pipeline" tone="amber" style={{ height: 150 }} />
-              </Reveal>
+            <div style={{ position: "absolute", left: 160, top: 280, width: 1360, height: 158 }}>
+              <div style={{ display: "flex", gap: 64, height: "100%" }}>
+                <Reveal frame={frame} fps={fps} start={pluginCue} style={{ flex: 1 }}>
+                  <NodeBox
+                    tag="STEP 1"
+                    title="IDE plugin / CLI agent"
+                    subtitle="installed on your machine"
+                    tone="cyan"
+                    style={{ height: 154 }}
+                  />
+                </Reveal>
+                <Reveal frame={frame} fps={fps} start={pluginCue + 20} style={{ flex: 1 }}>
+                  <NodeBox
+                    tag="STEP 2"
+                    title="Local machine"
+                    subtitle="prompts run locally, alone"
+                    tone="amber"
+                    style={{ height: 154 }}
+                  />
+                </Reveal>
+                <Reveal frame={frame} fps={fps} start={pluginCue + 40} style={{ flex: 1 }}>
+                  <NodeBox
+                    tag="STEP 3"
+                    title="Open a PR"
+                    subtitle="into the same old pipeline"
+                    tone="amber"
+                    style={{ height: 154 }}
+                  />
+                </Reveal>
+              </div>
+              {/* Flush SVG arrows between the 3 workstation nodes */}
+              <svg
+                width={1360}
+                height={158}
+                viewBox="0 0 1360 158"
+                style={{ position: "absolute", left: 0, top: 0, overflow: "visible", pointerEvents: "none" }}
+              >
+                <SvgLink
+                  x1={414}
+                  y1={77}
+                  x2={470}
+                  y2={77}
+                  progress={easeBetween(frame, pluginCue + 18, pluginCue + 32)}
+                  tone="cyan"
+                  strokeWidth={3.5}
+                  arrow
+                />
+                <SvgLink
+                  x1={888}
+                  y1={77}
+                  x2={944}
+                  y2={77}
+                  progress={easeBetween(frame, pluginCue + 38, pluginCue + 52)}
+                  tone="amber"
+                  strokeWidth={3.5}
+                  arrow
+                />
+              </svg>
             </div>
           ) : null}
 
           {/* Manual handoff chain + untouched perimeter */}
-          <div style={{ position: "absolute", left: 110, top: 620, width: 1460, height: 220 }}>
+          <div style={{ position: "absolute", left: 110, top: 515, width: 1460, height: 240 }}>
             {frame >= untouchedCue ? (
               <div
                 style={{
                   position: "absolute",
-                  left: 0,
-                  top: 0,
-                  width: 1460,
-                  height: 220,
-                  borderRadius: 20,
+                  inset: 0,
+                  borderRadius: 22,
                   border: `3px dashed ${TONE_STYLES.amber.border}`,
+                  backgroundColor: "rgba(245,158,11,0.04)",
                   opacity: perimeterProgress,
                 }}
               >
-                <div style={{ position: "absolute", left: 22, top: -19 }}>
+                <div style={{ position: "absolute", left: 26, top: -19 }}>
                   <Tag tone="amber" size={18}>
                     LEGACY MANUAL HANDOFFS — UNCHANGED
                   </Tag>
                 </div>
               </div>
             ) : null}
-            <div style={{ display: "flex", gap: 18, padding: "44px 30px 0 30px" }}>
-              {MANUAL_STEPS.map((step, i) =>
-                frame >= tribalCue + i * 26 ? (
-                  <Reveal
-                    key={step}
-                    frame={frame}
-                    fps={fps}
-                    start={tribalCue + i * 26}
-                    distance={16}
-                    style={{ flex: 1 }}
-                  >
-                    <div
-                      style={{
-                        height: 104,
-                        borderRadius: 16,
-                        backgroundColor: TOKENS.colors.surface,
-                        border: `2px solid ${TOKENS.colors.borderStrong}`,
-                        display: "flex",
-                        flexDirection: "column",
-                        alignItems: "center",
-                        justifyContent: "center",
-                        gap: 8,
-                        padding: "0 16px",
-                      }}
+
+            <div style={{ position: "relative", padding: "58px 36px 0 36px" }}>
+              <div style={{ display: "flex", gap: 44 }}>
+                {MANUAL_STEPS.map((step, i) =>
+                  frame >= manualStepCues[i] ? (
+                    <Reveal
+                      key={step}
+                      frame={frame}
+                      fps={fps}
+                      start={manualStepCues[i]}
+                      distance={16}
+                      style={{ flex: 1 }}
                     >
-                      <User size={26} color={TOKENS.colors.accentWarm} />
-                      <span style={{ fontSize: 23, fontWeight: 700, color: TOKENS.colors.textPrimary, textAlign: "center" }}>
-                        {step}
-                      </span>
-                    </div>
-                  </Reveal>
-                ) : (
-                  <div key={step} style={{ flex: 1, height: 104 }} />
-                )
-              )}
+                      <div
+                        style={{
+                          height: 118,
+                          borderRadius: 16,
+                          backgroundColor: TOKENS.colors.surface,
+                          border: `2px solid ${TONE_STYLES.amber.border}`,
+                          display: "flex",
+                          flexDirection: "column",
+                          alignItems: "center",
+                          justifyContent: "center",
+                          gap: 10,
+                          padding: "0 16px",
+                        }}
+                      >
+                        <User size={26} color={TOKENS.colors.accentWarm} />
+                        <span
+                          style={{
+                            fontSize: 23,
+                            fontWeight: 700,
+                            color: TOKENS.colors.textPrimary,
+                            textAlign: "center",
+                          }}
+                        >
+                          {step}
+                        </span>
+                      </div>
+                    </Reveal>
+                  ) : (
+                    <div key={step} style={{ flex: 1, height: 118 }} />
+                  )
+                )}
+              </div>
+
+              {/* Flush connectors between the 4 manual steps */}
+              <svg
+                width={1388}
+                height={118}
+                viewBox="0 0 1388 118"
+                style={{ position: "absolute", left: 36, top: 58, overflow: "visible", pointerEvents: "none" }}
+              >
+                {[0, 1, 2].map((i) => {
+                  const boxW = (1388 - 3 * 44) / 4; // 314px
+                  const x1 = i * (boxW + 44) + boxW + 4;
+                  const x2 = x1 + 36;
+                  return (
+                    <SvgLink
+                      key={i}
+                      x1={x1}
+                      y1={59}
+                      x2={x2}
+                      y2={59}
+                      progress={easeBetween(frame, manualStepCues[i + 1], manualStepCues[i + 1] + 18)}
+                      tone="amber"
+                      strokeWidth={3}
+                      arrow
+                    />
+                  );
+                })}
+              </svg>
             </div>
           </div>
         </div>
@@ -226,30 +328,70 @@ export const Level1WallChapter: React.FC<ChapterComponentProps> = ({ chapter, cl
       {/* ---------- P5: the review wall (full-canvas) ---------- */}
       <SceneBeat window={windowB}>
         <div style={BOX_STYLE}>
+          {/* Review wall diagram assembly: centered cleanly, scales smoothly up on "DORA" to make room below */}
           <div
             style={{
               position: "absolute",
               left: 0,
               top: 0,
               width: 1680,
-              height: 880,
+              height: 620,
+              transform: `translateY(${wallShiftY}px) scale(${wallScale})`,
+              transformOrigin: "center top",
             }}
           >
-            {/* agents */}
-            <div style={{ position: "absolute", left: 30, top: 330, width: 380, height: 190 }}>
-              <NodeBox tag="SOURCE" title="AI coding agents" subtitle="large diffs in minutes" tone="cyan" glow style={{ height: "100%" }} />
-            </div>
-            {/* senior reviewer gate */}
+            {/* Top telemetry strip (zero overlap with flow nodes) */}
             <div
               style={{
                 position: "absolute",
-                left: 790,
-                top: 220,
-                width: 110,
-                height: 430,
+                left: 0,
+                top: 16,
+                width: 1680,
+                display: "flex",
+                justifyContent: "center",
+                gap: 20,
+              }}
+            >
+              {frame >= surgesCue ? (
+                <Reveal frame={frame} fps={fps} start={surgesCue} distance={12}>
+                  <Tag tone="amber" size={21}>
+                    +51% PR diff size
+                  </Tag>
+                </Reveal>
+              ) : null}
+              {frame >= backlogsCue ? (
+                <Reveal frame={frame} fps={fps} start={backlogsCue + 16} distance={12}>
+                  <Tag tone="rose" size={21}>
+                    +441% review wait time
+                  </Tag>
+                </Reveal>
+              ) : null}
+            </div>
+
+            {/* Source: AI coding agents (left: 110..460, y: 200..385) */}
+            <div style={{ position: "absolute", left: 110, top: 200, width: 350, height: 185 }}>
+              <NodeBox
+                tag="SOURCE"
+                title="AI Coding Agents"
+                subtitle="large diffs in minutes"
+                tone="cyan"
+                glow
+                style={{ height: "100%" }}
+              />
+            </div>
+
+            {/* Narrow Senior Reviewer gate (left: 846..954, y: 105..480) */}
+            <div
+              style={{
+                position: "absolute",
+                left: 846,
+                top: 105,
+                width: 108,
+                height: 375,
                 borderRadius: 18,
                 border: `3px solid ${TOKENS.colors.accentWarm}`,
-                backgroundColor: "rgba(245,158,11,0.12)",
+                backgroundColor: "rgba(245,158,11,0.14)",
+                boxShadow: `0 0 32px ${TOKENS.colors.accentWarmGlow}`,
                 display: "flex",
                 alignItems: "center",
                 justifyContent: "center",
@@ -259,9 +401,9 @@ export const Level1WallChapter: React.FC<ChapterComponentProps> = ({ chapter, cl
                 style={{
                   writingMode: "vertical-rl",
                   fontFamily: TOKENS.fonts.mono,
-                  fontSize: 22,
+                  fontSize: 21,
                   fontWeight: 800,
-                  letterSpacing: "0.12em",
+                  letterSpacing: "0.14em",
                   color: TOKENS.colors.accentWarm,
                 }}
               >
@@ -271,114 +413,158 @@ export const Level1WallChapter: React.FC<ChapterComponentProps> = ({ chapter, cl
             <div
               style={{
                 position: "absolute",
-                left: 720,
-                top: 668,
+                left: 770,
+                top: 492,
                 width: 260,
                 textAlign: "center",
                 fontFamily: TOKENS.fonts.mono,
-                fontSize: 18,
+                fontSize: 17,
+                fontWeight: 700,
                 color: TOKENS.colors.accentWarm,
               }}
             >
               fixed bandwidth
             </div>
-            {/* merged output */}
-            <div style={{ position: "absolute", left: 1080, top: 330, width: 360, height: 190 }}>
-              <NodeBox tag="OUTPUT" title="Merged PRs" subtitle="after the gate" tone="emerald" style={{ height: "100%" }} />
+
+            {/* Output: Merged PRs (left: 1220..1570, y: 200..385) */}
+            <div style={{ position: "absolute", left: 1220, top: 200, width: 350, height: 185 }}>
+              <NodeBox
+                tag="OUTPUT"
+                title="Merged PRs"
+                subtitle="after human gate"
+                tone="emerald"
+                style={{ height: "100%" }}
+              />
             </div>
 
-            {/* packet lanes into the gate */}
-            <svg width={1680} height={880} viewBox="0 0 1680 880" style={{ position: "absolute", left: 0, top: 0, overflow: "visible" }}>
-              {[335, 425, 515].map((y, i) => (
+            {/* Flow links, surging packets, and curved bypass lane */}
+            <svg
+              width={1680}
+              height={640}
+              viewBox="0 0 1680 640"
+              style={{ position: "absolute", left: 0, top: 0, overflow: "visible", pointerEvents: "none" }}
+            >
+              {/* Main incoming pipe */}
+              <SvgLink x1={466} y1={292} x2={838} y2={292} progress={1} tone="cyan" strokeWidth={3} opacity={0.45} />
+              {[230, 292, 354].map((y, i) => (
                 <SvgPacket
                   key={y}
-                  x1={416}
-                  y1={425}
-                  x2={784}
+                  x1={466}
+                  y1={292}
+                  x2={838}
                   y2={y}
-                  progress={pulse(frame, beatB.start + 16 + i * 14, 52)}
+                  progress={pulse(frame, beatB.start + 14 + i * 14, frame >= surgesCue ? 38 : 54)}
                   tone={frame >= surgesCue ? "amber" : "cyan"}
                   radius={surgeSize}
                 />
               ))}
-              <SvgLink x1={416} y1={425} x2={784} y2={425} progress={1} tone="cyan" strokeWidth={3} opacity={0.5} />
-              <SvgLink x1={906} y1={425} x2={1074} y2={425} progress={1} tone="emerald" strokeWidth={3.5} arrow />
+
+              {/* Narrow trickle out of the reviewer gate */}
+              <SvgLink x1={960} y1={292} x2={1214} y2={292} progress={1} tone="emerald" strokeWidth={3.5} arrow />
+              <SvgPacket
+                x1={964}
+                y1={292}
+                x2={1208}
+                y2={292}
+                progress={pulse(frame, beatB.start + 20, 96)}
+                tone="emerald"
+                radius={8}
+              />
+
+              {/* Rubber-stamp bypass curve cleanly below the gate, with true Bezier packet */}
               {frame >= rubberCue ? (
                 <>
                   <SvgPathDraw
-                    d="M 220 525 C 420 645, 1050 645, 1240 530"
-                    progress={progressBetween(frame, rubberCue, rubberCue + 50)}
+                    d="M 285 390 C 460 615, 1180 615, 1395 390"
+                    progress={bypassProgress}
                     tone="rose"
-                    strokeWidth={4}
+                    strokeWidth={4.5}
                   />
-                  <SvgPacket x1={220} y1={525} x2={760} y2={640} progress={pulse(frame, rubberCue + 20, 70)} tone="rose" radius={10} label="+31.3% unreviewed" />
+                  <SvgBezierPacket
+                    p0={[285, 390]}
+                    p1={[460, 615]}
+                    p2={[1180, 615]}
+                    p3={[1395, 390]}
+                    progress={pulse(frame, rubberCue + 12, 74)}
+                    tone="rose"
+                    radius={10}
+                  />
                 </>
               ) : null}
             </svg>
 
-            {/* queued PR cards behind the wall */}
+            {/* Queued PR backlog cards neatly stacked flush against the left face of the gate */}
             {frame >= backlogsCue
               ? [0, 1, 2, 3].map((i) => (
                   <Reveal
                     key={i}
                     frame={frame}
                     fps={fps}
-                    start={backlogsCue + i * 18}
-                    distance={12}
+                    start={backlogsCue + i * 14}
+                    distance={14}
                     style={{
                       position: "absolute",
-                      left: 470 + i * 22,
-                      top: 270 + i * 36,
-                      width: 210,
-                      height: 92,
-                      }}
+                      left: 615 + (i % 2) * 14,
+                      top: 120 + i * 86,
+                      width: 204,
+                      height: 74,
+                    }}
                   >
                     <div
                       style={{
-                        transform: `rotate(${-4 + i * 3}deg)`,
+                        transform: `rotate(${(i % 2 === 0 ? -1 : 1) * 2.5}deg)`,
                         height: "100%",
                         borderRadius: 14,
                         backgroundColor: TOKENS.colors.surfaceElevated,
                         border: `2px solid ${TOKENS.colors.accentRose}`,
+                        boxShadow: "0 8px 20px rgba(0,0,0,0.35)",
                         display: "flex",
                         alignItems: "center",
                         justifyContent: "center",
                         gap: 10,
                         fontFamily: TOKENS.fonts.mono,
-                        fontSize: 19,
+                        fontSize: 18,
                         fontWeight: 700,
                         color: TOKENS.colors.accentRose,
                       }}
                     >
-                      <GitPullRequest size={22} /> PR queued
+                      <GitPullRequest size={20} /> PR #{418 + i} queued
                     </div>
                   </Reveal>
                 ))
               : null}
-            {frame >= backlogsCue + 40 ? (
-              <Reveal frame={frame} fps={fps} start={backlogsCue + 40} distance={10} style={{ position: "absolute", left: 470, top: 140, width: 430 }}>
-                <Tag tone="rose" size={21}>
-                  +441% time in review
-                </Tag>
-              </Reveal>
-            ) : null}
-            {frame >= surgesCue ? (
-              <Reveal frame={frame} fps={fps} start={surgesCue} distance={10} style={{ position: "absolute", left: 470, top: 202, width: 300 }}>
-                <Tag tone="amber" size={20}>
-                  +51% diff size
+
+            {/* Bypass lane pill mounted cleanly under the nadir */}
+            {frame >= rubberCue ? (
+              <Reveal
+                frame={frame}
+                fps={fps}
+                start={rubberCue + 18}
+                distance={12}
+                style={{
+                  position: "absolute",
+                  left: 0,
+                  top: 572,
+                  width: 1680,
+                  display: "flex",
+                  justifyContent: "center",
+                }}
+              >
+                <Tag tone="rose" size={20}>
+                  <AlertTriangle size={19} /> +31.3% PRs merged without review (Faros)
                 </Tag>
               </Reveal>
             ) : null}
           </div>
 
-          {/* DORA amplifier callout on "amplifies" */}
-          {frame >= amplifiesCue ? (
+          {/* Dedicated lower band for DORA 2025 amplifier callout (zero overlap with bypass lane!) */}
+          {frame >= doraCue ? (
             <Reveal
               frame={frame}
               fps={fps}
-              start={amplifiesCue}
-              distance={24}
-              style={{ position: "absolute", left: 1000, top: 600, width: 640, height: 250 }}
+              start={doraCue}
+              distance={26}
+              style={{ position: "absolute", left: 140, top: 615, width: 1400, height: 205 }}
             >
               <div
                 style={{
@@ -386,24 +572,55 @@ export const Level1WallChapter: React.FC<ChapterComponentProps> = ({ chapter, cl
                   borderRadius: 24,
                   border: `2.5px solid ${TOKENS.colors.accentRose}`,
                   backgroundColor: TOKENS.colors.surface,
-                  boxShadow: `0 0 40px ${TOKENS.colors.accentRoseGlow}`,
-                  padding: "24px 28px",
+                  boxShadow: `0 0 42px ${TOKENS.colors.accentRoseGlow}, 0 18px 40px rgba(0,0,0,0.4)`,
+                  padding: "24px 36px",
                   display: "flex",
-                  flexDirection: "column",
-                  gap: 12,
+                  alignItems: "center",
+                  justifyContent: "space-between",
+                  gap: 36,
                 }}
               >
-                <Tag tone="rose" size={19}>
-                  DORA 2025 · n = 5,000
-                </Tag>
-                <div style={{ fontFamily: TOKENS.fonts.display, fontSize: 34, fontWeight: 700, lineHeight: 1.25, color: TOKENS.colors.textPrimary }}>
-                  AI speed × <span style={{ color: TOKENS.colors.accentRose }}>fragile pipeline</span>
+                <div style={{ display: "flex", flexDirection: "column", gap: 10 }}>
+                  <Tag tone="rose" size={18}>
+                    GOOGLE DORA 2025 · n = 5,000
+                  </Tag>
+                  <div
+                    style={{
+                      fontFamily: TOKENS.fonts.mono,
+                      fontSize: 18,
+                      color: TOKENS.colors.textMuted,
+                    }}
+                  >
+                    AI amplifies whatever delivery system it lands in
+                  </div>
                 </div>
-                <div style={{ fontSize: 23, color: TOKENS.colors.textSecondary, lineHeight: 1.4 }}>
-                  = delivery instability, not shipping velocity
-                </div>
-                <div style={{ marginTop: "auto", fontFamily: TOKENS.fonts.mono, fontSize: 17, color: TOKENS.colors.textMuted }}>
-                  AI amplifies the system it lands in
+
+                <div
+                  style={{
+                    display: "flex",
+                    alignItems: "center",
+                    gap: 18,
+                    fontFamily: TOKENS.fonts.display,
+                    fontSize: 34,
+                    fontWeight: 800,
+                  }}
+                >
+                  <span style={{ color: TOKENS.colors.accent }}>AI Speed</span>
+                  <span style={{ color: TOKENS.colors.textMuted }}>×</span>
+                  <span style={{ color: TOKENS.colors.accentWarm }}>Fragile Pipeline</span>
+                  <span style={{ color: TOKENS.colors.textMuted }}>=</span>
+                  <span
+                    style={{
+                      color: TOKENS.colors.accentRose,
+                      padding: "8px 20px",
+                      borderRadius: 14,
+                      backgroundColor: TONE_STYLES.rose.bg,
+                      border: `2px solid ${TONE_STYLES.rose.border}`,
+                      boxShadow: frame >= amplifiesCue ? `0 0 28px ${TOKENS.colors.accentRoseGlow}` : "none",
+                    }}
+                  >
+                    Delivery Instability
+                  </span>
                 </div>
               </div>
             </Reveal>
@@ -414,40 +631,102 @@ export const Level1WallChapter: React.FC<ChapterComponentProps> = ({ chapter, cl
       {/* ---------- P6: the adoption valley (J-curve) ---------- */}
       <SceneBeat window={windowC}>
         <div style={BOX_STYLE}>
-          <div style={{ position: "absolute", left: 120, top: 110, width: 1440, height: 620 }}>
-            <svg width={1440} height={620} viewBox="0 0 1440 620" style={{ overflow: "visible" }}>
-              {/* axes + baseline scaffold */}
-              <SvgLink x1={70} y1={540} x2={1400} y2={540} progress={1} tone="neutral" strokeWidth={3} />
-              <SvgLink x1={70} y1={540} x2={70} y2={40} progress={1} tone="neutral" strokeWidth={3} />
-              <SvgLink x1={70} y1={330} x2={1400} y2={330} progress={1} tone="neutral" strokeWidth={2.5} dashed opacity={0.6} />
-              <SvgPathDraw d="M 70 330 L 520 330" progress={curveBase} tone="neutral" strokeWidth={5} />
-              <SvgPathDraw d="M 520 330 C 640 360, 700 470, 820 480" progress={curvePlunge} tone="rose" strokeWidth={6} />
-              <SvgPathDraw d="M 820 480 C 1020 490, 1180 300, 1360 110" progress={curveRecover} tone="emerald" strokeWidth={6} />
-              <text x={70} y={590} fill={TOKENS.colors.textMuted} fontFamily={TOKENS.fonts.mono} fontSize={21}>
+          <div style={{ position: "absolute", left: 110, top: 60, width: 1460, height: 730 }}>
+            <svg width={1460} height={630} viewBox="0 0 1460 630" style={{ overflow: "visible" }}>
+              {/* Subtle horizontal blueprint gridlines */}
+              {[135, 220, 395, 480].map((y) => (
+                <line
+                  key={y}
+                  x1={80}
+                  y1={y}
+                  x2={1410}
+                  y2={y}
+                  stroke="rgba(255,255,255,0.05)"
+                  strokeWidth={1.5}
+                />
+              ))}
+
+              {/* Shaded trough area under baseline */}
+              <path
+                d="M 520 310 C 640 340, 700 475, 830 482 C 915 486, 985 430, 1055 310 Z"
+                fill="rgba(251,113,133,0.11)"
+                opacity={curvePlunge}
+              />
+              {/* Shaded emerald recovery area above baseline */}
+              <path
+                d="M 1055 310 C 1150 225, 1255 140, 1370 86 L 1370 310 Z"
+                fill="rgba(52,211,153,0.12)"
+                opacity={curveRecover}
+              />
+
+              {/* Axes + baseline scaffold */}
+              <SvgLink x1={80} y1={560} x2={1410} y2={560} progress={1} tone="neutral" strokeWidth={3} arrow />
+              <SvgLink x1={80} y1={560} x2={80} y2={36} progress={1} tone="neutral" strokeWidth={3} arrow />
+              <SvgLink x1={80} y1={310} x2={1410} y2={310} progress={1} tone="neutral" strokeWidth={2} dashed opacity={0.55} />
+
+              {/* Curve segments */}
+              <SvgPathDraw d="M 80 310 L 520 310" progress={curveBase} tone="neutral" strokeWidth={5} />
+              <SvgPathDraw d="M 520 310 C 640 340, 700 475, 830 482" progress={curvePlunge} tone="rose" strokeWidth={6.5} />
+              <SvgPathDraw d="M 830 482 C 1010 488, 1170 250, 1370 86" progress={curveRecover} tone="emerald" strokeWidth={6.5} />
+
+              {/* Dashed retreat arrow curving out of the trough on "managers" */}
+              {frame >= managersCue ? (
+                <>
+                  <path
+                    d="M 836 485 Q 940 520, 1052 528"
+                    fill="none"
+                    stroke={TOKENS.colors.accentRose}
+                    strokeWidth={3}
+                    strokeDasharray="8 7"
+                    pathLength={1}
+                    strokeDashoffset={1 - retreatArrow}
+                  />
+                  {retreatArrow > 0.85 ? (
+                    <polygon
+                      points="1062,529 1046,521 1047,536"
+                      fill={TOKENS.colors.accentRose}
+                      opacity={interpolate(retreatArrow, [0.85, 1], [0, 1])}
+                    />
+                  ) : null}
+                  <text
+                    x={1074}
+                    y={534}
+                    fill={TOKENS.colors.accentRose}
+                    fontFamily={TOKENS.fonts.mono}
+                    fontSize={18}
+                    fontWeight={700}
+                    opacity={retreatArrow}
+                  >
+                    teams retreat here
+                  </text>
+                </>
+              ) : null}
+
+              {/* Axis labels */}
+              <text x={1404} y={602} textAnchor="end" fill={TOKENS.colors.textMuted} fontFamily={TOKENS.fonts.mono} fontSize={19} fontWeight={700}>
                 TIME →
               </text>
-              <text x={86} y={70} fill={TOKENS.colors.textMuted} fontFamily={TOKENS.fonts.mono} fontSize={21}>
+              <text x={100} y={58} fill={TOKENS.colors.textMuted} fontFamily={TOKENS.fonts.mono} fontSize={20} fontWeight={700}>
                 TEAM DELIVERY THROUGHPUT
               </text>
-              <text x={1352} y={316} fill={TOKENS.colors.textMuted} fontFamily={TOKENS.fonts.mono} fontSize={18}>
-                baseline
+              <text x={1404} y={298} textAnchor="end" fill={TOKENS.colors.textMuted} fontFamily={TOKENS.fonts.mono} fontSize={17}>
+                pre-AI baseline
               </text>
             </svg>
 
-            {/* spawned local agents */}
+            {/* 4 spawned local agents neatly above the baseline */}
             {frame >= simultaneouslyCue
               ? [0, 1, 2, 3].map((i) => (
                   <Reveal
                     key={i}
                     frame={frame}
                     fps={fps}
-                    start={simultaneouslyCue + i * 16}
+                    start={simultaneouslyCue + i * 14}
                     distance={14}
-                    style={{ position: "absolute", left: 150 + i * 110, top: 240 + (i % 2) * 44, width: 92, height: 52 }}
+                    style={{ position: "absolute", left: 135 + i * 106, top: 215 + (i % 2) * 26, width: 92, height: 50 }}
                   >
                     <div
                       style={{
-                        transform: `rotate(${-4 + i * 3}deg)`,
                         height: "100%",
                         borderRadius: 12,
                         border: `2px solid ${TOKENS.colors.accentWarm}`,
@@ -462,44 +741,47 @@ export const Level1WallChapter: React.FC<ChapterComponentProps> = ({ chapter, cl
                         color: TOKENS.colors.accentWarm,
                       }}
                     >
-                      <Bot size={20} /> A{i + 1}
+                      <Bot size={19} /> A{i + 1}
                     </div>
                   </Reveal>
                 ))
               : null}
 
+            {/* Warning callouts placed cleanly to the LEFT of the plunge (zero curve overlap!) */}
             {frame >= saturateCue ? (
               <>
-                <Reveal frame={frame} fps={fps} start={saturateCue} style={{ position: "absolute", left: 430, top: 360 }}>
+                <Reveal frame={frame} fps={fps} start={saturateCue} style={{ position: "absolute", left: 120, top: 360 }}>
                   <Tag tone="rose" size={20}>
                     CI saturated · flaky builds
                   </Tag>
                 </Reveal>
-                <Reveal frame={frame} fps={fps} start={saturateCue + 24} style={{ position: "absolute", left: 430, top: 424 }}>
+                <Reveal frame={frame} fps={fps} start={saturateCue + 24} style={{ position: "absolute", left: 120, top: 426 }}>
                   <Tag tone="rose" size={20}>
-                    PR overload
+                    reviewers drown in diffs
                   </Tag>
                 </Reveal>
               </>
             ) : null}
 
+            {/* J-curve label cleanly centered below the X-axis (zero axis collision!) */}
             {frame >= valleyCue ? (
-              <Reveal frame={frame} fps={fps} start={valleyCue} style={{ position: "absolute", left: 620, top: 520 }}>
-                <div style={{ display: "flex", flexDirection: "column", gap: 10, alignItems: "flex-start" }}>
-                  <Tag tone="rose" size={22}>
-                    THE ADOPTION J-CURVE
-                  </Tag>
-                  <span style={{ fontFamily: TOKENS.fonts.mono, fontSize: 18, color: TOKENS.colors.textMuted }}>
-                    - - teams retreat here - -
-                  </span>
-                </div>
+              <Reveal
+                frame={frame}
+                fps={fps}
+                start={valleyCue}
+                style={{ position: "absolute", left: 660, top: 610 }}
+              >
+                <Tag tone="rose" size={22}>
+                  THE ADOPTION J-CURVE
+                </Tag>
               </Reveal>
             ) : null}
 
+            {/* Recovery label cleanly at top-right */}
             {frame >= isolatedCue ? (
-              <Reveal frame={frame} fps={fps} start={isolatedCue} style={{ position: "absolute", left: 900, top: 60 }}>
+              <Reveal frame={frame} fps={fps} start={isolatedCue} style={{ position: "absolute", left: 890, top: 52 }}>
                 <Tag tone="emerald" size={21}>
-                  Sandbox + automated validation
+                  <CheckCircle2 size={20} /> Sandbox + automated validation
                 </Tag>
               </Reveal>
             ) : null}

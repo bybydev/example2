@@ -1,8 +1,8 @@
 import React from "react";
-import { interpolate } from "remotion";
+import { Easing, interpolate } from "remotion";
 import { TOKENS, TONE_STYLES } from "../theme/tokens";
 import type { SemanticTone } from "../theme/tokens";
-import { progressBetween, slideUpStyle } from "../ui/motion";
+import { slideUpStyle } from "../ui/motion";
 
 /** Fixed 1680x880 stage box centered inside the 1760x972 live <Stage> canvas. */
 export const BOX_STYLE: React.CSSProperties = {
@@ -25,15 +25,80 @@ export const Reveal: React.FC<{
   <div style={{ ...style, ...slideUpStyle(frame, fps, start, distance) }}>{children}</div>
 );
 
-/** Horizontal glide helper: 0 at `from`, 1 once `frame` passes `to`. */
+/** Smooth cubic-eased progress (0 at `from`, 1 at `to`) for silky layout reframes. */
+export const easeBetween = (frame: number, from: number, to: number): number =>
+  interpolate(frame, [from, Math.max(from + 1, to)], [0, 1], {
+    extrapolateLeft: "clamp",
+    extrapolateRight: "clamp",
+    easing: Easing.inOut(Easing.cubic),
+  });
+
+/** Horizontal/vertical glide helpers using smooth cubic easing instead of linear motion. */
 export const glideProgress = (frame: number, from: number, to: number): number =>
-  progressBetween(frame, from, Math.max(from + 1, to));
+  easeBetween(frame, from, to);
 
 export const glideX = (frame: number, from: number, to: number, dx: number): number =>
   interpolate(glideProgress(frame, from, to), [0, 1], [0, dx]);
 
 export const glideY = (frame: number, from: number, to: number, dy: number): number =>
   interpolate(glideProgress(frame, from, to), [0, 1], [0, dy]);
+
+/** Glowing SVG packet that travels accurately along a cubic Bezier curve (P0..P3). */
+export const SvgBezierPacket: React.FC<{
+  p0: [number, number];
+  p1: [number, number];
+  p2: [number, number];
+  p3: [number, number];
+  progress: number;
+  tone?: SemanticTone;
+  radius?: number;
+  label?: string;
+  labelOffsetY?: number;
+}> = ({ p0, p1, p2, p3, progress, tone = "cyan", radius = 9, label, labelOffsetY }) => {
+  if (progress <= 0.01 || progress >= 0.99) {
+    return null;
+  }
+  const t = progress;
+  const u = 1 - t;
+  const cx =
+    u * u * u * p0[0] +
+    3 * u * u * t * p1[0] +
+    3 * u * t * t * p2[0] +
+    t * t * t * p3[0];
+  const cy =
+    u * u * u * p0[1] +
+    3 * u * u * t * p1[1] +
+    3 * u * t * t * p2[1] +
+    t * t * t * p3[1];
+  const style = TONE_STYLES[tone];
+
+  return (
+    <g>
+      <circle cx={cx} cy={cy} r={radius * 2.1} fill={style.glow} />
+      <circle
+        cx={cx}
+        cy={cy}
+        r={radius}
+        fill={style.main}
+        stroke={TOKENS.colors.textPrimary}
+        strokeWidth={2}
+      />
+      {label ? (
+        <text
+          x={cx}
+          y={cy + (labelOffsetY ?? -(radius + 12))}
+          textAnchor="middle"
+          fill={style.main}
+          fontFamily={TOKENS.fonts.mono}
+          fontSize={15}
+          fontWeight={700}
+        >
+          {label}
+        </text>
+      ) : null}
+    </g>
+  );
+};
 
 /** Small mono tone tag/pill used inside diagrams. */
 export const Tag: React.FC<{
@@ -70,12 +135,13 @@ export const Tag: React.FC<{
 /** Labelled horizontal bar with a caller-driven percent (0..100) for chart beats. */
 export const BarRow: React.FC<{
   label: string;
-  valueLabel: string;
+  valueLabel?: string;
+  valueNode?: React.ReactNode;
   percent: number;
   tone: SemanticTone;
   height?: number;
   labelWidth?: number;
-}> = ({ label, valueLabel, percent, tone, height = 34, labelWidth = 300 }) => {
+}> = ({ label, valueLabel, valueNode, percent, tone, height = 34, labelWidth = 300 }) => {
   const t = TONE_STYLES[tone];
   const clamped = Math.max(0, Math.min(100, percent));
   return (
@@ -124,7 +190,7 @@ export const BarRow: React.FC<{
           color: t.main,
         }}
       >
-        {valueLabel}
+        {valueNode ?? valueLabel ?? ""}
       </span>
     </div>
   );

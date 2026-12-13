@@ -28,9 +28,10 @@ Read this guide before **Step 4** (`src/chapters/`) and **Step 5** (`src/Thumbna
 
 Follow these defaults unless a specific scene genuinely calls for a different composition (e.g., a balanced full-canvas architecture map, timeline, or derivation established from frame 0):
 
-1. **Group related rows by flow — avoid opposite-edge pinning:**
+1. **Group related rows & titles tightly — avoid dead vertical voids:**
    - Avoid pinning `top: 30` + `bottom: 50` on beats whose combined content height is `< 750px` (creates a dead vertical gap in the middle).
    - Anchor Row 2 relative to Row 1 (e.g., `top: row1Bottom + 48`) or place both in a centered flex column (`40–64px` gap) so breathing room sits cleanly on the outer margins.
+   - Keep `<SectionTitle>` centered (`align="center"`, the default) and tightly coupled (`~24–40px`) directly above its visuals—never trap a `150px+` vertical void between a top title and a vertically centered opening pill. When a beat reserves fixed height for progressive rows or bottom banners, start the title + opening element grouped closely together in the vertical center and glide the wrapper smoothly upward (`translateY` via `springAt()`) as lower rows mount.
 2. **Start centered, then reframe smoothly (for progressive / multi-subject beats):**
    - Open on Subject 1 centered horizontally and vertically — not pinned to the left edge beside ~70% blank space waiting for Subject 2.
    - When Subject 2 or Row 2 enters on its spoken cue, glide Subject 1 left or up via `interpolate(cueSpring, [0, 1], [centerOffset, finalOffset])` as Subject 2 springs in (`opacity: 0 → 1`, mounted once `p > 0.01`).
@@ -66,7 +67,7 @@ Before advancing from Step 4 to Step 5, audit **every chapter and beat** against
 
 - [ ] **Pacing:** Reveals track narration smoothly (not bunched into a 2-second burst or rushed).
 - [ ] **Empty screens:** Zero blank lead-ins, dead gaps between `sceneWindow()` windows, or unmounted frame-0 states.
-- [ ] **Layout balance & vertical flow:** No opposite-edge `top`/`bottom` pinning creating vertical dead zones on `<750px` beats; progressive subjects start centered and reframe smoothly (including self-centering card rows); no conditional mounts inside `justifyContent: "center"` flex stacks; no header collision with `top: 26` chapter badge in the first `2.5s`.
+- [ ] **Layout balance & vertical flow:** Beat titles are centered (`<SectionTitle align="center" />`) and tightly grouped (`~24–40px`) above their opening visual (no floating left-aligned titles or `150px+` dead gaps above centered opening pills); no opposite-edge `top`/`bottom` pinning creating vertical dead zones on `<750px` beats; progressive subjects and titled vertical stacks start centered and reframe smoothly (including self-centering card rows); no conditional mounts inside `justifyContent: "center"` flex stacks; no header collision with `top: 26` chapter badge in the first `2.5s`.
 - [ ] **SVG geometry & safe zones:** Explicit heights/shared coordinates keep arrows flush against borders; forward/return arrow lanes never collide; no `clipPath` split-wipes slicing text; bottom safe zones respected (`~60px` on busy diagrams, `~150–220px` naturally on medium beats).
 - [ ] **Long static holds:** No extended dead stretches (`>6–7s`) without visual progression, emphasis, or motion while narration continues.
 - [ ] **Premature spoilers:** No `opacity: 0.3` dimmed spoilers, `Math.max(0.95, spring)` ghost hacks, or elements appearing before their spoken cue.

@@ -100,7 +100,7 @@ export const SectionTitle: React.FC<{
   tone?: SemanticTone;
   align?: "left" | "center";
   style?: React.CSSProperties;
-}> = ({ eyebrow, title, subtitle, tone = "cyan", align = "left", style }) => {
+}> = ({ eyebrow, title, subtitle, tone = "cyan", align = "center", style }) => {
   const t = TONE_STYLES[tone];
   return (
     <div
