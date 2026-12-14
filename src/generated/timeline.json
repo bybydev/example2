@@ -5,43 +5,113 @@
   "fps": 30,
   "width": 1920,
   "height": 1080,
-  "totalFrames": 734,
-  "totalSeconds": 24.467,
+  "totalFrames": 15509,
+  "totalSeconds": 516.967,
   "chapters": [
     {
       "id": "01-hook",
       "compositionId": "Chapter01Hook",
-      "title": "Hook",
+      "title": "The Paradox of Destroying Data",
       "startFrame": 0,
-      "durationInFrames": 210,
+      "durationInFrames": 874,
       "startSeconds": 0.0,
-      "durationSeconds": 7.0,
+      "durationSeconds": 29.133,
       "paragraphs": [
         1
       ]
     },
     {
-      "id": "02-main-point",
-      "compositionId": "Chapter02MainPoint",
-      "title": "Main Point",
-      "startFrame": 210,
-      "durationInFrames": 299,
-      "startSeconds": 7.0,
-      "durationSeconds": 9.967,
+      "id": "02-why-diffusion-won",
+      "compositionId": "Chapter02WhyDiffusionWon",
+      "title": "Why Diffusion Beat GANs and VAEs",
+      "startFrame": 874,
+      "durationInFrames": 1875,
+      "startSeconds": 29.133,
+      "durationSeconds": 62.5,
       "paragraphs": [
-        2
+        2,
+        3
       ]
     },
     {
-      "id": "03-outro",
-      "compositionId": "Chapter03Outro",
-      "title": "Outro",
-      "startFrame": 509,
-      "durationInFrames": 225,
-      "startSeconds": 16.967,
-      "durationSeconds": 7.5,
+      "id": "03-forward-and-reverse",
+      "compositionId": "Chapter03ForwardAndReverse",
+      "title": "Forward Noise and Predicting the Noise",
+      "startFrame": 2749,
+      "durationInFrames": 2697,
+      "startSeconds": 91.633,
+      "durationSeconds": 89.9,
       "paragraphs": [
-        3
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "id": "04-latent-diffusion",
+      "compositionId": "Chapter04LatentDiffusion",
+      "title": "The 48x Shortcut: Latent Diffusion",
+      "startFrame": 5446,
+      "durationInFrames": 1859,
+      "startSeconds": 181.533,
+      "durationSeconds": 61.967,
+      "paragraphs": [
+        7,
+        8
+      ]
+    },
+    {
+      "id": "05-text-guidance",
+      "compositionId": "Chapter05TextGuidance",
+      "title": "How Prompts Steer Noise: CFG",
+      "startFrame": 7305,
+      "durationInFrames": 2610,
+      "startSeconds": 243.5,
+      "durationSeconds": 87.0,
+      "paragraphs": [
+        9,
+        10,
+        11
+      ]
+    },
+    {
+      "id": "06-modern-evolution",
+      "compositionId": "Chapter06ModernEvolution",
+      "title": "From U-Net to DiT and Rectified Flow",
+      "startFrame": 9915,
+      "durationInFrames": 2712,
+      "startSeconds": 330.5,
+      "durationSeconds": 90.4,
+      "paragraphs": [
+        12,
+        13,
+        14
+      ]
+    },
+    {
+      "id": "07-beyond-images",
+      "compositionId": "Chapter07BeyondImages",
+      "title": "Beyond Images: Video, Molecules, and Text",
+      "startFrame": 12627,
+      "durationInFrames": 1658,
+      "startSeconds": 420.9,
+      "durationSeconds": 55.267,
+      "paragraphs": [
+        15,
+        16
+      ]
+    },
+    {
+      "id": "08-recap-and-outro",
+      "compositionId": "Chapter08RecapAndOutro",
+      "title": "The Complete Mental Model",
+      "startFrame": 14285,
+      "durationInFrames": 1224,
+      "startSeconds": 476.167,
+      "durationSeconds": 40.8,
+      "paragraphs": [
+        17,
+        18
       ]
     }
   ],
@@ -50,369 +120,7799 @@
       "paragraph": 1,
       "chapterId": "01-hook",
       "startFrame": 0,
-      "durationInFrames": 162,
+      "durationInFrames": 826,
       "leadFrames": 15,
-      "voiceFrames": 138,
-      "audioFile": "voiceover/001.welcome-to-this.mp3",
+      "voiceFrames": 802,
+      "audioFile": "voiceover/001.every-modern-image.mp3",
       "timingSource": "whisper",
-      "text": "Welcome to this video. Replace this hook paragraph with your real opening narration.",
+      "text": "Every modern image generator starts with pure random static. There are no hidden sketches underneath, just meaningless mathematical noise. Yet within seconds, that static sharpens into a photorealistic scene, a smooth video clip, or even the folding shape of a living protein. For years, researchers tried to teach models to paint in a single leap, and it kept breaking down. The breakthrough came from doing the exact opposite. To teach a machine how to create, you first teach it how to destroy, then train it to play the tape in reverse.",
       "words": [
         {
-          "w": "Welcome",
+          "w": "Every",
           "s": 15,
-          "e": 26
+          "e": 25
         },
         {
-          "w": "to",
-          "s": 26,
-          "e": 31
+          "w": "modern",
+          "s": 25,
+          "e": 33
         },
         {
-          "w": "this",
-          "s": 31,
-          "e": 34
-        },
-        {
-          "w": "video.",
-          "s": 34,
+          "w": "image",
+          "s": 33,
           "e": 41
         },
         {
-          "w": "Replace",
-          "s": 59,
-          "e": 73
+          "w": "generator",
+          "s": 41,
+          "e": 50
         },
         {
-          "w": "this",
-          "s": 73,
-          "e": 77
-        },
-        {
-          "w": "hook",
-          "s": 77,
-          "e": 82
-        },
-        {
-          "w": "paragraph",
-          "s": 82,
-          "e": 92
+          "w": "starts",
+          "s": 50,
+          "e": 61
         },
         {
           "w": "with",
-          "s": 92,
-          "e": 104
+          "s": 61,
+          "e": 67
         },
         {
-          "w": "your",
-          "s": 104,
-          "e": 109
+          "w": "pure",
+          "s": 67,
+          "e": 75
         },
         {
-          "w": "real",
-          "s": 109,
-          "e": 116
+          "w": "random",
+          "s": 75,
+          "e": 85
         },
         {
-          "w": "opening",
-          "s": 116,
-          "e": 126
+          "w": "static.",
+          "s": 85,
+          "e": 95
         },
         {
-          "w": "narration.",
-          "s": 126,
-          "e": 136
+          "w": "There",
+          "s": 105,
+          "e": 119
+        },
+        {
+          "w": "are",
+          "s": 119,
+          "e": 122
+        },
+        {
+          "w": "no",
+          "s": 122,
+          "e": 125
+        },
+        {
+          "w": "hidden",
+          "s": 125,
+          "e": 132
+        },
+        {
+          "w": "sketches",
+          "s": 132,
+          "e": 139
+        },
+        {
+          "w": "underneath,",
+          "s": 139,
+          "e": 151
+        },
+        {
+          "w": "just",
+          "s": 160,
+          "e": 167
+        },
+        {
+          "w": "meaningless",
+          "s": 167,
+          "e": 178
+        },
+        {
+          "w": "mathematical",
+          "s": 178,
+          "e": 188
+        },
+        {
+          "w": "noise.",
+          "s": 188,
+          "e": 205
+        },
+        {
+          "w": "Yet",
+          "s": 215,
+          "e": 230
+        },
+        {
+          "w": "within",
+          "s": 230,
+          "e": 235
+        },
+        {
+          "w": "seconds,",
+          "s": 235,
+          "e": 248
+        },
+        {
+          "w": "that",
+          "s": 249,
+          "e": 255
+        },
+        {
+          "w": "static",
+          "s": 255,
+          "e": 266
+        },
+        {
+          "w": "sharpens",
+          "s": 266,
+          "e": 280
+        },
+        {
+          "w": "into",
+          "s": 280,
+          "e": 284
+        },
+        {
+          "w": "a",
+          "s": 284,
+          "e": 290
+        },
+        {
+          "w": "photorealistic",
+          "s": 290,
+          "e": 310
+        },
+        {
+          "w": "scene,",
+          "s": 310,
+          "e": 320
+        },
+        {
+          "w": "a",
+          "s": 326,
+          "e": 336
+        },
+        {
+          "w": "smooth",
+          "s": 336,
+          "e": 344
+        },
+        {
+          "w": "video",
+          "s": 344,
+          "e": 354
+        },
+        {
+          "w": "clip,",
+          "s": 354,
+          "e": 364
+        },
+        {
+          "w": "or",
+          "s": 369,
+          "e": 377
+        },
+        {
+          "w": "even",
+          "s": 377,
+          "e": 384
+        },
+        {
+          "w": "the",
+          "s": 384,
+          "e": 387
+        },
+        {
+          "w": "folding",
+          "s": 387,
+          "e": 394
+        },
+        {
+          "w": "shape",
+          "s": 394,
+          "e": 402
+        },
+        {
+          "w": "of",
+          "s": 402,
+          "e": 408
+        },
+        {
+          "w": "a",
+          "s": 408,
+          "e": 410
+        },
+        {
+          "w": "living",
+          "s": 410,
+          "e": 415
+        },
+        {
+          "w": "protein.",
+          "s": 415,
+          "e": 425
+        },
+        {
+          "w": "For",
+          "s": 437,
+          "e": 449
+        },
+        {
+          "w": "years,",
+          "s": 449,
+          "e": 459
+        },
+        {
+          "w": "researchers",
+          "s": 461,
+          "e": 471
+        },
+        {
+          "w": "tried",
+          "s": 471,
+          "e": 483
+        },
+        {
+          "w": "to",
+          "s": 483,
+          "e": 487
+        },
+        {
+          "w": "teach",
+          "s": 487,
+          "e": 493
+        },
+        {
+          "w": "models",
+          "s": 493,
+          "e": 500
+        },
+        {
+          "w": "to",
+          "s": 500,
+          "e": 507
+        },
+        {
+          "w": "paint",
+          "s": 507,
+          "e": 514
+        },
+        {
+          "w": "in",
+          "s": 514,
+          "e": 519
+        },
+        {
+          "w": "a",
+          "s": 519,
+          "e": 521
+        },
+        {
+          "w": "single",
+          "s": 520,
+          "e": 527
+        },
+        {
+          "w": "leap,",
+          "s": 527,
+          "e": 536
+        },
+        {
+          "w": "and",
+          "s": 539,
+          "e": 547
+        },
+        {
+          "w": "it",
+          "s": 547,
+          "e": 549
+        },
+        {
+          "w": "kept",
+          "s": 549,
+          "e": 554
+        },
+        {
+          "w": "breaking",
+          "s": 554,
+          "e": 560
+        },
+        {
+          "w": "down.",
+          "s": 560,
+          "e": 570
+        },
+        {
+          "w": "The",
+          "s": 574,
+          "e": 581
+        },
+        {
+          "w": "breakthrough",
+          "s": 581,
+          "e": 589
+        },
+        {
+          "w": "came",
+          "s": 589,
+          "e": 597
+        },
+        {
+          "w": "from",
+          "s": 597,
+          "e": 604
+        },
+        {
+          "w": "doing",
+          "s": 604,
+          "e": 610
+        },
+        {
+          "w": "the",
+          "s": 610,
+          "e": 616
+        },
+        {
+          "w": "exact",
+          "s": 616,
+          "e": 621
+        },
+        {
+          "w": "opposite.",
+          "s": 621,
+          "e": 636
+        },
+        {
+          "w": "To",
+          "s": 645,
+          "e": 659
+        },
+        {
+          "w": "teach",
+          "s": 659,
+          "e": 665
+        },
+        {
+          "w": "a",
+          "s": 665,
+          "e": 668
+        },
+        {
+          "w": "machine",
+          "s": 668,
+          "e": 675
+        },
+        {
+          "w": "how",
+          "s": 675,
+          "e": 682
+        },
+        {
+          "w": "to",
+          "s": 682,
+          "e": 685
+        },
+        {
+          "w": "create,",
+          "s": 685,
+          "e": 694
+        },
+        {
+          "w": "you",
+          "s": 698,
+          "e": 701
+        },
+        {
+          "w": "first",
+          "s": 701,
+          "e": 706
+        },
+        {
+          "w": "teach",
+          "s": 706,
+          "e": 714
+        },
+        {
+          "w": "it",
+          "s": 714,
+          "e": 718
+        },
+        {
+          "w": "how",
+          "s": 718,
+          "e": 721
+        },
+        {
+          "w": "to",
+          "s": 721,
+          "e": 724
+        },
+        {
+          "w": "destroy,",
+          "s": 724,
+          "e": 734
+        },
+        {
+          "w": "then",
+          "s": 740,
+          "e": 754
+        },
+        {
+          "w": "train",
+          "s": 754,
+          "e": 762
+        },
+        {
+          "w": "it",
+          "s": 762,
+          "e": 767
+        },
+        {
+          "w": "to",
+          "s": 767,
+          "e": 770
+        },
+        {
+          "w": "play",
+          "s": 770,
+          "e": 775
+        },
+        {
+          "w": "the",
+          "s": 775,
+          "e": 778
+        },
+        {
+          "w": "tape",
+          "s": 778,
+          "e": 785
+        },
+        {
+          "w": "in",
+          "s": 785,
+          "e": 790
+        },
+        {
+          "w": "reverse.",
+          "s": 790,
+          "e": 796
         }
       ]
     },
     {
       "paragraph": 2,
-      "chapterId": "02-main-point",
-      "startFrame": 210,
-      "durationInFrames": 281,
+      "chapterId": "02-why-diffusion-won",
+      "startFrame": 874,
+      "durationInFrames": 941,
       "leadFrames": 15,
-      "voiceFrames": 257,
-      "audioFile": "voiceover/002.here-is-the.mp3",
+      "voiceFrames": 917,
+      "audioFile": "voiceover/002.before-diffusion-took.mp3",
       "timingSource": "whisper",
-      "text": "Here is the main point. Split your script into one paragraph per blank line so each paragraph maps to one voiceover clip and one Whisper timing sidecar.",
+      "text": "Before diffusion took over, generating complex pictures in one leap forced ugly compromises. Variational autoencoders compressed images cleanly, but when forced to guess fine textures all at once, they averaged possibilities together and produced blurry edges. Generative adversarial networks fixed the blur by pitting a painter against a critic, yet that fragile duel often collapsed into repeating the same few faces over and over. Meanwhile, generating one pixel at a time was painfully slow. Every approach hit a wall because jumping straight from randomness to realism is simply too big a leap.",
       "words": [
         {
-          "w": "Here",
+          "w": "Before",
           "s": 15,
           "e": 25
         },
         {
-          "w": "is",
+          "w": "diffusion",
           "s": 25,
-          "e": 29
+          "e": 33
         },
         {
-          "w": "the",
-          "s": 29,
-          "e": 32
+          "w": "took",
+          "s": 33,
+          "e": 43
         },
         {
-          "w": "main",
-          "s": 32,
-          "e": 37
+          "w": "over,",
+          "s": 43,
+          "e": 52
         },
         {
-          "w": "point.",
-          "s": 37,
-          "e": 44
+          "w": "generating",
+          "s": 57,
+          "e": 73
         },
         {
-          "w": "Split",
-          "s": 52,
-          "e": 66
+          "w": "complex",
+          "s": 73,
+          "e": 85
         },
         {
-          "w": "your",
-          "s": 66,
-          "e": 72
+          "w": "pictures",
+          "s": 85,
+          "e": 100
         },
         {
-          "w": "script",
-          "s": 72,
-          "e": 82
-        },
-        {
-          "w": "into",
-          "s": 82,
-          "e": 88
+          "w": "in",
+          "s": 100,
+          "e": 107
         },
         {
           "w": "one",
-          "s": 88,
-          "e": 95
+          "s": 107,
+          "e": 113
         },
         {
-          "w": "paragraph",
-          "s": 95,
-          "e": 109
+          "w": "leap",
+          "s": 113,
+          "e": 122
         },
         {
-          "w": "per",
-          "s": 109,
-          "e": 118
+          "w": "forced",
+          "s": 122,
+          "e": 131
         },
         {
-          "w": "blank",
-          "s": 118,
-          "e": 125
+          "w": "ugly",
+          "s": 131,
+          "e": 142
         },
         {
-          "w": "line",
-          "s": 125,
-          "e": 134
+          "w": "compromises.",
+          "s": 142,
+          "e": 164
         },
         {
-          "w": "so",
-          "s": 138,
-          "e": 143
+          "w": "Variational",
+          "s": 194,
+          "e": 210
         },
         {
-          "w": "each",
-          "s": 143,
-          "e": 149
+          "w": "autoencoders",
+          "s": 210,
+          "e": 226
         },
         {
-          "w": "paragraph",
-          "s": 149,
-          "e": 162
+          "w": "compressed",
+          "s": 226,
+          "e": 233
         },
         {
-          "w": "maps",
-          "s": 162,
-          "e": 173
+          "w": "images",
+          "s": 233,
+          "e": 247
+        },
+        {
+          "w": "cleanly,",
+          "s": 247,
+          "e": 266
+        },
+        {
+          "w": "but",
+          "s": 269,
+          "e": 282
+        },
+        {
+          "w": "when",
+          "s": 282,
+          "e": 285
+        },
+        {
+          "w": "forced",
+          "s": 285,
+          "e": 293
         },
         {
           "w": "to",
-          "s": 173,
-          "e": 181
+          "s": 293,
+          "e": 298
         },
         {
-          "w": "one",
-          "s": 181,
-          "e": 188
+          "w": "guess",
+          "s": 298,
+          "e": 302
         },
         {
-          "w": "voiceover",
-          "s": 188,
-          "e": 202
+          "w": "fine",
+          "s": 302,
+          "e": 307
         },
         {
-          "w": "clip",
-          "s": 202,
-          "e": 209
+          "w": "textures",
+          "s": 307,
+          "e": 320
+        },
+        {
+          "w": "all",
+          "s": 320,
+          "e": 326
+        },
+        {
+          "w": "at",
+          "s": 326,
+          "e": 330
+        },
+        {
+          "w": "once,",
+          "s": 330,
+          "e": 338
+        },
+        {
+          "w": "they",
+          "s": 343,
+          "e": 351
+        },
+        {
+          "w": "averaged",
+          "s": 351,
+          "e": 362
+        },
+        {
+          "w": "possibilities",
+          "s": 362,
+          "e": 370
+        },
+        {
+          "w": "together",
+          "s": 370,
+          "e": 385
         },
         {
           "w": "and",
-          "s": 209,
-          "e": 222
+          "s": 385,
+          "e": 394
+        },
+        {
+          "w": "produced",
+          "s": 394,
+          "e": 401
+        },
+        {
+          "w": "blurry",
+          "s": 401,
+          "e": 409
+        },
+        {
+          "w": "edges.",
+          "s": 409,
+          "e": 419
+        },
+        {
+          "w": "Generative",
+          "s": 446,
+          "e": 462
+        },
+        {
+          "w": "adversarial",
+          "s": 462,
+          "e": 478
+        },
+        {
+          "w": "networks",
+          "s": 478,
+          "e": 485
+        },
+        {
+          "w": "fixed",
+          "s": 485,
+          "e": 500
+        },
+        {
+          "w": "the",
+          "s": 500,
+          "e": 504
+        },
+        {
+          "w": "blur",
+          "s": 504,
+          "e": 509
+        },
+        {
+          "w": "by",
+          "s": 509,
+          "e": 515
+        },
+        {
+          "w": "pitting",
+          "s": 515,
+          "e": 521
+        },
+        {
+          "w": "a",
+          "s": 521,
+          "e": 526
+        },
+        {
+          "w": "painter",
+          "s": 526,
+          "e": 533
+        },
+        {
+          "w": "against",
+          "s": 533,
+          "e": 541
+        },
+        {
+          "w": "a",
+          "s": 541,
+          "e": 545
+        },
+        {
+          "w": "critic,",
+          "s": 545,
+          "e": 553
+        },
+        {
+          "w": "yet",
+          "s": 557,
+          "e": 569
+        },
+        {
+          "w": "that",
+          "s": 569,
+          "e": 573
+        },
+        {
+          "w": "fragile",
+          "s": 573,
+          "e": 583
+        },
+        {
+          "w": "duel",
+          "s": 583,
+          "e": 590
+        },
+        {
+          "w": "often",
+          "s": 590,
+          "e": 599
+        },
+        {
+          "w": "collapsed",
+          "s": 599,
+          "e": 614
+        },
+        {
+          "w": "into",
+          "s": 614,
+          "e": 619
+        },
+        {
+          "w": "repeating",
+          "s": 619,
+          "e": 629
+        },
+        {
+          "w": "the",
+          "s": 629,
+          "e": 635
+        },
+        {
+          "w": "same",
+          "s": 635,
+          "e": 640
+        },
+        {
+          "w": "few",
+          "s": 640,
+          "e": 646
+        },
+        {
+          "w": "faces",
+          "s": 646,
+          "e": 653
+        },
+        {
+          "w": "over",
+          "s": 653,
+          "e": 667
+        },
+        {
+          "w": "and",
+          "s": 667,
+          "e": 672
+        },
+        {
+          "w": "over.",
+          "s": 672,
+          "e": 679
+        },
+        {
+          "w": "Meanwhile,",
+          "s": 691,
+          "e": 707
+        },
+        {
+          "w": "generating",
+          "s": 713,
+          "e": 724
         },
         {
           "w": "one",
-          "s": 222,
-          "e": 229
+          "s": 724,
+          "e": 734
         },
         {
-          "w": "Whisper",
-          "s": 229,
-          "e": 238
+          "w": "pixel",
+          "s": 734,
+          "e": 743
         },
         {
-          "w": "timing",
-          "s": 238,
-          "e": 248
+          "w": "at",
+          "s": 743,
+          "e": 748
         },
         {
-          "w": "sidecar.",
-          "s": 248,
-          "e": 263
+          "w": "a",
+          "s": 748,
+          "e": 750
+        },
+        {
+          "w": "time",
+          "s": 750,
+          "e": 757
+        },
+        {
+          "w": "was",
+          "s": 757,
+          "e": 761
+        },
+        {
+          "w": "painfully",
+          "s": 761,
+          "e": 772
+        },
+        {
+          "w": "slow.",
+          "s": 772,
+          "e": 782
+        },
+        {
+          "w": "Every",
+          "s": 789,
+          "e": 805
+        },
+        {
+          "w": "approach",
+          "s": 805,
+          "e": 815
+        },
+        {
+          "w": "hit",
+          "s": 815,
+          "e": 822
+        },
+        {
+          "w": "a",
+          "s": 822,
+          "e": 824
+        },
+        {
+          "w": "wall",
+          "s": 824,
+          "e": 830
+        },
+        {
+          "w": "because",
+          "s": 830,
+          "e": 838
+        },
+        {
+          "w": "jumping",
+          "s": 838,
+          "e": 841
+        },
+        {
+          "w": "straight",
+          "s": 841,
+          "e": 853
+        },
+        {
+          "w": "from",
+          "s": 853,
+          "e": 859
+        },
+        {
+          "w": "randomness",
+          "s": 859,
+          "e": 874
+        },
+        {
+          "w": "to",
+          "s": 874,
+          "e": 878
+        },
+        {
+          "w": "realism",
+          "s": 878,
+          "e": 889
+        },
+        {
+          "w": "is",
+          "s": 889,
+          "e": 898
+        },
+        {
+          "w": "simply",
+          "s": 898,
+          "e": 905
+        },
+        {
+          "w": "too",
+          "s": 905,
+          "e": 911
+        },
+        {
+          "w": "big",
+          "s": 911,
+          "e": 916
+        },
+        {
+          "w": "a",
+          "s": 916,
+          "e": 920
+        },
+        {
+          "w": "leap.",
+          "s": 920,
+          "e": 924
         }
       ]
     },
     {
       "paragraph": 3,
-      "chapterId": "03-outro",
-      "startFrame": 509,
-      "durationInFrames": 225,
+      "chapterId": "02-why-diffusion-won",
+      "startFrame": 1815,
+      "durationInFrames": 916,
       "leadFrames": 15,
-      "voiceFrames": 201,
-      "audioFile": "voiceover/003.if-this-helped.mp3",
+      "voiceFrames": 892,
+      "audioFile": "voiceover/003.diffusion-models-solved.mp3",
       "timingSource": "whisper",
-      "text": "If this helped, hit like, subscribe to Spokio Studio, and drop a comment below. Thanks for watching, and see you in the next one.",
+      "text": "Diffusion models solved this by refusing to make the leap at all. Instead of asking a network to conjure a masterpiece from scratch, they break generation into hundreds of tiny, forgiving cleanup steps. Each step only removes a sliver of noise, which turns an unstable rivalry into a rock solid prediction problem. In twenty twenty one, OpenAI researchers proved this approach could finally beat the best adversarial models on Image Net, dropping the error score from six point nine five all the way down to four point five nine, while preserving far richer visual variety.",
       "words": [
         {
-          "w": "If",
+          "w": "Diffusion",
           "s": 15,
-          "e": 23
+          "e": 31
+        },
+        {
+          "w": "models",
+          "s": 31,
+          "e": 40
+        },
+        {
+          "w": "solved",
+          "s": 40,
+          "e": 51
         },
         {
           "w": "this",
-          "s": 23,
-          "e": 28
+          "s": 51,
+          "e": 58
         },
         {
-          "w": "helped,",
-          "s": 28,
-          "e": 37
+          "w": "by",
+          "s": 58,
+          "e": 64
         },
         {
-          "w": "hit",
-          "s": 41,
-          "e": 55
-        },
-        {
-          "w": "like,",
-          "s": 55,
-          "e": 62
-        },
-        {
-          "w": "subscribe",
-          "s": 67,
-          "e": 78
+          "w": "refusing",
+          "s": 64,
+          "e": 74
         },
         {
           "w": "to",
-          "s": 78,
-          "e": 85
+          "s": 74,
+          "e": 82
         },
         {
-          "w": "Spokio",
-          "s": 85,
+          "w": "make",
+          "s": 82,
+          "e": 86
+        },
+        {
+          "w": "the",
+          "s": 86,
+          "e": 90
+        },
+        {
+          "w": "leap",
+          "s": 90,
           "e": 95
         },
         {
-          "w": "Studio,",
+          "w": "at",
           "s": 95,
-          "e": 100
+          "e": 98
         },
         {
-          "w": "and",
+          "w": "all.",
+          "s": 98,
+          "e": 104
+        },
+        {
+          "w": "Instead",
           "s": 109,
-          "e": 118
+          "e": 125
         },
         {
-          "w": "drop",
-          "s": 118,
-          "e": 123
+          "w": "of",
+          "s": 125,
+          "e": 131
         },
         {
-          "w": "a",
-          "s": 123,
-          "e": 126
-        },
-        {
-          "w": "comment",
-          "s": 126,
-          "e": 132
-        },
-        {
-          "w": "below.",
-          "s": 132,
+          "w": "asking",
+          "s": 131,
           "e": 139
         },
         {
-          "w": "Thanks",
+          "w": "a",
+          "s": 139,
+          "e": 143
+        },
+        {
+          "w": "network",
+          "s": 143,
+          "e": 151
+        },
+        {
+          "w": "to",
           "s": 151,
-          "e": 161
+          "e": 157
+        },
+        {
+          "w": "conjure",
+          "s": 157,
+          "e": 169
+        },
+        {
+          "w": "a",
+          "s": 169,
+          "e": 172
+        },
+        {
+          "w": "masterpiece",
+          "s": 172,
+          "e": 180
+        },
+        {
+          "w": "from",
+          "s": 180,
+          "e": 190
+        },
+        {
+          "w": "scratch,",
+          "s": 190,
+          "e": 199
+        },
+        {
+          "w": "they",
+          "s": 209,
+          "e": 221
+        },
+        {
+          "w": "break",
+          "s": 221,
+          "e": 227
+        },
+        {
+          "w": "generation",
+          "s": 227,
+          "e": 238
+        },
+        {
+          "w": "into",
+          "s": 238,
+          "e": 249
+        },
+        {
+          "w": "hundreds",
+          "s": 249,
+          "e": 259
+        },
+        {
+          "w": "of",
+          "s": 259,
+          "e": 267
+        },
+        {
+          "w": "tiny,",
+          "s": 267,
+          "e": 276
+        },
+        {
+          "w": "forgiving",
+          "s": 282,
+          "e": 290
+        },
+        {
+          "w": "cleanup",
+          "s": 290,
+          "e": 305
+        },
+        {
+          "w": "steps.",
+          "s": 305,
+          "e": 313
+        },
+        {
+          "w": "Each",
+          "s": 326,
+          "e": 343
+        },
+        {
+          "w": "step",
+          "s": 343,
+          "e": 352
+        },
+        {
+          "w": "only",
+          "s": 352,
+          "e": 361
+        },
+        {
+          "w": "removes",
+          "s": 361,
+          "e": 373
+        },
+        {
+          "w": "a",
+          "s": 373,
+          "e": 377
+        },
+        {
+          "w": "sliver",
+          "s": 377,
+          "e": 386
+        },
+        {
+          "w": "of",
+          "s": 386,
+          "e": 390
+        },
+        {
+          "w": "noise,",
+          "s": 390,
+          "e": 397
+        },
+        {
+          "w": "which",
+          "s": 404,
+          "e": 415
+        },
+        {
+          "w": "turns",
+          "s": 415,
+          "e": 424
+        },
+        {
+          "w": "an",
+          "s": 424,
+          "e": 429
+        },
+        {
+          "w": "unstable",
+          "s": 429,
+          "e": 439
+        },
+        {
+          "w": "rivalry",
+          "s": 439,
+          "e": 451
+        },
+        {
+          "w": "into",
+          "s": 451,
+          "e": 466
+        },
+        {
+          "w": "a",
+          "s": 466,
+          "e": 470
+        },
+        {
+          "w": "rock",
+          "s": 470,
+          "e": 478
+        },
+        {
+          "w": "solid",
+          "s": 478,
+          "e": 488
+        },
+        {
+          "w": "prediction",
+          "s": 488,
+          "e": 494
+        },
+        {
+          "w": "problem.",
+          "s": 494,
+          "e": 506
+        },
+        {
+          "w": "In",
+          "s": 518,
+          "e": 534
+        },
+        {
+          "w": "twenty",
+          "s": 534,
+          "e": 539
+        },
+        {
+          "w": "twenty",
+          "s": 539,
+          "e": 545
+        },
+        {
+          "w": "one,",
+          "s": 545,
+          "e": 547
+        },
+        {
+          "w": "OpenAI",
+          "s": 560,
+          "e": 572
+        },
+        {
+          "w": "researchers",
+          "s": 572,
+          "e": 583
+        },
+        {
+          "w": "proved",
+          "s": 583,
+          "e": 599
+        },
+        {
+          "w": "this",
+          "s": 599,
+          "e": 607
+        },
+        {
+          "w": "approach",
+          "s": 607,
+          "e": 617
+        },
+        {
+          "w": "could",
+          "s": 617,
+          "e": 624
+        },
+        {
+          "w": "finally",
+          "s": 624,
+          "e": 633
+        },
+        {
+          "w": "beat",
+          "s": 633,
+          "e": 641
+        },
+        {
+          "w": "the",
+          "s": 641,
+          "e": 646
+        },
+        {
+          "w": "best",
+          "s": 646,
+          "e": 651
+        },
+        {
+          "w": "adversarial",
+          "s": 651,
+          "e": 670
+        },
+        {
+          "w": "models",
+          "s": 670,
+          "e": 679
+        },
+        {
+          "w": "on",
+          "s": 679,
+          "e": 686
+        },
+        {
+          "w": "Image",
+          "s": 686,
+          "e": 694
+        },
+        {
+          "w": "Net,",
+          "s": 694,
+          "e": 699
+        },
+        {
+          "w": "dropping",
+          "s": 703,
+          "e": 719
+        },
+        {
+          "w": "the",
+          "s": 719,
+          "e": 724
+        },
+        {
+          "w": "error",
+          "s": 724,
+          "e": 730
+        },
+        {
+          "w": "score",
+          "s": 730,
+          "e": 737
+        },
+        {
+          "w": "from",
+          "s": 737,
+          "e": 746
+        },
+        {
+          "w": "six",
+          "s": 746,
+          "e": 752
+        },
+        {
+          "w": "point",
+          "s": 752,
+          "e": 763
+        },
+        {
+          "w": "nine",
+          "s": 763,
+          "e": 765
+        },
+        {
+          "w": "five",
+          "s": 765,
+          "e": 767
+        },
+        {
+          "w": "all",
+          "s": 767,
+          "e": 782
+        },
+        {
+          "w": "the",
+          "s": 782,
+          "e": 787
+        },
+        {
+          "w": "way",
+          "s": 787,
+          "e": 790
+        },
+        {
+          "w": "down",
+          "s": 790,
+          "e": 796
+        },
+        {
+          "w": "to",
+          "s": 796,
+          "e": 802
+        },
+        {
+          "w": "four",
+          "s": 802,
+          "e": 806
+        },
+        {
+          "w": "point",
+          "s": 806,
+          "e": 819
+        },
+        {
+          "w": "five",
+          "s": 819,
+          "e": 821
+        },
+        {
+          "w": "nine,",
+          "s": 821,
+          "e": 824
+        },
+        {
+          "w": "while",
+          "s": 831,
+          "e": 842
+        },
+        {
+          "w": "preserving",
+          "s": 842,
+          "e": 851
+        },
+        {
+          "w": "far",
+          "s": 851,
+          "e": 860
+        },
+        {
+          "w": "richer",
+          "s": 860,
+          "e": 869
+        },
+        {
+          "w": "visual",
+          "s": 869,
+          "e": 877
+        },
+        {
+          "w": "variety.",
+          "s": 877,
+          "e": 888
+        }
+      ]
+    },
+    {
+      "paragraph": 4,
+      "chapterId": "03-forward-and-reverse",
+      "startFrame": 2749,
+      "durationInFrames": 946,
+      "leadFrames": 15,
+      "voiceFrames": 922,
+      "audioFile": "voiceover/004.the-mechanics-begin.mp3",
+      "timingSource": "whisper",
+      "text": "The mechanics begin with a forward process that requires zero learning. You take a crisp training photo and slowly mix in tiny amounts of Gaussian noise across a thousand scheduled steps until nothing remains but pure static. Running a thousand sequential loops for every training example would take forever, so diffusion relies on a clever mathematical trick. Because adding independent bell curves produces another smooth curve, one closed form formula jumps directly from the clean image to any noisy stage in a single calculation, giving the model endless training pairs on demand.",
+      "words": [
+        {
+          "w": "The",
+          "s": 15,
+          "e": 22
+        },
+        {
+          "w": "mechanics",
+          "s": 22,
+          "e": 30
+        },
+        {
+          "w": "begin",
+          "s": 30,
+          "e": 43
+        },
+        {
+          "w": "with",
+          "s": 43,
+          "e": 55
+        },
+        {
+          "w": "a",
+          "s": 55,
+          "e": 58
+        },
+        {
+          "w": "forward",
+          "s": 58,
+          "e": 67
+        },
+        {
+          "w": "process",
+          "s": 67,
+          "e": 79
+        },
+        {
+          "w": "that",
+          "s": 79,
+          "e": 88
+        },
+        {
+          "w": "requires",
+          "s": 88,
+          "e": 98
+        },
+        {
+          "w": "zero",
+          "s": 98,
+          "e": 109
+        },
+        {
+          "w": "learning.",
+          "s": 109,
+          "e": 120
+        },
+        {
+          "w": "You",
+          "s": 126,
+          "e": 142
+        },
+        {
+          "w": "take",
+          "s": 142,
+          "e": 147
+        },
+        {
+          "w": "a",
+          "s": 147,
+          "e": 151
+        },
+        {
+          "w": "crisp",
+          "s": 151,
+          "e": 157
+        },
+        {
+          "w": "training",
+          "s": 157,
+          "e": 167
+        },
+        {
+          "w": "photo",
+          "s": 167,
+          "e": 175
+        },
+        {
+          "w": "and",
+          "s": 175,
+          "e": 186
+        },
+        {
+          "w": "slowly",
+          "s": 186,
+          "e": 194
+        },
+        {
+          "w": "mix",
+          "s": 194,
+          "e": 204
+        },
+        {
+          "w": "in",
+          "s": 204,
+          "e": 211
+        },
+        {
+          "w": "tiny",
+          "s": 211,
+          "e": 219
+        },
+        {
+          "w": "amounts",
+          "s": 219,
+          "e": 230
+        },
+        {
+          "w": "of",
+          "s": 230,
+          "e": 238
+        },
+        {
+          "w": "Gaussian",
+          "s": 238,
+          "e": 245
+        },
+        {
+          "w": "noise",
+          "s": 245,
+          "e": 254
+        },
+        {
+          "w": "across",
+          "s": 254,
+          "e": 266
+        },
+        {
+          "w": "a",
+          "s": 266,
+          "e": 273
+        },
+        {
+          "w": "thousand",
+          "s": 273,
+          "e": 281
+        },
+        {
+          "w": "scheduled",
+          "s": 281,
+          "e": 293
+        },
+        {
+          "w": "steps",
+          "s": 293,
+          "e": 304
+        },
+        {
+          "w": "until",
+          "s": 304,
+          "e": 323
+        },
+        {
+          "w": "nothing",
+          "s": 323,
+          "e": 333
+        },
+        {
+          "w": "remains",
+          "s": 333,
+          "e": 348
+        },
+        {
+          "w": "but",
+          "s": 348,
+          "e": 356
+        },
+        {
+          "w": "pure",
+          "s": 356,
+          "e": 363
+        },
+        {
+          "w": "static.",
+          "s": 363,
+          "e": 373
+        },
+        {
+          "w": "Running",
+          "s": 385,
+          "e": 400
+        },
+        {
+          "w": "a",
+          "s": 400,
+          "e": 406
+        },
+        {
+          "w": "thousand",
+          "s": 406,
+          "e": 415
+        },
+        {
+          "w": "sequential",
+          "s": 415,
+          "e": 426
+        },
+        {
+          "w": "loops",
+          "s": 426,
+          "e": 440
         },
         {
           "w": "for",
-          "s": 161,
-          "e": 164
+          "s": 440,
+          "e": 446
         },
         {
-          "w": "watching,",
-          "s": 164,
+          "w": "every",
+          "s": 446,
+          "e": 454
+        },
+        {
+          "w": "training",
+          "s": 454,
+          "e": 461
+        },
+        {
+          "w": "example",
+          "s": 461,
+          "e": 470
+        },
+        {
+          "w": "would",
+          "s": 470,
+          "e": 481
+        },
+        {
+          "w": "take",
+          "s": 481,
+          "e": 486
+        },
+        {
+          "w": "forever,",
+          "s": 486,
+          "e": 496
+        },
+        {
+          "w": "so",
+          "s": 502,
+          "e": 508
+        },
+        {
+          "w": "diffusion",
+          "s": 508,
+          "e": 515
+        },
+        {
+          "w": "relies",
+          "s": 515,
+          "e": 526
+        },
+        {
+          "w": "on",
+          "s": 526,
+          "e": 538
+        },
+        {
+          "w": "a",
+          "s": 538,
+          "e": 541
+        },
+        {
+          "w": "clever",
+          "s": 541,
+          "e": 548
+        },
+        {
+          "w": "mathematical",
+          "s": 548,
+          "e": 558
+        },
+        {
+          "w": "trick.",
+          "s": 558,
+          "e": 573
+        },
+        {
+          "w": "Because",
+          "s": 583,
+          "e": 599
+        },
+        {
+          "w": "adding",
+          "s": 599,
+          "e": 608
+        },
+        {
+          "w": "independent",
+          "s": 608,
+          "e": 621
+        },
+        {
+          "w": "bell",
+          "s": 621,
+          "e": 632
+        },
+        {
+          "w": "curves",
+          "s": 632,
+          "e": 638
+        },
+        {
+          "w": "produces",
+          "s": 638,
+          "e": 650
+        },
+        {
+          "w": "another",
+          "s": 650,
+          "e": 661
+        },
+        {
+          "w": "smooth",
+          "s": 661,
+          "e": 672
+        },
+        {
+          "w": "curve,",
+          "s": 672,
+          "e": 682
+        },
+        {
+          "w": "one",
+          "s": 689,
+          "e": 697
+        },
+        {
+          "w": "closed",
+          "s": 697,
+          "e": 708
+        },
+        {
+          "w": "form",
+          "s": 708,
+          "e": 715
+        },
+        {
+          "w": "formula",
+          "s": 715,
+          "e": 729
+        },
+        {
+          "w": "jumps",
+          "s": 729,
+          "e": 739
+        },
+        {
+          "w": "directly",
+          "s": 739,
+          "e": 749
+        },
+        {
+          "w": "from",
+          "s": 749,
+          "e": 760
+        },
+        {
+          "w": "the",
+          "s": 760,
+          "e": 763
+        },
+        {
+          "w": "clean",
+          "s": 763,
+          "e": 768
+        },
+        {
+          "w": "image",
+          "s": 768,
+          "e": 776
+        },
+        {
+          "w": "to",
+          "s": 776,
+          "e": 784
+        },
+        {
+          "w": "any",
+          "s": 784,
+          "e": 790
+        },
+        {
+          "w": "noisy",
+          "s": 790,
+          "e": 799
+        },
+        {
+          "w": "stage",
+          "s": 799,
+          "e": 809
+        },
+        {
+          "w": "in",
+          "s": 809,
+          "e": 816
+        },
+        {
+          "w": "a",
+          "s": 816,
+          "e": 818
+        },
+        {
+          "w": "single",
+          "s": 818,
+          "e": 826
+        },
+        {
+          "w": "calculation,",
+          "s": 826,
+          "e": 836
+        },
+        {
+          "w": "giving",
+          "s": 850,
+          "e": 862
+        },
+        {
+          "w": "the",
+          "s": 862,
+          "e": 867
+        },
+        {
+          "w": "model",
+          "s": 867,
+          "e": 874
+        },
+        {
+          "w": "endless",
+          "s": 874,
+          "e": 885
+        },
+        {
+          "w": "training",
+          "s": 885,
+          "e": 893
+        },
+        {
+          "w": "pairs",
+          "s": 893,
+          "e": 902
+        },
+        {
+          "w": "on",
+          "s": 902,
+          "e": 910
+        },
+        {
+          "w": "demand.",
+          "s": 910,
+          "e": 916
+        }
+      ]
+    },
+    {
+      "paragraph": 5,
+      "chapterId": "03-forward-and-reverse",
+      "startFrame": 3695,
+      "durationInFrames": 888,
+      "leadFrames": 15,
+      "voiceFrames": 864,
+      "audioFile": "voiceover/005.once-you-have.mp3",
+      "timingSource": "whisper",
+      "text": "Once you have that noisy snapshot, training becomes remarkably simple. You hand the corrupted image and its current timestep number to a neural network. Now here is the subtle design choice made famous by the twenty twenty paper. Instead of asking the network to predict the final clean picture directly, you ask it to predict only the noise that was mixed in. Subtracting that predicted noise is mathematically cleaner and easier to learn. You compare the predicted noise against the actual random noise you added, measure the squared error, and update the weights.",
+      "words": [
+        {
+          "w": "Once",
+          "s": 15,
+          "e": 25
+        },
+        {
+          "w": "you",
+          "s": 25,
+          "e": 29
+        },
+        {
+          "w": "have",
+          "s": 29,
+          "e": 34
+        },
+        {
+          "w": "that",
+          "s": 34,
+          "e": 40
+        },
+        {
+          "w": "noisy",
+          "s": 40,
+          "e": 49
+        },
+        {
+          "w": "snapshot,",
+          "s": 49,
+          "e": 59
+        },
+        {
+          "w": "training",
+          "s": 70,
+          "e": 83
+        },
+        {
+          "w": "becomes",
+          "s": 83,
+          "e": 92
+        },
+        {
+          "w": "remarkably",
+          "s": 92,
+          "e": 107
+        },
+        {
+          "w": "simple.",
+          "s": 107,
+          "e": 124
+        },
+        {
+          "w": "You",
+          "s": 131,
+          "e": 145
+        },
+        {
+          "w": "hand",
+          "s": 145,
+          "e": 150
+        },
+        {
+          "w": "the",
+          "s": 150,
+          "e": 154
+        },
+        {
+          "w": "corrupted",
+          "s": 154,
+          "e": 162
+        },
+        {
+          "w": "image",
+          "s": 162,
           "e": 173
         },
         {
           "w": "and",
-          "s": 177,
-          "e": 186
+          "s": 173,
+          "e": 181
         },
         {
-          "w": "see",
-          "s": 186,
-          "e": 189
+          "w": "its",
+          "s": 181,
+          "e": 185
         },
         {
-          "w": "you",
-          "s": 189,
+          "w": "current",
+          "s": 185,
           "e": 193
         },
         {
-          "w": "in",
+          "w": "timestep",
           "s": 193,
-          "e": 196
+          "e": 208
+        },
+        {
+          "w": "number",
+          "s": 208,
+          "e": 215
+        },
+        {
+          "w": "to",
+          "s": 215,
+          "e": 223
+        },
+        {
+          "w": "a",
+          "s": 223,
+          "e": 227
+        },
+        {
+          "w": "neural",
+          "s": 227,
+          "e": 232
+        },
+        {
+          "w": "network.",
+          "s": 232,
+          "e": 244
+        },
+        {
+          "w": "Now",
+          "s": 260,
+          "e": 276
+        },
+        {
+          "w": "here",
+          "s": 276,
+          "e": 281
+        },
+        {
+          "w": "is",
+          "s": 281,
+          "e": 287
         },
         {
           "w": "the",
+          "s": 287,
+          "e": 292
+        },
+        {
+          "w": "subtle",
+          "s": 292,
+          "e": 301
+        },
+        {
+          "w": "design",
+          "s": 301,
+          "e": 309
+        },
+        {
+          "w": "choice",
+          "s": 309,
+          "e": 319
+        },
+        {
+          "w": "made",
+          "s": 319,
+          "e": 330
+        },
+        {
+          "w": "famous",
+          "s": 330,
+          "e": 342
+        },
+        {
+          "w": "by",
+          "s": 342,
+          "e": 348
+        },
+        {
+          "w": "the",
+          "s": 348,
+          "e": 352
+        },
+        {
+          "w": "twenty",
+          "s": 352,
+          "e": 357
+        },
+        {
+          "w": "twenty",
+          "s": 357,
+          "e": 361
+        },
+        {
+          "w": "paper.",
+          "s": 361,
+          "e": 374
+        },
+        {
+          "w": "Instead",
+          "s": 389,
+          "e": 404
+        },
+        {
+          "w": "of",
+          "s": 404,
+          "e": 409
+        },
+        {
+          "w": "asking",
+          "s": 409,
+          "e": 418
+        },
+        {
+          "w": "the",
+          "s": 418,
+          "e": 424
+        },
+        {
+          "w": "network",
+          "s": 424,
+          "e": 430
+        },
+        {
+          "w": "to",
+          "s": 430,
+          "e": 437
+        },
+        {
+          "w": "predict",
+          "s": 437,
+          "e": 445
+        },
+        {
+          "w": "the",
+          "s": 445,
+          "e": 451
+        },
+        {
+          "w": "final",
+          "s": 451,
+          "e": 458
+        },
+        {
+          "w": "clean",
+          "s": 458,
+          "e": 464
+        },
+        {
+          "w": "picture",
+          "s": 464,
+          "e": 472
+        },
+        {
+          "w": "directly,",
+          "s": 472,
+          "e": 484
+        },
+        {
+          "w": "you",
+          "s": 492,
+          "e": 503
+        },
+        {
+          "w": "ask",
+          "s": 503,
+          "e": 511
+        },
+        {
+          "w": "it",
+          "s": 511,
+          "e": 515
+        },
+        {
+          "w": "to",
+          "s": 515,
+          "e": 518
+        },
+        {
+          "w": "predict",
+          "s": 518,
+          "e": 524
+        },
+        {
+          "w": "only",
+          "s": 524,
+          "e": 534
+        },
+        {
+          "w": "the",
+          "s": 534,
+          "e": 541
+        },
+        {
+          "w": "noise",
+          "s": 541,
+          "e": 549
+        },
+        {
+          "w": "that",
+          "s": 549,
+          "e": 553
+        },
+        {
+          "w": "was",
+          "s": 553,
+          "e": 557
+        },
+        {
+          "w": "mixed",
+          "s": 557,
+          "e": 564
+        },
+        {
+          "w": "in.",
+          "s": 564,
+          "e": 570
+        },
+        {
+          "w": "Subtracting",
+          "s": 592,
+          "e": 608
+        },
+        {
+          "w": "that",
+          "s": 608,
+          "e": 610
+        },
+        {
+          "w": "predicted",
+          "s": 610,
+          "e": 618
+        },
+        {
+          "w": "noise",
+          "s": 618,
+          "e": 628
+        },
+        {
+          "w": "is",
+          "s": 628,
+          "e": 636
+        },
+        {
+          "w": "mathematically",
+          "s": 636,
+          "e": 644
+        },
+        {
+          "w": "cleaner",
+          "s": 644,
+          "e": 661
+        },
+        {
+          "w": "and",
+          "s": 661,
+          "e": 668
+        },
+        {
+          "w": "easier",
+          "s": 668,
+          "e": 674
+        },
+        {
+          "w": "to",
+          "s": 674,
+          "e": 681
+        },
+        {
+          "w": "learn.",
+          "s": 681,
+          "e": 688
+        },
+        {
+          "w": "You",
+          "s": 697,
+          "e": 712
+        },
+        {
+          "w": "compare",
+          "s": 712,
+          "e": 719
+        },
+        {
+          "w": "the",
+          "s": 719,
+          "e": 725
+        },
+        {
+          "w": "predicted",
+          "s": 725,
+          "e": 733
+        },
+        {
+          "w": "noise",
+          "s": 733,
+          "e": 743
+        },
+        {
+          "w": "against",
+          "s": 743,
+          "e": 752
+        },
+        {
+          "w": "the",
+          "s": 752,
+          "e": 757
+        },
+        {
+          "w": "actual",
+          "s": 757,
+          "e": 767
+        },
+        {
+          "w": "random",
+          "s": 767,
+          "e": 776
+        },
+        {
+          "w": "noise",
+          "s": 776,
+          "e": 787
+        },
+        {
+          "w": "you",
+          "s": 787,
+          "e": 792
+        },
+        {
+          "w": "added,",
+          "s": 792,
+          "e": 800
+        },
+        {
+          "w": "measure",
+          "s": 805,
+          "e": 813
+        },
+        {
+          "w": "the",
+          "s": 813,
+          "e": 819
+        },
+        {
+          "w": "squared",
+          "s": 819,
+          "e": 826
+        },
+        {
+          "w": "error,",
+          "s": 826,
+          "e": 833
+        },
+        {
+          "w": "and",
+          "s": 840,
+          "e": 845
+        },
+        {
+          "w": "update",
+          "s": 845,
+          "e": 853
+        },
+        {
+          "w": "the",
+          "s": 853,
+          "e": 858
+        },
+        {
+          "w": "weights.",
+          "s": 858,
+          "e": 865
+        }
+      ]
+    },
+    {
+      "paragraph": 6,
+      "chapterId": "03-forward-and-reverse",
+      "startFrame": 4583,
+      "durationInFrames": 845,
+      "leadFrames": 15,
+      "voiceFrames": 821,
+      "audioFile": "voiceover/006.when-it-is.mp3",
+      "timingSource": "whisper",
+      "text": "When it is time to generate something new, you simply flip the workflow around. Start with a fresh grid of pure random noise, ask the trained network to estimate the noise inside it, subtract a controlled fraction, and repeat. Geometrically, every subtraction acts like a compass pointing uphill on a massive probability landscape. Random noise sits down in the flat empty valleys, while realistic images live on the high peaks. Follow that estimated direction long enough, and an empty patch of static reliably climbs into a sharp, coherent picture.",
+      "words": [
+        {
+          "w": "When",
+          "s": 15,
+          "e": 23
+        },
+        {
+          "w": "it",
+          "s": 23,
+          "e": 27
+        },
+        {
+          "w": "is",
+          "s": 27,
+          "e": 29
+        },
+        {
+          "w": "time",
+          "s": 29,
+          "e": 35
+        },
+        {
+          "w": "to",
+          "s": 35,
+          "e": 39
+        },
+        {
+          "w": "generate",
+          "s": 39,
+          "e": 46
+        },
+        {
+          "w": "something",
+          "s": 46,
+          "e": 55
+        },
+        {
+          "w": "new,",
+          "s": 55,
+          "e": 65
+        },
+        {
+          "w": "you",
+          "s": 68,
+          "e": 76
+        },
+        {
+          "w": "simply",
+          "s": 76,
+          "e": 82
+        },
+        {
+          "w": "flip",
+          "s": 82,
+          "e": 91
+        },
+        {
+          "w": "the",
+          "s": 91,
+          "e": 95
+        },
+        {
+          "w": "workflow",
+          "s": 95,
+          "e": 102
+        },
+        {
+          "w": "around.",
+          "s": 102,
+          "e": 112
+        },
+        {
+          "w": "Start",
+          "s": 124,
+          "e": 139
+        },
+        {
+          "w": "with",
+          "s": 139,
+          "e": 145
+        },
+        {
+          "w": "a",
+          "s": 145,
+          "e": 147
+        },
+        {
+          "w": "fresh",
+          "s": 146,
+          "e": 151
+        },
+        {
+          "w": "grid",
+          "s": 151,
+          "e": 157
+        },
+        {
+          "w": "of",
+          "s": 157,
+          "e": 162
+        },
+        {
+          "w": "pure",
+          "s": 162,
+          "e": 167
+        },
+        {
+          "w": "random",
+          "s": 167,
+          "e": 175
+        },
+        {
+          "w": "noise,",
+          "s": 175,
+          "e": 185
+        },
+        {
+          "w": "ask",
+          "s": 191,
+          "e": 203
+        },
+        {
+          "w": "the",
+          "s": 203,
+          "e": 209
+        },
+        {
+          "w": "trained",
+          "s": 209,
+          "e": 215
+        },
+        {
+          "w": "network",
+          "s": 215,
+          "e": 223
+        },
+        {
+          "w": "to",
+          "s": 223,
+          "e": 229
+        },
+        {
+          "w": "estimate",
+          "s": 229,
+          "e": 238
+        },
+        {
+          "w": "the",
+          "s": 238,
+          "e": 244
+        },
+        {
+          "w": "noise",
+          "s": 244,
+          "e": 250
+        },
+        {
+          "w": "inside",
+          "s": 250,
+          "e": 257
+        },
+        {
+          "w": "it,",
+          "s": 257,
+          "e": 266
+        },
+        {
+          "w": "subtract",
+          "s": 269,
+          "e": 284
+        },
+        {
+          "w": "a",
+          "s": 284,
+          "e": 293
+        },
+        {
+          "w": "controlled",
+          "s": 293,
+          "e": 298
+        },
+        {
+          "w": "fraction,",
+          "s": 298,
+          "e": 307
+        },
+        {
+          "w": "and",
+          "s": 319,
+          "e": 328
+        },
+        {
+          "w": "repeat.",
+          "s": 328,
+          "e": 334
+        },
+        {
+          "w": "Geometrically,",
+          "s": 358,
+          "e": 373
+        },
+        {
+          "w": "every",
+          "s": 376,
+          "e": 386
+        },
+        {
+          "w": "subtraction",
+          "s": 386,
+          "e": 404
+        },
+        {
+          "w": "acts",
+          "s": 404,
+          "e": 408
+        },
+        {
+          "w": "like",
+          "s": 408,
+          "e": 414
+        },
+        {
+          "w": "a",
+          "s": 414,
+          "e": 418
+        },
+        {
+          "w": "compass",
+          "s": 418,
+          "e": 425
+        },
+        {
+          "w": "pointing",
+          "s": 425,
+          "e": 435
+        },
+        {
+          "w": "uphill",
+          "s": 435,
+          "e": 445
+        },
+        {
+          "w": "on",
+          "s": 445,
+          "e": 455
+        },
+        {
+          "w": "a",
+          "s": 455,
+          "e": 457
+        },
+        {
+          "w": "massive",
+          "s": 457,
+          "e": 467
+        },
+        {
+          "w": "probability",
+          "s": 467,
+          "e": 476
+        },
+        {
+          "w": "landscape.",
+          "s": 476,
+          "e": 493
+        },
+        {
+          "w": "Random",
+          "s": 508,
+          "e": 522
+        },
+        {
+          "w": "noise",
+          "s": 522,
+          "e": 530
+        },
+        {
+          "w": "sits",
+          "s": 530,
+          "e": 538
+        },
+        {
+          "w": "down",
+          "s": 538,
+          "e": 548
+        },
+        {
+          "w": "in",
+          "s": 548,
+          "e": 553
+        },
+        {
+          "w": "the",
+          "s": 553,
+          "e": 555
+        },
+        {
+          "w": "flat",
+          "s": 554,
+          "e": 561
+        },
+        {
+          "w": "empty",
+          "s": 562,
+          "e": 568
+        },
+        {
+          "w": "valleys,",
+          "s": 568,
+          "e": 579
+        },
+        {
+          "w": "while",
+          "s": 585,
+          "e": 596
+        },
+        {
+          "w": "realistic",
+          "s": 596,
+          "e": 605
+        },
+        {
+          "w": "images",
+          "s": 605,
+          "e": 616
+        },
+        {
+          "w": "live",
+          "s": 616,
+          "e": 626
+        },
+        {
+          "w": "on",
+          "s": 626,
+          "e": 632
+        },
+        {
+          "w": "the",
+          "s": 632,
+          "e": 636
+        },
+        {
+          "w": "high",
+          "s": 636,
+          "e": 640
+        },
+        {
+          "w": "peaks.",
+          "s": 640,
+          "e": 649
+        },
+        {
+          "w": "Follow",
+          "s": 659,
+          "e": 674
+        },
+        {
+          "w": "that",
+          "s": 674,
+          "e": 680
+        },
+        {
+          "w": "estimated",
+          "s": 680,
+          "e": 689
+        },
+        {
+          "w": "direction",
+          "s": 689,
+          "e": 700
+        },
+        {
+          "w": "long",
+          "s": 700,
+          "e": 710
+        },
+        {
+          "w": "enough,",
+          "s": 710,
+          "e": 718
+        },
+        {
+          "w": "and",
+          "s": 722,
+          "e": 728
+        },
+        {
+          "w": "an",
+          "s": 728,
+          "e": 730
+        },
+        {
+          "w": "empty",
+          "s": 730,
+          "e": 736
+        },
+        {
+          "w": "patch",
+          "s": 736,
+          "e": 744
+        },
+        {
+          "w": "of",
+          "s": 744,
+          "e": 748
+        },
+        {
+          "w": "static",
+          "s": 748,
+          "e": 755
+        },
+        {
+          "w": "reliably",
+          "s": 755,
+          "e": 766
+        },
+        {
+          "w": "climbs",
+          "s": 766,
+          "e": 782
+        },
+        {
+          "w": "into",
+          "s": 782,
+          "e": 788
+        },
+        {
+          "w": "a",
+          "s": 788,
+          "e": 792
+        },
+        {
+          "w": "sharp,",
+          "s": 792,
+          "e": 799
+        },
+        {
+          "w": "coherent",
+          "s": 801,
+          "e": 809
+        },
+        {
+          "w": "picture.",
+          "s": 809,
+          "e": 820
+        }
+      ]
+    },
+    {
+      "paragraph": 7,
+      "chapterId": "04-latent-diffusion",
+      "startFrame": 5446,
+      "durationInFrames": 881,
+      "leadFrames": 15,
+      "voiceFrames": 857,
+      "audioFile": "voiceover/007.that-basic-recipe.mp3",
+      "timingSource": "whisper",
+      "text": "That basic recipe worked, yet running it directly on raw pixels created a massive compute bottleneck. A modest five hundred twelve pixel square color image holds nearly eight hundred thousand individual numbers. Running a heavy neural network over all of those pixels dozens or hundreds of times burns huge amounts of memory and time. Worse still, most of that effort is wasted modeling microscopic pixel variations that human eyes can barely notice, rather than focusing compute on meaningful shapes, lighting, and scene structure.",
+      "words": [
+        {
+          "w": "That",
+          "s": 15,
+          "e": 24
+        },
+        {
+          "w": "basic",
+          "s": 24,
+          "e": 31
+        },
+        {
+          "w": "recipe",
+          "s": 31,
+          "e": 41
+        },
+        {
+          "w": "worked,",
+          "s": 41,
+          "e": 52
+        },
+        {
+          "w": "yet",
+          "s": 58,
+          "e": 68
+        },
+        {
+          "w": "running",
+          "s": 68,
+          "e": 76
+        },
+        {
+          "w": "it",
+          "s": 76,
+          "e": 80
+        },
+        {
+          "w": "directly",
+          "s": 80,
+          "e": 86
+        },
+        {
+          "w": "on",
+          "s": 86,
+          "e": 94
+        },
+        {
+          "w": "raw",
+          "s": 94,
+          "e": 98
+        },
+        {
+          "w": "pixels",
+          "s": 98,
+          "e": 109
+        },
+        {
+          "w": "created",
+          "s": 109,
+          "e": 125
+        },
+        {
+          "w": "a",
+          "s": 125,
+          "e": 133
+        },
+        {
+          "w": "massive",
+          "s": 133,
+          "e": 143
+        },
+        {
+          "w": "compute",
+          "s": 143,
+          "e": 153
+        },
+        {
+          "w": "bottleneck.",
+          "s": 153,
+          "e": 174
+        },
+        {
+          "w": "A",
+          "s": 179,
+          "e": 197
+        },
+        {
+          "w": "modest",
+          "s": 197,
+          "e": 207
+        },
+        {
+          "w": "five",
+          "s": 207,
+          "e": 209
+        },
+        {
+          "w": "hundred",
+          "s": 209,
+          "e": 221
+        },
+        {
+          "w": "twelve",
+          "s": 221,
+          "e": 225
+        },
+        {
+          "w": "pixel",
+          "s": 225,
+          "e": 240
+        },
+        {
+          "w": "square",
+          "s": 240,
+          "e": 251
+        },
+        {
+          "w": "color",
+          "s": 251,
+          "e": 260
+        },
+        {
+          "w": "image",
+          "s": 260,
+          "e": 268
+        },
+        {
+          "w": "holds",
+          "s": 268,
+          "e": 279
+        },
+        {
+          "w": "nearly",
+          "s": 279,
+          "e": 286
+        },
+        {
+          "w": "eight",
+          "s": 286,
+          "e": 288
+        },
+        {
+          "w": "hundred",
+          "s": 288,
+          "e": 301
+        },
+        {
+          "w": "thousand",
+          "s": 301,
+          "e": 316
+        },
+        {
+          "w": "individual",
+          "s": 316,
+          "e": 325
+        },
+        {
+          "w": "numbers.",
+          "s": 325,
+          "e": 338
+        },
+        {
+          "w": "Running",
+          "s": 350,
+          "e": 364
+        },
+        {
+          "w": "a",
+          "s": 364,
+          "e": 368
+        },
+        {
+          "w": "heavy",
+          "s": 368,
+          "e": 375
+        },
+        {
+          "w": "neural",
+          "s": 375,
+          "e": 382
+        },
+        {
+          "w": "network",
+          "s": 382,
+          "e": 392
+        },
+        {
+          "w": "over",
+          "s": 392,
+          "e": 401
+        },
+        {
+          "w": "all",
+          "s": 401,
+          "e": 407
+        },
+        {
+          "w": "of",
+          "s": 407,
+          "e": 411
+        },
+        {
+          "w": "those",
+          "s": 411,
+          "e": 415
+        },
+        {
+          "w": "pixels",
+          "s": 415,
+          "e": 425
+        },
+        {
+          "w": "dozens",
+          "s": 425,
+          "e": 440
+        },
+        {
+          "w": "or",
+          "s": 440,
+          "e": 449
+        },
+        {
+          "w": "hundreds",
+          "s": 449,
+          "e": 458
+        },
+        {
+          "w": "of",
+          "s": 458,
+          "e": 463
+        },
+        {
+          "w": "times",
+          "s": 463,
+          "e": 472
+        },
+        {
+          "w": "burns",
+          "s": 472,
+          "e": 489
+        },
+        {
+          "w": "huge",
+          "s": 489,
+          "e": 499
+        },
+        {
+          "w": "amounts",
+          "s": 499,
+          "e": 510
+        },
+        {
+          "w": "of",
+          "s": 510,
+          "e": 516
+        },
+        {
+          "w": "memory",
+          "s": 516,
+          "e": 523
+        },
+        {
+          "w": "and",
+          "s": 523,
+          "e": 529
+        },
+        {
+          "w": "time.",
+          "s": 529,
+          "e": 539
+        },
+        {
+          "w": "Worse",
+          "s": 548,
+          "e": 562
+        },
+        {
+          "w": "still,",
+          "s": 562,
+          "e": 570
+        },
+        {
+          "w": "most",
+          "s": 575,
+          "e": 587
+        },
+        {
+          "w": "of",
+          "s": 587,
+          "e": 592
+        },
+        {
+          "w": "that",
+          "s": 592,
+          "e": 595
+        },
+        {
+          "w": "effort",
+          "s": 595,
+          "e": 602
+        },
+        {
+          "w": "is",
+          "s": 602,
+          "e": 608
+        },
+        {
+          "w": "wasted",
+          "s": 608,
+          "e": 619
+        },
+        {
+          "w": "modeling",
+          "s": 619,
+          "e": 629
+        },
+        {
+          "w": "microscopic",
+          "s": 629,
+          "e": 648
+        },
+        {
+          "w": "pixel",
+          "s": 648,
+          "e": 666
+        },
+        {
+          "w": "variations",
+          "s": 666,
+          "e": 679
+        },
+        {
+          "w": "that",
+          "s": 679,
+          "e": 694
+        },
+        {
+          "w": "human",
+          "s": 694,
+          "e": 700
+        },
+        {
+          "w": "eyes",
+          "s": 700,
+          "e": 707
+        },
+        {
+          "w": "can",
+          "s": 707,
+          "e": 714
+        },
+        {
+          "w": "barely",
+          "s": 714,
+          "e": 721
+        },
+        {
+          "w": "notice,",
+          "s": 721,
+          "e": 734
+        },
+        {
+          "w": "rather",
+          "s": 738,
+          "e": 751
+        },
+        {
+          "w": "than",
+          "s": 751,
+          "e": 757
+        },
+        {
+          "w": "focusing",
+          "s": 757,
+          "e": 765
+        },
+        {
+          "w": "compute",
+          "s": 765,
+          "e": 779
+        },
+        {
+          "w": "on",
+          "s": 779,
+          "e": 787
+        },
+        {
+          "w": "meaningful",
+          "s": 787,
+          "e": 796
+        },
+        {
+          "w": "shapes,",
+          "s": 796,
+          "e": 809
+        },
+        {
+          "w": "lighting,",
+          "s": 817,
+          "e": 828
+        },
+        {
+          "w": "and",
+          "s": 834,
+          "e": 841
+        },
+        {
+          "w": "scene",
+          "s": 841,
+          "e": 846
+        },
+        {
+          "w": "structure.",
+          "s": 846,
+          "e": 854
+        }
+      ]
+    },
+    {
+      "paragraph": 8,
+      "chapterId": "04-latent-diffusion",
+      "startFrame": 6327,
+      "durationInFrames": 960,
+      "leadFrames": 15,
+      "voiceFrames": 936,
+      "audioFile": "voiceover/008.in-twenty-twenty.mp3",
+      "timingSource": "whisper",
+      "text": "In twenty twenty two, latent diffusion models solved this bottleneck by splitting perception from creation. First, a pretrained autoencoder shrinks the image down by a factor of eight along both height and width into a compact four channel latent grid. That drops the size from nearly eight hundred thousand numbers down to just sixteen thousand, a forty eight times compression. All the heavy denoising happens exclusively inside this tiny semantic space, where every step runs dramatically faster. Once denoising completes, the decoder expands the clean latent back into crisp pixels in a single pass.",
+      "words": [
+        {
+          "w": "In",
+          "s": 15,
+          "e": 24
+        },
+        {
+          "w": "twenty",
+          "s": 24,
+          "e": 29
+        },
+        {
+          "w": "twenty",
+          "s": 29,
+          "e": 34
+        },
+        {
+          "w": "two,",
+          "s": 34,
+          "e": 36
+        },
+        {
+          "w": "latent",
+          "s": 50,
+          "e": 64
+        },
+        {
+          "w": "diffusion",
+          "s": 64,
+          "e": 72
+        },
+        {
+          "w": "models",
+          "s": 72,
+          "e": 86
+        },
+        {
+          "w": "solved",
+          "s": 86,
+          "e": 97
+        },
+        {
+          "w": "this",
+          "s": 97,
+          "e": 102
+        },
+        {
+          "w": "bottleneck",
+          "s": 102,
+          "e": 118
+        },
+        {
+          "w": "by",
+          "s": 118,
+          "e": 122
+        },
+        {
+          "w": "splitting",
+          "s": 122,
+          "e": 130
+        },
+        {
+          "w": "perception",
+          "s": 130,
+          "e": 139
+        },
+        {
+          "w": "from",
+          "s": 139,
+          "e": 151
+        },
+        {
+          "w": "creation.",
+          "s": 151,
+          "e": 159
+        },
+        {
+          "w": "First,",
+          "s": 177,
+          "e": 194
+        },
+        {
+          "w": "a",
+          "s": 202,
+          "e": 211
+        },
+        {
+          "w": "pretrained",
+          "s": 211,
+          "e": 226
+        },
+        {
+          "w": "autoencoder",
+          "s": 226,
+          "e": 242
+        },
+        {
+          "w": "shrinks",
+          "s": 242,
+          "e": 254
+        },
+        {
+          "w": "the",
+          "s": 254,
+          "e": 259
+        },
+        {
+          "w": "image",
+          "s": 259,
+          "e": 265
+        },
+        {
+          "w": "down",
+          "s": 265,
+          "e": 272
+        },
+        {
+          "w": "by",
+          "s": 272,
+          "e": 279
+        },
+        {
+          "w": "a",
+          "s": 279,
+          "e": 282
+        },
+        {
+          "w": "factor",
+          "s": 282,
+          "e": 289
+        },
+        {
+          "w": "of",
+          "s": 289,
+          "e": 296
+        },
+        {
+          "w": "eight",
+          "s": 296,
+          "e": 302
+        },
+        {
+          "w": "along",
+          "s": 302,
+          "e": 312
+        },
+        {
+          "w": "both",
+          "s": 312,
+          "e": 320
+        },
+        {
+          "w": "height",
+          "s": 320,
+          "e": 328
+        },
+        {
+          "w": "and",
+          "s": 328,
+          "e": 334
+        },
+        {
+          "w": "width",
+          "s": 334,
+          "e": 340
+        },
+        {
+          "w": "into",
+          "s": 340,
+          "e": 349
+        },
+        {
+          "w": "a",
+          "s": 349,
+          "e": 353
+        },
+        {
+          "w": "compact",
+          "s": 353,
+          "e": 364
+        },
+        {
+          "w": "four",
+          "s": 364,
+          "e": 374
+        },
+        {
+          "w": "channel",
+          "s": 374,
+          "e": 385
+        },
+        {
+          "w": "latent",
+          "s": 385,
+          "e": 391
+        },
+        {
+          "w": "grid.",
+          "s": 391,
+          "e": 400
+        },
+        {
+          "w": "That",
+          "s": 411,
+          "e": 428
+        },
+        {
+          "w": "drops",
+          "s": 428,
+          "e": 436
+        },
+        {
+          "w": "the",
+          "s": 436,
+          "e": 442
+        },
+        {
+          "w": "size",
+          "s": 442,
+          "e": 450
+        },
+        {
+          "w": "from",
+          "s": 450,
+          "e": 455
+        },
+        {
+          "w": "nearly",
+          "s": 455,
+          "e": 461
+        },
+        {
+          "w": "eight",
+          "s": 461,
+          "e": 463
+        },
+        {
+          "w": "hundred",
+          "s": 462,
+          "e": 474
+        },
+        {
+          "w": "thousand",
+          "s": 474,
+          "e": 487
+        },
+        {
+          "w": "numbers",
+          "s": 487,
+          "e": 494
+        },
+        {
+          "w": "down",
+          "s": 494,
+          "e": 503
+        },
+        {
+          "w": "to",
+          "s": 503,
+          "e": 506
+        },
+        {
+          "w": "just",
+          "s": 506,
+          "e": 512
+        },
+        {
+          "w": "sixteen",
+          "s": 512,
+          "e": 521
+        },
+        {
+          "w": "thousand,",
+          "s": 521,
+          "e": 538
+        },
+        {
+          "w": "a",
+          "s": 539,
+          "e": 544
+        },
+        {
+          "w": "forty",
+          "s": 544,
+          "e": 550
+        },
+        {
+          "w": "eight",
+          "s": 550,
+          "e": 553
+        },
+        {
+          "w": "times",
+          "s": 553,
+          "e": 563
+        },
+        {
+          "w": "compression.",
+          "s": 563,
+          "e": 574
+        },
+        {
+          "w": "All",
+          "s": 590,
+          "e": 607
+        },
+        {
+          "w": "the",
+          "s": 607,
+          "e": 611
+        },
+        {
+          "w": "heavy",
+          "s": 611,
+          "e": 617
+        },
+        {
+          "w": "denoising",
+          "s": 617,
+          "e": 629
+        },
+        {
+          "w": "happens",
+          "s": 629,
+          "e": 637
+        },
+        {
+          "w": "exclusively",
+          "s": 637,
+          "e": 651
+        },
+        {
+          "w": "inside",
+          "s": 651,
+          "e": 667
+        },
+        {
+          "w": "this",
+          "s": 667,
+          "e": 675
+        },
+        {
+          "w": "tiny",
+          "s": 675,
+          "e": 683
+        },
+        {
+          "w": "semantic",
+          "s": 683,
+          "e": 693
+        },
+        {
+          "w": "space,",
+          "s": 693,
+          "e": 706
+        },
+        {
+          "w": "where",
+          "s": 713,
+          "e": 718
+        },
+        {
+          "w": "every",
+          "s": 718,
+          "e": 725
+        },
+        {
+          "w": "step",
+          "s": 725,
+          "e": 732
+        },
+        {
+          "w": "runs",
+          "s": 732,
+          "e": 739
+        },
+        {
+          "w": "dramatically",
+          "s": 739,
+          "e": 750
+        },
+        {
+          "w": "faster.",
+          "s": 750,
+          "e": 766
+        },
+        {
+          "w": "Once",
+          "s": 766,
+          "e": 787
+        },
+        {
+          "w": "denoising",
+          "s": 787,
+          "e": 804
+        },
+        {
+          "w": "completes,",
+          "s": 804,
+          "e": 812
+        },
+        {
+          "w": "the",
+          "s": 821,
+          "e": 830
+        },
+        {
+          "w": "decoder",
+          "s": 830,
+          "e": 844
+        },
+        {
+          "w": "expands",
+          "s": 844,
+          "e": 853
+        },
+        {
+          "w": "the",
+          "s": 853,
+          "e": 862
+        },
+        {
+          "w": "clean",
+          "s": 862,
+          "e": 869
+        },
+        {
+          "w": "latent",
+          "s": 869,
+          "e": 877
+        },
+        {
+          "w": "back",
+          "s": 877,
+          "e": 886
+        },
+        {
+          "w": "into",
+          "s": 886,
+          "e": 893
+        },
+        {
+          "w": "crisp",
+          "s": 893,
+          "e": 901
+        },
+        {
+          "w": "pixels",
+          "s": 901,
+          "e": 913
+        },
+        {
+          "w": "in",
+          "s": 913,
+          "e": 920
+        },
+        {
+          "w": "a",
+          "s": 920,
+          "e": 922
+        },
+        {
+          "w": "single",
+          "s": 922,
+          "e": 929
+        },
+        {
+          "w": "pass.",
+          "s": 929,
+          "e": 936
+        }
+      ]
+    },
+    {
+      "paragraph": 9,
+      "chapterId": "05-text-guidance",
+      "startFrame": 7305,
+      "durationInFrames": 869,
+      "leadFrames": 15,
+      "voiceFrames": 845,
+      "audioFile": "voiceover/009.latent-compression-made.mp3",
+      "timingSource": "whisper",
+      "text": "Latent compression made diffusion practical, yet an unguided model only draws whatever random scene it feels like. To steer it with words, text to image pipelines pair the denoiser with a language encoder. Your prompt gets converted into rich numerical vectors representing every word and concept. Inside the denoiser, cross attention layers link those word vectors directly to spatial patches of the noisy image. That lets phrases like golden lantern or rainy alley guide exact regions of the canvas toward the right shapes and colors.",
+      "words": [
+        {
+          "w": "Latent",
+          "s": 15,
+          "e": 28
+        },
+        {
+          "w": "compression",
+          "s": 28,
+          "e": 36
+        },
+        {
+          "w": "made",
+          "s": 36,
+          "e": 47
+        },
+        {
+          "w": "diffusion",
+          "s": 47,
+          "e": 55
+        },
+        {
+          "w": "practical,",
+          "s": 55,
+          "e": 70
+        },
+        {
+          "w": "yet",
+          "s": 79,
+          "e": 92
+        },
+        {
+          "w": "an",
+          "s": 92,
+          "e": 97
+        },
+        {
+          "w": "unguided",
+          "s": 97,
+          "e": 111
+        },
+        {
+          "w": "model",
+          "s": 111,
+          "e": 118
+        },
+        {
+          "w": "only",
+          "s": 118,
+          "e": 132
+        },
+        {
+          "w": "draws",
+          "s": 132,
+          "e": 142
+        },
+        {
+          "w": "whatever",
+          "s": 142,
+          "e": 149
+        },
+        {
+          "w": "random",
+          "s": 149,
+          "e": 161
+        },
+        {
+          "w": "scene",
+          "s": 161,
+          "e": 172
+        },
+        {
+          "w": "it",
+          "s": 172,
+          "e": 176
+        },
+        {
+          "w": "feels",
+          "s": 176,
+          "e": 184
+        },
+        {
+          "w": "like.",
+          "s": 184,
+          "e": 192
+        },
+        {
+          "w": "To",
+          "s": 199,
+          "e": 211
+        },
+        {
+          "w": "steer",
+          "s": 211,
+          "e": 218
+        },
+        {
+          "w": "it",
+          "s": 218,
+          "e": 221
+        },
+        {
+          "w": "with",
+          "s": 221,
+          "e": 224
+        },
+        {
+          "w": "words,",
+          "s": 224,
+          "e": 233
+        },
+        {
+          "w": "text",
+          "s": 241,
+          "e": 253
+        },
+        {
+          "w": "to",
+          "s": 253,
+          "e": 257
+        },
+        {
+          "w": "image",
+          "s": 257,
+          "e": 262
+        },
+        {
+          "w": "pipelines",
+          "s": 262,
+          "e": 274
+        },
+        {
+          "w": "pair",
+          "s": 274,
+          "e": 286
+        },
+        {
+          "w": "the",
+          "s": 286,
+          "e": 292
+        },
+        {
+          "w": "denoiser",
+          "s": 292,
+          "e": 302
+        },
+        {
+          "w": "with",
+          "s": 302,
+          "e": 308
+        },
+        {
+          "w": "a",
+          "s": 308,
+          "e": 311
+        },
+        {
+          "w": "language",
+          "s": 311,
+          "e": 319
+        },
+        {
+          "w": "encoder.",
+          "s": 319,
+          "e": 333
+        },
+        {
+          "w": "Your",
+          "s": 342,
+          "e": 359
+        },
+        {
+          "w": "prompt",
+          "s": 359,
+          "e": 368
+        },
+        {
+          "w": "gets",
+          "s": 368,
+          "e": 374
+        },
+        {
+          "w": "converted",
+          "s": 374,
+          "e": 386
+        },
+        {
+          "w": "into",
+          "s": 386,
+          "e": 395
+        },
+        {
+          "w": "rich",
+          "s": 395,
+          "e": 403
+        },
+        {
+          "w": "numerical",
+          "s": 403,
+          "e": 410
+        },
+        {
+          "w": "vectors",
+          "s": 410,
+          "e": 425
+        },
+        {
+          "w": "representing",
+          "s": 425,
+          "e": 441
+        },
+        {
+          "w": "every",
+          "s": 441,
+          "e": 453
+        },
+        {
+          "w": "word",
+          "s": 453,
+          "e": 462
+        },
+        {
+          "w": "and",
+          "s": 462,
+          "e": 465
+        },
+        {
+          "w": "concept.",
+          "s": 465,
+          "e": 477
+        },
+        {
+          "w": "Inside",
+          "s": 509,
+          "e": 526
+        },
+        {
+          "w": "the",
+          "s": 526,
+          "e": 532
+        },
+        {
+          "w": "denoiser,",
+          "s": 532,
+          "e": 544
+        },
+        {
+          "w": "cross",
+          "s": 550,
+          "e": 557
+        },
+        {
+          "w": "attention",
+          "s": 557,
+          "e": 567
+        },
+        {
+          "w": "layers",
+          "s": 567,
+          "e": 574
+        },
+        {
+          "w": "link",
+          "s": 574,
+          "e": 584
+        },
+        {
+          "w": "those",
+          "s": 584,
+          "e": 590
+        },
+        {
+          "w": "word",
+          "s": 590,
+          "e": 598
+        },
+        {
+          "w": "vectors",
+          "s": 598,
+          "e": 607
+        },
+        {
+          "w": "directly",
+          "s": 607,
+          "e": 617
+        },
+        {
+          "w": "to",
+          "s": 617,
+          "e": 625
+        },
+        {
+          "w": "spatial",
+          "s": 625,
+          "e": 631
+        },
+        {
+          "w": "patches",
+          "s": 631,
+          "e": 641
+        },
+        {
+          "w": "of",
+          "s": 641,
+          "e": 651
+        },
+        {
+          "w": "the",
+          "s": 651,
+          "e": 653
+        },
+        {
+          "w": "noisy",
+          "s": 653,
+          "e": 659
+        },
+        {
+          "w": "image.",
+          "s": 659,
+          "e": 670
+        },
+        {
+          "w": "That",
+          "s": 677,
+          "e": 691
+        },
+        {
+          "w": "lets",
+          "s": 691,
+          "e": 695
+        },
+        {
+          "w": "phrases",
+          "s": 695,
+          "e": 703
+        },
+        {
+          "w": "like",
+          "s": 703,
+          "e": 712
+        },
+        {
+          "w": "golden",
+          "s": 712,
+          "e": 719
+        },
+        {
+          "w": "lantern",
+          "s": 719,
+          "e": 729
+        },
+        {
+          "w": "or",
+          "s": 729,
+          "e": 737
+        },
+        {
+          "w": "rainy",
+          "s": 737,
+          "e": 742
+        },
+        {
+          "w": "alley",
+          "s": 742,
+          "e": 752
+        },
+        {
+          "w": "guide",
+          "s": 752,
+          "e": 760
+        },
+        {
+          "w": "exact",
+          "s": 760,
+          "e": 769
+        },
+        {
+          "w": "regions",
+          "s": 769,
+          "e": 779
+        },
+        {
+          "w": "of",
+          "s": 779,
+          "e": 787
+        },
+        {
+          "w": "the",
+          "s": 787,
+          "e": 789
+        },
+        {
+          "w": "canvas",
+          "s": 788,
+          "e": 798
+        },
+        {
+          "w": "toward",
+          "s": 798,
+          "e": 805
+        },
+        {
+          "w": "the",
+          "s": 805,
+          "e": 809
+        },
+        {
+          "w": "right",
+          "s": 809,
+          "e": 814
+        },
+        {
+          "w": "shapes",
+          "s": 814,
+          "e": 822
+        },
+        {
+          "w": "and",
+          "s": 822,
+          "e": 827
+        },
+        {
+          "w": "colors.",
+          "s": 827,
+          "e": 835
+        }
+      ]
+    },
+    {
+      "paragraph": 10,
+      "chapterId": "05-text-guidance",
+      "startFrame": 8174,
+      "durationInFrames": 806,
+      "leadFrames": 15,
+      "voiceFrames": 782,
+      "audioFile": "voiceover/010.even-with-cross.mp3",
+      "timingSource": "whisper",
+      "text": "Even with cross attention, plain conditional models often play it too safe and produce washed out results that barely match the prompt. The fix is a clever trick called classifier free guidance. During training, researchers randomly erase the text prompt ten to twenty percent of the time, teaching one single network how to denoise both with a prompt and completely blind. At generation time, you run the model twice per step, measure the difference between the prompted guess and the blank guess, and amplify that direction with a guidance multiplier.",
+      "words": [
+        {
+          "w": "Even",
+          "s": 15,
+          "e": 25
+        },
+        {
+          "w": "with",
+          "s": 25,
+          "e": 30
+        },
+        {
+          "w": "cross",
+          "s": 30,
+          "e": 36
+        },
+        {
+          "w": "attention,",
+          "s": 36,
+          "e": 49
+        },
+        {
+          "w": "plain",
+          "s": 53,
+          "e": 64
+        },
+        {
+          "w": "conditional",
+          "s": 64,
+          "e": 71
+        },
+        {
+          "w": "models",
+          "s": 71,
+          "e": 84
+        },
+        {
+          "w": "often",
+          "s": 84,
+          "e": 95
+        },
+        {
+          "w": "play",
+          "s": 95,
+          "e": 103
+        },
+        {
+          "w": "it",
+          "s": 103,
+          "e": 106
+        },
+        {
+          "w": "too",
+          "s": 106,
+          "e": 110
+        },
+        {
+          "w": "safe",
+          "s": 110,
+          "e": 121
+        },
+        {
+          "w": "and",
+          "s": 121,
+          "e": 129
+        },
+        {
+          "w": "produce",
+          "s": 129,
+          "e": 136
+        },
+        {
+          "w": "washed",
+          "s": 136,
+          "e": 146
+        },
+        {
+          "w": "out",
+          "s": 146,
+          "e": 151
+        },
+        {
+          "w": "results",
+          "s": 151,
+          "e": 158
+        },
+        {
+          "w": "that",
+          "s": 158,
+          "e": 167
+        },
+        {
+          "w": "barely",
+          "s": 167,
+          "e": 173
+        },
+        {
+          "w": "match",
+          "s": 173,
+          "e": 180
+        },
+        {
+          "w": "the",
+          "s": 180,
+          "e": 185
+        },
+        {
+          "w": "prompt.",
+          "s": 185,
+          "e": 193
+        },
+        {
+          "w": "The",
+          "s": 202,
+          "e": 217
+        },
+        {
+          "w": "fix",
+          "s": 217,
+          "e": 223
+        },
+        {
+          "w": "is",
+          "s": 223,
+          "e": 227
+        },
+        {
+          "w": "a",
+          "s": 227,
+          "e": 230
+        },
+        {
+          "w": "clever",
+          "s": 230,
+          "e": 236
+        },
+        {
+          "w": "trick",
+          "s": 236,
+          "e": 245
+        },
+        {
+          "w": "called",
+          "s": 245,
+          "e": 256
+        },
+        {
+          "w": "classifier",
+          "s": 256,
+          "e": 274
+        },
+        {
+          "w": "free",
+          "s": 274,
+          "e": 280
+        },
+        {
+          "w": "guidance.",
+          "s": 280,
+          "e": 290
+        },
+        {
+          "w": "During",
+          "s": 301,
+          "e": 316
+        },
+        {
+          "w": "training,",
+          "s": 316,
+          "e": 326
+        },
+        {
+          "w": "researchers",
+          "s": 331,
+          "e": 341
+        },
+        {
+          "w": "randomly",
+          "s": 341,
+          "e": 356
+        },
+        {
+          "w": "erase",
+          "s": 356,
+          "e": 368
+        },
+        {
+          "w": "the",
+          "s": 368,
+          "e": 372
+        },
+        {
+          "w": "text",
+          "s": 372,
+          "e": 377
+        },
+        {
+          "w": "prompt",
+          "s": 377,
+          "e": 386
+        },
+        {
+          "w": "ten",
+          "s": 386,
+          "e": 396
+        },
+        {
+          "w": "to",
+          "s": 396,
+          "e": 401
+        },
+        {
+          "w": "twenty",
+          "s": 401,
+          "e": 407
+        },
+        {
+          "w": "percent",
+          "s": 407,
+          "e": 415
+        },
+        {
+          "w": "of",
+          "s": 415,
+          "e": 419
+        },
+        {
+          "w": "the",
+          "s": 419,
+          "e": 421
+        },
+        {
+          "w": "time,",
+          "s": 421,
+          "e": 430
+        },
+        {
+          "w": "teaching",
+          "s": 433,
+          "e": 446
+        },
+        {
+          "w": "one",
+          "s": 446,
+          "e": 454
+        },
+        {
+          "w": "single",
+          "s": 454,
+          "e": 464
+        },
+        {
+          "w": "network",
+          "s": 464,
+          "e": 473
+        },
+        {
+          "w": "how",
+          "s": 473,
+          "e": 481
+        },
+        {
+          "w": "to",
+          "s": 481,
+          "e": 484
+        },
+        {
+          "w": "denoise",
+          "s": 484,
+          "e": 494
+        },
+        {
+          "w": "both",
+          "s": 494,
+          "e": 502
+        },
+        {
+          "w": "with",
+          "s": 502,
+          "e": 509
+        },
+        {
+          "w": "a",
+          "s": 509,
+          "e": 511
+        },
+        {
+          "w": "prompt",
+          "s": 510,
+          "e": 519
+        },
+        {
+          "w": "and",
+          "s": 519,
+          "e": 527
+        },
+        {
+          "w": "completely",
+          "s": 527,
+          "e": 536
+        },
+        {
+          "w": "blind.",
+          "s": 536,
+          "e": 547
+        },
+        {
+          "w": "At",
+          "s": 559,
+          "e": 574
+        },
+        {
+          "w": "generation",
+          "s": 574,
+          "e": 582
+        },
+        {
+          "w": "time,",
+          "s": 582,
+          "e": 593
+        },
+        {
+          "w": "you",
+          "s": 598,
+          "e": 602
+        },
+        {
+          "w": "run",
+          "s": 602,
+          "e": 606
+        },
+        {
+          "w": "the",
+          "s": 606,
+          "e": 610
+        },
+        {
+          "w": "model",
+          "s": 610,
+          "e": 616
+        },
+        {
+          "w": "twice",
+          "s": 616,
+          "e": 622
+        },
+        {
+          "w": "per",
+          "s": 622,
+          "e": 628
+        },
+        {
+          "w": "step,",
+          "s": 628,
+          "e": 637
+        },
+        {
+          "w": "measure",
+          "s": 642,
+          "e": 653
+        },
+        {
+          "w": "the",
+          "s": 653,
+          "e": 659
+        },
+        {
+          "w": "difference",
+          "s": 659,
+          "e": 666
+        },
+        {
+          "w": "between",
+          "s": 666,
+          "e": 674
+        },
+        {
+          "w": "the",
+          "s": 674,
+          "e": 678
+        },
+        {
+          "w": "prompted",
+          "s": 678,
+          "e": 686
+        },
+        {
+          "w": "guess",
+          "s": 686,
+          "e": 695
+        },
+        {
+          "w": "and",
+          "s": 695,
+          "e": 703
+        },
+        {
+          "w": "the",
+          "s": 703,
+          "e": 706
+        },
+        {
+          "w": "blank",
+          "s": 706,
+          "e": 711
+        },
+        {
+          "w": "guess,",
+          "s": 711,
+          "e": 718
+        },
+        {
+          "w": "and",
+          "s": 724,
+          "e": 733
+        },
+        {
+          "w": "amplify",
+          "s": 733,
+          "e": 742
+        },
+        {
+          "w": "that",
+          "s": 742,
+          "e": 749
+        },
+        {
+          "w": "direction",
+          "s": 749,
+          "e": 757
+        },
+        {
+          "w": "with",
+          "s": 757,
+          "e": 764
+        },
+        {
+          "w": "a",
+          "s": 764,
+          "e": 766
+        },
+        {
+          "w": "guidance",
+          "s": 766,
+          "e": 773
+        },
+        {
+          "w": "multiplier.",
+          "s": 773,
+          "e": 783
+        }
+      ]
+    },
+    {
+      "paragraph": 11,
+      "chapterId": "05-text-guidance",
+      "startFrame": 8980,
+      "durationInFrames": 917,
+      "leadFrames": 15,
+      "voiceFrames": 893,
+      "audioFile": "voiceover/011.that-multiplier-is.mp3",
+      "timingSource": "whisper",
+      "text": "That multiplier is the guidance scale slider inside nearly every modern generator, and tuning it reveals a sharp tradeoff. At a scale of one, the model follows its natural training distribution with rich variety, yet frequently ignores tricky prompt details. Raising the scale around seven hits the sweet spot where crisp edges align tightly with your description. Push it too high, and the extrapolation overshoots into fried, oversaturated colors and repetitive compositions. Plus, running both passes doubles the compute cost at every step, unless you distill the guidance away.",
+      "words": [
+        {
+          "w": "That",
+          "s": 15,
+          "e": 23
+        },
+        {
+          "w": "multiplier",
+          "s": 23,
+          "e": 34
+        },
+        {
+          "w": "is",
+          "s": 34,
+          "e": 47
+        },
+        {
+          "w": "the",
+          "s": 47,
+          "e": 50
+        },
+        {
+          "w": "guidance",
+          "s": 50,
+          "e": 60
+        },
+        {
+          "w": "scale",
+          "s": 60,
+          "e": 67
+        },
+        {
+          "w": "slider",
+          "s": 67,
+          "e": 76
+        },
+        {
+          "w": "inside",
+          "s": 76,
+          "e": 89
+        },
+        {
+          "w": "nearly",
+          "s": 89,
+          "e": 98
+        },
+        {
+          "w": "every",
+          "s": 98,
+          "e": 110
+        },
+        {
+          "w": "modern",
+          "s": 110,
+          "e": 122
+        },
+        {
+          "w": "generator,",
+          "s": 122,
+          "e": 134
+        },
+        {
+          "w": "and",
+          "s": 142,
+          "e": 157
+        },
+        {
+          "w": "tuning",
+          "s": 157,
+          "e": 164
+        },
+        {
+          "w": "it",
+          "s": 164,
+          "e": 168
+        },
+        {
+          "w": "reveals",
+          "s": 168,
+          "e": 175
+        },
+        {
+          "w": "a",
+          "s": 175,
+          "e": 183
+        },
+        {
+          "w": "sharp",
+          "s": 183,
+          "e": 190
+        },
+        {
+          "w": "tradeoff.",
+          "s": 190,
+          "e": 203
+        },
+        {
+          "w": "At",
+          "s": 213,
+          "e": 226
+        },
+        {
+          "w": "a",
+          "s": 226,
+          "e": 229
+        },
+        {
+          "w": "scale",
+          "s": 229,
+          "e": 233
+        },
+        {
+          "w": "of",
+          "s": 233,
+          "e": 238
+        },
+        {
+          "w": "one,",
+          "s": 238,
+          "e": 244
+        },
+        {
+          "w": "the",
+          "s": 251,
+          "e": 261
+        },
+        {
+          "w": "model",
+          "s": 261,
+          "e": 268
+        },
+        {
+          "w": "follows",
+          "s": 268,
+          "e": 280
+        },
+        {
+          "w": "its",
+          "s": 280,
+          "e": 285
+        },
+        {
+          "w": "natural",
+          "s": 285,
+          "e": 295
+        },
+        {
+          "w": "training",
+          "s": 295,
+          "e": 302
+        },
+        {
+          "w": "distribution",
+          "s": 302,
+          "e": 313
+        },
+        {
+          "w": "with",
+          "s": 313,
+          "e": 327
+        },
+        {
+          "w": "rich",
+          "s": 327,
+          "e": 333
+        },
+        {
+          "w": "variety,",
+          "s": 333,
+          "e": 344
+        },
+        {
+          "w": "yet",
+          "s": 352,
+          "e": 362
+        },
+        {
+          "w": "frequently",
+          "s": 362,
+          "e": 371
+        },
+        {
+          "w": "ignores",
+          "s": 371,
+          "e": 386
+        },
+        {
+          "w": "tricky",
+          "s": 386,
+          "e": 392
+        },
+        {
+          "w": "prompt",
+          "s": 392,
+          "e": 403
+        },
+        {
+          "w": "details.",
+          "s": 403,
+          "e": 413
+        },
+        {
+          "w": "Raising",
+          "s": 429,
+          "e": 445
+        },
+        {
+          "w": "the",
+          "s": 445,
+          "e": 447
+        },
+        {
+          "w": "scale",
+          "s": 446,
+          "e": 453
+        },
+        {
+          "w": "around",
+          "s": 453,
+          "e": 460
+        },
+        {
+          "w": "seven",
+          "s": 460,
+          "e": 468
+        },
+        {
+          "w": "hits",
+          "s": 468,
+          "e": 478
+        },
+        {
+          "w": "the",
+          "s": 478,
+          "e": 482
+        },
+        {
+          "w": "sweet",
+          "s": 482,
+          "e": 489
+        },
+        {
+          "w": "spot",
+          "s": 489,
+          "e": 496
+        },
+        {
+          "w": "where",
+          "s": 496,
+          "e": 503
+        },
+        {
+          "w": "crisp",
+          "s": 503,
+          "e": 510
+        },
+        {
+          "w": "edges",
+          "s": 510,
+          "e": 518
+        },
+        {
+          "w": "align",
+          "s": 518,
+          "e": 526
+        },
+        {
+          "w": "tightly",
+          "s": 526,
+          "e": 538
+        },
+        {
+          "w": "with",
+          "s": 538,
+          "e": 544
+        },
+        {
+          "w": "your",
+          "s": 544,
+          "e": 547
+        },
+        {
+          "w": "description.",
+          "s": 547,
+          "e": 556
+        },
+        {
+          "w": "Push",
+          "s": 567,
+          "e": 581
+        },
+        {
+          "w": "it",
+          "s": 581,
+          "e": 585
+        },
+        {
+          "w": "too",
+          "s": 585,
+          "e": 589
+        },
+        {
+          "w": "high,",
+          "s": 589,
+          "e": 596
+        },
+        {
+          "w": "and",
+          "s": 600,
+          "e": 610
+        },
+        {
+          "w": "the",
+          "s": 610,
+          "e": 612
+        },
+        {
+          "w": "extrapolation",
+          "s": 612,
+          "e": 631
+        },
+        {
+          "w": "overshoots",
+          "s": 631,
+          "e": 650
+        },
+        {
+          "w": "into",
+          "s": 650,
+          "e": 656
+        },
+        {
+          "w": "fried,",
+          "s": 656,
+          "e": 665
+        },
+        {
+          "w": "oversaturated",
+          "s": 671,
+          "e": 691
+        },
+        {
+          "w": "colors",
+          "s": 691,
+          "e": 700
+        },
+        {
+          "w": "and",
+          "s": 700,
+          "e": 707
+        },
+        {
+          "w": "repetitive",
+          "s": 707,
+          "e": 717
+        },
+        {
+          "w": "compositions.",
+          "s": 717,
+          "e": 731
+        },
+        {
+          "w": "Plus,",
+          "s": 749,
+          "e": 764
+        },
+        {
+          "w": "running",
+          "s": 769,
+          "e": 775
+        },
+        {
+          "w": "both",
+          "s": 775,
+          "e": 782
+        },
+        {
+          "w": "passes",
+          "s": 782,
+          "e": 793
+        },
+        {
+          "w": "doubles",
+          "s": 793,
+          "e": 805
+        },
+        {
+          "w": "the",
+          "s": 805,
+          "e": 809
+        },
+        {
+          "w": "compute",
+          "s": 809,
+          "e": 815
+        },
+        {
+          "w": "cost",
+          "s": 815,
+          "e": 824
+        },
+        {
+          "w": "at",
+          "s": 824,
+          "e": 830
+        },
+        {
+          "w": "every",
+          "s": 830,
+          "e": 835
+        },
+        {
+          "w": "step,",
+          "s": 835,
+          "e": 843
+        },
+        {
+          "w": "unless",
+          "s": 843,
+          "e": 854
+        },
+        {
+          "w": "you",
+          "s": 854,
+          "e": 860
+        },
+        {
+          "w": "distill",
+          "s": 860,
+          "e": 867
+        },
+        {
+          "w": "the",
+          "s": 867,
+          "e": 873
+        },
+        {
+          "w": "guidance",
+          "s": 873,
+          "e": 880
+        },
+        {
+          "w": "away.",
+          "s": 880,
+          "e": 887
+        }
+      ]
+    },
+    {
+      "paragraph": 12,
+      "chapterId": "06-modern-evolution",
+      "startFrame": 9915,
+      "durationInFrames": 915,
+      "leadFrames": 15,
+      "voiceFrames": 891,
+      "audioFile": "voiceover/012.by-twenty-twenty.mp3",
+      "timingSource": "whisper",
+      "text": "By twenty twenty two, diffusion had conquered image quality and prompt control, yet two major ceilings remained. First, stepping through a thousand tiny stochastic updates was still brutally slow for real products. Deterministic implicit samplers changed that almost overnight. Researchers discovered you could keep the exact same trained weights and treat the reverse journey as a smooth deterministic path instead of a jittery random walk. Skipping directly across intervals cuts generation from a thousand steps down to twenty to fifty, making inference ten to fifty times faster.",
+      "words": [
+        {
+          "w": "By",
+          "s": 15,
+          "e": 22
+        },
+        {
+          "w": "twenty",
+          "s": 22,
+          "e": 26
+        },
+        {
+          "w": "twenty",
+          "s": 26,
+          "e": 30
+        },
+        {
+          "w": "two,",
+          "s": 30,
+          "e": 32
+        },
+        {
+          "w": "diffusion",
+          "s": 44,
+          "e": 50
+        },
+        {
+          "w": "had",
+          "s": 50,
+          "e": 62
+        },
+        {
+          "w": "conquered",
+          "s": 62,
+          "e": 71
+        },
+        {
+          "w": "image",
+          "s": 71,
+          "e": 79
+        },
+        {
+          "w": "quality",
+          "s": 79,
+          "e": 89
+        },
+        {
+          "w": "and",
+          "s": 89,
+          "e": 98
+        },
+        {
+          "w": "prompt",
+          "s": 98,
+          "e": 105
+        },
+        {
+          "w": "control,",
+          "s": 105,
+          "e": 116
+        },
+        {
+          "w": "yet",
+          "s": 123,
+          "e": 134
+        },
+        {
+          "w": "two",
+          "s": 134,
+          "e": 140
+        },
+        {
+          "w": "major",
+          "s": 140,
+          "e": 151
+        },
+        {
+          "w": "ceilings",
+          "s": 151,
+          "e": 166
+        },
+        {
+          "w": "remained.",
+          "s": 166,
+          "e": 173
+        },
+        {
+          "w": "First,",
+          "s": 188,
+          "e": 200
+        },
+        {
+          "w": "stepping",
+          "s": 206,
+          "e": 217
+        },
+        {
+          "w": "through",
+          "s": 217,
+          "e": 224
+        },
+        {
+          "w": "a",
+          "s": 224,
+          "e": 226
+        },
+        {
+          "w": "thousand",
+          "s": 226,
+          "e": 235
+        },
+        {
+          "w": "tiny",
+          "s": 235,
+          "e": 244
+        },
+        {
+          "w": "stochastic",
+          "s": 244,
+          "e": 262
+        },
+        {
+          "w": "updates",
+          "s": 262,
+          "e": 272
+        },
+        {
+          "w": "was",
+          "s": 272,
+          "e": 281
+        },
+        {
+          "w": "still",
+          "s": 281,
+          "e": 288
+        },
+        {
+          "w": "brutally",
+          "s": 288,
+          "e": 300
+        },
+        {
+          "w": "slow",
+          "s": 300,
+          "e": 311
+        },
+        {
+          "w": "for",
+          "s": 311,
+          "e": 320
+        },
+        {
+          "w": "real",
+          "s": 320,
+          "e": 325
+        },
+        {
+          "w": "products.",
+          "s": 325,
+          "e": 337
+        },
+        {
+          "w": "Deterministic",
+          "s": 352,
+          "e": 370
+        },
+        {
+          "w": "implicit",
+          "s": 372,
+          "e": 380
+        },
+        {
+          "w": "samplers",
+          "s": 380,
+          "e": 399
+        },
+        {
+          "w": "changed",
+          "s": 399,
+          "e": 409
+        },
+        {
+          "w": "that",
+          "s": 409,
+          "e": 416
+        },
+        {
+          "w": "almost",
+          "s": 416,
+          "e": 422
+        },
+        {
+          "w": "overnight.",
+          "s": 422,
+          "e": 435
+        },
+        {
+          "w": "Researchers",
+          "s": 447,
+          "e": 465
+        },
+        {
+          "w": "discovered",
+          "s": 465,
+          "e": 481
+        },
+        {
+          "w": "you",
+          "s": 481,
+          "e": 488
+        },
+        {
+          "w": "could",
+          "s": 488,
+          "e": 491
+        },
+        {
+          "w": "keep",
+          "s": 491,
+          "e": 497
+        },
+        {
+          "w": "the",
+          "s": 497,
+          "e": 502
+        },
+        {
+          "w": "exact",
+          "s": 502,
+          "e": 508
+        },
+        {
+          "w": "same",
+          "s": 508,
+          "e": 517
+        },
+        {
+          "w": "trained",
+          "s": 517,
+          "e": 527
+        },
+        {
+          "w": "weights",
+          "s": 527,
+          "e": 537
+        },
+        {
+          "w": "and",
+          "s": 537,
+          "e": 544
+        },
+        {
+          "w": "treat",
+          "s": 544,
+          "e": 548
+        },
+        {
+          "w": "the",
+          "s": 548,
+          "e": 553
+        },
+        {
+          "w": "reverse",
+          "s": 553,
+          "e": 559
+        },
+        {
+          "w": "journey",
+          "s": 559,
+          "e": 571
+        },
+        {
+          "w": "as",
+          "s": 571,
+          "e": 578
+        },
+        {
+          "w": "a",
+          "s": 578,
+          "e": 581
+        },
+        {
+          "w": "smooth",
+          "s": 581,
+          "e": 589
+        },
+        {
+          "w": "deterministic",
+          "s": 592,
+          "e": 607
+        },
+        {
+          "w": "path",
+          "s": 607,
+          "e": 615
+        },
+        {
+          "w": "instead",
+          "s": 615,
+          "e": 627
+        },
+        {
+          "w": "of",
+          "s": 627,
+          "e": 633
+        },
+        {
+          "w": "a",
+          "s": 633,
+          "e": 635
+        },
+        {
+          "w": "jittery",
+          "s": 635,
+          "e": 646
+        },
+        {
+          "w": "random",
+          "s": 646,
+          "e": 652
+        },
+        {
+          "w": "walk.",
+          "s": 652,
+          "e": 663
+        },
+        {
+          "w": "Skipping",
+          "s": 680,
+          "e": 698
+        },
+        {
+          "w": "directly",
+          "s": 698,
+          "e": 704
+        },
+        {
+          "w": "across",
+          "s": 704,
+          "e": 718
+        },
+        {
+          "w": "intervals",
+          "s": 718,
+          "e": 729
+        },
+        {
+          "w": "cuts",
+          "s": 729,
+          "e": 740
+        },
+        {
+          "w": "generation",
+          "s": 740,
+          "e": 751
+        },
+        {
+          "w": "from",
+          "s": 751,
+          "e": 764
+        },
+        {
+          "w": "a",
+          "s": 764,
+          "e": 767
+        },
+        {
+          "w": "thousand",
+          "s": 767,
+          "e": 775
+        },
+        {
+          "w": "steps",
+          "s": 775,
+          "e": 784
+        },
+        {
+          "w": "down",
+          "s": 784,
+          "e": 795
+        },
+        {
+          "w": "to",
+          "s": 795,
+          "e": 802
+        },
+        {
+          "w": "twenty",
+          "s": 802,
+          "e": 811
+        },
+        {
+          "w": "to",
+          "s": 811,
+          "e": 815
+        },
+        {
+          "w": "fifty,",
+          "s": 815,
+          "e": 824
+        },
+        {
+          "w": "making",
+          "s": 829,
+          "e": 841
+        },
+        {
+          "w": "inference",
+          "s": 841,
+          "e": 852
+        },
+        {
+          "w": "ten",
+          "s": 852,
+          "e": 862
+        },
+        {
+          "w": "to",
+          "s": 862,
+          "e": 866
+        },
+        {
+          "w": "fifty",
+          "s": 866,
+          "e": 872
+        },
+        {
+          "w": "times",
+          "s": 872,
+          "e": 880
+        },
+        {
+          "w": "faster.",
+          "s": 880,
+          "e": 896
+        }
+      ]
+    },
+    {
+      "paragraph": 13,
+      "chapterId": "06-modern-evolution",
+      "startFrame": 10830,
+      "durationInFrames": 858,
+      "leadFrames": 15,
+      "voiceFrames": 834,
+      "audioFile": "voiceover/013.the-second-ceiling.mp3",
+      "timingSource": "whisper",
+      "text": "The second ceiling was the backbone architecture itself. Early diffusion relied on convolutional U nets, which struggled to scale predictably when engineers threw more parameters and compute at them. In twenty twenty three, researchers replaced the entire U net with a Vision Transformer operating directly on latent patches. Just like large language models, these networks followed clean scaling laws, pushing the Image Net error score down to two point two seven. That design now powers frontier systems from Sora to Stable Diffusion and Flux.",
+      "words": [
+        {
+          "w": "The",
+          "s": 15,
+          "e": 23
+        },
+        {
+          "w": "second",
+          "s": 23,
+          "e": 30
+        },
+        {
+          "w": "ceiling",
+          "s": 30,
+          "e": 38
+        },
+        {
+          "w": "was",
+          "s": 38,
+          "e": 45
+        },
+        {
+          "w": "the",
+          "s": 45,
+          "e": 49
+        },
+        {
+          "w": "backbone",
+          "s": 49,
+          "e": 57
+        },
+        {
+          "w": "architecture",
+          "s": 57,
+          "e": 68
+        },
+        {
+          "w": "itself.",
+          "s": 68,
+          "e": 84
+        },
+        {
+          "w": "Early",
+          "s": 102,
+          "e": 119
+        },
+        {
+          "w": "diffusion",
+          "s": 119,
+          "e": 127
+        },
+        {
+          "w": "relied",
+          "s": 127,
+          "e": 139
+        },
+        {
+          "w": "on",
+          "s": 139,
+          "e": 147
+        },
+        {
+          "w": "convolutional",
+          "s": 147,
+          "e": 169
+        },
+        {
+          "w": "U",
+          "s": 169,
+          "e": 173
+        },
+        {
+          "w": "nets,",
+          "s": 173,
+          "e": 180
+        },
+        {
+          "w": "which",
+          "s": 185,
+          "e": 193
+        },
+        {
+          "w": "struggled",
+          "s": 193,
+          "e": 203
+        },
+        {
+          "w": "to",
+          "s": 203,
+          "e": 207
+        },
+        {
+          "w": "scale",
+          "s": 207,
+          "e": 215
+        },
+        {
+          "w": "predictably",
+          "s": 215,
+          "e": 232
+        },
+        {
+          "w": "when",
+          "s": 232,
+          "e": 236
+        },
+        {
+          "w": "engineers",
+          "s": 236,
+          "e": 246
+        },
+        {
+          "w": "threw",
+          "s": 246,
+          "e": 254
+        },
+        {
+          "w": "more",
+          "s": 254,
+          "e": 260
+        },
+        {
+          "w": "parameters",
+          "s": 260,
+          "e": 273
+        },
+        {
+          "w": "and",
+          "s": 273,
+          "e": 280
+        },
+        {
+          "w": "compute",
+          "s": 280,
+          "e": 288
+        },
+        {
+          "w": "at",
+          "s": 288,
+          "e": 290
+        },
+        {
+          "w": "them.",
+          "s": 290,
+          "e": 296
+        },
+        {
+          "w": "In",
+          "s": 307,
+          "e": 324
+        },
+        {
+          "w": "twenty",
+          "s": 324,
+          "e": 329
+        },
+        {
+          "w": "twenty",
+          "s": 329,
+          "e": 334
+        },
+        {
+          "w": "three,",
+          "s": 334,
+          "e": 337
+        },
+        {
+          "w": "researchers",
+          "s": 349,
+          "e": 362
+        },
+        {
+          "w": "replaced",
+          "s": 362,
+          "e": 376
+        },
+        {
+          "w": "the",
+          "s": 376,
+          "e": 383
+        },
+        {
+          "w": "entire",
+          "s": 383,
+          "e": 391
+        },
+        {
+          "w": "U",
+          "s": 391,
+          "e": 400
+        },
+        {
+          "w": "net",
+          "s": 400,
+          "e": 404
+        },
+        {
+          "w": "with",
+          "s": 404,
+          "e": 409
+        },
+        {
+          "w": "a",
+          "s": 409,
+          "e": 412
+        },
+        {
+          "w": "Vision",
+          "s": 412,
+          "e": 419
+        },
+        {
+          "w": "Transformer",
+          "s": 419,
+          "e": 431
+        },
+        {
+          "w": "operating",
+          "s": 431,
+          "e": 444
+        },
+        {
+          "w": "directly",
+          "s": 444,
+          "e": 457
+        },
+        {
+          "w": "on",
+          "s": 457,
+          "e": 466
+        },
+        {
+          "w": "latent",
+          "s": 466,
+          "e": 471
+        },
+        {
+          "w": "patches.",
+          "s": 471,
+          "e": 482
+        },
+        {
+          "w": "Just",
+          "s": 499,
+          "e": 512
+        },
+        {
+          "w": "like",
+          "s": 512,
+          "e": 517
+        },
+        {
+          "w": "large",
+          "s": 517,
+          "e": 524
+        },
+        {
+          "w": "language",
+          "s": 524,
+          "e": 533
+        },
+        {
+          "w": "models,",
+          "s": 533,
+          "e": 541
+        },
+        {
+          "w": "these",
+          "s": 550,
+          "e": 556
+        },
+        {
+          "w": "networks",
+          "s": 556,
+          "e": 564
+        },
+        {
+          "w": "followed",
+          "s": 564,
+          "e": 575
+        },
+        {
+          "w": "clean",
+          "s": 575,
+          "e": 582
+        },
+        {
+          "w": "scaling",
+          "s": 582,
+          "e": 591
+        },
+        {
+          "w": "laws,",
+          "s": 591,
+          "e": 601
+        },
+        {
+          "w": "pushing",
+          "s": 608,
+          "e": 617
+        },
+        {
+          "w": "the",
+          "s": 617,
+          "e": 622
+        },
+        {
+          "w": "Image",
+          "s": 622,
+          "e": 629
+        },
+        {
+          "w": "Net",
+          "s": 629,
+          "e": 634
+        },
+        {
+          "w": "error",
+          "s": 634,
+          "e": 645
+        },
+        {
+          "w": "score",
+          "s": 645,
+          "e": 650
+        },
+        {
+          "w": "down",
+          "s": 650,
+          "e": 660
+        },
+        {
+          "w": "to",
+          "s": 660,
+          "e": 665
+        },
+        {
+          "w": "two",
+          "s": 665,
+          "e": 669
+        },
+        {
+          "w": "point",
+          "s": 669,
+          "e": 681
+        },
+        {
+          "w": "two",
+          "s": 681,
+          "e": 683
+        },
+        {
+          "w": "seven.",
+          "s": 683,
+          "e": 685
+        },
+        {
+          "w": "That",
+          "s": 703,
+          "e": 720
+        },
+        {
+          "w": "design",
+          "s": 720,
+          "e": 727
+        },
+        {
+          "w": "now",
+          "s": 727,
+          "e": 734
+        },
+        {
+          "w": "powers",
+          "s": 734,
+          "e": 746
+        },
+        {
+          "w": "frontier",
+          "s": 746,
+          "e": 754
+        },
+        {
+          "w": "systems",
+          "s": 754,
+          "e": 769
+        },
+        {
+          "w": "from",
+          "s": 769,
+          "e": 776
+        },
+        {
+          "w": "Sora",
+          "s": 776,
+          "e": 784
+        },
+        {
+          "w": "to",
+          "s": 784,
+          "e": 790
+        },
+        {
+          "w": "Stable",
+          "s": 790,
+          "e": 799
+        },
+        {
+          "w": "Diffusion",
+          "s": 799,
+          "e": 808
+        },
+        {
+          "w": "and",
+          "s": 808,
+          "e": 820
+        },
+        {
+          "w": "Flux.",
+          "s": 820,
+          "e": 827
+        }
+      ]
+    },
+    {
+      "paragraph": 14,
+      "chapterId": "06-modern-evolution",
+      "startFrame": 11688,
+      "durationInFrames": 921,
+      "leadFrames": 15,
+      "voiceFrames": 897,
+      "audioFile": "voiceover/014.the-final-leap.mp3",
+      "timingSource": "whisper",
+      "text": "The final leap reshaped the geometry of generation itself. Classic diffusion guides samples along a twisting, curved trajectory from noise to data, which forces solvers to take small careful steps so they do not veer off course. Flow matching and rectified flow replace that winding road with a straight line connecting random noise directly to the target image. Instead of predicting noisy increments, the transformer predicts a steady velocity vector along that direct route, delivering sharp high resolution generations in roughly twenty steps, or even fewer once distilled.",
+      "words": [
+        {
+          "w": "The",
+          "s": 15,
+          "e": 23
+        },
+        {
+          "w": "final",
+          "s": 23,
+          "e": 31
+        },
+        {
+          "w": "leap",
+          "s": 31,
+          "e": 38
+        },
+        {
+          "w": "reshaped",
+          "s": 38,
+          "e": 55
+        },
+        {
+          "w": "the",
+          "s": 55,
+          "e": 60
+        },
+        {
+          "w": "geometry",
+          "s": 60,
+          "e": 69
+        },
+        {
+          "w": "of",
+          "s": 69,
+          "e": 78
+        },
+        {
+          "w": "generation",
+          "s": 78,
+          "e": 86
+        },
+        {
+          "w": "itself.",
+          "s": 86,
+          "e": 101
+        },
+        {
+          "w": "Classic",
+          "s": 118,
+          "e": 131
+        },
+        {
+          "w": "diffusion",
+          "s": 131,
+          "e": 139
+        },
+        {
+          "w": "guides",
+          "s": 139,
+          "e": 152
+        },
+        {
+          "w": "samples",
+          "s": 152,
+          "e": 167
+        },
+        {
+          "w": "along",
+          "s": 167,
+          "e": 175
+        },
+        {
+          "w": "a",
+          "s": 175,
+          "e": 180
+        },
+        {
+          "w": "twisting,",
+          "s": 180,
+          "e": 190
+        },
+        {
+          "w": "curved",
           "s": 196,
-          "e": 198
+          "e": 204
+        },
+        {
+          "w": "trajectory",
+          "s": 204,
+          "e": 221
+        },
+        {
+          "w": "from",
+          "s": 221,
+          "e": 231
+        },
+        {
+          "w": "noise",
+          "s": 231,
+          "e": 240
+        },
+        {
+          "w": "to",
+          "s": 240,
+          "e": 249
+        },
+        {
+          "w": "data,",
+          "s": 249,
+          "e": 257
+        },
+        {
+          "w": "which",
+          "s": 261,
+          "e": 272
+        },
+        {
+          "w": "forces",
+          "s": 272,
+          "e": 282
+        },
+        {
+          "w": "solvers",
+          "s": 282,
+          "e": 296
+        },
+        {
+          "w": "to",
+          "s": 296,
+          "e": 301
+        },
+        {
+          "w": "take",
+          "s": 301,
+          "e": 307
+        },
+        {
+          "w": "small",
+          "s": 307,
+          "e": 315
+        },
+        {
+          "w": "careful",
+          "s": 318,
+          "e": 326
+        },
+        {
+          "w": "steps",
+          "s": 326,
+          "e": 335
+        },
+        {
+          "w": "so",
+          "s": 335,
+          "e": 349
+        },
+        {
+          "w": "they",
+          "s": 349,
+          "e": 352
+        },
+        {
+          "w": "do",
+          "s": 352,
+          "e": 354
+        },
+        {
+          "w": "not",
+          "s": 354,
+          "e": 360
+        },
+        {
+          "w": "veer",
+          "s": 360,
+          "e": 365
+        },
+        {
+          "w": "off",
+          "s": 365,
+          "e": 370
+        },
+        {
+          "w": "course.",
+          "s": 370,
+          "e": 377
+        },
+        {
+          "w": "Flow",
+          "s": 401,
+          "e": 409
+        },
+        {
+          "w": "matching",
+          "s": 409,
+          "e": 415
+        },
+        {
+          "w": "and",
+          "s": 415,
+          "e": 428
+        },
+        {
+          "w": "rectified",
+          "s": 428,
+          "e": 440
+        },
+        {
+          "w": "flow",
+          "s": 440,
+          "e": 449
+        },
+        {
+          "w": "replace",
+          "s": 449,
+          "e": 466
+        },
+        {
+          "w": "that",
+          "s": 466,
+          "e": 475
+        },
+        {
+          "w": "winding",
+          "s": 475,
+          "e": 482
+        },
+        {
+          "w": "road",
+          "s": 482,
+          "e": 491
+        },
+        {
+          "w": "with",
+          "s": 491,
+          "e": 499
+        },
+        {
+          "w": "a",
+          "s": 499,
+          "e": 501
+        },
+        {
+          "w": "straight",
+          "s": 501,
+          "e": 507
+        },
+        {
+          "w": "line",
+          "s": 507,
+          "e": 514
+        },
+        {
+          "w": "connecting",
+          "s": 514,
+          "e": 523
+        },
+        {
+          "w": "random",
+          "s": 523,
+          "e": 535
+        },
+        {
+          "w": "noise",
+          "s": 535,
+          "e": 546
+        },
+        {
+          "w": "directly",
+          "s": 546,
+          "e": 556
+        },
+        {
+          "w": "to",
+          "s": 556,
+          "e": 563
+        },
+        {
+          "w": "the",
+          "s": 563,
+          "e": 566
+        },
+        {
+          "w": "target",
+          "s": 566,
+          "e": 572
+        },
+        {
+          "w": "image.",
+          "s": 572,
+          "e": 581
+        },
+        {
+          "w": "Instead",
+          "s": 592,
+          "e": 608
+        },
+        {
+          "w": "of",
+          "s": 608,
+          "e": 614
+        },
+        {
+          "w": "predicting",
+          "s": 614,
+          "e": 621
+        },
+        {
+          "w": "noisy",
+          "s": 621,
+          "e": 630
+        },
+        {
+          "w": "increments,",
+          "s": 630,
+          "e": 647
+        },
+        {
+          "w": "the",
+          "s": 652,
+          "e": 658
+        },
+        {
+          "w": "transformer",
+          "s": 658,
+          "e": 670
+        },
+        {
+          "w": "predicts",
+          "s": 670,
+          "e": 686
+        },
+        {
+          "w": "a",
+          "s": 686,
+          "e": 688
+        },
+        {
+          "w": "steady",
+          "s": 688,
+          "e": 697
+        },
+        {
+          "w": "velocity",
+          "s": 697,
+          "e": 704
+        },
+        {
+          "w": "vector",
+          "s": 704,
+          "e": 717
+        },
+        {
+          "w": "along",
+          "s": 717,
+          "e": 728
+        },
+        {
+          "w": "that",
+          "s": 728,
+          "e": 736
+        },
+        {
+          "w": "direct",
+          "s": 736,
+          "e": 742
+        },
+        {
+          "w": "route,",
+          "s": 742,
+          "e": 750
+        },
+        {
+          "w": "delivering",
+          "s": 755,
+          "e": 766
+        },
+        {
+          "w": "sharp",
+          "s": 766,
+          "e": 779
+        },
+        {
+          "w": "high",
+          "s": 779,
+          "e": 787
+        },
+        {
+          "w": "resolution",
+          "s": 787,
+          "e": 799
+        },
+        {
+          "w": "generations",
+          "s": 799,
+          "e": 812
+        },
+        {
+          "w": "in",
+          "s": 812,
+          "e": 826
+        },
+        {
+          "w": "roughly",
+          "s": 826,
+          "e": 830
+        },
+        {
+          "w": "twenty",
+          "s": 830,
+          "e": 840
+        },
+        {
+          "w": "steps,",
+          "s": 840,
+          "e": 851
+        },
+        {
+          "w": "or",
+          "s": 855,
+          "e": 862
+        },
+        {
+          "w": "even",
+          "s": 862,
+          "e": 868
+        },
+        {
+          "w": "fewer",
+          "s": 868,
+          "e": 877
+        },
+        {
+          "w": "once",
+          "s": 877,
+          "e": 883
+        },
+        {
+          "w": "distilled.",
+          "s": 883,
+          "e": 898
+        }
+      ]
+    },
+    {
+      "paragraph": 15,
+      "chapterId": "07-beyond-images",
+      "startFrame": 12627,
+      "durationInFrames": 953,
+      "leadFrames": 15,
+      "voiceFrames": 929,
+      "audioFile": "voiceover/015.once-you-see.mp3",
+      "timingSource": "whisper",
+      "text": "Once you see diffusion as iterative denoising over patches or coordinates, something remarkable happens. Nothing in the math requires flat photographs. Swap flat image patches for three dimensional spacetime cubes of frames, and the exact same transformer architecture generates coherent video in models like Sora and Veo. Replace pixels with raw spatial atomic coordinates, and you get Alpha Fold three, which denoises clouds of atoms directly to predict how proteins, genetic strands, and drug molecules dock together with stunning precision.",
+      "words": [
+        {
+          "w": "Once",
+          "s": 15,
+          "e": 25
+        },
+        {
+          "w": "you",
+          "s": 25,
+          "e": 29
+        },
+        {
+          "w": "see",
+          "s": 29,
+          "e": 35
+        },
+        {
+          "w": "diffusion",
+          "s": 35,
+          "e": 44
+        },
+        {
+          "w": "as",
+          "s": 44,
+          "e": 56
+        },
+        {
+          "w": "iterative",
+          "s": 56,
+          "e": 70
+        },
+        {
+          "w": "denoising",
+          "s": 70,
+          "e": 85
+        },
+        {
+          "w": "over",
+          "s": 85,
+          "e": 97
+        },
+        {
+          "w": "patches",
+          "s": 97,
+          "e": 108
+        },
+        {
+          "w": "or",
+          "s": 108,
+          "e": 118
+        },
+        {
+          "w": "coordinates,",
+          "s": 118,
+          "e": 131
+        },
+        {
+          "w": "something",
+          "s": 140,
+          "e": 158
+        },
+        {
+          "w": "remarkable",
+          "s": 158,
+          "e": 170
+        },
+        {
+          "w": "happens.",
+          "s": 170,
+          "e": 183
+        },
+        {
+          "w": "Nothing",
+          "s": 205,
+          "e": 224
+        },
+        {
+          "w": "in",
+          "s": 224,
+          "e": 229
+        },
+        {
+          "w": "the",
+          "s": 229,
+          "e": 231
+        },
+        {
+          "w": "math",
+          "s": 231,
+          "e": 238
+        },
+        {
+          "w": "requires",
+          "s": 238,
+          "e": 250
+        },
+        {
+          "w": "flat",
+          "s": 250,
+          "e": 262
+        },
+        {
+          "w": "photographs.",
+          "s": 262,
+          "e": 275
+        },
+        {
+          "w": "Swap",
+          "s": 289,
+          "e": 308
+        },
+        {
+          "w": "flat",
+          "s": 308,
+          "e": 315
+        },
+        {
+          "w": "image",
+          "s": 315,
+          "e": 323
+        },
+        {
+          "w": "patches",
+          "s": 323,
+          "e": 333
+        },
+        {
+          "w": "for",
+          "s": 333,
+          "e": 346
+        },
+        {
+          "w": "three",
+          "s": 346,
+          "e": 353
+        },
+        {
+          "w": "dimensional",
+          "s": 353,
+          "e": 362
+        },
+        {
+          "w": "spacetime",
+          "s": 362,
+          "e": 378
+        },
+        {
+          "w": "cubes",
+          "s": 378,
+          "e": 388
+        },
+        {
+          "w": "of",
+          "s": 388,
+          "e": 395
+        },
+        {
+          "w": "frames,",
+          "s": 395,
+          "e": 403
+        },
+        {
+          "w": "and",
+          "s": 412,
+          "e": 425
+        },
+        {
+          "w": "the",
+          "s": 425,
+          "e": 427
+        },
+        {
+          "w": "exact",
+          "s": 427,
+          "e": 435
+        },
+        {
+          "w": "same",
+          "s": 435,
+          "e": 445
+        },
+        {
+          "w": "transformer",
+          "s": 445,
+          "e": 459
+        },
+        {
+          "w": "architecture",
+          "s": 459,
+          "e": 471
+        },
+        {
+          "w": "generates",
+          "s": 471,
+          "e": 490
+        },
+        {
+          "w": "coherent",
+          "s": 490,
+          "e": 502
+        },
+        {
+          "w": "video",
+          "s": 502,
+          "e": 513
+        },
+        {
+          "w": "in",
+          "s": 513,
+          "e": 524
+        },
+        {
+          "w": "models",
+          "s": 524,
+          "e": 532
+        },
+        {
+          "w": "like",
+          "s": 532,
+          "e": 541
+        },
+        {
+          "w": "Sora",
+          "s": 541,
+          "e": 549
+        },
+        {
+          "w": "and",
+          "s": 549,
+          "e": 554
+        },
+        {
+          "w": "Veo.",
+          "s": 554,
+          "e": 563
+        },
+        {
+          "w": "Replace",
+          "s": 584,
+          "e": 603
+        },
+        {
+          "w": "pixels",
+          "s": 603,
+          "e": 614
+        },
+        {
+          "w": "with",
+          "s": 614,
+          "e": 621
+        },
+        {
+          "w": "raw",
+          "s": 621,
+          "e": 627
+        },
+        {
+          "w": "spatial",
+          "s": 627,
+          "e": 637
+        },
+        {
+          "w": "atomic",
+          "s": 637,
+          "e": 647
+        },
+        {
+          "w": "coordinates,",
+          "s": 647,
+          "e": 664
+        },
+        {
+          "w": "and",
+          "s": 664,
+          "e": 678
+        },
+        {
+          "w": "you",
+          "s": 678,
+          "e": 682
+        },
+        {
+          "w": "get",
+          "s": 682,
+          "e": 687
+        },
+        {
+          "w": "Alpha",
+          "s": 687,
+          "e": 695
+        },
+        {
+          "w": "Fold",
+          "s": 695,
+          "e": 701
+        },
+        {
+          "w": "three,",
+          "s": 701,
+          "e": 707
+        },
+        {
+          "w": "which",
+          "s": 714,
+          "e": 729
+        },
+        {
+          "w": "denoises",
+          "s": 729,
+          "e": 741
+        },
+        {
+          "w": "clouds",
+          "s": 741,
+          "e": 749
+        },
+        {
+          "w": "of",
+          "s": 749,
+          "e": 757
+        },
+        {
+          "w": "atoms",
+          "s": 757,
+          "e": 764
+        },
+        {
+          "w": "directly",
+          "s": 764,
+          "e": 774
+        },
+        {
+          "w": "to",
+          "s": 774,
+          "e": 788
+        },
+        {
+          "w": "predict",
+          "s": 788,
+          "e": 793
+        },
+        {
+          "w": "how",
+          "s": 793,
+          "e": 800
+        },
+        {
+          "w": "proteins,",
+          "s": 800,
+          "e": 813
+        },
+        {
+          "w": "genetic",
+          "s": 821,
+          "e": 827
+        },
+        {
+          "w": "strands,",
+          "s": 827,
+          "e": 838
+        },
+        {
+          "w": "and",
+          "s": 838,
+          "e": 848
+        },
+        {
+          "w": "drug",
+          "s": 848,
+          "e": 854
+        },
+        {
+          "w": "molecules",
+          "s": 854,
+          "e": 868
+        },
+        {
+          "w": "dock",
+          "s": 868,
+          "e": 887
+        },
+        {
+          "w": "together",
+          "s": 887,
+          "e": 894
+        },
+        {
+          "w": "with",
+          "s": 894,
+          "e": 902
+        },
+        {
+          "w": "stunning",
+          "s": 902,
+          "e": 911
+        },
+        {
+          "w": "precision.",
+          "s": 911,
+          "e": 920
+        }
+      ]
+    },
+    {
+      "paragraph": 16,
+      "chapterId": "07-beyond-images",
+      "startFrame": 13580,
+      "durationInFrames": 687,
+      "leadFrames": 15,
+      "voiceFrames": 663,
+      "audioFile": "voiceover/016.researchers-are-even.mp3",
+      "timingSource": "whisper",
+      "text": "Researchers are even pushing this principle into language itself. Instead of predicting text strictly from left to right one token at a time, discrete diffusion language models start with masked sequences and refine entire blocks of words in parallel. What began as a thermodynamics curiosity for noisy images has quietly evolved into a universal engine for generating continuous and structured worlds.",
+      "words": [
+        {
+          "w": "Researchers",
+          "s": 15,
+          "e": 32
+        },
+        {
+          "w": "are",
+          "s": 32,
+          "e": 38
+        },
+        {
+          "w": "even",
+          "s": 38,
+          "e": 44
+        },
+        {
+          "w": "pushing",
+          "s": 44,
+          "e": 53
+        },
+        {
+          "w": "this",
+          "s": 53,
+          "e": 58
+        },
+        {
+          "w": "principle",
+          "s": 58,
+          "e": 69
+        },
+        {
+          "w": "into",
+          "s": 69,
+          "e": 81
+        },
+        {
+          "w": "language",
+          "s": 81,
+          "e": 92
+        },
+        {
+          "w": "itself.",
+          "s": 92,
+          "e": 102
+        },
+        {
+          "w": "Instead",
+          "s": 115,
+          "e": 133
+        },
+        {
+          "w": "of",
+          "s": 133,
+          "e": 137
+        },
+        {
+          "w": "predicting",
+          "s": 137,
+          "e": 145
+        },
+        {
+          "w": "text",
+          "s": 145,
+          "e": 159
+        },
+        {
+          "w": "strictly",
+          "s": 159,
+          "e": 172
+        },
+        {
+          "w": "from",
+          "s": 172,
+          "e": 181
+        },
+        {
+          "w": "left",
+          "s": 181,
+          "e": 187
+        },
+        {
+          "w": "to",
+          "s": 187,
+          "e": 193
+        },
+        {
+          "w": "right",
+          "s": 193,
+          "e": 199
+        },
+        {
+          "w": "one",
+          "s": 200,
+          "e": 205
+        },
+        {
+          "w": "token",
+          "s": 205,
+          "e": 214
+        },
+        {
+          "w": "at",
+          "s": 214,
+          "e": 220
+        },
+        {
+          "w": "a",
+          "s": 220,
+          "e": 223
+        },
+        {
+          "w": "time,",
+          "s": 223,
+          "e": 230
+        },
+        {
+          "w": "discrete",
+          "s": 236,
+          "e": 254
+        },
+        {
+          "w": "diffusion",
+          "s": 254,
+          "e": 262
+        },
+        {
+          "w": "language",
+          "s": 262,
+          "e": 274
+        },
+        {
+          "w": "models",
+          "s": 274,
+          "e": 287
+        },
+        {
+          "w": "start",
+          "s": 287,
+          "e": 297
+        },
+        {
+          "w": "with",
+          "s": 297,
+          "e": 304
+        },
+        {
+          "w": "masked",
+          "s": 304,
+          "e": 314
+        },
+        {
+          "w": "sequences",
+          "s": 314,
+          "e": 329
+        },
+        {
+          "w": "and",
+          "s": 329,
+          "e": 343
+        },
+        {
+          "w": "refine",
+          "s": 343,
+          "e": 352
+        },
+        {
+          "w": "entire",
+          "s": 352,
+          "e": 364
+        },
+        {
+          "w": "blocks",
+          "s": 364,
+          "e": 376
+        },
+        {
+          "w": "of",
+          "s": 376,
+          "e": 383
+        },
+        {
+          "w": "words",
+          "s": 383,
+          "e": 390
+        },
+        {
+          "w": "in",
+          "s": 390,
+          "e": 395
+        },
+        {
+          "w": "parallel.",
+          "s": 395,
+          "e": 403
+        },
+        {
+          "w": "What",
+          "s": 424,
+          "e": 434
+        },
+        {
+          "w": "began",
+          "s": 434,
+          "e": 442
+        },
+        {
+          "w": "as",
+          "s": 442,
+          "e": 452
+        },
+        {
+          "w": "a",
+          "s": 452,
+          "e": 454
+        },
+        {
+          "w": "thermodynamics",
+          "s": 454,
+          "e": 472
+        },
+        {
+          "w": "curiosity",
+          "s": 472,
+          "e": 482
+        },
+        {
+          "w": "for",
+          "s": 482,
+          "e": 497
+        },
+        {
+          "w": "noisy",
+          "s": 497,
+          "e": 503
+        },
+        {
+          "w": "images",
+          "s": 503,
+          "e": 515
+        },
+        {
+          "w": "has",
+          "s": 515,
+          "e": 531
+        },
+        {
+          "w": "quietly",
+          "s": 531,
+          "e": 541
+        },
+        {
+          "w": "evolved",
+          "s": 541,
+          "e": 551
+        },
+        {
+          "w": "into",
+          "s": 551,
+          "e": 563
+        },
+        {
+          "w": "a",
+          "s": 563,
+          "e": 566
+        },
+        {
+          "w": "universal",
+          "s": 566,
+          "e": 575
+        },
+        {
+          "w": "engine",
+          "s": 575,
+          "e": 586
+        },
+        {
+          "w": "for",
+          "s": 586,
+          "e": 596
+        },
+        {
+          "w": "generating",
+          "s": 596,
+          "e": 607
+        },
+        {
+          "w": "continuous",
+          "s": 607,
+          "e": 620
+        },
+        {
+          "w": "and",
+          "s": 620,
+          "e": 635
+        },
+        {
+          "w": "structured",
+          "s": 635,
+          "e": 645
+        },
+        {
+          "w": "worlds.",
+          "s": 645,
+          "e": 659
+        }
+      ]
+    },
+    {
+      "paragraph": 17,
+      "chapterId": "08-recap-and-outro",
+      "startFrame": 14285,
+      "durationInFrames": 909,
+      "leadFrames": 15,
+      "voiceFrames": 885,
+      "audioFile": "voiceover/017.so-whenever-you.mp3",
+      "timingSource": "whisper",
+      "text": "So whenever you see a modern diffusion model turn static into something astonishing, remember the five layers working together underneath. To start, forward corruption builds clean training pairs in one jump. Next, predicting noise turns generation into stable uphill steps. Then, latent autoencoders shrink the workspace forty eight times over. After that, cross attention and classifier free guidance steer every step toward your prompt. Finally, diffusion transformers with straight flow matching cut the journey down to a handful of crisp passes.",
+      "words": [
+        {
+          "w": "So",
+          "s": 15,
+          "e": 24
+        },
+        {
+          "w": "whenever",
+          "s": 24,
+          "e": 29
+        },
+        {
+          "w": "you",
+          "s": 29,
+          "e": 34
+        },
+        {
+          "w": "see",
+          "s": 34,
+          "e": 40
+        },
+        {
+          "w": "a",
+          "s": 40,
+          "e": 42
+        },
+        {
+          "w": "modern",
+          "s": 42,
+          "e": 50
+        },
+        {
+          "w": "diffusion",
+          "s": 50,
+          "e": 59
+        },
+        {
+          "w": "model",
+          "s": 59,
+          "e": 70
+        },
+        {
+          "w": "turn",
+          "s": 70,
+          "e": 80
+        },
+        {
+          "w": "static",
+          "s": 80,
+          "e": 94
+        },
+        {
+          "w": "into",
+          "s": 94,
+          "e": 101
+        },
+        {
+          "w": "something",
+          "s": 101,
+          "e": 107
+        },
+        {
+          "w": "astonishing,",
+          "s": 107,
+          "e": 122
+        },
+        {
+          "w": "remember",
+          "s": 131,
+          "e": 142
+        },
+        {
+          "w": "the",
+          "s": 142,
+          "e": 150
+        },
+        {
+          "w": "five",
+          "s": 150,
+          "e": 155
+        },
+        {
+          "w": "layers",
+          "s": 155,
+          "e": 164
+        },
+        {
+          "w": "working",
+          "s": 164,
+          "e": 172
+        },
+        {
+          "w": "together",
+          "s": 172,
+          "e": 182
+        },
+        {
+          "w": "underneath.",
+          "s": 182,
+          "e": 193
+        },
+        {
+          "w": "To",
+          "s": 206,
+          "e": 219
+        },
+        {
+          "w": "start,",
+          "s": 219,
+          "e": 227
+        },
+        {
+          "w": "forward",
+          "s": 233,
+          "e": 244
+        },
+        {
+          "w": "corruption",
+          "s": 244,
+          "e": 256
+        },
+        {
+          "w": "builds",
+          "s": 256,
+          "e": 266
+        },
+        {
+          "w": "clean",
+          "s": 266,
+          "e": 275
+        },
+        {
+          "w": "training",
+          "s": 275,
+          "e": 286
+        },
+        {
+          "w": "pairs",
+          "s": 286,
+          "e": 295
+        },
+        {
+          "w": "in",
+          "s": 295,
+          "e": 304
+        },
+        {
+          "w": "one",
+          "s": 304,
+          "e": 309
+        },
+        {
+          "w": "jump.",
+          "s": 309,
+          "e": 318
+        },
+        {
+          "w": "Next,",
+          "s": 325,
+          "e": 343
+        },
+        {
+          "w": "predicting",
+          "s": 348,
+          "e": 358
+        },
+        {
+          "w": "noise",
+          "s": 358,
+          "e": 369
+        },
+        {
+          "w": "turns",
+          "s": 369,
+          "e": 378
+        },
+        {
+          "w": "generation",
+          "s": 378,
+          "e": 389
+        },
+        {
+          "w": "into",
+          "s": 389,
+          "e": 403
+        },
+        {
+          "w": "stable",
+          "s": 403,
+          "e": 413
+        },
+        {
+          "w": "uphill",
+          "s": 413,
+          "e": 424
+        },
+        {
+          "w": "steps.",
+          "s": 424,
+          "e": 434
+        },
+        {
+          "w": "Then,",
+          "s": 448,
+          "e": 466
+        },
+        {
+          "w": "latent",
+          "s": 470,
+          "e": 481
+        },
+        {
+          "w": "autoencoders",
+          "s": 481,
+          "e": 503
+        },
+        {
+          "w": "shrink",
+          "s": 503,
+          "e": 511
+        },
+        {
+          "w": "the",
+          "s": 511,
+          "e": 515
+        },
+        {
+          "w": "workspace",
+          "s": 515,
+          "e": 524
+        },
+        {
+          "w": "forty",
+          "s": 524,
+          "e": 534
+        },
+        {
+          "w": "eight",
+          "s": 534,
+          "e": 539
+        },
+        {
+          "w": "times",
+          "s": 539,
+          "e": 548
+        },
+        {
+          "w": "over.",
+          "s": 548,
+          "e": 559
+        },
+        {
+          "w": "After",
+          "s": 572,
+          "e": 590
+        },
+        {
+          "w": "that,",
+          "s": 590,
+          "e": 597
+        },
+        {
+          "w": "cross",
+          "s": 601,
+          "e": 607
+        },
+        {
+          "w": "attention",
+          "s": 607,
+          "e": 619
+        },
+        {
+          "w": "and",
+          "s": 619,
+          "e": 628
+        },
+        {
+          "w": "classifier",
+          "s": 628,
+          "e": 644
+        },
+        {
+          "w": "free",
+          "s": 644,
+          "e": 650
+        },
+        {
+          "w": "guidance",
+          "s": 650,
+          "e": 659
+        },
+        {
+          "w": "steer",
+          "s": 659,
+          "e": 671
+        },
+        {
+          "w": "every",
+          "s": 671,
+          "e": 680
+        },
+        {
+          "w": "step",
+          "s": 680,
+          "e": 690
+        },
+        {
+          "w": "toward",
+          "s": 690,
+          "e": 697
+        },
+        {
+          "w": "your",
+          "s": 697,
+          "e": 703
+        },
+        {
+          "w": "prompt.",
+          "s": 703,
+          "e": 710
+        },
+        {
+          "w": "Finally,",
+          "s": 726,
+          "e": 744
+        },
+        {
+          "w": "diffusion",
+          "s": 750,
+          "e": 758
+        },
+        {
+          "w": "transformers",
+          "s": 758,
+          "e": 782
+        },
+        {
+          "w": "with",
+          "s": 782,
+          "e": 786
+        },
+        {
+          "w": "straight",
+          "s": 786,
+          "e": 793
+        },
+        {
+          "w": "flow",
+          "s": 793,
+          "e": 800
+        },
+        {
+          "w": "matching",
+          "s": 800,
+          "e": 810
+        },
+        {
+          "w": "cut",
+          "s": 810,
+          "e": 820
+        },
+        {
+          "w": "the",
+          "s": 820,
+          "e": 824
+        },
+        {
+          "w": "journey",
+          "s": 824,
+          "e": 830
+        },
+        {
+          "w": "down",
+          "s": 830,
+          "e": 838
+        },
+        {
+          "w": "to",
+          "s": 838,
+          "e": 845
+        },
+        {
+          "w": "a",
+          "s": 845,
+          "e": 847
+        },
+        {
+          "w": "handful",
+          "s": 847,
+          "e": 856
+        },
+        {
+          "w": "of",
+          "s": 856,
+          "e": 862
+        },
+        {
+          "w": "crisp",
+          "s": 862,
+          "e": 869
+        },
+        {
+          "w": "passes.",
+          "s": 869,
+          "e": 879
+        }
+      ]
+    },
+    {
+      "paragraph": 18,
+      "chapterId": "08-recap-and-outro",
+      "startFrame": 15194,
+      "durationInFrames": 315,
+      "leadFrames": 15,
+      "voiceFrames": 291,
+      "audioFile": "voiceover/018.if-this-breakdown.mp3",
+      "timingSource": "whisper",
+      "text": "If this breakdown clicked for you, hit like, subscribe to Spokio Studio, and drop a comment with which part of the diffusion stack you want explored deeper. Thanks for watching, and see you in the next one.",
+      "words": [
+        {
+          "w": "If",
+          "s": 15,
+          "e": 24
+        },
+        {
+          "w": "this",
+          "s": 24,
+          "e": 27
+        },
+        {
+          "w": "breakdown",
+          "s": 27,
+          "e": 36
+        },
+        {
+          "w": "clicked",
+          "s": 36,
+          "e": 43
+        },
+        {
+          "w": "for",
+          "s": 43,
+          "e": 48
+        },
+        {
+          "w": "you,",
+          "s": 48,
+          "e": 54
+        },
+        {
+          "w": "hit",
+          "s": 56,
+          "e": 64
+        },
+        {
+          "w": "like,",
+          "s": 64,
+          "e": 73
+        },
+        {
+          "w": "subscribe",
+          "s": 77,
+          "e": 88
+        },
+        {
+          "w": "to",
+          "s": 88,
+          "e": 95
+        },
+        {
+          "w": "Spokio",
+          "s": 95,
+          "e": 106
+        },
+        {
+          "w": "Studio,",
+          "s": 106,
+          "e": 110
+        },
+        {
+          "w": "and",
+          "s": 122,
+          "e": 132
+        },
+        {
+          "w": "drop",
+          "s": 132,
+          "e": 137
+        },
+        {
+          "w": "a",
+          "s": 137,
+          "e": 141
+        },
+        {
+          "w": "comment",
+          "s": 141,
+          "e": 150
+        },
+        {
+          "w": "with",
+          "s": 150,
+          "e": 157
+        },
+        {
+          "w": "which",
+          "s": 157,
+          "e": 162
+        },
+        {
+          "w": "part",
+          "s": 162,
+          "e": 167
+        },
+        {
+          "w": "of",
+          "s": 167,
+          "e": 173
+        },
+        {
+          "w": "the",
+          "s": 173,
+          "e": 175
+        },
+        {
+          "w": "diffusion",
+          "s": 175,
+          "e": 181
+        },
+        {
+          "w": "stack",
+          "s": 181,
+          "e": 191
+        },
+        {
+          "w": "you",
+          "s": 191,
+          "e": 199
+        },
+        {
+          "w": "want",
+          "s": 199,
+          "e": 203
+        },
+        {
+          "w": "explored",
+          "s": 203,
+          "e": 209
+        },
+        {
+          "w": "deeper.",
+          "s": 209,
+          "e": 220
+        },
+        {
+          "w": "Thanks",
+          "s": 235,
+          "e": 247
+        },
+        {
+          "w": "for",
+          "s": 247,
+          "e": 251
+        },
+        {
+          "w": "watching,",
+          "s": 251,
+          "e": 260
+        },
+        {
+          "w": "and",
+          "s": 264,
+          "e": 271
+        },
+        {
+          "w": "see",
+          "s": 271,
+          "e": 274
+        },
+        {
+          "w": "you",
+          "s": 274,
+          "e": 277
+        },
+        {
+          "w": "in",
+          "s": 277,
+          "e": 280
+        },
+        {
+          "w": "the",
+          "s": 280,
+          "e": 282
         },
         {
           "w": "next",
-          "s": 197,
-          "e": 201
+          "s": 281,
+          "e": 286
         },
         {
           "w": "one.",
-          "s": 201,
-          "e": 206
+          "s": 286,
+          "e": 292
         }
       ]
     }
   ],
   "brandSting": {
     "afterChapterId": "01-hook",
-    "beforeChapterId": "02-main-point",
-    "startFrame": 162,
+    "beforeChapterId": "02-why-diffusion-won",
+    "startFrame": 826,
     "durationInFrames": 60,
     "exitOverlapFrames": 12,
-    "startSeconds": 5.4,
+    "startSeconds": 27.533,
     "durationSeconds": 2.0,
     "sound": "bass",
     "volume": 0.32

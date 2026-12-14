@@ -1,7 +1,31 @@
 RESULT: PASS
-Words: 64   Failed: 1 (1.56%)   Limit: 40 total, 25% per file
+Words: 1511   Failed: 17 (1.13%)   Limit: 40 total, 25% per file
 
-001.welcome-to-this.mp3: 0/13 failed   [large-v3 (0 failed)]
-002.here-is-the.mp3: 0/27 failed   [large-v3 (0 failed)]
-003.if-this-helped.mp3: 1/24 failed   [large-v3 (1 failed)]
-    word #7 "Spokio" @ 2.32s: heard "Spokeo"
+001.every-modern-image.mp3: 0/91 failed   [large-v3 (0 failed)]
+002.before-diffusion-took.mp3: 1/92 failed   [large-v3 (1 failed)]
+    word #52 "duel" @ 18.92s: heard "dual"
+003.diffusion-models-solved.mp3: 7/95 failed   [large-v3 (7 failed)]
+    word #2 "solved" @ 0.82s: heard "solve"
+    words #77-79 (3) "point nine five" @ 24.56s: heard ".95"
+    words #86-88 (3) "point five nine," @ 26.36s: heard ".59,"
+004.the-mechanics-begin.mp3: 0/92 failed   [large-v3 (0 failed)]
+005.once-you-have.mp3: 0/93 failed   [large-v3 (0 failed)]
+006.when-it-is.mp3: 1/89 failed   [large-v3 (1 failed)]
+    word #35 "controlled" @ 9.26s: heard "control"
+007.that-basic-recipe.mp3: 0/83 failed   [large-v3 (0 failed)]
+008.in-twenty-twenty.mp3: 1/94 failed   [large-v3 (1 failed)]
+    word #54 "thousand," @ 16.88s: heard ",000,"
+009.latent-compression-made.mp3: 0/85 failed   [large-v3 (0 failed)]
+010.even-with-cross.mp3: 0/90 failed   [large-v3 (0 failed)]
+011.that-multiplier-is.mp3: 0/89 failed   [large-v3 (0 failed)]
+012.by-twenty-twenty.mp3: 0/87 failed   [large-v3 (0 failed)]
+013.the-second-ceiling.mp3: 5/84 failed   [large-v3 (5 failed)]
+    words #26-27 (2) "compute at" @ 8.84s: heard "computed"
+    words #68-70 (3) "point two seven." @ 21.80s: heard ".27."
+014.the-final-leap.mp3: 0/88 failed   [large-v3 (0 failed)]
+015.once-you-see.mp3: 1/80 failed   [large-v3 (1 failed)]
+    word #75 "dock" @ 28.42s: heard "docked"
+016.researchers-are-even.mp3: 0/61 failed   [large-v3 (0 failed)]
+017.so-whenever-you.mp3: 0/81 failed   [large-v3 (0 failed)]
+018.if-this-breakdown.mp3: 1/37 failed   [large-v3 (1 failed)]
+    word #10 "Spokio" @ 2.68s: heard "Spokeo"

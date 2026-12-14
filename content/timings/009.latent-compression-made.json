@@ -1,0 +1,956 @@
+{
+  "audio": "009.latent-compression-made.mp3",
+  "paragraph": 9,
+  "text": "Latent compression made diffusion practical, yet an unguided model only draws whatever random scene it feels like. To steer it with words, text to image pipelines pair the denoiser with a language encoder. Your prompt gets converted into rich numerical vectors representing every word and concept. Inside the denoiser, cross attention layers link those word vectors directly to spatial patches of the noisy image. That lets phrases like golden lantern or rainy alley guide exact regions of the canvas toward the right shapes and colors.",
+  "transcript": "Latent compression made diffusion practical, yet an unguided model only draws whatever random scene it feels like. To steer it with words, text-to-image pipelines pair the denoiser with a language encoder. Your prompt gets converted into rich numerical vectors representing every word and concept. Inside the denoiser, cross-attention layers link those word vectors directly to spatial patches of the noisy image. That lets phrases like golden lantern or rainy alley guide exact regions of the canvas toward the right shapes and colors.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 0
+    }
+  ],
+  "duration": 28.16,
+  "failed_words": 0,
+  "failures": [],
+  "extra_heard": [],
+  "words": [
+    {
+      "word": "Latent",
+      "start": 0.0,
+      "end": 0.42,
+      "match": "exact"
+    },
+    {
+      "word": "compression",
+      "start": 0.42,
+      "end": 0.7,
+      "match": "exact"
+    },
+    {
+      "word": "made",
+      "start": 0.7,
+      "end": 1.08,
+      "match": "exact"
+    },
+    {
+      "word": "diffusion",
+      "start": 1.08,
+      "end": 1.32,
+      "match": "exact"
+    },
+    {
+      "word": "practical,",
+      "start": 1.32,
+      "end": 1.84,
+      "match": "exact"
+    },
+    {
+      "word": "yet",
+      "start": 2.14,
+      "end": 2.58,
+      "match": "exact"
+    },
+    {
+      "word": "an",
+      "start": 2.58,
+      "end": 2.74,
+      "match": "exact"
+    },
+    {
+      "word": "unguided",
+      "start": 2.74,
+      "end": 3.2,
+      "match": "exact"
+    },
+    {
+      "word": "model",
+      "start": 3.2,
+      "end": 3.44,
+      "match": "exact"
+    },
+    {
+      "word": "only",
+      "start": 3.44,
+      "end": 3.9,
+      "match": "exact"
+    },
+    {
+      "word": "draws",
+      "start": 3.9,
+      "end": 4.22,
+      "match": "exact"
+    },
+    {
+      "word": "whatever",
+      "start": 4.22,
+      "end": 4.48,
+      "match": "exact"
+    },
+    {
+      "word": "random",
+      "start": 4.48,
+      "end": 4.88,
+      "match": "exact"
+    },
+    {
+      "word": "scene",
+      "start": 4.88,
+      "end": 5.24,
+      "match": "exact"
+    },
+    {
+      "word": "it",
+      "start": 5.24,
+      "end": 5.38,
+      "match": "exact"
+    },
+    {
+      "word": "feels",
+      "start": 5.38,
+      "end": 5.62,
+      "match": "exact"
+    },
+    {
+      "word": "like.",
+      "start": 5.62,
+      "end": 5.9,
+      "match": "exact"
+    },
+    {
+      "word": "To",
+      "start": 6.14,
+      "end": 6.52,
+      "match": "exact"
+    },
+    {
+      "word": "steer",
+      "start": 6.52,
+      "end": 6.76,
+      "match": "exact"
+    },
+    {
+      "word": "it",
+      "start": 6.76,
+      "end": 6.86,
+      "match": "exact"
+    },
+    {
+      "word": "with",
+      "start": 6.86,
+      "end": 6.98,
+      "match": "exact"
+    },
+    {
+      "word": "words,",
+      "start": 6.98,
+      "end": 7.28,
+      "match": "exact"
+    },
+    {
+      "word": "text",
+      "start": 7.52,
+      "end": 7.92,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 7.92,
+      "end": 8.08,
+      "match": "exact"
+    },
+    {
+      "word": "image",
+      "start": 8.08,
+      "end": 8.22,
+      "match": "exact"
+    },
+    {
+      "word": "pipelines",
+      "start": 8.22,
+      "end": 8.62,
+      "match": "exact"
+    },
+    {
+      "word": "pair",
+      "start": 8.62,
+      "end": 9.02,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 9.02,
+      "end": 9.24,
+      "match": "exact"
+    },
+    {
+      "word": "denoiser",
+      "start": 9.24,
+      "end": 9.58,
+      "match": "exact"
+    },
+    {
+      "word": "with",
+      "start": 9.58,
+      "end": 9.78,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 9.78,
+      "end": 9.88,
+      "match": "exact"
+    },
+    {
+      "word": "language",
+      "start": 9.88,
+      "end": 10.14,
+      "match": "exact"
+    },
+    {
+      "word": "encoder.",
+      "start": 10.14,
+      "end": 10.6,
+      "match": "exact"
+    },
+    {
+      "word": "Your",
+      "start": 10.9,
+      "end": 11.46,
+      "match": "exact"
+    },
+    {
+      "word": "prompt",
+      "start": 11.46,
+      "end": 11.78,
+      "match": "exact"
+    },
+    {
+      "word": "gets",
+      "start": 11.78,
+      "end": 11.98,
+      "match": "exact"
+    },
+    {
+      "word": "converted",
+      "start": 11.98,
+      "end": 12.36,
+      "match": "exact"
+    },
+    {
+      "word": "into",
+      "start": 12.36,
+      "end": 12.66,
+      "match": "exact"
+    },
+    {
+      "word": "rich",
+      "start": 12.66,
+      "end": 12.92,
+      "match": "exact"
+    },
+    {
+      "word": "numerical",
+      "start": 12.92,
+      "end": 13.18,
+      "match": "exact"
+    },
+    {
+      "word": "vectors",
+      "start": 13.18,
+      "end": 13.66,
+      "match": "exact"
+    },
+    {
+      "word": "representing",
+      "start": 13.66,
+      "end": 14.2,
+      "match": "exact"
+    },
+    {
+      "word": "every",
+      "start": 14.2,
+      "end": 14.6,
+      "match": "exact"
+    },
+    {
+      "word": "word",
+      "start": 14.6,
+      "end": 14.9,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 14.9,
+      "end": 15.0,
+      "match": "exact"
+    },
+    {
+      "word": "concept.",
+      "start": 15.0,
+      "end": 15.4,
+      "match": "exact"
+    },
+    {
+      "word": "Inside",
+      "start": 16.46,
+      "end": 17.02,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 17.02,
+      "end": 17.24,
+      "match": "exact"
+    },
+    {
+      "word": "denoiser,",
+      "start": 17.24,
+      "end": 17.64,
+      "match": "exact"
+    },
+    {
+      "word": "cross",
+      "start": 17.82,
+      "end": 18.06,
+      "match": "exact"
+    },
+    {
+      "word": "attention",
+      "start": 18.06,
+      "end": 18.4,
+      "match": "exact"
+    },
+    {
+      "word": "layers",
+      "start": 18.4,
+      "end": 18.64,
+      "match": "exact"
+    },
+    {
+      "word": "link",
+      "start": 18.64,
+      "end": 18.98,
+      "match": "exact"
+    },
+    {
+      "word": "those",
+      "start": 18.98,
+      "end": 19.18,
+      "match": "exact"
+    },
+    {
+      "word": "word",
+      "start": 19.18,
+      "end": 19.42,
+      "match": "exact"
+    },
+    {
+      "word": "vectors",
+      "start": 19.42,
+      "end": 19.74,
+      "match": "exact"
+    },
+    {
+      "word": "directly",
+      "start": 19.74,
+      "end": 20.06,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 20.06,
+      "end": 20.34,
+      "match": "exact"
+    },
+    {
+      "word": "spatial",
+      "start": 20.34,
+      "end": 20.54,
+      "match": "exact"
+    },
+    {
+      "word": "patches",
+      "start": 20.54,
+      "end": 20.88,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 20.88,
+      "end": 21.2,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 21.2,
+      "end": 21.26,
+      "match": "exact"
+    },
+    {
+      "word": "noisy",
+      "start": 21.26,
+      "end": 21.48,
+      "match": "exact"
+    },
+    {
+      "word": "image.",
+      "start": 21.48,
+      "end": 21.82,
+      "match": "exact"
+    },
+    {
+      "word": "That",
+      "start": 22.08,
+      "end": 22.52,
+      "match": "exact"
+    },
+    {
+      "word": "lets",
+      "start": 22.52,
+      "end": 22.68,
+      "match": "exact"
+    },
+    {
+      "word": "phrases",
+      "start": 22.68,
+      "end": 22.94,
+      "match": "exact"
+    },
+    {
+      "word": "like",
+      "start": 22.94,
+      "end": 23.22,
+      "match": "exact"
+    },
+    {
+      "word": "golden",
+      "start": 23.22,
+      "end": 23.48,
+      "match": "exact"
+    },
+    {
+      "word": "lantern",
+      "start": 23.48,
+      "end": 23.8,
+      "match": "exact"
+    },
+    {
+      "word": "or",
+      "start": 23.8,
+      "end": 24.06,
+      "match": "exact"
+    },
+    {
+      "word": "rainy",
+      "start": 24.06,
+      "end": 24.24,
+      "match": "exact"
+    },
+    {
+      "word": "alley",
+      "start": 24.24,
+      "end": 24.56,
+      "match": "exact"
+    },
+    {
+      "word": "guide",
+      "start": 24.56,
+      "end": 24.84,
+      "match": "exact"
+    },
+    {
+      "word": "exact",
+      "start": 24.84,
+      "end": 25.14,
+      "match": "exact"
+    },
+    {
+      "word": "regions",
+      "start": 25.14,
+      "end": 25.46,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 25.46,
+      "end": 25.72,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 25.72,
+      "end": 25.76,
+      "match": "exact"
+    },
+    {
+      "word": "canvas",
+      "start": 25.76,
+      "end": 26.1,
+      "match": "exact"
+    },
+    {
+      "word": "toward",
+      "start": 26.1,
+      "end": 26.34,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 26.34,
+      "end": 26.48,
+      "match": "exact"
+    },
+    {
+      "word": "right",
+      "start": 26.48,
+      "end": 26.62,
+      "match": "exact"
+    },
+    {
+      "word": "shapes",
+      "start": 26.62,
+      "end": 26.9,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 26.9,
+      "end": 27.06,
+      "match": "exact"
+    },
+    {
+      "word": "colors.",
+      "start": 27.06,
+      "end": 27.34,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "Latent",
+      "start": 0.0,
+      "end": 0.42
+    },
+    {
+      "word": "compression",
+      "start": 0.42,
+      "end": 0.7
+    },
+    {
+      "word": "made",
+      "start": 0.7,
+      "end": 1.08
+    },
+    {
+      "word": "diffusion",
+      "start": 1.08,
+      "end": 1.32
+    },
+    {
+      "word": "practical,",
+      "start": 1.32,
+      "end": 1.84
+    },
+    {
+      "word": "yet",
+      "start": 2.14,
+      "end": 2.58
+    },
+    {
+      "word": "an",
+      "start": 2.58,
+      "end": 2.74
+    },
+    {
+      "word": "unguided",
+      "start": 2.74,
+      "end": 3.2
+    },
+    {
+      "word": "model",
+      "start": 3.2,
+      "end": 3.44
+    },
+    {
+      "word": "only",
+      "start": 3.44,
+      "end": 3.9
+    },
+    {
+      "word": "draws",
+      "start": 3.9,
+      "end": 4.22
+    },
+    {
+      "word": "whatever",
+      "start": 4.22,
+      "end": 4.48
+    },
+    {
+      "word": "random",
+      "start": 4.48,
+      "end": 4.88
+    },
+    {
+      "word": "scene",
+      "start": 4.88,
+      "end": 5.24
+    },
+    {
+      "word": "it",
+      "start": 5.24,
+      "end": 5.38
+    },
+    {
+      "word": "feels",
+      "start": 5.38,
+      "end": 5.62
+    },
+    {
+      "word": "like.",
+      "start": 5.62,
+      "end": 5.9
+    },
+    {
+      "word": "To",
+      "start": 6.14,
+      "end": 6.52
+    },
+    {
+      "word": "steer",
+      "start": 6.52,
+      "end": 6.76
+    },
+    {
+      "word": "it",
+      "start": 6.76,
+      "end": 6.86
+    },
+    {
+      "word": "with",
+      "start": 6.86,
+      "end": 6.98
+    },
+    {
+      "word": "words,",
+      "start": 6.98,
+      "end": 7.28
+    },
+    {
+      "word": "text",
+      "start": 7.52,
+      "end": 7.92
+    },
+    {
+      "word": "-to",
+      "start": 7.92,
+      "end": 8.08
+    },
+    {
+      "word": "-image",
+      "start": 8.08,
+      "end": 8.22
+    },
+    {
+      "word": "pipelines",
+      "start": 8.22,
+      "end": 8.62
+    },
+    {
+      "word": "pair",
+      "start": 8.62,
+      "end": 9.02
+    },
+    {
+      "word": "the",
+      "start": 9.02,
+      "end": 9.24
+    },
+    {
+      "word": "denoiser",
+      "start": 9.24,
+      "end": 9.58
+    },
+    {
+      "word": "with",
+      "start": 9.58,
+      "end": 9.78
+    },
+    {
+      "word": "a",
+      "start": 9.78,
+      "end": 9.88
+    },
+    {
+      "word": "language",
+      "start": 9.88,
+      "end": 10.14
+    },
+    {
+      "word": "encoder.",
+      "start": 10.14,
+      "end": 10.6
+    },
+    {
+      "word": "Your",
+      "start": 10.9,
+      "end": 11.46
+    },
+    {
+      "word": "prompt",
+      "start": 11.46,
+      "end": 11.78
+    },
+    {
+      "word": "gets",
+      "start": 11.78,
+      "end": 11.98
+    },
+    {
+      "word": "converted",
+      "start": 11.98,
+      "end": 12.36
+    },
+    {
+      "word": "into",
+      "start": 12.36,
+      "end": 12.66
+    },
+    {
+      "word": "rich",
+      "start": 12.66,
+      "end": 12.92
+    },
+    {
+      "word": "numerical",
+      "start": 12.92,
+      "end": 13.18
+    },
+    {
+      "word": "vectors",
+      "start": 13.18,
+      "end": 13.66
+    },
+    {
+      "word": "representing",
+      "start": 13.66,
+      "end": 14.2
+    },
+    {
+      "word": "every",
+      "start": 14.2,
+      "end": 14.6
+    },
+    {
+      "word": "word",
+      "start": 14.6,
+      "end": 14.9
+    },
+    {
+      "word": "and",
+      "start": 14.9,
+      "end": 15.0
+    },
+    {
+      "word": "concept.",
+      "start": 15.0,
+      "end": 15.4
+    },
+    {
+      "word": "Inside",
+      "start": 16.46,
+      "end": 17.02
+    },
+    {
+      "word": "the",
+      "start": 17.02,
+      "end": 17.24
+    },
+    {
+      "word": "denoiser,",
+      "start": 17.24,
+      "end": 17.64
+    },
+    {
+      "word": "cross",
+      "start": 17.82,
+      "end": 18.06
+    },
+    {
+      "word": "-attention",
+      "start": 18.06,
+      "end": 18.4
+    },
+    {
+      "word": "layers",
+      "start": 18.4,
+      "end": 18.64
+    },
+    {
+      "word": "link",
+      "start": 18.64,
+      "end": 18.98
+    },
+    {
+      "word": "those",
+      "start": 18.98,
+      "end": 19.18
+    },
+    {
+      "word": "word",
+      "start": 19.18,
+      "end": 19.42
+    },
+    {
+      "word": "vectors",
+      "start": 19.42,
+      "end": 19.74
+    },
+    {
+      "word": "directly",
+      "start": 19.74,
+      "end": 20.06
+    },
+    {
+      "word": "to",
+      "start": 20.06,
+      "end": 20.34
+    },
+    {
+      "word": "spatial",
+      "start": 20.34,
+      "end": 20.54
+    },
+    {
+      "word": "patches",
+      "start": 20.54,
+      "end": 20.88
+    },
+    {
+      "word": "of",
+      "start": 20.88,
+      "end": 21.2
+    },
+    {
+      "word": "the",
+      "start": 21.2,
+      "end": 21.26
+    },
+    {
+      "word": "noisy",
+      "start": 21.26,
+      "end": 21.48
+    },
+    {
+      "word": "image.",
+      "start": 21.48,
+      "end": 21.82
+    },
+    {
+      "word": "That",
+      "start": 22.08,
+      "end": 22.52
+    },
+    {
+      "word": "lets",
+      "start": 22.52,
+      "end": 22.68
+    },
+    {
+      "word": "phrases",
+      "start": 22.68,
+      "end": 22.94
+    },
+    {
+      "word": "like",
+      "start": 22.94,
+      "end": 23.22
+    },
+    {
+      "word": "golden",
+      "start": 23.22,
+      "end": 23.48
+    },
+    {
+      "word": "lantern",
+      "start": 23.48,
+      "end": 23.8
+    },
+    {
+      "word": "or",
+      "start": 23.8,
+      "end": 24.06
+    },
+    {
+      "word": "rainy",
+      "start": 24.06,
+      "end": 24.24
+    },
+    {
+      "word": "alley",
+      "start": 24.24,
+      "end": 24.56
+    },
+    {
+      "word": "guide",
+      "start": 24.56,
+      "end": 24.84
+    },
+    {
+      "word": "exact",
+      "start": 24.84,
+      "end": 25.14
+    },
+    {
+      "word": "regions",
+      "start": 25.14,
+      "end": 25.46
+    },
+    {
+      "word": "of",
+      "start": 25.46,
+      "end": 25.72
+    },
+    {
+      "word": "the",
+      "start": 25.72,
+      "end": 25.76
+    },
+    {
+      "word": "canvas",
+      "start": 25.76,
+      "end": 26.1
+    },
+    {
+      "word": "toward",
+      "start": 26.1,
+      "end": 26.34
+    },
+    {
+      "word": "the",
+      "start": 26.34,
+      "end": 26.48
+    },
+    {
+      "word": "right",
+      "start": 26.48,
+      "end": 26.62
+    },
+    {
+      "word": "shapes",
+      "start": 26.62,
+      "end": 26.9
+    },
+    {
+      "word": "and",
+      "start": 26.9,
+      "end": 27.06
+    },
+    {
+      "word": "colors.",
+      "start": 27.06,
+      "end": 27.34
+    }
+  ]
+}

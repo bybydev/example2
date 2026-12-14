@@ -1,0 +1,989 @@
+{
+  "audio": "014.the-final-leap.mp3",
+  "paragraph": 14,
+  "text": "The final leap reshaped the geometry of generation itself. Classic diffusion guides samples along a twisting, curved trajectory from noise to data, which forces solvers to take small careful steps so they do not veer off course. Flow matching and rectified flow replace that winding road with a straight line connecting random noise directly to the target image. Instead of predicting noisy increments, the transformer predicts a steady velocity vector along that direct route, delivering sharp high resolution generations in roughly twenty steps, or even fewer once distilled.",
+  "transcript": "The final leap reshaped the geometry of generation itself. Classic diffusion guides samples along a twisting, curved trajectory from noise to data, which forces solvers to take small, careful steps so they do not veer off course. Flow matching and rectified flow replace that winding road with a straight line connecting random noise directly to the target image. Instead of predicting noisy increments, the transformer predicts a steady velocity vector along that direct route, delivering sharp high-resolution generations in roughly 20 steps, or even fewer once distilled.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 0
+    }
+  ],
+  "duration": 29.88,
+  "failed_words": 0,
+  "failures": [],
+  "extra_heard": [],
+  "words": [
+    {
+      "word": "The",
+      "start": 0.0,
+      "end": 0.26,
+      "match": "exact"
+    },
+    {
+      "word": "final",
+      "start": 0.26,
+      "end": 0.52,
+      "match": "exact"
+    },
+    {
+      "word": "leap",
+      "start": 0.52,
+      "end": 0.78,
+      "match": "exact"
+    },
+    {
+      "word": "reshaped",
+      "start": 0.78,
+      "end": 1.34,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 1.34,
+      "end": 1.5,
+      "match": "exact"
+    },
+    {
+      "word": "geometry",
+      "start": 1.5,
+      "end": 1.8,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 1.8,
+      "end": 2.1,
+      "match": "exact"
+    },
+    {
+      "word": "generation",
+      "start": 2.1,
+      "end": 2.36,
+      "match": "exact"
+    },
+    {
+      "word": "itself.",
+      "start": 2.36,
+      "end": 2.86,
+      "match": "exact"
+    },
+    {
+      "word": "Classic",
+      "start": 3.44,
+      "end": 3.86,
+      "match": "exact"
+    },
+    {
+      "word": "diffusion",
+      "start": 3.86,
+      "end": 4.12,
+      "match": "exact"
+    },
+    {
+      "word": "guides",
+      "start": 4.12,
+      "end": 4.56,
+      "match": "exact"
+    },
+    {
+      "word": "samples",
+      "start": 4.56,
+      "end": 5.08,
+      "match": "exact"
+    },
+    {
+      "word": "along",
+      "start": 5.08,
+      "end": 5.34,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 5.34,
+      "end": 5.5,
+      "match": "exact"
+    },
+    {
+      "word": "twisting,",
+      "start": 5.5,
+      "end": 5.84,
+      "match": "exact"
+    },
+    {
+      "word": "curved",
+      "start": 6.02,
+      "end": 6.3,
+      "match": "exact"
+    },
+    {
+      "word": "trajectory",
+      "start": 6.3,
+      "end": 6.86,
+      "match": "exact"
+    },
+    {
+      "word": "from",
+      "start": 6.86,
+      "end": 7.2,
+      "match": "exact"
+    },
+    {
+      "word": "noise",
+      "start": 7.2,
+      "end": 7.5,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 7.5,
+      "end": 7.8,
+      "match": "exact"
+    },
+    {
+      "word": "data,",
+      "start": 7.8,
+      "end": 8.08,
+      "match": "exact"
+    },
+    {
+      "word": "which",
+      "start": 8.2,
+      "end": 8.58,
+      "match": "exact"
+    },
+    {
+      "word": "forces",
+      "start": 8.58,
+      "end": 8.9,
+      "match": "exact"
+    },
+    {
+      "word": "solvers",
+      "start": 8.9,
+      "end": 9.38,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 9.38,
+      "end": 9.54,
+      "match": "exact"
+    },
+    {
+      "word": "take",
+      "start": 9.54,
+      "end": 9.72,
+      "match": "exact"
+    },
+    {
+      "word": "small",
+      "start": 9.72,
+      "end": 10.0,
+      "match": "exact"
+    },
+    {
+      "word": "careful",
+      "start": 10.1,
+      "end": 10.36,
+      "match": "exact"
+    },
+    {
+      "word": "steps",
+      "start": 10.36,
+      "end": 10.66,
+      "match": "exact"
+    },
+    {
+      "word": "so",
+      "start": 10.66,
+      "end": 11.12,
+      "match": "exact"
+    },
+    {
+      "word": "they",
+      "start": 11.12,
+      "end": 11.22,
+      "match": "exact"
+    },
+    {
+      "word": "do",
+      "start": 11.22,
+      "end": 11.3,
+      "match": "exact"
+    },
+    {
+      "word": "not",
+      "start": 11.3,
+      "end": 11.5,
+      "match": "exact"
+    },
+    {
+      "word": "veer",
+      "start": 11.5,
+      "end": 11.68,
+      "match": "exact"
+    },
+    {
+      "word": "off",
+      "start": 11.68,
+      "end": 11.84,
+      "match": "exact"
+    },
+    {
+      "word": "course.",
+      "start": 11.84,
+      "end": 12.08,
+      "match": "exact"
+    },
+    {
+      "word": "Flow",
+      "start": 12.88,
+      "end": 13.14,
+      "match": "exact"
+    },
+    {
+      "word": "matching",
+      "start": 13.14,
+      "end": 13.34,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 13.34,
+      "end": 13.76,
+      "match": "exact"
+    },
+    {
+      "word": "rectified",
+      "start": 13.76,
+      "end": 14.16,
+      "match": "exact"
+    },
+    {
+      "word": "flow",
+      "start": 14.16,
+      "end": 14.46,
+      "match": "exact"
+    },
+    {
+      "word": "replace",
+      "start": 14.46,
+      "end": 15.04,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 15.04,
+      "end": 15.32,
+      "match": "exact"
+    },
+    {
+      "word": "winding",
+      "start": 15.32,
+      "end": 15.58,
+      "match": "exact"
+    },
+    {
+      "word": "road",
+      "start": 15.58,
+      "end": 15.88,
+      "match": "exact"
+    },
+    {
+      "word": "with",
+      "start": 15.88,
+      "end": 16.12,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 16.12,
+      "end": 16.2,
+      "match": "exact"
+    },
+    {
+      "word": "straight",
+      "start": 16.2,
+      "end": 16.4,
+      "match": "exact"
+    },
+    {
+      "word": "line",
+      "start": 16.4,
+      "end": 16.62,
+      "match": "exact"
+    },
+    {
+      "word": "connecting",
+      "start": 16.62,
+      "end": 16.94,
+      "match": "exact"
+    },
+    {
+      "word": "random",
+      "start": 16.94,
+      "end": 17.34,
+      "match": "exact"
+    },
+    {
+      "word": "noise",
+      "start": 17.34,
+      "end": 17.7,
+      "match": "exact"
+    },
+    {
+      "word": "directly",
+      "start": 17.7,
+      "end": 18.02,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 18.02,
+      "end": 18.28,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 18.28,
+      "end": 18.36,
+      "match": "exact"
+    },
+    {
+      "word": "target",
+      "start": 18.36,
+      "end": 18.58,
+      "match": "exact"
+    },
+    {
+      "word": "image.",
+      "start": 18.58,
+      "end": 18.86,
+      "match": "exact"
+    },
+    {
+      "word": "Instead",
+      "start": 19.22,
+      "end": 19.78,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 19.78,
+      "end": 19.96,
+      "match": "exact"
+    },
+    {
+      "word": "predicting",
+      "start": 19.96,
+      "end": 20.2,
+      "match": "exact"
+    },
+    {
+      "word": "noisy",
+      "start": 20.2,
+      "end": 20.5,
+      "match": "exact"
+    },
+    {
+      "word": "increments,",
+      "start": 20.5,
+      "end": 21.06,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 21.22,
+      "end": 21.44,
+      "match": "exact"
+    },
+    {
+      "word": "transformer",
+      "start": 21.44,
+      "end": 21.82,
+      "match": "exact"
+    },
+    {
+      "word": "predicts",
+      "start": 21.82,
+      "end": 22.38,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 22.38,
+      "end": 22.44,
+      "match": "exact"
+    },
+    {
+      "word": "steady",
+      "start": 22.44,
+      "end": 22.72,
+      "match": "exact"
+    },
+    {
+      "word": "velocity",
+      "start": 22.72,
+      "end": 22.96,
+      "match": "exact"
+    },
+    {
+      "word": "vector",
+      "start": 22.96,
+      "end": 23.4,
+      "match": "exact"
+    },
+    {
+      "word": "along",
+      "start": 23.4,
+      "end": 23.78,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 23.78,
+      "end": 24.02,
+      "match": "exact"
+    },
+    {
+      "word": "direct",
+      "start": 24.02,
+      "end": 24.24,
+      "match": "exact"
+    },
+    {
+      "word": "route,",
+      "start": 24.24,
+      "end": 24.5,
+      "match": "exact"
+    },
+    {
+      "word": "delivering",
+      "start": 24.66,
+      "end": 25.02,
+      "match": "exact"
+    },
+    {
+      "word": "sharp",
+      "start": 25.02,
+      "end": 25.48,
+      "match": "exact"
+    },
+    {
+      "word": "high",
+      "start": 25.48,
+      "end": 25.72,
+      "match": "exact"
+    },
+    {
+      "word": "resolution",
+      "start": 25.72,
+      "end": 26.14,
+      "match": "exact"
+    },
+    {
+      "word": "generations",
+      "start": 26.14,
+      "end": 26.58,
+      "match": "exact"
+    },
+    {
+      "word": "in",
+      "start": 26.58,
+      "end": 27.04,
+      "match": "exact"
+    },
+    {
+      "word": "roughly",
+      "start": 27.04,
+      "end": 27.18,
+      "match": "exact"
+    },
+    {
+      "word": "twenty",
+      "start": 27.18,
+      "end": 27.5,
+      "match": "exact"
+    },
+    {
+      "word": "steps,",
+      "start": 27.5,
+      "end": 27.86,
+      "match": "exact"
+    },
+    {
+      "word": "or",
+      "start": 28.0,
+      "end": 28.24,
+      "match": "exact"
+    },
+    {
+      "word": "even",
+      "start": 28.24,
+      "end": 28.42,
+      "match": "exact"
+    },
+    {
+      "word": "fewer",
+      "start": 28.42,
+      "end": 28.72,
+      "match": "exact"
+    },
+    {
+      "word": "once",
+      "start": 28.72,
+      "end": 28.94,
+      "match": "exact"
+    },
+    {
+      "word": "distilled.",
+      "start": 28.94,
+      "end": 29.44,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "The",
+      "start": 0.0,
+      "end": 0.26
+    },
+    {
+      "word": "final",
+      "start": 0.26,
+      "end": 0.52
+    },
+    {
+      "word": "leap",
+      "start": 0.52,
+      "end": 0.78
+    },
+    {
+      "word": "reshaped",
+      "start": 0.78,
+      "end": 1.34
+    },
+    {
+      "word": "the",
+      "start": 1.34,
+      "end": 1.5
+    },
+    {
+      "word": "geometry",
+      "start": 1.5,
+      "end": 1.8
+    },
+    {
+      "word": "of",
+      "start": 1.8,
+      "end": 2.1
+    },
+    {
+      "word": "generation",
+      "start": 2.1,
+      "end": 2.36
+    },
+    {
+      "word": "itself.",
+      "start": 2.36,
+      "end": 2.86
+    },
+    {
+      "word": "Classic",
+      "start": 3.44,
+      "end": 3.86
+    },
+    {
+      "word": "diffusion",
+      "start": 3.86,
+      "end": 4.12
+    },
+    {
+      "word": "guides",
+      "start": 4.12,
+      "end": 4.56
+    },
+    {
+      "word": "samples",
+      "start": 4.56,
+      "end": 5.08
+    },
+    {
+      "word": "along",
+      "start": 5.08,
+      "end": 5.34
+    },
+    {
+      "word": "a",
+      "start": 5.34,
+      "end": 5.5
+    },
+    {
+      "word": "twisting,",
+      "start": 5.5,
+      "end": 5.84
+    },
+    {
+      "word": "curved",
+      "start": 6.02,
+      "end": 6.3
+    },
+    {
+      "word": "trajectory",
+      "start": 6.3,
+      "end": 6.86
+    },
+    {
+      "word": "from",
+      "start": 6.86,
+      "end": 7.2
+    },
+    {
+      "word": "noise",
+      "start": 7.2,
+      "end": 7.5
+    },
+    {
+      "word": "to",
+      "start": 7.5,
+      "end": 7.8
+    },
+    {
+      "word": "data,",
+      "start": 7.8,
+      "end": 8.08
+    },
+    {
+      "word": "which",
+      "start": 8.2,
+      "end": 8.58
+    },
+    {
+      "word": "forces",
+      "start": 8.58,
+      "end": 8.9
+    },
+    {
+      "word": "solvers",
+      "start": 8.9,
+      "end": 9.38
+    },
+    {
+      "word": "to",
+      "start": 9.38,
+      "end": 9.54
+    },
+    {
+      "word": "take",
+      "start": 9.54,
+      "end": 9.72
+    },
+    {
+      "word": "small,",
+      "start": 9.72,
+      "end": 10.0
+    },
+    {
+      "word": "careful",
+      "start": 10.1,
+      "end": 10.36
+    },
+    {
+      "word": "steps",
+      "start": 10.36,
+      "end": 10.66
+    },
+    {
+      "word": "so",
+      "start": 10.66,
+      "end": 11.12
+    },
+    {
+      "word": "they",
+      "start": 11.12,
+      "end": 11.22
+    },
+    {
+      "word": "do",
+      "start": 11.22,
+      "end": 11.3
+    },
+    {
+      "word": "not",
+      "start": 11.3,
+      "end": 11.5
+    },
+    {
+      "word": "veer",
+      "start": 11.5,
+      "end": 11.68
+    },
+    {
+      "word": "off",
+      "start": 11.68,
+      "end": 11.84
+    },
+    {
+      "word": "course.",
+      "start": 11.84,
+      "end": 12.08
+    },
+    {
+      "word": "Flow",
+      "start": 12.88,
+      "end": 13.14
+    },
+    {
+      "word": "matching",
+      "start": 13.14,
+      "end": 13.34
+    },
+    {
+      "word": "and",
+      "start": 13.34,
+      "end": 13.76
+    },
+    {
+      "word": "rectified",
+      "start": 13.76,
+      "end": 14.16
+    },
+    {
+      "word": "flow",
+      "start": 14.16,
+      "end": 14.46
+    },
+    {
+      "word": "replace",
+      "start": 14.46,
+      "end": 15.04
+    },
+    {
+      "word": "that",
+      "start": 15.04,
+      "end": 15.32
+    },
+    {
+      "word": "winding",
+      "start": 15.32,
+      "end": 15.58
+    },
+    {
+      "word": "road",
+      "start": 15.58,
+      "end": 15.88
+    },
+    {
+      "word": "with",
+      "start": 15.88,
+      "end": 16.12
+    },
+    {
+      "word": "a",
+      "start": 16.12,
+      "end": 16.2
+    },
+    {
+      "word": "straight",
+      "start": 16.2,
+      "end": 16.4
+    },
+    {
+      "word": "line",
+      "start": 16.4,
+      "end": 16.62
+    },
+    {
+      "word": "connecting",
+      "start": 16.62,
+      "end": 16.94
+    },
+    {
+      "word": "random",
+      "start": 16.94,
+      "end": 17.34
+    },
+    {
+      "word": "noise",
+      "start": 17.34,
+      "end": 17.7
+    },
+    {
+      "word": "directly",
+      "start": 17.7,
+      "end": 18.02
+    },
+    {
+      "word": "to",
+      "start": 18.02,
+      "end": 18.28
+    },
+    {
+      "word": "the",
+      "start": 18.28,
+      "end": 18.36
+    },
+    {
+      "word": "target",
+      "start": 18.36,
+      "end": 18.58
+    },
+    {
+      "word": "image.",
+      "start": 18.58,
+      "end": 18.86
+    },
+    {
+      "word": "Instead",
+      "start": 19.22,
+      "end": 19.78
+    },
+    {
+      "word": "of",
+      "start": 19.78,
+      "end": 19.96
+    },
+    {
+      "word": "predicting",
+      "start": 19.96,
+      "end": 20.2
+    },
+    {
+      "word": "noisy",
+      "start": 20.2,
+      "end": 20.5
+    },
+    {
+      "word": "increments,",
+      "start": 20.5,
+      "end": 21.06
+    },
+    {
+      "word": "the",
+      "start": 21.22,
+      "end": 21.44
+    },
+    {
+      "word": "transformer",
+      "start": 21.44,
+      "end": 21.82
+    },
+    {
+      "word": "predicts",
+      "start": 21.82,
+      "end": 22.38
+    },
+    {
+      "word": "a",
+      "start": 22.38,
+      "end": 22.44
+    },
+    {
+      "word": "steady",
+      "start": 22.44,
+      "end": 22.72
+    },
+    {
+      "word": "velocity",
+      "start": 22.72,
+      "end": 22.96
+    },
+    {
+      "word": "vector",
+      "start": 22.96,
+      "end": 23.4
+    },
+    {
+      "word": "along",
+      "start": 23.4,
+      "end": 23.78
+    },
+    {
+      "word": "that",
+      "start": 23.78,
+      "end": 24.02
+    },
+    {
+      "word": "direct",
+      "start": 24.02,
+      "end": 24.24
+    },
+    {
+      "word": "route,",
+      "start": 24.24,
+      "end": 24.5
+    },
+    {
+      "word": "delivering",
+      "start": 24.66,
+      "end": 25.02
+    },
+    {
+      "word": "sharp",
+      "start": 25.02,
+      "end": 25.48
+    },
+    {
+      "word": "high",
+      "start": 25.48,
+      "end": 25.72
+    },
+    {
+      "word": "-resolution",
+      "start": 25.72,
+      "end": 26.14
+    },
+    {
+      "word": "generations",
+      "start": 26.14,
+      "end": 26.58
+    },
+    {
+      "word": "in",
+      "start": 26.58,
+      "end": 27.04
+    },
+    {
+      "word": "roughly",
+      "start": 27.04,
+      "end": 27.18
+    },
+    {
+      "word": "20",
+      "start": 27.18,
+      "end": 27.5
+    },
+    {
+      "word": "steps,",
+      "start": 27.5,
+      "end": 27.86
+    },
+    {
+      "word": "or",
+      "start": 28.0,
+      "end": 28.24
+    },
+    {
+      "word": "even",
+      "start": 28.24,
+      "end": 28.42
+    },
+    {
+      "word": "fewer",
+      "start": 28.42,
+      "end": 28.72
+    },
+    {
+      "word": "once",
+      "start": 28.72,
+      "end": 28.94
+    },
+    {
+      "word": "distilled.",
+      "start": 28.94,
+      "end": 29.44
+    }
+  ]
+}

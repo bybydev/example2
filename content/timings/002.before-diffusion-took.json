@@ -1,0 +1,1042 @@
+{
+  "audio": "002.before-diffusion-took.mp3",
+  "paragraph": 2,
+  "text": "Before diffusion took over, generating complex pictures in one leap forced ugly compromises. Variational autoencoders compressed images cleanly, but when forced to guess fine textures all at once, they averaged possibilities together and produced blurry edges. Generative adversarial networks fixed the blur by pitting a painter against a critic, yet that fragile duel often collapsed into repeating the same few faces over and over. Meanwhile, generating one pixel at a time was painfully slow. Every approach hit a wall because jumping straight from randomness to realism is simply too big a leap.",
+  "transcript": "Before diffusion took over, generating complex pictures in one leap forced ugly compromises. Variational autoencoders compressed images cleanly, but when forced to guess fine textures all at once, they averaged possibilities together and produced blurry edges. Generative adversarial networks fixed the blur by pitting a painter against a critic, yet that fragile dual often collapsed into repeating the same few faces over and over. Meanwhile, generating one pixel at a time was painfully slow. Every approach hit a wall because jumping straight from randomness to realism is simply too big a leap.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 1
+    }
+  ],
+  "duration": 30.56,
+  "failed_words": 1,
+  "failures": [
+    {
+      "index": 52,
+      "word": "duel",
+      "match": "approx",
+      "heard": "dual",
+      "start": 18.92
+    }
+  ],
+  "extra_heard": [],
+  "words": [
+    {
+      "word": "Before",
+      "start": 0.0,
+      "end": 0.34,
+      "match": "exact"
+    },
+    {
+      "word": "diffusion",
+      "start": 0.34,
+      "end": 0.6,
+      "match": "exact"
+    },
+    {
+      "word": "took",
+      "start": 0.6,
+      "end": 0.94,
+      "match": "exact"
+    },
+    {
+      "word": "over,",
+      "start": 0.94,
+      "end": 1.22,
+      "match": "exact"
+    },
+    {
+      "word": "generating",
+      "start": 1.4,
+      "end": 1.92,
+      "match": "exact"
+    },
+    {
+      "word": "complex",
+      "start": 1.92,
+      "end": 2.34,
+      "match": "exact"
+    },
+    {
+      "word": "pictures",
+      "start": 2.34,
+      "end": 2.84,
+      "match": "exact"
+    },
+    {
+      "word": "in",
+      "start": 2.84,
+      "end": 3.08,
+      "match": "exact"
+    },
+    {
+      "word": "one",
+      "start": 3.08,
+      "end": 3.26,
+      "match": "exact"
+    },
+    {
+      "word": "leap",
+      "start": 3.26,
+      "end": 3.56,
+      "match": "exact"
+    },
+    {
+      "word": "forced",
+      "start": 3.56,
+      "end": 3.88,
+      "match": "exact"
+    },
+    {
+      "word": "ugly",
+      "start": 3.88,
+      "end": 4.22,
+      "match": "exact"
+    },
+    {
+      "word": "compromises.",
+      "start": 4.22,
+      "end": 4.96,
+      "match": "exact"
+    },
+    {
+      "word": "Variational",
+      "start": 5.98,
+      "end": 6.5,
+      "match": "exact"
+    },
+    {
+      "word": "autoencoders",
+      "start": 6.5,
+      "end": 7.02,
+      "match": "exact"
+    },
+    {
+      "word": "compressed",
+      "start": 7.02,
+      "end": 7.28,
+      "match": "exact"
+    },
+    {
+      "word": "images",
+      "start": 7.28,
+      "end": 7.74,
+      "match": "exact"
+    },
+    {
+      "word": "cleanly,",
+      "start": 7.74,
+      "end": 8.36,
+      "match": "exact"
+    },
+    {
+      "word": "but",
+      "start": 8.46,
+      "end": 8.9,
+      "match": "exact"
+    },
+    {
+      "word": "when",
+      "start": 8.9,
+      "end": 9.0,
+      "match": "exact"
+    },
+    {
+      "word": "forced",
+      "start": 9.0,
+      "end": 9.26,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 9.26,
+      "end": 9.42,
+      "match": "exact"
+    },
+    {
+      "word": "guess",
+      "start": 9.42,
+      "end": 9.56,
+      "match": "exact"
+    },
+    {
+      "word": "fine",
+      "start": 9.56,
+      "end": 9.74,
+      "match": "exact"
+    },
+    {
+      "word": "textures",
+      "start": 9.74,
+      "end": 10.16,
+      "match": "exact"
+    },
+    {
+      "word": "all",
+      "start": 10.16,
+      "end": 10.36,
+      "match": "exact"
+    },
+    {
+      "word": "at",
+      "start": 10.36,
+      "end": 10.5,
+      "match": "exact"
+    },
+    {
+      "word": "once,",
+      "start": 10.5,
+      "end": 10.76,
+      "match": "exact"
+    },
+    {
+      "word": "they",
+      "start": 10.92,
+      "end": 11.2,
+      "match": "exact"
+    },
+    {
+      "word": "averaged",
+      "start": 11.2,
+      "end": 11.56,
+      "match": "exact"
+    },
+    {
+      "word": "possibilities",
+      "start": 11.56,
+      "end": 11.84,
+      "match": "exact"
+    },
+    {
+      "word": "together",
+      "start": 11.84,
+      "end": 12.34,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 12.34,
+      "end": 12.64,
+      "match": "exact"
+    },
+    {
+      "word": "produced",
+      "start": 12.64,
+      "end": 12.86,
+      "match": "exact"
+    },
+    {
+      "word": "blurry",
+      "start": 12.86,
+      "end": 13.14,
+      "match": "exact"
+    },
+    {
+      "word": "edges.",
+      "start": 13.14,
+      "end": 13.48,
+      "match": "exact"
+    },
+    {
+      "word": "Generative",
+      "start": 14.38,
+      "end": 14.9,
+      "match": "exact"
+    },
+    {
+      "word": "adversarial",
+      "start": 14.9,
+      "end": 15.42,
+      "match": "exact"
+    },
+    {
+      "word": "networks",
+      "start": 15.42,
+      "end": 15.68,
+      "match": "exact"
+    },
+    {
+      "word": "fixed",
+      "start": 15.68,
+      "end": 16.16,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 16.16,
+      "end": 16.3,
+      "match": "exact"
+    },
+    {
+      "word": "blur",
+      "start": 16.3,
+      "end": 16.48,
+      "match": "exact"
+    },
+    {
+      "word": "by",
+      "start": 16.48,
+      "end": 16.66,
+      "match": "exact"
+    },
+    {
+      "word": "pitting",
+      "start": 16.66,
+      "end": 16.88,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 16.88,
+      "end": 17.02,
+      "match": "exact"
+    },
+    {
+      "word": "painter",
+      "start": 17.02,
+      "end": 17.28,
+      "match": "exact"
+    },
+    {
+      "word": "against",
+      "start": 17.28,
+      "end": 17.52,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 17.52,
+      "end": 17.68,
+      "match": "exact"
+    },
+    {
+      "word": "critic,",
+      "start": 17.68,
+      "end": 17.92,
+      "match": "exact"
+    },
+    {
+      "word": "yet",
+      "start": 18.08,
+      "end": 18.46,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 18.46,
+      "end": 18.6,
+      "match": "exact"
+    },
+    {
+      "word": "fragile",
+      "start": 18.6,
+      "end": 18.92,
+      "match": "exact"
+    },
+    {
+      "word": "duel",
+      "start": 18.92,
+      "end": 19.18,
+      "match": "approx",
+      "heard": "dual"
+    },
+    {
+      "word": "often",
+      "start": 19.18,
+      "end": 19.48,
+      "match": "exact"
+    },
+    {
+      "word": "collapsed",
+      "start": 19.48,
+      "end": 19.96,
+      "match": "exact"
+    },
+    {
+      "word": "into",
+      "start": 19.96,
+      "end": 20.14,
+      "match": "exact"
+    },
+    {
+      "word": "repeating",
+      "start": 20.14,
+      "end": 20.46,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 20.46,
+      "end": 20.66,
+      "match": "exact"
+    },
+    {
+      "word": "same",
+      "start": 20.66,
+      "end": 20.82,
+      "match": "exact"
+    },
+    {
+      "word": "few",
+      "start": 20.82,
+      "end": 21.04,
+      "match": "exact"
+    },
+    {
+      "word": "faces",
+      "start": 21.04,
+      "end": 21.28,
+      "match": "exact"
+    },
+    {
+      "word": "over",
+      "start": 21.28,
+      "end": 21.72,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 21.72,
+      "end": 21.9,
+      "match": "exact"
+    },
+    {
+      "word": "over.",
+      "start": 21.9,
+      "end": 22.12,
+      "match": "exact"
+    },
+    {
+      "word": "Meanwhile,",
+      "start": 22.54,
+      "end": 23.06,
+      "match": "exact"
+    },
+    {
+      "word": "generating",
+      "start": 23.28,
+      "end": 23.64,
+      "match": "exact"
+    },
+    {
+      "word": "one",
+      "start": 23.64,
+      "end": 23.96,
+      "match": "exact"
+    },
+    {
+      "word": "pixel",
+      "start": 23.96,
+      "end": 24.26,
+      "match": "exact"
+    },
+    {
+      "word": "at",
+      "start": 24.26,
+      "end": 24.42,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 24.42,
+      "end": 24.5,
+      "match": "exact"
+    },
+    {
+      "word": "time",
+      "start": 24.5,
+      "end": 24.74,
+      "match": "exact"
+    },
+    {
+      "word": "was",
+      "start": 24.74,
+      "end": 24.88,
+      "match": "exact"
+    },
+    {
+      "word": "painfully",
+      "start": 24.88,
+      "end": 25.24,
+      "match": "exact"
+    },
+    {
+      "word": "slow.",
+      "start": 25.24,
+      "end": 25.56,
+      "match": "exact"
+    },
+    {
+      "word": "Every",
+      "start": 25.8,
+      "end": 26.32,
+      "match": "exact"
+    },
+    {
+      "word": "approach",
+      "start": 26.32,
+      "end": 26.68,
+      "match": "exact"
+    },
+    {
+      "word": "hit",
+      "start": 26.68,
+      "end": 26.9,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 26.9,
+      "end": 26.98,
+      "match": "exact"
+    },
+    {
+      "word": "wall",
+      "start": 26.98,
+      "end": 27.16,
+      "match": "exact"
+    },
+    {
+      "word": "because",
+      "start": 27.16,
+      "end": 27.42,
+      "match": "exact"
+    },
+    {
+      "word": "jumping",
+      "start": 27.42,
+      "end": 27.54,
+      "match": "exact"
+    },
+    {
+      "word": "straight",
+      "start": 27.54,
+      "end": 27.94,
+      "match": "exact"
+    },
+    {
+      "word": "from",
+      "start": 27.94,
+      "end": 28.14,
+      "match": "exact"
+    },
+    {
+      "word": "randomness",
+      "start": 28.14,
+      "end": 28.62,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 28.62,
+      "end": 28.76,
+      "match": "exact"
+    },
+    {
+      "word": "realism",
+      "start": 28.76,
+      "end": 29.12,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 29.12,
+      "end": 29.42,
+      "match": "exact"
+    },
+    {
+      "word": "simply",
+      "start": 29.42,
+      "end": 29.66,
+      "match": "exact"
+    },
+    {
+      "word": "too",
+      "start": 29.66,
+      "end": 29.88,
+      "match": "exact"
+    },
+    {
+      "word": "big",
+      "start": 29.88,
+      "end": 30.04,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 30.04,
+      "end": 30.18,
+      "match": "exact"
+    },
+    {
+      "word": "leap.",
+      "start": 30.18,
+      "end": 30.3,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "Before",
+      "start": 0.0,
+      "end": 0.34
+    },
+    {
+      "word": "diffusion",
+      "start": 0.34,
+      "end": 0.6
+    },
+    {
+      "word": "took",
+      "start": 0.6,
+      "end": 0.94
+    },
+    {
+      "word": "over,",
+      "start": 0.94,
+      "end": 1.22
+    },
+    {
+      "word": "generating",
+      "start": 1.4,
+      "end": 1.92
+    },
+    {
+      "word": "complex",
+      "start": 1.92,
+      "end": 2.34
+    },
+    {
+      "word": "pictures",
+      "start": 2.34,
+      "end": 2.84
+    },
+    {
+      "word": "in",
+      "start": 2.84,
+      "end": 3.08
+    },
+    {
+      "word": "one",
+      "start": 3.08,
+      "end": 3.26
+    },
+    {
+      "word": "leap",
+      "start": 3.26,
+      "end": 3.56
+    },
+    {
+      "word": "forced",
+      "start": 3.56,
+      "end": 3.88
+    },
+    {
+      "word": "ugly",
+      "start": 3.88,
+      "end": 4.22
+    },
+    {
+      "word": "compromises.",
+      "start": 4.22,
+      "end": 4.96
+    },
+    {
+      "word": "Variational",
+      "start": 5.98,
+      "end": 6.5
+    },
+    {
+      "word": "autoencoders",
+      "start": 6.5,
+      "end": 7.02
+    },
+    {
+      "word": "compressed",
+      "start": 7.02,
+      "end": 7.28
+    },
+    {
+      "word": "images",
+      "start": 7.28,
+      "end": 7.74
+    },
+    {
+      "word": "cleanly,",
+      "start": 7.74,
+      "end": 8.36
+    },
+    {
+      "word": "but",
+      "start": 8.46,
+      "end": 8.9
+    },
+    {
+      "word": "when",
+      "start": 8.9,
+      "end": 9.0
+    },
+    {
+      "word": "forced",
+      "start": 9.0,
+      "end": 9.26
+    },
+    {
+      "word": "to",
+      "start": 9.26,
+      "end": 9.42
+    },
+    {
+      "word": "guess",
+      "start": 9.42,
+      "end": 9.56
+    },
+    {
+      "word": "fine",
+      "start": 9.56,
+      "end": 9.74
+    },
+    {
+      "word": "textures",
+      "start": 9.74,
+      "end": 10.16
+    },
+    {
+      "word": "all",
+      "start": 10.16,
+      "end": 10.36
+    },
+    {
+      "word": "at",
+      "start": 10.36,
+      "end": 10.5
+    },
+    {
+      "word": "once,",
+      "start": 10.5,
+      "end": 10.76
+    },
+    {
+      "word": "they",
+      "start": 10.92,
+      "end": 11.2
+    },
+    {
+      "word": "averaged",
+      "start": 11.2,
+      "end": 11.56
+    },
+    {
+      "word": "possibilities",
+      "start": 11.56,
+      "end": 11.84
+    },
+    {
+      "word": "together",
+      "start": 11.84,
+      "end": 12.34
+    },
+    {
+      "word": "and",
+      "start": 12.34,
+      "end": 12.64
+    },
+    {
+      "word": "produced",
+      "start": 12.64,
+      "end": 12.86
+    },
+    {
+      "word": "blurry",
+      "start": 12.86,
+      "end": 13.14
+    },
+    {
+      "word": "edges.",
+      "start": 13.14,
+      "end": 13.48
+    },
+    {
+      "word": "Generative",
+      "start": 14.38,
+      "end": 14.9
+    },
+    {
+      "word": "adversarial",
+      "start": 14.9,
+      "end": 15.42
+    },
+    {
+      "word": "networks",
+      "start": 15.42,
+      "end": 15.68
+    },
+    {
+      "word": "fixed",
+      "start": 15.68,
+      "end": 16.16
+    },
+    {
+      "word": "the",
+      "start": 16.16,
+      "end": 16.3
+    },
+    {
+      "word": "blur",
+      "start": 16.3,
+      "end": 16.48
+    },
+    {
+      "word": "by",
+      "start": 16.48,
+      "end": 16.66
+    },
+    {
+      "word": "pitting",
+      "start": 16.66,
+      "end": 16.88
+    },
+    {
+      "word": "a",
+      "start": 16.88,
+      "end": 17.02
+    },
+    {
+      "word": "painter",
+      "start": 17.02,
+      "end": 17.28
+    },
+    {
+      "word": "against",
+      "start": 17.28,
+      "end": 17.52
+    },
+    {
+      "word": "a",
+      "start": 17.52,
+      "end": 17.68
+    },
+    {
+      "word": "critic,",
+      "start": 17.68,
+      "end": 17.92
+    },
+    {
+      "word": "yet",
+      "start": 18.08,
+      "end": 18.46
+    },
+    {
+      "word": "that",
+      "start": 18.46,
+      "end": 18.6
+    },
+    {
+      "word": "fragile",
+      "start": 18.6,
+      "end": 18.92
+    },
+    {
+      "word": "dual",
+      "start": 18.92,
+      "end": 19.18
+    },
+    {
+      "word": "often",
+      "start": 19.18,
+      "end": 19.48
+    },
+    {
+      "word": "collapsed",
+      "start": 19.48,
+      "end": 19.96
+    },
+    {
+      "word": "into",
+      "start": 19.96,
+      "end": 20.14
+    },
+    {
+      "word": "repeating",
+      "start": 20.14,
+      "end": 20.46
+    },
+    {
+      "word": "the",
+      "start": 20.46,
+      "end": 20.66
+    },
+    {
+      "word": "same",
+      "start": 20.66,
+      "end": 20.82
+    },
+    {
+      "word": "few",
+      "start": 20.82,
+      "end": 21.04
+    },
+    {
+      "word": "faces",
+      "start": 21.04,
+      "end": 21.28
+    },
+    {
+      "word": "over",
+      "start": 21.28,
+      "end": 21.72
+    },
+    {
+      "word": "and",
+      "start": 21.72,
+      "end": 21.9
+    },
+    {
+      "word": "over.",
+      "start": 21.9,
+      "end": 22.12
+    },
+    {
+      "word": "Meanwhile,",
+      "start": 22.54,
+      "end": 23.06
+    },
+    {
+      "word": "generating",
+      "start": 23.28,
+      "end": 23.64
+    },
+    {
+      "word": "one",
+      "start": 23.64,
+      "end": 23.96
+    },
+    {
+      "word": "pixel",
+      "start": 23.96,
+      "end": 24.26
+    },
+    {
+      "word": "at",
+      "start": 24.26,
+      "end": 24.42
+    },
+    {
+      "word": "a",
+      "start": 24.42,
+      "end": 24.5
+    },
+    {
+      "word": "time",
+      "start": 24.5,
+      "end": 24.74
+    },
+    {
+      "word": "was",
+      "start": 24.74,
+      "end": 24.88
+    },
+    {
+      "word": "painfully",
+      "start": 24.88,
+      "end": 25.24
+    },
+    {
+      "word": "slow.",
+      "start": 25.24,
+      "end": 25.56
+    },
+    {
+      "word": "Every",
+      "start": 25.8,
+      "end": 26.32
+    },
+    {
+      "word": "approach",
+      "start": 26.32,
+      "end": 26.68
+    },
+    {
+      "word": "hit",
+      "start": 26.68,
+      "end": 26.9
+    },
+    {
+      "word": "a",
+      "start": 26.9,
+      "end": 26.98
+    },
+    {
+      "word": "wall",
+      "start": 26.98,
+      "end": 27.16
+    },
+    {
+      "word": "because",
+      "start": 27.16,
+      "end": 27.42
+    },
+    {
+      "word": "jumping",
+      "start": 27.42,
+      "end": 27.54
+    },
+    {
+      "word": "straight",
+      "start": 27.54,
+      "end": 27.94
+    },
+    {
+      "word": "from",
+      "start": 27.94,
+      "end": 28.14
+    },
+    {
+      "word": "randomness",
+      "start": 28.14,
+      "end": 28.62
+    },
+    {
+      "word": "to",
+      "start": 28.62,
+      "end": 28.76
+    },
+    {
+      "word": "realism",
+      "start": 28.76,
+      "end": 29.12
+    },
+    {
+      "word": "is",
+      "start": 29.12,
+      "end": 29.42
+    },
+    {
+      "word": "simply",
+      "start": 29.42,
+      "end": 29.66
+    },
+    {
+      "word": "too",
+      "start": 29.66,
+      "end": 29.88
+    },
+    {
+      "word": "big",
+      "start": 29.88,
+      "end": 30.04
+    },
+    {
+      "word": "a",
+      "start": 30.04,
+      "end": 30.18
+    },
+    {
+      "word": "leap.",
+      "start": 30.18,
+      "end": 30.3
+    }
+  ]
+}

@@ -1,0 +1,1088 @@
+{
+  "audio": "003.diffusion-models-solved.mp3",
+  "paragraph": 3,
+  "text": "Diffusion models solved this by refusing to make the leap at all. Instead of asking a network to conjure a masterpiece from scratch, they break generation into hundreds of tiny, forgiving cleanup steps. Each step only removes a sliver of noise, which turns an unstable rivalry into a rock solid prediction problem. In twenty twenty one, OpenAI researchers proved this approach could finally beat the best adversarial models on Image Net, dropping the error score from six point nine five all the way down to four point five nine, while preserving far richer visual variety.",
+  "transcript": "Diffusion models solve this by refusing to make the leap at all. Instead of asking a network to conjure a masterpiece from scratch, they break generation into hundreds of tiny, forgiving cleanup steps. Each step only removes a sliver of noise, which turns an unstable rivalry into a rock-solid prediction problem. In 2021, OpenAI researchers proved this approach could finally beat the best adversarial models on ImageNet, dropping the error score from 6.95 all the way down to 4.59, while preserving far richer visual variety.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 7
+    }
+  ],
+  "duration": 29.72,
+  "failed_words": 7,
+  "failures": [
+    {
+      "index": 2,
+      "word": "solved",
+      "match": "approx",
+      "heard": "solve",
+      "start": 0.82
+    },
+    {
+      "index": 77,
+      "word": "point",
+      "match": "approx",
+      "heard": ".95",
+      "start": 24.56
+    },
+    {
+      "index": 78,
+      "word": "nine",
+      "match": "approx",
+      "heard": ".95",
+      "start": 24.931
+    },
+    {
+      "index": 79,
+      "word": "five",
+      "match": "approx",
+      "heard": ".95",
+      "start": 25.006
+    },
+    {
+      "index": 86,
+      "word": "point",
+      "match": "approx",
+      "heard": ".59,",
+      "start": 26.36
+    },
+    {
+      "index": 87,
+      "word": "five",
+      "match": "approx",
+      "heard": ".59,",
+      "start": 26.789
+    },
+    {
+      "index": 88,
+      "word": "nine,",
+      "match": "approx",
+      "heard": ".59,",
+      "start": 26.874
+    }
+  ],
+  "extra_heard": [],
+  "words": [
+    {
+      "word": "Diffusion",
+      "start": 0.0,
+      "end": 0.52,
+      "match": "exact"
+    },
+    {
+      "word": "models",
+      "start": 0.52,
+      "end": 0.82,
+      "match": "exact"
+    },
+    {
+      "word": "solved",
+      "start": 0.82,
+      "end": 1.2,
+      "match": "approx",
+      "heard": "solve"
+    },
+    {
+      "word": "this",
+      "start": 1.2,
+      "end": 1.42,
+      "match": "exact"
+    },
+    {
+      "word": "by",
+      "start": 1.42,
+      "end": 1.64,
+      "match": "exact"
+    },
+    {
+      "word": "refusing",
+      "start": 1.64,
+      "end": 1.98,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 1.98,
+      "end": 2.22,
+      "match": "exact"
+    },
+    {
+      "word": "make",
+      "start": 2.22,
+      "end": 2.36,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 2.36,
+      "end": 2.5,
+      "match": "exact"
+    },
+    {
+      "word": "leap",
+      "start": 2.5,
+      "end": 2.66,
+      "match": "exact"
+    },
+    {
+      "word": "at",
+      "start": 2.66,
+      "end": 2.76,
+      "match": "exact"
+    },
+    {
+      "word": "all.",
+      "start": 2.76,
+      "end": 2.96,
+      "match": "exact"
+    },
+    {
+      "word": "Instead",
+      "start": 3.12,
+      "end": 3.68,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 3.68,
+      "end": 3.86,
+      "match": "exact"
+    },
+    {
+      "word": "asking",
+      "start": 3.86,
+      "end": 4.12,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 4.12,
+      "end": 4.26,
+      "match": "exact"
+    },
+    {
+      "word": "network",
+      "start": 4.26,
+      "end": 4.52,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 4.52,
+      "end": 4.74,
+      "match": "exact"
+    },
+    {
+      "word": "conjure",
+      "start": 4.74,
+      "end": 5.12,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 5.12,
+      "end": 5.22,
+      "match": "exact"
+    },
+    {
+      "word": "masterpiece",
+      "start": 5.22,
+      "end": 5.5,
+      "match": "exact"
+    },
+    {
+      "word": "from",
+      "start": 5.5,
+      "end": 5.84,
+      "match": "exact"
+    },
+    {
+      "word": "scratch,",
+      "start": 5.84,
+      "end": 6.12,
+      "match": "exact"
+    },
+    {
+      "word": "they",
+      "start": 6.46,
+      "end": 6.86,
+      "match": "exact"
+    },
+    {
+      "word": "break",
+      "start": 6.86,
+      "end": 7.08,
+      "match": "exact"
+    },
+    {
+      "word": "generation",
+      "start": 7.08,
+      "end": 7.42,
+      "match": "exact"
+    },
+    {
+      "word": "into",
+      "start": 7.42,
+      "end": 7.8,
+      "match": "exact"
+    },
+    {
+      "word": "hundreds",
+      "start": 7.8,
+      "end": 8.12,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 8.12,
+      "end": 8.4,
+      "match": "exact"
+    },
+    {
+      "word": "tiny,",
+      "start": 8.4,
+      "end": 8.7,
+      "match": "exact"
+    },
+    {
+      "word": "forgiving",
+      "start": 8.9,
+      "end": 9.18,
+      "match": "exact"
+    },
+    {
+      "word": "cleanup",
+      "start": 9.18,
+      "end": 9.66,
+      "match": "exact"
+    },
+    {
+      "word": "steps.",
+      "start": 9.66,
+      "end": 9.92,
+      "match": "exact"
+    },
+    {
+      "word": "Each",
+      "start": 10.36,
+      "end": 10.92,
+      "match": "exact"
+    },
+    {
+      "word": "step",
+      "start": 10.92,
+      "end": 11.22,
+      "match": "exact"
+    },
+    {
+      "word": "only",
+      "start": 11.22,
+      "end": 11.52,
+      "match": "exact"
+    },
+    {
+      "word": "removes",
+      "start": 11.52,
+      "end": 11.94,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 11.94,
+      "end": 12.06,
+      "match": "exact"
+    },
+    {
+      "word": "sliver",
+      "start": 12.06,
+      "end": 12.36,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 12.36,
+      "end": 12.5,
+      "match": "exact"
+    },
+    {
+      "word": "noise,",
+      "start": 12.5,
+      "end": 12.74,
+      "match": "exact"
+    },
+    {
+      "word": "which",
+      "start": 12.98,
+      "end": 13.34,
+      "match": "exact"
+    },
+    {
+      "word": "turns",
+      "start": 13.34,
+      "end": 13.62,
+      "match": "exact"
+    },
+    {
+      "word": "an",
+      "start": 13.62,
+      "end": 13.8,
+      "match": "exact"
+    },
+    {
+      "word": "unstable",
+      "start": 13.8,
+      "end": 14.14,
+      "match": "exact"
+    },
+    {
+      "word": "rivalry",
+      "start": 14.14,
+      "end": 14.52,
+      "match": "exact"
+    },
+    {
+      "word": "into",
+      "start": 14.52,
+      "end": 15.02,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 15.02,
+      "end": 15.18,
+      "match": "exact"
+    },
+    {
+      "word": "rock",
+      "start": 15.18,
+      "end": 15.44,
+      "match": "exact"
+    },
+    {
+      "word": "solid",
+      "start": 15.44,
+      "end": 15.76,
+      "match": "exact"
+    },
+    {
+      "word": "prediction",
+      "start": 15.76,
+      "end": 15.98,
+      "match": "exact"
+    },
+    {
+      "word": "problem.",
+      "start": 15.98,
+      "end": 16.38,
+      "match": "exact"
+    },
+    {
+      "word": "In",
+      "start": 16.76,
+      "end": 17.3,
+      "match": "exact"
+    },
+    {
+      "word": "twenty",
+      "start": 17.3,
+      "end": 17.476,
+      "match": "exact"
+    },
+    {
+      "word": "twenty",
+      "start": 17.476,
+      "end": 17.652,
+      "match": "exact"
+    },
+    {
+      "word": "one,",
+      "start": 17.652,
+      "end": 17.74,
+      "match": "exact"
+    },
+    {
+      "word": "OpenAI",
+      "start": 18.18,
+      "end": 18.56,
+      "match": "exact"
+    },
+    {
+      "word": "researchers",
+      "start": 18.56,
+      "end": 18.94,
+      "match": "exact"
+    },
+    {
+      "word": "proved",
+      "start": 18.94,
+      "end": 19.46,
+      "match": "exact"
+    },
+    {
+      "word": "this",
+      "start": 19.46,
+      "end": 19.72,
+      "match": "exact"
+    },
+    {
+      "word": "approach",
+      "start": 19.72,
+      "end": 20.06,
+      "match": "exact"
+    },
+    {
+      "word": "could",
+      "start": 20.06,
+      "end": 20.3,
+      "match": "exact"
+    },
+    {
+      "word": "finally",
+      "start": 20.3,
+      "end": 20.6,
+      "match": "exact"
+    },
+    {
+      "word": "beat",
+      "start": 20.6,
+      "end": 20.86,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 20.86,
+      "end": 21.02,
+      "match": "exact"
+    },
+    {
+      "word": "best",
+      "start": 21.02,
+      "end": 21.2,
+      "match": "exact"
+    },
+    {
+      "word": "adversarial",
+      "start": 21.2,
+      "end": 21.82,
+      "match": "exact"
+    },
+    {
+      "word": "models",
+      "start": 21.82,
+      "end": 22.14,
+      "match": "exact"
+    },
+    {
+      "word": "on",
+      "start": 22.14,
+      "end": 22.38,
+      "match": "exact"
+    },
+    {
+      "word": "Image",
+      "start": 22.38,
+      "end": 22.642,
+      "match": "exact"
+    },
+    {
+      "word": "Net,",
+      "start": 22.642,
+      "end": 22.8,
+      "match": "exact"
+    },
+    {
+      "word": "dropping",
+      "start": 22.94,
+      "end": 23.46,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 23.46,
+      "end": 23.64,
+      "match": "exact"
+    },
+    {
+      "word": "error",
+      "start": 23.64,
+      "end": 23.82,
+      "match": "exact"
+    },
+    {
+      "word": "score",
+      "start": 23.82,
+      "end": 24.08,
+      "match": "exact"
+    },
+    {
+      "word": "from",
+      "start": 24.08,
+      "end": 24.36,
+      "match": "exact"
+    },
+    {
+      "word": "six",
+      "start": 24.36,
+      "end": 24.56,
+      "match": "exact"
+    },
+    {
+      "word": "point",
+      "start": 24.56,
+      "end": 24.931,
+      "match": "approx",
+      "heard": ".95"
+    },
+    {
+      "word": "nine",
+      "start": 24.931,
+      "end": 25.006,
+      "match": "approx",
+      "heard": ".95"
+    },
+    {
+      "word": "five",
+      "start": 25.006,
+      "end": 25.08,
+      "match": "approx",
+      "heard": ".95"
+    },
+    {
+      "word": "all",
+      "start": 25.08,
+      "end": 25.56,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 25.56,
+      "end": 25.72,
+      "match": "exact"
+    },
+    {
+      "word": "way",
+      "start": 25.72,
+      "end": 25.84,
+      "match": "exact"
+    },
+    {
+      "word": "down",
+      "start": 25.84,
+      "end": 26.04,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 26.04,
+      "end": 26.22,
+      "match": "exact"
+    },
+    {
+      "word": "four",
+      "start": 26.22,
+      "end": 26.36,
+      "match": "exact"
+    },
+    {
+      "word": "point",
+      "start": 26.36,
+      "end": 26.789,
+      "match": "approx",
+      "heard": ".59,"
+    },
+    {
+      "word": "five",
+      "start": 26.789,
+      "end": 26.874,
+      "match": "approx",
+      "heard": ".59,"
+    },
+    {
+      "word": "nine,",
+      "start": 26.874,
+      "end": 26.96,
+      "match": "approx",
+      "heard": ".59,"
+    },
+    {
+      "word": "while",
+      "start": 27.2,
+      "end": 27.56,
+      "match": "exact"
+    },
+    {
+      "word": "preserving",
+      "start": 27.56,
+      "end": 27.88,
+      "match": "exact"
+    },
+    {
+      "word": "far",
+      "start": 27.88,
+      "end": 28.18,
+      "match": "exact"
+    },
+    {
+      "word": "richer",
+      "start": 28.18,
+      "end": 28.46,
+      "match": "exact"
+    },
+    {
+      "word": "visual",
+      "start": 28.46,
+      "end": 28.74,
+      "match": "exact"
+    },
+    {
+      "word": "variety.",
+      "start": 28.74,
+      "end": 29.1,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "Diffusion",
+      "start": 0.0,
+      "end": 0.52
+    },
+    {
+      "word": "models",
+      "start": 0.52,
+      "end": 0.82
+    },
+    {
+      "word": "solve",
+      "start": 0.82,
+      "end": 1.2
+    },
+    {
+      "word": "this",
+      "start": 1.2,
+      "end": 1.42
+    },
+    {
+      "word": "by",
+      "start": 1.42,
+      "end": 1.64
+    },
+    {
+      "word": "refusing",
+      "start": 1.64,
+      "end": 1.98
+    },
+    {
+      "word": "to",
+      "start": 1.98,
+      "end": 2.22
+    },
+    {
+      "word": "make",
+      "start": 2.22,
+      "end": 2.36
+    },
+    {
+      "word": "the",
+      "start": 2.36,
+      "end": 2.5
+    },
+    {
+      "word": "leap",
+      "start": 2.5,
+      "end": 2.66
+    },
+    {
+      "word": "at",
+      "start": 2.66,
+      "end": 2.76
+    },
+    {
+      "word": "all.",
+      "start": 2.76,
+      "end": 2.96
+    },
+    {
+      "word": "Instead",
+      "start": 3.12,
+      "end": 3.68
+    },
+    {
+      "word": "of",
+      "start": 3.68,
+      "end": 3.86
+    },
+    {
+      "word": "asking",
+      "start": 3.86,
+      "end": 4.12
+    },
+    {
+      "word": "a",
+      "start": 4.12,
+      "end": 4.26
+    },
+    {
+      "word": "network",
+      "start": 4.26,
+      "end": 4.52
+    },
+    {
+      "word": "to",
+      "start": 4.52,
+      "end": 4.74
+    },
+    {
+      "word": "conjure",
+      "start": 4.74,
+      "end": 5.12
+    },
+    {
+      "word": "a",
+      "start": 5.12,
+      "end": 5.22
+    },
+    {
+      "word": "masterpiece",
+      "start": 5.22,
+      "end": 5.5
+    },
+    {
+      "word": "from",
+      "start": 5.5,
+      "end": 5.84
+    },
+    {
+      "word": "scratch,",
+      "start": 5.84,
+      "end": 6.12
+    },
+    {
+      "word": "they",
+      "start": 6.46,
+      "end": 6.86
+    },
+    {
+      "word": "break",
+      "start": 6.86,
+      "end": 7.08
+    },
+    {
+      "word": "generation",
+      "start": 7.08,
+      "end": 7.42
+    },
+    {
+      "word": "into",
+      "start": 7.42,
+      "end": 7.8
+    },
+    {
+      "word": "hundreds",
+      "start": 7.8,
+      "end": 8.12
+    },
+    {
+      "word": "of",
+      "start": 8.12,
+      "end": 8.4
+    },
+    {
+      "word": "tiny,",
+      "start": 8.4,
+      "end": 8.7
+    },
+    {
+      "word": "forgiving",
+      "start": 8.9,
+      "end": 9.18
+    },
+    {
+      "word": "cleanup",
+      "start": 9.18,
+      "end": 9.66
+    },
+    {
+      "word": "steps.",
+      "start": 9.66,
+      "end": 9.92
+    },
+    {
+      "word": "Each",
+      "start": 10.36,
+      "end": 10.92
+    },
+    {
+      "word": "step",
+      "start": 10.92,
+      "end": 11.22
+    },
+    {
+      "word": "only",
+      "start": 11.22,
+      "end": 11.52
+    },
+    {
+      "word": "removes",
+      "start": 11.52,
+      "end": 11.94
+    },
+    {
+      "word": "a",
+      "start": 11.94,
+      "end": 12.06
+    },
+    {
+      "word": "sliver",
+      "start": 12.06,
+      "end": 12.36
+    },
+    {
+      "word": "of",
+      "start": 12.36,
+      "end": 12.5
+    },
+    {
+      "word": "noise,",
+      "start": 12.5,
+      "end": 12.74
+    },
+    {
+      "word": "which",
+      "start": 12.98,
+      "end": 13.34
+    },
+    {
+      "word": "turns",
+      "start": 13.34,
+      "end": 13.62
+    },
+    {
+      "word": "an",
+      "start": 13.62,
+      "end": 13.8
+    },
+    {
+      "word": "unstable",
+      "start": 13.8,
+      "end": 14.14
+    },
+    {
+      "word": "rivalry",
+      "start": 14.14,
+      "end": 14.52
+    },
+    {
+      "word": "into",
+      "start": 14.52,
+      "end": 15.02
+    },
+    {
+      "word": "a",
+      "start": 15.02,
+      "end": 15.18
+    },
+    {
+      "word": "rock",
+      "start": 15.18,
+      "end": 15.44
+    },
+    {
+      "word": "-solid",
+      "start": 15.44,
+      "end": 15.76
+    },
+    {
+      "word": "prediction",
+      "start": 15.76,
+      "end": 15.98
+    },
+    {
+      "word": "problem.",
+      "start": 15.98,
+      "end": 16.38
+    },
+    {
+      "word": "In",
+      "start": 16.76,
+      "end": 17.3
+    },
+    {
+      "word": "2021,",
+      "start": 17.3,
+      "end": 17.74
+    },
+    {
+      "word": "OpenAI",
+      "start": 18.18,
+      "end": 18.56
+    },
+    {
+      "word": "researchers",
+      "start": 18.56,
+      "end": 18.94
+    },
+    {
+      "word": "proved",
+      "start": 18.94,
+      "end": 19.46
+    },
+    {
+      "word": "this",
+      "start": 19.46,
+      "end": 19.72
+    },
+    {
+      "word": "approach",
+      "start": 19.72,
+      "end": 20.06
+    },
+    {
+      "word": "could",
+      "start": 20.06,
+      "end": 20.3
+    },
+    {
+      "word": "finally",
+      "start": 20.3,
+      "end": 20.6
+    },
+    {
+      "word": "beat",
+      "start": 20.6,
+      "end": 20.86
+    },
+    {
+      "word": "the",
+      "start": 20.86,
+      "end": 21.02
+    },
+    {
+      "word": "best",
+      "start": 21.02,
+      "end": 21.2
+    },
+    {
+      "word": "adversarial",
+      "start": 21.2,
+      "end": 21.82
+    },
+    {
+      "word": "models",
+      "start": 21.82,
+      "end": 22.14
+    },
+    {
+      "word": "on",
+      "start": 22.14,
+      "end": 22.38
+    },
+    {
+      "word": "ImageNet,",
+      "start": 22.38,
+      "end": 22.8
+    },
+    {
+      "word": "dropping",
+      "start": 22.94,
+      "end": 23.46
+    },
+    {
+      "word": "the",
+      "start": 23.46,
+      "end": 23.64
+    },
+    {
+      "word": "error",
+      "start": 23.64,
+      "end": 23.82
+    },
+    {
+      "word": "score",
+      "start": 23.82,
+      "end": 24.08
+    },
+    {
+      "word": "from",
+      "start": 24.08,
+      "end": 24.36
+    },
+    {
+      "word": "6",
+      "start": 24.36,
+      "end": 24.56
+    },
+    {
+      "word": ".95",
+      "start": 24.56,
+      "end": 25.08
+    },
+    {
+      "word": "all",
+      "start": 25.08,
+      "end": 25.56
+    },
+    {
+      "word": "the",
+      "start": 25.56,
+      "end": 25.72
+    },
+    {
+      "word": "way",
+      "start": 25.72,
+      "end": 25.84
+    },
+    {
+      "word": "down",
+      "start": 25.84,
+      "end": 26.04
+    },
+    {
+      "word": "to",
+      "start": 26.04,
+      "end": 26.22
+    },
+    {
+      "word": "4",
+      "start": 26.22,
+      "end": 26.36
+    },
+    {
+      "word": ".59,",
+      "start": 26.36,
+      "end": 26.96
+    },
+    {
+      "word": "while",
+      "start": 27.2,
+      "end": 27.56
+    },
+    {
+      "word": "preserving",
+      "start": 27.56,
+      "end": 27.88
+    },
+    {
+      "word": "far",
+      "start": 27.88,
+      "end": 28.18
+    },
+    {
+      "word": "richer",
+      "start": 28.18,
+      "end": 28.46
+    },
+    {
+      "word": "visual",
+      "start": 28.46,
+      "end": 28.74
+    },
+    {
+      "word": "variety.",
+      "start": 28.74,
+      "end": 29.1
+    }
+  ]
+}

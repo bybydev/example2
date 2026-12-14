@@ -1,68 +1,168 @@
-# Storyboard — <Video Title>
+# Storyboard — Diffusion Models Explained
 
-- **Target length:** <Set in Step 0 plan based on topic depth — avoid stretching or compressing to an arbitrary default> (quick calibration rule: **~175 words per finished minute** including padding — verify with `mycli remotion doctor --storyboard`)
-- **Audience:** <Define your target viewer and depth>
+- **Target length:** ~9–9.5 minutes (1,523 spoken words; ~9m33s at 165 wpm / ~8m47s at 180 wpm including padding + 2.0s Brand Sting)
+- **Audience:** Software engineers, ML-curious developers, and technical builders who know basic neural networks (loss functions, attention, encoders) and want a real, up-to-date mental model from DDPM to Latent Diffusion, CFG, DiT, and Flow Matching.
 - **Canvas & visual system (`src/theme/tokens.ts`, `src/ui/Stage.tsx`):** 1920×1080, 30 fps, full-canvas compact safe padding (`80px` X / `54px` Y → `1760×972px` live visual area)
   - Background: `#131B2E` (gradient to `#0F172A`) | Surface cards: `#1C2842` / `#253456` | Subtle border: `rgba(255,255,255,0.14)`
-  - **Semantic color coding (keep consistent across every chapter):**
-    - **Cyan (`#38BDF8`)** — Primary concept, baseline, parallel/efficient path
-    - **Amber (`#F59E0B`)** — Contrasting concept, trade-off, cost/latency pressure
-    - **Emerald (`#34D399`)** — Optimizations, wins, takeaways, positive outcomes
-    - **Rose (`#FB7185`)** — Bottlenecks, failure modes, hard ceilings, warnings
-  - Typography (`public/fonts/`, `src/theme/fonts.ts`): `Space Grotesk` (`display`) for titles & thumbnails, `Inter` (`sans`) for body & captions, `JetBrains Mono` (`mono`) for code, badges, and counters, `Caveat` (`handwritten`) for callout annotations.
-  - Audio (`src/lib/audio.tsx`): `VoiceoverTrack` (`public/voiceover/*.mp3`), global `<BackgroundMusic />` mounted once in `src/Video.tsx` (`public/music/bg-ambient.mp3`, `volume={0.08}`), and typed `<Sfx />` cues (`public/sfx/*.mp3`).
-- **Motion-design & anti-slide-deck rules:**
-  - **Toolkit, not a fixed layout mold:** The starter chapters and `src/ui/` primitives are a minimal demo and optional building blocks — never blindly clone their card/grid look. Tailor each video's visual style, custom graphics/SVGs, layout composition, and pacing to its own topic and narrative.
-  - **Use boxes sparingly & leave breathing room:** Laying diagrams, equations, SVGs, and charts directly on the open canvas is completely fine — don't try to fill every empty space or wrap everything in bordered cards. Keep layouts airy and easy to scan, using boxes where grouping genuinely adds clarity.
-  - **Include drafted voiceover text per beat:** Write each beat's spoken narration directly inside `content/storyboard.md` so narration, visual layout, and `cueFrame()` words are reviewed together; in Step 2, derive and extract `content/voiceover.md` from these paragraphs (with light Chatterbox/TTS-friendly polish as needed — avoid doubled hyphenated words like `matrix-matrix`/`back-to-back`, echoed phrases inside one paragraph, semicolons, and unspaced PascalCase). Keep speech human: when showing a long list on screen (e.g., 6+ tools or agents), read only 2–3 representative examples out loud and move on.
-  - **Write concise spatial choreography instead of ASCII wireframes:** Describe each beat as *Start → On `"cue"` → reframe/reveal* (2–4 lines) so motion, balance, and negative space are clear without boxy ASCII art. (See `docs/writing-and-tts.md` and `docs/visual-and-motion.md` for full rules.)
-  - Use `<Stage>`'s default **transient chapter badge** (`0px` layout cost, fades out after `~2.5s`) — never pin a permanent header bar or 4-dot legend strip across every chapter.
-  - **Busy illustration beats** (loops, pipelines, code + diagram splits, waterfalls, trees, shields): **no `<SectionTitle>` header/eyebrow/subtitle** — let the diagram fill the full canvas with labels inside its nodes/panels.
-  - **Spacious thesis / roadmap / checklist beats:** keep a crisp single-line title only (no redundant narration subtitle).
-  - **Progressive reveal & spatial reframing (no dimmed spoilers):** Open every beat visually alive on its first focal subject (centered or wide, zero empty dead space), then reveal subsequent panels, bars, rows, and columns fresh (`opacity: 0 → 1`) on exact single-word `cueFrame()` cues while earlier elements smoothly glide/reframe or hand off via a sub-beat — never pre-show future elements dimmed at `0.3` opacity. Pass `{ keepAtEnd: true }` to `sceneWindow()` on each chapter's last beat.
+  - **Semantic color coding (consistent across every chapter):**
+    - **Cyan (`#38BDF8`)** — Core diffusion mechanics, forward/reverse process, latent space, baseline architecture
+    - **Amber (`#F59E0B`)** — Guidance steering, trade-offs, compute cost, hyperparameter tension
+    - **Emerald (`#34D399`)** — Breakthroughs, compression wins, scaling gains, straight-line Flow Matching speedups
+    - **Rose (`#FB7185`)** — Bottlenecks, GAN/VAE failure modes, pixel compute walls, oversaturation ceilings
+  - Typography (`public/fonts/`, `src/theme/fonts.ts`): `Space Grotesk` (`display`), `Inter` (`sans`), `JetBrains Mono` (`mono`), `Caveat` (`handwritten`).
+  - Math (`src/ui/math.tsx`): Synchronous KaTeX (`<EquationBlock />`, `<Latex />`, `texTone()`).
+  - Audio (`src/lib/audio.tsx`): `VoiceoverTrack`, single global `<BackgroundMusic />` in `src/Video.tsx`, and typed `<Sfx />` cues (`public/sfx/`).
 
 ### Per-Chapter Word Budget Summary
 
-| Chapter | ID | Paragraphs | Focus | Target Words | Est. Time |
+| Chapter | ID | Paragraphs | Focus | Target Words | Est. Time (165 wpm) |
 | --- | --- | --- | --- | ---: | ---: |
-| 01 — Hook | `01-hook` | 1 | Opening paradox & thesis (25–45s, < 60s) | ~100 | ~0:34 |
-| 02 — Main Point | `02-main-point` | 2 | Core visual breakdown | ~250 | ~1:25 |
-| 03 — Outro | `03-outro` | 3 | Recap + Spokio Studio CTA | ~100 | ~0:34 |
-| **Total** | **3 chapters** | **3 paras** | **Replace with real chapters** | **~450** | **~2:35** |
+| 01 — Hook | `01-hook` | 1 | Opening paradox: destroying data to create it (25–45s, < 60s) | 91 | ~0:33 |
+| 02 — Why Diffusion Won | `02-why-diffusion-won` | 2–3 | One-shot failure modes (VAE/GAN) & 2021 ImageNet breakthrough | 187 | ~1:08 |
+| 03 — Forward & Reverse Noise | `03-forward-and-reverse` | 4–6 | Closed-form forward jump, noise-prediction MSE & score landscape | 274 | ~1:40 |
+| 04 — Latent Diffusion | `04-latent-diffusion` | 7–8 | Pixel compute wall & 48× VAE perceptual compression ($64\times64\times4$) | 177 | ~1:04 |
+| 05 — Prompts & Guidance | `05-text-guidance` | 9–11 | Cross-attention, Classifier-Free Guidance extrapolation & $w$ dial | 266 | ~1:37 |
+| 06 — DiT & Rectified Flow | `06-modern-evolution` | 12–14 | DDIM step skipping, Diffusion Transformers (DiT) & straight Flow Matching | 270 | ~1:38 |
+| 07 — Beyond Images | `07-beyond-images` | 15–16 | Spacetime video patches, AlphaFold 3 atomic clouds & parallel text | 141 | ~0:51 |
+| 08 — Recap & Outro | `08-recap-and-outro` | 17–18 | Five-layer mental model recap + Spokio Studio evergreen CTA | 117 | ~0:43 |
+| **Total** | **8 chapters** | **18 paras** | **Full modern diffusion stack (+ 2.0s Brand Sting)** | **1,523** | **~9:33** |
 
 ---
 
 ## Chapter 01 — Hook (`01-hook`, paragraphs: 1)
 
-**Goal:** Open with a concrete hook or paradox, frame the core question, and establish the video's thesis — aim for **25–45 seconds (~70–120 spoken words)** and keep it **under 60 seconds** so the brand sting lands early.
+**Goal:** Open with the counterintuitive destruction-to-creation paradox, tease images, video, and 3D molecules, and land cleanly under 45 seconds before the Brand Sting.
 
-- **Paragraph 1 — Opening Hook *(Spacious Thesis Beat)*:**
-  - **Voiceover:** *"Welcome to this video. Replace this hook paragraph with your real opening narration."*
-  - **Beat:** State the hook and showcase bundled fonts, SFX, music, and synced Whisper timing.
-  - **Visuals:** Clean single-line `SectionTitle` (no redundant subtitle) + glowing thesis `Card` with handwritten `Caveat` note + 3-column `StatCallout` & `AnimatedNumber` strip.
-  - **Motion & `cueFrame` cues:** On `"Replace"` → slide in thesis banner; on `"hook"` → `pop-in` SFX + stat cards; on `"narration"` → `chime-positive` SFX + handwritten annotation.
+- **Paragraph 1 — The Destruction Paradox *(Full-Canvas Visual Hook — No `SectionTitle`)*:**
+  - **Voiceover:** *"Every modern image generator starts with pure random static. There are no hidden sketches underneath, just meaningless mathematical noise. Yet within seconds, that static sharpens into a photorealistic scene, a smooth video clip, or even the folding shape of a living protein. For years, researchers tried to teach models to paint in a single leap, and it kept breaking down. The breakthrough came from doing the exact opposite. To teach a machine how to create, you first teach it how to destroy, then train it to play the tape in reverse."*
+  - **Visuals & Choreography:** **Start** centered on a large animated Gaussian static grid (`cyan` particles flickering organically on open dark canvas). **On `"sharpens"`:** noise particles smoothly coalesce into a crisp glowing geometric landscape frame. **On `"protein"`:** landscape slides left as two companion cards spring in right (video timeline strip + 3D molecular node graph, `emerald`). **On `"destroy"`:** whole trio shifts into a clean horizontal corruption strip (crisp image → noisy → pure static, `rose` tint) with a forward arrow. **On `"reverse"`:** a glowing `emerald` rewind arrow sweeps backward across the strip, settling calmly (`{ keepAtEnd: true }`, no boundary whoosh SFX before Brand Sting).
+  - **Motion & `cueFrame` cues:** On `"sharpens"` → `chime-positive` SFX + coalesce static into crisp artwork; on `"protein"` → `pop-in` SFX + reveal video and 3D molecule visuals; on `"destroy"` → `glitch-short` SFX + corrupt clean frame into static; on `"reverse"` → `magnetic-snap` SFX + sweep glowing reverse arrow backward.
 
 > **Brand sting** — after `01-hook` · 2.0s · silent (no voiceover) · configured in `video.config.json → brandSting`
 
 ---
 
-## Chapter 02 — Main Point (`02-main-point`, paragraphs: 2)
+## Chapter 02 — Why Diffusion Won (`02-why-diffusion-won`, paragraphs: 2–3)
 
-**Goal:** Illustrate the script-to-timeline sync pipeline visually using full-canvas diagrams and SFX.
+**Goal:** Explain why earlier generative families struggled with one-shot generation and ground diffusion's takeover in the 2021 ImageNet benchmark.
 
-- **Paragraph 2 — Sync Pipeline *(Full-Canvas Busy Diagram Beat — No `SectionTitle`)*:**
-  - **Voiceover:** *"Here is the main point. Split your script into one paragraph per blank line so each paragraph maps to one voiceover clip and one Whisper timing sidecar."*
-  - **Beat:** Show `content/voiceover.md` splitting into `public/voiceover/*.mp3` and `content/timings/*.json` (+ `content/subtitles.srt`).
-  - **Visuals & Choreography:** Full-canvas 3-column flow on `<Stage>`'s open backdrop (no `SectionTitle`). **Start:** `CodePanel` (`content/voiceover.md`) centered → **on `"maps"`:** glide `CodePanel` left and draw two separated `<SvgLink>` lanes right → **on `"voiceover"` / `"Whisper"`:** reveal stacked `NodeBox` targets (`public/voiceover/*.mp3` + `content/timings/*.json` with `MeterBar`) and bottom `CheckRow` (`content/subtitles.srt`).
-  - **Motion & `cueFrame` cues:** On `"Split"` → `slide` SFX + reveal `CodePanel`; on `"maps"` → `magnetic-snap` SFX + draw `SvgLink` connectors; on `"voiceover"` → `data-blip` SFX + `MP3` packet; on `"Whisper"` → `success-ding` SFX + `JSON` packet + `MeterBar` to 100% + `CheckRow` active.
+- **Paragraph 2 — The One-Shot Generation Trap *(Full-Canvas 3-Column Comparison — No `SectionTitle`)*:**
+  - **Voiceover:** *"Before diffusion took over, generating complex pictures in one leap forced ugly compromises. Variational autoencoders compressed images cleanly, but when forced to guess fine textures all at once, they averaged possibilities together and produced blurry edges. Generative adversarial networks fixed the blur by pitting a painter against a critic, yet that fragile duel often collapsed into repeating the same few faces over and over. Meanwhile, generating one pixel at a time was painfully slow. Every approach hit a wall because jumping straight from randomness to realism is simply too big a leap."*
+  - **Visuals & Choreography:** **Start** centered on a single crisp `"Variational Autoencoder"` visual column (`cyan` → soft blurry silhouette, `amber` badge `"Blurry Averaging"`). **On `"adversarial"`:** glide column 1 left and spring in column 2 (`"GAN Duel"`, Generator vs. Discriminator loop sparking `rose` `"Mode Collapse"` repeated-grid icon). **On `"pixel"`:** spring in column 3 (`"Autoregressive"`, tiny cursor scanning pixel grid with `amber` `"Slow"` timer). **On `"wall"`:** subtle `rose` barrier bar stamps beneath all three showing `"Noise → Image (1 Leap)"` cracking in the middle.
+  - **Motion & `cueFrame` cues:** On `"blurry"` → `click-subtle` SFX + blur filter pulse on VAE output; on `"adversarial"` → `slide` SFX + reveal GAN generator/discriminator duel; on `"collapsed"` → `error-buzz` SFX + flash repeated identical silhouettes; on `"pixel"` → `pop-in` SFX + reveal slow pixel-scanning column; on `"wall"` → `thud-low` SFX + stamp bottom one-leap failure bar.
+
+- **Paragraph 3 — Breaking the Leap into Tiny Steps *(Spacious Thesis + Benchmark Beat)*:**
+  - **Voiceover:** *"Diffusion models solved this by refusing to make the leap at all. Instead of asking a network to conjure a masterpiece from scratch, they break generation into hundreds of tiny, forgiving cleanup steps. Each step only removes a sliver of noise, which turns an unstable rivalry into a rock solid prediction problem. In twenty twenty one, OpenAI researchers proved this approach could finally beat the best adversarial models on Image Net, dropping the error score from six point nine five all the way down to four point five nine, while preserving far richer visual variety."*
+  - **Visuals & Choreography:** Single-line `SectionTitle` (`"Tiny Steps Beat One Giant Leap"`). **Start** with a smooth multi-step staircase path (`cyan` → `emerald`, 8 glowing stepping stones bridging `"Noise"` to `"Data"`). **On `"forgiving"`:** highlight a single magnified step showing a tiny noise delta (`emerald` pill `"Stable MSE Training"`). **On `"beat"`:** staircase glides to top half and a clean horizontal ImageNet 256×256 FID comparison bar pair reveals below: `BigGAN-deep` (`6.95`, `rose`) vs. `Diffusion ADM-G` (`4.59`, `emerald`, badge `"Lower FID = Better"` + OpenAI `BrandChip`). **On `"variety"`:** spring a clean `"High Distribution Coverage"` checkmark badge (`{ keepAtEnd: true }`).
+  - **Motion & `cueFrame` cues:** On `"forgiving"` → `pop-in` SFX + zoom into single denoising step badge; on `"beat"` → `slide` SFX + reveal ImageNet FID bar comparison; on `"dropping"` → `scale-down` SFX + animate diffusion bar dropping to `4.59`; on `"variety"` → `success-ding` SFX + highlight diversity checkmark.
 
 ---
 
-## Chapter 03 — Outro (`03-outro`, paragraphs: 3)
+## Chapter 03 — Forward Noise & Predicting the Noise (`03-forward-and-reverse`, paragraphs: 4–6)
 
-**Goal:** Close with a clean Spokio Studio CTA (like, subscribe, comment, thanks for watching, see you in the next one) while leaving YouTube's right-hand end-screen card zone unobstructed.
+**Goal:** Build concrete intuition and clean KaTeX math for the forward process, the closed-form jump shortcut, noise-prediction MSE, and score-function geometry.
 
-- **Paragraph 3 — Spokio Studio Outro *(Reusable `<OutroScene />`)*:**
-  - **Voiceover:** *"If this helped, hit like, subscribe to Spokio Studio, and drop a comment below. Thanks for watching, and see you in the next one."*
-  - **Visuals:** `<OutroScene />` (`src/ui/OutroScene.tsx`) with Spokio Studio lockup + animated YouTube-style cursor clicking `Like`, `Subscribe → Subscribed` (with ringing bell), and `Comment` on the left, keeping the right side clean open space for YouTube end-screen elements (no visible placeholder boxes).
+- **Paragraph 4 — The Forward Process & Closed-Form Jump *(Full-Canvas Pipeline + KaTeX Equation — No `SectionTitle`)*:**
+  - **Voiceover:** *"The mechanics begin with a forward process that requires zero learning. You take a crisp training photo and slowly mix in tiny amounts of Gaussian noise across a thousand scheduled steps until nothing remains but pure static. Running a thousand sequential loops for every training example would take forever, so diffusion relies on a clever mathematical trick. Because adding independent bell curves produces another smooth curve, one closed form formula jumps directly from the clean image to any noisy stage in a single calculation, giving the model endless training pairs on demand."*
+  - **Visuals & Choreography:** **Start** on a clean 5-stage horizontal strip across the upper canvas (`x_0` clean vector landscape → `x_250` → `x_500` → `x_750` → `x_1000` pure static, `cyan` accents). **On `"scheduled"`:** animate tiny noise granules incrementing along the top timeline (`t = 0 → 1000`). **On `"trick"`:** draw a bright arching `emerald` bypass arrow leaping directly from `x_0` to `x_t`. **On `"formula"`:** reveal a clean `<EquationBlock>` below on open canvas showing $x_t = \sqrt{\bar{\alpha}_t}\,x_0 + \sqrt{1-\bar{\alpha}_t}\,\epsilon$ with `cyan` (`x_0`), `amber` (`\epsilon`), and `emerald` (`\bar{\alpha}_t`) color coding + `Caveat` callout `"1 step during training!"`.
+  - **Motion & `cueFrame` cues:** On `"scheduled"` → `tick-digital` SFX + step forward noise schedule bar; on `"trick"` → `swish` SFX + draw arching bypass arrow from `x_0` to `x_t`; on `"formula"` → `pop-in` SFX + reveal color-coded KaTeX closed-form equation; on `"pairs"` → `chime-positive` SFX + highlight `(x_t, ε)` training pair pill.
+
+- **Paragraph 5 — Why Predict Noise Instead of Pixels *(Full-Canvas Neural Network Flow + KaTeX Loss — No `SectionTitle`)*:**
+  - **Voiceover:** *"Once you have that noisy snapshot, training becomes remarkably simple. You hand the corrupted image and its current timestep number to a neural network. Now here is the subtle design choice made famous by the twenty twenty paper. Instead of asking the network to predict the final clean picture directly, you ask it to predict only the noise that was mixed in. Subtracting that predicted noise is mathematically cleaner and easier to learn. You compare the predicted noise against the actual random noise you added, measure the squared error, and update the weights."*
+  - **Visuals & Choreography:** **Start** centered on a left-to-right neural training flow: noisy input tile `x_t` + timestep chip `t` feeding into a stylized `Neural Network (ε_θ)` node (`cyan`). **On `"directly"`:** briefly show a crossed-out `rose` ghost branch `"Predict x_0"` fading cleanly away while the main `emerald` branch `"Predict Noise ε_θ(x_t, t)"` glows bright. **On `"actual"`:** bring in the ground-truth noise grid `ε` (`amber`) alongside predicted noise `ε_θ` (`cyan`) feeding into a comparison diff icon. **On `"squared"`:** reveal `<EquationBlock>` beneath showing $\mathcal{L} = \mathbb{E}\big[\|\epsilon - \epsilon_\theta(x_t, t)\|^2\big]$ with a glowing backpropagation loop arrow returning to the network.
+  - **Motion & `cueFrame` cues:** On `"timestep"` → `pop-in` SFX + snap `t` badge into network input; on `"directly"` → `click-subtle` SFX + cross out direct pixel prediction and highlight noise branch; on `"actual"` → `magnetic-snap` SFX + align ground-truth `ε` next to predicted `ε_θ`; on `"squared"` → `success-ding` SFX + reveal KaTeX MSE loss and glowing gradient feedback loop.
+
+- **Paragraph 6 — Climbing the Probability Landscape *(Full-Canvas 2D Vector Field — No `SectionTitle`)*:**
+  - **Voiceover:** *"When it is time to generate something new, you simply flip the workflow around. Start with a fresh grid of pure random noise, ask the trained network to estimate the noise inside it, subtract a controlled fraction, and repeat. Geometrically, every subtraction acts like a compass pointing uphill on a massive probability landscape. Random noise sits down in the flat empty valleys, while realistic images live on the high peaks. Follow that estimated direction long enough, and an empty patch of static reliably climbs into a sharp, coherent picture."*
+  - **Visuals & Choreography:** **Start** on a rich full-canvas 2D contour plot with glowing concentric probability peaks (`emerald` mountain rings labeled `"Realistic Data Peaks"`) and dark outer valleys (`"Random Noise"`), plus subtle vector-field arrows ($\nabla_x \log p_t(x)$) pointing uphill. **On `"fraction"`:** spawn a bright `cyan` particle in the outer valley taking discrete denoised hops along the arrows. **On `"compass"`:** highlight the local gradient arrow glowing `amber` ahead of the moving dot (`Caveat` label `"Score Vector"`). **On `"peaks"`:** particle reaches the summit ring, blooming into a crisp miniature preview frame (`{ keepAtEnd: true }`).
+  - **Motion & `cueFrame` cues:** On `"fraction"` → `data-blip` SFX + spawn particle taking iterative uphill hops; on `"compass"` → `marker-draw` SFX + illuminate local score vector arrows; on `"valleys"` → `click-subtle` SFX + pulse outer noise region label; on `"peaks"` → `chime-positive` SFX + land particle at summit and reveal crisp frame.
+
+---
+
+## Chapter 04 — The 48× Shortcut: Latent Diffusion (`04-latent-diffusion`, paragraphs: 7–8)
+
+**Goal:** Show why pixel-space diffusion hits a severe compute wall and how Rombach et al.'s Latent Diffusion achieves a 48× dimensionality shortcut.
+
+- **Paragraph 7 — The Pixel-Space Compute Wall *(Full-Canvas Tensor Scale Visual — No `SectionTitle`)*:**
+  - **Voiceover:** *"That basic recipe worked, yet running it directly on raw pixels created a massive compute bottleneck. A modest five hundred twelve pixel square color image holds nearly eight hundred thousand individual numbers. Running a heavy neural network over all of those pixels dozens or hundreds of times burns huge amounts of memory and time. Worse still, most of that effort is wasted modeling microscopic pixel variations that human eyes can barely notice, rather than focusing compute on meaningful shapes, lighting, and scene structure."*
+  - **Visuals & Choreography:** **Start** centered on a towering 3-channel RGB pixel tensor block (`512 × 512 × 3`, `rose` glow) with a live `AnimatedNumber` rolling up to `786,432 values`. **On `"memory"`:** surround the tensor with an amber/rose GPU memory meter surging to `96%` and a repeating `× 1,000 steps` counter loop. **On `"microscopic"`:** open a magnifying loupe over a corner of the grid showing noisy high-frequency RGB subpixel jitter labeled `"Imperceptible Detail (Wasted Compute)"` (`rose`) vs. a clean semantic outline icon (`cyan`).
+  - **Motion & `cueFrame` cues:** On `"nearly"` → `scale-up` SFX + roll counter to `786,432 values`; on `"memory"` → `thud-low` SFX + surge GPU utilization meter to critical `rose`; on `"microscopic"` → `pop-in` SFX + reveal pixel-jitter magnifying loupe callout.
+
+- **Paragraph 8 — Perceptual Compression in Latent Space *(Full-Canvas Autoencoder + Latent Pipeline — No `SectionTitle`)*:**
+  - **Voiceover:** *"In twenty twenty two, latent diffusion models solved this bottleneck by splitting perception from creation. First, a pretrained autoencoder shrinks the image down by a factor of eight along both height and width into a compact four channel latent grid. That drops the size from nearly eight hundred thousand numbers down to just sixteen thousand, a forty eight times compression. All the heavy denoising happens exclusively inside this tiny semantic space, where every step runs dramatically faster. Once denoising completes, the decoder expands the clean latent back into crisp pixels in a single pass."*
+  - **Visuals & Choreography:** **Start** with the large `512×512×3` RGB block on the far left (`rose` tint) funneling through a glowing `cyan` trapezoid `VAE Encoder (f = 8)`. **On `"compact"`:** emerge a small dense `emerald` latent cube (`64 × 64 × 4` · `16,384 values`) right in the center with a bold `emerald` pill `"48× Smaller"`. **On `"exclusively"`:** draw a compact circular denoising loop around the small latent cube (`"Denoise Here"` with fast `cyan` pulses). **On `"decoder"`:** funnel the clean latent right through a symmetric `VAE Decoder` trapezoid, popping out a crisp full-resolution output frame on the far right (`"1× Final Decode"`, `{ keepAtEnd: true }`).
+  - **Motion & `cueFrame` cues:** On `"compact"` → `scale-down` SFX + compress tensor into `64×64×4` latent cube; on `"compression"` → `chime-positive` SFX + pop `"48× Smaller"` badge; on `"exclusively"` → `data-blip` SFX + animate fast denoising loop inside latent space; on `"decoder"` → `magnetic-snap` SFX + expand clean latent into final crisp image.
+
+---
+
+## Chapter 05 — How Prompts Steer Noise (`05-text-guidance`, paragraphs: 9–11)
+
+**Goal:** Demystify text conditioning via cross-attention, derive the geometric intuition of Classifier-Free Guidance (CFG), and show the guidance scale $w$ dial.
+
+- **Paragraph 9 — Conditioning with Cross-Attention *(Full-Canvas Dual-Stream Diagram — No `SectionTitle`)*:**
+  - **Voiceover:** *"Latent compression made diffusion practical, yet an unguided model only draws whatever random scene it feels like. To steer it with words, text to image pipelines pair the denoiser with a language encoder. Your prompt gets converted into rich numerical vectors representing every word and concept. Inside the denoiser, cross attention layers link those word vectors directly to spatial patches of the noisy image. That lets phrases like golden lantern or rainy alley guide exact regions of the canvas toward the right shapes and colors."*
+  - **Visuals & Choreography:** **Start** with a prompt pill at top left (`"golden lantern in a rainy alley"`) feeding into a `Text Encoder` chip (`amber`) that outputs glowing word token bars. **On `"attention"`:** glide the denoiser latent patch grid (`4×4` spatial grid, `cyan`) into the center-right and draw curved glowing `SvgLink` attention weights connecting word tokens to specific spatial patches. **On `"lantern"`:** illuminate the `"golden lantern"` token and light up the warm center patch of the grid in `amber`. **On `"alley"`:** illuminate `"rainy alley"` and light up the surrounding street/reflection patches in `cyan`.
+  - **Motion & `cueFrame` cues:** On `"numerical"` → `pop-in` SFX + split prompt into numerical token bars; on `"attention"` → `magnetic-snap` SFX + draw cross-attention links into latent patch grid; on `"lantern"` → `click-subtle` SFX + glow center grid patches `amber`; on `"alley"` → `chime-positive` SFX + glow surrounding patches `cyan`.
+
+- **Paragraph 10 — Classifier-Free Guidance *(Full-Canvas Vector Extrapolation + KaTeX — No `SectionTitle`)*:**
+  - **Voiceover:** *"Even with cross attention, plain conditional models often play it too safe and produce washed out results that barely match the prompt. The fix is a clever trick called classifier free guidance. During training, researchers randomly erase the text prompt ten to twenty percent of the time, teaching one single network how to denoise both with a prompt and completely blind. At generation time, you run the model twice per step, measure the difference between the prompted guess and the blank guess, and amplify that direction with a guidance multiplier."*
+  - **Visuals & Choreography:** **Start** with a split training strip showing `Prompt y` (`amber`, `85%`) vs. `Null Prompt ∅` (`slate`, `15%`) feeding into one shared `Denoiser ε_θ` (`cyan`). **On `"twice"`:** transition smoothly into an open-canvas 2D vector diagram showing two arrows from the same origin: short muted `ε_∅` (unconditional) and `ε_y` (prompted, `cyan`). **On `"difference"`:** draw the delta vector `(ε_y − ε_∅)` in glowing `amber`. **On `"multiplier"`:** extend that vector well past `ε_y` into a bright `emerald` extrapolated arrow `ε̃` and reveal `<EquationBlock>` below: $\tilde{\epsilon} = \epsilon_\varnothing + w\,(\epsilon_y - \epsilon_\varnothing)$.
+  - **Motion & `cueFrame` cues:** On `"erase"` → `toggle-off` SFX + blink null prompt `∅` dropout pill; on `"twice"` → `slide` SFX + shift to 2D vector extrapolation canvas; on `"difference"` → `marker-draw` SFX + highlight delta arrow `(ε_y − ε_∅)`; on `"multiplier"` → `chime-positive` SFX + extend extrapolated vector and reveal KaTeX CFG equation.
+
+- **Paragraph 11 — Tuning the Guidance Dial *(Full-Canvas Interactive Slider Spectrum — No `SectionTitle`)*:**
+  - **Voiceover:** *"That multiplier is the guidance scale slider inside nearly every modern generator, and tuning it reveals a sharp tradeoff. At a scale of one, the model follows its natural training distribution with rich variety, yet frequently ignores tricky prompt details. Raising the scale around seven hits the sweet spot where crisp edges align tightly with your description. Push it too high, and the extrapolation overshoots into fried, oversaturated colors and repetitive compositions. Plus, running both passes doubles the compute cost at every step, unless you distill the guidance away."*
+  - **Visuals & Choreography:** **Start** centered on a sleek horizontal `Guidance Scale (w)` slider track spanning `w = 1` → `w = 7.5` → `w = 20`, starting with the thumb at `w = 1` above a soft, varied sample cluster (`cyan`, `"High Diversity / Loose Prompt"`). **On `"seven"`:** slide the thumb smoothly to `w = 7.5`, revealing the center `emerald` sweet-spot card (`"Crisp Fidelity + Prompt Match"`). **On `"fried"`:** slide the thumb to `w = 20`, flashing the right `rose` warning card with jagged high-contrast oversaturated rings (`"Oversaturated / Artifacts"`). **On `"doubles"`:** reveal a clean bottom `amber` callout bar `"Inference Cost: 2× Forward Passes per Step"` (`{ keepAtEnd: true }`).
+  - **Motion & `cueFrame` cues:** On `"variety"` → `pop-in` SFX + activate `w = 1` natural diversity panel; on `"sweet"` → `success-ding` SFX + glide slider thumb to `w = 7.5` sweet spot; on `"fried"` → `error-buzz` SFX + push slider to `w = 20` oversaturated warning; on `"doubles"` → `thud-low` SFX + stamp `2× Compute Cost` bottom bar.
+
+---
+
+## Chapter 06 — From U-Net to DiT & Rectified Flow (`06-modern-evolution`, paragraphs: 12–14)
+
+**Goal:** Bridge the 2020–2022 classic pipeline to today's state-of-the-art stack: deterministic DDIM step skipping, Diffusion Transformers (DiT), and straight-line Rectified Flow / Flow Matching.
+
+- **Paragraph 12 — Breaking the Thousand-Step Bottleneck *(Full-Canvas Step-Compression Timeline — No `SectionTitle`)*:**
+  - **Voiceover:** *"By twenty twenty two, diffusion had conquered image quality and prompt control, yet two major ceilings remained. First, stepping through a thousand tiny stochastic updates was still brutally slow for real products. Deterministic implicit samplers changed that almost overnight. Researchers discovered you could keep the exact same trained weights and treat the reverse journey as a smooth deterministic path instead of a jittery random walk. Skipping directly across intervals cuts generation from a thousand steps down to twenty to fifty, making inference ten to fifty times faster."*
+  - **Visuals & Choreography:** **Start** on a dense full-width row of `1,000` tiny jittery `rose` ticks (`"DDPM: 1,000 Stochastic Steps"`, slow ticking progress head). **On `"samplers"`:** draw a sleek parallel lower track in `cyan` with wide smooth arcs (`"DDIM: Deterministic Step Skipping"`, `"Same Weights"` pill). **On `"cuts"`:** compress the bar visually from `1,000` down to `25 steps` (`emerald` highlight) with a bold `StatCallout` popping `"10×–50× Faster"`.
+  - **Motion & `cueFrame` cues:** On `"brutally"` → `thud-low` SFX + highlight dense 1,000-step bar; on `"samplers"` → `slide` SFX + reveal smooth DDIM skip-arc track; on `"cuts"` → `scale-down` SFX + collapse step count to `20–50 steps`; on `"faster"` → `chime-positive` SFX + pop `"10×–50× Faster"` badge.
+
+- **Paragraph 13 — Replacing the U-Net with Diffusion Transformers *(Full-Canvas Architecture Shift + Scaling Curve — No `SectionTitle`)*:**
+  - **Voiceover:** *"The second ceiling was the backbone architecture itself. Early diffusion relied on convolutional U nets, which struggled to scale predictably when engineers threw more parameters and compute at them. In twenty twenty three, researchers replaced the entire U net with a Vision Transformer operating directly on latent patches. Just like large language models, these networks followed clean scaling laws, pushing the Image Net error score down to two point two seven. That design now powers frontier systems from Sora to Stable Diffusion and Flux."*
+  - **Visuals & Choreography:** **Start** left on a classic hourglass `U-Net` silhouette (`amber`, `"Convolutional Bottleneck"`). **On `"patches"`:** glide U-Net left (fading subtle) and expand a sleek `cyan` `DiT` pipeline center: latent grid splits into patch tokens → stacked `Transformer Blocks` with `adaLN` conditioning chips. **On `"scaling"`:** reveal a clean right-side compute-vs-FID downward curve (`Gflops ↑ → FID ↓`, hitting glowing `emerald` point `"DiT-XL/2 · FID 2.27"`). **On `"frontier"`:** pop a tidy bottom chip row with `BrandChip` (`openai`, `huggingface`, `pytorch`) + crisp system pills (`Sora`, `SD3 MMDiT`, `FLUX`).
+  - **Motion & `cueFrame` cues:** On `"patches"` → `magnetic-snap` SFX + slice latent grid into Transformer patch tokens; on `"scaling"` → `scale-down` SFX + draw smooth scaling-law curve to `FID 2.27`; on `"frontier"` → `pop-in` SFX + reveal frontier system chips along bottom.
+
+- **Paragraph 14 — Straightening the Path with Flow Matching *(Full-Canvas Curved vs. Straight Trajectory + KaTeX — No `SectionTitle`)*:**
+  - **Voiceover:** *"The final leap reshaped the geometry of generation itself. Classic diffusion guides samples along a twisting, curved trajectory from noise to data, which forces solvers to take small careful steps so they do not veer off course. Flow matching and rectified flow replace that winding road with a straight line connecting random noise directly to the target image. Instead of predicting noisy increments, the transformer predicts a steady velocity vector along that direct route, delivering sharp high resolution generations in roughly twenty steps, or even fewer once distilled."*
+  - **Visuals & Choreography:** **Start** with a wide side-by-side trajectory canvas: left side (`amber`/`rose`) shows a noisy `z_1` point walking a winding, multi-segment curved path to `z_0` (`"Classic Diffusion: Curved Path"`). **On `"straight"`:** reveal the right side (`emerald`) shooting a crisp laser-straight arrow directly from `z_1` to `z_0` with clean evenly spaced velocity vectors (`"Rectified Flow: Straight Path"`). **On `"velocity"`:** reveal `<EquationBlock>` centered below: $z_t = (1 - t)\,z_0 + t\,z_1$ with velocity label $v_\theta(z_t, t) \approx z_1 - z_0$. **On `"twenty"`:** stamp a bright `emerald` badge `"~20–28 Steps (1–4 Distilled)"` (`{ keepAtEnd: true }`).
+  - **Motion & `cueFrame` cues:** On `"twisting"` → `marker-draw` SFX + trace curved stochastic diffusion path; on `"straight"` → `swish` SFX + shoot laser-straight Rectified Flow trajectory; on `"velocity"` → `pop-in` SFX + reveal KaTeX linear interpolation formula; on `"roughly"` → `success-ding` SFX + highlight `~20–28 Steps` efficiency badge.
+
+---
+
+## Chapter 07 — Beyond Images (`07-beyond-images`, paragraphs: 15–16)
+
+**Goal:** Show why diffusion became a universal generative primitive across video, 3D biomolecular structure (AlphaFold 3), and emerging discrete text generation.
+
+- **Paragraph 15 — Video Patches & 3D Molecular Clouds *(Full-Canvas Dual-Domain Visual — No `SectionTitle`)*:**
+  - **Voiceover:** *"Once you see diffusion as iterative denoising over patches or coordinates, something remarkable happens. Nothing in the math requires flat photographs. Swap flat image patches for three dimensional spacetime cubes of frames, and the exact same transformer architecture generates coherent video in models like Sora and Veo. Replace pixels with raw spatial atomic coordinates, and you get Alpha Fold three, which denoises clouds of atoms directly to predict how proteins, genetic strands, and drug molecules dock together with stunning precision."*
+  - **Visuals & Choreography:** **Start** left on a glowing 2D latent patch grid (`cyan`) morphing extrusively along a time axis (`T`) into stacked 3D spacetime video cubes (`"Spacetime Patches · Video"`, subtle `openai` & `deepmind` chips). **On `"atomic"`:** glide the video block left and open the right half into a rich 3D-projected particle cloud of scattered dots coalescing into a bonded biomolecular double-helix and ligand cluster (`emerald`, `"AlphaFold 3 · Nature 2024"`). **On `"dock"`:** highlight glowing cyan-emerald binding contact rings locking two molecules together.
+  - **Motion & `cueFrame` cues:** On `"cubes"` → `slide` SFX + extrude 2D patches into 3D spacetime video cubes; on `"atomic"` → `pop-in` SFX + spawn scattered 3D atomic noise cloud on right; on `"dock"` → `magnetic-snap` SFX + snap protein and ligand structures into locked docking state.
+
+- **Paragraph 16 — Diffusion Meets Discrete Text *(Spacious Horizon Beat)*:**
+  - **Voiceover:** *"Researchers are even pushing this principle into language itself. Instead of predicting text strictly from left to right one token at a time, discrete diffusion language models start with masked sequences and refine entire blocks of words in parallel. What began as a thermodynamics curiosity for noisy images has quietly evolved into a universal engine for generating continuous and structured worlds."*
+  - **Visuals & Choreography:** Clean single-line `SectionTitle` (`"A Universal Generative Primitive"`). **Start** with a sleek parallel token strip showing masked blocks (`[MASK] [MASK] [MASK] ...`, `amber`) progressively resolving simultaneously across 3 refinement waves into a crisp English sentence (`emerald`, `"Parallel Token Denoising"` vs. tiny muted top comparison `"Autoregressive: 1 Token/Step"`). **On `"universal"`:** pulse a clean horizontal quartet of domain icons beneath (`Image`, `Video`, `Molecules`, `Text`, `{ keepAtEnd: true }`).
+  - **Motion & `cueFrame` cues:** On `"masked"` → `pop-in` SFX + display masked parallel token row; on `"parallel"` → `data-blip` SFX + resolve all token blocks simultaneously in waves; on `"universal"` → `chime-positive` SFX + illuminate 4-domain icon strip.
+
+---
+
+## Chapter 08 — Recap & Outro (`08-recap-and-outro`, paragraphs: 17–18)
+
+**Goal:** Lock in the 5-layer mental model in Paragraph 17 (Recap beat), then transition cleanly into the dedicated CTA-only `<OutroScene />` in Paragraph 18.
+
+- **Paragraph 17 — The Five-Layer Mental Model *(Spacious Stacked Blueprint Recap Beat)*:**
+  - **Voiceover:** *"So whenever you see a modern diffusion model turn static into something astonishing, remember the five layers working together underneath. To start, forward corruption builds clean training pairs in one jump. Next, predicting noise turns generation into stable uphill steps. Then, latent autoencoders shrink the workspace forty eight times over. After that, cross attention and classifier free guidance steer every step toward your prompt. Finally, diffusion transformers with straight flow matching cut the journey down to a handful of crisp passes."*
+  - **Visuals & Choreography:** Clean single-line `SectionTitle` (`"The Modern Diffusion Stack"`). Progressive 5-tier architectural stack building bottom-to-top cleanly on open canvas (`cyan`, `cyan`, `emerald`, `amber`, `emerald`), each row appearing fresh on its exact spoken cue with a crisp right-side formula/metric pill (`Closed-Form Jump`, `Predict ε_θ`, `48× Latent VAE`, `Cross-Attn + CFG`, `DiT + Straight Flow`). **On `"passes"`:** glow the complete 5-layer stack together cleanly (`{ keepAtEnd: false }` cleanly hands off to Paragraph 18 `<OutroScene />`).
+  - **Motion & `cueFrame` cues:** On `"corruption"` → `pop-in` SFX + reveal Layer 1 (`Forward Jump`); on `"uphill"` → `pop-in` SFX + reveal Layer 2 (`Predict Noise`); on `"workspace"` → `pop-in` SFX + reveal Layer 3 (`48× Latent Space`); on `"steer"` → `pop-in` SFX + reveal Layer 4 (`Cross-Attention & CFG`); on `"passes"` → `success-ding` SFX + reveal Layer 5 (`DiT + Flow Matching`) and glow full stack.
+
+- **Paragraph 18 — Spokio Studio Outro *(Reusable `<OutroScene />`)*:**
+  - **Voiceover:** *"If this breakdown clicked for you, hit like, subscribe to Spokio Studio, and drop a comment with which part of the diffusion stack you want explored deeper. Thanks for watching, and see you in the next one."*
+  - **Visuals & Choreography:** `<OutroScene clip={clips[1]} />` (`src/ui/OutroScene.tsx`) on the left half with Spokio Studio branding and animated cursor clicking `Like`, `Subscribe → Subscribed` (ringing bell), and `Comment`, leaving the right half clean and open for YouTube end-screen cards (`{ keepAtEnd: true }`).
   - **Motion & `cueFrame` cues:** On `"like"` → `mouse-click` + `pop-in` + Like ripple; on `"subscribe"` → `mouse-click` + `success-ding` + Subscribed flip & bell wiggle; on `"comment"` → `mouse-click` + `bubble-pop` + comment toast; on `"next"` → `chime-positive` + brighten handwritten sign-off.

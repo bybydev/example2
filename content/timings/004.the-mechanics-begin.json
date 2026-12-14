@@ -1,0 +1,1033 @@
+{
+  "audio": "004.the-mechanics-begin.mp3",
+  "paragraph": 4,
+  "text": "The mechanics begin with a forward process that requires zero learning. You take a crisp training photo and slowly mix in tiny amounts of Gaussian noise across a thousand scheduled steps until nothing remains but pure static. Running a thousand sequential loops for every training example would take forever, so diffusion relies on a clever mathematical trick. Because adding independent bell curves produces another smooth curve, one closed form formula jumps directly from the clean image to any noisy stage in a single calculation, giving the model endless training pairs on demand.",
+  "transcript": "The mechanics begin with a forward process that requires zero learning. You take a crisp training photo and slowly mix in tiny amounts of Gaussian noise across a thousand scheduled steps until nothing remains but pure static. Running a thousand sequential loops for every training example would take forever, so diffusion relies on a clever mathematical trick. Because adding independent bell curves produces another smooth curve, one closed-form formula jumps directly from the clean image to any noisy stage in a single calculation, giving the model endless training pairs on demand.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 0
+    }
+  ],
+  "duration": 30.72,
+  "failed_words": 0,
+  "failures": [],
+  "extra_heard": [],
+  "words": [
+    {
+      "word": "The",
+      "start": 0.0,
+      "end": 0.24,
+      "match": "exact"
+    },
+    {
+      "word": "mechanics",
+      "start": 0.24,
+      "end": 0.5,
+      "match": "exact"
+    },
+    {
+      "word": "begin",
+      "start": 0.5,
+      "end": 0.92,
+      "match": "exact"
+    },
+    {
+      "word": "with",
+      "start": 0.92,
+      "end": 1.32,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 1.32,
+      "end": 1.42,
+      "match": "exact"
+    },
+    {
+      "word": "forward",
+      "start": 1.42,
+      "end": 1.72,
+      "match": "exact"
+    },
+    {
+      "word": "process",
+      "start": 1.72,
+      "end": 2.14,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 2.14,
+      "end": 2.44,
+      "match": "exact"
+    },
+    {
+      "word": "requires",
+      "start": 2.44,
+      "end": 2.78,
+      "match": "exact"
+    },
+    {
+      "word": "zero",
+      "start": 2.78,
+      "end": 3.12,
+      "match": "exact"
+    },
+    {
+      "word": "learning.",
+      "start": 3.12,
+      "end": 3.5,
+      "match": "exact"
+    },
+    {
+      "word": "You",
+      "start": 3.7,
+      "end": 4.24,
+      "match": "exact"
+    },
+    {
+      "word": "take",
+      "start": 4.24,
+      "end": 4.4,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 4.4,
+      "end": 4.54,
+      "match": "exact"
+    },
+    {
+      "word": "crisp",
+      "start": 4.54,
+      "end": 4.74,
+      "match": "exact"
+    },
+    {
+      "word": "training",
+      "start": 4.74,
+      "end": 5.06,
+      "match": "exact"
+    },
+    {
+      "word": "photo",
+      "start": 5.06,
+      "end": 5.34,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 5.34,
+      "end": 5.7,
+      "match": "exact"
+    },
+    {
+      "word": "slowly",
+      "start": 5.7,
+      "end": 5.96,
+      "match": "exact"
+    },
+    {
+      "word": "mix",
+      "start": 5.96,
+      "end": 6.3,
+      "match": "exact"
+    },
+    {
+      "word": "in",
+      "start": 6.3,
+      "end": 6.54,
+      "match": "exact"
+    },
+    {
+      "word": "tiny",
+      "start": 6.54,
+      "end": 6.8,
+      "match": "exact"
+    },
+    {
+      "word": "amounts",
+      "start": 6.8,
+      "end": 7.18,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 7.18,
+      "end": 7.42,
+      "match": "exact"
+    },
+    {
+      "word": "Gaussian",
+      "start": 7.42,
+      "end": 7.66,
+      "match": "exact"
+    },
+    {
+      "word": "noise",
+      "start": 7.66,
+      "end": 7.98,
+      "match": "exact"
+    },
+    {
+      "word": "across",
+      "start": 7.98,
+      "end": 8.36,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 8.36,
+      "end": 8.6,
+      "match": "exact"
+    },
+    {
+      "word": "thousand",
+      "start": 8.6,
+      "end": 8.88,
+      "match": "exact"
+    },
+    {
+      "word": "scheduled",
+      "start": 8.88,
+      "end": 9.26,
+      "match": "exact"
+    },
+    {
+      "word": "steps",
+      "start": 9.26,
+      "end": 9.64,
+      "match": "exact"
+    },
+    {
+      "word": "until",
+      "start": 9.64,
+      "end": 10.28,
+      "match": "exact"
+    },
+    {
+      "word": "nothing",
+      "start": 10.28,
+      "end": 10.6,
+      "match": "exact"
+    },
+    {
+      "word": "remains",
+      "start": 10.6,
+      "end": 11.1,
+      "match": "exact"
+    },
+    {
+      "word": "but",
+      "start": 11.1,
+      "end": 11.36,
+      "match": "exact"
+    },
+    {
+      "word": "pure",
+      "start": 11.36,
+      "end": 11.6,
+      "match": "exact"
+    },
+    {
+      "word": "static.",
+      "start": 11.6,
+      "end": 11.94,
+      "match": "exact"
+    },
+    {
+      "word": "Running",
+      "start": 12.32,
+      "end": 12.82,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 12.82,
+      "end": 13.02,
+      "match": "exact"
+    },
+    {
+      "word": "thousand",
+      "start": 13.02,
+      "end": 13.34,
+      "match": "exact"
+    },
+    {
+      "word": "sequential",
+      "start": 13.34,
+      "end": 13.7,
+      "match": "exact"
+    },
+    {
+      "word": "loops",
+      "start": 13.7,
+      "end": 14.16,
+      "match": "exact"
+    },
+    {
+      "word": "for",
+      "start": 14.16,
+      "end": 14.38,
+      "match": "exact"
+    },
+    {
+      "word": "every",
+      "start": 14.38,
+      "end": 14.62,
+      "match": "exact"
+    },
+    {
+      "word": "training",
+      "start": 14.62,
+      "end": 14.86,
+      "match": "exact"
+    },
+    {
+      "word": "example",
+      "start": 14.86,
+      "end": 15.18,
+      "match": "exact"
+    },
+    {
+      "word": "would",
+      "start": 15.18,
+      "end": 15.52,
+      "match": "exact"
+    },
+    {
+      "word": "take",
+      "start": 15.52,
+      "end": 15.7,
+      "match": "exact"
+    },
+    {
+      "word": "forever,",
+      "start": 15.7,
+      "end": 16.04,
+      "match": "exact"
+    },
+    {
+      "word": "so",
+      "start": 16.22,
+      "end": 16.44,
+      "match": "exact"
+    },
+    {
+      "word": "diffusion",
+      "start": 16.44,
+      "end": 16.68,
+      "match": "exact"
+    },
+    {
+      "word": "relies",
+      "start": 16.68,
+      "end": 17.04,
+      "match": "exact"
+    },
+    {
+      "word": "on",
+      "start": 17.04,
+      "end": 17.42,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 17.42,
+      "end": 17.54,
+      "match": "exact"
+    },
+    {
+      "word": "clever",
+      "start": 17.54,
+      "end": 17.78,
+      "match": "exact"
+    },
+    {
+      "word": "mathematical",
+      "start": 17.78,
+      "end": 18.1,
+      "match": "exact"
+    },
+    {
+      "word": "trick.",
+      "start": 18.1,
+      "end": 18.6,
+      "match": "exact"
+    },
+    {
+      "word": "Because",
+      "start": 18.92,
+      "end": 19.46,
+      "match": "exact"
+    },
+    {
+      "word": "adding",
+      "start": 19.46,
+      "end": 19.78,
+      "match": "exact"
+    },
+    {
+      "word": "independent",
+      "start": 19.78,
+      "end": 20.2,
+      "match": "exact"
+    },
+    {
+      "word": "bell",
+      "start": 20.2,
+      "end": 20.56,
+      "match": "exact"
+    },
+    {
+      "word": "curves",
+      "start": 20.56,
+      "end": 20.78,
+      "match": "exact"
+    },
+    {
+      "word": "produces",
+      "start": 20.78,
+      "end": 21.16,
+      "match": "exact"
+    },
+    {
+      "word": "another",
+      "start": 21.16,
+      "end": 21.54,
+      "match": "exact"
+    },
+    {
+      "word": "smooth",
+      "start": 21.54,
+      "end": 21.9,
+      "match": "exact"
+    },
+    {
+      "word": "curve,",
+      "start": 21.9,
+      "end": 22.24,
+      "match": "exact"
+    },
+    {
+      "word": "one",
+      "start": 22.46,
+      "end": 22.74,
+      "match": "exact"
+    },
+    {
+      "word": "closed",
+      "start": 22.74,
+      "end": 23.1,
+      "match": "exact"
+    },
+    {
+      "word": "form",
+      "start": 23.1,
+      "end": 23.32,
+      "match": "exact"
+    },
+    {
+      "word": "formula",
+      "start": 23.32,
+      "end": 23.8,
+      "match": "exact"
+    },
+    {
+      "word": "jumps",
+      "start": 23.8,
+      "end": 24.12,
+      "match": "exact"
+    },
+    {
+      "word": "directly",
+      "start": 24.12,
+      "end": 24.48,
+      "match": "exact"
+    },
+    {
+      "word": "from",
+      "start": 24.48,
+      "end": 24.82,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 24.82,
+      "end": 24.92,
+      "match": "exact"
+    },
+    {
+      "word": "clean",
+      "start": 24.92,
+      "end": 25.1,
+      "match": "exact"
+    },
+    {
+      "word": "image",
+      "start": 25.1,
+      "end": 25.38,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 25.38,
+      "end": 25.62,
+      "match": "exact"
+    },
+    {
+      "word": "any",
+      "start": 25.62,
+      "end": 25.82,
+      "match": "exact"
+    },
+    {
+      "word": "noisy",
+      "start": 25.82,
+      "end": 26.12,
+      "match": "exact"
+    },
+    {
+      "word": "stage",
+      "start": 26.12,
+      "end": 26.46,
+      "match": "exact"
+    },
+    {
+      "word": "in",
+      "start": 26.46,
+      "end": 26.7,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 26.7,
+      "end": 26.78,
+      "match": "exact"
+    },
+    {
+      "word": "single",
+      "start": 26.78,
+      "end": 27.04,
+      "match": "exact"
+    },
+    {
+      "word": "calculation,",
+      "start": 27.04,
+      "end": 27.36,
+      "match": "exact"
+    },
+    {
+      "word": "giving",
+      "start": 27.82,
+      "end": 28.24,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 28.24,
+      "end": 28.4,
+      "match": "exact"
+    },
+    {
+      "word": "model",
+      "start": 28.4,
+      "end": 28.64,
+      "match": "exact"
+    },
+    {
+      "word": "endless",
+      "start": 28.64,
+      "end": 29.0,
+      "match": "exact"
+    },
+    {
+      "word": "training",
+      "start": 29.0,
+      "end": 29.28,
+      "match": "exact"
+    },
+    {
+      "word": "pairs",
+      "start": 29.28,
+      "end": 29.56,
+      "match": "exact"
+    },
+    {
+      "word": "on",
+      "start": 29.56,
+      "end": 29.82,
+      "match": "exact"
+    },
+    {
+      "word": "demand.",
+      "start": 29.82,
+      "end": 30.04,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "The",
+      "start": 0.0,
+      "end": 0.24
+    },
+    {
+      "word": "mechanics",
+      "start": 0.24,
+      "end": 0.5
+    },
+    {
+      "word": "begin",
+      "start": 0.5,
+      "end": 0.92
+    },
+    {
+      "word": "with",
+      "start": 0.92,
+      "end": 1.32
+    },
+    {
+      "word": "a",
+      "start": 1.32,
+      "end": 1.42
+    },
+    {
+      "word": "forward",
+      "start": 1.42,
+      "end": 1.72
+    },
+    {
+      "word": "process",
+      "start": 1.72,
+      "end": 2.14
+    },
+    {
+      "word": "that",
+      "start": 2.14,
+      "end": 2.44
+    },
+    {
+      "word": "requires",
+      "start": 2.44,
+      "end": 2.78
+    },
+    {
+      "word": "zero",
+      "start": 2.78,
+      "end": 3.12
+    },
+    {
+      "word": "learning.",
+      "start": 3.12,
+      "end": 3.5
+    },
+    {
+      "word": "You",
+      "start": 3.7,
+      "end": 4.24
+    },
+    {
+      "word": "take",
+      "start": 4.24,
+      "end": 4.4
+    },
+    {
+      "word": "a",
+      "start": 4.4,
+      "end": 4.54
+    },
+    {
+      "word": "crisp",
+      "start": 4.54,
+      "end": 4.74
+    },
+    {
+      "word": "training",
+      "start": 4.74,
+      "end": 5.06
+    },
+    {
+      "word": "photo",
+      "start": 5.06,
+      "end": 5.34
+    },
+    {
+      "word": "and",
+      "start": 5.34,
+      "end": 5.7
+    },
+    {
+      "word": "slowly",
+      "start": 5.7,
+      "end": 5.96
+    },
+    {
+      "word": "mix",
+      "start": 5.96,
+      "end": 6.3
+    },
+    {
+      "word": "in",
+      "start": 6.3,
+      "end": 6.54
+    },
+    {
+      "word": "tiny",
+      "start": 6.54,
+      "end": 6.8
+    },
+    {
+      "word": "amounts",
+      "start": 6.8,
+      "end": 7.18
+    },
+    {
+      "word": "of",
+      "start": 7.18,
+      "end": 7.42
+    },
+    {
+      "word": "Gaussian",
+      "start": 7.42,
+      "end": 7.66
+    },
+    {
+      "word": "noise",
+      "start": 7.66,
+      "end": 7.98
+    },
+    {
+      "word": "across",
+      "start": 7.98,
+      "end": 8.36
+    },
+    {
+      "word": "a",
+      "start": 8.36,
+      "end": 8.6
+    },
+    {
+      "word": "thousand",
+      "start": 8.6,
+      "end": 8.88
+    },
+    {
+      "word": "scheduled",
+      "start": 8.88,
+      "end": 9.26
+    },
+    {
+      "word": "steps",
+      "start": 9.26,
+      "end": 9.64
+    },
+    {
+      "word": "until",
+      "start": 9.64,
+      "end": 10.28
+    },
+    {
+      "word": "nothing",
+      "start": 10.28,
+      "end": 10.6
+    },
+    {
+      "word": "remains",
+      "start": 10.6,
+      "end": 11.1
+    },
+    {
+      "word": "but",
+      "start": 11.1,
+      "end": 11.36
+    },
+    {
+      "word": "pure",
+      "start": 11.36,
+      "end": 11.6
+    },
+    {
+      "word": "static.",
+      "start": 11.6,
+      "end": 11.94
+    },
+    {
+      "word": "Running",
+      "start": 12.32,
+      "end": 12.82
+    },
+    {
+      "word": "a",
+      "start": 12.82,
+      "end": 13.02
+    },
+    {
+      "word": "thousand",
+      "start": 13.02,
+      "end": 13.34
+    },
+    {
+      "word": "sequential",
+      "start": 13.34,
+      "end": 13.7
+    },
+    {
+      "word": "loops",
+      "start": 13.7,
+      "end": 14.16
+    },
+    {
+      "word": "for",
+      "start": 14.16,
+      "end": 14.38
+    },
+    {
+      "word": "every",
+      "start": 14.38,
+      "end": 14.62
+    },
+    {
+      "word": "training",
+      "start": 14.62,
+      "end": 14.86
+    },
+    {
+      "word": "example",
+      "start": 14.86,
+      "end": 15.18
+    },
+    {
+      "word": "would",
+      "start": 15.18,
+      "end": 15.52
+    },
+    {
+      "word": "take",
+      "start": 15.52,
+      "end": 15.7
+    },
+    {
+      "word": "forever,",
+      "start": 15.7,
+      "end": 16.04
+    },
+    {
+      "word": "so",
+      "start": 16.22,
+      "end": 16.44
+    },
+    {
+      "word": "diffusion",
+      "start": 16.44,
+      "end": 16.68
+    },
+    {
+      "word": "relies",
+      "start": 16.68,
+      "end": 17.04
+    },
+    {
+      "word": "on",
+      "start": 17.04,
+      "end": 17.42
+    },
+    {
+      "word": "a",
+      "start": 17.42,
+      "end": 17.54
+    },
+    {
+      "word": "clever",
+      "start": 17.54,
+      "end": 17.78
+    },
+    {
+      "word": "mathematical",
+      "start": 17.78,
+      "end": 18.1
+    },
+    {
+      "word": "trick.",
+      "start": 18.1,
+      "end": 18.6
+    },
+    {
+      "word": "Because",
+      "start": 18.92,
+      "end": 19.46
+    },
+    {
+      "word": "adding",
+      "start": 19.46,
+      "end": 19.78
+    },
+    {
+      "word": "independent",
+      "start": 19.78,
+      "end": 20.2
+    },
+    {
+      "word": "bell",
+      "start": 20.2,
+      "end": 20.56
+    },
+    {
+      "word": "curves",
+      "start": 20.56,
+      "end": 20.78
+    },
+    {
+      "word": "produces",
+      "start": 20.78,
+      "end": 21.16
+    },
+    {
+      "word": "another",
+      "start": 21.16,
+      "end": 21.54
+    },
+    {
+      "word": "smooth",
+      "start": 21.54,
+      "end": 21.9
+    },
+    {
+      "word": "curve,",
+      "start": 21.9,
+      "end": 22.24
+    },
+    {
+      "word": "one",
+      "start": 22.46,
+      "end": 22.74
+    },
+    {
+      "word": "closed",
+      "start": 22.74,
+      "end": 23.1
+    },
+    {
+      "word": "-form",
+      "start": 23.1,
+      "end": 23.32
+    },
+    {
+      "word": "formula",
+      "start": 23.32,
+      "end": 23.8
+    },
+    {
+      "word": "jumps",
+      "start": 23.8,
+      "end": 24.12
+    },
+    {
+      "word": "directly",
+      "start": 24.12,
+      "end": 24.48
+    },
+    {
+      "word": "from",
+      "start": 24.48,
+      "end": 24.82
+    },
+    {
+      "word": "the",
+      "start": 24.82,
+      "end": 24.92
+    },
+    {
+      "word": "clean",
+      "start": 24.92,
+      "end": 25.1
+    },
+    {
+      "word": "image",
+      "start": 25.1,
+      "end": 25.38
+    },
+    {
+      "word": "to",
+      "start": 25.38,
+      "end": 25.62
+    },
+    {
+      "word": "any",
+      "start": 25.62,
+      "end": 25.82
+    },
+    {
+      "word": "noisy",
+      "start": 25.82,
+      "end": 26.12
+    },
+    {
+      "word": "stage",
+      "start": 26.12,
+      "end": 26.46
+    },
+    {
+      "word": "in",
+      "start": 26.46,
+      "end": 26.7
+    },
+    {
+      "word": "a",
+      "start": 26.7,
+      "end": 26.78
+    },
+    {
+      "word": "single",
+      "start": 26.78,
+      "end": 27.04
+    },
+    {
+      "word": "calculation,",
+      "start": 27.04,
+      "end": 27.36
+    },
+    {
+      "word": "giving",
+      "start": 27.82,
+      "end": 28.24
+    },
+    {
+      "word": "the",
+      "start": 28.24,
+      "end": 28.4
+    },
+    {
+      "word": "model",
+      "start": 28.4,
+      "end": 28.64
+    },
+    {
+      "word": "endless",
+      "start": 28.64,
+      "end": 29.0
+    },
+    {
+      "word": "training",
+      "start": 29.0,
+      "end": 29.28
+    },
+    {
+      "word": "pairs",
+      "start": 29.28,
+      "end": 29.56
+    },
+    {
+      "word": "on",
+      "start": 29.56,
+      "end": 29.82
+    },
+    {
+      "word": "demand.",
+      "start": 29.82,
+      "end": 30.04
+    }
+  ]
+}

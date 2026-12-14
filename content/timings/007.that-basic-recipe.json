@@ -1,0 +1,919 @@
+{
+  "audio": "007.that-basic-recipe.mp3",
+  "paragraph": 7,
+  "text": "That basic recipe worked, yet running it directly on raw pixels created a massive compute bottleneck. A modest five hundred twelve pixel square color image holds nearly eight hundred thousand individual numbers. Running a heavy neural network over all of those pixels dozens or hundreds of times burns huge amounts of memory and time. Worse still, most of that effort is wasted modeling microscopic pixel variations that human eyes can barely notice, rather than focusing compute on meaningful shapes, lighting, and scene structure.",
+  "transcript": "That basic recipe worked, yet running it directly on raw pixels created a massive compute bottleneck. A modest 512 pixel square color image holds nearly 800,000 individual numbers. Running a heavy neural network over all of those pixels dozens or hundreds of times burns huge amounts of memory and time. Worse still, most of that effort is wasted modeling microscopic pixel variations that human eyes can barely notice, rather than focusing compute on meaningful shapes, lighting, and scene structure.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 0
+    }
+  ],
+  "duration": 28.56,
+  "failed_words": 0,
+  "failures": [],
+  "extra_heard": [],
+  "words": [
+    {
+      "word": "That",
+      "start": 0.0,
+      "end": 0.3,
+      "match": "exact"
+    },
+    {
+      "word": "basic",
+      "start": 0.3,
+      "end": 0.54,
+      "match": "exact"
+    },
+    {
+      "word": "recipe",
+      "start": 0.54,
+      "end": 0.86,
+      "match": "exact"
+    },
+    {
+      "word": "worked,",
+      "start": 0.86,
+      "end": 1.24,
+      "match": "exact"
+    },
+    {
+      "word": "yet",
+      "start": 1.44,
+      "end": 1.78,
+      "match": "exact"
+    },
+    {
+      "word": "running",
+      "start": 1.78,
+      "end": 2.02,
+      "match": "exact"
+    },
+    {
+      "word": "it",
+      "start": 2.02,
+      "end": 2.16,
+      "match": "exact"
+    },
+    {
+      "word": "directly",
+      "start": 2.16,
+      "end": 2.36,
+      "match": "exact"
+    },
+    {
+      "word": "on",
+      "start": 2.36,
+      "end": 2.64,
+      "match": "exact"
+    },
+    {
+      "word": "raw",
+      "start": 2.64,
+      "end": 2.78,
+      "match": "exact"
+    },
+    {
+      "word": "pixels",
+      "start": 2.78,
+      "end": 3.14,
+      "match": "exact"
+    },
+    {
+      "word": "created",
+      "start": 3.14,
+      "end": 3.68,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 3.68,
+      "end": 3.92,
+      "match": "exact"
+    },
+    {
+      "word": "massive",
+      "start": 3.92,
+      "end": 4.28,
+      "match": "exact"
+    },
+    {
+      "word": "compute",
+      "start": 4.28,
+      "end": 4.6,
+      "match": "exact"
+    },
+    {
+      "word": "bottleneck.",
+      "start": 4.6,
+      "end": 5.3,
+      "match": "exact"
+    },
+    {
+      "word": "A",
+      "start": 5.46,
+      "end": 6.06,
+      "match": "exact"
+    },
+    {
+      "word": "modest",
+      "start": 6.06,
+      "end": 6.4,
+      "match": "exact"
+    },
+    {
+      "word": "five",
+      "start": 6.4,
+      "end": 6.46,
+      "match": "exact"
+    },
+    {
+      "word": "hundred",
+      "start": 6.46,
+      "end": 6.88,
+      "match": "exact"
+    },
+    {
+      "word": "twelve",
+      "start": 6.88,
+      "end": 7.0,
+      "match": "exact"
+    },
+    {
+      "word": "pixel",
+      "start": 7.0,
+      "end": 7.5,
+      "match": "exact"
+    },
+    {
+      "word": "square",
+      "start": 7.5,
+      "end": 7.88,
+      "match": "exact"
+    },
+    {
+      "word": "color",
+      "start": 7.88,
+      "end": 8.16,
+      "match": "exact"
+    },
+    {
+      "word": "image",
+      "start": 8.16,
+      "end": 8.44,
+      "match": "exact"
+    },
+    {
+      "word": "holds",
+      "start": 8.44,
+      "end": 8.8,
+      "match": "exact"
+    },
+    {
+      "word": "nearly",
+      "start": 8.8,
+      "end": 9.04,
+      "match": "exact"
+    },
+    {
+      "word": "eight",
+      "start": 9.04,
+      "end": 9.101,
+      "match": "exact"
+    },
+    {
+      "word": "hundred",
+      "start": 9.101,
+      "end": 9.53,
+      "match": "exact"
+    },
+    {
+      "word": "thousand",
+      "start": 9.53,
+      "end": 10.02,
+      "match": "exact"
+    },
+    {
+      "word": "individual",
+      "start": 10.02,
+      "end": 10.32,
+      "match": "exact"
+    },
+    {
+      "word": "numbers.",
+      "start": 10.32,
+      "end": 10.78,
+      "match": "exact"
+    },
+    {
+      "word": "Running",
+      "start": 11.18,
+      "end": 11.62,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 11.62,
+      "end": 11.78,
+      "match": "exact"
+    },
+    {
+      "word": "heavy",
+      "start": 11.78,
+      "end": 12.0,
+      "match": "exact"
+    },
+    {
+      "word": "neural",
+      "start": 12.0,
+      "end": 12.22,
+      "match": "exact"
+    },
+    {
+      "word": "network",
+      "start": 12.22,
+      "end": 12.58,
+      "match": "exact"
+    },
+    {
+      "word": "over",
+      "start": 12.58,
+      "end": 12.86,
+      "match": "exact"
+    },
+    {
+      "word": "all",
+      "start": 12.86,
+      "end": 13.06,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 13.06,
+      "end": 13.2,
+      "match": "exact"
+    },
+    {
+      "word": "those",
+      "start": 13.2,
+      "end": 13.32,
+      "match": "exact"
+    },
+    {
+      "word": "pixels",
+      "start": 13.32,
+      "end": 13.68,
+      "match": "exact"
+    },
+    {
+      "word": "dozens",
+      "start": 13.68,
+      "end": 14.18,
+      "match": "exact"
+    },
+    {
+      "word": "or",
+      "start": 14.18,
+      "end": 14.46,
+      "match": "exact"
+    },
+    {
+      "word": "hundreds",
+      "start": 14.46,
+      "end": 14.76,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 14.76,
+      "end": 14.92,
+      "match": "exact"
+    },
+    {
+      "word": "times",
+      "start": 14.92,
+      "end": 15.24,
+      "match": "exact"
+    },
+    {
+      "word": "burns",
+      "start": 15.24,
+      "end": 15.8,
+      "match": "exact"
+    },
+    {
+      "word": "huge",
+      "start": 15.8,
+      "end": 16.12,
+      "match": "exact"
+    },
+    {
+      "word": "amounts",
+      "start": 16.12,
+      "end": 16.5,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 16.5,
+      "end": 16.7,
+      "match": "exact"
+    },
+    {
+      "word": "memory",
+      "start": 16.7,
+      "end": 16.94,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 16.94,
+      "end": 17.14,
+      "match": "exact"
+    },
+    {
+      "word": "time.",
+      "start": 17.14,
+      "end": 17.46,
+      "match": "exact"
+    },
+    {
+      "word": "Worse",
+      "start": 17.76,
+      "end": 18.24,
+      "match": "exact"
+    },
+    {
+      "word": "still,",
+      "start": 18.24,
+      "end": 18.5,
+      "match": "exact"
+    },
+    {
+      "word": "most",
+      "start": 18.66,
+      "end": 19.06,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 19.06,
+      "end": 19.22,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 19.22,
+      "end": 19.32,
+      "match": "exact"
+    },
+    {
+      "word": "effort",
+      "start": 19.32,
+      "end": 19.58,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 19.58,
+      "end": 19.78,
+      "match": "exact"
+    },
+    {
+      "word": "wasted",
+      "start": 19.78,
+      "end": 20.12,
+      "match": "exact"
+    },
+    {
+      "word": "modeling",
+      "start": 20.12,
+      "end": 20.48,
+      "match": "exact"
+    },
+    {
+      "word": "microscopic",
+      "start": 20.48,
+      "end": 21.1,
+      "match": "exact"
+    },
+    {
+      "word": "pixel",
+      "start": 21.1,
+      "end": 21.7,
+      "match": "exact"
+    },
+    {
+      "word": "variations",
+      "start": 21.7,
+      "end": 22.12,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 22.12,
+      "end": 22.62,
+      "match": "exact"
+    },
+    {
+      "word": "human",
+      "start": 22.62,
+      "end": 22.84,
+      "match": "exact"
+    },
+    {
+      "word": "eyes",
+      "start": 22.84,
+      "end": 23.08,
+      "match": "exact"
+    },
+    {
+      "word": "can",
+      "start": 23.08,
+      "end": 23.3,
+      "match": "exact"
+    },
+    {
+      "word": "barely",
+      "start": 23.3,
+      "end": 23.54,
+      "match": "exact"
+    },
+    {
+      "word": "notice,",
+      "start": 23.54,
+      "end": 23.96,
+      "match": "exact"
+    },
+    {
+      "word": "rather",
+      "start": 24.1,
+      "end": 24.52,
+      "match": "exact"
+    },
+    {
+      "word": "than",
+      "start": 24.52,
+      "end": 24.74,
+      "match": "exact"
+    },
+    {
+      "word": "focusing",
+      "start": 24.74,
+      "end": 25.0,
+      "match": "exact"
+    },
+    {
+      "word": "compute",
+      "start": 25.0,
+      "end": 25.46,
+      "match": "exact"
+    },
+    {
+      "word": "on",
+      "start": 25.46,
+      "end": 25.74,
+      "match": "exact"
+    },
+    {
+      "word": "meaningful",
+      "start": 25.74,
+      "end": 26.04,
+      "match": "exact"
+    },
+    {
+      "word": "shapes,",
+      "start": 26.04,
+      "end": 26.46,
+      "match": "exact"
+    },
+    {
+      "word": "lighting,",
+      "start": 26.72,
+      "end": 27.1,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 27.3,
+      "end": 27.52,
+      "match": "exact"
+    },
+    {
+      "word": "scene",
+      "start": 27.52,
+      "end": 27.7,
+      "match": "exact"
+    },
+    {
+      "word": "structure.",
+      "start": 27.7,
+      "end": 27.98,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "That",
+      "start": 0.0,
+      "end": 0.3
+    },
+    {
+      "word": "basic",
+      "start": 0.3,
+      "end": 0.54
+    },
+    {
+      "word": "recipe",
+      "start": 0.54,
+      "end": 0.86
+    },
+    {
+      "word": "worked,",
+      "start": 0.86,
+      "end": 1.24
+    },
+    {
+      "word": "yet",
+      "start": 1.44,
+      "end": 1.78
+    },
+    {
+      "word": "running",
+      "start": 1.78,
+      "end": 2.02
+    },
+    {
+      "word": "it",
+      "start": 2.02,
+      "end": 2.16
+    },
+    {
+      "word": "directly",
+      "start": 2.16,
+      "end": 2.36
+    },
+    {
+      "word": "on",
+      "start": 2.36,
+      "end": 2.64
+    },
+    {
+      "word": "raw",
+      "start": 2.64,
+      "end": 2.78
+    },
+    {
+      "word": "pixels",
+      "start": 2.78,
+      "end": 3.14
+    },
+    {
+      "word": "created",
+      "start": 3.14,
+      "end": 3.68
+    },
+    {
+      "word": "a",
+      "start": 3.68,
+      "end": 3.92
+    },
+    {
+      "word": "massive",
+      "start": 3.92,
+      "end": 4.28
+    },
+    {
+      "word": "compute",
+      "start": 4.28,
+      "end": 4.6
+    },
+    {
+      "word": "bottleneck.",
+      "start": 4.6,
+      "end": 5.3
+    },
+    {
+      "word": "A",
+      "start": 5.46,
+      "end": 6.06
+    },
+    {
+      "word": "modest",
+      "start": 6.06,
+      "end": 6.4
+    },
+    {
+      "word": "512",
+      "start": 6.4,
+      "end": 7.0
+    },
+    {
+      "word": "pixel",
+      "start": 7.0,
+      "end": 7.5
+    },
+    {
+      "word": "square",
+      "start": 7.5,
+      "end": 7.88
+    },
+    {
+      "word": "color",
+      "start": 7.88,
+      "end": 8.16
+    },
+    {
+      "word": "image",
+      "start": 8.16,
+      "end": 8.44
+    },
+    {
+      "word": "holds",
+      "start": 8.44,
+      "end": 8.8
+    },
+    {
+      "word": "nearly",
+      "start": 8.8,
+      "end": 9.04
+    },
+    {
+      "word": "800",
+      "start": 9.04,
+      "end": 9.46
+    },
+    {
+      "word": ",000",
+      "start": 9.46,
+      "end": 10.02
+    },
+    {
+      "word": "individual",
+      "start": 10.02,
+      "end": 10.32
+    },
+    {
+      "word": "numbers.",
+      "start": 10.32,
+      "end": 10.78
+    },
+    {
+      "word": "Running",
+      "start": 11.18,
+      "end": 11.62
+    },
+    {
+      "word": "a",
+      "start": 11.62,
+      "end": 11.78
+    },
+    {
+      "word": "heavy",
+      "start": 11.78,
+      "end": 12.0
+    },
+    {
+      "word": "neural",
+      "start": 12.0,
+      "end": 12.22
+    },
+    {
+      "word": "network",
+      "start": 12.22,
+      "end": 12.58
+    },
+    {
+      "word": "over",
+      "start": 12.58,
+      "end": 12.86
+    },
+    {
+      "word": "all",
+      "start": 12.86,
+      "end": 13.06
+    },
+    {
+      "word": "of",
+      "start": 13.06,
+      "end": 13.2
+    },
+    {
+      "word": "those",
+      "start": 13.2,
+      "end": 13.32
+    },
+    {
+      "word": "pixels",
+      "start": 13.32,
+      "end": 13.68
+    },
+    {
+      "word": "dozens",
+      "start": 13.68,
+      "end": 14.18
+    },
+    {
+      "word": "or",
+      "start": 14.18,
+      "end": 14.46
+    },
+    {
+      "word": "hundreds",
+      "start": 14.46,
+      "end": 14.76
+    },
+    {
+      "word": "of",
+      "start": 14.76,
+      "end": 14.92
+    },
+    {
+      "word": "times",
+      "start": 14.92,
+      "end": 15.24
+    },
+    {
+      "word": "burns",
+      "start": 15.24,
+      "end": 15.8
+    },
+    {
+      "word": "huge",
+      "start": 15.8,
+      "end": 16.12
+    },
+    {
+      "word": "amounts",
+      "start": 16.12,
+      "end": 16.5
+    },
+    {
+      "word": "of",
+      "start": 16.5,
+      "end": 16.7
+    },
+    {
+      "word": "memory",
+      "start": 16.7,
+      "end": 16.94
+    },
+    {
+      "word": "and",
+      "start": 16.94,
+      "end": 17.14
+    },
+    {
+      "word": "time.",
+      "start": 17.14,
+      "end": 17.46
+    },
+    {
+      "word": "Worse",
+      "start": 17.76,
+      "end": 18.24
+    },
+    {
+      "word": "still,",
+      "start": 18.24,
+      "end": 18.5
+    },
+    {
+      "word": "most",
+      "start": 18.66,
+      "end": 19.06
+    },
+    {
+      "word": "of",
+      "start": 19.06,
+      "end": 19.22
+    },
+    {
+      "word": "that",
+      "start": 19.22,
+      "end": 19.32
+    },
+    {
+      "word": "effort",
+      "start": 19.32,
+      "end": 19.58
+    },
+    {
+      "word": "is",
+      "start": 19.58,
+      "end": 19.78
+    },
+    {
+      "word": "wasted",
+      "start": 19.78,
+      "end": 20.12
+    },
+    {
+      "word": "modeling",
+      "start": 20.12,
+      "end": 20.48
+    },
+    {
+      "word": "microscopic",
+      "start": 20.48,
+      "end": 21.1
+    },
+    {
+      "word": "pixel",
+      "start": 21.1,
+      "end": 21.7
+    },
+    {
+      "word": "variations",
+      "start": 21.7,
+      "end": 22.12
+    },
+    {
+      "word": "that",
+      "start": 22.12,
+      "end": 22.62
+    },
+    {
+      "word": "human",
+      "start": 22.62,
+      "end": 22.84
+    },
+    {
+      "word": "eyes",
+      "start": 22.84,
+      "end": 23.08
+    },
+    {
+      "word": "can",
+      "start": 23.08,
+      "end": 23.3
+    },
+    {
+      "word": "barely",
+      "start": 23.3,
+      "end": 23.54
+    },
+    {
+      "word": "notice,",
+      "start": 23.54,
+      "end": 23.96
+    },
+    {
+      "word": "rather",
+      "start": 24.1,
+      "end": 24.52
+    },
+    {
+      "word": "than",
+      "start": 24.52,
+      "end": 24.74
+    },
+    {
+      "word": "focusing",
+      "start": 24.74,
+      "end": 25.0
+    },
+    {
+      "word": "compute",
+      "start": 25.0,
+      "end": 25.46
+    },
+    {
+      "word": "on",
+      "start": 25.46,
+      "end": 25.74
+    },
+    {
+      "word": "meaningful",
+      "start": 25.74,
+      "end": 26.04
+    },
+    {
+      "word": "shapes,",
+      "start": 26.04,
+      "end": 26.46
+    },
+    {
+      "word": "lighting,",
+      "start": 26.72,
+      "end": 27.1
+    },
+    {
+      "word": "and",
+      "start": 27.3,
+      "end": 27.52
+    },
+    {
+      "word": "scene",
+      "start": 27.52,
+      "end": 27.7
+    },
+    {
+      "word": "structure.",
+      "start": 27.7,
+      "end": 27.98
+    }
+  ]
+}
