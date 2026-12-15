@@ -65,7 +65,7 @@ export const SystemsChapter: React.FC<ChapterComponentProps> = ({ chapter, clips
   const dataCue = cueFrame(secondClip, "data", 1147 - 918, chapter.startFrame, 0);
   const tensorCue = cueFrame(secondClip, "tensor", 1158 - 918, chapter.startFrame);
   const pipelineCue = cueFrame(secondClip, "pipeline", 1173 - 918, chapter.startFrame);
-  const contextCue = cueFrame(secondClip, "context", 1187 - 918, chapter.startFrame);
+  const contextParCue = cueFrame(secondClip, "context", 1187 - 918, chapter.startFrame);
   const lowPrecisionCue = cueFrame(secondClip, "low", 1231 - 918, chapter.startFrame);
   const eightBitCue = cueFrame(secondClip, "eight", 1275 - 918, chapter.startFrame);
   const gradientCue = cueFrame(secondClip, "gradient", 1333 - 918, chapter.startFrame);
@@ -93,7 +93,7 @@ export const SystemsChapter: React.FC<ChapterComponentProps> = ({ chapter, clips
     data: dataCue,
     tensor: tensorCue,
     pipeline: pipelineCue,
-    context: contextCue,
+    context: contextParCue,
     lowPrecision: lowPrecisionCue,
     eightBit: eightBitCue,
     gradient: gradientCue,
@@ -142,7 +142,7 @@ export const SystemsChapter: React.FC<ChapterComponentProps> = ({ chapter, clips
       <Sfx name="pop-in" from={dataCue} volume={0.2} />
       <Sfx name="pop-in" from={tensorCue} volume={0.2} />
       <Sfx name="pop-in" from={pipelineCue} volume={0.2} />
-      <Sfx name="pop-in" from={contextCue} volume={0.2} />
+      <Sfx name="pop-in" from={contextParCue} volume={0.2} />
       <Sfx name="data-blip" from={lowPrecisionCue} volume={0.2} />
       <Sfx name="pop-in" from={gradientCue} volume={0.22} />
       <Sfx name="thud-low" from={failCue} durationInFrames={26} volume={0.2} />
