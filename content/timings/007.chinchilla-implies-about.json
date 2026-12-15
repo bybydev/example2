@@ -1,0 +1,1038 @@
+{
+  "audio": "007.chinchilla-implies-about.mp3",
+  "paragraph": 7,
+  "text": "Chinchilla implies about 20 tokens per parameter, yet modern models deliberately go far beyond that. Llama 3's flagship was trained on 15.6 trillion tokens, and even its small 8 billion parameter version saw about 15 trillion. That looks wasteful by compute-optimal standards, but training is paid once while inference is paid billions of times, so a smaller, longer-trained model is often cheaper to serve. Scaling laws let engineers predict the loss of a run before renting the cluster, and decide whether more data or more parameters is the better buy.",
+  "transcript": "Chinchilla implies about 20 tokens per parameter, yet modern models deliberately go far beyond that. Lama3's flagship was trained on 15.6 trillion tokens, and even its small 8 billion parameter version saw about 15 trillion. That looks wasteful by compute-optimal standards, but training is paid once while inference is paid billions of times, so a smaller, longer-trained model is often cheaper to serve. Scaling laws let engineers predict the loss of a run before renting the cluster, and decide whether more data or more parameters is the better buy.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 2
+    }
+  ],
+  "duration": 30.72,
+  "failed_words": 2,
+  "failures": [
+    {
+      "index": 15,
+      "word": "Llama",
+      "match": "approx",
+      "heard": "Lama3's",
+      "start": 6.1
+    },
+    {
+      "index": 16,
+      "word": "3's",
+      "match": "approx",
+      "heard": "Lama3's",
+      "start": 6.529
+    }
+  ],
+  "extra_heard": [],
+  "words": [
+    {
+      "word": "Chinchilla",
+      "start": 0.0,
+      "end": 0.54,
+      "match": "exact"
+    },
+    {
+      "word": "implies",
+      "start": 0.54,
+      "end": 0.84,
+      "match": "exact"
+    },
+    {
+      "word": "about",
+      "start": 0.84,
+      "end": 1.26,
+      "match": "exact"
+    },
+    {
+      "word": "20",
+      "start": 1.26,
+      "end": 1.56,
+      "match": "exact"
+    },
+    {
+      "word": "tokens",
+      "start": 1.56,
+      "end": 1.92,
+      "match": "exact"
+    },
+    {
+      "word": "per",
+      "start": 1.92,
+      "end": 2.18,
+      "match": "exact"
+    },
+    {
+      "word": "parameter,",
+      "start": 2.18,
+      "end": 2.56,
+      "match": "exact"
+    },
+    {
+      "word": "yet",
+      "start": 2.76,
+      "end": 3.24,
+      "match": "exact"
+    },
+    {
+      "word": "modern",
+      "start": 3.24,
+      "end": 3.62,
+      "match": "exact"
+    },
+    {
+      "word": "models",
+      "start": 3.62,
+      "end": 3.92,
+      "match": "exact"
+    },
+    {
+      "word": "deliberately",
+      "start": 3.92,
+      "end": 4.28,
+      "match": "exact"
+    },
+    {
+      "word": "go",
+      "start": 4.28,
+      "end": 4.72,
+      "match": "exact"
+    },
+    {
+      "word": "far",
+      "start": 4.72,
+      "end": 4.98,
+      "match": "exact"
+    },
+    {
+      "word": "beyond",
+      "start": 4.98,
+      "end": 5.3,
+      "match": "exact"
+    },
+    {
+      "word": "that.",
+      "start": 5.3,
+      "end": 5.62,
+      "match": "exact"
+    },
+    {
+      "word": "Llama",
+      "start": 6.1,
+      "end": 6.529,
+      "match": "approx",
+      "heard": "Lama3's"
+    },
+    {
+      "word": "3's",
+      "start": 6.529,
+      "end": 6.7,
+      "match": "approx",
+      "heard": "Lama3's"
+    },
+    {
+      "word": "flagship",
+      "start": 6.7,
+      "end": 6.98,
+      "match": "exact"
+    },
+    {
+      "word": "was",
+      "start": 6.98,
+      "end": 7.32,
+      "match": "exact"
+    },
+    {
+      "word": "trained",
+      "start": 7.32,
+      "end": 7.6,
+      "match": "exact"
+    },
+    {
+      "word": "on",
+      "start": 7.6,
+      "end": 7.82,
+      "match": "exact"
+    },
+    {
+      "word": "15.6",
+      "start": 7.82,
+      "end": 8.82,
+      "match": "exact"
+    },
+    {
+      "word": "trillion",
+      "start": 8.82,
+      "end": 9.16,
+      "match": "exact"
+    },
+    {
+      "word": "tokens,",
+      "start": 9.16,
+      "end": 9.56,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 9.86,
+      "end": 10.2,
+      "match": "exact"
+    },
+    {
+      "word": "even",
+      "start": 10.2,
+      "end": 10.4,
+      "match": "exact"
+    },
+    {
+      "word": "its",
+      "start": 10.4,
+      "end": 10.6,
+      "match": "exact"
+    },
+    {
+      "word": "small",
+      "start": 10.6,
+      "end": 10.78,
+      "match": "exact"
+    },
+    {
+      "word": "8",
+      "start": 10.78,
+      "end": 11.06,
+      "match": "exact"
+    },
+    {
+      "word": "billion",
+      "start": 11.06,
+      "end": 11.32,
+      "match": "exact"
+    },
+    {
+      "word": "parameter",
+      "start": 11.32,
+      "end": 11.6,
+      "match": "exact"
+    },
+    {
+      "word": "version",
+      "start": 11.6,
+      "end": 12.06,
+      "match": "exact"
+    },
+    {
+      "word": "saw",
+      "start": 12.06,
+      "end": 12.46,
+      "match": "exact"
+    },
+    {
+      "word": "about",
+      "start": 12.46,
+      "end": 12.66,
+      "match": "exact"
+    },
+    {
+      "word": "15",
+      "start": 12.66,
+      "end": 12.98,
+      "match": "exact"
+    },
+    {
+      "word": "trillion.",
+      "start": 12.98,
+      "end": 13.42,
+      "match": "exact"
+    },
+    {
+      "word": "That",
+      "start": 13.72,
+      "end": 14.3,
+      "match": "exact"
+    },
+    {
+      "word": "looks",
+      "start": 14.3,
+      "end": 14.5,
+      "match": "exact"
+    },
+    {
+      "word": "wasteful",
+      "start": 14.5,
+      "end": 14.98,
+      "match": "exact"
+    },
+    {
+      "word": "by",
+      "start": 14.98,
+      "end": 15.1,
+      "match": "exact"
+    },
+    {
+      "word": "compute-optimal",
+      "start": 15.1,
+      "end": 15.84,
+      "match": "exact"
+    },
+    {
+      "word": "standards,",
+      "start": 15.84,
+      "end": 16.24,
+      "match": "exact"
+    },
+    {
+      "word": "but",
+      "start": 16.5,
+      "end": 16.78,
+      "match": "exact"
+    },
+    {
+      "word": "training",
+      "start": 16.78,
+      "end": 17.04,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 17.04,
+      "end": 17.2,
+      "match": "exact"
+    },
+    {
+      "word": "paid",
+      "start": 17.2,
+      "end": 17.34,
+      "match": "exact"
+    },
+    {
+      "word": "once",
+      "start": 17.34,
+      "end": 17.64,
+      "match": "exact"
+    },
+    {
+      "word": "while",
+      "start": 17.64,
+      "end": 17.9,
+      "match": "exact"
+    },
+    {
+      "word": "inference",
+      "start": 17.9,
+      "end": 18.24,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 18.24,
+      "end": 18.44,
+      "match": "exact"
+    },
+    {
+      "word": "paid",
+      "start": 18.44,
+      "end": 18.64,
+      "match": "exact"
+    },
+    {
+      "word": "billions",
+      "start": 18.64,
+      "end": 19.0,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 19.0,
+      "end": 19.2,
+      "match": "exact"
+    },
+    {
+      "word": "times,",
+      "start": 19.2,
+      "end": 19.52,
+      "match": "exact"
+    },
+    {
+      "word": "so",
+      "start": 19.66,
+      "end": 19.86,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 19.86,
+      "end": 20.0,
+      "match": "exact"
+    },
+    {
+      "word": "smaller,",
+      "start": 20.0,
+      "end": 20.36,
+      "match": "exact"
+    },
+    {
+      "word": "longer-trained",
+      "start": 20.48,
+      "end": 21.14,
+      "match": "exact"
+    },
+    {
+      "word": "model",
+      "start": 21.14,
+      "end": 21.44,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 21.44,
+      "end": 21.72,
+      "match": "exact"
+    },
+    {
+      "word": "often",
+      "start": 21.72,
+      "end": 21.9,
+      "match": "exact"
+    },
+    {
+      "word": "cheaper",
+      "start": 21.9,
+      "end": 22.22,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 22.22,
+      "end": 22.42,
+      "match": "exact"
+    },
+    {
+      "word": "serve.",
+      "start": 22.42,
+      "end": 22.68,
+      "match": "exact"
+    },
+    {
+      "word": "Scaling",
+      "start": 23.36,
+      "end": 23.82,
+      "match": "exact"
+    },
+    {
+      "word": "laws",
+      "start": 23.82,
+      "end": 24.02,
+      "match": "exact"
+    },
+    {
+      "word": "let",
+      "start": 24.02,
+      "end": 24.3,
+      "match": "exact"
+    },
+    {
+      "word": "engineers",
+      "start": 24.3,
+      "end": 24.62,
+      "match": "exact"
+    },
+    {
+      "word": "predict",
+      "start": 24.62,
+      "end": 25.06,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 25.06,
+      "end": 25.3,
+      "match": "exact"
+    },
+    {
+      "word": "loss",
+      "start": 25.3,
+      "end": 25.5,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 25.5,
+      "end": 25.64,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 25.64,
+      "end": 25.74,
+      "match": "exact"
+    },
+    {
+      "word": "run",
+      "start": 25.74,
+      "end": 25.92,
+      "match": "exact"
+    },
+    {
+      "word": "before",
+      "start": 25.92,
+      "end": 26.18,
+      "match": "exact"
+    },
+    {
+      "word": "renting",
+      "start": 26.18,
+      "end": 26.46,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 26.46,
+      "end": 26.68,
+      "match": "exact"
+    },
+    {
+      "word": "cluster,",
+      "start": 26.68,
+      "end": 27.0,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 27.16,
+      "end": 27.48,
+      "match": "exact"
+    },
+    {
+      "word": "decide",
+      "start": 27.48,
+      "end": 27.76,
+      "match": "exact"
+    },
+    {
+      "word": "whether",
+      "start": 27.76,
+      "end": 28.04,
+      "match": "exact"
+    },
+    {
+      "word": "more",
+      "start": 28.04,
+      "end": 28.26,
+      "match": "exact"
+    },
+    {
+      "word": "data",
+      "start": 28.26,
+      "end": 28.56,
+      "match": "exact"
+    },
+    {
+      "word": "or",
+      "start": 28.56,
+      "end": 28.76,
+      "match": "exact"
+    },
+    {
+      "word": "more",
+      "start": 28.76,
+      "end": 28.9,
+      "match": "exact"
+    },
+    {
+      "word": "parameters",
+      "start": 28.9,
+      "end": 29.36,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 29.36,
+      "end": 29.68,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 29.68,
+      "end": 29.78,
+      "match": "exact"
+    },
+    {
+      "word": "better",
+      "start": 29.78,
+      "end": 29.98,
+      "match": "exact"
+    },
+    {
+      "word": "buy.",
+      "start": 29.98,
+      "end": 30.16,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "Chinchilla",
+      "start": 0.0,
+      "end": 0.54
+    },
+    {
+      "word": "implies",
+      "start": 0.54,
+      "end": 0.84
+    },
+    {
+      "word": "about",
+      "start": 0.84,
+      "end": 1.26
+    },
+    {
+      "word": "20",
+      "start": 1.26,
+      "end": 1.56
+    },
+    {
+      "word": "tokens",
+      "start": 1.56,
+      "end": 1.92
+    },
+    {
+      "word": "per",
+      "start": 1.92,
+      "end": 2.18
+    },
+    {
+      "word": "parameter,",
+      "start": 2.18,
+      "end": 2.56
+    },
+    {
+      "word": "yet",
+      "start": 2.76,
+      "end": 3.24
+    },
+    {
+      "word": "modern",
+      "start": 3.24,
+      "end": 3.62
+    },
+    {
+      "word": "models",
+      "start": 3.62,
+      "end": 3.92
+    },
+    {
+      "word": "deliberately",
+      "start": 3.92,
+      "end": 4.28
+    },
+    {
+      "word": "go",
+      "start": 4.28,
+      "end": 4.72
+    },
+    {
+      "word": "far",
+      "start": 4.72,
+      "end": 4.98
+    },
+    {
+      "word": "beyond",
+      "start": 4.98,
+      "end": 5.3
+    },
+    {
+      "word": "that.",
+      "start": 5.3,
+      "end": 5.62
+    },
+    {
+      "word": "Lama3's",
+      "start": 6.1,
+      "end": 6.7
+    },
+    {
+      "word": "flagship",
+      "start": 6.7,
+      "end": 6.98
+    },
+    {
+      "word": "was",
+      "start": 6.98,
+      "end": 7.32
+    },
+    {
+      "word": "trained",
+      "start": 7.32,
+      "end": 7.6
+    },
+    {
+      "word": "on",
+      "start": 7.6,
+      "end": 7.82
+    },
+    {
+      "word": "15",
+      "start": 7.82,
+      "end": 8.14
+    },
+    {
+      "word": ".6",
+      "start": 8.14,
+      "end": 8.82
+    },
+    {
+      "word": "trillion",
+      "start": 8.82,
+      "end": 9.16
+    },
+    {
+      "word": "tokens,",
+      "start": 9.16,
+      "end": 9.56
+    },
+    {
+      "word": "and",
+      "start": 9.86,
+      "end": 10.2
+    },
+    {
+      "word": "even",
+      "start": 10.2,
+      "end": 10.4
+    },
+    {
+      "word": "its",
+      "start": 10.4,
+      "end": 10.6
+    },
+    {
+      "word": "small",
+      "start": 10.6,
+      "end": 10.78
+    },
+    {
+      "word": "8",
+      "start": 10.78,
+      "end": 11.06
+    },
+    {
+      "word": "billion",
+      "start": 11.06,
+      "end": 11.32
+    },
+    {
+      "word": "parameter",
+      "start": 11.32,
+      "end": 11.6
+    },
+    {
+      "word": "version",
+      "start": 11.6,
+      "end": 12.06
+    },
+    {
+      "word": "saw",
+      "start": 12.06,
+      "end": 12.46
+    },
+    {
+      "word": "about",
+      "start": 12.46,
+      "end": 12.66
+    },
+    {
+      "word": "15",
+      "start": 12.66,
+      "end": 12.98
+    },
+    {
+      "word": "trillion.",
+      "start": 12.98,
+      "end": 13.42
+    },
+    {
+      "word": "That",
+      "start": 13.72,
+      "end": 14.3
+    },
+    {
+      "word": "looks",
+      "start": 14.3,
+      "end": 14.5
+    },
+    {
+      "word": "wasteful",
+      "start": 14.5,
+      "end": 14.98
+    },
+    {
+      "word": "by",
+      "start": 14.98,
+      "end": 15.1
+    },
+    {
+      "word": "compute",
+      "start": 15.1,
+      "end": 15.4
+    },
+    {
+      "word": "-optimal",
+      "start": 15.4,
+      "end": 15.84
+    },
+    {
+      "word": "standards,",
+      "start": 15.84,
+      "end": 16.24
+    },
+    {
+      "word": "but",
+      "start": 16.5,
+      "end": 16.78
+    },
+    {
+      "word": "training",
+      "start": 16.78,
+      "end": 17.04
+    },
+    {
+      "word": "is",
+      "start": 17.04,
+      "end": 17.2
+    },
+    {
+      "word": "paid",
+      "start": 17.2,
+      "end": 17.34
+    },
+    {
+      "word": "once",
+      "start": 17.34,
+      "end": 17.64
+    },
+    {
+      "word": "while",
+      "start": 17.64,
+      "end": 17.9
+    },
+    {
+      "word": "inference",
+      "start": 17.9,
+      "end": 18.24
+    },
+    {
+      "word": "is",
+      "start": 18.24,
+      "end": 18.44
+    },
+    {
+      "word": "paid",
+      "start": 18.44,
+      "end": 18.64
+    },
+    {
+      "word": "billions",
+      "start": 18.64,
+      "end": 19.0
+    },
+    {
+      "word": "of",
+      "start": 19.0,
+      "end": 19.2
+    },
+    {
+      "word": "times,",
+      "start": 19.2,
+      "end": 19.52
+    },
+    {
+      "word": "so",
+      "start": 19.66,
+      "end": 19.86
+    },
+    {
+      "word": "a",
+      "start": 19.86,
+      "end": 20.0
+    },
+    {
+      "word": "smaller,",
+      "start": 20.0,
+      "end": 20.36
+    },
+    {
+      "word": "longer",
+      "start": 20.48,
+      "end": 20.86
+    },
+    {
+      "word": "-trained",
+      "start": 20.86,
+      "end": 21.14
+    },
+    {
+      "word": "model",
+      "start": 21.14,
+      "end": 21.44
+    },
+    {
+      "word": "is",
+      "start": 21.44,
+      "end": 21.72
+    },
+    {
+      "word": "often",
+      "start": 21.72,
+      "end": 21.9
+    },
+    {
+      "word": "cheaper",
+      "start": 21.9,
+      "end": 22.22
+    },
+    {
+      "word": "to",
+      "start": 22.22,
+      "end": 22.42
+    },
+    {
+      "word": "serve.",
+      "start": 22.42,
+      "end": 22.68
+    },
+    {
+      "word": "Scaling",
+      "start": 23.36,
+      "end": 23.82
+    },
+    {
+      "word": "laws",
+      "start": 23.82,
+      "end": 24.02
+    },
+    {
+      "word": "let",
+      "start": 24.02,
+      "end": 24.3
+    },
+    {
+      "word": "engineers",
+      "start": 24.3,
+      "end": 24.62
+    },
+    {
+      "word": "predict",
+      "start": 24.62,
+      "end": 25.06
+    },
+    {
+      "word": "the",
+      "start": 25.06,
+      "end": 25.3
+    },
+    {
+      "word": "loss",
+      "start": 25.3,
+      "end": 25.5
+    },
+    {
+      "word": "of",
+      "start": 25.5,
+      "end": 25.64
+    },
+    {
+      "word": "a",
+      "start": 25.64,
+      "end": 25.74
+    },
+    {
+      "word": "run",
+      "start": 25.74,
+      "end": 25.92
+    },
+    {
+      "word": "before",
+      "start": 25.92,
+      "end": 26.18
+    },
+    {
+      "word": "renting",
+      "start": 26.18,
+      "end": 26.46
+    },
+    {
+      "word": "the",
+      "start": 26.46,
+      "end": 26.68
+    },
+    {
+      "word": "cluster,",
+      "start": 26.68,
+      "end": 27.0
+    },
+    {
+      "word": "and",
+      "start": 27.16,
+      "end": 27.48
+    },
+    {
+      "word": "decide",
+      "start": 27.48,
+      "end": 27.76
+    },
+    {
+      "word": "whether",
+      "start": 27.76,
+      "end": 28.04
+    },
+    {
+      "word": "more",
+      "start": 28.04,
+      "end": 28.26
+    },
+    {
+      "word": "data",
+      "start": 28.26,
+      "end": 28.56
+    },
+    {
+      "word": "or",
+      "start": 28.56,
+      "end": 28.76
+    },
+    {
+      "word": "more",
+      "start": 28.76,
+      "end": 28.9
+    },
+    {
+      "word": "parameters",
+      "start": 28.9,
+      "end": 29.36
+    },
+    {
+      "word": "is",
+      "start": 29.36,
+      "end": 29.68
+    },
+    {
+      "word": "the",
+      "start": 29.68,
+      "end": 29.78
+    },
+    {
+      "word": "better",
+      "start": 29.78,
+      "end": 29.98
+    },
+    {
+      "word": "buy.",
+      "start": 29.98,
+      "end": 30.16
+    }
+  ]
+}

@@ -5,43 +5,96 @@
   "fps": 30,
   "width": 1920,
   "height": 1080,
-  "totalFrames": 734,
-  "totalSeconds": 24.467,
+  "totalFrames": 10248,
+  "totalSeconds": 341.6,
   "chapters": [
     {
       "id": "01-hook",
       "compositionId": "Chapter01Hook",
-      "title": "Hook",
+      "title": "The Hook",
       "startFrame": 0,
-      "durationInFrames": 210,
+      "durationInFrames": 852,
       "startSeconds": 0.0,
-      "durationSeconds": 7.0,
+      "durationSeconds": 28.4,
       "paragraphs": [
         1
       ]
     },
     {
-      "id": "02-main-point",
-      "compositionId": "Chapter02MainPoint",
-      "title": "Main Point",
-      "startFrame": 210,
-      "durationInFrames": 299,
-      "startSeconds": 7.0,
-      "durationSeconds": 9.967,
+      "id": "02-objective",
+      "compositionId": "Chapter02Objective",
+      "title": "Next-Token Prediction",
+      "startFrame": 852,
+      "durationInFrames": 1680,
+      "startSeconds": 28.4,
+      "durationSeconds": 56.0,
       "paragraphs": [
-        2
+        2,
+        3
       ]
     },
     {
-      "id": "03-outro",
-      "compositionId": "Chapter03Outro",
-      "title": "Outro",
-      "startFrame": 509,
-      "durationInFrames": 225,
-      "startSeconds": 16.967,
-      "durationSeconds": 7.5,
+      "id": "03-data",
+      "compositionId": "Chapter03Data",
+      "title": "Data Is the Product",
+      "startFrame": 2532,
+      "durationInFrames": 1849,
+      "startSeconds": 84.4,
+      "durationSeconds": 61.633,
       "paragraphs": [
-        3
+        4,
+        5
+      ]
+    },
+    {
+      "id": "04-scaling",
+      "compositionId": "Chapter04Scaling",
+      "title": "Scaling Laws",
+      "startFrame": 4381,
+      "durationInFrames": 1965,
+      "startSeconds": 146.033,
+      "durationSeconds": 65.5,
+      "paragraphs": [
+        6,
+        7
+      ]
+    },
+    {
+      "id": "05-systems",
+      "compositionId": "Chapter05Systems",
+      "title": "Training at Scale",
+      "startFrame": 6346,
+      "durationInFrames": 1907,
+      "startSeconds": 211.533,
+      "durationSeconds": 63.567,
+      "paragraphs": [
+        8,
+        9
+      ]
+    },
+    {
+      "id": "06-base-model",
+      "compositionId": "Chapter06BaseModel",
+      "title": "The Base Model",
+      "startFrame": 8253,
+      "durationInFrames": 994,
+      "startSeconds": 275.1,
+      "durationSeconds": 33.133,
+      "paragraphs": [
+        10
+      ]
+    },
+    {
+      "id": "07-outro",
+      "compositionId": "Chapter07Outro",
+      "title": "Recap & Outro",
+      "startFrame": 9247,
+      "durationInFrames": 1001,
+      "startSeconds": 308.233,
+      "durationSeconds": 33.367,
+      "paragraphs": [
+        11,
+        12
       ]
     }
   ],
@@ -50,236 +103,4918 @@
       "paragraph": 1,
       "chapterId": "01-hook",
       "startFrame": 0,
-      "durationInFrames": 162,
+      "durationInFrames": 804,
       "leadFrames": 15,
-      "voiceFrames": 138,
-      "audioFile": "voiceover/001.welcome-to-this.mp3",
+      "voiceFrames": 780,
+      "audioFile": "voiceover/001.every-frontier-language.mp3",
       "timingSource": "whisper",
-      "text": "Welcome to this video. Replace this hook paragraph with your real opening narration.",
+      "text": "Every frontier language model you have used started the same way: predict the next token, over and over, across trillions of tokens of text. No human labels, no reward model, just one objective and an enormous pile of data. That simple loop is pretraining, and it is where a model picks up most of its knowledge, its fluency, and its reasoning patterns. So why does it take thousands of GPUs and months of engineering? Because keeping that prediction loop alive at scale is the real challenge.",
       "words": [
         {
-          "w": "Welcome",
+          "w": "Every",
           "s": 15,
-          "e": 26
+          "e": 25
         },
         {
-          "w": "to",
-          "s": 26,
-          "e": 31
+          "w": "frontier",
+          "s": 25,
+          "e": 35
         },
         {
-          "w": "this",
-          "s": 31,
-          "e": 34
+          "w": "language",
+          "s": 35,
+          "e": 44
         },
         {
-          "w": "video.",
-          "s": 34,
-          "e": 41
+          "w": "model",
+          "s": 44,
+          "e": 53
         },
         {
-          "w": "Replace",
-          "s": 59,
+          "w": "you",
+          "s": 53,
+          "e": 62
+        },
+        {
+          "w": "have",
+          "s": 62,
+          "e": 65
+        },
+        {
+          "w": "used",
+          "s": 65,
           "e": 73
         },
         {
-          "w": "this",
+          "w": "started",
           "s": 73,
-          "e": 77
+          "e": 85
         },
         {
-          "w": "hook",
-          "s": 77,
-          "e": 82
+          "w": "the",
+          "s": 85,
+          "e": 91
         },
         {
-          "w": "paragraph",
-          "s": 82,
-          "e": 92
+          "w": "same",
+          "s": 91,
+          "e": 98
         },
         {
-          "w": "with",
-          "s": 92,
-          "e": 104
+          "w": "way:",
+          "s": 98,
+          "e": 105
         },
         {
-          "w": "your",
-          "s": 104,
-          "e": 109
+          "w": "predict",
+          "s": 109,
+          "e": 121
+        },
+        {
+          "w": "the",
+          "s": 121,
+          "e": 125
+        },
+        {
+          "w": "next",
+          "s": 125,
+          "e": 129
+        },
+        {
+          "w": "token,",
+          "s": 129,
+          "e": 139
+        },
+        {
+          "w": "over",
+          "s": 143,
+          "e": 154
+        },
+        {
+          "w": "and",
+          "s": 154,
+          "e": 161
+        },
+        {
+          "w": "over,",
+          "s": 161,
+          "e": 168
+        },
+        {
+          "w": "across",
+          "s": 173,
+          "e": 185
+        },
+        {
+          "w": "trillions",
+          "s": 185,
+          "e": 203
+        },
+        {
+          "w": "of",
+          "s": 203,
+          "e": 209
+        },
+        {
+          "w": "tokens",
+          "s": 209,
+          "e": 216
+        },
+        {
+          "w": "of",
+          "s": 216,
+          "e": 223
+        },
+        {
+          "w": "text.",
+          "s": 223,
+          "e": 232
+        },
+        {
+          "w": "No",
+          "s": 236,
+          "e": 247
+        },
+        {
+          "w": "human",
+          "s": 247,
+          "e": 254
+        },
+        {
+          "w": "labels,",
+          "s": 254,
+          "e": 264
+        },
+        {
+          "w": "no",
+          "s": 271,
+          "e": 278
+        },
+        {
+          "w": "reward",
+          "s": 278,
+          "e": 287
+        },
+        {
+          "w": "model,",
+          "s": 287,
+          "e": 296
+        },
+        {
+          "w": "just",
+          "s": 302,
+          "e": 310
+        },
+        {
+          "w": "one",
+          "s": 310,
+          "e": 317
+        },
+        {
+          "w": "objective",
+          "s": 317,
+          "e": 328
+        },
+        {
+          "w": "and",
+          "s": 328,
+          "e": 341
+        },
+        {
+          "w": "an",
+          "s": 341,
+          "e": 344
+        },
+        {
+          "w": "enormous",
+          "s": 344,
+          "e": 354
+        },
+        {
+          "w": "pile",
+          "s": 354,
+          "e": 362
+        },
+        {
+          "w": "of",
+          "s": 362,
+          "e": 368
+        },
+        {
+          "w": "data.",
+          "s": 368,
+          "e": 374
+        },
+        {
+          "w": "That",
+          "s": 384,
+          "e": 398
+        },
+        {
+          "w": "simple",
+          "s": 398,
+          "e": 406
+        },
+        {
+          "w": "loop",
+          "s": 406,
+          "e": 416
+        },
+        {
+          "w": "is",
+          "s": 416,
+          "e": 422
+        },
+        {
+          "w": "pretraining,",
+          "s": 422,
+          "e": 440
+        },
+        {
+          "w": "and",
+          "s": 443,
+          "e": 452
+        },
+        {
+          "w": "it",
+          "s": 452,
+          "e": 455
+        },
+        {
+          "w": "is",
+          "s": 455,
+          "e": 458
+        },
+        {
+          "w": "where",
+          "s": 458,
+          "e": 463
+        },
+        {
+          "w": "a",
+          "s": 463,
+          "e": 465
+        },
+        {
+          "w": "model",
+          "s": 465,
+          "e": 473
+        },
+        {
+          "w": "picks",
+          "s": 473,
+          "e": 479
+        },
+        {
+          "w": "up",
+          "s": 479,
+          "e": 485
+        },
+        {
+          "w": "most",
+          "s": 485,
+          "e": 491
+        },
+        {
+          "w": "of",
+          "s": 491,
+          "e": 495
+        },
+        {
+          "w": "its",
+          "s": 495,
+          "e": 499
+        },
+        {
+          "w": "knowledge,",
+          "s": 499,
+          "e": 509
+        },
+        {
+          "w": "its",
+          "s": 514,
+          "e": 519
+        },
+        {
+          "w": "fluency,",
+          "s": 519,
+          "e": 533
+        },
+        {
+          "w": "and",
+          "s": 536,
+          "e": 541
+        },
+        {
+          "w": "its",
+          "s": 541,
+          "e": 544
+        },
+        {
+          "w": "reasoning",
+          "s": 544,
+          "e": 553
+        },
+        {
+          "w": "patterns.",
+          "s": 553,
+          "e": 563
+        },
+        {
+          "w": "So",
+          "s": 580,
+          "e": 595
+        },
+        {
+          "w": "why",
+          "s": 595,
+          "e": 598
+        },
+        {
+          "w": "does",
+          "s": 598,
+          "e": 602
+        },
+        {
+          "w": "it",
+          "s": 602,
+          "e": 605
+        },
+        {
+          "w": "take",
+          "s": 605,
+          "e": 610
+        },
+        {
+          "w": "thousands",
+          "s": 610,
+          "e": 620
+        },
+        {
+          "w": "of",
+          "s": 620,
+          "e": 627
+        },
+        {
+          "w": "GPUs",
+          "s": 627,
+          "e": 643
+        },
+        {
+          "w": "and",
+          "s": 643,
+          "e": 646
+        },
+        {
+          "w": "months",
+          "s": 646,
+          "e": 653
+        },
+        {
+          "w": "of",
+          "s": 653,
+          "e": 659
+        },
+        {
+          "w": "engineering?",
+          "s": 659,
+          "e": 668
+        },
+        {
+          "w": "Because",
+          "s": 682,
+          "e": 696
+        },
+        {
+          "w": "keeping",
+          "s": 696,
+          "e": 705
+        },
+        {
+          "w": "that",
+          "s": 705,
+          "e": 710
+        },
+        {
+          "w": "prediction",
+          "s": 710,
+          "e": 718
+        },
+        {
+          "w": "loop",
+          "s": 718,
+          "e": 727
+        },
+        {
+          "w": "alive",
+          "s": 727,
+          "e": 735
+        },
+        {
+          "w": "at",
+          "s": 735,
+          "e": 741
+        },
+        {
+          "w": "scale",
+          "s": 741,
+          "e": 749
+        },
+        {
+          "w": "is",
+          "s": 749,
+          "e": 761
+        },
+        {
+          "w": "the",
+          "s": 761,
+          "e": 765
         },
         {
           "w": "real",
-          "s": 109,
-          "e": 116
+          "s": 765,
+          "e": 770
         },
         {
-          "w": "opening",
-          "s": 116,
-          "e": 126
-        },
-        {
-          "w": "narration.",
-          "s": 126,
-          "e": 136
+          "w": "challenge.",
+          "s": 770,
+          "e": 782
         }
       ]
     },
     {
       "paragraph": 2,
-      "chapterId": "02-main-point",
-      "startFrame": 210,
-      "durationInFrames": 281,
+      "chapterId": "02-objective",
+      "startFrame": 852,
+      "durationInFrames": 747,
       "leadFrames": 15,
-      "voiceFrames": 257,
-      "audioFile": "voiceover/002.here-is-the.mp3",
+      "voiceFrames": 723,
+      "audioFile": "voiceover/002.during-pretraining-the.mp3",
       "timingSource": "whisper",
-      "text": "Here is the main point. Split your script into one paragraph per blank line so each paragraph maps to one voiceover clip and one Whisper timing sidecar.",
+      "text": "During pretraining, the model reads a sequence of tokens and tries to guess what comes next. At every step it outputs a probability for each token in its vocabulary, and the loss function rewards putting high probability on the actual next token. That is cross entropy. One sentence creates dozens of training examples, because each position is its own prediction problem. The labels are not written by humans. They are simply the next tokens in the text itself.",
       "words": [
         {
-          "w": "Here",
+          "w": "During",
           "s": 15,
           "e": 25
         },
         {
-          "w": "is",
+          "w": "pretraining,",
           "s": 25,
-          "e": 29
+          "e": 40
         },
         {
           "w": "the",
-          "s": 29,
-          "e": 32
+          "s": 43,
+          "e": 50
         },
         {
-          "w": "main",
-          "s": 32,
-          "e": 37
+          "w": "model",
+          "s": 50,
+          "e": 56
         },
         {
-          "w": "point.",
-          "s": 37,
-          "e": 44
+          "w": "reads",
+          "s": 56,
+          "e": 65
         },
         {
-          "w": "Split",
-          "s": 52,
-          "e": 66
+          "w": "a",
+          "s": 65,
+          "e": 71
         },
         {
-          "w": "your",
-          "s": 66,
-          "e": 72
+          "w": "sequence",
+          "s": 71,
+          "e": 80
         },
         {
-          "w": "script",
-          "s": 72,
-          "e": 82
+          "w": "of",
+          "s": 80,
+          "e": 85
         },
         {
-          "w": "into",
-          "s": 82,
-          "e": 88
-        },
-        {
-          "w": "one",
-          "s": 88,
+          "w": "tokens",
+          "s": 85,
           "e": 95
         },
         {
-          "w": "paragraph",
+          "w": "and",
           "s": 95,
+          "e": 103
+        },
+        {
+          "w": "tries",
+          "s": 103,
           "e": 109
         },
         {
-          "w": "per",
-          "s": 109,
-          "e": 118
-        },
-        {
-          "w": "blank",
-          "s": 118,
-          "e": 125
-        },
-        {
-          "w": "line",
-          "s": 125,
-          "e": 134
-        },
-        {
-          "w": "so",
-          "s": 138,
-          "e": 143
-        },
-        {
-          "w": "each",
-          "s": 143,
-          "e": 149
-        },
-        {
-          "w": "paragraph",
-          "s": 149,
-          "e": 162
-        },
-        {
-          "w": "maps",
-          "s": 162,
-          "e": 173
-        },
-        {
           "w": "to",
-          "s": 173,
+          "s": 109,
+          "e": 113
+        },
+        {
+          "w": "guess",
+          "s": 113,
+          "e": 121
+        },
+        {
+          "w": "what",
+          "s": 121,
+          "e": 127
+        },
+        {
+          "w": "comes",
+          "s": 127,
+          "e": 133
+        },
+        {
+          "w": "next.",
+          "s": 133,
+          "e": 142
+        },
+        {
+          "w": "At",
+          "s": 149,
+          "e": 161
+        },
+        {
+          "w": "every",
+          "s": 161,
+          "e": 167
+        },
+        {
+          "w": "step",
+          "s": 167,
+          "e": 178
+        },
+        {
+          "w": "it",
+          "s": 178,
           "e": 181
         },
         {
-          "w": "one",
+          "w": "outputs",
           "s": 181,
           "e": 188
         },
         {
-          "w": "voiceover",
+          "w": "a",
           "s": 188,
+          "e": 193
+        },
+        {
+          "w": "probability",
+          "s": 193,
           "e": 202
         },
         {
-          "w": "clip",
+          "w": "for",
           "s": 202,
-          "e": 209
+          "e": 214
         },
         {
-          "w": "and",
-          "s": 209,
-          "e": 222
+          "w": "each",
+          "s": 214,
+          "e": 220
         },
         {
-          "w": "one",
-          "s": 222,
-          "e": 229
+          "w": "token",
+          "s": 220,
+          "e": 230
         },
         {
-          "w": "Whisper",
-          "s": 229,
+          "w": "in",
+          "s": 230,
+          "e": 236
+        },
+        {
+          "w": "its",
+          "s": 236,
           "e": 238
         },
         {
-          "w": "timing",
+          "w": "vocabulary,",
           "s": 238,
-          "e": 248
+          "e": 250
         },
         {
-          "w": "sidecar.",
-          "s": 248,
-          "e": 263
+          "w": "and",
+          "s": 261,
+          "e": 270
+        },
+        {
+          "w": "the",
+          "s": 270,
+          "e": 272
+        },
+        {
+          "w": "loss",
+          "s": 272,
+          "e": 279
+        },
+        {
+          "w": "function",
+          "s": 279,
+          "e": 288
+        },
+        {
+          "w": "rewards",
+          "s": 288,
+          "e": 301
+        },
+        {
+          "w": "putting",
+          "s": 301,
+          "e": 313
+        },
+        {
+          "w": "high",
+          "s": 313,
+          "e": 320
+        },
+        {
+          "w": "probability",
+          "s": 320,
+          "e": 332
+        },
+        {
+          "w": "on",
+          "s": 332,
+          "e": 345
+        },
+        {
+          "w": "the",
+          "s": 345,
+          "e": 348
+        },
+        {
+          "w": "actual",
+          "s": 348,
+          "e": 358
+        },
+        {
+          "w": "next",
+          "s": 358,
+          "e": 365
+        },
+        {
+          "w": "token.",
+          "s": 365,
+          "e": 374
+        },
+        {
+          "w": "That",
+          "s": 381,
+          "e": 397
+        },
+        {
+          "w": "is",
+          "s": 397,
+          "e": 405
+        },
+        {
+          "w": "cross",
+          "s": 405,
+          "e": 417
+        },
+        {
+          "w": "entropy.",
+          "s": 417,
+          "e": 427
+        },
+        {
+          "w": "One",
+          "s": 434,
+          "e": 450
+        },
+        {
+          "w": "sentence",
+          "s": 450,
+          "e": 458
+        },
+        {
+          "w": "creates",
+          "s": 458,
+          "e": 470
+        },
+        {
+          "w": "dozens",
+          "s": 470,
+          "e": 484
+        },
+        {
+          "w": "of",
+          "s": 484,
+          "e": 492
+        },
+        {
+          "w": "training",
+          "s": 492,
+          "e": 497
+        },
+        {
+          "w": "examples,",
+          "s": 497,
+          "e": 510
+        },
+        {
+          "w": "because",
+          "s": 516,
+          "e": 528
+        },
+        {
+          "w": "each",
+          "s": 528,
+          "e": 536
+        },
+        {
+          "w": "position",
+          "s": 536,
+          "e": 547
+        },
+        {
+          "w": "is",
+          "s": 547,
+          "e": 557
+        },
+        {
+          "w": "its",
+          "s": 557,
+          "e": 562
+        },
+        {
+          "w": "own",
+          "s": 562,
+          "e": 568
+        },
+        {
+          "w": "prediction",
+          "s": 568,
+          "e": 578
+        },
+        {
+          "w": "problem.",
+          "s": 578,
+          "e": 589
+        },
+        {
+          "w": "The",
+          "s": 599,
+          "e": 611
+        },
+        {
+          "w": "labels",
+          "s": 611,
+          "e": 619
+        },
+        {
+          "w": "are",
+          "s": 619,
+          "e": 625
+        },
+        {
+          "w": "not",
+          "s": 625,
+          "e": 629
+        },
+        {
+          "w": "written",
+          "s": 629,
+          "e": 635
+        },
+        {
+          "w": "by",
+          "s": 635,
+          "e": 640
+        },
+        {
+          "w": "humans.",
+          "s": 640,
+          "e": 649
+        },
+        {
+          "w": "They",
+          "s": 653,
+          "e": 661
+        },
+        {
+          "w": "are",
+          "s": 661,
+          "e": 664
+        },
+        {
+          "w": "simply",
+          "s": 664,
+          "e": 672
+        },
+        {
+          "w": "the",
+          "s": 672,
+          "e": 679
+        },
+        {
+          "w": "next",
+          "s": 679,
+          "e": 684
+        },
+        {
+          "w": "tokens",
+          "s": 684,
+          "e": 696
+        },
+        {
+          "w": "in",
+          "s": 696,
+          "e": 703
+        },
+        {
+          "w": "the",
+          "s": 703,
+          "e": 706
+        },
+        {
+          "w": "text",
+          "s": 706,
+          "e": 712
+        },
+        {
+          "w": "itself.",
+          "s": 712,
+          "e": 720
         }
       ]
     },
     {
       "paragraph": 3,
-      "chapterId": "03-outro",
-      "startFrame": 509,
+      "chapterId": "02-objective",
+      "startFrame": 1599,
+      "durationInFrames": 915,
+      "leadFrames": 15,
+      "voiceFrames": 891,
+      "audioFile": "voiceover/003.that-predictor-is.mp3",
+      "timingSource": "whisper",
+      "text": "That predictor is a decoder-only Transformer. Tokens become embeddings, flow through dozens to more than a hundred stacked blocks, where attention mixes information from earlier tokens and a feed-forward network transforms each representation. A final projection turns the last hidden state into logits over the vocabulary. Backpropagation then nudges billions of parameters, gradually lowering the loss. So what is the model really learning? A strong next-token predictor is really a compression engine: to predict text well, it has to internalize grammar, facts, style, and a surprising amount of reasoning.",
+      "words": [
+        {
+          "w": "That",
+          "s": 15,
+          "e": 23
+        },
+        {
+          "w": "predictor",
+          "s": 23,
+          "e": 35
+        },
+        {
+          "w": "is",
+          "s": 35,
+          "e": 40
+        },
+        {
+          "w": "a",
+          "s": 40,
+          "e": 44
+        },
+        {
+          "w": "decoder-only",
+          "s": 44,
+          "e": 62
+        },
+        {
+          "w": "Transformer.",
+          "s": 62,
+          "e": 76
+        },
+        {
+          "w": "Tokens",
+          "s": 92,
+          "e": 108
+        },
+        {
+          "w": "become",
+          "s": 108,
+          "e": 113
+        },
+        {
+          "w": "embeddings,",
+          "s": 113,
+          "e": 127
+        },
+        {
+          "w": "flow",
+          "s": 133,
+          "e": 145
+        },
+        {
+          "w": "through",
+          "s": 145,
+          "e": 151
+        },
+        {
+          "w": "dozens",
+          "s": 151,
+          "e": 161
+        },
+        {
+          "w": "to",
+          "s": 161,
+          "e": 169
+        },
+        {
+          "w": "more",
+          "s": 169,
+          "e": 173
+        },
+        {
+          "w": "than",
+          "s": 173,
+          "e": 176
+        },
+        {
+          "w": "a",
+          "s": 176,
+          "e": 178
+        },
+        {
+          "w": "hundred",
+          "s": 177,
+          "e": 181
+        },
+        {
+          "w": "stacked",
+          "s": 181,
+          "e": 194
+        },
+        {
+          "w": "blocks,",
+          "s": 194,
+          "e": 204
+        },
+        {
+          "w": "where",
+          "s": 211,
+          "e": 221
+        },
+        {
+          "w": "attention",
+          "s": 221,
+          "e": 228
+        },
+        {
+          "w": "mixes",
+          "s": 228,
+          "e": 236
+        },
+        {
+          "w": "information",
+          "s": 236,
+          "e": 246
+        },
+        {
+          "w": "from",
+          "s": 246,
+          "e": 258
+        },
+        {
+          "w": "earlier",
+          "s": 258,
+          "e": 265
+        },
+        {
+          "w": "tokens",
+          "s": 265,
+          "e": 277
+        },
+        {
+          "w": "and",
+          "s": 277,
+          "e": 287
+        },
+        {
+          "w": "a",
+          "s": 287,
+          "e": 290
+        },
+        {
+          "w": "feed-forward",
+          "s": 290,
+          "e": 300
+        },
+        {
+          "w": "network",
+          "s": 300,
+          "e": 310
+        },
+        {
+          "w": "transforms",
+          "s": 310,
+          "e": 323
+        },
+        {
+          "w": "each",
+          "s": 323,
+          "e": 333
+        },
+        {
+          "w": "representation.",
+          "s": 333,
+          "e": 346
+        },
+        {
+          "w": "A",
+          "s": 367,
+          "e": 376
+        },
+        {
+          "w": "final",
+          "s": 376,
+          "e": 383
+        },
+        {
+          "w": "projection",
+          "s": 383,
+          "e": 391
+        },
+        {
+          "w": "turns",
+          "s": 391,
+          "e": 403
+        },
+        {
+          "w": "the",
+          "s": 403,
+          "e": 409
+        },
+        {
+          "w": "last",
+          "s": 409,
+          "e": 414
+        },
+        {
+          "w": "hidden",
+          "s": 414,
+          "e": 420
+        },
+        {
+          "w": "state",
+          "s": 420,
+          "e": 428
+        },
+        {
+          "w": "into",
+          "s": 428,
+          "e": 436
+        },
+        {
+          "w": "logits",
+          "s": 436,
+          "e": 447
+        },
+        {
+          "w": "over",
+          "s": 447,
+          "e": 452
+        },
+        {
+          "w": "the",
+          "s": 452,
+          "e": 456
+        },
+        {
+          "w": "vocabulary.",
+          "s": 456,
+          "e": 467
+        },
+        {
+          "w": "Backpropagation",
+          "s": 495,
+          "e": 511
+        },
+        {
+          "w": "then",
+          "s": 511,
+          "e": 517
+        },
+        {
+          "w": "nudges",
+          "s": 517,
+          "e": 525
+        },
+        {
+          "w": "billions",
+          "s": 525,
+          "e": 532
+        },
+        {
+          "w": "of",
+          "s": 532,
+          "e": 538
+        },
+        {
+          "w": "parameters,",
+          "s": 538,
+          "e": 545
+        },
+        {
+          "w": "gradually",
+          "s": 555,
+          "e": 563
+        },
+        {
+          "w": "lowering",
+          "s": 563,
+          "e": 573
+        },
+        {
+          "w": "the",
+          "s": 573,
+          "e": 578
+        },
+        {
+          "w": "loss.",
+          "s": 578,
+          "e": 585
+        },
+        {
+          "w": "So",
+          "s": 603,
+          "e": 610
+        },
+        {
+          "w": "what",
+          "s": 610,
+          "e": 613
+        },
+        {
+          "w": "is",
+          "s": 613,
+          "e": 616
+        },
+        {
+          "w": "the",
+          "s": 616,
+          "e": 618
+        },
+        {
+          "w": "model",
+          "s": 618,
+          "e": 624
+        },
+        {
+          "w": "really",
+          "s": 624,
+          "e": 629
+        },
+        {
+          "w": "learning?",
+          "s": 629,
+          "e": 637
+        },
+        {
+          "w": "A",
+          "s": 665,
+          "e": 681
+        },
+        {
+          "w": "strong",
+          "s": 681,
+          "e": 688
+        },
+        {
+          "w": "next-token",
+          "s": 688,
+          "e": 702
+        },
+        {
+          "w": "predictor",
+          "s": 702,
+          "e": 715
+        },
+        {
+          "w": "is",
+          "s": 715,
+          "e": 719
+        },
+        {
+          "w": "really",
+          "s": 719,
+          "e": 724
+        },
+        {
+          "w": "a",
+          "s": 724,
+          "e": 727
+        },
+        {
+          "w": "compression",
+          "s": 727,
+          "e": 734
+        },
+        {
+          "w": "engine:",
+          "s": 734,
+          "e": 746
+        },
+        {
+          "w": "to",
+          "s": 754,
+          "e": 758
+        },
+        {
+          "w": "predict",
+          "s": 758,
+          "e": 764
+        },
+        {
+          "w": "text",
+          "s": 764,
+          "e": 771
+        },
+        {
+          "w": "well,",
+          "s": 771,
+          "e": 778
+        },
+        {
+          "w": "it",
+          "s": 784,
+          "e": 791
+        },
+        {
+          "w": "has",
+          "s": 791,
+          "e": 796
+        },
+        {
+          "w": "to",
+          "s": 796,
+          "e": 799
+        },
+        {
+          "w": "internalize",
+          "s": 799,
+          "e": 813
+        },
+        {
+          "w": "grammar,",
+          "s": 813,
+          "e": 821
+        },
+        {
+          "w": "facts,",
+          "s": 827,
+          "e": 833
+        },
+        {
+          "w": "style,",
+          "s": 839,
+          "e": 848
+        },
+        {
+          "w": "and",
+          "s": 848,
+          "e": 862
+        },
+        {
+          "w": "a",
+          "s": 862,
+          "e": 866
+        },
+        {
+          "w": "surprising",
+          "s": 866,
+          "e": 874
+        },
+        {
+          "w": "amount",
+          "s": 874,
+          "e": 882
+        },
+        {
+          "w": "of",
+          "s": 882,
+          "e": 886
+        },
+        {
+          "w": "reasoning.",
+          "s": 886,
+          "e": 893
+        }
+      ]
+    },
+    {
+      "paragraph": 4,
+      "chapterId": "03-data",
+      "startFrame": 2532,
+      "durationInFrames": 988,
+      "leadFrames": 15,
+      "voiceFrames": 964,
+      "audioFile": "voiceover/004.scale-alone-is.mp3",
+      "timingSource": "whisper",
+      "text": "Scale alone is not enough. Raw web text is noisy, duplicated, and full of boilerplate, so much of the work happens before a single GPU turns on. A typical pipeline extracts text from crawls, then removes near duplicates with techniques like MinHash, strips navigation junk, and filters for quality using heuristics and trained classifiers. Teams also decontaminate benchmarks and tune the data mix. Meta's Llama 3, for example, was built from roughly fifty percent general knowledge, twenty-five percent math and reasoning, seventeen percent code, and eight percent multilingual text.",
+      "words": [
+        {
+          "w": "Scale",
+          "s": 15,
+          "e": 28
+        },
+        {
+          "w": "alone",
+          "s": 28,
+          "e": 38
+        },
+        {
+          "w": "is",
+          "s": 38,
+          "e": 45
+        },
+        {
+          "w": "not",
+          "s": 45,
+          "e": 49
+        },
+        {
+          "w": "enough.",
+          "s": 49,
+          "e": 58
+        },
+        {
+          "w": "Raw",
+          "s": 69,
+          "e": 80
+        },
+        {
+          "w": "web",
+          "s": 80,
+          "e": 88
+        },
+        {
+          "w": "text",
+          "s": 88,
+          "e": 95
+        },
+        {
+          "w": "is",
+          "s": 95,
+          "e": 105
+        },
+        {
+          "w": "noisy,",
+          "s": 105,
+          "e": 115
+        },
+        {
+          "w": "duplicated,",
+          "s": 122,
+          "e": 144
+        },
+        {
+          "w": "and",
+          "s": 145,
+          "e": 151
+        },
+        {
+          "w": "full",
+          "s": 151,
+          "e": 156
+        },
+        {
+          "w": "of",
+          "s": 156,
+          "e": 161
+        },
+        {
+          "w": "boilerplate,",
+          "s": 161,
+          "e": 176
+        },
+        {
+          "w": "so",
+          "s": 181,
+          "e": 190
+        },
+        {
+          "w": "much",
+          "s": 190,
+          "e": 196
+        },
+        {
+          "w": "of",
+          "s": 196,
+          "e": 200
+        },
+        {
+          "w": "the",
+          "s": 200,
+          "e": 202
+        },
+        {
+          "w": "work",
+          "s": 202,
+          "e": 209
+        },
+        {
+          "w": "happens",
+          "s": 209,
+          "e": 217
+        },
+        {
+          "w": "before",
+          "s": 217,
+          "e": 226
+        },
+        {
+          "w": "a",
+          "s": 226,
+          "e": 230
+        },
+        {
+          "w": "single",
+          "s": 230,
+          "e": 238
+        },
+        {
+          "w": "GPU",
+          "s": 238,
+          "e": 246
+        },
+        {
+          "w": "turns",
+          "s": 246,
+          "e": 256
+        },
+        {
+          "w": "on.",
+          "s": 256,
+          "e": 266
+        },
+        {
+          "w": "A",
+          "s": 285,
+          "e": 302
+        },
+        {
+          "w": "typical",
+          "s": 302,
+          "e": 310
+        },
+        {
+          "w": "pipeline",
+          "s": 310,
+          "e": 322
+        },
+        {
+          "w": "extracts",
+          "s": 322,
+          "e": 340
+        },
+        {
+          "w": "text",
+          "s": 340,
+          "e": 344
+        },
+        {
+          "w": "from",
+          "s": 344,
+          "e": 352
+        },
+        {
+          "w": "crawls,",
+          "s": 352,
+          "e": 366
+        },
+        {
+          "w": "then",
+          "s": 367,
+          "e": 376
+        },
+        {
+          "w": "removes",
+          "s": 376,
+          "e": 383
+        },
+        {
+          "w": "near",
+          "s": 383,
+          "e": 391
+        },
+        {
+          "w": "duplicates",
+          "s": 391,
+          "e": 406
+        },
+        {
+          "w": "with",
+          "s": 406,
+          "e": 410
+        },
+        {
+          "w": "techniques",
+          "s": 410,
+          "e": 419
+        },
+        {
+          "w": "like",
+          "s": 419,
+          "e": 428
+        },
+        {
+          "w": "MinHash,",
+          "s": 428,
+          "e": 440
+        },
+        {
+          "w": "strips",
+          "s": 446,
+          "e": 454
+        },
+        {
+          "w": "navigation",
+          "s": 454,
+          "e": 461
+        },
+        {
+          "w": "junk,",
+          "s": 461,
+          "e": 478
+        },
+        {
+          "w": "and",
+          "s": 483,
+          "e": 492
+        },
+        {
+          "w": "filters",
+          "s": 492,
+          "e": 502
+        },
+        {
+          "w": "for",
+          "s": 502,
+          "e": 508
+        },
+        {
+          "w": "quality",
+          "s": 508,
+          "e": 518
+        },
+        {
+          "w": "using",
+          "s": 518,
+          "e": 529
+        },
+        {
+          "w": "heuristics",
+          "s": 529,
+          "e": 543
+        },
+        {
+          "w": "and",
+          "s": 543,
+          "e": 551
+        },
+        {
+          "w": "trained",
+          "s": 551,
+          "e": 558
+        },
+        {
+          "w": "classifiers.",
+          "s": 558,
+          "e": 576
+        },
+        {
+          "w": "Teams",
+          "s": 601,
+          "e": 618
+        },
+        {
+          "w": "also",
+          "s": 618,
+          "e": 626
+        },
+        {
+          "w": "decontaminate",
+          "s": 626,
+          "e": 649
+        },
+        {
+          "w": "benchmarks",
+          "s": 649,
+          "e": 658
+        },
+        {
+          "w": "and",
+          "s": 658,
+          "e": 668
+        },
+        {
+          "w": "tune",
+          "s": 668,
+          "e": 674
+        },
+        {
+          "w": "the",
+          "s": 674,
+          "e": 677
+        },
+        {
+          "w": "data",
+          "s": 677,
+          "e": 682
+        },
+        {
+          "w": "mix.",
+          "s": 682,
+          "e": 690
+        },
+        {
+          "w": "Meta's",
+          "s": 707,
+          "e": 716
+        },
+        {
+          "w": "Llama",
+          "s": 716,
+          "e": 724
+        },
+        {
+          "w": "3,",
+          "s": 724,
+          "e": 730
+        },
+        {
+          "w": "for",
+          "s": 733,
+          "e": 737
+        },
+        {
+          "w": "example,",
+          "s": 737,
+          "e": 747
+        },
+        {
+          "w": "was",
+          "s": 751,
+          "e": 761
+        },
+        {
+          "w": "built",
+          "s": 761,
+          "e": 767
+        },
+        {
+          "w": "from",
+          "s": 767,
+          "e": 772
+        },
+        {
+          "w": "roughly",
+          "s": 772,
+          "e": 778
+        },
+        {
+          "w": "fifty",
+          "s": 778,
+          "e": 787
+        },
+        {
+          "w": "percent",
+          "s": 787,
+          "e": 797
+        },
+        {
+          "w": "general",
+          "s": 797,
+          "e": 808
+        },
+        {
+          "w": "knowledge,",
+          "s": 808,
+          "e": 819
+        },
+        {
+          "w": "twenty-five",
+          "s": 819,
+          "e": 832
+        },
+        {
+          "w": "percent",
+          "s": 832,
+          "e": 846
+        },
+        {
+          "w": "math",
+          "s": 846,
+          "e": 856
+        },
+        {
+          "w": "and",
+          "s": 856,
+          "e": 862
+        },
+        {
+          "w": "reasoning,",
+          "s": 862,
+          "e": 871
+        },
+        {
+          "w": "seventeen",
+          "s": 877,
+          "e": 885
+        },
+        {
+          "w": "percent",
+          "s": 885,
+          "e": 896
+        },
+        {
+          "w": "code,",
+          "s": 896,
+          "e": 909
+        },
+        {
+          "w": "and",
+          "s": 913,
+          "e": 921
+        },
+        {
+          "w": "eight",
+          "s": 921,
+          "e": 926
+        },
+        {
+          "w": "percent",
+          "s": 926,
+          "e": 932
+        },
+        {
+          "w": "multilingual",
+          "s": 932,
+          "e": 949
+        },
+        {
+          "w": "text.",
+          "s": 949,
+          "e": 959
+        }
+      ]
+    },
+    {
+      "paragraph": 5,
+      "chapterId": "03-data",
+      "startFrame": 3520,
+      "durationInFrames": 843,
+      "leadFrames": 15,
+      "voiceFrames": 819,
+      "audioFile": "voiceover/005.the-payoff-is.mp3",
+      "timingSource": "whisper",
+      "text": "The payoff is real. Hugging Face's FineWeb project turned 96 Common Crawl snapshots into 15 trillion tokens, and its 1.3 trillion token educational subset, FineWeb-Edu, produced models that scored much better on knowledge and reasoning tests. The tokenizer matters too. Modern models split text into roughly 100,000 subword tokens, so the same word count can mean different compute costs. In pretraining, better data is not a nice bonus. It is often the cheapest performance gain available.",
+      "words": [
+        {
+          "w": "The",
+          "s": 15,
+          "e": 24
+        },
+        {
+          "w": "payoff",
+          "s": 24,
+          "e": 31
+        },
+        {
+          "w": "is",
+          "s": 31,
+          "e": 37
+        },
+        {
+          "w": "real.",
+          "s": 37,
+          "e": 43
+        },
+        {
+          "w": "Hugging",
+          "s": 53,
+          "e": 70
+        },
+        {
+          "w": "Face's",
+          "s": 70,
+          "e": 82
+        },
+        {
+          "w": "FineWeb",
+          "s": 82,
+          "e": 95
+        },
+        {
+          "w": "project",
+          "s": 95,
+          "e": 104
+        },
+        {
+          "w": "turned",
+          "s": 104,
+          "e": 115
+        },
+        {
+          "w": "96",
+          "s": 115,
+          "e": 127
+        },
+        {
+          "w": "Common",
+          "s": 127,
+          "e": 139
+        },
+        {
+          "w": "Crawl",
+          "s": 139,
+          "e": 148
+        },
+        {
+          "w": "snapshots",
+          "s": 148,
+          "e": 162
+        },
+        {
+          "w": "into",
+          "s": 162,
+          "e": 170
+        },
+        {
+          "w": "15",
+          "s": 170,
+          "e": 179
+        },
+        {
+          "w": "trillion",
+          "s": 179,
+          "e": 191
+        },
+        {
+          "w": "tokens,",
+          "s": 191,
+          "e": 203
+        },
+        {
+          "w": "and",
+          "s": 212,
+          "e": 224
+        },
+        {
+          "w": "its",
+          "s": 224,
+          "e": 227
+        },
+        {
+          "w": "1.3",
+          "s": 227,
+          "e": 245
+        },
+        {
+          "w": "trillion",
+          "s": 245,
+          "e": 256
+        },
+        {
+          "w": "token",
+          "s": 256,
+          "e": 265
+        },
+        {
+          "w": "educational",
+          "s": 265,
+          "e": 278
+        },
+        {
+          "w": "subset,",
+          "s": 278,
+          "e": 296
+        },
+        {
+          "w": "FineWeb-Edu,",
+          "s": 303,
+          "e": 329
+        },
+        {
+          "w": "produced",
+          "s": 334,
+          "e": 346
+        },
+        {
+          "w": "models",
+          "s": 346,
+          "e": 359
+        },
+        {
+          "w": "that",
+          "s": 359,
+          "e": 364
+        },
+        {
+          "w": "scored",
+          "s": 364,
+          "e": 373
+        },
+        {
+          "w": "much",
+          "s": 373,
+          "e": 380
+        },
+        {
+          "w": "better",
+          "s": 380,
+          "e": 389
+        },
+        {
+          "w": "on",
+          "s": 389,
+          "e": 394
+        },
+        {
+          "w": "knowledge",
+          "s": 394,
+          "e": 401
+        },
+        {
+          "w": "and",
+          "s": 401,
+          "e": 407
+        },
+        {
+          "w": "reasoning",
+          "s": 407,
+          "e": 415
+        },
+        {
+          "w": "tests.",
+          "s": 415,
+          "e": 424
+        },
+        {
+          "w": "The",
+          "s": 436,
+          "e": 446
+        },
+        {
+          "w": "tokenizer",
+          "s": 446,
+          "e": 459
+        },
+        {
+          "w": "matters",
+          "s": 459,
+          "e": 466
+        },
+        {
+          "w": "too.",
+          "s": 466,
+          "e": 476
+        },
+        {
+          "w": "Modern",
+          "s": 485,
+          "e": 499
+        },
+        {
+          "w": "models",
+          "s": 499,
+          "e": 508
+        },
+        {
+          "w": "split",
+          "s": 508,
+          "e": 515
+        },
+        {
+          "w": "text",
+          "s": 515,
+          "e": 524
+        },
+        {
+          "w": "into",
+          "s": 524,
+          "e": 532
+        },
+        {
+          "w": "roughly",
+          "s": 532,
+          "e": 539
+        },
+        {
+          "w": "100,000",
+          "s": 539,
+          "e": 568
+        },
+        {
+          "w": "subword",
+          "s": 568,
+          "e": 578
+        },
+        {
+          "w": "tokens,",
+          "s": 578,
+          "e": 589
+        },
+        {
+          "w": "so",
+          "s": 595,
+          "e": 605
+        },
+        {
+          "w": "the",
+          "s": 605,
+          "e": 608
+        },
+        {
+          "w": "same",
+          "s": 608,
+          "e": 614
+        },
+        {
+          "w": "word",
+          "s": 614,
+          "e": 621
+        },
+        {
+          "w": "count",
+          "s": 621,
+          "e": 628
+        },
+        {
+          "w": "can",
+          "s": 628,
+          "e": 634
+        },
+        {
+          "w": "mean",
+          "s": 634,
+          "e": 639
+        },
+        {
+          "w": "different",
+          "s": 639,
+          "e": 648
+        },
+        {
+          "w": "compute",
+          "s": 648,
+          "e": 656
+        },
+        {
+          "w": "costs.",
+          "s": 656,
+          "e": 667
+        },
+        {
+          "w": "In",
+          "s": 681,
+          "e": 689
+        },
+        {
+          "w": "pretraining,",
+          "s": 689,
+          "e": 702
+        },
+        {
+          "w": "better",
+          "s": 709,
+          "e": 718
+        },
+        {
+          "w": "data",
+          "s": 718,
+          "e": 726
+        },
+        {
+          "w": "is",
+          "s": 726,
+          "e": 731
+        },
+        {
+          "w": "not",
+          "s": 731,
+          "e": 735
+        },
+        {
+          "w": "a",
+          "s": 735,
+          "e": 739
+        },
+        {
+          "w": "nice",
+          "s": 739,
+          "e": 743
+        },
+        {
+          "w": "bonus.",
+          "s": 743,
+          "e": 752
+        },
+        {
+          "w": "It",
+          "s": 759,
+          "e": 768
+        },
+        {
+          "w": "is",
+          "s": 768,
+          "e": 770
+        },
+        {
+          "w": "often",
+          "s": 770,
+          "e": 778
+        },
+        {
+          "w": "the",
+          "s": 778,
+          "e": 783
+        },
+        {
+          "w": "cheapest",
+          "s": 783,
+          "e": 789
+        },
+        {
+          "w": "performance",
+          "s": 789,
+          "e": 800
+        },
+        {
+          "w": "gain",
+          "s": 800,
+          "e": 810
+        },
+        {
+          "w": "available.",
+          "s": 810,
+          "e": 818
+        }
+      ]
+    },
+    {
+      "paragraph": 6,
+      "chapterId": "04-scaling",
+      "startFrame": 4381,
+      "durationInFrames": 1001,
+      "leadFrames": 15,
+      "voiceFrames": 977,
+      "audioFile": "voiceover/006.before-spending-millions.mp3",
+      "timingSource": "whisper",
+      "text": "Before spending millions of dollars, labs need to know what size model to train and how much data to feed it. Scaling laws give them that map. In 2020, researchers at OpenAI fit smooth power laws: loss falls predictably as you add parameters, data, and compute. Two years later, DeepMind's Chinchilla paper corrected the recipe. For a fixed compute budget, model size and training tokens should grow roughly together. Chinchilla, with 70 billion parameters and 1.4 trillion training tokens, beat the larger 280 billion parameter Gopher on the same compute budget.",
+      "words": [
+        {
+          "w": "Before",
+          "s": 15,
+          "e": 25
+        },
+        {
+          "w": "spending",
+          "s": 25,
+          "e": 35
+        },
+        {
+          "w": "millions",
+          "s": 35,
+          "e": 46
+        },
+        {
+          "w": "of",
+          "s": 46,
+          "e": 53
+        },
+        {
+          "w": "dollars,",
+          "s": 53,
+          "e": 62
+        },
+        {
+          "w": "labs",
+          "s": 70,
+          "e": 78
+        },
+        {
+          "w": "need",
+          "s": 78,
+          "e": 85
+        },
+        {
+          "w": "to",
+          "s": 85,
+          "e": 89
+        },
+        {
+          "w": "know",
+          "s": 89,
+          "e": 95
+        },
+        {
+          "w": "what",
+          "s": 95,
+          "e": 102
+        },
+        {
+          "w": "size",
+          "s": 102,
+          "e": 109
+        },
+        {
+          "w": "model",
+          "s": 109,
+          "e": 118
+        },
+        {
+          "w": "to",
+          "s": 118,
+          "e": 124
+        },
+        {
+          "w": "train",
+          "s": 124,
+          "e": 133
+        },
+        {
+          "w": "and",
+          "s": 133,
+          "e": 141
+        },
+        {
+          "w": "how",
+          "s": 141,
+          "e": 146
+        },
+        {
+          "w": "much",
+          "s": 146,
+          "e": 152
+        },
+        {
+          "w": "data",
+          "s": 152,
+          "e": 160
+        },
+        {
+          "w": "to",
+          "s": 160,
+          "e": 164
+        },
+        {
+          "w": "feed",
+          "s": 164,
+          "e": 170
+        },
+        {
+          "w": "it.",
+          "s": 170,
+          "e": 175
+        },
+        {
+          "w": "Scaling",
+          "s": 184,
+          "e": 201
+        },
+        {
+          "w": "laws",
+          "s": 201,
+          "e": 207
+        },
+        {
+          "w": "give",
+          "s": 207,
+          "e": 217
+        },
+        {
+          "w": "them",
+          "s": 217,
+          "e": 223
+        },
+        {
+          "w": "that",
+          "s": 223,
+          "e": 227
+        },
+        {
+          "w": "map.",
+          "s": 227,
+          "e": 235
+        },
+        {
+          "w": "In",
+          "s": 244,
+          "e": 258
+        },
+        {
+          "w": "2020,",
+          "s": 258,
+          "e": 269
+        },
+        {
+          "w": "researchers",
+          "s": 279,
+          "e": 292
+        },
+        {
+          "w": "at",
+          "s": 292,
+          "e": 304
+        },
+        {
+          "w": "OpenAI",
+          "s": 304,
+          "e": 316
+        },
+        {
+          "w": "fit",
+          "s": 316,
+          "e": 328
+        },
+        {
+          "w": "smooth",
+          "s": 328,
+          "e": 337
+        },
+        {
+          "w": "power",
+          "s": 337,
+          "e": 348
+        },
+        {
+          "w": "laws:",
+          "s": 348,
+          "e": 358
+        },
+        {
+          "w": "loss",
+          "s": 368,
+          "e": 379
+        },
+        {
+          "w": "falls",
+          "s": 379,
+          "e": 384
+        },
+        {
+          "w": "predictably",
+          "s": 384,
+          "e": 403
+        },
+        {
+          "w": "as",
+          "s": 403,
+          "e": 410
+        },
+        {
+          "w": "you",
+          "s": 410,
+          "e": 413
+        },
+        {
+          "w": "add",
+          "s": 413,
+          "e": 417
+        },
+        {
+          "w": "parameters,",
+          "s": 417,
+          "e": 430
+        },
+        {
+          "w": "data,",
+          "s": 439,
+          "e": 446
+        },
+        {
+          "w": "and",
+          "s": 453,
+          "e": 458
+        },
+        {
+          "w": "compute.",
+          "s": 458,
+          "e": 466
+        },
+        {
+          "w": "Two",
+          "s": 485,
+          "e": 493
+        },
+        {
+          "w": "years",
+          "s": 493,
+          "e": 497
+        },
+        {
+          "w": "later,",
+          "s": 497,
+          "e": 507
+        },
+        {
+          "w": "DeepMind's",
+          "s": 514,
+          "e": 536
+        },
+        {
+          "w": "Chinchilla",
+          "s": 536,
+          "e": 547
+        },
+        {
+          "w": "paper",
+          "s": 547,
+          "e": 554
+        },
+        {
+          "w": "corrected",
+          "s": 554,
+          "e": 568
+        },
+        {
+          "w": "the",
+          "s": 568,
+          "e": 574
+        },
+        {
+          "w": "recipe.",
+          "s": 574,
+          "e": 581
+        },
+        {
+          "w": "For",
+          "s": 592,
+          "e": 605
+        },
+        {
+          "w": "a",
+          "s": 605,
+          "e": 608
+        },
+        {
+          "w": "fixed",
+          "s": 608,
+          "e": 616
+        },
+        {
+          "w": "compute",
+          "s": 616,
+          "e": 624
+        },
+        {
+          "w": "budget,",
+          "s": 624,
+          "e": 634
+        },
+        {
+          "w": "model",
+          "s": 643,
+          "e": 652
+        },
+        {
+          "w": "size",
+          "s": 652,
+          "e": 660
+        },
+        {
+          "w": "and",
+          "s": 660,
+          "e": 669
+        },
+        {
+          "w": "training",
+          "s": 669,
+          "e": 676
+        },
+        {
+          "w": "tokens",
+          "s": 676,
+          "e": 685
+        },
+        {
+          "w": "should",
+          "s": 685,
+          "e": 695
+        },
+        {
+          "w": "grow",
+          "s": 695,
+          "e": 701
+        },
+        {
+          "w": "roughly",
+          "s": 701,
+          "e": 711
+        },
+        {
+          "w": "together.",
+          "s": 711,
+          "e": 720
+        },
+        {
+          "w": "Chinchilla,",
+          "s": 720,
+          "e": 751
+        },
+        {
+          "w": "with",
+          "s": 755,
+          "e": 763
+        },
+        {
+          "w": "70",
+          "s": 763,
+          "e": 772
+        },
+        {
+          "w": "billion",
+          "s": 772,
+          "e": 781
+        },
+        {
+          "w": "parameters",
+          "s": 781,
+          "e": 790
+        },
+        {
+          "w": "and",
+          "s": 790,
+          "e": 807
+        },
+        {
+          "w": "1.4",
+          "s": 807,
+          "e": 826
+        },
+        {
+          "w": "trillion",
+          "s": 826,
+          "e": 835
+        },
+        {
+          "w": "training",
+          "s": 835,
+          "e": 845
+        },
+        {
+          "w": "tokens,",
+          "s": 845,
+          "e": 857
+        },
+        {
+          "w": "beat",
+          "s": 864,
+          "e": 872
+        },
+        {
+          "w": "the",
+          "s": 872,
+          "e": 877
+        },
+        {
+          "w": "larger",
+          "s": 877,
+          "e": 887
+        },
+        {
+          "w": "280",
+          "s": 887,
+          "e": 901
+        },
+        {
+          "w": "billion",
+          "s": 901,
+          "e": 918
+        },
+        {
+          "w": "parameter",
+          "s": 918,
+          "e": 926
+        },
+        {
+          "w": "Gopher",
+          "s": 926,
+          "e": 943
+        },
+        {
+          "w": "on",
+          "s": 943,
+          "e": 952
+        },
+        {
+          "w": "the",
+          "s": 952,
+          "e": 955
+        },
+        {
+          "w": "same",
+          "s": 955,
+          "e": 961
+        },
+        {
+          "w": "compute",
+          "s": 961,
+          "e": 970
+        },
+        {
+          "w": "budget.",
+          "s": 970,
+          "e": 979
+        }
+      ]
+    },
+    {
+      "paragraph": 7,
+      "chapterId": "04-scaling",
+      "startFrame": 5382,
+      "durationInFrames": 946,
+      "leadFrames": 15,
+      "voiceFrames": 922,
+      "audioFile": "voiceover/007.chinchilla-implies-about.mp3",
+      "timingSource": "whisper",
+      "text": "Chinchilla implies about 20 tokens per parameter, yet modern models deliberately go far beyond that. Llama 3's flagship was trained on 15.6 trillion tokens, and even its small 8 billion parameter version saw about 15 trillion. That looks wasteful by compute-optimal standards, but training is paid once while inference is paid billions of times, so a smaller, longer-trained model is often cheaper to serve. Scaling laws let engineers predict the loss of a run before renting the cluster, and decide whether more data or more parameters is the better buy.",
+      "words": [
+        {
+          "w": "Chinchilla",
+          "s": 15,
+          "e": 31
+        },
+        {
+          "w": "implies",
+          "s": 31,
+          "e": 40
+        },
+        {
+          "w": "about",
+          "s": 40,
+          "e": 53
+        },
+        {
+          "w": "20",
+          "s": 53,
+          "e": 62
+        },
+        {
+          "w": "tokens",
+          "s": 62,
+          "e": 73
+        },
+        {
+          "w": "per",
+          "s": 73,
+          "e": 80
+        },
+        {
+          "w": "parameter,",
+          "s": 80,
+          "e": 92
+        },
+        {
+          "w": "yet",
+          "s": 98,
+          "e": 112
+        },
+        {
+          "w": "modern",
+          "s": 112,
+          "e": 124
+        },
+        {
+          "w": "models",
+          "s": 124,
+          "e": 133
+        },
+        {
+          "w": "deliberately",
+          "s": 133,
+          "e": 143
+        },
+        {
+          "w": "go",
+          "s": 143,
+          "e": 157
+        },
+        {
+          "w": "far",
+          "s": 157,
+          "e": 164
+        },
+        {
+          "w": "beyond",
+          "s": 164,
+          "e": 174
+        },
+        {
+          "w": "that.",
+          "s": 174,
+          "e": 184
+        },
+        {
+          "w": "Llama",
+          "s": 198,
+          "e": 211
+        },
+        {
+          "w": "3's",
+          "s": 211,
+          "e": 216
+        },
+        {
+          "w": "flagship",
+          "s": 216,
+          "e": 224
+        },
+        {
+          "w": "was",
+          "s": 224,
+          "e": 235
+        },
+        {
+          "w": "trained",
+          "s": 235,
+          "e": 243
+        },
+        {
+          "w": "on",
+          "s": 243,
+          "e": 250
+        },
+        {
+          "w": "15.6",
+          "s": 250,
+          "e": 280
+        },
+        {
+          "w": "trillion",
+          "s": 280,
+          "e": 290
+        },
+        {
+          "w": "tokens,",
+          "s": 290,
+          "e": 302
+        },
+        {
+          "w": "and",
+          "s": 311,
+          "e": 321
+        },
+        {
+          "w": "even",
+          "s": 321,
+          "e": 327
+        },
+        {
+          "w": "its",
+          "s": 327,
+          "e": 333
+        },
+        {
+          "w": "small",
+          "s": 333,
+          "e": 338
+        },
+        {
+          "w": "8",
+          "s": 338,
+          "e": 347
+        },
+        {
+          "w": "billion",
+          "s": 347,
+          "e": 355
+        },
+        {
+          "w": "parameter",
+          "s": 355,
+          "e": 363
+        },
+        {
+          "w": "version",
+          "s": 363,
+          "e": 377
+        },
+        {
+          "w": "saw",
+          "s": 377,
+          "e": 389
+        },
+        {
+          "w": "about",
+          "s": 389,
+          "e": 395
+        },
+        {
+          "w": "15",
+          "s": 395,
+          "e": 404
+        },
+        {
+          "w": "trillion.",
+          "s": 404,
+          "e": 418
+        },
+        {
+          "w": "That",
+          "s": 427,
+          "e": 444
+        },
+        {
+          "w": "looks",
+          "s": 444,
+          "e": 450
+        },
+        {
+          "w": "wasteful",
+          "s": 450,
+          "e": 464
+        },
+        {
+          "w": "by",
+          "s": 464,
+          "e": 468
+        },
+        {
+          "w": "compute-optimal",
+          "s": 468,
+          "e": 490
+        },
+        {
+          "w": "standards,",
+          "s": 490,
+          "e": 502
+        },
+        {
+          "w": "but",
+          "s": 510,
+          "e": 518
+        },
+        {
+          "w": "training",
+          "s": 518,
+          "e": 526
+        },
+        {
+          "w": "is",
+          "s": 526,
+          "e": 531
+        },
+        {
+          "w": "paid",
+          "s": 531,
+          "e": 535
+        },
+        {
+          "w": "once",
+          "s": 535,
+          "e": 544
+        },
+        {
+          "w": "while",
+          "s": 544,
+          "e": 552
+        },
+        {
+          "w": "inference",
+          "s": 552,
+          "e": 562
+        },
+        {
+          "w": "is",
+          "s": 562,
+          "e": 568
+        },
+        {
+          "w": "paid",
+          "s": 568,
+          "e": 574
+        },
+        {
+          "w": "billions",
+          "s": 574,
+          "e": 585
+        },
+        {
+          "w": "of",
+          "s": 585,
+          "e": 591
+        },
+        {
+          "w": "times,",
+          "s": 591,
+          "e": 601
+        },
+        {
+          "w": "so",
+          "s": 605,
+          "e": 611
+        },
+        {
+          "w": "a",
+          "s": 611,
+          "e": 615
+        },
+        {
+          "w": "smaller,",
+          "s": 615,
+          "e": 626
+        },
+        {
+          "w": "longer-trained",
+          "s": 629,
+          "e": 649
+        },
+        {
+          "w": "model",
+          "s": 649,
+          "e": 658
+        },
+        {
+          "w": "is",
+          "s": 658,
+          "e": 667
+        },
+        {
+          "w": "often",
+          "s": 667,
+          "e": 672
+        },
+        {
+          "w": "cheaper",
+          "s": 672,
+          "e": 682
+        },
+        {
+          "w": "to",
+          "s": 682,
+          "e": 688
+        },
+        {
+          "w": "serve.",
+          "s": 688,
+          "e": 695
+        },
+        {
+          "w": "Scaling",
+          "s": 716,
+          "e": 730
+        },
+        {
+          "w": "laws",
+          "s": 730,
+          "e": 736
+        },
+        {
+          "w": "let",
+          "s": 736,
+          "e": 744
+        },
+        {
+          "w": "engineers",
+          "s": 744,
+          "e": 754
+        },
+        {
+          "w": "predict",
+          "s": 754,
+          "e": 767
+        },
+        {
+          "w": "the",
+          "s": 767,
+          "e": 774
+        },
+        {
+          "w": "loss",
+          "s": 774,
+          "e": 780
+        },
+        {
+          "w": "of",
+          "s": 780,
+          "e": 784
+        },
+        {
+          "w": "a",
+          "s": 784,
+          "e": 787
+        },
+        {
+          "w": "run",
+          "s": 787,
+          "e": 793
+        },
+        {
+          "w": "before",
+          "s": 793,
+          "e": 800
+        },
+        {
+          "w": "renting",
+          "s": 800,
+          "e": 809
+        },
+        {
+          "w": "the",
+          "s": 809,
+          "e": 815
+        },
+        {
+          "w": "cluster,",
+          "s": 815,
+          "e": 825
+        },
+        {
+          "w": "and",
+          "s": 830,
+          "e": 839
+        },
+        {
+          "w": "decide",
+          "s": 839,
+          "e": 848
+        },
+        {
+          "w": "whether",
+          "s": 848,
+          "e": 856
+        },
+        {
+          "w": "more",
+          "s": 856,
+          "e": 863
+        },
+        {
+          "w": "data",
+          "s": 863,
+          "e": 872
+        },
+        {
+          "w": "or",
+          "s": 872,
+          "e": 878
+        },
+        {
+          "w": "more",
+          "s": 878,
+          "e": 882
+        },
+        {
+          "w": "parameters",
+          "s": 882,
+          "e": 896
+        },
+        {
+          "w": "is",
+          "s": 896,
+          "e": 905
+        },
+        {
+          "w": "the",
+          "s": 905,
+          "e": 908
+        },
+        {
+          "w": "better",
+          "s": 908,
+          "e": 914
+        },
+        {
+          "w": "buy.",
+          "s": 914,
+          "e": 920
+        }
+      ]
+    },
+    {
+      "paragraph": 8,
+      "chapterId": "05-systems",
+      "startFrame": 6346,
+      "durationInFrames": 918,
+      "leadFrames": 15,
+      "voiceFrames": 894,
+      "audioFile": "voiceover/008.at-the-model.mp3",
+      "timingSource": "whisper",
+      "text": "At the model level, the Transformer recipe keeps getting refined. Instead of one dense feed-forward network in every block, a Mixture of Experts layer holds many expert networks and a router sends each token to just a few of them. DeepSeek-V3, for example, has 671 billion total parameters, but only 37 billion are active for each token. That means much more capacity without paying for the whole model on every step. Rotary position embeddings support long context, grouped-query attention saves memory, and multi-token prediction asks the model to look further ahead.",
+      "words": [
+        {
+          "w": "At",
+          "s": 15,
+          "e": 23
+        },
+        {
+          "w": "the",
+          "s": 23,
+          "e": 25
+        },
+        {
+          "w": "model",
+          "s": 25,
+          "e": 31
+        },
+        {
+          "w": "level,",
+          "s": 31,
+          "e": 40
+        },
+        {
+          "w": "the",
+          "s": 44,
+          "e": 47
+        },
+        {
+          "w": "Transformer",
+          "s": 47,
+          "e": 58
+        },
+        {
+          "w": "recipe",
+          "s": 58,
+          "e": 68
+        },
+        {
+          "w": "keeps",
+          "s": 68,
+          "e": 78
+        },
+        {
+          "w": "getting",
+          "s": 78,
+          "e": 85
+        },
+        {
+          "w": "refined.",
+          "s": 85,
+          "e": 95
+        },
+        {
+          "w": "Instead",
+          "s": 107,
+          "e": 118
+        },
+        {
+          "w": "of",
+          "s": 118,
+          "e": 124
+        },
+        {
+          "w": "one",
+          "s": 124,
+          "e": 128
+        },
+        {
+          "w": "dense",
+          "s": 128,
+          "e": 139
+        },
+        {
+          "w": "feed-forward",
+          "s": 139,
+          "e": 158
+        },
+        {
+          "w": "network",
+          "s": 158,
+          "e": 170
+        },
+        {
+          "w": "in",
+          "s": 170,
+          "e": 175
+        },
+        {
+          "w": "every",
+          "s": 175,
+          "e": 180
+        },
+        {
+          "w": "block,",
+          "s": 180,
+          "e": 188
+        },
+        {
+          "w": "a",
+          "s": 196,
+          "e": 203
+        },
+        {
+          "w": "Mixture",
+          "s": 203,
+          "e": 211
+        },
+        {
+          "w": "of",
+          "s": 211,
+          "e": 215
+        },
+        {
+          "w": "Experts",
+          "s": 215,
+          "e": 224
+        },
+        {
+          "w": "layer",
+          "s": 224,
+          "e": 231
+        },
+        {
+          "w": "holds",
+          "s": 231,
+          "e": 240
+        },
+        {
+          "w": "many",
+          "s": 240,
+          "e": 248
+        },
+        {
+          "w": "expert",
+          "s": 248,
+          "e": 257
+        },
+        {
+          "w": "networks",
+          "s": 257,
+          "e": 269
+        },
+        {
+          "w": "and",
+          "s": 276,
+          "e": 280
+        },
+        {
+          "w": "a",
+          "s": 280,
+          "e": 283
+        },
+        {
+          "w": "router",
+          "s": 283,
+          "e": 290
+        },
+        {
+          "w": "sends",
+          "s": 290,
+          "e": 296
+        },
+        {
+          "w": "each",
+          "s": 296,
+          "e": 302
+        },
+        {
+          "w": "token",
+          "s": 302,
+          "e": 311
+        },
+        {
+          "w": "to",
+          "s": 311,
+          "e": 320
+        },
+        {
+          "w": "just",
+          "s": 320,
+          "e": 325
+        },
+        {
+          "w": "a",
+          "s": 325,
+          "e": 328
+        },
+        {
+          "w": "few",
+          "s": 328,
+          "e": 332
+        },
+        {
+          "w": "of",
+          "s": 332,
+          "e": 336
+        },
+        {
+          "w": "them.",
+          "s": 336,
+          "e": 341
+        },
+        {
+          "w": "DeepSeek-V3,",
+          "s": 356,
+          "e": 380
+        },
+        {
+          "w": "for",
+          "s": 386,
+          "e": 388
+        },
+        {
+          "w": "example,",
+          "s": 388,
+          "e": 400
+        },
+        {
+          "w": "has",
+          "s": 403,
+          "e": 413
+        },
+        {
+          "w": "671",
+          "s": 413,
+          "e": 430
+        },
+        {
+          "w": "billion",
+          "s": 430,
+          "e": 440
+        },
+        {
+          "w": "total",
+          "s": 440,
+          "e": 450
+        },
+        {
+          "w": "parameters,",
+          "s": 450,
+          "e": 466
+        },
+        {
+          "w": "but",
+          "s": 473,
+          "e": 482
+        },
+        {
+          "w": "only",
+          "s": 482,
+          "e": 486
+        },
+        {
+          "w": "37",
+          "s": 486,
+          "e": 497
+        },
+        {
+          "w": "billion",
+          "s": 497,
+          "e": 509
+        },
+        {
+          "w": "are",
+          "s": 509,
+          "e": 517
+        },
+        {
+          "w": "active",
+          "s": 517,
+          "e": 526
+        },
+        {
+          "w": "for",
+          "s": 526,
+          "e": 531
+        },
+        {
+          "w": "each",
+          "s": 531,
+          "e": 535
+        },
+        {
+          "w": "token.",
+          "s": 535,
+          "e": 544
+        },
+        {
+          "w": "That",
+          "s": 553,
+          "e": 569
+        },
+        {
+          "w": "means",
+          "s": 569,
+          "e": 574
+        },
+        {
+          "w": "much",
+          "s": 574,
+          "e": 581
+        },
+        {
+          "w": "more",
+          "s": 581,
+          "e": 585
+        },
+        {
+          "w": "capacity",
+          "s": 585,
+          "e": 597
+        },
+        {
+          "w": "without",
+          "s": 597,
+          "e": 606
+        },
+        {
+          "w": "paying",
+          "s": 606,
+          "e": 616
+        },
+        {
+          "w": "for",
+          "s": 616,
+          "e": 622
+        },
+        {
+          "w": "the",
+          "s": 622,
+          "e": 625
+        },
+        {
+          "w": "whole",
+          "s": 625,
+          "e": 629
+        },
+        {
+          "w": "model",
+          "s": 629,
+          "e": 638
+        },
+        {
+          "w": "on",
+          "s": 638,
+          "e": 643
+        },
+        {
+          "w": "every",
+          "s": 643,
+          "e": 647
+        },
+        {
+          "w": "step.",
+          "s": 647,
+          "e": 655
+        },
+        {
+          "w": "Rotary",
+          "s": 673,
+          "e": 683
+        },
+        {
+          "w": "position",
+          "s": 683,
+          "e": 691
+        },
+        {
+          "w": "embeddings",
+          "s": 691,
+          "e": 708
+        },
+        {
+          "w": "support",
+          "s": 708,
+          "e": 716
+        },
+        {
+          "w": "long",
+          "s": 716,
+          "e": 726
+        },
+        {
+          "w": "context,",
+          "s": 726,
+          "e": 739
+        },
+        {
+          "w": "grouped-query",
+          "s": 748,
+          "e": 764
+        },
+        {
+          "w": "attention",
+          "s": 764,
+          "e": 774
+        },
+        {
+          "w": "saves",
+          "s": 774,
+          "e": 787
+        },
+        {
+          "w": "memory,",
+          "s": 787,
+          "e": 797
+        },
+        {
+          "w": "and",
+          "s": 803,
+          "e": 814
+        },
+        {
+          "w": "multi-token",
+          "s": 814,
+          "e": 829
+        },
+        {
+          "w": "prediction",
+          "s": 829,
+          "e": 837
+        },
+        {
+          "w": "asks",
+          "s": 837,
+          "e": 851
+        },
+        {
+          "w": "the",
+          "s": 851,
+          "e": 857
+        },
+        {
+          "w": "model",
+          "s": 857,
+          "e": 865
+        },
+        {
+          "w": "to",
+          "s": 865,
+          "e": 869
+        },
+        {
+          "w": "look",
+          "s": 869,
+          "e": 874
+        },
+        {
+          "w": "further",
+          "s": 874,
+          "e": 880
+        },
+        {
+          "w": "ahead.",
+          "s": 880,
+          "e": 889
+        }
+      ]
+    },
+    {
+      "paragraph": 9,
+      "chapterId": "05-systems",
+      "startFrame": 7264,
+      "durationInFrames": 971,
+      "leadFrames": 15,
+      "voiceFrames": 947,
+      "audioFile": "voiceover/009.scale-is-where.mp3",
+      "timingSource": "whisper",
+      "text": "Scale is where the hard engineering lives. A frontier run shards the model and the data across thousands of GPUs using combinations of data, tensor, pipeline, and context parallelism. Low-precision formats like eight-bit floats speed up the math, while gradient accumulation and careful learning-rate schedules keep training stable. Machines fail constantly. Meta reported 466 interruptions during a 54-day window for Llama 3, including 419 unexpected ones. Checkpointing, health checks, and automatic restarts are not optional extras. They are how a run survives long enough to finish.",
+      "words": [
+        {
+          "w": "Scale",
+          "s": 15,
+          "e": 31
+        },
+        {
+          "w": "is",
+          "s": 31,
+          "e": 38
+        },
+        {
+          "w": "where",
+          "s": 38,
+          "e": 43
+        },
+        {
+          "w": "the",
+          "s": 43,
+          "e": 46
+        },
+        {
+          "w": "hard",
+          "s": 46,
+          "e": 55
+        },
+        {
+          "w": "engineering",
+          "s": 55,
+          "e": 67
+        },
+        {
+          "w": "lives.",
+          "s": 67,
+          "e": 79
+        },
+        {
+          "w": "A",
+          "s": 86,
+          "e": 99
+        },
+        {
+          "w": "frontier",
+          "s": 99,
+          "e": 107
+        },
+        {
+          "w": "run",
+          "s": 107,
+          "e": 116
+        },
+        {
+          "w": "shards",
+          "s": 116,
+          "e": 129
+        },
+        {
+          "w": "the",
+          "s": 129,
+          "e": 132
+        },
+        {
+          "w": "model",
+          "s": 132,
+          "e": 140
+        },
+        {
+          "w": "and",
+          "s": 140,
+          "e": 147
+        },
+        {
+          "w": "the",
+          "s": 147,
+          "e": 149
+        },
+        {
+          "w": "data",
+          "s": 149,
+          "e": 157
+        },
+        {
+          "w": "across",
+          "s": 157,
+          "e": 164
+        },
+        {
+          "w": "thousands",
+          "s": 164,
+          "e": 178
+        },
+        {
+          "w": "of",
+          "s": 178,
+          "e": 183
+        },
+        {
+          "w": "GPUs",
+          "s": 183,
+          "e": 199
+        },
+        {
+          "w": "using",
+          "s": 199,
+          "e": 205
+        },
+        {
+          "w": "combinations",
+          "s": 205,
+          "e": 217
+        },
+        {
+          "w": "of",
+          "s": 217,
+          "e": 229
+        },
+        {
+          "w": "data,",
+          "s": 229,
+          "e": 236
+        },
+        {
+          "w": "tensor,",
+          "s": 240,
+          "e": 250
+        },
+        {
+          "w": "pipeline,",
+          "s": 255,
+          "e": 265
+        },
+        {
+          "w": "and",
+          "s": 269,
+          "e": 275
+        },
+        {
+          "w": "context",
+          "s": 275,
+          "e": 285
+        },
+        {
+          "w": "parallelism.",
+          "s": 285,
+          "e": 304
+        },
+        {
+          "w": "Low-precision",
+          "s": 313,
+          "e": 337
+        },
+        {
+          "w": "formats",
+          "s": 337,
+          "e": 348
+        },
+        {
+          "w": "like",
+          "s": 348,
+          "e": 357
+        },
+        {
+          "w": "eight-bit",
+          "s": 357,
+          "e": 368
+        },
+        {
+          "w": "floats",
+          "s": 368,
+          "e": 376
+        },
+        {
+          "w": "speed",
+          "s": 376,
+          "e": 384
+        },
+        {
+          "w": "up",
+          "s": 384,
+          "e": 389
+        },
+        {
+          "w": "the",
+          "s": 389,
+          "e": 394
+        },
+        {
+          "w": "math,",
+          "s": 394,
+          "e": 400
+        },
+        {
+          "w": "while",
+          "s": 406,
+          "e": 415
+        },
+        {
+          "w": "gradient",
+          "s": 415,
+          "e": 425
+        },
+        {
+          "w": "accumulation",
+          "s": 425,
+          "e": 434
+        },
+        {
+          "w": "and",
+          "s": 434,
+          "e": 450
+        },
+        {
+          "w": "careful",
+          "s": 450,
+          "e": 456
+        },
+        {
+          "w": "learning-rate",
+          "s": 456,
+          "e": 471
+        },
+        {
+          "w": "schedules",
+          "s": 471,
+          "e": 481
+        },
+        {
+          "w": "keep",
+          "s": 481,
+          "e": 491
+        },
+        {
+          "w": "training",
+          "s": 491,
+          "e": 499
+        },
+        {
+          "w": "stable.",
+          "s": 499,
+          "e": 508
+        },
+        {
+          "w": "Machines",
+          "s": 523,
+          "e": 539
+        },
+        {
+          "w": "fail",
+          "s": 539,
+          "e": 546
+        },
+        {
+          "w": "constantly.",
+          "s": 546,
+          "e": 560
+        },
+        {
+          "w": "Meta",
+          "s": 581,
+          "e": 589
+        },
+        {
+          "w": "reported",
+          "s": 589,
+          "e": 600
+        },
+        {
+          "w": "466",
+          "s": 600,
+          "e": 622
+        },
+        {
+          "w": "interruptions",
+          "s": 622,
+          "e": 644
+        },
+        {
+          "w": "during",
+          "s": 644,
+          "e": 650
+        },
+        {
+          "w": "a",
+          "s": 650,
+          "e": 655
+        },
+        {
+          "w": "54-day",
+          "s": 655,
+          "e": 671
+        },
+        {
+          "w": "window",
+          "s": 671,
+          "e": 678
+        },
+        {
+          "w": "for",
+          "s": 678,
+          "e": 685
+        },
+        {
+          "w": "Llama",
+          "s": 685,
+          "e": 691
+        },
+        {
+          "w": "3,",
+          "s": 691,
+          "e": 698
+        },
+        {
+          "w": "including",
+          "s": 704,
+          "e": 716
+        },
+        {
+          "w": "419",
+          "s": 716,
+          "e": 737
+        },
+        {
+          "w": "unexpected",
+          "s": 737,
+          "e": 752
+        },
+        {
+          "w": "ones.",
+          "s": 752,
+          "e": 766
+        },
+        {
+          "w": "Checkpointing,",
+          "s": 783,
+          "e": 800
+        },
+        {
+          "w": "health",
+          "s": 800,
+          "e": 805
+        },
+        {
+          "w": "checks,",
+          "s": 805,
+          "e": 814
+        },
+        {
+          "w": "and",
+          "s": 819,
+          "e": 823
+        },
+        {
+          "w": "automatic",
+          "s": 823,
+          "e": 830
+        },
+        {
+          "w": "restarts",
+          "s": 830,
+          "e": 848
+        },
+        {
+          "w": "are",
+          "s": 848,
+          "e": 852
+        },
+        {
+          "w": "not",
+          "s": 852,
+          "e": 856
+        },
+        {
+          "w": "optional",
+          "s": 856,
+          "e": 868
+        },
+        {
+          "w": "extras.",
+          "s": 868,
+          "e": 877
+        },
+        {
+          "w": "They",
+          "s": 877,
+          "e": 896
+        },
+        {
+          "w": "are",
+          "s": 896,
+          "e": 901
+        },
+        {
+          "w": "how",
+          "s": 901,
+          "e": 904
+        },
+        {
+          "w": "a",
+          "s": 904,
+          "e": 908
+        },
+        {
+          "w": "run",
+          "s": 908,
+          "e": 913
+        },
+        {
+          "w": "survives",
+          "s": 913,
+          "e": 920
+        },
+        {
+          "w": "long",
+          "s": 920,
+          "e": 931
+        },
+        {
+          "w": "enough",
+          "s": 931,
+          "e": 937
+        },
+        {
+          "w": "to",
+          "s": 937,
+          "e": 942
+        },
+        {
+          "w": "finish.",
+          "s": 942,
+          "e": 948
+        }
+      ]
+    },
+    {
+      "paragraph": 10,
+      "chapterId": "06-base-model",
+      "startFrame": 8253,
+      "durationInFrames": 976,
+      "leadFrames": 15,
+      "voiceFrames": 952,
+      "audioFile": "voiceover/010.once-pretraining-finishes.mp3",
+      "timingSource": "whisper",
+      "text": "Once pretraining finishes, you have a base model. It has absorbed the patterns of its training corpus, but it is not yet a helpful assistant. Ask that raw model a question and it may simply continue with more questions, because that is what its objective rewarded. Post-training, through supervised fine-tuning and preference learning, teaches it to follow instructions and behave safely. Still, post-training mostly shapes capabilities that pretraining already built. It cannot easily invent knowledge that was never in the data, and it inherits the blind spots and biases of that corpus. So the base model sets the ceiling.",
+      "words": [
+        {
+          "w": "Once",
+          "s": 15,
+          "e": 25
+        },
+        {
+          "w": "pretraining",
+          "s": 25,
+          "e": 38
+        },
+        {
+          "w": "finishes,",
+          "s": 38,
+          "e": 46
+        },
+        {
+          "w": "you",
+          "s": 56,
+          "e": 67
+        },
+        {
+          "w": "have",
+          "s": 67,
+          "e": 71
+        },
+        {
+          "w": "a",
+          "s": 71,
+          "e": 75
+        },
+        {
+          "w": "base",
+          "s": 75,
+          "e": 79
+        },
+        {
+          "w": "model.",
+          "s": 79,
+          "e": 86
+        },
+        {
+          "w": "It",
+          "s": 95,
+          "e": 104
+        },
+        {
+          "w": "has",
+          "s": 104,
+          "e": 108
+        },
+        {
+          "w": "absorbed",
+          "s": 108,
+          "e": 116
+        },
+        {
+          "w": "the",
+          "s": 116,
+          "e": 124
+        },
+        {
+          "w": "patterns",
+          "s": 124,
+          "e": 133
+        },
+        {
+          "w": "of",
+          "s": 133,
+          "e": 138
+        },
+        {
+          "w": "its",
+          "s": 138,
+          "e": 141
+        },
+        {
+          "w": "training",
+          "s": 141,
+          "e": 148
+        },
+        {
+          "w": "corpus,",
+          "s": 148,
+          "e": 159
+        },
+        {
+          "w": "but",
+          "s": 164,
+          "e": 175
+        },
+        {
+          "w": "it",
+          "s": 175,
+          "e": 178
+        },
+        {
+          "w": "is",
+          "s": 178,
+          "e": 181
+        },
+        {
+          "w": "not",
+          "s": 181,
+          "e": 187
+        },
+        {
+          "w": "yet",
+          "s": 187,
+          "e": 193
+        },
+        {
+          "w": "a",
+          "s": 193,
+          "e": 199
+        },
+        {
+          "w": "helpful",
+          "s": 199,
+          "e": 203
+        },
+        {
+          "w": "assistant.",
+          "s": 203,
+          "e": 214
+        },
+        {
+          "w": "Ask",
+          "s": 233,
+          "e": 247
+        },
+        {
+          "w": "that",
+          "s": 247,
+          "e": 254
+        },
+        {
+          "w": "raw",
+          "s": 254,
+          "e": 259
+        },
+        {
+          "w": "model",
+          "s": 259,
+          "e": 268
+        },
+        {
+          "w": "a",
+          "s": 268,
+          "e": 271
+        },
+        {
+          "w": "question",
+          "s": 271,
+          "e": 279
+        },
+        {
+          "w": "and",
+          "s": 284,
+          "e": 291
+        },
+        {
+          "w": "it",
+          "s": 291,
+          "e": 293
+        },
+        {
+          "w": "may",
+          "s": 292,
+          "e": 296
+        },
+        {
+          "w": "simply",
+          "s": 296,
+          "e": 303
+        },
+        {
+          "w": "continue",
+          "s": 303,
+          "e": 314
+        },
+        {
+          "w": "with",
+          "s": 314,
+          "e": 322
+        },
+        {
+          "w": "more",
+          "s": 322,
+          "e": 326
+        },
+        {
+          "w": "questions,",
+          "s": 326,
+          "e": 340
+        },
+        {
+          "w": "because",
+          "s": 346,
+          "e": 353
+        },
+        {
+          "w": "that",
+          "s": 353,
+          "e": 360
+        },
+        {
+          "w": "is",
+          "s": 360,
+          "e": 365
+        },
+        {
+          "w": "what",
+          "s": 365,
+          "e": 369
+        },
+        {
+          "w": "its",
+          "s": 369,
+          "e": 373
+        },
+        {
+          "w": "objective",
+          "s": 373,
+          "e": 380
+        },
+        {
+          "w": "rewarded.",
+          "s": 380,
+          "e": 389
+        },
+        {
+          "w": "Post-training,",
+          "s": 413,
+          "e": 436
+        },
+        {
+          "w": "through",
+          "s": 440,
+          "e": 447
+        },
+        {
+          "w": "supervised",
+          "s": 447,
+          "e": 459
+        },
+        {
+          "w": "fine-tuning",
+          "s": 459,
+          "e": 483
+        },
+        {
+          "w": "and",
+          "s": 483,
+          "e": 487
+        },
+        {
+          "w": "preference",
+          "s": 487,
+          "e": 494
+        },
+        {
+          "w": "learning,",
+          "s": 494,
+          "e": 502
+        },
+        {
+          "w": "teaches",
+          "s": 508,
+          "e": 518
+        },
+        {
+          "w": "it",
+          "s": 518,
+          "e": 524
+        },
+        {
+          "w": "to",
+          "s": 524,
+          "e": 527
+        },
+        {
+          "w": "follow",
+          "s": 527,
+          "e": 533
+        },
+        {
+          "w": "instructions",
+          "s": 533,
+          "e": 546
+        },
+        {
+          "w": "and",
+          "s": 546,
+          "e": 558
+        },
+        {
+          "w": "behave",
+          "s": 558,
+          "e": 564
+        },
+        {
+          "w": "safely.",
+          "s": 564,
+          "e": 577
+        },
+        {
+          "w": "Still,",
+          "s": 594,
+          "e": 608
+        },
+        {
+          "w": "post-training",
+          "s": 615,
+          "e": 637
+        },
+        {
+          "w": "mostly",
+          "s": 637,
+          "e": 647
+        },
+        {
+          "w": "shapes",
+          "s": 647,
+          "e": 658
+        },
+        {
+          "w": "capabilities",
+          "s": 658,
+          "e": 670
+        },
+        {
+          "w": "that",
+          "s": 670,
+          "e": 685
+        },
+        {
+          "w": "pretraining",
+          "s": 685,
+          "e": 698
+        },
+        {
+          "w": "already",
+          "s": 698,
+          "e": 706
+        },
+        {
+          "w": "built.",
+          "s": 706,
+          "e": 716
+        },
+        {
+          "w": "It",
+          "s": 721,
+          "e": 735
+        },
+        {
+          "w": "cannot",
+          "s": 735,
+          "e": 739
+        },
+        {
+          "w": "easily",
+          "s": 739,
+          "e": 749
+        },
+        {
+          "w": "invent",
+          "s": 749,
+          "e": 758
+        },
+        {
+          "w": "knowledge",
+          "s": 758,
+          "e": 770
+        },
+        {
+          "w": "that",
+          "s": 770,
+          "e": 776
+        },
+        {
+          "w": "was",
+          "s": 776,
+          "e": 780
+        },
+        {
+          "w": "never",
+          "s": 780,
+          "e": 786
+        },
+        {
+          "w": "in",
+          "s": 786,
+          "e": 791
+        },
+        {
+          "w": "the",
+          "s": 791,
+          "e": 794
+        },
+        {
+          "w": "data,",
+          "s": 794,
+          "e": 801
+        },
+        {
+          "w": "and",
+          "s": 805,
+          "e": 816
+        },
+        {
+          "w": "it",
+          "s": 816,
+          "e": 818
+        },
+        {
+          "w": "inherits",
+          "s": 818,
+          "e": 830
+        },
+        {
+          "w": "the",
+          "s": 830,
+          "e": 833
+        },
+        {
+          "w": "blind",
+          "s": 833,
+          "e": 841
+        },
+        {
+          "w": "spots",
+          "s": 841,
+          "e": 846
+        },
+        {
+          "w": "and",
+          "s": 846,
+          "e": 856
+        },
+        {
+          "w": "biases",
+          "s": 856,
+          "e": 865
+        },
+        {
+          "w": "of",
+          "s": 865,
+          "e": 877
+        },
+        {
+          "w": "that",
+          "s": 877,
+          "e": 881
+        },
+        {
+          "w": "corpus.",
+          "s": 881,
+          "e": 892
+        },
+        {
+          "w": "So",
+          "s": 915,
+          "e": 919
+        },
+        {
+          "w": "the",
+          "s": 919,
+          "e": 922
+        },
+        {
+          "w": "base",
+          "s": 922,
+          "e": 926
+        },
+        {
+          "w": "model",
+          "s": 926,
+          "e": 934
+        },
+        {
+          "w": "sets",
+          "s": 934,
+          "e": 941
+        },
+        {
+          "w": "the",
+          "s": 941,
+          "e": 948
+        },
+        {
+          "w": "ceiling.",
+          "s": 948,
+          "e": 955
+        }
+      ]
+    },
+    {
+      "paragraph": 11,
+      "chapterId": "07-outro",
+      "startFrame": 9247,
+      "durationInFrames": 776,
+      "leadFrames": 15,
+      "voiceFrames": 752,
+      "audioFile": "voiceover/011.so-here-is.mp3",
+      "timingSource": "whisper",
+      "text": "So here is the whole picture. Pretraining is a compression engine built on next-token prediction. Its fuel is carefully filtered data, its budget is set by scaling laws, and its engine room is a Transformer trained across thousands of GPUs. Everything that comes later, from instruction tuning to reinforcement learning, builds on the base model this process produces. Once you see those pieces, modern language models look less like magic and more like one very well-engineered prediction machine.",
+      "words": [
+        {
+          "w": "So",
+          "s": 15,
+          "e": 24
+        },
+        {
+          "w": "here",
+          "s": 24,
+          "e": 29
+        },
+        {
+          "w": "is",
+          "s": 29,
+          "e": 31
+        },
+        {
+          "w": "the",
+          "s": 31,
+          "e": 34
+        },
+        {
+          "w": "whole",
+          "s": 34,
+          "e": 38
+        },
+        {
+          "w": "picture.",
+          "s": 38,
+          "e": 46
+        },
+        {
+          "w": "Pretraining",
+          "s": 52,
+          "e": 74
+        },
+        {
+          "w": "is",
+          "s": 74,
+          "e": 80
+        },
+        {
+          "w": "a",
+          "s": 80,
+          "e": 83
+        },
+        {
+          "w": "compression",
+          "s": 83,
+          "e": 91
+        },
+        {
+          "w": "engine",
+          "s": 91,
+          "e": 102
+        },
+        {
+          "w": "built",
+          "s": 102,
+          "e": 113
+        },
+        {
+          "w": "on",
+          "s": 113,
+          "e": 119
+        },
+        {
+          "w": "next-token",
+          "s": 119,
+          "e": 134
+        },
+        {
+          "w": "prediction.",
+          "s": 134,
+          "e": 140
+        },
+        {
+          "w": "Its",
+          "s": 152,
+          "e": 167
+        },
+        {
+          "w": "fuel",
+          "s": 167,
+          "e": 176
+        },
+        {
+          "w": "is",
+          "s": 176,
+          "e": 180
+        },
+        {
+          "w": "carefully",
+          "s": 180,
+          "e": 189
+        },
+        {
+          "w": "filtered",
+          "s": 189,
+          "e": 199
+        },
+        {
+          "w": "data,",
+          "s": 199,
+          "e": 209
+        },
+        {
+          "w": "its",
+          "s": 216,
+          "e": 227
+        },
+        {
+          "w": "budget",
+          "s": 227,
+          "e": 237
+        },
+        {
+          "w": "is",
+          "s": 237,
+          "e": 241
+        },
+        {
+          "w": "set",
+          "s": 241,
+          "e": 247
+        },
+        {
+          "w": "by",
+          "s": 247,
+          "e": 250
+        },
+        {
+          "w": "scaling",
+          "s": 250,
+          "e": 260
+        },
+        {
+          "w": "laws,",
+          "s": 260,
+          "e": 268
+        },
+        {
+          "w": "and",
+          "s": 277,
+          "e": 286
+        },
+        {
+          "w": "its",
+          "s": 286,
+          "e": 291
+        },
+        {
+          "w": "engine",
+          "s": 291,
+          "e": 298
+        },
+        {
+          "w": "room",
+          "s": 298,
+          "e": 305
+        },
+        {
+          "w": "is",
+          "s": 305,
+          "e": 310
+        },
+        {
+          "w": "a",
+          "s": 310,
+          "e": 313
+        },
+        {
+          "w": "Transformer",
+          "s": 313,
+          "e": 324
+        },
+        {
+          "w": "trained",
+          "s": 324,
+          "e": 337
+        },
+        {
+          "w": "across",
+          "s": 337,
+          "e": 346
+        },
+        {
+          "w": "thousands",
+          "s": 346,
+          "e": 360
+        },
+        {
+          "w": "of",
+          "s": 360,
+          "e": 366
+        },
+        {
+          "w": "GPUs.",
+          "s": 366,
+          "e": 382
+        },
+        {
+          "w": "Everything",
+          "s": 398,
+          "e": 413
+        },
+        {
+          "w": "that",
+          "s": 413,
+          "e": 419
+        },
+        {
+          "w": "comes",
+          "s": 419,
+          "e": 425
+        },
+        {
+          "w": "later,",
+          "s": 425,
+          "e": 434
+        },
+        {
+          "w": "from",
+          "s": 437,
+          "e": 442
+        },
+        {
+          "w": "instruction",
+          "s": 442,
+          "e": 454
+        },
+        {
+          "w": "tuning",
+          "s": 454,
+          "e": 464
+        },
+        {
+          "w": "to",
+          "s": 464,
+          "e": 472
+        },
+        {
+          "w": "reinforcement",
+          "s": 472,
+          "e": 480
+        },
+        {
+          "w": "learning,",
+          "s": 480,
+          "e": 494
+        },
+        {
+          "w": "builds",
+          "s": 500,
+          "e": 514
+        },
+        {
+          "w": "on",
+          "s": 514,
+          "e": 518
+        },
+        {
+          "w": "the",
+          "s": 518,
+          "e": 521
+        },
+        {
+          "w": "base",
+          "s": 521,
+          "e": 527
+        },
+        {
+          "w": "model",
+          "s": 527,
+          "e": 534
+        },
+        {
+          "w": "this",
+          "s": 534,
+          "e": 541
+        },
+        {
+          "w": "process",
+          "s": 541,
+          "e": 548
+        },
+        {
+          "w": "produces.",
+          "s": 548,
+          "e": 559
+        },
+        {
+          "w": "Once",
+          "s": 572,
+          "e": 586
+        },
+        {
+          "w": "you",
+          "s": 586,
+          "e": 589
+        },
+        {
+          "w": "see",
+          "s": 589,
+          "e": 593
+        },
+        {
+          "w": "those",
+          "s": 593,
+          "e": 598
+        },
+        {
+          "w": "pieces,",
+          "s": 598,
+          "e": 606
+        },
+        {
+          "w": "modern",
+          "s": 614,
+          "e": 628
+        },
+        {
+          "w": "language",
+          "s": 628,
+          "e": 635
+        },
+        {
+          "w": "models",
+          "s": 635,
+          "e": 643
+        },
+        {
+          "w": "look",
+          "s": 643,
+          "e": 653
+        },
+        {
+          "w": "less",
+          "s": 653,
+          "e": 659
+        },
+        {
+          "w": "like",
+          "s": 659,
+          "e": 665
+        },
+        {
+          "w": "magic",
+          "s": 665,
+          "e": 675
+        },
+        {
+          "w": "and",
+          "s": 675,
+          "e": 683
+        },
+        {
+          "w": "more",
+          "s": 683,
+          "e": 686
+        },
+        {
+          "w": "like",
+          "s": 686,
+          "e": 692
+        },
+        {
+          "w": "one",
+          "s": 692,
+          "e": 697
+        },
+        {
+          "w": "very",
+          "s": 697,
+          "e": 706
+        },
+        {
+          "w": "well-engineered",
+          "s": 706,
+          "e": 728
+        },
+        {
+          "w": "prediction",
+          "s": 728,
+          "e": 734
+        },
+        {
+          "w": "machine.",
+          "s": 734,
+          "e": 746
+        }
+      ]
+    },
+    {
+      "paragraph": 12,
+      "chapterId": "07-outro",
+      "startFrame": 10023,
       "durationInFrames": 225,
       "leadFrames": 15,
       "voiceFrames": 201,
-      "audioFile": "voiceover/003.if-this-helped.mp3",
+      "audioFile": "voiceover/012.if-this-helped.mp3",
       "timingSource": "whisper",
       "text": "If this helped, hit like, subscribe to Spokio Studio, and drop a comment below. Thanks for watching, and see you in the next one.",
       "words": [
@@ -408,11 +5143,11 @@
   ],
   "brandSting": {
     "afterChapterId": "01-hook",
-    "beforeChapterId": "02-main-point",
-    "startFrame": 162,
+    "beforeChapterId": "02-objective",
+    "startFrame": 804,
     "durationInFrames": 60,
     "exitOverlapFrames": 12,
-    "startSeconds": 5.4,
+    "startSeconds": 26.8,
     "durationSeconds": 2.0,
     "sound": "bass",
     "volume": 0.32

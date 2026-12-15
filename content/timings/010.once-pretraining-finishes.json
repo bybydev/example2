@@ -1,0 +1,1135 @@
+{
+  "audio": "010.once-pretraining-finishes.mp3",
+  "paragraph": 10,
+  "text": "Once pretraining finishes, you have a base model. It has absorbed the patterns of its training corpus, but it is not yet a helpful assistant. Ask that raw model a question and it may simply continue with more questions, because that is what its objective rewarded. Post-training, through supervised fine-tuning and preference learning, teaches it to follow instructions and behave safely. Still, post-training mostly shapes capabilities that pretraining already built. It cannot easily invent knowledge that was never in the data, and it inherits the blind spots and biases of that corpus. So the base model sets the ceiling.",
+  "transcript": "Once pre-training finishes, you have a base model. It has absorbed the patterns of its training corpus, but it is not yet a helpful assistant. Ask that raw model a question, and it may simply continue with more questions, because that is what its objective rewarded. Post-training, through supervised fine-tuning and preference learning, teaches it to follow instructions and behave safely. Still, post-training mostly shapes capabilities that pre-training already built. It cannot easily invent knowledge that was never in the data, and it inherits the blind spots and biases of that corpus. So the base model sets the ceiling.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 0
+    }
+  ],
+  "duration": 31.72,
+  "failed_words": 0,
+  "failures": [],
+  "extra_heard": [],
+  "words": [
+    {
+      "word": "Once",
+      "start": 0.0,
+      "end": 0.32,
+      "match": "exact"
+    },
+    {
+      "word": "pretraining",
+      "start": 0.32,
+      "end": 0.76,
+      "match": "exact"
+    },
+    {
+      "word": "finishes,",
+      "start": 0.76,
+      "end": 1.02,
+      "match": "exact"
+    },
+    {
+      "word": "you",
+      "start": 1.36,
+      "end": 1.72,
+      "match": "exact"
+    },
+    {
+      "word": "have",
+      "start": 1.72,
+      "end": 1.88,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 1.88,
+      "end": 2.0,
+      "match": "exact"
+    },
+    {
+      "word": "base",
+      "start": 2.0,
+      "end": 2.14,
+      "match": "exact"
+    },
+    {
+      "word": "model.",
+      "start": 2.14,
+      "end": 2.38,
+      "match": "exact"
+    },
+    {
+      "word": "It",
+      "start": 2.68,
+      "end": 2.98,
+      "match": "exact"
+    },
+    {
+      "word": "has",
+      "start": 2.98,
+      "end": 3.1,
+      "match": "exact"
+    },
+    {
+      "word": "absorbed",
+      "start": 3.1,
+      "end": 3.38,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 3.38,
+      "end": 3.62,
+      "match": "exact"
+    },
+    {
+      "word": "patterns",
+      "start": 3.62,
+      "end": 3.92,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 3.92,
+      "end": 4.1,
+      "match": "exact"
+    },
+    {
+      "word": "its",
+      "start": 4.1,
+      "end": 4.2,
+      "match": "exact"
+    },
+    {
+      "word": "training",
+      "start": 4.2,
+      "end": 4.42,
+      "match": "exact"
+    },
+    {
+      "word": "corpus,",
+      "start": 4.42,
+      "end": 4.8,
+      "match": "exact"
+    },
+    {
+      "word": "but",
+      "start": 4.98,
+      "end": 5.34,
+      "match": "exact"
+    },
+    {
+      "word": "it",
+      "start": 5.34,
+      "end": 5.42,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 5.42,
+      "end": 5.54,
+      "match": "exact"
+    },
+    {
+      "word": "not",
+      "start": 5.54,
+      "end": 5.72,
+      "match": "exact"
+    },
+    {
+      "word": "yet",
+      "start": 5.72,
+      "end": 5.94,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 5.94,
+      "end": 6.12,
+      "match": "exact"
+    },
+    {
+      "word": "helpful",
+      "start": 6.12,
+      "end": 6.28,
+      "match": "exact"
+    },
+    {
+      "word": "assistant.",
+      "start": 6.28,
+      "end": 6.64,
+      "match": "exact"
+    },
+    {
+      "word": "Ask",
+      "start": 7.26,
+      "end": 7.74,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 7.74,
+      "end": 7.98,
+      "match": "exact"
+    },
+    {
+      "word": "raw",
+      "start": 7.98,
+      "end": 8.12,
+      "match": "exact"
+    },
+    {
+      "word": "model",
+      "start": 8.12,
+      "end": 8.42,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 8.42,
+      "end": 8.54,
+      "match": "exact"
+    },
+    {
+      "word": "question",
+      "start": 8.54,
+      "end": 8.8,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 8.98,
+      "end": 9.2,
+      "match": "exact"
+    },
+    {
+      "word": "it",
+      "start": 9.2,
+      "end": 9.24,
+      "match": "exact"
+    },
+    {
+      "word": "may",
+      "start": 9.24,
+      "end": 9.36,
+      "match": "exact"
+    },
+    {
+      "word": "simply",
+      "start": 9.36,
+      "end": 9.6,
+      "match": "exact"
+    },
+    {
+      "word": "continue",
+      "start": 9.6,
+      "end": 9.96,
+      "match": "exact"
+    },
+    {
+      "word": "with",
+      "start": 9.96,
+      "end": 10.22,
+      "match": "exact"
+    },
+    {
+      "word": "more",
+      "start": 10.22,
+      "end": 10.38,
+      "match": "exact"
+    },
+    {
+      "word": "questions,",
+      "start": 10.38,
+      "end": 10.82,
+      "match": "exact"
+    },
+    {
+      "word": "because",
+      "start": 11.02,
+      "end": 11.26,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 11.26,
+      "end": 11.5,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 11.5,
+      "end": 11.66,
+      "match": "exact"
+    },
+    {
+      "word": "what",
+      "start": 11.66,
+      "end": 11.8,
+      "match": "exact"
+    },
+    {
+      "word": "its",
+      "start": 11.8,
+      "end": 11.92,
+      "match": "exact"
+    },
+    {
+      "word": "objective",
+      "start": 11.92,
+      "end": 12.16,
+      "match": "exact"
+    },
+    {
+      "word": "rewarded.",
+      "start": 12.16,
+      "end": 12.46,
+      "match": "exact"
+    },
+    {
+      "word": "Post-training,",
+      "start": 13.28,
+      "end": 14.04,
+      "match": "exact"
+    },
+    {
+      "word": "through",
+      "start": 14.18,
+      "end": 14.4,
+      "match": "exact"
+    },
+    {
+      "word": "supervised",
+      "start": 14.4,
+      "end": 14.8,
+      "match": "exact"
+    },
+    {
+      "word": "fine-tuning",
+      "start": 14.8,
+      "end": 15.6,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 15.6,
+      "end": 15.74,
+      "match": "exact"
+    },
+    {
+      "word": "preference",
+      "start": 15.74,
+      "end": 15.96,
+      "match": "exact"
+    },
+    {
+      "word": "learning,",
+      "start": 15.96,
+      "end": 16.24,
+      "match": "exact"
+    },
+    {
+      "word": "teaches",
+      "start": 16.44,
+      "end": 16.78,
+      "match": "exact"
+    },
+    {
+      "word": "it",
+      "start": 16.78,
+      "end": 16.96,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 16.96,
+      "end": 17.08,
+      "match": "exact"
+    },
+    {
+      "word": "follow",
+      "start": 17.08,
+      "end": 17.28,
+      "match": "exact"
+    },
+    {
+      "word": "instructions",
+      "start": 17.28,
+      "end": 17.7,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 17.7,
+      "end": 18.1,
+      "match": "exact"
+    },
+    {
+      "word": "behave",
+      "start": 18.1,
+      "end": 18.3,
+      "match": "exact"
+    },
+    {
+      "word": "safely.",
+      "start": 18.3,
+      "end": 18.72,
+      "match": "exact"
+    },
+    {
+      "word": "Still,",
+      "start": 19.3,
+      "end": 19.78,
+      "match": "exact"
+    },
+    {
+      "word": "post-training",
+      "start": 20.0,
+      "end": 20.72,
+      "match": "exact"
+    },
+    {
+      "word": "mostly",
+      "start": 20.72,
+      "end": 21.08,
+      "match": "exact"
+    },
+    {
+      "word": "shapes",
+      "start": 21.08,
+      "end": 21.44,
+      "match": "exact"
+    },
+    {
+      "word": "capabilities",
+      "start": 21.44,
+      "end": 21.82,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 21.82,
+      "end": 22.34,
+      "match": "exact"
+    },
+    {
+      "word": "pretraining",
+      "start": 22.34,
+      "end": 22.78,
+      "match": "exact"
+    },
+    {
+      "word": "already",
+      "start": 22.78,
+      "end": 23.04,
+      "match": "exact"
+    },
+    {
+      "word": "built.",
+      "start": 23.04,
+      "end": 23.38,
+      "match": "exact"
+    },
+    {
+      "word": "It",
+      "start": 23.54,
+      "end": 24.0,
+      "match": "exact"
+    },
+    {
+      "word": "cannot",
+      "start": 24.0,
+      "end": 24.12,
+      "match": "exact"
+    },
+    {
+      "word": "easily",
+      "start": 24.12,
+      "end": 24.46,
+      "match": "exact"
+    },
+    {
+      "word": "invent",
+      "start": 24.46,
+      "end": 24.78,
+      "match": "exact"
+    },
+    {
+      "word": "knowledge",
+      "start": 24.78,
+      "end": 25.18,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 25.18,
+      "end": 25.38,
+      "match": "exact"
+    },
+    {
+      "word": "was",
+      "start": 25.38,
+      "end": 25.5,
+      "match": "exact"
+    },
+    {
+      "word": "never",
+      "start": 25.5,
+      "end": 25.7,
+      "match": "exact"
+    },
+    {
+      "word": "in",
+      "start": 25.7,
+      "end": 25.88,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 25.88,
+      "end": 25.96,
+      "match": "exact"
+    },
+    {
+      "word": "data,",
+      "start": 25.96,
+      "end": 26.2,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 26.34,
+      "end": 26.7,
+      "match": "exact"
+    },
+    {
+      "word": "it",
+      "start": 26.7,
+      "end": 26.78,
+      "match": "exact"
+    },
+    {
+      "word": "inherits",
+      "start": 26.78,
+      "end": 27.18,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 27.18,
+      "end": 27.28,
+      "match": "exact"
+    },
+    {
+      "word": "blind",
+      "start": 27.28,
+      "end": 27.52,
+      "match": "exact"
+    },
+    {
+      "word": "spots",
+      "start": 27.52,
+      "end": 27.7,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 27.7,
+      "end": 28.04,
+      "match": "exact"
+    },
+    {
+      "word": "biases",
+      "start": 28.04,
+      "end": 28.34,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 28.34,
+      "end": 28.72,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 28.72,
+      "end": 28.86,
+      "match": "exact"
+    },
+    {
+      "word": "corpus.",
+      "start": 28.86,
+      "end": 29.22,
+      "match": "exact"
+    },
+    {
+      "word": "So",
+      "start": 30.0,
+      "end": 30.12,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 30.12,
+      "end": 30.22,
+      "match": "exact"
+    },
+    {
+      "word": "base",
+      "start": 30.22,
+      "end": 30.38,
+      "match": "exact"
+    },
+    {
+      "word": "model",
+      "start": 30.38,
+      "end": 30.64,
+      "match": "exact"
+    },
+    {
+      "word": "sets",
+      "start": 30.64,
+      "end": 30.88,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 30.88,
+      "end": 31.1,
+      "match": "exact"
+    },
+    {
+      "word": "ceiling.",
+      "start": 31.1,
+      "end": 31.32,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "Once",
+      "start": 0.0,
+      "end": 0.32
+    },
+    {
+      "word": "pre",
+      "start": 0.32,
+      "end": 0.58
+    },
+    {
+      "word": "-training",
+      "start": 0.58,
+      "end": 0.76
+    },
+    {
+      "word": "finishes,",
+      "start": 0.76,
+      "end": 1.02
+    },
+    {
+      "word": "you",
+      "start": 1.36,
+      "end": 1.72
+    },
+    {
+      "word": "have",
+      "start": 1.72,
+      "end": 1.88
+    },
+    {
+      "word": "a",
+      "start": 1.88,
+      "end": 2.0
+    },
+    {
+      "word": "base",
+      "start": 2.0,
+      "end": 2.14
+    },
+    {
+      "word": "model.",
+      "start": 2.14,
+      "end": 2.38
+    },
+    {
+      "word": "It",
+      "start": 2.68,
+      "end": 2.98
+    },
+    {
+      "word": "has",
+      "start": 2.98,
+      "end": 3.1
+    },
+    {
+      "word": "absorbed",
+      "start": 3.1,
+      "end": 3.38
+    },
+    {
+      "word": "the",
+      "start": 3.38,
+      "end": 3.62
+    },
+    {
+      "word": "patterns",
+      "start": 3.62,
+      "end": 3.92
+    },
+    {
+      "word": "of",
+      "start": 3.92,
+      "end": 4.1
+    },
+    {
+      "word": "its",
+      "start": 4.1,
+      "end": 4.2
+    },
+    {
+      "word": "training",
+      "start": 4.2,
+      "end": 4.42
+    },
+    {
+      "word": "corpus,",
+      "start": 4.42,
+      "end": 4.8
+    },
+    {
+      "word": "but",
+      "start": 4.98,
+      "end": 5.34
+    },
+    {
+      "word": "it",
+      "start": 5.34,
+      "end": 5.42
+    },
+    {
+      "word": "is",
+      "start": 5.42,
+      "end": 5.54
+    },
+    {
+      "word": "not",
+      "start": 5.54,
+      "end": 5.72
+    },
+    {
+      "word": "yet",
+      "start": 5.72,
+      "end": 5.94
+    },
+    {
+      "word": "a",
+      "start": 5.94,
+      "end": 6.12
+    },
+    {
+      "word": "helpful",
+      "start": 6.12,
+      "end": 6.28
+    },
+    {
+      "word": "assistant.",
+      "start": 6.28,
+      "end": 6.64
+    },
+    {
+      "word": "Ask",
+      "start": 7.26,
+      "end": 7.74
+    },
+    {
+      "word": "that",
+      "start": 7.74,
+      "end": 7.98
+    },
+    {
+      "word": "raw",
+      "start": 7.98,
+      "end": 8.12
+    },
+    {
+      "word": "model",
+      "start": 8.12,
+      "end": 8.42
+    },
+    {
+      "word": "a",
+      "start": 8.42,
+      "end": 8.54
+    },
+    {
+      "word": "question,",
+      "start": 8.54,
+      "end": 8.8
+    },
+    {
+      "word": "and",
+      "start": 8.98,
+      "end": 9.2
+    },
+    {
+      "word": "it",
+      "start": 9.2,
+      "end": 9.24
+    },
+    {
+      "word": "may",
+      "start": 9.24,
+      "end": 9.36
+    },
+    {
+      "word": "simply",
+      "start": 9.36,
+      "end": 9.6
+    },
+    {
+      "word": "continue",
+      "start": 9.6,
+      "end": 9.96
+    },
+    {
+      "word": "with",
+      "start": 9.96,
+      "end": 10.22
+    },
+    {
+      "word": "more",
+      "start": 10.22,
+      "end": 10.38
+    },
+    {
+      "word": "questions,",
+      "start": 10.38,
+      "end": 10.82
+    },
+    {
+      "word": "because",
+      "start": 11.02,
+      "end": 11.26
+    },
+    {
+      "word": "that",
+      "start": 11.26,
+      "end": 11.5
+    },
+    {
+      "word": "is",
+      "start": 11.5,
+      "end": 11.66
+    },
+    {
+      "word": "what",
+      "start": 11.66,
+      "end": 11.8
+    },
+    {
+      "word": "its",
+      "start": 11.8,
+      "end": 11.92
+    },
+    {
+      "word": "objective",
+      "start": 11.92,
+      "end": 12.16
+    },
+    {
+      "word": "rewarded.",
+      "start": 12.16,
+      "end": 12.46
+    },
+    {
+      "word": "Post",
+      "start": 13.28,
+      "end": 13.76
+    },
+    {
+      "word": "-training,",
+      "start": 13.76,
+      "end": 14.04
+    },
+    {
+      "word": "through",
+      "start": 14.18,
+      "end": 14.4
+    },
+    {
+      "word": "supervised",
+      "start": 14.4,
+      "end": 14.8
+    },
+    {
+      "word": "fine",
+      "start": 14.8,
+      "end": 15.28
+    },
+    {
+      "word": "-tuning",
+      "start": 15.28,
+      "end": 15.6
+    },
+    {
+      "word": "and",
+      "start": 15.6,
+      "end": 15.74
+    },
+    {
+      "word": "preference",
+      "start": 15.74,
+      "end": 15.96
+    },
+    {
+      "word": "learning,",
+      "start": 15.96,
+      "end": 16.24
+    },
+    {
+      "word": "teaches",
+      "start": 16.44,
+      "end": 16.78
+    },
+    {
+      "word": "it",
+      "start": 16.78,
+      "end": 16.96
+    },
+    {
+      "word": "to",
+      "start": 16.96,
+      "end": 17.08
+    },
+    {
+      "word": "follow",
+      "start": 17.08,
+      "end": 17.28
+    },
+    {
+      "word": "instructions",
+      "start": 17.28,
+      "end": 17.7
+    },
+    {
+      "word": "and",
+      "start": 17.7,
+      "end": 18.1
+    },
+    {
+      "word": "behave",
+      "start": 18.1,
+      "end": 18.3
+    },
+    {
+      "word": "safely.",
+      "start": 18.3,
+      "end": 18.72
+    },
+    {
+      "word": "Still,",
+      "start": 19.3,
+      "end": 19.78
+    },
+    {
+      "word": "post",
+      "start": 20.0,
+      "end": 20.4
+    },
+    {
+      "word": "-training",
+      "start": 20.4,
+      "end": 20.72
+    },
+    {
+      "word": "mostly",
+      "start": 20.72,
+      "end": 21.08
+    },
+    {
+      "word": "shapes",
+      "start": 21.08,
+      "end": 21.44
+    },
+    {
+      "word": "capabilities",
+      "start": 21.44,
+      "end": 21.82
+    },
+    {
+      "word": "that",
+      "start": 21.82,
+      "end": 22.34
+    },
+    {
+      "word": "pre",
+      "start": 22.34,
+      "end": 22.52
+    },
+    {
+      "word": "-training",
+      "start": 22.52,
+      "end": 22.78
+    },
+    {
+      "word": "already",
+      "start": 22.78,
+      "end": 23.04
+    },
+    {
+      "word": "built.",
+      "start": 23.04,
+      "end": 23.38
+    },
+    {
+      "word": "It",
+      "start": 23.54,
+      "end": 24.0
+    },
+    {
+      "word": "cannot",
+      "start": 24.0,
+      "end": 24.12
+    },
+    {
+      "word": "easily",
+      "start": 24.12,
+      "end": 24.46
+    },
+    {
+      "word": "invent",
+      "start": 24.46,
+      "end": 24.78
+    },
+    {
+      "word": "knowledge",
+      "start": 24.78,
+      "end": 25.18
+    },
+    {
+      "word": "that",
+      "start": 25.18,
+      "end": 25.38
+    },
+    {
+      "word": "was",
+      "start": 25.38,
+      "end": 25.5
+    },
+    {
+      "word": "never",
+      "start": 25.5,
+      "end": 25.7
+    },
+    {
+      "word": "in",
+      "start": 25.7,
+      "end": 25.88
+    },
+    {
+      "word": "the",
+      "start": 25.88,
+      "end": 25.96
+    },
+    {
+      "word": "data,",
+      "start": 25.96,
+      "end": 26.2
+    },
+    {
+      "word": "and",
+      "start": 26.34,
+      "end": 26.7
+    },
+    {
+      "word": "it",
+      "start": 26.7,
+      "end": 26.78
+    },
+    {
+      "word": "inherits",
+      "start": 26.78,
+      "end": 27.18
+    },
+    {
+      "word": "the",
+      "start": 27.18,
+      "end": 27.28
+    },
+    {
+      "word": "blind",
+      "start": 27.28,
+      "end": 27.52
+    },
+    {
+      "word": "spots",
+      "start": 27.52,
+      "end": 27.7
+    },
+    {
+      "word": "and",
+      "start": 27.7,
+      "end": 28.04
+    },
+    {
+      "word": "biases",
+      "start": 28.04,
+      "end": 28.34
+    },
+    {
+      "word": "of",
+      "start": 28.34,
+      "end": 28.72
+    },
+    {
+      "word": "that",
+      "start": 28.72,
+      "end": 28.86
+    },
+    {
+      "word": "corpus.",
+      "start": 28.86,
+      "end": 29.22
+    },
+    {
+      "word": "So",
+      "start": 30.0,
+      "end": 30.12
+    },
+    {
+      "word": "the",
+      "start": 30.12,
+      "end": 30.22
+    },
+    {
+      "word": "base",
+      "start": 30.22,
+      "end": 30.38
+    },
+    {
+      "word": "model",
+      "start": 30.38,
+      "end": 30.64
+    },
+    {
+      "word": "sets",
+      "start": 30.64,
+      "end": 30.88
+    },
+    {
+      "word": "the",
+      "start": 30.88,
+      "end": 31.1
+    },
+    {
+      "word": "ceiling.",
+      "start": 31.1,
+      "end": 31.32
+    }
+  ]
+}

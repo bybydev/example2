@@ -1,39 +1,571 @@
 1
-00:00:00,500 --> 00:00:01,367
-Welcome to this video.
+00:00:00,500 --> 00:00:03,500
+Every frontier language model you
+have used started the same way:
 
 2
-00:00:01,967 --> 00:00:04,533
-Replace this hook paragraph with
-your real opening narration.
+00:00:03,633 --> 00:00:05,600
+predict the next token, over and over,
 
 3
-00:00:07,500 --> 00:00:08,467
-Here is the main point.
+00:00:05,767 --> 00:00:07,733
+across trillions of tokens of text.
 
 4
-00:00:08,733 --> 00:00:13,033
-Split your script into one paragraph
-per blank line so each paragraph maps to
+00:00:07,867 --> 00:00:09,867
+No human labels, no reward model,
 
 5
-00:00:13,033 --> 00:00:15,767
-one voiceover clip and one
-Whisper timing sidecar.
+00:00:10,067 --> 00:00:12,467
+just one objective and
+an enormous pile of data.
 
 6
-00:00:17,467 --> 00:00:19,033
-If this helped, hit like,
+00:00:12,800 --> 00:00:14,667
+That simple loop is pretraining,
 
 7
-00:00:19,200 --> 00:00:20,300
-subscribe to Spokio Studio,
+00:00:14,767 --> 00:00:16,967
+and it is where a model picks
+up most of its knowledge,
 
 8
-00:00:20,600 --> 00:00:21,600
-and drop a comment below.
+00:00:17,133 --> 00:00:18,767
+its fluency, and its reasoning patterns.
 
 9
-00:00:22,000 --> 00:00:23,833
+00:00:19,333 --> 00:00:22,267
+So why does it take thousands of
+GPUs and months of engineering?
+
+10
+00:00:22,733 --> 00:00:26,067
+Because keeping that prediction loop
+alive at scale is the real challenge.
+
+11
+00:00:28,900 --> 00:00:32,633
+During pretraining, the model reads a
+sequence of tokens and tries to guess what
+
+12
+00:00:32,633 --> 00:00:33,133
+comes next.
+
+13
+00:00:33,367 --> 00:00:36,733
+At every step it outputs a probability
+for each token in its vocabulary,
+
+14
+00:00:37,100 --> 00:00:40,867
+and the loss function rewards putting
+high probability on the actual next token.
+
+15
+00:00:41,100 --> 00:00:42,633
+That is cross entropy.
+
+16
+00:00:42,867 --> 00:00:45,400
+One sentence creates dozens
+of training examples,
+
+17
+00:00:45,600 --> 00:00:48,033
+because each position is
+its own prediction problem.
+
+18
+00:00:48,367 --> 00:00:50,033
+The labels are not written by humans.
+
+19
+00:00:50,167 --> 00:00:52,400
+They are simply the next
+tokens in the text itself.
+
+20
+00:00:53,800 --> 00:00:55,833
+That predictor is a
+decoder-only Transformer.
+
+21
+00:00:56,367 --> 00:00:57,533
+Tokens become embeddings,
+
+22
+00:00:57,733 --> 00:01:00,100
+flow through dozens to more
+than a hundred stacked blocks,
+
+23
+00:01:00,333 --> 00:01:03,633
+where attention mixes information from
+earlier tokens and a feed-forward network
+
+24
+00:01:03,633 --> 00:01:04,833
+transforms each representation.
+
+25
+00:01:05,533 --> 00:01:08,867
+A final projection turns the last hidden
+state into logits over the vocabulary.
+
+26
+00:01:09,800 --> 00:01:11,467
+Backpropagation then nudges
+billions of parameters,
+
+27
+00:01:11,800 --> 00:01:12,800
+gradually lowering the loss.
+
+28
+00:01:13,400 --> 00:01:14,533
+So what is the model really learning?
+
+29
+00:01:15,467 --> 00:01:18,167
+A strong next-token predictor
+is really a compression engine:
+
+30
+00:01:18,433 --> 00:01:20,667
+to predict text well, it
+has to internalize grammar,
+
+31
+00:01:20,867 --> 00:01:23,067
+facts, style, and a surprising
+amount of reasoning.
+
+32
+00:01:24,900 --> 00:01:26,333
+Scale alone is not enough.
+
+33
+00:01:26,700 --> 00:01:29,200
+Raw web text is noisy, duplicated,
+
+34
+00:01:29,233 --> 00:01:33,267
+and full of boilerplate, so much of the
+work happens before a single GPU turns on.
+
+35
+00:01:33,900 --> 00:01:36,600
+A typical pipeline
+extracts text from crawls,
+
+36
+00:01:36,633 --> 00:01:39,067
+then removes near duplicates
+with techniques like MinHash,
+
+37
+00:01:39,267 --> 00:01:43,000
+strips navigation junk, and filters for
+quality using heuristics and trained
+
+38
+00:01:43,000 --> 00:01:43,600
+classifiers.
+
+39
+00:01:44,433 --> 00:01:47,400
+Teams also decontaminate
+benchmarks and tune the data mix.
+
+40
+00:01:47,967 --> 00:01:49,300
+Meta's Llama 3, for example,
+
+41
+00:01:49,433 --> 00:01:51,700
+was built from roughly fifty
+percent general knowledge,
+
+42
+00:01:51,700 --> 00:01:53,433
+twenty-five percent math and reasoning,
+
+43
+00:01:53,633 --> 00:01:56,367
+seventeen percent code, and
+eight percent multilingual text.
+
+44
+00:01:57,833 --> 00:01:58,767
+The payoff is real.
+
+45
+00:01:59,100 --> 00:02:03,300
+Hugging Face's FineWeb project turned
+96 Common Crawl snapshots into 15
+
+46
+00:02:03,300 --> 00:02:07,200
+trillion tokens, and its 1.3
+trillion token educational subset,
+
+47
+00:02:07,433 --> 00:02:11,167
+FineWeb-Edu, produced models that scored
+much better on knowledge and reasoning
+
+48
+00:02:11,167 --> 00:02:11,467
+tests.
+
+49
+00:02:11,867 --> 00:02:13,200
+The tokenizer matters too.
+
+50
+00:02:13,500 --> 00:02:16,967
+Modern models split text into
+roughly 100,000 subword tokens,
+
+51
+00:02:17,167 --> 00:02:19,567
+so the same word count can
+mean different compute costs.
+
+52
+00:02:20,033 --> 00:02:22,400
+In pretraining, better
+data is not a nice bonus.
+
+53
+00:02:22,633 --> 00:02:24,600
+It is often the cheapest
+performance gain available.
+
+54
+00:02:26,533 --> 00:02:28,100
+Before spending millions of dollars,
+
+55
+00:02:28,367 --> 00:02:31,867
+labs need to know what size model to
+train and how much data to feed it.
+
+56
+00:02:32,167 --> 00:02:33,867
+Scaling laws give them that map.
+
+57
+00:02:34,167 --> 00:02:37,967
+In 2020, researchers at
+OpenAI fit smooth power laws:
+
+58
+00:02:38,300 --> 00:02:40,367
+loss falls predictably
+as you add parameters,
+
+59
+00:02:40,667 --> 00:02:41,567
+data, and compute.
+
+60
+00:02:42,200 --> 00:02:45,400
+Two years later, DeepMind's
+Chinchilla paper corrected the recipe.
+
+61
+00:02:45,767 --> 00:02:47,167
+For a fixed compute budget,
+
+62
+00:02:47,467 --> 00:02:50,033
+model size and training tokens
+should grow roughly together.
+
+63
+00:02:50,033 --> 00:02:54,200
+Chinchilla, with 70 billion
+parameters and 1.4 trillion training
+
+64
+00:02:54,200 --> 00:02:58,667
+tokens, beat the larger 280 billion
+parameter Gopher on the same compute budget.
+
+65
+00:02:59,900 --> 00:03:02,467
+Chinchilla implies about
+20 tokens per parameter,
+
+66
+00:03:02,667 --> 00:03:05,533
+yet modern models deliberately
+go far beyond that.
+
+67
+00:03:06,000 --> 00:03:09,467
+Llama 3's flagship was trained
+on 15.6 trillion tokens,
+
+68
+00:03:09,767 --> 00:03:13,333
+and even its small 8 billion parameter
+version saw about 15 trillion.
+
+69
+00:03:13,633 --> 00:03:16,133
+That looks wasteful by
+compute-optimal standards,
+
+70
+00:03:16,400 --> 00:03:19,433
+but training is paid once while
+inference is paid billions of times,
+
+71
+00:03:19,567 --> 00:03:22,567
+so a smaller, longer-trained
+model is often cheaper to serve.
+
+72
+00:03:23,267 --> 00:03:26,900
+Scaling laws let engineers predict the
+loss of a run before renting the cluster,
+
+73
+00:03:27,067 --> 00:03:30,067
+and decide whether more data or
+more parameters is the better buy.
+
+74
+00:03:32,033 --> 00:03:34,700
+At the model level, the Transformer
+recipe keeps getting refined.
+
+75
+00:03:35,100 --> 00:03:37,800
+Instead of one dense feed-forward
+network in every block,
+
+76
+00:03:38,067 --> 00:03:41,900
+a Mixture of Experts layer holds many expert
+networks and a router sends each token
+
+77
+00:03:41,900 --> 00:03:42,900
+to just a few of them.
+
+78
+00:03:43,400 --> 00:03:44,867
+DeepSeek-V3, for example,
+
+79
+00:03:44,967 --> 00:03:47,067
+has 671 billion total parameters,
+
+80
+00:03:47,300 --> 00:03:49,667
+but only 37 billion are
+active for each token.
+
+81
+00:03:49,967 --> 00:03:53,367
+That means much more capacity without
+paying for the whole model on every step.
+
+82
+00:03:53,967 --> 00:03:56,167
+Rotary position embeddings
+support long context,
+
+83
+00:03:56,467 --> 00:03:58,100
+grouped-query attention saves memory,
+
+84
+00:03:58,300 --> 00:04:01,167
+and multi-token prediction asks
+the model to look further ahead.
+
+85
+00:04:02,633 --> 00:04:04,767
+Scale is where the hard engineering lives.
+
+86
+00:04:05,000 --> 00:04:08,967
+A frontier run shards the model and
+the data across thousands of GPUs using
+
+87
+00:04:08,967 --> 00:04:10,467
+combinations of data, tensor,
+
+88
+00:04:10,633 --> 00:04:12,267
+pipeline, and context parallelism.
+
+89
+00:04:12,567 --> 00:04:15,467
+Low-precision formats like
+eight-bit floats speed up the math,
+
+90
+00:04:15,667 --> 00:04:18,767
+while gradient accumulation and careful
+learning-rate schedules keep training
+
+91
+00:04:18,767 --> 00:04:19,067
+stable.
+
+92
+00:04:19,567 --> 00:04:20,800
+Machines fail constantly.
+
+93
+00:04:21,500 --> 00:04:25,400
+Meta reported 466 interruptions
+during a 54-day window for Llama 3,
+
+94
+00:04:25,600 --> 00:04:27,667
+including 419 unexpected ones.
+
+95
+00:04:28,233 --> 00:04:29,267
+Checkpointing, health checks,
+
+96
+00:04:29,433 --> 00:04:31,367
+and automatic restarts
+are not optional extras.
+
+97
+00:04:31,367 --> 00:04:33,733
+They are how a run survives
+long enough to finish.
+
+98
+00:04:35,600 --> 00:04:36,633
+Once pretraining finishes,
+
+99
+00:04:36,967 --> 00:04:37,967
+you have a base model.
+
+100
+00:04:38,267 --> 00:04:40,400
+It has absorbed the patterns
+of its training corpus,
+
+101
+00:04:40,567 --> 00:04:42,233
+but it is not yet a helpful assistant.
+
+102
+00:04:42,867 --> 00:04:46,433
+Ask that raw model a question and it
+may simply continue with more questions,
+
+103
+00:04:46,633 --> 00:04:48,067
+because that is what
+its objective rewarded.
+
+104
+00:04:48,867 --> 00:04:51,833
+Post-training, through supervised
+fine-tuning and preference learning,
+
+105
+00:04:52,033 --> 00:04:54,333
+teaches it to follow
+instructions and behave safely.
+
+106
+00:04:54,900 --> 00:04:58,967
+Still, post-training mostly shapes
+capabilities that pretraining already built.
+
+107
+00:04:59,133 --> 00:05:01,800
+It cannot easily invent knowledge
+that was never in the data,
+
+108
+00:05:01,933 --> 00:05:04,833
+and it inherits the blind spots
+and biases of that corpus.
+
+109
+00:05:05,600 --> 00:05:06,933
+So the base model sets the ceiling.
+
+110
+00:05:08,733 --> 00:05:09,767
+So here is the whole picture.
+
+111
+00:05:09,967 --> 00:05:12,900
+Pretraining is a compression engine
+built on next-token prediction.
+
+112
+00:05:13,300 --> 00:05:15,200
+Its fuel is carefully filtered data,
+
+113
+00:05:15,433 --> 00:05:17,167
+its budget is set by scaling laws,
+
+114
+00:05:17,467 --> 00:05:20,967
+and its engine room is a Transformer
+trained across thousands of GPUs.
+
+115
+00:05:21,500 --> 00:05:22,700
+Everything that comes later,
+
+116
+00:05:22,800 --> 00:05:24,700
+from instruction tuning
+to reinforcement learning,
+
+117
+00:05:24,900 --> 00:05:26,867
+builds on the base model
+this process produces.
+
+118
+00:05:27,300 --> 00:05:28,433
+Once you see those pieces,
+
+119
+00:05:28,700 --> 00:05:32,500
+modern language models look less like magic
+and more like one very well-engineered
+
+120
+00:05:32,500 --> 00:05:33,100
+prediction machine.
+
+121
+00:05:34,600 --> 00:05:36,167
+If this helped, hit like,
+
+122
+00:05:36,333 --> 00:05:37,433
+subscribe to Spokio Studio,
+
+123
+00:05:37,733 --> 00:05:38,733
+and drop a comment below.
+
+124
+00:05:39,133 --> 00:05:40,967
 Thanks for watching, and
 see you in the next one.

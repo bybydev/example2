@@ -1,0 +1,906 @@
+{
+  "audio": "011.so-here-is.mp3",
+  "paragraph": 11,
+  "text": "So here is the whole picture. Pretraining is a compression engine built on next-token prediction. Its fuel is carefully filtered data, its budget is set by scaling laws, and its engine room is a Transformer trained across thousands of GPUs. Everything that comes later, from instruction tuning to reinforcement learning, builds on the base model this process produces. Once you see those pieces, modern language models look less like magic and more like one very well-engineered prediction machine.",
+  "transcript": "So here's the whole picture. Pre-training is a compression engine built on Next Token prediction. Its fuel is carefully filtered data, its budget is set by scaling laws, and its engine room is a transformer trained across thousands of GPUs. Everything that comes later, from instruction tuning to reinforcement learning, builds on the base model this process produces. Once you see those pieces, modern language models look less like magic and more like one very well-engineered prediction machine.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 2
+    }
+  ],
+  "duration": 25.04,
+  "failed_words": 2,
+  "failures": [
+    {
+      "index": 1,
+      "word": "here",
+      "match": "approx",
+      "heard": "here's",
+      "start": 0.3
+    },
+    {
+      "index": 2,
+      "word": "is",
+      "match": "approx",
+      "heard": "here's",
+      "start": 0.46
+    }
+  ],
+  "extra_heard": [],
+  "words": [
+    {
+      "word": "So",
+      "start": 0.0,
+      "end": 0.3,
+      "match": "exact"
+    },
+    {
+      "word": "here",
+      "start": 0.3,
+      "end": 0.46,
+      "match": "approx",
+      "heard": "here's"
+    },
+    {
+      "word": "is",
+      "start": 0.46,
+      "end": 0.54,
+      "match": "approx",
+      "heard": "here's"
+    },
+    {
+      "word": "the",
+      "start": 0.54,
+      "end": 0.64,
+      "match": "exact"
+    },
+    {
+      "word": "whole",
+      "start": 0.64,
+      "end": 0.76,
+      "match": "exact"
+    },
+    {
+      "word": "picture.",
+      "start": 0.76,
+      "end": 1.04,
+      "match": "exact"
+    },
+    {
+      "word": "Pretraining",
+      "start": 1.24,
+      "end": 1.98,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 1.98,
+      "end": 2.18,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 2.18,
+      "end": 2.28,
+      "match": "exact"
+    },
+    {
+      "word": "compression",
+      "start": 2.28,
+      "end": 2.54,
+      "match": "exact"
+    },
+    {
+      "word": "engine",
+      "start": 2.54,
+      "end": 2.9,
+      "match": "exact"
+    },
+    {
+      "word": "built",
+      "start": 2.9,
+      "end": 3.26,
+      "match": "exact"
+    },
+    {
+      "word": "on",
+      "start": 3.26,
+      "end": 3.46,
+      "match": "exact"
+    },
+    {
+      "word": "next-token",
+      "start": 3.46,
+      "end": 3.96,
+      "match": "exact"
+    },
+    {
+      "word": "prediction.",
+      "start": 3.96,
+      "end": 4.18,
+      "match": "exact"
+    },
+    {
+      "word": "Its",
+      "start": 4.56,
+      "end": 5.08,
+      "match": "exact"
+    },
+    {
+      "word": "fuel",
+      "start": 5.08,
+      "end": 5.36,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 5.36,
+      "end": 5.5,
+      "match": "exact"
+    },
+    {
+      "word": "carefully",
+      "start": 5.5,
+      "end": 5.8,
+      "match": "exact"
+    },
+    {
+      "word": "filtered",
+      "start": 5.8,
+      "end": 6.14,
+      "match": "exact"
+    },
+    {
+      "word": "data,",
+      "start": 6.14,
+      "end": 6.48,
+      "match": "exact"
+    },
+    {
+      "word": "its",
+      "start": 6.7,
+      "end": 7.08,
+      "match": "exact"
+    },
+    {
+      "word": "budget",
+      "start": 7.08,
+      "end": 7.4,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 7.4,
+      "end": 7.54,
+      "match": "exact"
+    },
+    {
+      "word": "set",
+      "start": 7.54,
+      "end": 7.72,
+      "match": "exact"
+    },
+    {
+      "word": "by",
+      "start": 7.72,
+      "end": 7.84,
+      "match": "exact"
+    },
+    {
+      "word": "scaling",
+      "start": 7.84,
+      "end": 8.16,
+      "match": "exact"
+    },
+    {
+      "word": "laws,",
+      "start": 8.16,
+      "end": 8.44,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 8.74,
+      "end": 9.04,
+      "match": "exact"
+    },
+    {
+      "word": "its",
+      "start": 9.04,
+      "end": 9.2,
+      "match": "exact"
+    },
+    {
+      "word": "engine",
+      "start": 9.2,
+      "end": 9.42,
+      "match": "exact"
+    },
+    {
+      "word": "room",
+      "start": 9.42,
+      "end": 9.66,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 9.66,
+      "end": 9.84,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 9.84,
+      "end": 9.92,
+      "match": "exact"
+    },
+    {
+      "word": "Transformer",
+      "start": 9.92,
+      "end": 10.3,
+      "match": "exact"
+    },
+    {
+      "word": "trained",
+      "start": 10.3,
+      "end": 10.74,
+      "match": "exact"
+    },
+    {
+      "word": "across",
+      "start": 10.74,
+      "end": 11.02,
+      "match": "exact"
+    },
+    {
+      "word": "thousands",
+      "start": 11.02,
+      "end": 11.5,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 11.5,
+      "end": 11.7,
+      "match": "exact"
+    },
+    {
+      "word": "GPUs.",
+      "start": 11.7,
+      "end": 12.24,
+      "match": "exact"
+    },
+    {
+      "word": "Everything",
+      "start": 12.76,
+      "end": 13.28,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 13.28,
+      "end": 13.48,
+      "match": "exact"
+    },
+    {
+      "word": "comes",
+      "start": 13.48,
+      "end": 13.66,
+      "match": "exact"
+    },
+    {
+      "word": "later,",
+      "start": 13.66,
+      "end": 13.96,
+      "match": "exact"
+    },
+    {
+      "word": "from",
+      "start": 14.06,
+      "end": 14.24,
+      "match": "exact"
+    },
+    {
+      "word": "instruction",
+      "start": 14.24,
+      "end": 14.62,
+      "match": "exact"
+    },
+    {
+      "word": "tuning",
+      "start": 14.62,
+      "end": 14.98,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 14.98,
+      "end": 15.22,
+      "match": "exact"
+    },
+    {
+      "word": "reinforcement",
+      "start": 15.22,
+      "end": 15.5,
+      "match": "exact"
+    },
+    {
+      "word": "learning,",
+      "start": 15.5,
+      "end": 15.98,
+      "match": "exact"
+    },
+    {
+      "word": "builds",
+      "start": 16.16,
+      "end": 16.62,
+      "match": "exact"
+    },
+    {
+      "word": "on",
+      "start": 16.62,
+      "end": 16.78,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 16.78,
+      "end": 16.86,
+      "match": "exact"
+    },
+    {
+      "word": "base",
+      "start": 16.86,
+      "end": 17.06,
+      "match": "exact"
+    },
+    {
+      "word": "model",
+      "start": 17.06,
+      "end": 17.3,
+      "match": "exact"
+    },
+    {
+      "word": "this",
+      "start": 17.3,
+      "end": 17.52,
+      "match": "exact"
+    },
+    {
+      "word": "process",
+      "start": 17.52,
+      "end": 17.76,
+      "match": "exact"
+    },
+    {
+      "word": "produces.",
+      "start": 17.76,
+      "end": 18.14,
+      "match": "exact"
+    },
+    {
+      "word": "Once",
+      "start": 18.58,
+      "end": 19.04,
+      "match": "exact"
+    },
+    {
+      "word": "you",
+      "start": 19.04,
+      "end": 19.14,
+      "match": "exact"
+    },
+    {
+      "word": "see",
+      "start": 19.14,
+      "end": 19.26,
+      "match": "exact"
+    },
+    {
+      "word": "those",
+      "start": 19.26,
+      "end": 19.42,
+      "match": "exact"
+    },
+    {
+      "word": "pieces,",
+      "start": 19.42,
+      "end": 19.7,
+      "match": "exact"
+    },
+    {
+      "word": "modern",
+      "start": 19.96,
+      "end": 20.42,
+      "match": "exact"
+    },
+    {
+      "word": "language",
+      "start": 20.42,
+      "end": 20.68,
+      "match": "exact"
+    },
+    {
+      "word": "models",
+      "start": 20.68,
+      "end": 20.94,
+      "match": "exact"
+    },
+    {
+      "word": "look",
+      "start": 20.94,
+      "end": 21.26,
+      "match": "exact"
+    },
+    {
+      "word": "less",
+      "start": 21.26,
+      "end": 21.46,
+      "match": "exact"
+    },
+    {
+      "word": "like",
+      "start": 21.46,
+      "end": 21.68,
+      "match": "exact"
+    },
+    {
+      "word": "magic",
+      "start": 21.68,
+      "end": 22.0,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 22.0,
+      "end": 22.26,
+      "match": "exact"
+    },
+    {
+      "word": "more",
+      "start": 22.26,
+      "end": 22.38,
+      "match": "exact"
+    },
+    {
+      "word": "like",
+      "start": 22.38,
+      "end": 22.56,
+      "match": "exact"
+    },
+    {
+      "word": "one",
+      "start": 22.56,
+      "end": 22.74,
+      "match": "exact"
+    },
+    {
+      "word": "very",
+      "start": 22.74,
+      "end": 23.04,
+      "match": "exact"
+    },
+    {
+      "word": "well-engineered",
+      "start": 23.04,
+      "end": 23.78,
+      "match": "exact"
+    },
+    {
+      "word": "prediction",
+      "start": 23.78,
+      "end": 23.98,
+      "match": "exact"
+    },
+    {
+      "word": "machine.",
+      "start": 23.98,
+      "end": 24.38,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "So",
+      "start": 0.0,
+      "end": 0.3
+    },
+    {
+      "word": "here's",
+      "start": 0.3,
+      "end": 0.54
+    },
+    {
+      "word": "the",
+      "start": 0.54,
+      "end": 0.64
+    },
+    {
+      "word": "whole",
+      "start": 0.64,
+      "end": 0.76
+    },
+    {
+      "word": "picture.",
+      "start": 0.76,
+      "end": 1.04
+    },
+    {
+      "word": "Pre",
+      "start": 1.24,
+      "end": 1.62
+    },
+    {
+      "word": "-training",
+      "start": 1.62,
+      "end": 1.98
+    },
+    {
+      "word": "is",
+      "start": 1.98,
+      "end": 2.18
+    },
+    {
+      "word": "a",
+      "start": 2.18,
+      "end": 2.28
+    },
+    {
+      "word": "compression",
+      "start": 2.28,
+      "end": 2.54
+    },
+    {
+      "word": "engine",
+      "start": 2.54,
+      "end": 2.9
+    },
+    {
+      "word": "built",
+      "start": 2.9,
+      "end": 3.26
+    },
+    {
+      "word": "on",
+      "start": 3.26,
+      "end": 3.46
+    },
+    {
+      "word": "Next",
+      "start": 3.46,
+      "end": 3.66
+    },
+    {
+      "word": "Token",
+      "start": 3.66,
+      "end": 3.96
+    },
+    {
+      "word": "prediction.",
+      "start": 3.96,
+      "end": 4.18
+    },
+    {
+      "word": "Its",
+      "start": 4.56,
+      "end": 5.08
+    },
+    {
+      "word": "fuel",
+      "start": 5.08,
+      "end": 5.36
+    },
+    {
+      "word": "is",
+      "start": 5.36,
+      "end": 5.5
+    },
+    {
+      "word": "carefully",
+      "start": 5.5,
+      "end": 5.8
+    },
+    {
+      "word": "filtered",
+      "start": 5.8,
+      "end": 6.14
+    },
+    {
+      "word": "data,",
+      "start": 6.14,
+      "end": 6.48
+    },
+    {
+      "word": "its",
+      "start": 6.7,
+      "end": 7.08
+    },
+    {
+      "word": "budget",
+      "start": 7.08,
+      "end": 7.4
+    },
+    {
+      "word": "is",
+      "start": 7.4,
+      "end": 7.54
+    },
+    {
+      "word": "set",
+      "start": 7.54,
+      "end": 7.72
+    },
+    {
+      "word": "by",
+      "start": 7.72,
+      "end": 7.84
+    },
+    {
+      "word": "scaling",
+      "start": 7.84,
+      "end": 8.16
+    },
+    {
+      "word": "laws,",
+      "start": 8.16,
+      "end": 8.44
+    },
+    {
+      "word": "and",
+      "start": 8.74,
+      "end": 9.04
+    },
+    {
+      "word": "its",
+      "start": 9.04,
+      "end": 9.2
+    },
+    {
+      "word": "engine",
+      "start": 9.2,
+      "end": 9.42
+    },
+    {
+      "word": "room",
+      "start": 9.42,
+      "end": 9.66
+    },
+    {
+      "word": "is",
+      "start": 9.66,
+      "end": 9.84
+    },
+    {
+      "word": "a",
+      "start": 9.84,
+      "end": 9.92
+    },
+    {
+      "word": "transformer",
+      "start": 9.92,
+      "end": 10.3
+    },
+    {
+      "word": "trained",
+      "start": 10.3,
+      "end": 10.74
+    },
+    {
+      "word": "across",
+      "start": 10.74,
+      "end": 11.02
+    },
+    {
+      "word": "thousands",
+      "start": 11.02,
+      "end": 11.5
+    },
+    {
+      "word": "of",
+      "start": 11.5,
+      "end": 11.7
+    },
+    {
+      "word": "GPUs.",
+      "start": 11.7,
+      "end": 12.24
+    },
+    {
+      "word": "Everything",
+      "start": 12.76,
+      "end": 13.28
+    },
+    {
+      "word": "that",
+      "start": 13.28,
+      "end": 13.48
+    },
+    {
+      "word": "comes",
+      "start": 13.48,
+      "end": 13.66
+    },
+    {
+      "word": "later,",
+      "start": 13.66,
+      "end": 13.96
+    },
+    {
+      "word": "from",
+      "start": 14.06,
+      "end": 14.24
+    },
+    {
+      "word": "instruction",
+      "start": 14.24,
+      "end": 14.62
+    },
+    {
+      "word": "tuning",
+      "start": 14.62,
+      "end": 14.98
+    },
+    {
+      "word": "to",
+      "start": 14.98,
+      "end": 15.22
+    },
+    {
+      "word": "reinforcement",
+      "start": 15.22,
+      "end": 15.5
+    },
+    {
+      "word": "learning,",
+      "start": 15.5,
+      "end": 15.98
+    },
+    {
+      "word": "builds",
+      "start": 16.16,
+      "end": 16.62
+    },
+    {
+      "word": "on",
+      "start": 16.62,
+      "end": 16.78
+    },
+    {
+      "word": "the",
+      "start": 16.78,
+      "end": 16.86
+    },
+    {
+      "word": "base",
+      "start": 16.86,
+      "end": 17.06
+    },
+    {
+      "word": "model",
+      "start": 17.06,
+      "end": 17.3
+    },
+    {
+      "word": "this",
+      "start": 17.3,
+      "end": 17.52
+    },
+    {
+      "word": "process",
+      "start": 17.52,
+      "end": 17.76
+    },
+    {
+      "word": "produces.",
+      "start": 17.76,
+      "end": 18.14
+    },
+    {
+      "word": "Once",
+      "start": 18.58,
+      "end": 19.04
+    },
+    {
+      "word": "you",
+      "start": 19.04,
+      "end": 19.14
+    },
+    {
+      "word": "see",
+      "start": 19.14,
+      "end": 19.26
+    },
+    {
+      "word": "those",
+      "start": 19.26,
+      "end": 19.42
+    },
+    {
+      "word": "pieces,",
+      "start": 19.42,
+      "end": 19.7
+    },
+    {
+      "word": "modern",
+      "start": 19.96,
+      "end": 20.42
+    },
+    {
+      "word": "language",
+      "start": 20.42,
+      "end": 20.68
+    },
+    {
+      "word": "models",
+      "start": 20.68,
+      "end": 20.94
+    },
+    {
+      "word": "look",
+      "start": 20.94,
+      "end": 21.26
+    },
+    {
+      "word": "less",
+      "start": 21.26,
+      "end": 21.46
+    },
+    {
+      "word": "like",
+      "start": 21.46,
+      "end": 21.68
+    },
+    {
+      "word": "magic",
+      "start": 21.68,
+      "end": 22.0
+    },
+    {
+      "word": "and",
+      "start": 22.0,
+      "end": 22.26
+    },
+    {
+      "word": "more",
+      "start": 22.26,
+      "end": 22.38
+    },
+    {
+      "word": "like",
+      "start": 22.38,
+      "end": 22.56
+    },
+    {
+      "word": "one",
+      "start": 22.56,
+      "end": 22.74
+    },
+    {
+      "word": "very",
+      "start": 22.74,
+      "end": 23.04
+    },
+    {
+      "word": "well",
+      "start": 23.04,
+      "end": 23.3
+    },
+    {
+      "word": "-engineered",
+      "start": 23.3,
+      "end": 23.78
+    },
+    {
+      "word": "prediction",
+      "start": 23.78,
+      "end": 23.98
+    },
+    {
+      "word": "machine.",
+      "start": 23.98,
+      "end": 24.38
+    }
+  ]
+}

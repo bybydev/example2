@@ -1,0 +1,884 @@
+{
+  "audio": "002.during-pretraining-the.mp3",
+  "paragraph": 2,
+  "text": "During pretraining, the model reads a sequence of tokens and tries to guess what comes next. At every step it outputs a probability for each token in its vocabulary, and the loss function rewards putting high probability on the actual next token. That is cross entropy. One sentence creates dozens of training examples, because each position is its own prediction problem. The labels are not written by humans. They are simply the next tokens in the text itself.",
+  "transcript": "During pre-training, the model reads a sequence of tokens and tries to guess what comes next. At every step, it outputs a probability for each token in its vocabulary, and the loss function rewards putting high probability on the actual next token. That is cross-entropy. One sentence creates dozens of training examples, because each position is its own prediction problem. The labels are not written by humans, they are simply the next tokens in the text itself.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 0
+    }
+  ],
+  "duration": 24.08,
+  "failed_words": 0,
+  "failures": [],
+  "extra_heard": [],
+  "words": [
+    {
+      "word": "During",
+      "start": 0.0,
+      "end": 0.32,
+      "match": "exact"
+    },
+    {
+      "word": "pretraining,",
+      "start": 0.32,
+      "end": 0.84,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 0.94,
+      "end": 1.16,
+      "match": "exact"
+    },
+    {
+      "word": "model",
+      "start": 1.16,
+      "end": 1.38,
+      "match": "exact"
+    },
+    {
+      "word": "reads",
+      "start": 1.38,
+      "end": 1.68,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 1.68,
+      "end": 1.86,
+      "match": "exact"
+    },
+    {
+      "word": "sequence",
+      "start": 1.86,
+      "end": 2.16,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 2.16,
+      "end": 2.34,
+      "match": "exact"
+    },
+    {
+      "word": "tokens",
+      "start": 2.34,
+      "end": 2.66,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 2.66,
+      "end": 2.94,
+      "match": "exact"
+    },
+    {
+      "word": "tries",
+      "start": 2.94,
+      "end": 3.12,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 3.12,
+      "end": 3.26,
+      "match": "exact"
+    },
+    {
+      "word": "guess",
+      "start": 3.26,
+      "end": 3.52,
+      "match": "exact"
+    },
+    {
+      "word": "what",
+      "start": 3.52,
+      "end": 3.74,
+      "match": "exact"
+    },
+    {
+      "word": "comes",
+      "start": 3.74,
+      "end": 3.94,
+      "match": "exact"
+    },
+    {
+      "word": "next.",
+      "start": 3.94,
+      "end": 4.24,
+      "match": "exact"
+    },
+    {
+      "word": "At",
+      "start": 4.46,
+      "end": 4.88,
+      "match": "exact"
+    },
+    {
+      "word": "every",
+      "start": 4.88,
+      "end": 5.08,
+      "match": "exact"
+    },
+    {
+      "word": "step",
+      "start": 5.08,
+      "end": 5.42,
+      "match": "exact"
+    },
+    {
+      "word": "it",
+      "start": 5.42,
+      "end": 5.54,
+      "match": "exact"
+    },
+    {
+      "word": "outputs",
+      "start": 5.54,
+      "end": 5.76,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 5.76,
+      "end": 5.92,
+      "match": "exact"
+    },
+    {
+      "word": "probability",
+      "start": 5.92,
+      "end": 6.22,
+      "match": "exact"
+    },
+    {
+      "word": "for",
+      "start": 6.22,
+      "end": 6.62,
+      "match": "exact"
+    },
+    {
+      "word": "each",
+      "start": 6.62,
+      "end": 6.82,
+      "match": "exact"
+    },
+    {
+      "word": "token",
+      "start": 6.82,
+      "end": 7.18,
+      "match": "exact"
+    },
+    {
+      "word": "in",
+      "start": 7.18,
+      "end": 7.36,
+      "match": "exact"
+    },
+    {
+      "word": "its",
+      "start": 7.36,
+      "end": 7.44,
+      "match": "exact"
+    },
+    {
+      "word": "vocabulary,",
+      "start": 7.44,
+      "end": 7.84,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 8.2,
+      "end": 8.5,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 8.5,
+      "end": 8.58,
+      "match": "exact"
+    },
+    {
+      "word": "loss",
+      "start": 8.58,
+      "end": 8.8,
+      "match": "exact"
+    },
+    {
+      "word": "function",
+      "start": 8.8,
+      "end": 9.1,
+      "match": "exact"
+    },
+    {
+      "word": "rewards",
+      "start": 9.1,
+      "end": 9.52,
+      "match": "exact"
+    },
+    {
+      "word": "putting",
+      "start": 9.52,
+      "end": 9.92,
+      "match": "exact"
+    },
+    {
+      "word": "high",
+      "start": 9.92,
+      "end": 10.16,
+      "match": "exact"
+    },
+    {
+      "word": "probability",
+      "start": 10.16,
+      "end": 10.56,
+      "match": "exact"
+    },
+    {
+      "word": "on",
+      "start": 10.56,
+      "end": 11.0,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 11.0,
+      "end": 11.1,
+      "match": "exact"
+    },
+    {
+      "word": "actual",
+      "start": 11.1,
+      "end": 11.42,
+      "match": "exact"
+    },
+    {
+      "word": "next",
+      "start": 11.42,
+      "end": 11.68,
+      "match": "exact"
+    },
+    {
+      "word": "token.",
+      "start": 11.68,
+      "end": 11.98,
+      "match": "exact"
+    },
+    {
+      "word": "That",
+      "start": 12.2,
+      "end": 12.74,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 12.74,
+      "end": 13.0,
+      "match": "exact"
+    },
+    {
+      "word": "cross",
+      "start": 13.0,
+      "end": 13.4,
+      "match": "exact"
+    },
+    {
+      "word": "entropy.",
+      "start": 13.4,
+      "end": 13.74,
+      "match": "exact"
+    },
+    {
+      "word": "One",
+      "start": 13.96,
+      "end": 14.5,
+      "match": "exact"
+    },
+    {
+      "word": "sentence",
+      "start": 14.5,
+      "end": 14.78,
+      "match": "exact"
+    },
+    {
+      "word": "creates",
+      "start": 14.78,
+      "end": 15.16,
+      "match": "exact"
+    },
+    {
+      "word": "dozens",
+      "start": 15.16,
+      "end": 15.62,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 15.62,
+      "end": 15.9,
+      "match": "exact"
+    },
+    {
+      "word": "training",
+      "start": 15.9,
+      "end": 16.08,
+      "match": "exact"
+    },
+    {
+      "word": "examples,",
+      "start": 16.08,
+      "end": 16.5,
+      "match": "exact"
+    },
+    {
+      "word": "because",
+      "start": 16.7,
+      "end": 17.1,
+      "match": "exact"
+    },
+    {
+      "word": "each",
+      "start": 17.1,
+      "end": 17.36,
+      "match": "exact"
+    },
+    {
+      "word": "position",
+      "start": 17.36,
+      "end": 17.72,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 17.72,
+      "end": 18.08,
+      "match": "exact"
+    },
+    {
+      "word": "its",
+      "start": 18.08,
+      "end": 18.22,
+      "match": "exact"
+    },
+    {
+      "word": "own",
+      "start": 18.22,
+      "end": 18.42,
+      "match": "exact"
+    },
+    {
+      "word": "prediction",
+      "start": 18.42,
+      "end": 18.78,
+      "match": "exact"
+    },
+    {
+      "word": "problem.",
+      "start": 18.78,
+      "end": 19.14,
+      "match": "exact"
+    },
+    {
+      "word": "The",
+      "start": 19.46,
+      "end": 19.86,
+      "match": "exact"
+    },
+    {
+      "word": "labels",
+      "start": 19.86,
+      "end": 20.14,
+      "match": "exact"
+    },
+    {
+      "word": "are",
+      "start": 20.14,
+      "end": 20.32,
+      "match": "exact"
+    },
+    {
+      "word": "not",
+      "start": 20.32,
+      "end": 20.46,
+      "match": "exact"
+    },
+    {
+      "word": "written",
+      "start": 20.46,
+      "end": 20.66,
+      "match": "exact"
+    },
+    {
+      "word": "by",
+      "start": 20.66,
+      "end": 20.82,
+      "match": "exact"
+    },
+    {
+      "word": "humans.",
+      "start": 20.82,
+      "end": 21.12,
+      "match": "exact"
+    },
+    {
+      "word": "They",
+      "start": 21.28,
+      "end": 21.52,
+      "match": "exact"
+    },
+    {
+      "word": "are",
+      "start": 21.52,
+      "end": 21.62,
+      "match": "exact"
+    },
+    {
+      "word": "simply",
+      "start": 21.62,
+      "end": 21.9,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 21.9,
+      "end": 22.14,
+      "match": "exact"
+    },
+    {
+      "word": "next",
+      "start": 22.14,
+      "end": 22.3,
+      "match": "exact"
+    },
+    {
+      "word": "tokens",
+      "start": 22.3,
+      "end": 22.7,
+      "match": "exact"
+    },
+    {
+      "word": "in",
+      "start": 22.7,
+      "end": 22.94,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 22.94,
+      "end": 23.02,
+      "match": "exact"
+    },
+    {
+      "word": "text",
+      "start": 23.02,
+      "end": 23.22,
+      "match": "exact"
+    },
+    {
+      "word": "itself.",
+      "start": 23.22,
+      "end": 23.5,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "During",
+      "start": 0.0,
+      "end": 0.32
+    },
+    {
+      "word": "pre",
+      "start": 0.32,
+      "end": 0.48
+    },
+    {
+      "word": "-training,",
+      "start": 0.48,
+      "end": 0.84
+    },
+    {
+      "word": "the",
+      "start": 0.94,
+      "end": 1.16
+    },
+    {
+      "word": "model",
+      "start": 1.16,
+      "end": 1.38
+    },
+    {
+      "word": "reads",
+      "start": 1.38,
+      "end": 1.68
+    },
+    {
+      "word": "a",
+      "start": 1.68,
+      "end": 1.86
+    },
+    {
+      "word": "sequence",
+      "start": 1.86,
+      "end": 2.16
+    },
+    {
+      "word": "of",
+      "start": 2.16,
+      "end": 2.34
+    },
+    {
+      "word": "tokens",
+      "start": 2.34,
+      "end": 2.66
+    },
+    {
+      "word": "and",
+      "start": 2.66,
+      "end": 2.94
+    },
+    {
+      "word": "tries",
+      "start": 2.94,
+      "end": 3.12
+    },
+    {
+      "word": "to",
+      "start": 3.12,
+      "end": 3.26
+    },
+    {
+      "word": "guess",
+      "start": 3.26,
+      "end": 3.52
+    },
+    {
+      "word": "what",
+      "start": 3.52,
+      "end": 3.74
+    },
+    {
+      "word": "comes",
+      "start": 3.74,
+      "end": 3.94
+    },
+    {
+      "word": "next.",
+      "start": 3.94,
+      "end": 4.24
+    },
+    {
+      "word": "At",
+      "start": 4.46,
+      "end": 4.88
+    },
+    {
+      "word": "every",
+      "start": 4.88,
+      "end": 5.08
+    },
+    {
+      "word": "step,",
+      "start": 5.08,
+      "end": 5.42
+    },
+    {
+      "word": "it",
+      "start": 5.42,
+      "end": 5.54
+    },
+    {
+      "word": "outputs",
+      "start": 5.54,
+      "end": 5.76
+    },
+    {
+      "word": "a",
+      "start": 5.76,
+      "end": 5.92
+    },
+    {
+      "word": "probability",
+      "start": 5.92,
+      "end": 6.22
+    },
+    {
+      "word": "for",
+      "start": 6.22,
+      "end": 6.62
+    },
+    {
+      "word": "each",
+      "start": 6.62,
+      "end": 6.82
+    },
+    {
+      "word": "token",
+      "start": 6.82,
+      "end": 7.18
+    },
+    {
+      "word": "in",
+      "start": 7.18,
+      "end": 7.36
+    },
+    {
+      "word": "its",
+      "start": 7.36,
+      "end": 7.44
+    },
+    {
+      "word": "vocabulary,",
+      "start": 7.44,
+      "end": 7.84
+    },
+    {
+      "word": "and",
+      "start": 8.2,
+      "end": 8.5
+    },
+    {
+      "word": "the",
+      "start": 8.5,
+      "end": 8.58
+    },
+    {
+      "word": "loss",
+      "start": 8.58,
+      "end": 8.8
+    },
+    {
+      "word": "function",
+      "start": 8.8,
+      "end": 9.1
+    },
+    {
+      "word": "rewards",
+      "start": 9.1,
+      "end": 9.52
+    },
+    {
+      "word": "putting",
+      "start": 9.52,
+      "end": 9.92
+    },
+    {
+      "word": "high",
+      "start": 9.92,
+      "end": 10.16
+    },
+    {
+      "word": "probability",
+      "start": 10.16,
+      "end": 10.56
+    },
+    {
+      "word": "on",
+      "start": 10.56,
+      "end": 11.0
+    },
+    {
+      "word": "the",
+      "start": 11.0,
+      "end": 11.1
+    },
+    {
+      "word": "actual",
+      "start": 11.1,
+      "end": 11.42
+    },
+    {
+      "word": "next",
+      "start": 11.42,
+      "end": 11.68
+    },
+    {
+      "word": "token.",
+      "start": 11.68,
+      "end": 11.98
+    },
+    {
+      "word": "That",
+      "start": 12.2,
+      "end": 12.74
+    },
+    {
+      "word": "is",
+      "start": 12.74,
+      "end": 13.0
+    },
+    {
+      "word": "cross",
+      "start": 13.0,
+      "end": 13.4
+    },
+    {
+      "word": "-entropy.",
+      "start": 13.4,
+      "end": 13.74
+    },
+    {
+      "word": "One",
+      "start": 13.96,
+      "end": 14.5
+    },
+    {
+      "word": "sentence",
+      "start": 14.5,
+      "end": 14.78
+    },
+    {
+      "word": "creates",
+      "start": 14.78,
+      "end": 15.16
+    },
+    {
+      "word": "dozens",
+      "start": 15.16,
+      "end": 15.62
+    },
+    {
+      "word": "of",
+      "start": 15.62,
+      "end": 15.9
+    },
+    {
+      "word": "training",
+      "start": 15.9,
+      "end": 16.08
+    },
+    {
+      "word": "examples,",
+      "start": 16.08,
+      "end": 16.5
+    },
+    {
+      "word": "because",
+      "start": 16.7,
+      "end": 17.1
+    },
+    {
+      "word": "each",
+      "start": 17.1,
+      "end": 17.36
+    },
+    {
+      "word": "position",
+      "start": 17.36,
+      "end": 17.72
+    },
+    {
+      "word": "is",
+      "start": 17.72,
+      "end": 18.08
+    },
+    {
+      "word": "its",
+      "start": 18.08,
+      "end": 18.22
+    },
+    {
+      "word": "own",
+      "start": 18.22,
+      "end": 18.42
+    },
+    {
+      "word": "prediction",
+      "start": 18.42,
+      "end": 18.78
+    },
+    {
+      "word": "problem.",
+      "start": 18.78,
+      "end": 19.14
+    },
+    {
+      "word": "The",
+      "start": 19.46,
+      "end": 19.86
+    },
+    {
+      "word": "labels",
+      "start": 19.86,
+      "end": 20.14
+    },
+    {
+      "word": "are",
+      "start": 20.14,
+      "end": 20.32
+    },
+    {
+      "word": "not",
+      "start": 20.32,
+      "end": 20.46
+    },
+    {
+      "word": "written",
+      "start": 20.46,
+      "end": 20.66
+    },
+    {
+      "word": "by",
+      "start": 20.66,
+      "end": 20.82
+    },
+    {
+      "word": "humans,",
+      "start": 20.82,
+      "end": 21.12
+    },
+    {
+      "word": "they",
+      "start": 21.28,
+      "end": 21.52
+    },
+    {
+      "word": "are",
+      "start": 21.52,
+      "end": 21.62
+    },
+    {
+      "word": "simply",
+      "start": 21.62,
+      "end": 21.9
+    },
+    {
+      "word": "the",
+      "start": 21.9,
+      "end": 22.14
+    },
+    {
+      "word": "next",
+      "start": 22.14,
+      "end": 22.3
+    },
+    {
+      "word": "tokens",
+      "start": 22.3,
+      "end": 22.7
+    },
+    {
+      "word": "in",
+      "start": 22.7,
+      "end": 22.94
+    },
+    {
+      "word": "the",
+      "start": 22.94,
+      "end": 23.02
+    },
+    {
+      "word": "text",
+      "start": 23.02,
+      "end": 23.22
+    },
+    {
+      "word": "itself.",
+      "start": 23.22,
+      "end": 23.5
+    }
+  ]
+}

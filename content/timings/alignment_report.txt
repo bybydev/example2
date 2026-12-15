@@ -1,7 +1,23 @@
 RESULT: PASS
-Words: 64   Failed: 1 (1.56%)   Limit: 40 total, 25% per file
+Words: 977   Failed: 10 (1.02%)   Limit: 40 total, 25% per file
 
-001.welcome-to-this.mp3: 0/13 failed   [large-v3 (0 failed)]
-002.here-is-the.mp3: 0/27 failed   [large-v3 (0 failed)]
-003.if-this-helped.mp3: 1/24 failed   [large-v3 (1 failed)]
+001.every-frontier-language.mp3: 0/86 failed   [large-v3 (0 failed)]
+002.during-pretraining-the.mp3: 0/78 failed   [large-v3 (0 failed)]
+003.that-predictor-is.mp3: 0/89 failed   [large-v3 (0 failed)]
+004.scale-alone-is.mp3: 1/89 failed   [large-v3 (1 failed)]
+    word #64 "Llama" @ 23.38s: heard "Lama"
+005.the-payoff-is.mp3: 2/76 failed   [large-v3 (2 failed)]
+    word #24 "FineWeb-Edu," @ 9.60s: heard "FineWeb Edge U2,"
+    word #60 "pretraining," @ 22.48s: heard "free training,"
+006.before-spending-millions.mp3: 0/91 failed   [large-v3 (0 failed)]
+007.chinchilla-implies-about.mp3: 2/90 failed   [large-v3 (2 failed)]
+    words #15-16 (2) "Llama 3's" @ 6.10s: heard "Lama3's"
+008.at-the-model.mp3: 1/91 failed   [large-v3 (1 failed)]
+    word #40 "DeepSeek-V3," @ 11.36s: heard "DeepSeq B3,"
+009.scale-is-where.mp3: 1/86 failed   [large-v3 (1 failed)]
+    word #60 "Llama" @ 22.34s: heard "Lama"
+010.once-pretraining-finishes.mp3: 0/99 failed   [large-v3 (0 failed)]
+011.so-here-is.mp3: 2/78 failed   [large-v3 (2 failed)]
+    words #1-2 (2) "here is" @ 0.30s: heard "here's"
+012.if-this-helped.mp3: 1/24 failed   [large-v3 (1 failed)]
     word #7 "Spokio" @ 2.32s: heard "Spokeo"
