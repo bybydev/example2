@@ -504,13 +504,13 @@ export const PpoLeashChapter: React.FC<ChapterComponentProps> = ({ chapter, clip
           {frame >= loopCue ? (
             <div
               style={{
+                ...pop(loopCue + 12),
                 position: "absolute",
                 left: updateLabelPos.x - 92,
                 top: updateLabelPos.y - 24,
                 width: 184,
                 display: "flex",
                 justifyContent: "center",
-                ...pop(loopCue + 12),
               }}
             >
               <span
@@ -987,13 +987,13 @@ export const PpoLeashChapter: React.FC<ChapterComponentProps> = ({ chapter, clip
           {frame >= leashCue ? (
             <div
               style={{
+                ...pop(leashCue + 14),
                 position: "absolute",
                 left: 0,
                 top: 280,
                 width: 1760,
                 display: "flex",
                 justifyContent: "center",
-                ...pop(leashCue + 14),
               }}
             >
               <span

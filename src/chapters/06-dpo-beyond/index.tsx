@@ -1191,13 +1191,13 @@ export const DpoBeyondChapter: React.FC<ChapterComponentProps> = ({ chapter, cli
                       {frame >= reasoningCue ? (
                         <div
                           style={{
+                            ...pop(reasoningCue),
                             position: "absolute",
                             left: 14,
                             top: 228,
                             width: 444,
                             display: "flex",
                             justifyContent: "center",
-                            ...pop(reasoningCue),
                           }}
                         >
                           <span

@@ -585,13 +585,13 @@ export const HookChapter: React.FC<ChapterComponentProps> = ({ chapter, clips })
               {frame >= earnCue ? (
                 <div
                   style={{
+                    ...pop(earnCue),
                     position: "absolute",
                     left: 1356,
                     top: 780,
                     width: 200,
                     display: "flex",
                     justifyContent: "center",
-                    ...pop(earnCue),
                   }}
                 >
                   <Pill tone="emerald" size="sm" style={{ fontSize: 17 }}>

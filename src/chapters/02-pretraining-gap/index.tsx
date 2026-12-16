@@ -231,7 +231,7 @@ export const PretrainingGapChapter: React.FC<ChapterComponentProps> = ({ chapter
               <span style={{ fontSize: 18, color: TOKENS.colors.textSecondary }}>next-token predictor</span>
             </div>
             {frame >= oceanCue ? (
-              <div style={{ position: "absolute", left: 0, top: -42, width: 380, display: "flex", justifyContent: "center", ...pop(oceanCue) }}>
+              <div style={{ ...pop(oceanCue), position: "absolute", left: 0, top: -42, width: 380, display: "flex", justifyContent: "center" }}>
                 <Pill tone="cyan" size="sm" style={{ fontSize: 15 }}>
                   trained on an ocean of text
                 </Pill>
