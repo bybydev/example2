@@ -1,0 +1,1027 @@
+{
+  "audio": "009.so-how-do.mp3",
+  "paragraph": 9,
+  "text": "So how do you keep the optimization honest? Three levers. First, the K L leash limits how far the policy can wander, which is why its strength matters so much. Second, keep refreshing the preference data so the reward model sees the policy's newest tricks, an iterated online loop. Third, mix pretraining gradients back into the updates. That last trick fixed a problem called the alignment tax. After this kind of tuning, models had quietly gotten worse at some standard benchmarks, and mixing pretraining back in recovered most of that loss.",
+  "transcript": "So how do you keep the optimization honest? Three levers. First, the KL leash limits how far the policy can wander, which is why its strength matters so much. Second, keep refreshing the preference data so the reward model sees the policy's newest tricks, an iterated online loop. Third, mix pre-training gradients back into the updates. That last trick fixed a problem called the alignment tax. After this kind of tuning, models had quietly gotten worse at some standard benchmarks, and mixing pre-training back in recovered most of that loss.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 0
+    }
+  ],
+  "duration": 27.92,
+  "failed_words": 0,
+  "failures": [],
+  "extra_heard": [],
+  "words": [
+    {
+      "word": "So",
+      "start": 0.0,
+      "end": 0.3,
+      "match": "exact"
+    },
+    {
+      "word": "how",
+      "start": 0.3,
+      "end": 0.4,
+      "match": "exact"
+    },
+    {
+      "word": "do",
+      "start": 0.4,
+      "end": 0.52,
+      "match": "exact"
+    },
+    {
+      "word": "you",
+      "start": 0.52,
+      "end": 0.58,
+      "match": "exact"
+    },
+    {
+      "word": "keep",
+      "start": 0.58,
+      "end": 0.78,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 0.78,
+      "end": 0.86,
+      "match": "exact"
+    },
+    {
+      "word": "optimization",
+      "start": 0.86,
+      "end": 1.18,
+      "match": "exact"
+    },
+    {
+      "word": "honest?",
+      "start": 1.18,
+      "end": 1.66,
+      "match": "exact"
+    },
+    {
+      "word": "Three",
+      "start": 2.16,
+      "end": 2.68,
+      "match": "exact"
+    },
+    {
+      "word": "levers.",
+      "start": 2.68,
+      "end": 2.92,
+      "match": "exact"
+    },
+    {
+      "word": "First,",
+      "start": 3.38,
+      "end": 3.9,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 4.1,
+      "end": 4.24,
+      "match": "exact"
+    },
+    {
+      "word": "K",
+      "start": 4.24,
+      "end": 4.39,
+      "match": "exact"
+    },
+    {
+      "word": "L",
+      "start": 4.39,
+      "end": 4.54,
+      "match": "exact"
+    },
+    {
+      "word": "leash",
+      "start": 4.54,
+      "end": 4.82,
+      "match": "exact"
+    },
+    {
+      "word": "limits",
+      "start": 4.82,
+      "end": 5.12,
+      "match": "exact"
+    },
+    {
+      "word": "how",
+      "start": 5.12,
+      "end": 5.34,
+      "match": "exact"
+    },
+    {
+      "word": "far",
+      "start": 5.34,
+      "end": 5.58,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 5.58,
+      "end": 5.74,
+      "match": "exact"
+    },
+    {
+      "word": "policy",
+      "start": 5.74,
+      "end": 6.02,
+      "match": "exact"
+    },
+    {
+      "word": "can",
+      "start": 6.02,
+      "end": 6.22,
+      "match": "exact"
+    },
+    {
+      "word": "wander,",
+      "start": 6.22,
+      "end": 6.54,
+      "match": "exact"
+    },
+    {
+      "word": "which",
+      "start": 6.66,
+      "end": 6.96,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 6.96,
+      "end": 7.06,
+      "match": "exact"
+    },
+    {
+      "word": "why",
+      "start": 7.06,
+      "end": 7.2,
+      "match": "exact"
+    },
+    {
+      "word": "its",
+      "start": 7.2,
+      "end": 7.36,
+      "match": "exact"
+    },
+    {
+      "word": "strength",
+      "start": 7.36,
+      "end": 7.64,
+      "match": "exact"
+    },
+    {
+      "word": "matters",
+      "start": 7.64,
+      "end": 7.94,
+      "match": "exact"
+    },
+    {
+      "word": "so",
+      "start": 7.94,
+      "end": 8.16,
+      "match": "exact"
+    },
+    {
+      "word": "much.",
+      "start": 8.16,
+      "end": 8.4,
+      "match": "exact"
+    },
+    {
+      "word": "Second,",
+      "start": 8.68,
+      "end": 9.12,
+      "match": "exact"
+    },
+    {
+      "word": "keep",
+      "start": 9.36,
+      "end": 9.62,
+      "match": "exact"
+    },
+    {
+      "word": "refreshing",
+      "start": 9.62,
+      "end": 9.96,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 9.96,
+      "end": 10.22,
+      "match": "exact"
+    },
+    {
+      "word": "preference",
+      "start": 10.22,
+      "end": 10.46,
+      "match": "exact"
+    },
+    {
+      "word": "data",
+      "start": 10.46,
+      "end": 10.76,
+      "match": "exact"
+    },
+    {
+      "word": "so",
+      "start": 10.76,
+      "end": 11.06,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 11.06,
+      "end": 11.2,
+      "match": "exact"
+    },
+    {
+      "word": "reward",
+      "start": 11.2,
+      "end": 11.44,
+      "match": "exact"
+    },
+    {
+      "word": "model",
+      "start": 11.44,
+      "end": 11.74,
+      "match": "exact"
+    },
+    {
+      "word": "sees",
+      "start": 11.74,
+      "end": 12.0,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 12.0,
+      "end": 12.14,
+      "match": "exact"
+    },
+    {
+      "word": "policy's",
+      "start": 12.14,
+      "end": 12.62,
+      "match": "exact"
+    },
+    {
+      "word": "newest",
+      "start": 12.62,
+      "end": 12.82,
+      "match": "exact"
+    },
+    {
+      "word": "tricks,",
+      "start": 12.82,
+      "end": 13.22,
+      "match": "exact"
+    },
+    {
+      "word": "an",
+      "start": 13.38,
+      "end": 13.66,
+      "match": "exact"
+    },
+    {
+      "word": "iterated",
+      "start": 13.66,
+      "end": 14.08,
+      "match": "exact"
+    },
+    {
+      "word": "online",
+      "start": 14.08,
+      "end": 14.3,
+      "match": "exact"
+    },
+    {
+      "word": "loop.",
+      "start": 14.3,
+      "end": 14.66,
+      "match": "exact"
+    },
+    {
+      "word": "Third,",
+      "start": 15.0,
+      "end": 15.52,
+      "match": "exact"
+    },
+    {
+      "word": "mix",
+      "start": 15.72,
+      "end": 16.04,
+      "match": "exact"
+    },
+    {
+      "word": "pretraining",
+      "start": 16.04,
+      "end": 16.58,
+      "match": "exact"
+    },
+    {
+      "word": "gradients",
+      "start": 16.58,
+      "end": 16.94,
+      "match": "exact"
+    },
+    {
+      "word": "back",
+      "start": 16.94,
+      "end": 17.16,
+      "match": "exact"
+    },
+    {
+      "word": "into",
+      "start": 17.16,
+      "end": 17.34,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 17.34,
+      "end": 17.46,
+      "match": "exact"
+    },
+    {
+      "word": "updates.",
+      "start": 17.46,
+      "end": 17.78,
+      "match": "exact"
+    },
+    {
+      "word": "That",
+      "start": 18.06,
+      "end": 18.54,
+      "match": "exact"
+    },
+    {
+      "word": "last",
+      "start": 18.54,
+      "end": 18.78,
+      "match": "exact"
+    },
+    {
+      "word": "trick",
+      "start": 18.78,
+      "end": 19.06,
+      "match": "exact"
+    },
+    {
+      "word": "fixed",
+      "start": 19.06,
+      "end": 19.34,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 19.34,
+      "end": 19.46,
+      "match": "exact"
+    },
+    {
+      "word": "problem",
+      "start": 19.46,
+      "end": 19.72,
+      "match": "exact"
+    },
+    {
+      "word": "called",
+      "start": 19.72,
+      "end": 19.96,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 19.96,
+      "end": 20.08,
+      "match": "exact"
+    },
+    {
+      "word": "alignment",
+      "start": 20.08,
+      "end": 20.36,
+      "match": "exact"
+    },
+    {
+      "word": "tax.",
+      "start": 20.36,
+      "end": 20.68,
+      "match": "exact"
+    },
+    {
+      "word": "After",
+      "start": 20.98,
+      "end": 21.5,
+      "match": "exact"
+    },
+    {
+      "word": "this",
+      "start": 21.5,
+      "end": 21.68,
+      "match": "exact"
+    },
+    {
+      "word": "kind",
+      "start": 21.68,
+      "end": 21.84,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 21.84,
+      "end": 21.94,
+      "match": "exact"
+    },
+    {
+      "word": "tuning,",
+      "start": 21.94,
+      "end": 22.14,
+      "match": "exact"
+    },
+    {
+      "word": "models",
+      "start": 22.34,
+      "end": 22.7,
+      "match": "exact"
+    },
+    {
+      "word": "had",
+      "start": 22.7,
+      "end": 22.82,
+      "match": "exact"
+    },
+    {
+      "word": "quietly",
+      "start": 22.82,
+      "end": 23.12,
+      "match": "exact"
+    },
+    {
+      "word": "gotten",
+      "start": 23.12,
+      "end": 23.38,
+      "match": "exact"
+    },
+    {
+      "word": "worse",
+      "start": 23.38,
+      "end": 23.7,
+      "match": "exact"
+    },
+    {
+      "word": "at",
+      "start": 23.7,
+      "end": 23.86,
+      "match": "exact"
+    },
+    {
+      "word": "some",
+      "start": 23.86,
+      "end": 23.96,
+      "match": "exact"
+    },
+    {
+      "word": "standard",
+      "start": 23.96,
+      "end": 24.28,
+      "match": "exact"
+    },
+    {
+      "word": "benchmarks,",
+      "start": 24.28,
+      "end": 24.62,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 24.92,
+      "end": 25.22,
+      "match": "exact"
+    },
+    {
+      "word": "mixing",
+      "start": 25.22,
+      "end": 25.44,
+      "match": "exact"
+    },
+    {
+      "word": "pretraining",
+      "start": 25.44,
+      "end": 25.96,
+      "match": "exact"
+    },
+    {
+      "word": "back",
+      "start": 25.96,
+      "end": 26.1,
+      "match": "exact"
+    },
+    {
+      "word": "in",
+      "start": 26.1,
+      "end": 26.26,
+      "match": "exact"
+    },
+    {
+      "word": "recovered",
+      "start": 26.26,
+      "end": 26.54,
+      "match": "exact"
+    },
+    {
+      "word": "most",
+      "start": 26.54,
+      "end": 26.9,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 26.9,
+      "end": 27.1,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 27.1,
+      "end": 27.22,
+      "match": "exact"
+    },
+    {
+      "word": "loss.",
+      "start": 27.22,
+      "end": 27.42,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "So",
+      "start": 0.0,
+      "end": 0.3
+    },
+    {
+      "word": "how",
+      "start": 0.3,
+      "end": 0.4
+    },
+    {
+      "word": "do",
+      "start": 0.4,
+      "end": 0.52
+    },
+    {
+      "word": "you",
+      "start": 0.52,
+      "end": 0.58
+    },
+    {
+      "word": "keep",
+      "start": 0.58,
+      "end": 0.78
+    },
+    {
+      "word": "the",
+      "start": 0.78,
+      "end": 0.86
+    },
+    {
+      "word": "optimization",
+      "start": 0.86,
+      "end": 1.18
+    },
+    {
+      "word": "honest?",
+      "start": 1.18,
+      "end": 1.66
+    },
+    {
+      "word": "Three",
+      "start": 2.16,
+      "end": 2.68
+    },
+    {
+      "word": "levers.",
+      "start": 2.68,
+      "end": 2.92
+    },
+    {
+      "word": "First,",
+      "start": 3.38,
+      "end": 3.9
+    },
+    {
+      "word": "the",
+      "start": 4.1,
+      "end": 4.24
+    },
+    {
+      "word": "KL",
+      "start": 4.24,
+      "end": 4.54
+    },
+    {
+      "word": "leash",
+      "start": 4.54,
+      "end": 4.82
+    },
+    {
+      "word": "limits",
+      "start": 4.82,
+      "end": 5.12
+    },
+    {
+      "word": "how",
+      "start": 5.12,
+      "end": 5.34
+    },
+    {
+      "word": "far",
+      "start": 5.34,
+      "end": 5.58
+    },
+    {
+      "word": "the",
+      "start": 5.58,
+      "end": 5.74
+    },
+    {
+      "word": "policy",
+      "start": 5.74,
+      "end": 6.02
+    },
+    {
+      "word": "can",
+      "start": 6.02,
+      "end": 6.22
+    },
+    {
+      "word": "wander,",
+      "start": 6.22,
+      "end": 6.54
+    },
+    {
+      "word": "which",
+      "start": 6.66,
+      "end": 6.96
+    },
+    {
+      "word": "is",
+      "start": 6.96,
+      "end": 7.06
+    },
+    {
+      "word": "why",
+      "start": 7.06,
+      "end": 7.2
+    },
+    {
+      "word": "its",
+      "start": 7.2,
+      "end": 7.36
+    },
+    {
+      "word": "strength",
+      "start": 7.36,
+      "end": 7.64
+    },
+    {
+      "word": "matters",
+      "start": 7.64,
+      "end": 7.94
+    },
+    {
+      "word": "so",
+      "start": 7.94,
+      "end": 8.16
+    },
+    {
+      "word": "much.",
+      "start": 8.16,
+      "end": 8.4
+    },
+    {
+      "word": "Second,",
+      "start": 8.68,
+      "end": 9.12
+    },
+    {
+      "word": "keep",
+      "start": 9.36,
+      "end": 9.62
+    },
+    {
+      "word": "refreshing",
+      "start": 9.62,
+      "end": 9.96
+    },
+    {
+      "word": "the",
+      "start": 9.96,
+      "end": 10.22
+    },
+    {
+      "word": "preference",
+      "start": 10.22,
+      "end": 10.46
+    },
+    {
+      "word": "data",
+      "start": 10.46,
+      "end": 10.76
+    },
+    {
+      "word": "so",
+      "start": 10.76,
+      "end": 11.06
+    },
+    {
+      "word": "the",
+      "start": 11.06,
+      "end": 11.2
+    },
+    {
+      "word": "reward",
+      "start": 11.2,
+      "end": 11.44
+    },
+    {
+      "word": "model",
+      "start": 11.44,
+      "end": 11.74
+    },
+    {
+      "word": "sees",
+      "start": 11.74,
+      "end": 12.0
+    },
+    {
+      "word": "the",
+      "start": 12.0,
+      "end": 12.14
+    },
+    {
+      "word": "policy's",
+      "start": 12.14,
+      "end": 12.62
+    },
+    {
+      "word": "newest",
+      "start": 12.62,
+      "end": 12.82
+    },
+    {
+      "word": "tricks,",
+      "start": 12.82,
+      "end": 13.22
+    },
+    {
+      "word": "an",
+      "start": 13.38,
+      "end": 13.66
+    },
+    {
+      "word": "iterated",
+      "start": 13.66,
+      "end": 14.08
+    },
+    {
+      "word": "online",
+      "start": 14.08,
+      "end": 14.3
+    },
+    {
+      "word": "loop.",
+      "start": 14.3,
+      "end": 14.66
+    },
+    {
+      "word": "Third,",
+      "start": 15.0,
+      "end": 15.52
+    },
+    {
+      "word": "mix",
+      "start": 15.72,
+      "end": 16.04
+    },
+    {
+      "word": "pre",
+      "start": 16.04,
+      "end": 16.3
+    },
+    {
+      "word": "-training",
+      "start": 16.3,
+      "end": 16.58
+    },
+    {
+      "word": "gradients",
+      "start": 16.58,
+      "end": 16.94
+    },
+    {
+      "word": "back",
+      "start": 16.94,
+      "end": 17.16
+    },
+    {
+      "word": "into",
+      "start": 17.16,
+      "end": 17.34
+    },
+    {
+      "word": "the",
+      "start": 17.34,
+      "end": 17.46
+    },
+    {
+      "word": "updates.",
+      "start": 17.46,
+      "end": 17.78
+    },
+    {
+      "word": "That",
+      "start": 18.06,
+      "end": 18.54
+    },
+    {
+      "word": "last",
+      "start": 18.54,
+      "end": 18.78
+    },
+    {
+      "word": "trick",
+      "start": 18.78,
+      "end": 19.06
+    },
+    {
+      "word": "fixed",
+      "start": 19.06,
+      "end": 19.34
+    },
+    {
+      "word": "a",
+      "start": 19.34,
+      "end": 19.46
+    },
+    {
+      "word": "problem",
+      "start": 19.46,
+      "end": 19.72
+    },
+    {
+      "word": "called",
+      "start": 19.72,
+      "end": 19.96
+    },
+    {
+      "word": "the",
+      "start": 19.96,
+      "end": 20.08
+    },
+    {
+      "word": "alignment",
+      "start": 20.08,
+      "end": 20.36
+    },
+    {
+      "word": "tax.",
+      "start": 20.36,
+      "end": 20.68
+    },
+    {
+      "word": "After",
+      "start": 20.98,
+      "end": 21.5
+    },
+    {
+      "word": "this",
+      "start": 21.5,
+      "end": 21.68
+    },
+    {
+      "word": "kind",
+      "start": 21.68,
+      "end": 21.84
+    },
+    {
+      "word": "of",
+      "start": 21.84,
+      "end": 21.94
+    },
+    {
+      "word": "tuning,",
+      "start": 21.94,
+      "end": 22.14
+    },
+    {
+      "word": "models",
+      "start": 22.34,
+      "end": 22.7
+    },
+    {
+      "word": "had",
+      "start": 22.7,
+      "end": 22.82
+    },
+    {
+      "word": "quietly",
+      "start": 22.82,
+      "end": 23.12
+    },
+    {
+      "word": "gotten",
+      "start": 23.12,
+      "end": 23.38
+    },
+    {
+      "word": "worse",
+      "start": 23.38,
+      "end": 23.7
+    },
+    {
+      "word": "at",
+      "start": 23.7,
+      "end": 23.86
+    },
+    {
+      "word": "some",
+      "start": 23.86,
+      "end": 23.96
+    },
+    {
+      "word": "standard",
+      "start": 23.96,
+      "end": 24.28
+    },
+    {
+      "word": "benchmarks,",
+      "start": 24.28,
+      "end": 24.62
+    },
+    {
+      "word": "and",
+      "start": 24.92,
+      "end": 25.22
+    },
+    {
+      "word": "mixing",
+      "start": 25.22,
+      "end": 25.44
+    },
+    {
+      "word": "pre",
+      "start": 25.44,
+      "end": 25.68
+    },
+    {
+      "word": "-training",
+      "start": 25.68,
+      "end": 25.96
+    },
+    {
+      "word": "back",
+      "start": 25.96,
+      "end": 26.1
+    },
+    {
+      "word": "in",
+      "start": 26.1,
+      "end": 26.26
+    },
+    {
+      "word": "recovered",
+      "start": 26.26,
+      "end": 26.54
+    },
+    {
+      "word": "most",
+      "start": 26.54,
+      "end": 26.9
+    },
+    {
+      "word": "of",
+      "start": 26.9,
+      "end": 27.1
+    },
+    {
+      "word": "that",
+      "start": 27.1,
+      "end": 27.22
+    },
+    {
+      "word": "loss.",
+      "start": 27.22,
+      "end": 27.42
+    }
+  ]
+}

@@ -1,0 +1,1145 @@
+{
+  "audio": "005.now-turn-those.mp3",
+  "paragraph": 5,
+  "text": "Now turn those comparisons into a teacher. We train a second model, the reward model, to predict which answer a human would prefer. It reads a prompt and a response, then outputs a single number: the predicted reward. The classic assumption is the Bradley Terry model. If answer A is truly better than answer B, the chance a human picks A grows with the difference between their rewards. So the loss pushes the winner's score above the loser's, using a sigmoid over that gap. Maximize the probability of those preferences, and the critic becomes a compressed stand in for human taste.",
+  "transcript": "Now turn those comparisons into a teacher. We train a second model, the reward model, to predict which answer a human would prefer. It reads a prompt and a response, then outputs a single number, the predicted reward. The classic assumption is the Bradley-Terry model. If answer A is truly better than answer B, the chance a human picks A grows with the difference between their rewards. So the loss pushes the winner's score above the loser's, using a sigmoid over that gap. Maximize the probability of those preferences, and the critic becomes a compressed stand-in for human taste. Thank you.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 0
+    }
+  ],
+  "duration": 30.16,
+  "failed_words": 0,
+  "failures": [],
+  "extra_heard": [
+    "Thank",
+    "you."
+  ],
+  "words": [
+    {
+      "word": "Now",
+      "start": 0.0,
+      "end": 0.34,
+      "match": "exact"
+    },
+    {
+      "word": "turn",
+      "start": 0.34,
+      "end": 0.54,
+      "match": "exact"
+    },
+    {
+      "word": "those",
+      "start": 0.54,
+      "end": 0.74,
+      "match": "exact"
+    },
+    {
+      "word": "comparisons",
+      "start": 0.74,
+      "end": 1.16,
+      "match": "exact"
+    },
+    {
+      "word": "into",
+      "start": 1.16,
+      "end": 1.6,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 1.6,
+      "end": 1.76,
+      "match": "exact"
+    },
+    {
+      "word": "teacher.",
+      "start": 1.76,
+      "end": 2.0,
+      "match": "exact"
+    },
+    {
+      "word": "We",
+      "start": 2.22,
+      "end": 2.7,
+      "match": "exact"
+    },
+    {
+      "word": "train",
+      "start": 2.7,
+      "end": 2.9,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 2.9,
+      "end": 3.06,
+      "match": "exact"
+    },
+    {
+      "word": "second",
+      "start": 3.06,
+      "end": 3.28,
+      "match": "exact"
+    },
+    {
+      "word": "model,",
+      "start": 3.28,
+      "end": 3.58,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 3.72,
+      "end": 3.9,
+      "match": "exact"
+    },
+    {
+      "word": "reward",
+      "start": 3.9,
+      "end": 4.12,
+      "match": "exact"
+    },
+    {
+      "word": "model,",
+      "start": 4.12,
+      "end": 4.4,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 4.6,
+      "end": 4.82,
+      "match": "exact"
+    },
+    {
+      "word": "predict",
+      "start": 4.82,
+      "end": 5.06,
+      "match": "exact"
+    },
+    {
+      "word": "which",
+      "start": 5.06,
+      "end": 5.28,
+      "match": "exact"
+    },
+    {
+      "word": "answer",
+      "start": 5.28,
+      "end": 5.58,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 5.58,
+      "end": 5.78,
+      "match": "exact"
+    },
+    {
+      "word": "human",
+      "start": 5.78,
+      "end": 5.94,
+      "match": "exact"
+    },
+    {
+      "word": "would",
+      "start": 5.94,
+      "end": 6.12,
+      "match": "exact"
+    },
+    {
+      "word": "prefer.",
+      "start": 6.12,
+      "end": 6.36,
+      "match": "exact"
+    },
+    {
+      "word": "It",
+      "start": 6.74,
+      "end": 7.22,
+      "match": "exact"
+    },
+    {
+      "word": "reads",
+      "start": 7.22,
+      "end": 7.44,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 7.44,
+      "end": 7.54,
+      "match": "exact"
+    },
+    {
+      "word": "prompt",
+      "start": 7.54,
+      "end": 7.84,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 7.84,
+      "end": 8.1,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 8.1,
+      "end": 8.16,
+      "match": "exact"
+    },
+    {
+      "word": "response,",
+      "start": 8.16,
+      "end": 8.46,
+      "match": "exact"
+    },
+    {
+      "word": "then",
+      "start": 8.78,
+      "end": 9.12,
+      "match": "exact"
+    },
+    {
+      "word": "outputs",
+      "start": 9.12,
+      "end": 9.36,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 9.36,
+      "end": 9.58,
+      "match": "exact"
+    },
+    {
+      "word": "single",
+      "start": 9.58,
+      "end": 9.8,
+      "match": "exact"
+    },
+    {
+      "word": "number:",
+      "start": 9.8,
+      "end": 10.06,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 10.16,
+      "end": 10.38,
+      "match": "exact"
+    },
+    {
+      "word": "predicted",
+      "start": 10.38,
+      "end": 10.64,
+      "match": "exact"
+    },
+    {
+      "word": "reward.",
+      "start": 10.64,
+      "end": 10.92,
+      "match": "exact"
+    },
+    {
+      "word": "The",
+      "start": 11.86,
+      "end": 12.34,
+      "match": "exact"
+    },
+    {
+      "word": "classic",
+      "start": 12.34,
+      "end": 12.62,
+      "match": "exact"
+    },
+    {
+      "word": "assumption",
+      "start": 12.62,
+      "end": 12.92,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 12.92,
+      "end": 13.3,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 13.3,
+      "end": 13.42,
+      "match": "exact"
+    },
+    {
+      "word": "Bradley",
+      "start": 13.42,
+      "end": 13.7,
+      "match": "exact"
+    },
+    {
+      "word": "Terry",
+      "start": 13.7,
+      "end": 13.92,
+      "match": "exact"
+    },
+    {
+      "word": "model.",
+      "start": 13.92,
+      "end": 14.16,
+      "match": "exact"
+    },
+    {
+      "word": "If",
+      "start": 14.7,
+      "end": 15.18,
+      "match": "exact"
+    },
+    {
+      "word": "answer",
+      "start": 15.18,
+      "end": 15.44,
+      "match": "exact"
+    },
+    {
+      "word": "A",
+      "start": 15.44,
+      "end": 15.64,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 15.64,
+      "end": 15.9,
+      "match": "exact"
+    },
+    {
+      "word": "truly",
+      "start": 15.9,
+      "end": 16.18,
+      "match": "exact"
+    },
+    {
+      "word": "better",
+      "start": 16.18,
+      "end": 16.5,
+      "match": "exact"
+    },
+    {
+      "word": "than",
+      "start": 16.5,
+      "end": 16.72,
+      "match": "exact"
+    },
+    {
+      "word": "answer",
+      "start": 16.72,
+      "end": 16.9,
+      "match": "exact"
+    },
+    {
+      "word": "B,",
+      "start": 16.9,
+      "end": 17.14,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 17.3,
+      "end": 17.6,
+      "match": "exact"
+    },
+    {
+      "word": "chance",
+      "start": 17.6,
+      "end": 17.82,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 17.82,
+      "end": 17.96,
+      "match": "exact"
+    },
+    {
+      "word": "human",
+      "start": 17.96,
+      "end": 18.14,
+      "match": "exact"
+    },
+    {
+      "word": "picks",
+      "start": 18.14,
+      "end": 18.38,
+      "match": "exact"
+    },
+    {
+      "word": "A",
+      "start": 18.38,
+      "end": 18.58,
+      "match": "exact"
+    },
+    {
+      "word": "grows",
+      "start": 18.58,
+      "end": 18.92,
+      "match": "exact"
+    },
+    {
+      "word": "with",
+      "start": 18.92,
+      "end": 19.28,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 19.28,
+      "end": 19.36,
+      "match": "exact"
+    },
+    {
+      "word": "difference",
+      "start": 19.36,
+      "end": 19.6,
+      "match": "exact"
+    },
+    {
+      "word": "between",
+      "start": 19.6,
+      "end": 19.84,
+      "match": "exact"
+    },
+    {
+      "word": "their",
+      "start": 19.84,
+      "end": 20.08,
+      "match": "exact"
+    },
+    {
+      "word": "rewards.",
+      "start": 20.08,
+      "end": 20.4,
+      "match": "exact"
+    },
+    {
+      "word": "So",
+      "start": 20.74,
+      "end": 21.22,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 21.22,
+      "end": 21.32,
+      "match": "exact"
+    },
+    {
+      "word": "loss",
+      "start": 21.32,
+      "end": 21.54,
+      "match": "exact"
+    },
+    {
+      "word": "pushes",
+      "start": 21.54,
+      "end": 21.8,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 21.8,
+      "end": 22.0,
+      "match": "exact"
+    },
+    {
+      "word": "winner's",
+      "start": 22.0,
+      "end": 22.26,
+      "match": "exact"
+    },
+    {
+      "word": "score",
+      "start": 22.26,
+      "end": 22.48,
+      "match": "exact"
+    },
+    {
+      "word": "above",
+      "start": 22.48,
+      "end": 22.68,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 22.68,
+      "end": 22.86,
+      "match": "exact"
+    },
+    {
+      "word": "loser's,",
+      "start": 22.86,
+      "end": 23.28,
+      "match": "exact"
+    },
+    {
+      "word": "using",
+      "start": 23.28,
+      "end": 23.62,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 23.62,
+      "end": 23.74,
+      "match": "exact"
+    },
+    {
+      "word": "sigmoid",
+      "start": 23.74,
+      "end": 24.06,
+      "match": "exact"
+    },
+    {
+      "word": "over",
+      "start": 24.06,
+      "end": 24.22,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 24.22,
+      "end": 24.36,
+      "match": "exact"
+    },
+    {
+      "word": "gap.",
+      "start": 24.36,
+      "end": 24.56,
+      "match": "exact"
+    },
+    {
+      "word": "Maximize",
+      "start": 25.3,
+      "end": 25.78,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 25.78,
+      "end": 25.9,
+      "match": "exact"
+    },
+    {
+      "word": "probability",
+      "start": 25.9,
+      "end": 26.18,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 26.18,
+      "end": 26.48,
+      "match": "exact"
+    },
+    {
+      "word": "those",
+      "start": 26.48,
+      "end": 26.64,
+      "match": "exact"
+    },
+    {
+      "word": "preferences,",
+      "start": 26.64,
+      "end": 26.98,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 27.26,
+      "end": 27.44,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 27.44,
+      "end": 27.52,
+      "match": "exact"
+    },
+    {
+      "word": "critic",
+      "start": 27.52,
+      "end": 27.74,
+      "match": "exact"
+    },
+    {
+      "word": "becomes",
+      "start": 27.74,
+      "end": 28.02,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 28.02,
+      "end": 28.24,
+      "match": "exact"
+    },
+    {
+      "word": "compressed",
+      "start": 28.24,
+      "end": 28.48,
+      "match": "exact"
+    },
+    {
+      "word": "stand",
+      "start": 28.48,
+      "end": 28.8,
+      "match": "exact"
+    },
+    {
+      "word": "in",
+      "start": 28.8,
+      "end": 29.02,
+      "match": "exact"
+    },
+    {
+      "word": "for",
+      "start": 29.02,
+      "end": 29.16,
+      "match": "exact"
+    },
+    {
+      "word": "human",
+      "start": 29.16,
+      "end": 29.36,
+      "match": "exact"
+    },
+    {
+      "word": "taste.",
+      "start": 29.36,
+      "end": 29.62,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "Now",
+      "start": 0.0,
+      "end": 0.34
+    },
+    {
+      "word": "turn",
+      "start": 0.34,
+      "end": 0.54
+    },
+    {
+      "word": "those",
+      "start": 0.54,
+      "end": 0.74
+    },
+    {
+      "word": "comparisons",
+      "start": 0.74,
+      "end": 1.16
+    },
+    {
+      "word": "into",
+      "start": 1.16,
+      "end": 1.6
+    },
+    {
+      "word": "a",
+      "start": 1.6,
+      "end": 1.76
+    },
+    {
+      "word": "teacher.",
+      "start": 1.76,
+      "end": 2.0
+    },
+    {
+      "word": "We",
+      "start": 2.22,
+      "end": 2.7
+    },
+    {
+      "word": "train",
+      "start": 2.7,
+      "end": 2.9
+    },
+    {
+      "word": "a",
+      "start": 2.9,
+      "end": 3.06
+    },
+    {
+      "word": "second",
+      "start": 3.06,
+      "end": 3.28
+    },
+    {
+      "word": "model,",
+      "start": 3.28,
+      "end": 3.58
+    },
+    {
+      "word": "the",
+      "start": 3.72,
+      "end": 3.9
+    },
+    {
+      "word": "reward",
+      "start": 3.9,
+      "end": 4.12
+    },
+    {
+      "word": "model,",
+      "start": 4.12,
+      "end": 4.4
+    },
+    {
+      "word": "to",
+      "start": 4.6,
+      "end": 4.82
+    },
+    {
+      "word": "predict",
+      "start": 4.82,
+      "end": 5.06
+    },
+    {
+      "word": "which",
+      "start": 5.06,
+      "end": 5.28
+    },
+    {
+      "word": "answer",
+      "start": 5.28,
+      "end": 5.58
+    },
+    {
+      "word": "a",
+      "start": 5.58,
+      "end": 5.78
+    },
+    {
+      "word": "human",
+      "start": 5.78,
+      "end": 5.94
+    },
+    {
+      "word": "would",
+      "start": 5.94,
+      "end": 6.12
+    },
+    {
+      "word": "prefer.",
+      "start": 6.12,
+      "end": 6.36
+    },
+    {
+      "word": "It",
+      "start": 6.74,
+      "end": 7.22
+    },
+    {
+      "word": "reads",
+      "start": 7.22,
+      "end": 7.44
+    },
+    {
+      "word": "a",
+      "start": 7.44,
+      "end": 7.54
+    },
+    {
+      "word": "prompt",
+      "start": 7.54,
+      "end": 7.84
+    },
+    {
+      "word": "and",
+      "start": 7.84,
+      "end": 8.1
+    },
+    {
+      "word": "a",
+      "start": 8.1,
+      "end": 8.16
+    },
+    {
+      "word": "response,",
+      "start": 8.16,
+      "end": 8.46
+    },
+    {
+      "word": "then",
+      "start": 8.78,
+      "end": 9.12
+    },
+    {
+      "word": "outputs",
+      "start": 9.12,
+      "end": 9.36
+    },
+    {
+      "word": "a",
+      "start": 9.36,
+      "end": 9.58
+    },
+    {
+      "word": "single",
+      "start": 9.58,
+      "end": 9.8
+    },
+    {
+      "word": "number,",
+      "start": 9.8,
+      "end": 10.06
+    },
+    {
+      "word": "the",
+      "start": 10.16,
+      "end": 10.38
+    },
+    {
+      "word": "predicted",
+      "start": 10.38,
+      "end": 10.64
+    },
+    {
+      "word": "reward.",
+      "start": 10.64,
+      "end": 10.92
+    },
+    {
+      "word": "The",
+      "start": 11.86,
+      "end": 12.34
+    },
+    {
+      "word": "classic",
+      "start": 12.34,
+      "end": 12.62
+    },
+    {
+      "word": "assumption",
+      "start": 12.62,
+      "end": 12.92
+    },
+    {
+      "word": "is",
+      "start": 12.92,
+      "end": 13.3
+    },
+    {
+      "word": "the",
+      "start": 13.3,
+      "end": 13.42
+    },
+    {
+      "word": "Bradley",
+      "start": 13.42,
+      "end": 13.7
+    },
+    {
+      "word": "-Terry",
+      "start": 13.7,
+      "end": 13.92
+    },
+    {
+      "word": "model.",
+      "start": 13.92,
+      "end": 14.16
+    },
+    {
+      "word": "If",
+      "start": 14.7,
+      "end": 15.18
+    },
+    {
+      "word": "answer",
+      "start": 15.18,
+      "end": 15.44
+    },
+    {
+      "word": "A",
+      "start": 15.44,
+      "end": 15.64
+    },
+    {
+      "word": "is",
+      "start": 15.64,
+      "end": 15.9
+    },
+    {
+      "word": "truly",
+      "start": 15.9,
+      "end": 16.18
+    },
+    {
+      "word": "better",
+      "start": 16.18,
+      "end": 16.5
+    },
+    {
+      "word": "than",
+      "start": 16.5,
+      "end": 16.72
+    },
+    {
+      "word": "answer",
+      "start": 16.72,
+      "end": 16.9
+    },
+    {
+      "word": "B,",
+      "start": 16.9,
+      "end": 17.14
+    },
+    {
+      "word": "the",
+      "start": 17.3,
+      "end": 17.6
+    },
+    {
+      "word": "chance",
+      "start": 17.6,
+      "end": 17.82
+    },
+    {
+      "word": "a",
+      "start": 17.82,
+      "end": 17.96
+    },
+    {
+      "word": "human",
+      "start": 17.96,
+      "end": 18.14
+    },
+    {
+      "word": "picks",
+      "start": 18.14,
+      "end": 18.38
+    },
+    {
+      "word": "A",
+      "start": 18.38,
+      "end": 18.58
+    },
+    {
+      "word": "grows",
+      "start": 18.58,
+      "end": 18.92
+    },
+    {
+      "word": "with",
+      "start": 18.92,
+      "end": 19.28
+    },
+    {
+      "word": "the",
+      "start": 19.28,
+      "end": 19.36
+    },
+    {
+      "word": "difference",
+      "start": 19.36,
+      "end": 19.6
+    },
+    {
+      "word": "between",
+      "start": 19.6,
+      "end": 19.84
+    },
+    {
+      "word": "their",
+      "start": 19.84,
+      "end": 20.08
+    },
+    {
+      "word": "rewards.",
+      "start": 20.08,
+      "end": 20.4
+    },
+    {
+      "word": "So",
+      "start": 20.74,
+      "end": 21.22
+    },
+    {
+      "word": "the",
+      "start": 21.22,
+      "end": 21.32
+    },
+    {
+      "word": "loss",
+      "start": 21.32,
+      "end": 21.54
+    },
+    {
+      "word": "pushes",
+      "start": 21.54,
+      "end": 21.8
+    },
+    {
+      "word": "the",
+      "start": 21.8,
+      "end": 22.0
+    },
+    {
+      "word": "winner's",
+      "start": 22.0,
+      "end": 22.26
+    },
+    {
+      "word": "score",
+      "start": 22.26,
+      "end": 22.48
+    },
+    {
+      "word": "above",
+      "start": 22.48,
+      "end": 22.68
+    },
+    {
+      "word": "the",
+      "start": 22.68,
+      "end": 22.86
+    },
+    {
+      "word": "loser's,",
+      "start": 22.86,
+      "end": 23.28
+    },
+    {
+      "word": "using",
+      "start": 23.28,
+      "end": 23.62
+    },
+    {
+      "word": "a",
+      "start": 23.62,
+      "end": 23.74
+    },
+    {
+      "word": "sigmoid",
+      "start": 23.74,
+      "end": 24.06
+    },
+    {
+      "word": "over",
+      "start": 24.06,
+      "end": 24.22
+    },
+    {
+      "word": "that",
+      "start": 24.22,
+      "end": 24.36
+    },
+    {
+      "word": "gap.",
+      "start": 24.36,
+      "end": 24.56
+    },
+    {
+      "word": "Maximize",
+      "start": 25.3,
+      "end": 25.78
+    },
+    {
+      "word": "the",
+      "start": 25.78,
+      "end": 25.9
+    },
+    {
+      "word": "probability",
+      "start": 25.9,
+      "end": 26.18
+    },
+    {
+      "word": "of",
+      "start": 26.18,
+      "end": 26.48
+    },
+    {
+      "word": "those",
+      "start": 26.48,
+      "end": 26.64
+    },
+    {
+      "word": "preferences,",
+      "start": 26.64,
+      "end": 26.98
+    },
+    {
+      "word": "and",
+      "start": 27.26,
+      "end": 27.44
+    },
+    {
+      "word": "the",
+      "start": 27.44,
+      "end": 27.52
+    },
+    {
+      "word": "critic",
+      "start": 27.52,
+      "end": 27.74
+    },
+    {
+      "word": "becomes",
+      "start": 27.74,
+      "end": 28.02
+    },
+    {
+      "word": "a",
+      "start": 28.02,
+      "end": 28.24
+    },
+    {
+      "word": "compressed",
+      "start": 28.24,
+      "end": 28.48
+    },
+    {
+      "word": "stand",
+      "start": 28.48,
+      "end": 28.8
+    },
+    {
+      "word": "-in",
+      "start": 28.8,
+      "end": 29.02
+    },
+    {
+      "word": "for",
+      "start": 29.02,
+      "end": 29.16
+    },
+    {
+      "word": "human",
+      "start": 29.16,
+      "end": 29.36
+    },
+    {
+      "word": "taste.",
+      "start": 29.36,
+      "end": 29.62
+    },
+    {
+      "word": "Thank",
+      "start": 30.06,
+      "end": 30.1
+    },
+    {
+      "word": "you.",
+      "start": 30.1,
+      "end": 30.12
+    }
+  ]
+}

@@ -1,0 +1,988 @@
+{
+  "audio": "002.start-with-a.mp3",
+  "paragraph": 2,
+  "text": "Start with a base model straight out of pretraining. It has read an ocean of text, and it is excellent at one job: guess the next token. So when you ask it something, it might continue with a follow up question, or a list of related queries, because that pattern is common in its training data. It is predicting, not answering. It does not yet know that you want a helpful response. Pretraining optimizes for plausible text, not for what a human would call a good answer.",
+  "transcript": "Start with a base model straight out of pre-training. It has read an ocean of text, and it is excellent at one job, guess the next token. So when you ask it something, it might continue with a follow-up question or a list of related queries, because that pattern is common in its training data. It is predicting, not answering. It does not yet know that you want a helpful response. Pre-training optimizes for plausible text, not for what a human would call a good answer.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 0
+    }
+  ],
+  "duration": 22.44,
+  "failed_words": 0,
+  "failures": [],
+  "extra_heard": [],
+  "words": [
+    {
+      "word": "Start",
+      "start": 0.0,
+      "end": 0.36,
+      "match": "exact"
+    },
+    {
+      "word": "with",
+      "start": 0.36,
+      "end": 0.48,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 0.48,
+      "end": 0.56,
+      "match": "exact"
+    },
+    {
+      "word": "base",
+      "start": 0.56,
+      "end": 0.76,
+      "match": "exact"
+    },
+    {
+      "word": "model",
+      "start": 0.76,
+      "end": 0.96,
+      "match": "exact"
+    },
+    {
+      "word": "straight",
+      "start": 0.96,
+      "end": 1.22,
+      "match": "exact"
+    },
+    {
+      "word": "out",
+      "start": 1.22,
+      "end": 1.4,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 1.4,
+      "end": 1.48,
+      "match": "exact"
+    },
+    {
+      "word": "pretraining.",
+      "start": 1.48,
+      "end": 1.88,
+      "match": "exact"
+    },
+    {
+      "word": "It",
+      "start": 2.06,
+      "end": 2.42,
+      "match": "exact"
+    },
+    {
+      "word": "has",
+      "start": 2.42,
+      "end": 2.5,
+      "match": "exact"
+    },
+    {
+      "word": "read",
+      "start": 2.5,
+      "end": 2.64,
+      "match": "exact"
+    },
+    {
+      "word": "an",
+      "start": 2.64,
+      "end": 2.76,
+      "match": "exact"
+    },
+    {
+      "word": "ocean",
+      "start": 2.76,
+      "end": 2.94,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 2.94,
+      "end": 3.1,
+      "match": "exact"
+    },
+    {
+      "word": "text,",
+      "start": 3.1,
+      "end": 3.42,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 3.52,
+      "end": 3.66,
+      "match": "exact"
+    },
+    {
+      "word": "it",
+      "start": 3.66,
+      "end": 3.74,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 3.74,
+      "end": 3.82,
+      "match": "exact"
+    },
+    {
+      "word": "excellent",
+      "start": 3.82,
+      "end": 4.12,
+      "match": "exact"
+    },
+    {
+      "word": "at",
+      "start": 4.12,
+      "end": 4.3,
+      "match": "exact"
+    },
+    {
+      "word": "one",
+      "start": 4.3,
+      "end": 4.4,
+      "match": "exact"
+    },
+    {
+      "word": "job:",
+      "start": 4.4,
+      "end": 4.76,
+      "match": "exact"
+    },
+    {
+      "word": "guess",
+      "start": 4.8,
+      "end": 4.98,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 4.98,
+      "end": 5.12,
+      "match": "exact"
+    },
+    {
+      "word": "next",
+      "start": 5.12,
+      "end": 5.24,
+      "match": "exact"
+    },
+    {
+      "word": "token.",
+      "start": 5.24,
+      "end": 5.54,
+      "match": "exact"
+    },
+    {
+      "word": "So",
+      "start": 5.8,
+      "end": 6.16,
+      "match": "exact"
+    },
+    {
+      "word": "when",
+      "start": 6.16,
+      "end": 6.26,
+      "match": "exact"
+    },
+    {
+      "word": "you",
+      "start": 6.26,
+      "end": 6.34,
+      "match": "exact"
+    },
+    {
+      "word": "ask",
+      "start": 6.34,
+      "end": 6.56,
+      "match": "exact"
+    },
+    {
+      "word": "it",
+      "start": 6.56,
+      "end": 6.68,
+      "match": "exact"
+    },
+    {
+      "word": "something,",
+      "start": 6.68,
+      "end": 6.86,
+      "match": "exact"
+    },
+    {
+      "word": "it",
+      "start": 7.12,
+      "end": 7.26,
+      "match": "exact"
+    },
+    {
+      "word": "might",
+      "start": 7.26,
+      "end": 7.4,
+      "match": "exact"
+    },
+    {
+      "word": "continue",
+      "start": 7.4,
+      "end": 7.72,
+      "match": "exact"
+    },
+    {
+      "word": "with",
+      "start": 7.72,
+      "end": 7.94,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 7.94,
+      "end": 8.04,
+      "match": "exact"
+    },
+    {
+      "word": "follow",
+      "start": 8.04,
+      "end": 8.26,
+      "match": "exact"
+    },
+    {
+      "word": "up",
+      "start": 8.26,
+      "end": 8.36,
+      "match": "exact"
+    },
+    {
+      "word": "question,",
+      "start": 8.36,
+      "end": 8.62,
+      "match": "exact"
+    },
+    {
+      "word": "or",
+      "start": 8.62,
+      "end": 9.0,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 9.0,
+      "end": 9.12,
+      "match": "exact"
+    },
+    {
+      "word": "list",
+      "start": 9.12,
+      "end": 9.26,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 9.26,
+      "end": 9.36,
+      "match": "exact"
+    },
+    {
+      "word": "related",
+      "start": 9.36,
+      "end": 9.54,
+      "match": "exact"
+    },
+    {
+      "word": "queries,",
+      "start": 9.54,
+      "end": 9.98,
+      "match": "exact"
+    },
+    {
+      "word": "because",
+      "start": 10.04,
+      "end": 10.56,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 10.56,
+      "end": 10.72,
+      "match": "exact"
+    },
+    {
+      "word": "pattern",
+      "start": 10.72,
+      "end": 11.04,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 11.04,
+      "end": 11.16,
+      "match": "exact"
+    },
+    {
+      "word": "common",
+      "start": 11.16,
+      "end": 11.42,
+      "match": "exact"
+    },
+    {
+      "word": "in",
+      "start": 11.42,
+      "end": 11.6,
+      "match": "exact"
+    },
+    {
+      "word": "its",
+      "start": 11.6,
+      "end": 11.7,
+      "match": "exact"
+    },
+    {
+      "word": "training",
+      "start": 11.7,
+      "end": 11.92,
+      "match": "exact"
+    },
+    {
+      "word": "data.",
+      "start": 11.92,
+      "end": 12.14,
+      "match": "exact"
+    },
+    {
+      "word": "It",
+      "start": 12.42,
+      "end": 12.78,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 12.78,
+      "end": 12.86,
+      "match": "exact"
+    },
+    {
+      "word": "predicting,",
+      "start": 12.86,
+      "end": 13.28,
+      "match": "exact"
+    },
+    {
+      "word": "not",
+      "start": 13.44,
+      "end": 13.66,
+      "match": "exact"
+    },
+    {
+      "word": "answering.",
+      "start": 13.66,
+      "end": 14.04,
+      "match": "exact"
+    },
+    {
+      "word": "It",
+      "start": 14.52,
+      "end": 14.88,
+      "match": "exact"
+    },
+    {
+      "word": "does",
+      "start": 14.88,
+      "end": 14.98,
+      "match": "exact"
+    },
+    {
+      "word": "not",
+      "start": 14.98,
+      "end": 15.12,
+      "match": "exact"
+    },
+    {
+      "word": "yet",
+      "start": 15.12,
+      "end": 15.28,
+      "match": "exact"
+    },
+    {
+      "word": "know",
+      "start": 15.28,
+      "end": 15.46,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 15.46,
+      "end": 15.58,
+      "match": "exact"
+    },
+    {
+      "word": "you",
+      "start": 15.58,
+      "end": 15.66,
+      "match": "exact"
+    },
+    {
+      "word": "want",
+      "start": 15.66,
+      "end": 15.86,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 15.86,
+      "end": 16.02,
+      "match": "exact"
+    },
+    {
+      "word": "helpful",
+      "start": 16.02,
+      "end": 16.18,
+      "match": "exact"
+    },
+    {
+      "word": "response.",
+      "start": 16.18,
+      "end": 16.56,
+      "match": "exact"
+    },
+    {
+      "word": "Pretraining",
+      "start": 17.9,
+      "end": 18.58,
+      "match": "exact"
+    },
+    {
+      "word": "optimizes",
+      "start": 18.58,
+      "end": 19.12,
+      "match": "exact"
+    },
+    {
+      "word": "for",
+      "start": 19.12,
+      "end": 19.28,
+      "match": "exact"
+    },
+    {
+      "word": "plausible",
+      "start": 19.28,
+      "end": 19.56,
+      "match": "exact"
+    },
+    {
+      "word": "text,",
+      "start": 19.56,
+      "end": 19.98,
+      "match": "exact"
+    },
+    {
+      "word": "not",
+      "start": 20.12,
+      "end": 20.36,
+      "match": "exact"
+    },
+    {
+      "word": "for",
+      "start": 20.36,
+      "end": 20.48,
+      "match": "exact"
+    },
+    {
+      "word": "what",
+      "start": 20.48,
+      "end": 20.6,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 20.6,
+      "end": 20.68,
+      "match": "exact"
+    },
+    {
+      "word": "human",
+      "start": 20.68,
+      "end": 20.86,
+      "match": "exact"
+    },
+    {
+      "word": "would",
+      "start": 20.86,
+      "end": 21.0,
+      "match": "exact"
+    },
+    {
+      "word": "call",
+      "start": 21.0,
+      "end": 21.16,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 21.16,
+      "end": 21.38,
+      "match": "exact"
+    },
+    {
+      "word": "good",
+      "start": 21.38,
+      "end": 21.52,
+      "match": "exact"
+    },
+    {
+      "word": "answer.",
+      "start": 21.52,
+      "end": 21.8,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "Start",
+      "start": 0.0,
+      "end": 0.36
+    },
+    {
+      "word": "with",
+      "start": 0.36,
+      "end": 0.48
+    },
+    {
+      "word": "a",
+      "start": 0.48,
+      "end": 0.56
+    },
+    {
+      "word": "base",
+      "start": 0.56,
+      "end": 0.76
+    },
+    {
+      "word": "model",
+      "start": 0.76,
+      "end": 0.96
+    },
+    {
+      "word": "straight",
+      "start": 0.96,
+      "end": 1.22
+    },
+    {
+      "word": "out",
+      "start": 1.22,
+      "end": 1.4
+    },
+    {
+      "word": "of",
+      "start": 1.4,
+      "end": 1.48
+    },
+    {
+      "word": "pre",
+      "start": 1.48,
+      "end": 1.6
+    },
+    {
+      "word": "-training.",
+      "start": 1.6,
+      "end": 1.88
+    },
+    {
+      "word": "It",
+      "start": 2.06,
+      "end": 2.42
+    },
+    {
+      "word": "has",
+      "start": 2.42,
+      "end": 2.5
+    },
+    {
+      "word": "read",
+      "start": 2.5,
+      "end": 2.64
+    },
+    {
+      "word": "an",
+      "start": 2.64,
+      "end": 2.76
+    },
+    {
+      "word": "ocean",
+      "start": 2.76,
+      "end": 2.94
+    },
+    {
+      "word": "of",
+      "start": 2.94,
+      "end": 3.1
+    },
+    {
+      "word": "text,",
+      "start": 3.1,
+      "end": 3.42
+    },
+    {
+      "word": "and",
+      "start": 3.52,
+      "end": 3.66
+    },
+    {
+      "word": "it",
+      "start": 3.66,
+      "end": 3.74
+    },
+    {
+      "word": "is",
+      "start": 3.74,
+      "end": 3.82
+    },
+    {
+      "word": "excellent",
+      "start": 3.82,
+      "end": 4.12
+    },
+    {
+      "word": "at",
+      "start": 4.12,
+      "end": 4.3
+    },
+    {
+      "word": "one",
+      "start": 4.3,
+      "end": 4.4
+    },
+    {
+      "word": "job,",
+      "start": 4.4,
+      "end": 4.76
+    },
+    {
+      "word": "guess",
+      "start": 4.8,
+      "end": 4.98
+    },
+    {
+      "word": "the",
+      "start": 4.98,
+      "end": 5.12
+    },
+    {
+      "word": "next",
+      "start": 5.12,
+      "end": 5.24
+    },
+    {
+      "word": "token.",
+      "start": 5.24,
+      "end": 5.54
+    },
+    {
+      "word": "So",
+      "start": 5.8,
+      "end": 6.16
+    },
+    {
+      "word": "when",
+      "start": 6.16,
+      "end": 6.26
+    },
+    {
+      "word": "you",
+      "start": 6.26,
+      "end": 6.34
+    },
+    {
+      "word": "ask",
+      "start": 6.34,
+      "end": 6.56
+    },
+    {
+      "word": "it",
+      "start": 6.56,
+      "end": 6.68
+    },
+    {
+      "word": "something,",
+      "start": 6.68,
+      "end": 6.86
+    },
+    {
+      "word": "it",
+      "start": 7.12,
+      "end": 7.26
+    },
+    {
+      "word": "might",
+      "start": 7.26,
+      "end": 7.4
+    },
+    {
+      "word": "continue",
+      "start": 7.4,
+      "end": 7.72
+    },
+    {
+      "word": "with",
+      "start": 7.72,
+      "end": 7.94
+    },
+    {
+      "word": "a",
+      "start": 7.94,
+      "end": 8.04
+    },
+    {
+      "word": "follow",
+      "start": 8.04,
+      "end": 8.26
+    },
+    {
+      "word": "-up",
+      "start": 8.26,
+      "end": 8.36
+    },
+    {
+      "word": "question",
+      "start": 8.36,
+      "end": 8.62
+    },
+    {
+      "word": "or",
+      "start": 8.62,
+      "end": 9.0
+    },
+    {
+      "word": "a",
+      "start": 9.0,
+      "end": 9.12
+    },
+    {
+      "word": "list",
+      "start": 9.12,
+      "end": 9.26
+    },
+    {
+      "word": "of",
+      "start": 9.26,
+      "end": 9.36
+    },
+    {
+      "word": "related",
+      "start": 9.36,
+      "end": 9.54
+    },
+    {
+      "word": "queries,",
+      "start": 9.54,
+      "end": 9.98
+    },
+    {
+      "word": "because",
+      "start": 10.04,
+      "end": 10.56
+    },
+    {
+      "word": "that",
+      "start": 10.56,
+      "end": 10.72
+    },
+    {
+      "word": "pattern",
+      "start": 10.72,
+      "end": 11.04
+    },
+    {
+      "word": "is",
+      "start": 11.04,
+      "end": 11.16
+    },
+    {
+      "word": "common",
+      "start": 11.16,
+      "end": 11.42
+    },
+    {
+      "word": "in",
+      "start": 11.42,
+      "end": 11.6
+    },
+    {
+      "word": "its",
+      "start": 11.6,
+      "end": 11.7
+    },
+    {
+      "word": "training",
+      "start": 11.7,
+      "end": 11.92
+    },
+    {
+      "word": "data.",
+      "start": 11.92,
+      "end": 12.14
+    },
+    {
+      "word": "It",
+      "start": 12.42,
+      "end": 12.78
+    },
+    {
+      "word": "is",
+      "start": 12.78,
+      "end": 12.86
+    },
+    {
+      "word": "predicting,",
+      "start": 12.86,
+      "end": 13.28
+    },
+    {
+      "word": "not",
+      "start": 13.44,
+      "end": 13.66
+    },
+    {
+      "word": "answering.",
+      "start": 13.66,
+      "end": 14.04
+    },
+    {
+      "word": "It",
+      "start": 14.52,
+      "end": 14.88
+    },
+    {
+      "word": "does",
+      "start": 14.88,
+      "end": 14.98
+    },
+    {
+      "word": "not",
+      "start": 14.98,
+      "end": 15.12
+    },
+    {
+      "word": "yet",
+      "start": 15.12,
+      "end": 15.28
+    },
+    {
+      "word": "know",
+      "start": 15.28,
+      "end": 15.46
+    },
+    {
+      "word": "that",
+      "start": 15.46,
+      "end": 15.58
+    },
+    {
+      "word": "you",
+      "start": 15.58,
+      "end": 15.66
+    },
+    {
+      "word": "want",
+      "start": 15.66,
+      "end": 15.86
+    },
+    {
+      "word": "a",
+      "start": 15.86,
+      "end": 16.02
+    },
+    {
+      "word": "helpful",
+      "start": 16.02,
+      "end": 16.18
+    },
+    {
+      "word": "response.",
+      "start": 16.18,
+      "end": 16.56
+    },
+    {
+      "word": "Pre",
+      "start": 17.9,
+      "end": 18.26
+    },
+    {
+      "word": "-training",
+      "start": 18.26,
+      "end": 18.58
+    },
+    {
+      "word": "optimizes",
+      "start": 18.58,
+      "end": 19.12
+    },
+    {
+      "word": "for",
+      "start": 19.12,
+      "end": 19.28
+    },
+    {
+      "word": "plausible",
+      "start": 19.28,
+      "end": 19.56
+    },
+    {
+      "word": "text,",
+      "start": 19.56,
+      "end": 19.98
+    },
+    {
+      "word": "not",
+      "start": 20.12,
+      "end": 20.36
+    },
+    {
+      "word": "for",
+      "start": 20.36,
+      "end": 20.48
+    },
+    {
+      "word": "what",
+      "start": 20.48,
+      "end": 20.6
+    },
+    {
+      "word": "a",
+      "start": 20.6,
+      "end": 20.68
+    },
+    {
+      "word": "human",
+      "start": 20.68,
+      "end": 20.86
+    },
+    {
+      "word": "would",
+      "start": 20.86,
+      "end": 21.0
+    },
+    {
+      "word": "call",
+      "start": 21.0,
+      "end": 21.16
+    },
+    {
+      "word": "a",
+      "start": 21.16,
+      "end": 21.38
+    },
+    {
+      "word": "good",
+      "start": 21.38,
+      "end": 21.52
+    },
+    {
+      "word": "answer.",
+      "start": 21.52,
+      "end": 21.8
+    }
+  ]
+}

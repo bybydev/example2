@@ -1,0 +1,1098 @@
+{
+  "audio": "006.with-a-reward.mp3",
+  "paragraph": 6,
+  "text": "With a reward model in hand, the third step is actual reinforcement learning. The current language model is the policy. It sees a prompt, generates a complete answer, and the reward model grades it. That score is the only reward signal in the loop. Proximal policy optimization, usually shortened to P P O, then nudges the model's weights to make high scoring answers more likely and low scoring ones less likely. But the update is clipped, so the model cannot change too much in a single step. Hence the name: a careful nudge rather than a wild leap.",
+  "transcript": "With the reward model in hand, the third step is actual reinforcement learning. The current language model is the policy. It sees a prompt, generates a complete answer, and the reward model grades it. That score is the only reward signal in the loop. Proximal policy optimization, usually shortened to PPO, then nudges the model's weights to make high-scoring answers more likely and low-scoring ones less likely. But the update is clipped, so the model cannot change too much in a single step. Hence the name, a careful nudge rather than a wild leap.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 1
+    }
+  ],
+  "duration": 28.76,
+  "failed_words": 1,
+  "failures": [
+    {
+      "index": 1,
+      "word": "a",
+      "match": "approx",
+      "heard": "the",
+      "start": 0.28
+    }
+  ],
+  "extra_heard": [],
+  "words": [
+    {
+      "word": "With",
+      "start": 0.0,
+      "end": 0.28,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 0.28,
+      "end": 0.34,
+      "match": "approx",
+      "heard": "the"
+    },
+    {
+      "word": "reward",
+      "start": 0.34,
+      "end": 0.54,
+      "match": "exact"
+    },
+    {
+      "word": "model",
+      "start": 0.54,
+      "end": 0.84,
+      "match": "exact"
+    },
+    {
+      "word": "in",
+      "start": 0.84,
+      "end": 1.04,
+      "match": "exact"
+    },
+    {
+      "word": "hand,",
+      "start": 1.04,
+      "end": 1.28,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 1.46,
+      "end": 1.62,
+      "match": "exact"
+    },
+    {
+      "word": "third",
+      "start": 1.62,
+      "end": 1.86,
+      "match": "exact"
+    },
+    {
+      "word": "step",
+      "start": 1.86,
+      "end": 2.1,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 2.1,
+      "end": 2.34,
+      "match": "exact"
+    },
+    {
+      "word": "actual",
+      "start": 2.34,
+      "end": 2.7,
+      "match": "exact"
+    },
+    {
+      "word": "reinforcement",
+      "start": 2.7,
+      "end": 3.08,
+      "match": "exact"
+    },
+    {
+      "word": "learning.",
+      "start": 3.08,
+      "end": 3.54,
+      "match": "exact"
+    },
+    {
+      "word": "The",
+      "start": 4.12,
+      "end": 4.6,
+      "match": "exact"
+    },
+    {
+      "word": "current",
+      "start": 4.6,
+      "end": 4.8,
+      "match": "exact"
+    },
+    {
+      "word": "language",
+      "start": 4.8,
+      "end": 5.06,
+      "match": "exact"
+    },
+    {
+      "word": "model",
+      "start": 5.06,
+      "end": 5.32,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 5.32,
+      "end": 5.58,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 5.58,
+      "end": 5.68,
+      "match": "exact"
+    },
+    {
+      "word": "policy.",
+      "start": 5.68,
+      "end": 5.98,
+      "match": "exact"
+    },
+    {
+      "word": "It",
+      "start": 6.24,
+      "end": 6.6,
+      "match": "exact"
+    },
+    {
+      "word": "sees",
+      "start": 6.6,
+      "end": 6.74,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 6.74,
+      "end": 6.86,
+      "match": "exact"
+    },
+    {
+      "word": "prompt,",
+      "start": 6.86,
+      "end": 7.16,
+      "match": "exact"
+    },
+    {
+      "word": "generates",
+      "start": 7.32,
+      "end": 7.66,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 7.66,
+      "end": 7.92,
+      "match": "exact"
+    },
+    {
+      "word": "complete",
+      "start": 7.92,
+      "end": 8.1,
+      "match": "exact"
+    },
+    {
+      "word": "answer,",
+      "start": 8.1,
+      "end": 8.48,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 8.64,
+      "end": 8.84,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 8.84,
+      "end": 8.92,
+      "match": "exact"
+    },
+    {
+      "word": "reward",
+      "start": 8.92,
+      "end": 9.1,
+      "match": "exact"
+    },
+    {
+      "word": "model",
+      "start": 9.1,
+      "end": 9.38,
+      "match": "exact"
+    },
+    {
+      "word": "grades",
+      "start": 9.38,
+      "end": 9.68,
+      "match": "exact"
+    },
+    {
+      "word": "it.",
+      "start": 9.68,
+      "end": 9.9,
+      "match": "exact"
+    },
+    {
+      "word": "That",
+      "start": 10.26,
+      "end": 10.74,
+      "match": "exact"
+    },
+    {
+      "word": "score",
+      "start": 10.74,
+      "end": 10.96,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 10.96,
+      "end": 11.26,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 11.26,
+      "end": 11.36,
+      "match": "exact"
+    },
+    {
+      "word": "only",
+      "start": 11.36,
+      "end": 11.64,
+      "match": "exact"
+    },
+    {
+      "word": "reward",
+      "start": 11.64,
+      "end": 11.94,
+      "match": "exact"
+    },
+    {
+      "word": "signal",
+      "start": 11.94,
+      "end": 12.24,
+      "match": "exact"
+    },
+    {
+      "word": "in",
+      "start": 12.24,
+      "end": 12.44,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 12.44,
+      "end": 12.52,
+      "match": "exact"
+    },
+    {
+      "word": "loop.",
+      "start": 12.52,
+      "end": 12.72,
+      "match": "exact"
+    },
+    {
+      "word": "Proximal",
+      "start": 13.5,
+      "end": 13.98,
+      "match": "exact"
+    },
+    {
+      "word": "policy",
+      "start": 13.98,
+      "end": 14.22,
+      "match": "exact"
+    },
+    {
+      "word": "optimization,",
+      "start": 14.22,
+      "end": 14.78,
+      "match": "exact"
+    },
+    {
+      "word": "usually",
+      "start": 15.16,
+      "end": 15.42,
+      "match": "exact"
+    },
+    {
+      "word": "shortened",
+      "start": 15.42,
+      "end": 15.8,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 15.8,
+      "end": 16.08,
+      "match": "exact"
+    },
+    {
+      "word": "P",
+      "start": 16.08,
+      "end": 16.26,
+      "match": "exact"
+    },
+    {
+      "word": "P",
+      "start": 16.26,
+      "end": 16.44,
+      "match": "exact"
+    },
+    {
+      "word": "O,",
+      "start": 16.44,
+      "end": 16.62,
+      "match": "exact"
+    },
+    {
+      "word": "then",
+      "start": 16.88,
+      "end": 17.36,
+      "match": "exact"
+    },
+    {
+      "word": "nudges",
+      "start": 17.36,
+      "end": 17.68,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 17.68,
+      "end": 17.78,
+      "match": "exact"
+    },
+    {
+      "word": "model's",
+      "start": 17.78,
+      "end": 18.08,
+      "match": "exact"
+    },
+    {
+      "word": "weights",
+      "start": 18.08,
+      "end": 18.26,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 18.26,
+      "end": 18.44,
+      "match": "exact"
+    },
+    {
+      "word": "make",
+      "start": 18.44,
+      "end": 18.56,
+      "match": "exact"
+    },
+    {
+      "word": "high",
+      "start": 18.56,
+      "end": 18.78,
+      "match": "exact"
+    },
+    {
+      "word": "scoring",
+      "start": 18.78,
+      "end": 19.0,
+      "match": "exact"
+    },
+    {
+      "word": "answers",
+      "start": 19.0,
+      "end": 19.28,
+      "match": "exact"
+    },
+    {
+      "word": "more",
+      "start": 19.28,
+      "end": 19.54,
+      "match": "exact"
+    },
+    {
+      "word": "likely",
+      "start": 19.54,
+      "end": 19.86,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 19.86,
+      "end": 20.24,
+      "match": "exact"
+    },
+    {
+      "word": "low",
+      "start": 20.24,
+      "end": 20.46,
+      "match": "exact"
+    },
+    {
+      "word": "scoring",
+      "start": 20.46,
+      "end": 20.72,
+      "match": "exact"
+    },
+    {
+      "word": "ones",
+      "start": 20.72,
+      "end": 20.92,
+      "match": "exact"
+    },
+    {
+      "word": "less",
+      "start": 20.92,
+      "end": 21.14,
+      "match": "exact"
+    },
+    {
+      "word": "likely.",
+      "start": 21.14,
+      "end": 21.46,
+      "match": "exact"
+    },
+    {
+      "word": "But",
+      "start": 21.88,
+      "end": 22.36,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 22.36,
+      "end": 22.44,
+      "match": "exact"
+    },
+    {
+      "word": "update",
+      "start": 22.44,
+      "end": 22.68,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 22.68,
+      "end": 22.82,
+      "match": "exact"
+    },
+    {
+      "word": "clipped,",
+      "start": 22.82,
+      "end": 23.14,
+      "match": "exact"
+    },
+    {
+      "word": "so",
+      "start": 23.2,
+      "end": 23.42,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 23.42,
+      "end": 23.5,
+      "match": "exact"
+    },
+    {
+      "word": "model",
+      "start": 23.5,
+      "end": 23.72,
+      "match": "exact"
+    },
+    {
+      "word": "cannot",
+      "start": 23.72,
+      "end": 23.88,
+      "match": "exact"
+    },
+    {
+      "word": "change",
+      "start": 23.88,
+      "end": 24.2,
+      "match": "exact"
+    },
+    {
+      "word": "too",
+      "start": 24.2,
+      "end": 24.4,
+      "match": "exact"
+    },
+    {
+      "word": "much",
+      "start": 24.4,
+      "end": 24.68,
+      "match": "exact"
+    },
+    {
+      "word": "in",
+      "start": 24.68,
+      "end": 24.88,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 24.88,
+      "end": 24.96,
+      "match": "exact"
+    },
+    {
+      "word": "single",
+      "start": 24.96,
+      "end": 25.18,
+      "match": "exact"
+    },
+    {
+      "word": "step.",
+      "start": 25.18,
+      "end": 25.46,
+      "match": "exact"
+    },
+    {
+      "word": "Hence",
+      "start": 25.7,
+      "end": 26.16,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 26.16,
+      "end": 26.3,
+      "match": "exact"
+    },
+    {
+      "word": "name:",
+      "start": 26.3,
+      "end": 26.54,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 26.54,
+      "end": 26.74,
+      "match": "exact"
+    },
+    {
+      "word": "careful",
+      "start": 26.74,
+      "end": 27.02,
+      "match": "exact"
+    },
+    {
+      "word": "nudge",
+      "start": 27.02,
+      "end": 27.38,
+      "match": "exact"
+    },
+    {
+      "word": "rather",
+      "start": 27.38,
+      "end": 27.64,
+      "match": "exact"
+    },
+    {
+      "word": "than",
+      "start": 27.64,
+      "end": 27.88,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 27.88,
+      "end": 27.96,
+      "match": "exact"
+    },
+    {
+      "word": "wild",
+      "start": 27.96,
+      "end": 28.18,
+      "match": "exact"
+    },
+    {
+      "word": "leap.",
+      "start": 28.18,
+      "end": 28.4,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "With",
+      "start": 0.0,
+      "end": 0.28
+    },
+    {
+      "word": "the",
+      "start": 0.28,
+      "end": 0.34
+    },
+    {
+      "word": "reward",
+      "start": 0.34,
+      "end": 0.54
+    },
+    {
+      "word": "model",
+      "start": 0.54,
+      "end": 0.84
+    },
+    {
+      "word": "in",
+      "start": 0.84,
+      "end": 1.04
+    },
+    {
+      "word": "hand,",
+      "start": 1.04,
+      "end": 1.28
+    },
+    {
+      "word": "the",
+      "start": 1.46,
+      "end": 1.62
+    },
+    {
+      "word": "third",
+      "start": 1.62,
+      "end": 1.86
+    },
+    {
+      "word": "step",
+      "start": 1.86,
+      "end": 2.1
+    },
+    {
+      "word": "is",
+      "start": 2.1,
+      "end": 2.34
+    },
+    {
+      "word": "actual",
+      "start": 2.34,
+      "end": 2.7
+    },
+    {
+      "word": "reinforcement",
+      "start": 2.7,
+      "end": 3.08
+    },
+    {
+      "word": "learning.",
+      "start": 3.08,
+      "end": 3.54
+    },
+    {
+      "word": "The",
+      "start": 4.12,
+      "end": 4.6
+    },
+    {
+      "word": "current",
+      "start": 4.6,
+      "end": 4.8
+    },
+    {
+      "word": "language",
+      "start": 4.8,
+      "end": 5.06
+    },
+    {
+      "word": "model",
+      "start": 5.06,
+      "end": 5.32
+    },
+    {
+      "word": "is",
+      "start": 5.32,
+      "end": 5.58
+    },
+    {
+      "word": "the",
+      "start": 5.58,
+      "end": 5.68
+    },
+    {
+      "word": "policy.",
+      "start": 5.68,
+      "end": 5.98
+    },
+    {
+      "word": "It",
+      "start": 6.24,
+      "end": 6.6
+    },
+    {
+      "word": "sees",
+      "start": 6.6,
+      "end": 6.74
+    },
+    {
+      "word": "a",
+      "start": 6.74,
+      "end": 6.86
+    },
+    {
+      "word": "prompt,",
+      "start": 6.86,
+      "end": 7.16
+    },
+    {
+      "word": "generates",
+      "start": 7.32,
+      "end": 7.66
+    },
+    {
+      "word": "a",
+      "start": 7.66,
+      "end": 7.92
+    },
+    {
+      "word": "complete",
+      "start": 7.92,
+      "end": 8.1
+    },
+    {
+      "word": "answer,",
+      "start": 8.1,
+      "end": 8.48
+    },
+    {
+      "word": "and",
+      "start": 8.64,
+      "end": 8.84
+    },
+    {
+      "word": "the",
+      "start": 8.84,
+      "end": 8.92
+    },
+    {
+      "word": "reward",
+      "start": 8.92,
+      "end": 9.1
+    },
+    {
+      "word": "model",
+      "start": 9.1,
+      "end": 9.38
+    },
+    {
+      "word": "grades",
+      "start": 9.38,
+      "end": 9.68
+    },
+    {
+      "word": "it.",
+      "start": 9.68,
+      "end": 9.9
+    },
+    {
+      "word": "That",
+      "start": 10.26,
+      "end": 10.74
+    },
+    {
+      "word": "score",
+      "start": 10.74,
+      "end": 10.96
+    },
+    {
+      "word": "is",
+      "start": 10.96,
+      "end": 11.26
+    },
+    {
+      "word": "the",
+      "start": 11.26,
+      "end": 11.36
+    },
+    {
+      "word": "only",
+      "start": 11.36,
+      "end": 11.64
+    },
+    {
+      "word": "reward",
+      "start": 11.64,
+      "end": 11.94
+    },
+    {
+      "word": "signal",
+      "start": 11.94,
+      "end": 12.24
+    },
+    {
+      "word": "in",
+      "start": 12.24,
+      "end": 12.44
+    },
+    {
+      "word": "the",
+      "start": 12.44,
+      "end": 12.52
+    },
+    {
+      "word": "loop.",
+      "start": 12.52,
+      "end": 12.72
+    },
+    {
+      "word": "Proximal",
+      "start": 13.5,
+      "end": 13.98
+    },
+    {
+      "word": "policy",
+      "start": 13.98,
+      "end": 14.22
+    },
+    {
+      "word": "optimization,",
+      "start": 14.22,
+      "end": 14.78
+    },
+    {
+      "word": "usually",
+      "start": 15.16,
+      "end": 15.42
+    },
+    {
+      "word": "shortened",
+      "start": 15.42,
+      "end": 15.8
+    },
+    {
+      "word": "to",
+      "start": 15.8,
+      "end": 16.08
+    },
+    {
+      "word": "PPO,",
+      "start": 16.08,
+      "end": 16.62
+    },
+    {
+      "word": "then",
+      "start": 16.88,
+      "end": 17.36
+    },
+    {
+      "word": "nudges",
+      "start": 17.36,
+      "end": 17.68
+    },
+    {
+      "word": "the",
+      "start": 17.68,
+      "end": 17.78
+    },
+    {
+      "word": "model's",
+      "start": 17.78,
+      "end": 18.08
+    },
+    {
+      "word": "weights",
+      "start": 18.08,
+      "end": 18.26
+    },
+    {
+      "word": "to",
+      "start": 18.26,
+      "end": 18.44
+    },
+    {
+      "word": "make",
+      "start": 18.44,
+      "end": 18.56
+    },
+    {
+      "word": "high",
+      "start": 18.56,
+      "end": 18.78
+    },
+    {
+      "word": "-scoring",
+      "start": 18.78,
+      "end": 19.0
+    },
+    {
+      "word": "answers",
+      "start": 19.0,
+      "end": 19.28
+    },
+    {
+      "word": "more",
+      "start": 19.28,
+      "end": 19.54
+    },
+    {
+      "word": "likely",
+      "start": 19.54,
+      "end": 19.86
+    },
+    {
+      "word": "and",
+      "start": 19.86,
+      "end": 20.24
+    },
+    {
+      "word": "low",
+      "start": 20.24,
+      "end": 20.46
+    },
+    {
+      "word": "-scoring",
+      "start": 20.46,
+      "end": 20.72
+    },
+    {
+      "word": "ones",
+      "start": 20.72,
+      "end": 20.92
+    },
+    {
+      "word": "less",
+      "start": 20.92,
+      "end": 21.14
+    },
+    {
+      "word": "likely.",
+      "start": 21.14,
+      "end": 21.46
+    },
+    {
+      "word": "But",
+      "start": 21.88,
+      "end": 22.36
+    },
+    {
+      "word": "the",
+      "start": 22.36,
+      "end": 22.44
+    },
+    {
+      "word": "update",
+      "start": 22.44,
+      "end": 22.68
+    },
+    {
+      "word": "is",
+      "start": 22.68,
+      "end": 22.82
+    },
+    {
+      "word": "clipped,",
+      "start": 22.82,
+      "end": 23.14
+    },
+    {
+      "word": "so",
+      "start": 23.2,
+      "end": 23.42
+    },
+    {
+      "word": "the",
+      "start": 23.42,
+      "end": 23.5
+    },
+    {
+      "word": "model",
+      "start": 23.5,
+      "end": 23.72
+    },
+    {
+      "word": "cannot",
+      "start": 23.72,
+      "end": 23.88
+    },
+    {
+      "word": "change",
+      "start": 23.88,
+      "end": 24.2
+    },
+    {
+      "word": "too",
+      "start": 24.2,
+      "end": 24.4
+    },
+    {
+      "word": "much",
+      "start": 24.4,
+      "end": 24.68
+    },
+    {
+      "word": "in",
+      "start": 24.68,
+      "end": 24.88
+    },
+    {
+      "word": "a",
+      "start": 24.88,
+      "end": 24.96
+    },
+    {
+      "word": "single",
+      "start": 24.96,
+      "end": 25.18
+    },
+    {
+      "word": "step.",
+      "start": 25.18,
+      "end": 25.46
+    },
+    {
+      "word": "Hence",
+      "start": 25.7,
+      "end": 26.16
+    },
+    {
+      "word": "the",
+      "start": 26.16,
+      "end": 26.3
+    },
+    {
+      "word": "name,",
+      "start": 26.3,
+      "end": 26.54
+    },
+    {
+      "word": "a",
+      "start": 26.54,
+      "end": 26.74
+    },
+    {
+      "word": "careful",
+      "start": 26.74,
+      "end": 27.02
+    },
+    {
+      "word": "nudge",
+      "start": 27.02,
+      "end": 27.38
+    },
+    {
+      "word": "rather",
+      "start": 27.38,
+      "end": 27.64
+    },
+    {
+      "word": "than",
+      "start": 27.64,
+      "end": 27.88
+    },
+    {
+      "word": "a",
+      "start": 27.88,
+      "end": 27.96
+    },
+    {
+      "word": "wild",
+      "start": 27.96,
+      "end": 28.18
+    },
+    {
+      "word": "leap.",
+      "start": 28.18,
+      "end": 28.4
+    }
+  ]
+}

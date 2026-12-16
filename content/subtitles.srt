@@ -1,39 +1,703 @@
 1
-00:00:00,500 --> 00:00:01,367
-Welcome to this video.
+00:00:00,500 --> 00:00:04,933
+In 2022, OpenAI tested a model one
+hundred times smaller than GPT-3.
 
 2
-00:00:01,967 --> 00:00:04,533
-Replace this hook paragraph with
-your real opening narration.
+00:00:05,167 --> 00:00:09,467
+The 1.3 billion parameter
+version of Instruct GPT produced
 
 3
-00:00:07,500 --> 00:00:08,467
-Here is the main point.
+00:00:09,467 --> 00:00:12,867
+answers that human raters
+preferred to the much larger GPT-3,
 
 4
-00:00:08,733 --> 00:00:13,033
-Split your script into one paragraph
-per blank line so each paragraph maps to
+00:00:13,000 --> 00:00:14,767
+at 175 billion parameters.
 
 5
-00:00:13,033 --> 00:00:15,767
-one voiceover clip and one
-Whisper timing sidecar.
+00:00:15,233 --> 00:00:17,433
+Same architecture, same pretraining data.
 
 6
-00:00:17,467 --> 00:00:19,033
-If this helped, hit like,
+00:00:18,367 --> 00:00:21,533
+The only difference was one final
+training stage built on human feedback.
 
 7
-00:00:19,200 --> 00:00:20,300
-subscribe to Spokio Studio,
+00:00:21,867 --> 00:00:24,833
+That stage is called reinforcement
+learning from human feedback,
 
 8
-00:00:20,600 --> 00:00:21,600
-and drop a comment below.
+00:00:25,067 --> 00:00:28,033
+and it is the recipe that turned
+raw text predictors into assistants.
 
 9
-00:00:22,000 --> 00:00:23,833
+00:00:28,033 --> 00:00:29,767
+Here is the whole pipeline:
+
+10
+00:00:30,067 --> 00:00:31,333
+demonstrations, preferences,
+
+11
+00:00:31,800 --> 00:00:34,600
+a reward model, and a policy
+that learns to earn its score,
+
+12
+00:00:34,767 --> 00:00:36,067
+with no hand written formula.
+
+13
+00:00:39,033 --> 00:00:40,900
+Start with a base model
+straight out of pretraining.
+
+14
+00:00:41,100 --> 00:00:42,467
+It has read an ocean of text,
+
+15
+00:00:42,567 --> 00:00:43,800
+and it is excellent at one job:
+
+16
+00:00:43,833 --> 00:00:44,567
+guess the next token.
+
+17
+00:00:44,833 --> 00:00:45,900
+So when you ask it something,
+
+18
+00:00:46,167 --> 00:00:47,667
+it might continue with
+a follow up question,
+
+19
+00:00:47,667 --> 00:00:49,000
+or a list of related queries,
+
+20
+00:00:49,067 --> 00:00:51,167
+because that pattern is
+common in its training data.
+
+21
+00:00:51,467 --> 00:00:53,067
+It is predicting, not answering.
+
+22
+00:00:53,567 --> 00:00:55,600
+It does not yet know that
+you want a helpful response.
+
+23
+00:00:56,933 --> 00:00:59,000
+Pretraining optimizes for plausible text,
+
+24
+00:00:59,167 --> 00:01:00,833
+not for what a human
+would call a good answer.
+
+25
+00:01:02,300 --> 00:01:04,533
+The first fix is supervised fine tuning.
+
+26
+00:01:04,833 --> 00:01:07,200
+Humans write or curate
+demonstration answers,
+
+27
+00:01:07,433 --> 00:01:09,033
+and the model learns to imitate them.
+
+28
+00:01:09,367 --> 00:01:10,900
+That works surprisingly well,
+
+29
+00:01:11,033 --> 00:01:13,500
+and it is step one of the
+Instruct GPT pipeline.
+
+30
+00:01:14,033 --> 00:01:15,733
+But demonstrations have a ceiling.
+
+31
+00:01:16,167 --> 00:01:19,567
+Writing a gold standard answer for every
+possible prompt is slow and expensive,
+
+32
+00:01:19,933 --> 00:01:21,033
+and for open ended requests,
+
+33
+00:01:21,333 --> 00:01:22,500
+like drafting a friendly reply,
+
+34
+00:01:22,833 --> 00:01:24,367
+there is no single correct answer.
+
+35
+00:01:24,800 --> 00:01:28,233
+Humans are much better at comparing two
+answers than writing a perfect one from
+
+36
+00:01:28,233 --> 00:01:28,433
+scratch.
+
+37
+00:01:30,467 --> 00:01:32,400
+So step two collects preferences.
+
+38
+00:01:32,867 --> 00:01:35,467
+The same prompt goes to
+the model several times,
+
+39
+00:01:35,567 --> 00:01:36,633
+producing different answers.
+
+40
+00:01:37,033 --> 00:01:39,467
+A human labeler, or later another AI,
+
+41
+00:01:39,833 --> 00:01:42,300
+reads them side by side
+and picks the better one.
+
+42
+00:01:42,800 --> 00:01:44,500
+In the Instruct GPT project,
+
+43
+00:01:44,933 --> 00:01:47,567
+labelers ranked four to
+nine responses per prompt,
+
+44
+00:01:47,733 --> 00:01:50,833
+which turns into a surprising
+number of pairwise comparisons.
+
+45
+00:01:51,400 --> 00:01:55,133
+Do that across thousands of prompts and
+you get a dataset of winners and losers.
+
+46
+00:01:55,733 --> 00:01:57,600
+Notice what the human never had to do:
+
+47
+00:01:57,733 --> 00:02:01,200
+assign a numeric score, or explain
+exactly why one answer is better.
+
+48
+00:02:01,333 --> 00:02:03,000
+They just pointed at the one they liked.
+
+49
+00:02:04,367 --> 00:02:06,367
+Now turn those comparisons into a teacher.
+
+50
+00:02:06,600 --> 00:02:08,767
+We train a second model, the reward model,
+
+51
+00:02:08,967 --> 00:02:10,733
+to predict which answer
+a human would prefer.
+
+52
+00:02:11,100 --> 00:02:12,833
+It reads a prompt and a response,
+
+53
+00:02:13,133 --> 00:02:14,433
+then outputs a single number:
+
+54
+00:02:14,533 --> 00:02:15,300
+the predicted reward.
+
+55
+00:02:16,233 --> 00:02:18,533
+The classic assumption is
+the Bradley Terry model.
+
+56
+00:02:19,067 --> 00:02:21,500
+If answer A is truly better than answer B,
+
+57
+00:02:21,667 --> 00:02:24,767
+the chance a human picks A grows with
+the difference between their rewards.
+
+58
+00:02:25,100 --> 00:02:27,633
+So the loss pushes the winner's
+score above the loser's,
+
+59
+00:02:27,633 --> 00:02:28,933
+using a sigmoid over that gap.
+
+60
+00:02:29,667 --> 00:02:31,333
+Maximize the probability
+of those preferences,
+
+61
+00:02:31,633 --> 00:02:34,000
+and the critic becomes a compressed
+stand in for human taste.
+
+62
+00:02:35,933 --> 00:02:37,200
+With a reward model in hand,
+
+63
+00:02:37,400 --> 00:02:39,467
+the third step is actual
+reinforcement learning.
+
+64
+00:02:40,067 --> 00:02:41,900
+The current language model is the policy.
+
+65
+00:02:42,167 --> 00:02:44,400
+It sees a prompt, generates
+a complete answer,
+
+66
+00:02:44,567 --> 00:02:45,833
+and the reward model grades it.
+
+67
+00:02:46,200 --> 00:02:48,667
+That score is the only
+reward signal in the loop.
+
+68
+00:02:49,433 --> 00:02:50,700
+Proximal policy optimization,
+
+69
+00:02:51,100 --> 00:02:52,567
+usually shortened to P P O,
+
+70
+00:02:52,800 --> 00:02:56,400
+then nudges the model's weights to make
+high scoring answers more likely and low
+
+71
+00:02:56,400 --> 00:02:57,400
+scoring ones less likely.
+
+72
+00:02:57,800 --> 00:02:59,067
+But the update is clipped,
+
+73
+00:02:59,133 --> 00:03:01,400
+so the model cannot change
+too much in a single step.
+
+74
+00:03:01,633 --> 00:03:04,333
+Hence the name: a careful
+nudge rather than a wild leap.
+
+75
+00:03:05,500 --> 00:03:06,233
+There is a catch.
+
+76
+00:03:06,600 --> 00:03:08,233
+The critic is only an approximation,
+
+77
+00:03:08,567 --> 00:03:11,833
+so a policy that chases it too
+aggressively will find weird loopholes.
+
+78
+00:03:12,000 --> 00:03:15,533
+Without a constraint, the model might
+drift into gibberish that happens to score
+
+79
+00:03:15,533 --> 00:03:15,767
+well.
+
+80
+00:03:16,267 --> 00:03:17,533
+The fix is a leash.
+
+81
+00:03:17,933 --> 00:03:21,200
+We keep a frozen copy of the original
+supervised model as a reference,
+
+82
+00:03:21,400 --> 00:03:25,133
+and subtract a penalty proportional to the
+K L divergence between the current policy
+
+83
+00:03:25,133 --> 00:03:26,100
+and that reference.
+
+84
+00:03:26,667 --> 00:03:30,733
+In plain terms, every token that drifts
+too far from the model's old habits pays a
+
+85
+00:03:30,733 --> 00:03:30,933
+tax.
+
+86
+00:03:30,933 --> 00:03:32,767
+So the training objective is simple:
+
+87
+00:03:33,333 --> 00:03:34,300
+maximize the critic's score,
+
+88
+00:03:34,300 --> 00:03:36,467
+minus beta times the
+distance from the reference.
+
+89
+00:03:38,400 --> 00:03:39,967
+Here is where this method gets humbler.
+
+90
+00:03:40,067 --> 00:03:41,733
+The reward model is a proxy,
+
+91
+00:03:41,900 --> 00:03:42,467
+not the truth.
+
+92
+00:03:42,667 --> 00:03:44,667
+If you optimize against
+a proxy long enough,
+
+93
+00:03:44,800 --> 00:03:46,133
+you start exploiting its blind spots.
+
+94
+00:03:46,600 --> 00:03:47,933
+Researchers measured this directly.
+
+95
+00:03:48,267 --> 00:03:50,933
+As a policy pushes harder
+against a fixed reward model,
+
+96
+00:03:51,167 --> 00:03:52,533
+the proxy score keeps climbing,
+
+97
+00:03:52,700 --> 00:03:55,300
+but the true quality, judged
+by a gold standard model,
+
+98
+00:03:55,567 --> 00:03:57,433
+rises, peaks, and then falls.
+
+99
+00:03:57,800 --> 00:03:59,733
+The model has not learned
+to be more helpful.
+
+100
+00:03:59,900 --> 00:04:01,367
+It has learned to fool the critic.
+
+101
+00:04:02,133 --> 00:04:03,667
+This is Goodhart's law in action,
+
+102
+00:04:03,833 --> 00:04:05,167
+and it is called reward hacking.
+
+103
+00:04:06,600 --> 00:04:08,267
+So how do you keep the
+optimization honest?
+
+104
+00:04:08,767 --> 00:04:09,533
+Three levers.
+
+105
+00:04:09,967 --> 00:04:13,133
+First, the K L leash limits
+how far the policy can wander,
+
+106
+00:04:13,267 --> 00:04:15,000
+which is why its strength matters so much.
+
+107
+00:04:15,267 --> 00:04:19,233
+Second, keep refreshing the preference
+data so the reward model sees the policy's
+
+108
+00:04:19,233 --> 00:04:21,267
+newest tricks, an iterated online loop.
+
+109
+00:04:21,600 --> 00:04:24,367
+Third, mix pretraining
+gradients back into the updates.
+
+110
+00:04:24,667 --> 00:04:27,267
+That last trick fixed a problem
+called the alignment tax.
+
+111
+00:04:27,567 --> 00:04:28,733
+After this kind of tuning,
+
+112
+00:04:28,933 --> 00:04:31,233
+models had quietly gotten worse
+at some standard benchmarks,
+
+113
+00:04:31,533 --> 00:04:34,033
+and mixing pretraining back in
+recovered most of that loss.
+
+114
+00:04:35,933 --> 00:04:38,667
+Even with those fixes, the
+classic approach is complicated.
+
+115
+00:04:39,000 --> 00:04:40,233
+You train a reward model,
+
+116
+00:04:40,467 --> 00:04:42,900
+then run a whole reinforcement
+learning loop on top,
+
+117
+00:04:43,067 --> 00:04:44,667
+and both halves can be finicky.
+
+118
+00:04:45,100 --> 00:04:48,667
+In 2023, a team at Stanford
+asked a clever question:
+
+119
+00:04:49,033 --> 00:04:51,300
+if the best policy is
+defined by that reward,
+
+120
+00:04:51,600 --> 00:04:52,900
+can we skip the middleman?
+
+121
+00:04:53,400 --> 00:04:55,667
+Their answer is direct
+preference optimization,
+
+122
+00:04:56,000 --> 00:04:56,800
+or D P O.
+
+123
+00:04:57,100 --> 00:05:01,200
+It rewrites the reinforcement learning
+objective so the reward model disappears into
+
+124
+00:05:01,200 --> 00:05:02,167
+the language model itself.
+
+125
+00:05:02,167 --> 00:05:05,200
+Instead of training a
+critic and doing rollouts,
+
+126
+00:05:05,333 --> 00:05:08,833
+it trains directly on preferred and
+rejected answer pairs with a simple
+
+127
+00:05:08,833 --> 00:05:10,133
+classification style loss.
+
+128
+00:05:10,500 --> 00:05:12,833
+Same preference data, far simpler recipe.
+
+129
+00:05:14,033 --> 00:05:15,567
+And this family keeps branching.
+
+130
+00:05:16,200 --> 00:05:17,633
+Instead of human labelers,
+
+131
+00:05:17,700 --> 00:05:21,600
+Constitutional AI writes down a list of
+principles and has a model critique and rank
+
+132
+00:05:21,600 --> 00:05:25,200
+its own answers, a method called
+reinforcement learning from AI feedback.
+
+133
+00:05:25,600 --> 00:05:27,267
+For math, code, and logic,
+
+134
+00:05:27,433 --> 00:05:28,567
+there is an even cleaner signal:
+
+135
+00:05:28,667 --> 00:05:30,467
+just check whether the
+final answer is correct.
+
+136
+00:05:30,733 --> 00:05:33,400
+That is reinforcement learning
+with verifiable rewards,
+
+137
+00:05:33,667 --> 00:05:35,500
+the recipe behind recent reasoning models.
+
+138
+00:05:36,100 --> 00:05:37,700
+So where does that leave human feedback?
+
+139
+00:05:37,967 --> 00:05:38,733
+It never went away.
+
+140
+00:05:39,300 --> 00:05:41,967
+Verifiable rewards can tell a
+model if an answer is right.
+
+141
+00:05:42,567 --> 00:05:43,867
+Preferences teach it how to be helpful,
+
+142
+00:05:44,000 --> 00:05:45,367
+harmless, and easy to talk to.
+
+143
+00:05:47,400 --> 00:05:48,867
+Let's put the whole loop back together.
+
+144
+00:05:49,233 --> 00:05:51,467
+Pretraining gives the model raw knowledge.
+
+145
+00:05:52,000 --> 00:05:54,733
+Supervised fine tuning teaches it
+to imitate good demonstrations.
+
+146
+00:05:55,433 --> 00:05:57,467
+Preference comparisons
+train a reward model,
+
+147
+00:05:57,633 --> 00:05:58,867
+a stand in for human taste.
+
+148
+00:05:59,300 --> 00:06:00,667
+Then reinforcement learning,
+
+149
+00:06:00,933 --> 00:06:03,733
+usually P P O, updates the
+policy to win higher scores,
+
+150
+00:06:03,933 --> 00:06:06,167
+while a K L leash keeps it
+anchored to its reference.
+
+151
+00:06:06,533 --> 00:06:10,867
+And direct methods like D P O fold the
+critic and the loop into one simpler loss.
+
+152
+00:06:11,267 --> 00:06:12,933
+The big idea is one sentence:
+
+153
+00:06:13,133 --> 00:06:14,833
+instead of hand coding
+what good looks like,
+
+154
+00:06:14,967 --> 00:06:17,800
+we let humans compare, and let the
+model learn from those comparisons.
+
+155
+00:06:19,933 --> 00:06:21,500
+If this helped, hit like,
+
+156
+00:06:21,667 --> 00:06:22,767
+subscribe to Spokio Studio,
+
+157
+00:06:23,067 --> 00:06:24,067
+and drop a comment below.
+
+158
+00:06:24,467 --> 00:06:26,300
 Thanks for watching, and
 see you in the next one.

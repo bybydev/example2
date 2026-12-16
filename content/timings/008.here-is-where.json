@@ -1,0 +1,1033 @@
+{
+  "audio": "008.here-is-where.mp3",
+  "paragraph": 8,
+  "text": "Here is where this method gets humbler. The reward model is a proxy, not the truth. If you optimize against a proxy long enough, you start exploiting its blind spots. Researchers measured this directly. As a policy pushes harder against a fixed reward model, the proxy score keeps climbing, but the true quality, judged by a gold standard model, rises, peaks, and then falls. The model has not learned to be more helpful. It has learned to fool the critic. This is Goodhart's law in action, and it is called reward hacking.",
+  "transcript": "Here is where this method gets humbler. The reward model is a proxy, not the truth. If you optimize against a proxy long enough, you start exploiting its blind spots. Researchers measured this directly. As a policy pushes harder against a fixed reward model, the proxy score keeps climbing. But the true quality, judged by a gold standard model, rises, peaks, and then falls. The model has not learned to be more helpful. It has learned to fool the critic. This is Goodhart's Law in Action, and it is called reward hacking.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 0
+    }
+  ],
+  "duration": 27.4,
+  "failed_words": 0,
+  "failures": [],
+  "extra_heard": [],
+  "words": [
+    {
+      "word": "Here",
+      "start": 0.0,
+      "end": 0.34,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 0.34,
+      "end": 0.46,
+      "match": "exact"
+    },
+    {
+      "word": "where",
+      "start": 0.46,
+      "end": 0.58,
+      "match": "exact"
+    },
+    {
+      "word": "this",
+      "start": 0.58,
+      "end": 0.74,
+      "match": "exact"
+    },
+    {
+      "word": "method",
+      "start": 0.74,
+      "end": 0.96,
+      "match": "exact"
+    },
+    {
+      "word": "gets",
+      "start": 0.96,
+      "end": 1.16,
+      "match": "exact"
+    },
+    {
+      "word": "humbler.",
+      "start": 1.16,
+      "end": 1.56,
+      "match": "exact"
+    },
+    {
+      "word": "The",
+      "start": 1.68,
+      "end": 2.06,
+      "match": "exact"
+    },
+    {
+      "word": "reward",
+      "start": 2.06,
+      "end": 2.26,
+      "match": "exact"
+    },
+    {
+      "word": "model",
+      "start": 2.26,
+      "end": 2.56,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 2.56,
+      "end": 2.86,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 2.86,
+      "end": 2.96,
+      "match": "exact"
+    },
+    {
+      "word": "proxy,",
+      "start": 2.96,
+      "end": 3.34,
+      "match": "exact"
+    },
+    {
+      "word": "not",
+      "start": 3.5,
+      "end": 3.7,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 3.7,
+      "end": 3.82,
+      "match": "exact"
+    },
+    {
+      "word": "truth.",
+      "start": 3.82,
+      "end": 4.08,
+      "match": "exact"
+    },
+    {
+      "word": "If",
+      "start": 4.28,
+      "end": 4.66,
+      "match": "exact"
+    },
+    {
+      "word": "you",
+      "start": 4.66,
+      "end": 4.74,
+      "match": "exact"
+    },
+    {
+      "word": "optimize",
+      "start": 4.74,
+      "end": 5.08,
+      "match": "exact"
+    },
+    {
+      "word": "against",
+      "start": 5.08,
+      "end": 5.34,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 5.34,
+      "end": 5.54,
+      "match": "exact"
+    },
+    {
+      "word": "proxy",
+      "start": 5.54,
+      "end": 5.84,
+      "match": "exact"
+    },
+    {
+      "word": "long",
+      "start": 5.84,
+      "end": 6.02,
+      "match": "exact"
+    },
+    {
+      "word": "enough,",
+      "start": 6.02,
+      "end": 6.28,
+      "match": "exact"
+    },
+    {
+      "word": "you",
+      "start": 6.4,
+      "end": 6.5,
+      "match": "exact"
+    },
+    {
+      "word": "start",
+      "start": 6.5,
+      "end": 6.66,
+      "match": "exact"
+    },
+    {
+      "word": "exploiting",
+      "start": 6.66,
+      "end": 7.14,
+      "match": "exact"
+    },
+    {
+      "word": "its",
+      "start": 7.14,
+      "end": 7.28,
+      "match": "exact"
+    },
+    {
+      "word": "blind",
+      "start": 7.28,
+      "end": 7.5,
+      "match": "exact"
+    },
+    {
+      "word": "spots.",
+      "start": 7.5,
+      "end": 7.72,
+      "match": "exact"
+    },
+    {
+      "word": "Researchers",
+      "start": 8.2,
+      "end": 8.64,
+      "match": "exact"
+    },
+    {
+      "word": "measured",
+      "start": 8.64,
+      "end": 9.02,
+      "match": "exact"
+    },
+    {
+      "word": "this",
+      "start": 9.02,
+      "end": 9.22,
+      "match": "exact"
+    },
+    {
+      "word": "directly.",
+      "start": 9.22,
+      "end": 9.52,
+      "match": "exact"
+    },
+    {
+      "word": "As",
+      "start": 9.86,
+      "end": 10.26,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 10.26,
+      "end": 10.36,
+      "match": "exact"
+    },
+    {
+      "word": "policy",
+      "start": 10.36,
+      "end": 10.68,
+      "match": "exact"
+    },
+    {
+      "word": "pushes",
+      "start": 10.68,
+      "end": 10.9,
+      "match": "exact"
+    },
+    {
+      "word": "harder",
+      "start": 10.9,
+      "end": 11.28,
+      "match": "exact"
+    },
+    {
+      "word": "against",
+      "start": 11.28,
+      "end": 11.6,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 11.6,
+      "end": 11.76,
+      "match": "exact"
+    },
+    {
+      "word": "fixed",
+      "start": 11.76,
+      "end": 11.98,
+      "match": "exact"
+    },
+    {
+      "word": "reward",
+      "start": 11.98,
+      "end": 12.2,
+      "match": "exact"
+    },
+    {
+      "word": "model,",
+      "start": 12.2,
+      "end": 12.52,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 12.76,
+      "end": 13.0,
+      "match": "exact"
+    },
+    {
+      "word": "proxy",
+      "start": 13.0,
+      "end": 13.32,
+      "match": "exact"
+    },
+    {
+      "word": "score",
+      "start": 13.32,
+      "end": 13.52,
+      "match": "exact"
+    },
+    {
+      "word": "keeps",
+      "start": 13.52,
+      "end": 13.76,
+      "match": "exact"
+    },
+    {
+      "word": "climbing,",
+      "start": 13.76,
+      "end": 14.12,
+      "match": "exact"
+    },
+    {
+      "word": "but",
+      "start": 14.3,
+      "end": 14.64,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 14.64,
+      "end": 14.74,
+      "match": "exact"
+    },
+    {
+      "word": "true",
+      "start": 14.74,
+      "end": 14.9,
+      "match": "exact"
+    },
+    {
+      "word": "quality,",
+      "start": 14.9,
+      "end": 15.26,
+      "match": "exact"
+    },
+    {
+      "word": "judged",
+      "start": 15.46,
+      "end": 15.88,
+      "match": "exact"
+    },
+    {
+      "word": "by",
+      "start": 15.88,
+      "end": 16.1,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 16.1,
+      "end": 16.22,
+      "match": "exact"
+    },
+    {
+      "word": "gold",
+      "start": 16.22,
+      "end": 16.38,
+      "match": "exact"
+    },
+    {
+      "word": "standard",
+      "start": 16.38,
+      "end": 16.6,
+      "match": "exact"
+    },
+    {
+      "word": "model,",
+      "start": 16.6,
+      "end": 16.9,
+      "match": "exact"
+    },
+    {
+      "word": "rises,",
+      "start": 17.18,
+      "end": 17.64,
+      "match": "exact"
+    },
+    {
+      "word": "peaks,",
+      "start": 17.92,
+      "end": 18.24,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 18.46,
+      "end": 18.62,
+      "match": "exact"
+    },
+    {
+      "word": "then",
+      "start": 18.62,
+      "end": 18.72,
+      "match": "exact"
+    },
+    {
+      "word": "falls.",
+      "start": 18.72,
+      "end": 19.04,
+      "match": "exact"
+    },
+    {
+      "word": "The",
+      "start": 19.4,
+      "end": 19.84,
+      "match": "exact"
+    },
+    {
+      "word": "model",
+      "start": 19.84,
+      "end": 20.08,
+      "match": "exact"
+    },
+    {
+      "word": "has",
+      "start": 20.08,
+      "end": 20.2,
+      "match": "exact"
+    },
+    {
+      "word": "not",
+      "start": 20.2,
+      "end": 20.4,
+      "match": "exact"
+    },
+    {
+      "word": "learned",
+      "start": 20.4,
+      "end": 20.68,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 20.68,
+      "end": 20.8,
+      "match": "exact"
+    },
+    {
+      "word": "be",
+      "start": 20.8,
+      "end": 20.88,
+      "match": "exact"
+    },
+    {
+      "word": "more",
+      "start": 20.88,
+      "end": 21.04,
+      "match": "exact"
+    },
+    {
+      "word": "helpful.",
+      "start": 21.04,
+      "end": 21.32,
+      "match": "exact"
+    },
+    {
+      "word": "It",
+      "start": 21.5,
+      "end": 21.94,
+      "match": "exact"
+    },
+    {
+      "word": "has",
+      "start": 21.94,
+      "end": 22.02,
+      "match": "exact"
+    },
+    {
+      "word": "learned",
+      "start": 22.02,
+      "end": 22.24,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 22.24,
+      "end": 22.38,
+      "match": "exact"
+    },
+    {
+      "word": "fool",
+      "start": 22.38,
+      "end": 22.6,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 22.6,
+      "end": 22.76,
+      "match": "exact"
+    },
+    {
+      "word": "critic.",
+      "start": 22.76,
+      "end": 22.98,
+      "match": "exact"
+    },
+    {
+      "word": "This",
+      "start": 23.74,
+      "end": 24.18,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 24.18,
+      "end": 24.38,
+      "match": "exact"
+    },
+    {
+      "word": "Goodhart's",
+      "start": 24.38,
+      "end": 24.76,
+      "match": "exact"
+    },
+    {
+      "word": "law",
+      "start": 24.76,
+      "end": 24.86,
+      "match": "exact"
+    },
+    {
+      "word": "in",
+      "start": 24.86,
+      "end": 25.02,
+      "match": "exact"
+    },
+    {
+      "word": "action,",
+      "start": 25.02,
+      "end": 25.28,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 25.44,
+      "end": 25.7,
+      "match": "exact"
+    },
+    {
+      "word": "it",
+      "start": 25.7,
+      "end": 25.76,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 25.76,
+      "end": 25.88,
+      "match": "exact"
+    },
+    {
+      "word": "called",
+      "start": 25.88,
+      "end": 26.1,
+      "match": "exact"
+    },
+    {
+      "word": "reward",
+      "start": 26.1,
+      "end": 26.4,
+      "match": "exact"
+    },
+    {
+      "word": "hacking.",
+      "start": 26.4,
+      "end": 26.76,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "Here",
+      "start": 0.0,
+      "end": 0.34
+    },
+    {
+      "word": "is",
+      "start": 0.34,
+      "end": 0.46
+    },
+    {
+      "word": "where",
+      "start": 0.46,
+      "end": 0.58
+    },
+    {
+      "word": "this",
+      "start": 0.58,
+      "end": 0.74
+    },
+    {
+      "word": "method",
+      "start": 0.74,
+      "end": 0.96
+    },
+    {
+      "word": "gets",
+      "start": 0.96,
+      "end": 1.16
+    },
+    {
+      "word": "humbler.",
+      "start": 1.16,
+      "end": 1.56
+    },
+    {
+      "word": "The",
+      "start": 1.68,
+      "end": 2.06
+    },
+    {
+      "word": "reward",
+      "start": 2.06,
+      "end": 2.26
+    },
+    {
+      "word": "model",
+      "start": 2.26,
+      "end": 2.56
+    },
+    {
+      "word": "is",
+      "start": 2.56,
+      "end": 2.86
+    },
+    {
+      "word": "a",
+      "start": 2.86,
+      "end": 2.96
+    },
+    {
+      "word": "proxy,",
+      "start": 2.96,
+      "end": 3.34
+    },
+    {
+      "word": "not",
+      "start": 3.5,
+      "end": 3.7
+    },
+    {
+      "word": "the",
+      "start": 3.7,
+      "end": 3.82
+    },
+    {
+      "word": "truth.",
+      "start": 3.82,
+      "end": 4.08
+    },
+    {
+      "word": "If",
+      "start": 4.28,
+      "end": 4.66
+    },
+    {
+      "word": "you",
+      "start": 4.66,
+      "end": 4.74
+    },
+    {
+      "word": "optimize",
+      "start": 4.74,
+      "end": 5.08
+    },
+    {
+      "word": "against",
+      "start": 5.08,
+      "end": 5.34
+    },
+    {
+      "word": "a",
+      "start": 5.34,
+      "end": 5.54
+    },
+    {
+      "word": "proxy",
+      "start": 5.54,
+      "end": 5.84
+    },
+    {
+      "word": "long",
+      "start": 5.84,
+      "end": 6.02
+    },
+    {
+      "word": "enough,",
+      "start": 6.02,
+      "end": 6.28
+    },
+    {
+      "word": "you",
+      "start": 6.4,
+      "end": 6.5
+    },
+    {
+      "word": "start",
+      "start": 6.5,
+      "end": 6.66
+    },
+    {
+      "word": "exploiting",
+      "start": 6.66,
+      "end": 7.14
+    },
+    {
+      "word": "its",
+      "start": 7.14,
+      "end": 7.28
+    },
+    {
+      "word": "blind",
+      "start": 7.28,
+      "end": 7.5
+    },
+    {
+      "word": "spots.",
+      "start": 7.5,
+      "end": 7.72
+    },
+    {
+      "word": "Researchers",
+      "start": 8.2,
+      "end": 8.64
+    },
+    {
+      "word": "measured",
+      "start": 8.64,
+      "end": 9.02
+    },
+    {
+      "word": "this",
+      "start": 9.02,
+      "end": 9.22
+    },
+    {
+      "word": "directly.",
+      "start": 9.22,
+      "end": 9.52
+    },
+    {
+      "word": "As",
+      "start": 9.86,
+      "end": 10.26
+    },
+    {
+      "word": "a",
+      "start": 10.26,
+      "end": 10.36
+    },
+    {
+      "word": "policy",
+      "start": 10.36,
+      "end": 10.68
+    },
+    {
+      "word": "pushes",
+      "start": 10.68,
+      "end": 10.9
+    },
+    {
+      "word": "harder",
+      "start": 10.9,
+      "end": 11.28
+    },
+    {
+      "word": "against",
+      "start": 11.28,
+      "end": 11.6
+    },
+    {
+      "word": "a",
+      "start": 11.6,
+      "end": 11.76
+    },
+    {
+      "word": "fixed",
+      "start": 11.76,
+      "end": 11.98
+    },
+    {
+      "word": "reward",
+      "start": 11.98,
+      "end": 12.2
+    },
+    {
+      "word": "model,",
+      "start": 12.2,
+      "end": 12.52
+    },
+    {
+      "word": "the",
+      "start": 12.76,
+      "end": 13.0
+    },
+    {
+      "word": "proxy",
+      "start": 13.0,
+      "end": 13.32
+    },
+    {
+      "word": "score",
+      "start": 13.32,
+      "end": 13.52
+    },
+    {
+      "word": "keeps",
+      "start": 13.52,
+      "end": 13.76
+    },
+    {
+      "word": "climbing.",
+      "start": 13.76,
+      "end": 14.12
+    },
+    {
+      "word": "But",
+      "start": 14.3,
+      "end": 14.64
+    },
+    {
+      "word": "the",
+      "start": 14.64,
+      "end": 14.74
+    },
+    {
+      "word": "true",
+      "start": 14.74,
+      "end": 14.9
+    },
+    {
+      "word": "quality,",
+      "start": 14.9,
+      "end": 15.26
+    },
+    {
+      "word": "judged",
+      "start": 15.46,
+      "end": 15.88
+    },
+    {
+      "word": "by",
+      "start": 15.88,
+      "end": 16.1
+    },
+    {
+      "word": "a",
+      "start": 16.1,
+      "end": 16.22
+    },
+    {
+      "word": "gold",
+      "start": 16.22,
+      "end": 16.38
+    },
+    {
+      "word": "standard",
+      "start": 16.38,
+      "end": 16.6
+    },
+    {
+      "word": "model,",
+      "start": 16.6,
+      "end": 16.9
+    },
+    {
+      "word": "rises,",
+      "start": 17.18,
+      "end": 17.64
+    },
+    {
+      "word": "peaks,",
+      "start": 17.92,
+      "end": 18.24
+    },
+    {
+      "word": "and",
+      "start": 18.46,
+      "end": 18.62
+    },
+    {
+      "word": "then",
+      "start": 18.62,
+      "end": 18.72
+    },
+    {
+      "word": "falls.",
+      "start": 18.72,
+      "end": 19.04
+    },
+    {
+      "word": "The",
+      "start": 19.4,
+      "end": 19.84
+    },
+    {
+      "word": "model",
+      "start": 19.84,
+      "end": 20.08
+    },
+    {
+      "word": "has",
+      "start": 20.08,
+      "end": 20.2
+    },
+    {
+      "word": "not",
+      "start": 20.2,
+      "end": 20.4
+    },
+    {
+      "word": "learned",
+      "start": 20.4,
+      "end": 20.68
+    },
+    {
+      "word": "to",
+      "start": 20.68,
+      "end": 20.8
+    },
+    {
+      "word": "be",
+      "start": 20.8,
+      "end": 20.88
+    },
+    {
+      "word": "more",
+      "start": 20.88,
+      "end": 21.04
+    },
+    {
+      "word": "helpful.",
+      "start": 21.04,
+      "end": 21.32
+    },
+    {
+      "word": "It",
+      "start": 21.5,
+      "end": 21.94
+    },
+    {
+      "word": "has",
+      "start": 21.94,
+      "end": 22.02
+    },
+    {
+      "word": "learned",
+      "start": 22.02,
+      "end": 22.24
+    },
+    {
+      "word": "to",
+      "start": 22.24,
+      "end": 22.38
+    },
+    {
+      "word": "fool",
+      "start": 22.38,
+      "end": 22.6
+    },
+    {
+      "word": "the",
+      "start": 22.6,
+      "end": 22.76
+    },
+    {
+      "word": "critic.",
+      "start": 22.76,
+      "end": 22.98
+    },
+    {
+      "word": "This",
+      "start": 23.74,
+      "end": 24.18
+    },
+    {
+      "word": "is",
+      "start": 24.18,
+      "end": 24.38
+    },
+    {
+      "word": "Goodhart's",
+      "start": 24.38,
+      "end": 24.76
+    },
+    {
+      "word": "Law",
+      "start": 24.76,
+      "end": 24.86
+    },
+    {
+      "word": "in",
+      "start": 24.86,
+      "end": 25.02
+    },
+    {
+      "word": "Action,",
+      "start": 25.02,
+      "end": 25.28
+    },
+    {
+      "word": "and",
+      "start": 25.44,
+      "end": 25.7
+    },
+    {
+      "word": "it",
+      "start": 25.7,
+      "end": 25.76
+    },
+    {
+      "word": "is",
+      "start": 25.76,
+      "end": 25.88
+    },
+    {
+      "word": "called",
+      "start": 25.88,
+      "end": 26.1
+    },
+    {
+      "word": "reward",
+      "start": 26.1,
+      "end": 26.4
+    },
+    {
+      "word": "hacking.",
+      "start": 26.4,
+      "end": 26.76
+    }
+  ]
+}

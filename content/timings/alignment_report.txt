@@ -1,7 +1,20 @@
 RESULT: PASS
-Words: 64   Failed: 1 (1.56%)   Limit: 40 total, 25% per file
+Words: 1190   Failed: 3 (0.25%)   Limit: 40 total, 25% per file
 
-001.welcome-to-this.mp3: 0/13 failed   [large-v3 (0 failed)]
-002.here-is-the.mp3: 0/27 failed   [large-v3 (0 failed)]
-003.if-this-helped.mp3: 1/24 failed   [large-v3 (1 failed)]
+001.in-2022-openai.mp3: 0/97 failed   [large-v3 (0 failed)]
+002.start-with-a.mp3: 0/87 failed   [large-v3 (0 failed)]
+003.the-first-fix.mp3: 0/83 failed   [large-v3 (0 failed)]
+004.so-step-two.mp3: 0/99 failed   [large-v3 (0 failed)]
+005.now-turn-those.mp3: 0/101 failed   [large-v3 (0 failed)]
+    extra words heard, not in script: Thank you.
+006.with-a-reward.mp3: 1/98 failed   [large-v3 (1 failed)]
+    word #1 "a" @ 0.28s: heard "the"
+007.there-is-a.mp3: 1/106 failed   [large-v3 (1 failed)]
+    word #96 "critic's" @ 28.38s: heard "critic"
+008.here-is-where.mp3: 0/92 failed   [large-v3 (0 failed)]
+009.so-how-do.mp3: 0/91 failed   [large-v3 (0 failed)]
+010.even-with-those.mp3: 0/108 failed   [large-v3 (0 failed)]
+011.and-this-family.mp3: 0/102 failed   [large-v3 (0 failed)]
+012.let-s-put-the.mp3: 0/102 failed   [large-v3 (0 failed)]
+013.if-this-helped.mp3: 1/24 failed   [large-v3 (1 failed)]
     word #7 "Spokio" @ 2.32s: heard "Spokeo"

@@ -1,68 +1,145 @@
-# Storyboard — <Video Title>
+# Storyboard — RLHF Explained: How Humans Teach AI What "Better" Means
 
-- **Target length:** <Set in Step 0 plan based on topic depth — avoid stretching or compressing to an arbitrary default> (quick calibration rule: **~175 words per finished minute** including padding — verify with `mycli remotion doctor --storyboard`)
-- **Audience:** <Define your target viewer and depth>
+- **Target length:** ~6:51 total (8 chapters / 13 paragraphs, 1,188 spoken words — `doctor --storyboard`: 6m51s@180wpm, 7m27s@165wpm)
+- **Audience:** ML-curious developers, engineers, technical PMs, and students who use chat assistants daily but have never seen the RLHF pipeline drawn end to end. Assumes "LLMs predict tokens" and "a bit of calculus"; no RL background needed.
 - **Canvas & visual system (`src/theme/tokens.ts`, `src/ui/Stage.tsx`):** 1920×1080, 30 fps, full-canvas compact safe padding (`80px` X / `54px` Y → `1760×972px` live visual area)
   - Background: `#131B2E` (gradient to `#0F172A`) | Surface cards: `#1C2842` / `#253456` | Subtle border: `rgba(255,255,255,0.14)`
   - **Semantic color coding (keep consistent across every chapter):**
-    - **Cyan (`#38BDF8`)** — Primary concept, baseline, parallel/efficient path
-    - **Amber (`#F59E0B`)** — Contrasting concept, trade-off, cost/latency pressure
-    - **Emerald (`#34D399`)** — Optimizations, wins, takeaways, positive outcomes
-    - **Rose (`#FB7185`)** — Bottlenecks, failure modes, hard ceilings, warnings
-  - Typography (`public/fonts/`, `src/theme/fonts.ts`): `Space Grotesk` (`display`) for titles & thumbnails, `Inter` (`sans`) for body & captions, `JetBrains Mono` (`mono`) for code, badges, and counters, `Caveat` (`handwritten`) for callout annotations.
-  - Audio (`src/lib/audio.tsx`): `VoiceoverTrack` (`public/voiceover/*.mp3`), global `<BackgroundMusic />` mounted once in `src/Video.tsx` (`public/music/bg-ambient.mp3`, `volume={0.08}`), and typed `<Sfx />` cues (`public/sfx/*.mp3`).
-- **Motion-design & anti-slide-deck rules:**
-  - **Toolkit, not a fixed layout mold:** The starter chapters and `src/ui/` primitives are a minimal demo and optional building blocks — never blindly clone their card/grid look. Tailor each video's visual style, custom graphics/SVGs, layout composition, and pacing to its own topic and narrative.
-  - **Use boxes sparingly & leave breathing room:** Laying diagrams, equations, SVGs, and charts directly on the open canvas is completely fine — don't try to fill every empty space or wrap everything in bordered cards. Keep layouts airy and easy to scan, using boxes where grouping genuinely adds clarity.
-  - **Include drafted voiceover text per beat:** Write each beat's spoken narration directly inside `content/storyboard.md` so narration, visual layout, and `cueFrame()` words are reviewed together; in Step 2, derive and extract `content/voiceover.md` from these paragraphs (with light Chatterbox/TTS-friendly polish as needed — avoid doubled hyphenated words like `matrix-matrix`/`back-to-back`, echoed phrases inside one paragraph, semicolons, and unspaced PascalCase). Keep speech human: when showing a long list on screen (e.g., 6+ tools or agents), read only 2–3 representative examples out loud and move on.
-  - **Write concise spatial choreography instead of ASCII wireframes:** Describe each beat as *Start → On `"cue"` → reframe/reveal* (2–4 lines) so motion, balance, and negative space are clear without boxy ASCII art. (See `docs/writing-and-tts.md` and `docs/visual-and-motion.md` for full rules.)
-  - Use `<Stage>`'s default **transient chapter badge** (`0px` layout cost, fades out after `~2.5s`) — never pin a permanent header bar or 4-dot legend strip across every chapter.
-  - **Busy illustration beats** (loops, pipelines, code + diagram splits, waterfalls, trees, shields): **no `<SectionTitle>` header/eyebrow/subtitle** — let the diagram fill the full canvas with labels inside its nodes/panels.
-  - **Spacious thesis / roadmap / checklist beats:** keep a crisp single-line title only (no redundant narration subtitle).
-  - **Progressive reveal & spatial reframing (no dimmed spoilers):** Open every beat visually alive on its first focal subject (centered or wide, zero empty dead space), then reveal subsequent panels, bars, rows, and columns fresh (`opacity: 0 → 1`) on exact single-word `cueFrame()` cues while earlier elements smoothly glide/reframe or hand off via a sub-beat — never pre-show future elements dimmed at `0.3` opacity. Pass `{ keepAtEnd: true }` to `sceneWindow()` on each chapter's last beat.
+    - **Cyan (`#38BDF8`)** — the policy / reference model, imitation path, baseline concepts
+    - **Amber (`#F59E0B`)** — human preferences, reward model / critic, scoring signal
+    - **Emerald (`#34D399`)** — wins, takeaways, DPO shortcut, verifiable rewards
+    - **Rose (`#FB7185`)** — drift, reward hacking, failure modes, alignment tax
+  - Typography (`public/fonts/`, `src/theme/fonts.ts`): `Space Grotesk` (`display`) for titles & diagrams, `Inter` (`sans`) for body, `JetBrains Mono` (`mono`) for formulas/labels/counters, `Caveat` (`handwritten`) for annotations.
+  - Audio (`src/lib/audio.tsx`): `VoiceoverTrack` (`public/voiceover/*.mp3`), global `<BackgroundMusic />` mounted once in `src/Video.tsx`, typed `<Sfx />` cues (`public/sfx/*.mp3`).
+- **Visual motif — "The alignment whiteboard":** answer cards (cyan = policy/reference answers), an amber **reward critic dial** that scores responses, a **KL tether/collar** anchored to a frozen reference model, and a proxy-vs-gold **Goodhart curve**. Equations (Bradley–Terry loss, KL-regularized objective, DPO loss) sit directly on the open canvas in KaTeX.
+- **Motion-design & anti-slide-deck rules:** never pre-show future elements dimmed; elements enter fresh (`0 → 1`) on exact `cueFrame()` words; busy diagrams omit `<SectionTitle>` chrome; spacious beats keep a crisp single-line title only; `{ keepAtEnd: true }` on every chapter's last beat.
+- **TTS hygiene:** never spell "RLHF"; write "P P O", "D P O", "K L" as spaced letters only where needed; space "Instruct GPT"; avoid em-dashes and semicolons in narration.
 
 ### Per-Chapter Word Budget Summary
 
 | Chapter | ID | Paragraphs | Focus | Target Words | Est. Time |
 | --- | --- | --- | --- | ---: | ---: |
-| 01 — Hook | `01-hook` | 1 | Opening paradox & thesis (25–45s, < 60s) | ~100 | ~0:34 |
-| 02 — Main Point | `02-main-point` | 2 | Core visual breakdown | ~250 | ~1:25 |
-| 03 — Outro | `03-outro` | 3 | Recap + Spokio Studio CTA | ~100 | ~0:34 |
-| **Total** | **3 chapters** | **3 paras** | **Replace with real chapters** | **~450** | **~2:35** |
+| 01 — Hook | `01-hook` | 1 | Paradox: 1.3B InstructGPT vs 175B GPT-3 + pipeline preview | 97 | ~0:35 |
+| 02 — Pretraining Gap | `02-pretraining-gap` | 2 | Next-token prediction ≠ intent; SFT imitation ceiling → comparisons | 170 | ~1:01 |
+| 03 — Reward Model | `03-reward-model` | 2 | Pairwise preferences → Bradley–Terry → reward-model loss | 201 | ~1:12 |
+| 04 — PPO & the Leash | `04-ppo-leash` | 2 | Policy–critic RL loop + KL leash to the frozen reference | 201 | ~1:12 |
+| 05 — Reward Hacking | `05-reward-hacking` | 2 | Proxy vs. gold curve, alignment tax, PPO-ptx | 183 | ~1:05 |
+| 06 — DPO & Beyond | `06-dpo-beyond` | 2 | DPO loss; RLAIF & verifiable rewards map | 210 | ~1:15 |
+| 07 — Recap | `07-recap` | 1 | 3-pillar visual recap | 102 | ~0:36 |
+| 08 — Outro | `08-outro` | 1 | Spokio Studio CTA | 24 | ~0:10 |
+| **Total** | **8 chapters** | **13 paras** | | **1,188** | **~6:51** |
 
 ---
 
 ## Chapter 01 — Hook (`01-hook`, paragraphs: 1)
 
-**Goal:** Open with a concrete hook or paradox, frame the core question, and establish the video's thesis — aim for **25–45 seconds (~70–120 spoken words)** and keep it **under 60 seconds** so the brand sting lands early.
+**Goal:** Land the paradox in the first 15 seconds — a 100× smaller model whose answers humans preferred to GPT-3 — then name the four-stage RLHF pipeline so the viewer knows exactly what the video will unpack. Keep it under 60 seconds so the brand sting arrives early.
 
-- **Paragraph 1 — Opening Hook *(Spacious Thesis Beat)*:**
-  - **Voiceover:** *"Welcome to this video. Replace this hook paragraph with your real opening narration."*
-  - **Beat:** State the hook and showcase bundled fonts, SFX, music, and synced Whisper timing.
-  - **Visuals:** Clean single-line `SectionTitle` (no redundant subtitle) + glowing thesis `Card` with handwritten `Caveat` note + 3-column `StatCallout` & `AnimatedNumber` strip.
-  - **Motion & `cueFrame` cues:** On `"Replace"` → slide in thesis banner; on `"hook"` → `pop-in` SFX + stat cards; on `"narration"` → `chime-positive` SFX + handwritten annotation.
+- **Paragraph 1 — The 100× Smaller Winner *(Spacious Thesis Beat)*:**
+  - **Voiceover:** *"In 2022, OpenAI tested a model one hundred times smaller than GPT-3. The 1.3 billion parameter version of Instruct GPT produced answers that human raters preferred to the much larger GPT-3, at 175 billion parameters. Same architecture, same pretraining data. The only difference was one final training stage built on human feedback. That stage is called reinforcement learning from human feedback, and it is the recipe that turned raw text predictors into assistants. Here is the whole pipeline: demonstrations, preferences, a reward model, and a policy that learns to earn its score, with no hand written formula."*
+  - **Visuals & Choreography:** Spacious thesis beat on the open canvas. **Start:** centered single-line `SectionTitle` "RLHF Explained" (no subtitle) above two model blocks — a compact cyan card `1.3B · InstructGPT` and a much wider amber-outlined bar `175B · GPT-3` (size bars scaled 1:100 visually as 2 stacked bars). **On `"smaller"`:** the 1.3B bar snaps in at 1/100th length with a `100×` bracket. **On `"preferred"`:** emerald verdict pill "human raters preferred" stamps onto the 1.3B card, with small mono footnote "175B InstructGPT vs 175B GPT-3: 85% ± 3% win rate (Ouyang et al., 2022)". **On `"architecture"`:** the two blocks lift up and "same architecture · same pretraining" tags slide in beside them. **On `"feedback"` / `"recipe"`:** blocks glide upward and a 4-chip pipeline strip (`Demonstrations → Preferences → Reward model → Policy`) springs in below. **On `"demonstrations"`, `"preferences"`, `"reward"`, `"policy"`:** each chip pops in sequence; the `Policy` chip gets a glowing "earns score" loop arrow on `"score"` and a handwritten Caveat note "no hand-coded reward!".
+  - **Motion & `cueFrame` cues:** On `"smaller"` → `slide` SFX (soft) + 1.3B bar snaps in; on `"preferred"` → `pop-in` SFX + verdict pill; on `"recipe"` → `chime-positive` SFX (36f) + pipeline strip; on `"demonstrations"` → `tick-digital` SFX + chip 1; on `"preferences"` → `tick-digital` SFX + chip 2; on `"reward"` → `tick-digital` SFX + chip 3; on `"policy"` → `tick-digital` SFX + chip 4.
 
 > **Brand sting** — after `01-hook` · 2.0s · silent (no voiceover) · configured in `video.config.json → brandSting`
 
 ---
 
-## Chapter 02 — Main Point (`02-main-point`, paragraphs: 2)
+## Chapter 02 — Pretraining Gap (`02-pretraining-gap`, paragraphs: 2)
 
-**Goal:** Illustrate the script-to-timeline sync pipeline visually using full-canvas diagrams and SFX.
+**Goal:** Make the core problem visceral: next-token prediction optimizes plausibility, not helpfulness. Then introduce supervised fine-tuning as step one and show why imitation alone hits a ceiling — motivating why humans are better at *comparing* than *writing* gold answers.
 
-- **Paragraph 2 — Sync Pipeline *(Full-Canvas Busy Diagram Beat — No `SectionTitle`)*:**
-  - **Voiceover:** *"Here is the main point. Split your script into one paragraph per blank line so each paragraph maps to one voiceover clip and one Whisper timing sidecar."*
-  - **Beat:** Show `content/voiceover.md` splitting into `public/voiceover/*.mp3` and `content/timings/*.json` (+ `content/subtitles.srt`).
-  - **Visuals & Choreography:** Full-canvas 3-column flow on `<Stage>`'s open backdrop (no `SectionTitle`). **Start:** `CodePanel` (`content/voiceover.md`) centered → **on `"maps"`:** glide `CodePanel` left and draw two separated `<SvgLink>` lanes right → **on `"voiceover"` / `"Whisper"`:** reveal stacked `NodeBox` targets (`public/voiceover/*.mp3` + `content/timings/*.json` with `MeterBar`) and bottom `CheckRow` (`content/subtitles.srt`).
-  - **Motion & `cueFrame` cues:** On `"Split"` → `slide` SFX + reveal `CodePanel`; on `"maps"` → `magnetic-snap` SFX + draw `SvgLink` connectors; on `"voiceover"` → `data-blip` SFX + `MP3` packet; on `"Whisper"` → `success-ding` SFX + `JSON` packet + `MeterBar` to 100% + `CheckRow` active.
+- **Paragraph 2 — Predicting, Not Answering *(Full-Canvas Diagram Beat — No `SectionTitle`)*:**
+  - **Voiceover:** *"Start with a base model straight out of pretraining. It has read an ocean of text, and it is excellent at one job: guess the next token. So when you ask it something, it might continue with a follow up question, or a list of related queries, because that pattern is common in its training data. It is predicting, not answering. It does not yet know that you want a helpful response. Pretraining optimizes for plausible text, not for what a human would call a good answer."*
+  - **Visuals & Choreography:** Full-canvas diagram on the open backdrop. **Start (frame 0):** a cyan prompt bubble "Explain why the sky is blue." sits left-of-center feeding into a `Base Model` node; a token-probability strip begins animating on the right. **On `"question"`:** the model's continuation card reveals a mirrored question "Why is the sky blue? …and other questions", with small token chips snapping one by one. **On `"predicting"`:** a `Next-token likelihood` meter lights cyan at 92% beside the token strip. **On `"human"`:** the canvas reframes — the objective meter glides left, and a new amber target card "A helpful answer a human would prefer" springs in on the right with a rose dashed gap arc labeled "objective mismatch" between the two. **On `"plausible"` / `"good"`:** bottom comparison strip: cyan "optimizes: plausible text" vs amber "wants: a good answer" (stepped underline).
+  - **Motion & `cueFrame` cues:** On `"question"` → `slide` SFX (soft) + continuation card; on `"predicting"` → `data-blip` SFX + likelihood meter; on `"human"` → `pop-in` SFX + amber target card + gap arc; on `"good"` → `thud-low` SFX (soft) + mismatch label.
+
+- **Paragraph 3 — Demonstrations & the Ceiling *(Full-Canvas Split Diagram Beat — No `SectionTitle`)*:**
+  - **Voiceover:** *"The first fix is supervised fine tuning. Humans write or curate demonstration answers, and the model learns to imitate them. That works surprisingly well, and it is step one of the Instruct GPT pipeline. But demonstrations have a ceiling. Writing a gold standard answer for every possible prompt is slow and expensive, and for open ended requests, like drafting a friendly reply, there is no single correct answer. Humans are much better at comparing two answers than writing a perfect one from scratch."*
+  - **Visuals & Choreography:** Full-canvas split. **Start:** centered stack of three amber handwritten "Demonstration" cards (human-written answers) with a downward arrow into the cyan `Model` node and an output "imitates ✦" card; a step badge "STEP 1 · SFT" sits top-left (clear of the transient chapter badge by starting below `y=120`). **On `"ceiling"`:** a rose ceiling beam drops over a rising "coverage" meter that caps at "every possible prompt?" — the meter stalls at the beam, with tiny cost/time chips (slow, expensive). **On `"answer"`:** counter-example pill "open-ended prompt: 'write a friendly reply'" → "no single gold answer". **On `"comparing"`:** the demo stack glides left; two answer cards `A` and `B` spring in side-by-side on the right with a cursor click choosing `A` and an amber "preferred" tag — a visual bridge to preferences.
+  - **Motion & `cueFrame` cues:** On `"supervised"` → `slide` SFX + demonstration stack; on `"ceiling"` → `thud-low` SFX + rose ceiling beam; on `"comparing"` → `magnetic-snap` SFX + A/B cards; on `"scratch"` → `pop-in` SFX + "preferred" tag.
 
 ---
 
-## Chapter 03 — Outro (`03-outro`, paragraphs: 3)
+## Chapter 03 — Reward Model (`03-reward-model`, paragraphs: 2)
 
-**Goal:** Close with a clean Spokio Studio CTA (like, subscribe, comment, thanks for watching, see you in the next one) while leaving YouTube's right-hand end-screen card zone unobstructed.
+**Goal:** Show how raw pairwise rankings become a trainable scalar critic: K responses ranked per prompt → winners/losers dataset → Bradley–Terry probability → sigmoid ranking loss.
 
-- **Paragraph 3 — Spokio Studio Outro *(Reusable `<OutroScene />`)*:**
+- **Paragraph 4 — Ranking Answers Into Winners & Losers *(Full-Canvas Diagram Beat — No `SectionTitle`)*:**
+  - **Voiceover:** *"So step two collects preferences. The same prompt goes to the model several times, producing different answers. A human labeler, or later another AI, reads them side by side and picks the better one. In the Instruct GPT project, labelers ranked four to nine responses per prompt, which turns into a surprising number of pairwise comparisons. Do that across thousands of prompts and you get a dataset of winners and losers. Notice what the human never had to do: assign a numeric score, or explain exactly why one answer is better. They just pointed at the one they liked."*
+  - **Visuals & Choreography:** Full-canvas preference-collection diagram. **Start:** one amber prompt card at top-center ("Write a friendly reply to a frustrated customer"), with three cyan answer cards fanning beneath it. **On `"labeler"`:** a labeler cursor/eyebrow chip "HUMAN LABELER" glides in beside the cards. **On `"ranked"`:** the cards snap into a vertical ranked stack `#1`…`#4` and a pair-counter formula appears: `4–9 responses → up to 36 pairwise comparisons per prompt` in mono. **On `"winners"`:** the stack splits into two lanes — emerald `WINNER` card vs rose `LOSER` card — repeated into a small dataset grid labeled `33k prompts · preference pairs`. **On `"pointed"`:** cursor clicks the winner; a Caveat note "no numbers, no essays — just this one ✓" appears; bottom strip: `never needed: numeric score · explanation`.
+  - **Motion & `cueFrame` cues:** On `"labeler"` → `slide` SFX (soft) + labeler chip; on `"ranked"` → `magnetic-snap` SFX + ranked stack + pair counter; on `"winners"` → `pop-in` SFX + winner/loser split; on `"pointed"` → `mouse-click` SFX + click ripple + Caveat note.
+
+- **Paragraph 5 — The Reward Model & Bradley–Terry Loss *(Full-Canvas Diagram + Equation Beat — No `SectionTitle`)*:**
+  - **Voiceover:** *"Now turn those comparisons into a teacher. We train a second model, the reward model, to predict which answer a human would prefer. It reads a prompt and a response, then outputs a single number: the predicted reward. The classic assumption is the Bradley Terry model. If answer A is truly better than answer B, the chance a human picks A grows with the difference between their rewards. So the loss pushes the winner's score above the loser's, using a sigmoid over that gap. Maximize the probability of those preferences, and the critic becomes a compressed stand in for human taste."*
+  - **Visuals & Choreography:** Full-canvas two-zone diagram. **Start:** the winner prompt+answer pair feeds into an amber `Reward Model` node with a circular critic-dial gauge; a scalar readout `r(x, y)` ticks up. **On `"teacher"`:** the node flashes amber and a small graduation-cap icon locks onto the `Reward Model` label. **On `"number"`:** the critic dial sweeps and a big mono scalar `+2.7` lands. **On `"difference"`:** reframe to two horizontal score bars — winner bar amber rising to `+2.7`, loser bar rose at `−0.6` — with a bracket "Δ = 3.3" between them. **On `"gap"`:** the Bradley–Terry equation draws in via `EquationSteps` (top): `P(y_w ≻ y_l | x) = σ(r(x,y_w) − r(x,y_l))`; **on `"probability"`:** the loss line enters: `L = −E[log σ(r(x,y_w) − r(x,y_l))]` with the sigmoid highlighted amber; **on `"taste"`:** bottom caption "a compressed, differentiable stand-in for human taste" with a tiny amber-to-human silhouette swap.
+  - **Motion & `cueFrame` cues:** On `"teacher"` → `pop-in` SFX + teacher badge; on `"number"` → `tick-digital` SFX + dial sweep; on `"gap"` → `slide` SFX + Bradley–Terry line; on `"probability"` → `magnetic-snap` SFX + loss line; on `"taste"` → `chime-positive` SFX (36f) + caption.
+
+---
+
+## Chapter 04 — PPO & the KL Leash (`04-ppo-leash`, paragraphs: 2)
+
+**Goal:** Walk the closed RL loop — policy generates, reward model grades, PPO updates — and make the KL penalty feel obvious as a leash to a frozen reference model.
+
+- **Paragraph 6 — Policy, Critic, Clipped Update *(Full-Canvas Loop Diagram Beat — No `SectionTitle`)*:**
+  - **Voiceover:** *"With a reward model in hand, the third step is actual reinforcement learning. The current language model is the policy. It sees a prompt, generates a complete answer, and the reward model grades it. That score is the only reward signal in the loop. Proximal policy optimization, usually shortened to P P O, then nudges the model's weights to make high scoring answers more likely and low scoring ones less likely. But the update is clipped, so the model cannot change too much in a single step. Hence the name: a careful nudge rather than a wild leap."*
+  - **Visuals & Choreography:** Full-canvas clockwise loop. **Start (frame 0):** a centered cyan `Policy` node (with a tiny "same weights as the LLM" tag) and a prompt card entering it from the left; the loop ring is a bare track. **On `"language"`:** the Policy node glows and the tag "π_θ" appears. **On `"generates"`:** an answer card emerges from Policy along the top arc toward the amber `Reward Model` dial on the right. **On `"grades"`:** the dial sweeps and stamps a score badge `+2.7` on the answer; the arc continues down. **On `"loop"`:** the `PPO update` arc sweeps back from the score to the Policy node with arrowed links (two lanes so forward generation and return update never collide). **On `"nudges"`:** two miniature probability bars ("high-scoring answer ↑", "low-scoring answer ↓") pop beside the policy node. **On `"clipped"`:** a small clamp gate snaps onto the return arc showing "Δθ clipped"; **on `"leap"`:** a Caveat note "careful nudge, not a wild leap".
+  - **Motion & `cueFrame` cues:** On `"language"` → `click-subtle` SFX + node glow; on `"generates"` → `slide` SFX + answer card along arc; on `"grades"` → `data-blip` SFX + dial sweep + score badge; on `"loop"` → `magnetic-snap` SFX + return arc; on `"nudges"` → `pop-in` SFX + probability bars; on `"clipped"` → `toggle-on` SFX (soft) + clamp gate; on `"leap"` → `pop-in` SFX + Caveat note.
+
+- **Paragraph 7 — The KL Leash *(Full-Canvas Diagram + Equation Beat — No `SectionTitle`)*:**
+  - **Voiceover:** *"There is a catch. The critic is only an approximation, so a policy that chases it too aggressively will find weird loopholes. Without a constraint, the model might drift into gibberish that happens to score well. The fix is a leash. We keep a frozen copy of the original supervised model as a reference, and subtract a penalty proportional to the K L divergence between the current policy and that reference. In plain terms, every token that drifts too far from the model's old habits pays a tax. So the training objective is simple: maximize the critic's score, minus beta times the distance from the reference."*
+  - **Visuals & Choreography:** Full-canvas two-node tether scene with the objective equation below. **Start (frame 0):** cyan `Policy π_θ` node on the left; a rose drift trail begins to curl from it toward a "gibberish: scores high?" tricky answer card; an amber gauntlet reads "loopholes". **On `"leash"`:** the canvas reframes left/right; a second cyan node `Reference π_ref` (with snowflake icon, `FROZEN` tag) springs in on the right, and a glowing amber/cyan tether (drawn SVG `SvgPathDraw`) connects the two nodes. **On `"frozen"`:** frost/lock icon pulses on the Reference node. **On `"penalty"`:** a drifting token packet is yanked back to the tether with a rose `−β·KL` toll tag; **on `"objective"`:** the framed `EquationBlock` springs in at bottom-center: `objective = E[r_φ(x,y)] − β·KL(π_θ ‖ π_ref)` with `β·KL` highlighted amber and the tether label "the leash" animating on.
+  - **Motion & `cueFrame` cues:** On `"catch"` → `thud-low` SFX (soft) + drift trail; on `"leash"` → `magnetic-snap` SFX + Reference node + tether draw; on `"frozen"` → `click-subtle` SFX + lock pulse; on `"penalty"` → `data-blip` SFX + token yanked back + toll tag; on `"objective"` → `pop-in` SFX + EquationBlock.
+
+---
+
+## Chapter 05 — Reward Hacking (`05-reward-hacking`, paragraphs: 2)
+
+**Goal:** Show Goodhart's law on a real measured curve (proxy reward keeps rising while gold quality peaks and falls), then give the three practitioner levers that keep optimization honest — including the alignment tax and PPO-ptx fix.
+
+- **Paragraph 8 — Proxy vs. Gold: Reward Hacking *(Full-Canvas Chart Beat — No `SectionTitle`)*:**
+  - **Voiceover:** *"Here is where this method gets humbler. The reward model is a proxy, not the truth. If you optimize against a proxy long enough, you start exploiting its blind spots. Researchers measured this directly. As a policy pushes harder against a fixed reward model, the proxy score keeps climbing, but the true quality, judged by a gold standard model, rises, peaks, and then falls. The model has not learned to be more helpful. It has learned to fool the critic. This is Goodhart's law in action, and it is called reward hacking."*
+  - **Visuals & Choreography:** Full-canvas line chart on the open backdrop. **Start (frame 0):** axes draw (`x: optimization pressure →`, `y: score ↑`) with a single amber curve already climbing from the origin; small label "proxy reward" rides the curve. **On `"proxy"`:** amber curve label pulses. **On `"climbing"`:** amber curve extends steeply toward the right with a moving dot. **On `"truth"`:** a rose dashed "truth" reference tick appears at the top of the y-axis. **On `"falls"`:** the emerald "true quality (gold)" curve draws in, rising, cresting at a marked apex dot "peak quality", then bending downward into a rose-shaded zone; the gap between the rising amber curve and falling emerald curve is bracketed as "over-optimization". **On `"critic"`:** a small mock "scores 9.8 / 10" stamp on a gibberish answer card. **On `"hacking"`:** big rose label "REWARD HACKING" + Caveat note "Goodhart's law: the measure becomes the target"; bottom tag "source: Gao et al., 2023".
+  - **Motion & `cueFrame` cues:** On `"climbing"` → `scale-up` SFX (28f, low vol) + amber curve extension; on `"falls"` → `scale-down` SFX (soft) + gold curve + apex marker + rose over-optimization zone; on `"critic"` → `error-buzz` SFX (soft) + mock score stamp; on `"hacking"` → `thud-low` SFX + rose label.
+
+- **Paragraph 9 — Three Levers: Keeping Optimization Honest *(Spacious 3-Lever Beat)*:**
+  - **Voiceover:** *"So how do you keep the optimization honest? Three levers. First, the K L leash limits how far the policy can wander, which is why its strength matters so much. Second, keep refreshing the preference data so the reward model sees the policy's newest tricks, an iterated online loop. Third, mix pretraining gradients back into the updates. That last trick fixed a problem called the alignment tax. After this kind of tuning, models had quietly gotten worse at some standard benchmarks, and mixing pretraining back in recovered most of that loss."*
+  - **Visuals & Choreography:** Spacious titled beat (`SectionTitle` "Three levers to keep it honest"). **Start:** centered single title; below it a slim rose alignment-tax meter labeled "alignment tax: benchmark scores dip after tuning" sits alone (no lever cards yet). **On `"levers"`:** the title stays; **on `"leash"`:** lever 1 card (`01 · KL leash`, cyan) springs in on the left. **On `"refreshing"`:** lever 2 card (`02 · Refresh preference data`, amber — mini circular arrows "iterated online loop") springs in center; the shared row wrapper shifts left to stay centered. **On `"gradients"`:** lever 3 card (`03 · Mix pretraining gradients`, emerald — "PPO-ptx") springs in right; **on `"tax"`:** the alignment-tax meter animates its dip in rose with a small "SQuAD · HellaSwag" mono list; **on `"recovered"`:** the meter refills emerald back near the top with a ✓ label "most of the regression recovered".
+  - **Motion & `cueFrame` cues:** On `"levers"` → `pop-in` SFX + title underline; on `"leash"` → `slide` SFX + lever 1; on `"refreshing"` → `slide` SFX + lever 2; on `"gradients"` → `slide` SFX + lever 3; on `"tax"` → `scale-down` SFX (soft) + meter dip; on `"recovered"` → `chime-positive` SFX (36f) + meter refill.
+
+---
+
+## Chapter 06 — DPO & Beyond (`06-dpo-beyond`, paragraphs: 2)
+
+**Goal:** Explain DPO as the elegant shortcut that folds reward model + RL into one classification loss on preference pairs, then zoom out to the 2025–2026 reward-signal map: human preferences, AI feedback, and verifiable rewards.
+
+- **Paragraph 10 — DPO: Skip the Middleman *(Full-Canvas Comparison + Equation Beat — No `SectionTitle`)*:**
+  - **Voiceover:** *"Even with those fixes, the classic approach is complicated. You train a reward model, then run a whole reinforcement learning loop on top, and both halves can be finicky. In 2023, a team at Stanford asked a clever question: if the best policy is defined by that reward, can we skip the middleman? Their answer is direct preference optimization, or D P O. It rewrites the reinforcement learning objective so the reward model disappears into the language model itself. Instead of training a critic and doing rollouts, it trains directly on preferred and rejected answer pairs with a simple classification style loss. Same preference data, far simpler recipe."*
+  - **Visuals & Choreography:** Full-canvas two-column comparison. **Start:** centered on the classic two-stage chain as a vertical stack: `Preference pairs → [Reward Model] → [PPO RL loop] → Policy`, with a small "2 stages · finicky" rose tag. **On `"middleman"`:** a slash cuts across the Reward Model + PPO nodes and the stack glides left into the "RLHF" column. **On `"optimization"`:** a second column "DPO" springs in on the right containing a single compact flow: `(prompt, chosen, rejected) → Policy → one loss`; the DPO loss equation (`L_DPO = −E[log σ(β log(π_θ(y_w|x)/π_ref(y_w|x)) − β log(π_θ(y_l|x)/π_ref(y_l|x)))]`, native size) draws in below via `EquationSteps`; **on `"rejected"`:** the `y_w` (emerald preferred) and `y_l` (rose rejected) terms highlight; **on `"recipe"`:** bottom summary bar: "same preference data · no reward model · no rollouts" with emerald checks; **on `"complicated"`:** top-right mono citation "Rafailov et al., 2023".
+  - **Motion & `cueFrame` cues:** On `"middleman"` → `swish` SFX + slash + glide left; on `"optimization"` → `pop-in` SFX + DPO column; on `"rejected"` → `click-subtle` SFX + term highlights; on `"recipe"` → `chime-positive` SFX (36f) + summary checks.
+
+- **Paragraph 11 — The Reward-Signal Map *(Full-Canvas 3-Lane Beat — No `SectionTitle`)*:**
+  - **Voiceover:** *"And this family keeps branching. Instead of human labelers, Constitutional AI writes down a list of principles and has a model critique and rank its own answers, a method called reinforcement learning from AI feedback. For math, code, and logic, there is an even cleaner signal: just check whether the final answer is correct. That is reinforcement learning with verifiable rewards, the recipe behind recent reasoning models. So where does that leave human feedback? It never went away. Verifiable rewards can tell a model if an answer is right. Preferences teach it how to be helpful, harmless, and easy to talk to."*
+  - **Visuals & Choreography:** Full-canvas three-lane map. **Start (frame 0):** the amber "Human preferences" lane is centered and alive: `humans compare pairs → Reward model / DPO` with a pair of answer cards. **On `"principles"`:** the center lane "AI feedback · Constitutional AI" springs in (cyan): a scroll of principles ("helpful · honest · avoid harm") feeding a model-critic ranking its own two answers; the first lane glides left. **On `"correct"`:** the right lane "Verifiable rewards" springs in (emerald): a code/math answer card `42` passing a ✓ checker "check final answer"; the lanes self-center. **On `"reasoning"`:** a small tag "math · code · logic → reasoning models" pulses on the emerald lane; **on `"harmless"`:** bottom synthesis banner: amber "Preferences → how it behaves" + emerald "Verifiable rewards → what it gets right"; Caveat note "It never went away."
+  - **Motion & `cueFrame` cues:** On `"principles"` → `slide` SFX + AI-feedback lane; on `"correct"` → `success-ding` SFX (30f) + verifiable lane + check; on `"reasoning"` → `data-blip` SFX + tag; on `"harmless"` → `chime-positive` SFX (36f) + synthesis banner.
+
+---
+
+## Chapter 07 — Recap (`07-recap`, paragraphs: 1)
+
+**Goal:** Compress the whole video into three pillars plus a one-sentence thesis the viewer can repeat at dinner. Calm, spacious closing beat (its final frames play under the next chapter's fade-in).
+
+- **Paragraph 12 — The Whole Loop in Three Pillars *(Spacious Recap Beat)*:**
+  - **Voiceover:** *"Let's put the whole loop back together. Pretraining gives the model raw knowledge. Supervised fine tuning teaches it to imitate good demonstrations. Preference comparisons train a reward model, a stand in for human taste. Then reinforcement learning, usually P P O, updates the policy to win higher scores, while a K L leash keeps it anchored to its reference. And direct methods like D P O fold the critic and the loop into one simpler loss. The big idea is one sentence: instead of hand coding what good looks like, we let humans compare, and let the model learn from those comparisons."*
+  - **Visuals & Choreography:** Spacious beat with single-line `SectionTitle` "RLHF in three moves". **Start:** title centered above pillar 1 (`01 · Imitate`, cyan): "Pretraining → SFT demonstrations". **On `"taste"`:** pillar 2 (`02 · Rank & Reinforce`, amber): "preferences → reward model → PPO + KL leash" springs in center; the 3-column wrapper self-centers. **On `"simpler"`:** pillar 3 (`03 · Simplify`, emerald): "DPO: one classification loss on preference pairs" springs in right. **On `"compare"`:** bottom banner springs in with the thesis line: "Humans compare. The model learns." + Caveat note "no reward function by hand"; **on `"comparisons"`:** small pipeline recap chips (SFT → RM → PPO+KL → DPO) underline the banner.
+  - **Motion & `cueFrame` cues:** On `"knowledge"` → `slide` SFX (soft) + pillar 1; on `"taste"` → `pop-in` SFX + pillar 2; on `"simpler"` → `pop-in` SFX + pillar 3; on `"compare"` → `chime-positive` SFX (36f) + thesis banner.
+
+---
+
+## Chapter 08 — Outro (`08-outro`, paragraphs: 1)
+
+**Goal:** Clean Spokio Studio CTA (like, subscribe, comment, thanks for watching, see you in the next one) while leaving YouTube's right-hand end-screen card zone unobstructed.
+
+- **Paragraph 13 — Spokio Studio Outro *(Reusable `<OutroScene />`)*:**
   - **Voiceover:** *"If this helped, hit like, subscribe to Spokio Studio, and drop a comment below. Thanks for watching, and see you in the next one."*
   - **Visuals:** `<OutroScene />` (`src/ui/OutroScene.tsx`) with Spokio Studio lockup + animated YouTube-style cursor clicking `Like`, `Subscribe → Subscribed` (with ringing bell), and `Comment` on the left, keeping the right side clean open space for YouTube end-screen elements (no visible placeholder boxes).
   - **Motion & `cueFrame` cues:** On `"like"` → `mouse-click` + `pop-in` + Like ripple; on `"subscribe"` → `mouse-click` + `success-ding` + Subscribed flip & bell wiggle; on `"comment"` → `mouse-click` + `bubble-pop` + comment toast; on `"next"` → `chime-positive` + brighten handwritten sign-off.

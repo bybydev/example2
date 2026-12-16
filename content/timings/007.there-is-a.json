@@ -1,0 +1,1191 @@
+{
+  "audio": "007.there-is-a.mp3",
+  "paragraph": 7,
+  "text": "There is a catch. The critic is only an approximation, so a policy that chases it too aggressively will find weird loopholes. Without a constraint, the model might drift into gibberish that happens to score well. The fix is a leash. We keep a frozen copy of the original supervised model as a reference, and subtract a penalty proportional to the K L divergence between the current policy and that reference. In plain terms, every token that drifts too far from the model's old habits pays a tax. So the training objective is simple: maximize the critic's score, minus beta times the distance from the reference.",
+  "transcript": "There is a catch. The critic is only an approximation, so a policy that chases it too aggressively will find weird loopholes. Without a constraint, the model might drift into gibberish that happens to score well. The fix is a leash. We keep a frozen copy of the original supervised model as a reference, and subtract a penalty proportional to the KL divergence between the current policy and that reference. In plain terms, every token that drifts too far from the model's old habits pays a tax. So the training objective is simple. Maximize the critic score minus beta times the distance from the reference.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 1
+    }
+  ],
+  "duration": 31.48,
+  "failed_words": 1,
+  "failures": [
+    {
+      "index": 96,
+      "word": "critic's",
+      "match": "approx",
+      "heard": "critic",
+      "start": 28.38
+    }
+  ],
+  "extra_heard": [],
+  "words": [
+    {
+      "word": "There",
+      "start": 0.0,
+      "end": 0.28,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 0.28,
+      "end": 0.4,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 0.4,
+      "end": 0.52,
+      "match": "exact"
+    },
+    {
+      "word": "catch.",
+      "start": 0.52,
+      "end": 0.74,
+      "match": "exact"
+    },
+    {
+      "word": "The",
+      "start": 1.1,
+      "end": 1.58,
+      "match": "exact"
+    },
+    {
+      "word": "critic",
+      "start": 1.58,
+      "end": 1.84,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 1.84,
+      "end": 1.98,
+      "match": "exact"
+    },
+    {
+      "word": "only",
+      "start": 1.98,
+      "end": 2.22,
+      "match": "exact"
+    },
+    {
+      "word": "an",
+      "start": 2.22,
+      "end": 2.34,
+      "match": "exact"
+    },
+    {
+      "word": "approximation,",
+      "start": 2.34,
+      "end": 2.72,
+      "match": "exact"
+    },
+    {
+      "word": "so",
+      "start": 3.08,
+      "end": 3.3,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 3.3,
+      "end": 3.4,
+      "match": "exact"
+    },
+    {
+      "word": "policy",
+      "start": 3.4,
+      "end": 3.72,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 3.72,
+      "end": 3.92,
+      "match": "exact"
+    },
+    {
+      "word": "chases",
+      "start": 3.92,
+      "end": 4.26,
+      "match": "exact"
+    },
+    {
+      "word": "it",
+      "start": 4.26,
+      "end": 4.44,
+      "match": "exact"
+    },
+    {
+      "word": "too",
+      "start": 4.44,
+      "end": 4.58,
+      "match": "exact"
+    },
+    {
+      "word": "aggressively",
+      "start": 4.58,
+      "end": 4.96,
+      "match": "exact"
+    },
+    {
+      "word": "will",
+      "start": 4.96,
+      "end": 5.28,
+      "match": "exact"
+    },
+    {
+      "word": "find",
+      "start": 5.28,
+      "end": 5.5,
+      "match": "exact"
+    },
+    {
+      "word": "weird",
+      "start": 5.5,
+      "end": 5.78,
+      "match": "exact"
+    },
+    {
+      "word": "loopholes.",
+      "start": 5.78,
+      "end": 6.32,
+      "match": "exact"
+    },
+    {
+      "word": "Without",
+      "start": 6.5,
+      "end": 6.98,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 6.98,
+      "end": 7.12,
+      "match": "exact"
+    },
+    {
+      "word": "constraint,",
+      "start": 7.12,
+      "end": 7.44,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 7.72,
+      "end": 7.94,
+      "match": "exact"
+    },
+    {
+      "word": "model",
+      "start": 7.94,
+      "end": 8.18,
+      "match": "exact"
+    },
+    {
+      "word": "might",
+      "start": 8.18,
+      "end": 8.34,
+      "match": "exact"
+    },
+    {
+      "word": "drift",
+      "start": 8.34,
+      "end": 8.58,
+      "match": "exact"
+    },
+    {
+      "word": "into",
+      "start": 8.58,
+      "end": 8.76,
+      "match": "exact"
+    },
+    {
+      "word": "gibberish",
+      "start": 8.76,
+      "end": 9.18,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 9.18,
+      "end": 9.38,
+      "match": "exact"
+    },
+    {
+      "word": "happens",
+      "start": 9.38,
+      "end": 9.66,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 9.66,
+      "end": 9.82,
+      "match": "exact"
+    },
+    {
+      "word": "score",
+      "start": 9.82,
+      "end": 10.04,
+      "match": "exact"
+    },
+    {
+      "word": "well.",
+      "start": 10.04,
+      "end": 10.26,
+      "match": "exact"
+    },
+    {
+      "word": "The",
+      "start": 10.76,
+      "end": 11.24,
+      "match": "exact"
+    },
+    {
+      "word": "fix",
+      "start": 11.24,
+      "end": 11.52,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 11.52,
+      "end": 11.76,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 11.76,
+      "end": 11.86,
+      "match": "exact"
+    },
+    {
+      "word": "leash.",
+      "start": 11.86,
+      "end": 12.04,
+      "match": "exact"
+    },
+    {
+      "word": "We",
+      "start": 12.44,
+      "end": 12.92,
+      "match": "exact"
+    },
+    {
+      "word": "keep",
+      "start": 12.92,
+      "end": 13.1,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 13.1,
+      "end": 13.2,
+      "match": "exact"
+    },
+    {
+      "word": "frozen",
+      "start": 13.2,
+      "end": 13.4,
+      "match": "exact"
+    },
+    {
+      "word": "copy",
+      "start": 13.4,
+      "end": 13.7,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 13.7,
+      "end": 13.96,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 13.96,
+      "end": 14.06,
+      "match": "exact"
+    },
+    {
+      "word": "original",
+      "start": 14.06,
+      "end": 14.36,
+      "match": "exact"
+    },
+    {
+      "word": "supervised",
+      "start": 14.36,
+      "end": 14.74,
+      "match": "exact"
+    },
+    {
+      "word": "model",
+      "start": 14.74,
+      "end": 15.14,
+      "match": "exact"
+    },
+    {
+      "word": "as",
+      "start": 15.14,
+      "end": 15.34,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 15.34,
+      "end": 15.4,
+      "match": "exact"
+    },
+    {
+      "word": "reference,",
+      "start": 15.4,
+      "end": 15.7,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 15.9,
+      "end": 16.2,
+      "match": "exact"
+    },
+    {
+      "word": "subtract",
+      "start": 16.2,
+      "end": 16.4,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 16.4,
+      "end": 16.68,
+      "match": "exact"
+    },
+    {
+      "word": "penalty",
+      "start": 16.68,
+      "end": 16.96,
+      "match": "exact"
+    },
+    {
+      "word": "proportional",
+      "start": 16.96,
+      "end": 17.3,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 17.3,
+      "end": 17.76,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 17.76,
+      "end": 17.86,
+      "match": "exact"
+    },
+    {
+      "word": "K",
+      "start": 17.86,
+      "end": 17.97,
+      "match": "exact"
+    },
+    {
+      "word": "L",
+      "start": 17.97,
+      "end": 18.08,
+      "match": "exact"
+    },
+    {
+      "word": "divergence",
+      "start": 18.08,
+      "end": 18.44,
+      "match": "exact"
+    },
+    {
+      "word": "between",
+      "start": 18.44,
+      "end": 18.88,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 18.88,
+      "end": 19.04,
+      "match": "exact"
+    },
+    {
+      "word": "current",
+      "start": 19.04,
+      "end": 19.28,
+      "match": "exact"
+    },
+    {
+      "word": "policy",
+      "start": 19.28,
+      "end": 19.64,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 19.64,
+      "end": 20.1,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 20.1,
+      "end": 20.26,
+      "match": "exact"
+    },
+    {
+      "word": "reference.",
+      "start": 20.26,
+      "end": 20.6,
+      "match": "exact"
+    },
+    {
+      "word": "In",
+      "start": 21.18,
+      "end": 21.66,
+      "match": "exact"
+    },
+    {
+      "word": "plain",
+      "start": 21.66,
+      "end": 21.88,
+      "match": "exact"
+    },
+    {
+      "word": "terms,",
+      "start": 21.88,
+      "end": 22.2,
+      "match": "exact"
+    },
+    {
+      "word": "every",
+      "start": 22.4,
+      "end": 22.74,
+      "match": "exact"
+    },
+    {
+      "word": "token",
+      "start": 22.74,
+      "end": 23.0,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 23.0,
+      "end": 23.2,
+      "match": "exact"
+    },
+    {
+      "word": "drifts",
+      "start": 23.2,
+      "end": 23.44,
+      "match": "exact"
+    },
+    {
+      "word": "too",
+      "start": 23.44,
+      "end": 23.56,
+      "match": "exact"
+    },
+    {
+      "word": "far",
+      "start": 23.56,
+      "end": 23.84,
+      "match": "exact"
+    },
+    {
+      "word": "from",
+      "start": 23.84,
+      "end": 24.02,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 24.02,
+      "end": 24.12,
+      "match": "exact"
+    },
+    {
+      "word": "model's",
+      "start": 24.12,
+      "end": 24.42,
+      "match": "exact"
+    },
+    {
+      "word": "old",
+      "start": 24.42,
+      "end": 24.5,
+      "match": "exact"
+    },
+    {
+      "word": "habits",
+      "start": 24.5,
+      "end": 24.82,
+      "match": "exact"
+    },
+    {
+      "word": "pays",
+      "start": 24.82,
+      "end": 25.06,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 25.06,
+      "end": 25.24,
+      "match": "exact"
+    },
+    {
+      "word": "tax.",
+      "start": 25.24,
+      "end": 25.44,
+      "match": "exact"
+    },
+    {
+      "word": "So",
+      "start": 25.44,
+      "end": 26.1,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 26.1,
+      "end": 26.22,
+      "match": "exact"
+    },
+    {
+      "word": "training",
+      "start": 26.22,
+      "end": 26.48,
+      "match": "exact"
+    },
+    {
+      "word": "objective",
+      "start": 26.48,
+      "end": 26.72,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 26.72,
+      "end": 27.02,
+      "match": "exact"
+    },
+    {
+      "word": "simple:",
+      "start": 27.02,
+      "end": 27.28,
+      "match": "exact"
+    },
+    {
+      "word": "maximize",
+      "start": 27.84,
+      "end": 28.32,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 28.32,
+      "end": 28.38,
+      "match": "exact"
+    },
+    {
+      "word": "critic's",
+      "start": 28.38,
+      "end": 28.56,
+      "match": "approx",
+      "heard": "critic"
+    },
+    {
+      "word": "score,",
+      "start": 28.56,
+      "end": 28.8,
+      "match": "exact"
+    },
+    {
+      "word": "minus",
+      "start": 28.8,
+      "end": 29.32,
+      "match": "exact"
+    },
+    {
+      "word": "beta",
+      "start": 29.32,
+      "end": 29.68,
+      "match": "exact"
+    },
+    {
+      "word": "times",
+      "start": 29.68,
+      "end": 29.92,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 29.92,
+      "end": 30.14,
+      "match": "exact"
+    },
+    {
+      "word": "distance",
+      "start": 30.14,
+      "end": 30.4,
+      "match": "exact"
+    },
+    {
+      "word": "from",
+      "start": 30.4,
+      "end": 30.62,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 30.62,
+      "end": 30.72,
+      "match": "exact"
+    },
+    {
+      "word": "reference.",
+      "start": 30.72,
+      "end": 30.98,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "There",
+      "start": 0.0,
+      "end": 0.28
+    },
+    {
+      "word": "is",
+      "start": 0.28,
+      "end": 0.4
+    },
+    {
+      "word": "a",
+      "start": 0.4,
+      "end": 0.52
+    },
+    {
+      "word": "catch.",
+      "start": 0.52,
+      "end": 0.74
+    },
+    {
+      "word": "The",
+      "start": 1.1,
+      "end": 1.58
+    },
+    {
+      "word": "critic",
+      "start": 1.58,
+      "end": 1.84
+    },
+    {
+      "word": "is",
+      "start": 1.84,
+      "end": 1.98
+    },
+    {
+      "word": "only",
+      "start": 1.98,
+      "end": 2.22
+    },
+    {
+      "word": "an",
+      "start": 2.22,
+      "end": 2.34
+    },
+    {
+      "word": "approximation,",
+      "start": 2.34,
+      "end": 2.72
+    },
+    {
+      "word": "so",
+      "start": 3.08,
+      "end": 3.3
+    },
+    {
+      "word": "a",
+      "start": 3.3,
+      "end": 3.4
+    },
+    {
+      "word": "policy",
+      "start": 3.4,
+      "end": 3.72
+    },
+    {
+      "word": "that",
+      "start": 3.72,
+      "end": 3.92
+    },
+    {
+      "word": "chases",
+      "start": 3.92,
+      "end": 4.26
+    },
+    {
+      "word": "it",
+      "start": 4.26,
+      "end": 4.44
+    },
+    {
+      "word": "too",
+      "start": 4.44,
+      "end": 4.58
+    },
+    {
+      "word": "aggressively",
+      "start": 4.58,
+      "end": 4.96
+    },
+    {
+      "word": "will",
+      "start": 4.96,
+      "end": 5.28
+    },
+    {
+      "word": "find",
+      "start": 5.28,
+      "end": 5.5
+    },
+    {
+      "word": "weird",
+      "start": 5.5,
+      "end": 5.78
+    },
+    {
+      "word": "loopholes.",
+      "start": 5.78,
+      "end": 6.32
+    },
+    {
+      "word": "Without",
+      "start": 6.5,
+      "end": 6.98
+    },
+    {
+      "word": "a",
+      "start": 6.98,
+      "end": 7.12
+    },
+    {
+      "word": "constraint,",
+      "start": 7.12,
+      "end": 7.44
+    },
+    {
+      "word": "the",
+      "start": 7.72,
+      "end": 7.94
+    },
+    {
+      "word": "model",
+      "start": 7.94,
+      "end": 8.18
+    },
+    {
+      "word": "might",
+      "start": 8.18,
+      "end": 8.34
+    },
+    {
+      "word": "drift",
+      "start": 8.34,
+      "end": 8.58
+    },
+    {
+      "word": "into",
+      "start": 8.58,
+      "end": 8.76
+    },
+    {
+      "word": "gibberish",
+      "start": 8.76,
+      "end": 9.18
+    },
+    {
+      "word": "that",
+      "start": 9.18,
+      "end": 9.38
+    },
+    {
+      "word": "happens",
+      "start": 9.38,
+      "end": 9.66
+    },
+    {
+      "word": "to",
+      "start": 9.66,
+      "end": 9.82
+    },
+    {
+      "word": "score",
+      "start": 9.82,
+      "end": 10.04
+    },
+    {
+      "word": "well.",
+      "start": 10.04,
+      "end": 10.26
+    },
+    {
+      "word": "The",
+      "start": 10.76,
+      "end": 11.24
+    },
+    {
+      "word": "fix",
+      "start": 11.24,
+      "end": 11.52
+    },
+    {
+      "word": "is",
+      "start": 11.52,
+      "end": 11.76
+    },
+    {
+      "word": "a",
+      "start": 11.76,
+      "end": 11.86
+    },
+    {
+      "word": "leash.",
+      "start": 11.86,
+      "end": 12.04
+    },
+    {
+      "word": "We",
+      "start": 12.44,
+      "end": 12.92
+    },
+    {
+      "word": "keep",
+      "start": 12.92,
+      "end": 13.1
+    },
+    {
+      "word": "a",
+      "start": 13.1,
+      "end": 13.2
+    },
+    {
+      "word": "frozen",
+      "start": 13.2,
+      "end": 13.4
+    },
+    {
+      "word": "copy",
+      "start": 13.4,
+      "end": 13.7
+    },
+    {
+      "word": "of",
+      "start": 13.7,
+      "end": 13.96
+    },
+    {
+      "word": "the",
+      "start": 13.96,
+      "end": 14.06
+    },
+    {
+      "word": "original",
+      "start": 14.06,
+      "end": 14.36
+    },
+    {
+      "word": "supervised",
+      "start": 14.36,
+      "end": 14.74
+    },
+    {
+      "word": "model",
+      "start": 14.74,
+      "end": 15.14
+    },
+    {
+      "word": "as",
+      "start": 15.14,
+      "end": 15.34
+    },
+    {
+      "word": "a",
+      "start": 15.34,
+      "end": 15.4
+    },
+    {
+      "word": "reference,",
+      "start": 15.4,
+      "end": 15.7
+    },
+    {
+      "word": "and",
+      "start": 15.9,
+      "end": 16.2
+    },
+    {
+      "word": "subtract",
+      "start": 16.2,
+      "end": 16.4
+    },
+    {
+      "word": "a",
+      "start": 16.4,
+      "end": 16.68
+    },
+    {
+      "word": "penalty",
+      "start": 16.68,
+      "end": 16.96
+    },
+    {
+      "word": "proportional",
+      "start": 16.96,
+      "end": 17.3
+    },
+    {
+      "word": "to",
+      "start": 17.3,
+      "end": 17.76
+    },
+    {
+      "word": "the",
+      "start": 17.76,
+      "end": 17.86
+    },
+    {
+      "word": "KL",
+      "start": 17.86,
+      "end": 18.08
+    },
+    {
+      "word": "divergence",
+      "start": 18.08,
+      "end": 18.44
+    },
+    {
+      "word": "between",
+      "start": 18.44,
+      "end": 18.88
+    },
+    {
+      "word": "the",
+      "start": 18.88,
+      "end": 19.04
+    },
+    {
+      "word": "current",
+      "start": 19.04,
+      "end": 19.28
+    },
+    {
+      "word": "policy",
+      "start": 19.28,
+      "end": 19.64
+    },
+    {
+      "word": "and",
+      "start": 19.64,
+      "end": 20.1
+    },
+    {
+      "word": "that",
+      "start": 20.1,
+      "end": 20.26
+    },
+    {
+      "word": "reference.",
+      "start": 20.26,
+      "end": 20.6
+    },
+    {
+      "word": "In",
+      "start": 21.18,
+      "end": 21.66
+    },
+    {
+      "word": "plain",
+      "start": 21.66,
+      "end": 21.88
+    },
+    {
+      "word": "terms,",
+      "start": 21.88,
+      "end": 22.2
+    },
+    {
+      "word": "every",
+      "start": 22.4,
+      "end": 22.74
+    },
+    {
+      "word": "token",
+      "start": 22.74,
+      "end": 23.0
+    },
+    {
+      "word": "that",
+      "start": 23.0,
+      "end": 23.2
+    },
+    {
+      "word": "drifts",
+      "start": 23.2,
+      "end": 23.44
+    },
+    {
+      "word": "too",
+      "start": 23.44,
+      "end": 23.56
+    },
+    {
+      "word": "far",
+      "start": 23.56,
+      "end": 23.84
+    },
+    {
+      "word": "from",
+      "start": 23.84,
+      "end": 24.02
+    },
+    {
+      "word": "the",
+      "start": 24.02,
+      "end": 24.12
+    },
+    {
+      "word": "model's",
+      "start": 24.12,
+      "end": 24.42
+    },
+    {
+      "word": "old",
+      "start": 24.42,
+      "end": 24.5
+    },
+    {
+      "word": "habits",
+      "start": 24.5,
+      "end": 24.82
+    },
+    {
+      "word": "pays",
+      "start": 24.82,
+      "end": 25.06
+    },
+    {
+      "word": "a",
+      "start": 25.06,
+      "end": 25.24
+    },
+    {
+      "word": "tax.",
+      "start": 25.24,
+      "end": 25.44
+    },
+    {
+      "word": "So",
+      "start": 25.44,
+      "end": 26.1
+    },
+    {
+      "word": "the",
+      "start": 26.1,
+      "end": 26.22
+    },
+    {
+      "word": "training",
+      "start": 26.22,
+      "end": 26.48
+    },
+    {
+      "word": "objective",
+      "start": 26.48,
+      "end": 26.72
+    },
+    {
+      "word": "is",
+      "start": 26.72,
+      "end": 27.02
+    },
+    {
+      "word": "simple.",
+      "start": 27.02,
+      "end": 27.28
+    },
+    {
+      "word": "Maximize",
+      "start": 27.84,
+      "end": 28.32
+    },
+    {
+      "word": "the",
+      "start": 28.32,
+      "end": 28.38
+    },
+    {
+      "word": "critic",
+      "start": 28.38,
+      "end": 28.56
+    },
+    {
+      "word": "score",
+      "start": 28.56,
+      "end": 28.8
+    },
+    {
+      "word": "minus",
+      "start": 28.8,
+      "end": 29.32
+    },
+    {
+      "word": "beta",
+      "start": 29.32,
+      "end": 29.68
+    },
+    {
+      "word": "times",
+      "start": 29.68,
+      "end": 29.92
+    },
+    {
+      "word": "the",
+      "start": 29.92,
+      "end": 30.14
+    },
+    {
+      "word": "distance",
+      "start": 30.14,
+      "end": 30.4
+    },
+    {
+      "word": "from",
+      "start": 30.4,
+      "end": 30.62
+    },
+    {
+      "word": "the",
+      "start": 30.62,
+      "end": 30.72
+    },
+    {
+      "word": "reference.",
+      "start": 30.72,
+      "end": 30.98
+    }
+  ]
+}

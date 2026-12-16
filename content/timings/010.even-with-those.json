@@ -1,0 +1,1199 @@
+{
+  "audio": "010.even-with-those.mp3",
+  "paragraph": 10,
+  "text": "Even with those fixes, the classic approach is complicated. You train a reward model, then run a whole reinforcement learning loop on top, and both halves can be finicky. In 2023, a team at Stanford asked a clever question: if the best policy is defined by that reward, can we skip the middleman? Their answer is direct preference optimization, or D P O. It rewrites the reinforcement learning objective so the reward model disappears into the language model itself. Instead of training a critic and doing rollouts, it trains directly on preferred and rejected answer pairs with a simple classification style loss. Same preference data, far simpler recipe.",
+  "transcript": "Even with those fixes, the classic approach is complicated. You train a reward model, then run a whole reinforcement learning loop on top, and both halves can be finicky. In 2023, a team at Stanford asked a clever question. If the best policy is defined by that reward, can we skip the middleman? Their answer is direct preference optimization, or DPO. It rewrites the reinforcement learning objective so the reward model disappears into the language model itself. Instead of training a critic and doing rollouts, it trains directly on preferred and rejected answer pairs with a simple classification style loss. Same preference data, far simpler recipe.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 0
+    }
+  ],
+  "duration": 37.28,
+  "failed_words": 0,
+  "failures": [],
+  "extra_heard": [],
+  "words": [
+    {
+      "word": "Even",
+      "start": 0.0,
+      "end": 0.36,
+      "match": "exact"
+    },
+    {
+      "word": "with",
+      "start": 0.36,
+      "end": 0.56,
+      "match": "exact"
+    },
+    {
+      "word": "those",
+      "start": 0.56,
+      "end": 0.78,
+      "match": "exact"
+    },
+    {
+      "word": "fixes,",
+      "start": 0.78,
+      "end": 1.12,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 1.34,
+      "end": 1.46,
+      "match": "exact"
+    },
+    {
+      "word": "classic",
+      "start": 1.46,
+      "end": 1.82,
+      "match": "exact"
+    },
+    {
+      "word": "approach",
+      "start": 1.82,
+      "end": 2.12,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 2.12,
+      "end": 2.32,
+      "match": "exact"
+    },
+    {
+      "word": "complicated.",
+      "start": 2.32,
+      "end": 2.72,
+      "match": "exact"
+    },
+    {
+      "word": "You",
+      "start": 3.06,
+      "end": 3.4,
+      "match": "exact"
+    },
+    {
+      "word": "train",
+      "start": 3.4,
+      "end": 3.64,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 3.64,
+      "end": 3.76,
+      "match": "exact"
+    },
+    {
+      "word": "reward",
+      "start": 3.76,
+      "end": 3.98,
+      "match": "exact"
+    },
+    {
+      "word": "model,",
+      "start": 3.98,
+      "end": 4.3,
+      "match": "exact"
+    },
+    {
+      "word": "then",
+      "start": 4.54,
+      "end": 4.96,
+      "match": "exact"
+    },
+    {
+      "word": "run",
+      "start": 4.96,
+      "end": 5.12,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 5.12,
+      "end": 5.24,
+      "match": "exact"
+    },
+    {
+      "word": "whole",
+      "start": 5.24,
+      "end": 5.42,
+      "match": "exact"
+    },
+    {
+      "word": "reinforcement",
+      "start": 5.42,
+      "end": 5.86,
+      "match": "exact"
+    },
+    {
+      "word": "learning",
+      "start": 5.86,
+      "end": 6.2,
+      "match": "exact"
+    },
+    {
+      "word": "loop",
+      "start": 6.2,
+      "end": 6.52,
+      "match": "exact"
+    },
+    {
+      "word": "on",
+      "start": 6.52,
+      "end": 6.68,
+      "match": "exact"
+    },
+    {
+      "word": "top,",
+      "start": 6.68,
+      "end": 6.96,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 7.12,
+      "end": 7.52,
+      "match": "exact"
+    },
+    {
+      "word": "both",
+      "start": 7.52,
+      "end": 7.76,
+      "match": "exact"
+    },
+    {
+      "word": "halves",
+      "start": 7.76,
+      "end": 8.08,
+      "match": "exact"
+    },
+    {
+      "word": "can",
+      "start": 8.08,
+      "end": 8.28,
+      "match": "exact"
+    },
+    {
+      "word": "be",
+      "start": 8.28,
+      "end": 8.42,
+      "match": "exact"
+    },
+    {
+      "word": "finicky.",
+      "start": 8.42,
+      "end": 8.74,
+      "match": "exact"
+    },
+    {
+      "word": "In",
+      "start": 9.18,
+      "end": 9.78,
+      "match": "exact"
+    },
+    {
+      "word": "2023,",
+      "start": 9.78,
+      "end": 10.38,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 10.76,
+      "end": 10.92,
+      "match": "exact"
+    },
+    {
+      "word": "team",
+      "start": 10.92,
+      "end": 11.22,
+      "match": "exact"
+    },
+    {
+      "word": "at",
+      "start": 11.22,
+      "end": 11.28,
+      "match": "exact"
+    },
+    {
+      "word": "Stanford",
+      "start": 11.28,
+      "end": 11.6,
+      "match": "exact"
+    },
+    {
+      "word": "asked",
+      "start": 11.6,
+      "end": 11.96,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 11.96,
+      "end": 12.12,
+      "match": "exact"
+    },
+    {
+      "word": "clever",
+      "start": 12.12,
+      "end": 12.32,
+      "match": "exact"
+    },
+    {
+      "word": "question:",
+      "start": 12.32,
+      "end": 12.72,
+      "match": "exact"
+    },
+    {
+      "word": "if",
+      "start": 13.1,
+      "end": 13.48,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 13.48,
+      "end": 13.6,
+      "match": "exact"
+    },
+    {
+      "word": "best",
+      "start": 13.6,
+      "end": 13.82,
+      "match": "exact"
+    },
+    {
+      "word": "policy",
+      "start": 13.82,
+      "end": 14.18,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 14.18,
+      "end": 14.46,
+      "match": "exact"
+    },
+    {
+      "word": "defined",
+      "start": 14.46,
+      "end": 14.7,
+      "match": "exact"
+    },
+    {
+      "word": "by",
+      "start": 14.7,
+      "end": 14.98,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 14.98,
+      "end": 15.12,
+      "match": "exact"
+    },
+    {
+      "word": "reward,",
+      "start": 15.12,
+      "end": 15.36,
+      "match": "exact"
+    },
+    {
+      "word": "can",
+      "start": 15.66,
+      "end": 16.06,
+      "match": "exact"
+    },
+    {
+      "word": "we",
+      "start": 16.06,
+      "end": 16.2,
+      "match": "exact"
+    },
+    {
+      "word": "skip",
+      "start": 16.2,
+      "end": 16.48,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 16.48,
+      "end": 16.64,
+      "match": "exact"
+    },
+    {
+      "word": "middleman?",
+      "start": 16.64,
+      "end": 16.96,
+      "match": "exact"
+    },
+    {
+      "word": "Their",
+      "start": 17.48,
+      "end": 18.08,
+      "match": "exact"
+    },
+    {
+      "word": "answer",
+      "start": 18.08,
+      "end": 18.36,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 18.36,
+      "end": 18.56,
+      "match": "exact"
+    },
+    {
+      "word": "direct",
+      "start": 18.56,
+      "end": 18.82,
+      "match": "exact"
+    },
+    {
+      "word": "preference",
+      "start": 18.82,
+      "end": 19.2,
+      "match": "exact"
+    },
+    {
+      "word": "optimization,",
+      "start": 19.2,
+      "end": 19.72,
+      "match": "exact"
+    },
+    {
+      "word": "or",
+      "start": 20.08,
+      "end": 20.32,
+      "match": "exact"
+    },
+    {
+      "word": "D",
+      "start": 20.32,
+      "end": 20.5,
+      "match": "exact"
+    },
+    {
+      "word": "P",
+      "start": 20.5,
+      "end": 20.68,
+      "match": "exact"
+    },
+    {
+      "word": "O.",
+      "start": 20.68,
+      "end": 20.86,
+      "match": "exact"
+    },
+    {
+      "word": "It",
+      "start": 21.16,
+      "end": 21.74,
+      "match": "exact"
+    },
+    {
+      "word": "rewrites",
+      "start": 21.74,
+      "end": 22.14,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 22.14,
+      "end": 22.28,
+      "match": "exact"
+    },
+    {
+      "word": "reinforcement",
+      "start": 22.28,
+      "end": 22.58,
+      "match": "exact"
+    },
+    {
+      "word": "learning",
+      "start": 22.58,
+      "end": 23.0,
+      "match": "exact"
+    },
+    {
+      "word": "objective",
+      "start": 23.0,
+      "end": 23.36,
+      "match": "exact"
+    },
+    {
+      "word": "so",
+      "start": 23.36,
+      "end": 23.72,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 23.72,
+      "end": 23.84,
+      "match": "exact"
+    },
+    {
+      "word": "reward",
+      "start": 23.84,
+      "end": 24.08,
+      "match": "exact"
+    },
+    {
+      "word": "model",
+      "start": 24.08,
+      "end": 24.36,
+      "match": "exact"
+    },
+    {
+      "word": "disappears",
+      "start": 24.36,
+      "end": 24.74,
+      "match": "exact"
+    },
+    {
+      "word": "into",
+      "start": 24.74,
+      "end": 25.26,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 25.26,
+      "end": 25.38,
+      "match": "exact"
+    },
+    {
+      "word": "language",
+      "start": 25.38,
+      "end": 25.66,
+      "match": "exact"
+    },
+    {
+      "word": "model",
+      "start": 25.66,
+      "end": 25.86,
+      "match": "exact"
+    },
+    {
+      "word": "itself.",
+      "start": 25.86,
+      "end": 26.22,
+      "match": "exact"
+    },
+    {
+      "word": "Instead",
+      "start": 26.22,
+      "end": 27.34,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 27.34,
+      "end": 27.76,
+      "match": "exact"
+    },
+    {
+      "word": "training",
+      "start": 27.76,
+      "end": 28.02,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 28.02,
+      "end": 28.14,
+      "match": "exact"
+    },
+    {
+      "word": "critic",
+      "start": 28.14,
+      "end": 28.4,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 28.4,
+      "end": 28.6,
+      "match": "exact"
+    },
+    {
+      "word": "doing",
+      "start": 28.6,
+      "end": 28.76,
+      "match": "exact"
+    },
+    {
+      "word": "rollouts,",
+      "start": 28.76,
+      "end": 29.26,
+      "match": "exact"
+    },
+    {
+      "word": "it",
+      "start": 29.4,
+      "end": 29.7,
+      "match": "exact"
+    },
+    {
+      "word": "trains",
+      "start": 29.7,
+      "end": 29.96,
+      "match": "exact"
+    },
+    {
+      "word": "directly",
+      "start": 29.96,
+      "end": 30.32,
+      "match": "exact"
+    },
+    {
+      "word": "on",
+      "start": 30.32,
+      "end": 30.62,
+      "match": "exact"
+    },
+    {
+      "word": "preferred",
+      "start": 30.62,
+      "end": 30.94,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 30.94,
+      "end": 31.2,
+      "match": "exact"
+    },
+    {
+      "word": "rejected",
+      "start": 31.2,
+      "end": 31.5,
+      "match": "exact"
+    },
+    {
+      "word": "answer",
+      "start": 31.5,
+      "end": 31.86,
+      "match": "exact"
+    },
+    {
+      "word": "pairs",
+      "start": 31.86,
+      "end": 32.18,
+      "match": "exact"
+    },
+    {
+      "word": "with",
+      "start": 32.18,
+      "end": 32.54,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 32.54,
+      "end": 32.62,
+      "match": "exact"
+    },
+    {
+      "word": "simple",
+      "start": 32.62,
+      "end": 32.9,
+      "match": "exact"
+    },
+    {
+      "word": "classification",
+      "start": 32.9,
+      "end": 33.32,
+      "match": "exact"
+    },
+    {
+      "word": "style",
+      "start": 33.32,
+      "end": 33.86,
+      "match": "exact"
+    },
+    {
+      "word": "loss.",
+      "start": 33.86,
+      "end": 34.2,
+      "match": "exact"
+    },
+    {
+      "word": "Same",
+      "start": 34.56,
+      "end": 35.16,
+      "match": "exact"
+    },
+    {
+      "word": "preference",
+      "start": 35.16,
+      "end": 35.5,
+      "match": "exact"
+    },
+    {
+      "word": "data,",
+      "start": 35.5,
+      "end": 35.8,
+      "match": "exact"
+    },
+    {
+      "word": "far",
+      "start": 35.94,
+      "end": 36.2,
+      "match": "exact"
+    },
+    {
+      "word": "simpler",
+      "start": 36.2,
+      "end": 36.54,
+      "match": "exact"
+    },
+    {
+      "word": "recipe.",
+      "start": 36.54,
+      "end": 36.9,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "Even",
+      "start": 0.0,
+      "end": 0.36
+    },
+    {
+      "word": "with",
+      "start": 0.36,
+      "end": 0.56
+    },
+    {
+      "word": "those",
+      "start": 0.56,
+      "end": 0.78
+    },
+    {
+      "word": "fixes,",
+      "start": 0.78,
+      "end": 1.12
+    },
+    {
+      "word": "the",
+      "start": 1.34,
+      "end": 1.46
+    },
+    {
+      "word": "classic",
+      "start": 1.46,
+      "end": 1.82
+    },
+    {
+      "word": "approach",
+      "start": 1.82,
+      "end": 2.12
+    },
+    {
+      "word": "is",
+      "start": 2.12,
+      "end": 2.32
+    },
+    {
+      "word": "complicated.",
+      "start": 2.32,
+      "end": 2.72
+    },
+    {
+      "word": "You",
+      "start": 3.06,
+      "end": 3.4
+    },
+    {
+      "word": "train",
+      "start": 3.4,
+      "end": 3.64
+    },
+    {
+      "word": "a",
+      "start": 3.64,
+      "end": 3.76
+    },
+    {
+      "word": "reward",
+      "start": 3.76,
+      "end": 3.98
+    },
+    {
+      "word": "model,",
+      "start": 3.98,
+      "end": 4.3
+    },
+    {
+      "word": "then",
+      "start": 4.54,
+      "end": 4.96
+    },
+    {
+      "word": "run",
+      "start": 4.96,
+      "end": 5.12
+    },
+    {
+      "word": "a",
+      "start": 5.12,
+      "end": 5.24
+    },
+    {
+      "word": "whole",
+      "start": 5.24,
+      "end": 5.42
+    },
+    {
+      "word": "reinforcement",
+      "start": 5.42,
+      "end": 5.86
+    },
+    {
+      "word": "learning",
+      "start": 5.86,
+      "end": 6.2
+    },
+    {
+      "word": "loop",
+      "start": 6.2,
+      "end": 6.52
+    },
+    {
+      "word": "on",
+      "start": 6.52,
+      "end": 6.68
+    },
+    {
+      "word": "top,",
+      "start": 6.68,
+      "end": 6.96
+    },
+    {
+      "word": "and",
+      "start": 7.12,
+      "end": 7.52
+    },
+    {
+      "word": "both",
+      "start": 7.52,
+      "end": 7.76
+    },
+    {
+      "word": "halves",
+      "start": 7.76,
+      "end": 8.08
+    },
+    {
+      "word": "can",
+      "start": 8.08,
+      "end": 8.28
+    },
+    {
+      "word": "be",
+      "start": 8.28,
+      "end": 8.42
+    },
+    {
+      "word": "finicky.",
+      "start": 8.42,
+      "end": 8.74
+    },
+    {
+      "word": "In",
+      "start": 9.18,
+      "end": 9.78
+    },
+    {
+      "word": "2023,",
+      "start": 9.78,
+      "end": 10.38
+    },
+    {
+      "word": "a",
+      "start": 10.76,
+      "end": 10.92
+    },
+    {
+      "word": "team",
+      "start": 10.92,
+      "end": 11.22
+    },
+    {
+      "word": "at",
+      "start": 11.22,
+      "end": 11.28
+    },
+    {
+      "word": "Stanford",
+      "start": 11.28,
+      "end": 11.6
+    },
+    {
+      "word": "asked",
+      "start": 11.6,
+      "end": 11.96
+    },
+    {
+      "word": "a",
+      "start": 11.96,
+      "end": 12.12
+    },
+    {
+      "word": "clever",
+      "start": 12.12,
+      "end": 12.32
+    },
+    {
+      "word": "question.",
+      "start": 12.32,
+      "end": 12.72
+    },
+    {
+      "word": "If",
+      "start": 13.1,
+      "end": 13.48
+    },
+    {
+      "word": "the",
+      "start": 13.48,
+      "end": 13.6
+    },
+    {
+      "word": "best",
+      "start": 13.6,
+      "end": 13.82
+    },
+    {
+      "word": "policy",
+      "start": 13.82,
+      "end": 14.18
+    },
+    {
+      "word": "is",
+      "start": 14.18,
+      "end": 14.46
+    },
+    {
+      "word": "defined",
+      "start": 14.46,
+      "end": 14.7
+    },
+    {
+      "word": "by",
+      "start": 14.7,
+      "end": 14.98
+    },
+    {
+      "word": "that",
+      "start": 14.98,
+      "end": 15.12
+    },
+    {
+      "word": "reward,",
+      "start": 15.12,
+      "end": 15.36
+    },
+    {
+      "word": "can",
+      "start": 15.66,
+      "end": 16.06
+    },
+    {
+      "word": "we",
+      "start": 16.06,
+      "end": 16.2
+    },
+    {
+      "word": "skip",
+      "start": 16.2,
+      "end": 16.48
+    },
+    {
+      "word": "the",
+      "start": 16.48,
+      "end": 16.64
+    },
+    {
+      "word": "middleman?",
+      "start": 16.64,
+      "end": 16.96
+    },
+    {
+      "word": "Their",
+      "start": 17.48,
+      "end": 18.08
+    },
+    {
+      "word": "answer",
+      "start": 18.08,
+      "end": 18.36
+    },
+    {
+      "word": "is",
+      "start": 18.36,
+      "end": 18.56
+    },
+    {
+      "word": "direct",
+      "start": 18.56,
+      "end": 18.82
+    },
+    {
+      "word": "preference",
+      "start": 18.82,
+      "end": 19.2
+    },
+    {
+      "word": "optimization,",
+      "start": 19.2,
+      "end": 19.72
+    },
+    {
+      "word": "or",
+      "start": 20.08,
+      "end": 20.32
+    },
+    {
+      "word": "DPO.",
+      "start": 20.32,
+      "end": 20.86
+    },
+    {
+      "word": "It",
+      "start": 21.16,
+      "end": 21.74
+    },
+    {
+      "word": "rewrites",
+      "start": 21.74,
+      "end": 22.14
+    },
+    {
+      "word": "the",
+      "start": 22.14,
+      "end": 22.28
+    },
+    {
+      "word": "reinforcement",
+      "start": 22.28,
+      "end": 22.58
+    },
+    {
+      "word": "learning",
+      "start": 22.58,
+      "end": 23.0
+    },
+    {
+      "word": "objective",
+      "start": 23.0,
+      "end": 23.36
+    },
+    {
+      "word": "so",
+      "start": 23.36,
+      "end": 23.72
+    },
+    {
+      "word": "the",
+      "start": 23.72,
+      "end": 23.84
+    },
+    {
+      "word": "reward",
+      "start": 23.84,
+      "end": 24.08
+    },
+    {
+      "word": "model",
+      "start": 24.08,
+      "end": 24.36
+    },
+    {
+      "word": "disappears",
+      "start": 24.36,
+      "end": 24.74
+    },
+    {
+      "word": "into",
+      "start": 24.74,
+      "end": 25.26
+    },
+    {
+      "word": "the",
+      "start": 25.26,
+      "end": 25.38
+    },
+    {
+      "word": "language",
+      "start": 25.38,
+      "end": 25.66
+    },
+    {
+      "word": "model",
+      "start": 25.66,
+      "end": 25.86
+    },
+    {
+      "word": "itself.",
+      "start": 25.86,
+      "end": 26.22
+    },
+    {
+      "word": "Instead",
+      "start": 26.22,
+      "end": 27.34
+    },
+    {
+      "word": "of",
+      "start": 27.34,
+      "end": 27.76
+    },
+    {
+      "word": "training",
+      "start": 27.76,
+      "end": 28.02
+    },
+    {
+      "word": "a",
+      "start": 28.02,
+      "end": 28.14
+    },
+    {
+      "word": "critic",
+      "start": 28.14,
+      "end": 28.4
+    },
+    {
+      "word": "and",
+      "start": 28.4,
+      "end": 28.6
+    },
+    {
+      "word": "doing",
+      "start": 28.6,
+      "end": 28.76
+    },
+    {
+      "word": "rollouts,",
+      "start": 28.76,
+      "end": 29.26
+    },
+    {
+      "word": "it",
+      "start": 29.4,
+      "end": 29.7
+    },
+    {
+      "word": "trains",
+      "start": 29.7,
+      "end": 29.96
+    },
+    {
+      "word": "directly",
+      "start": 29.96,
+      "end": 30.32
+    },
+    {
+      "word": "on",
+      "start": 30.32,
+      "end": 30.62
+    },
+    {
+      "word": "preferred",
+      "start": 30.62,
+      "end": 30.94
+    },
+    {
+      "word": "and",
+      "start": 30.94,
+      "end": 31.2
+    },
+    {
+      "word": "rejected",
+      "start": 31.2,
+      "end": 31.5
+    },
+    {
+      "word": "answer",
+      "start": 31.5,
+      "end": 31.86
+    },
+    {
+      "word": "pairs",
+      "start": 31.86,
+      "end": 32.18
+    },
+    {
+      "word": "with",
+      "start": 32.18,
+      "end": 32.54
+    },
+    {
+      "word": "a",
+      "start": 32.54,
+      "end": 32.62
+    },
+    {
+      "word": "simple",
+      "start": 32.62,
+      "end": 32.9
+    },
+    {
+      "word": "classification",
+      "start": 32.9,
+      "end": 33.32
+    },
+    {
+      "word": "style",
+      "start": 33.32,
+      "end": 33.86
+    },
+    {
+      "word": "loss.",
+      "start": 33.86,
+      "end": 34.2
+    },
+    {
+      "word": "Same",
+      "start": 34.56,
+      "end": 35.16
+    },
+    {
+      "word": "preference",
+      "start": 35.16,
+      "end": 35.5
+    },
+    {
+      "word": "data,",
+      "start": 35.5,
+      "end": 35.8
+    },
+    {
+      "word": "far",
+      "start": 35.94,
+      "end": 36.2
+    },
+    {
+      "word": "simpler",
+      "start": 36.2,
+      "end": 36.54
+    },
+    {
+      "word": "recipe.",
+      "start": 36.54,
+      "end": 36.9
+    }
+  ]
+}

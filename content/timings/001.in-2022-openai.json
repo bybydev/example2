@@ -1,0 +1,1093 @@
+{
+  "audio": "001.in-2022-openai.mp3",
+  "paragraph": 1,
+  "text": "In 2022, OpenAI tested a model one hundred times smaller than GPT-3. The 1.3 billion parameter version of Instruct GPT produced answers that human raters preferred to the much larger GPT-3, at 175 billion parameters. Same architecture, same pretraining data. The only difference was one final training stage built on human feedback. That stage is called reinforcement learning from human feedback, and it is the recipe that turned raw text predictors into assistants. Here is the whole pipeline: demonstrations, preferences, a reward model, and a policy that learns to earn its score, with no hand written formula.",
+  "transcript": "In 2022, OpenAI tested a model 100 times smaller than GPT-3. The 1.3 billion parameter version of InstructGPT produced answers that human raters preferred to the much larger GPT-3, at 175 billion parameters. Same architecture, same pre-training data. The only difference was one final training stage built on human feedback. That stage is called reinforcement learning from human feedback, and it is the recipe that turned raw text predictors into assistants. Here is the whole pipeline, demonstrations, preferences, a reward model, and a policy that learns to earn its score, with no handwritten formula.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 0
+    }
+  ],
+  "duration": 36.12,
+  "failed_words": 0,
+  "failures": [],
+  "extra_heard": [],
+  "words": [
+    {
+      "word": "In",
+      "start": 0.0,
+      "end": 0.26,
+      "match": "exact"
+    },
+    {
+      "word": "2022,",
+      "start": 0.26,
+      "end": 0.74,
+      "match": "exact"
+    },
+    {
+      "word": "OpenAI",
+      "start": 1.16,
+      "end": 1.56,
+      "match": "exact"
+    },
+    {
+      "word": "tested",
+      "start": 1.56,
+      "end": 1.96,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 1.96,
+      "end": 2.1,
+      "match": "exact"
+    },
+    {
+      "word": "model",
+      "start": 2.1,
+      "end": 2.32,
+      "match": "exact"
+    },
+    {
+      "word": "one",
+      "start": 2.32,
+      "end": 2.367,
+      "match": "exact"
+    },
+    {
+      "word": "hundred",
+      "start": 2.367,
+      "end": 2.7,
+      "match": "exact"
+    },
+    {
+      "word": "times",
+      "start": 2.7,
+      "end": 3.04,
+      "match": "exact"
+    },
+    {
+      "word": "smaller",
+      "start": 3.04,
+      "end": 3.44,
+      "match": "exact"
+    },
+    {
+      "word": "than",
+      "start": 3.44,
+      "end": 3.8,
+      "match": "exact"
+    },
+    {
+      "word": "GPT-3.",
+      "start": 3.8,
+      "end": 4.44,
+      "match": "exact"
+    },
+    {
+      "word": "The",
+      "start": 4.66,
+      "end": 5.14,
+      "match": "exact"
+    },
+    {
+      "word": "1.3",
+      "start": 5.14,
+      "end": 5.72,
+      "match": "exact"
+    },
+    {
+      "word": "billion",
+      "start": 5.72,
+      "end": 6.06,
+      "match": "exact"
+    },
+    {
+      "word": "parameter",
+      "start": 6.06,
+      "end": 6.46,
+      "match": "exact"
+    },
+    {
+      "word": "version",
+      "start": 6.46,
+      "end": 7.02,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 7.02,
+      "end": 7.4,
+      "match": "exact"
+    },
+    {
+      "word": "Instruct",
+      "start": 7.4,
+      "end": 8.04,
+      "match": "exact"
+    },
+    {
+      "word": "GPT",
+      "start": 8.04,
+      "end": 8.28,
+      "match": "exact"
+    },
+    {
+      "word": "produced",
+      "start": 8.28,
+      "end": 8.96,
+      "match": "exact"
+    },
+    {
+      "word": "answers",
+      "start": 8.96,
+      "end": 9.32,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 9.32,
+      "end": 9.74,
+      "match": "exact"
+    },
+    {
+      "word": "human",
+      "start": 9.74,
+      "end": 9.96,
+      "match": "exact"
+    },
+    {
+      "word": "raters",
+      "start": 9.96,
+      "end": 10.36,
+      "match": "exact"
+    },
+    {
+      "word": "preferred",
+      "start": 10.36,
+      "end": 10.68,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 10.68,
+      "end": 10.92,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 10.92,
+      "end": 11.04,
+      "match": "exact"
+    },
+    {
+      "word": "much",
+      "start": 11.04,
+      "end": 11.16,
+      "match": "exact"
+    },
+    {
+      "word": "larger",
+      "start": 11.16,
+      "end": 11.6,
+      "match": "exact"
+    },
+    {
+      "word": "GPT-3,",
+      "start": 11.6,
+      "end": 12.38,
+      "match": "exact"
+    },
+    {
+      "word": "at",
+      "start": 12.5,
+      "end": 12.82,
+      "match": "exact"
+    },
+    {
+      "word": "175",
+      "start": 12.82,
+      "end": 13.16,
+      "match": "exact"
+    },
+    {
+      "word": "billion",
+      "start": 13.16,
+      "end": 13.82,
+      "match": "exact"
+    },
+    {
+      "word": "parameters.",
+      "start": 13.82,
+      "end": 14.28,
+      "match": "exact"
+    },
+    {
+      "word": "Same",
+      "start": 14.72,
+      "end": 15.2,
+      "match": "exact"
+    },
+    {
+      "word": "architecture,",
+      "start": 15.2,
+      "end": 15.58,
+      "match": "exact"
+    },
+    {
+      "word": "same",
+      "start": 15.94,
+      "end": 16.26,
+      "match": "exact"
+    },
+    {
+      "word": "pretraining",
+      "start": 16.26,
+      "end": 16.7,
+      "match": "exact"
+    },
+    {
+      "word": "data.",
+      "start": 16.7,
+      "end": 16.94,
+      "match": "exact"
+    },
+    {
+      "word": "The",
+      "start": 17.88,
+      "end": 18.2,
+      "match": "exact"
+    },
+    {
+      "word": "only",
+      "start": 18.2,
+      "end": 18.32,
+      "match": "exact"
+    },
+    {
+      "word": "difference",
+      "start": 18.32,
+      "end": 18.66,
+      "match": "exact"
+    },
+    {
+      "word": "was",
+      "start": 18.66,
+      "end": 18.92,
+      "match": "exact"
+    },
+    {
+      "word": "one",
+      "start": 18.92,
+      "end": 19.1,
+      "match": "exact"
+    },
+    {
+      "word": "final",
+      "start": 19.1,
+      "end": 19.42,
+      "match": "exact"
+    },
+    {
+      "word": "training",
+      "start": 19.42,
+      "end": 19.66,
+      "match": "exact"
+    },
+    {
+      "word": "stage",
+      "start": 19.66,
+      "end": 19.94,
+      "match": "exact"
+    },
+    {
+      "word": "built",
+      "start": 19.94,
+      "end": 20.32,
+      "match": "exact"
+    },
+    {
+      "word": "on",
+      "start": 20.32,
+      "end": 20.48,
+      "match": "exact"
+    },
+    {
+      "word": "human",
+      "start": 20.48,
+      "end": 20.68,
+      "match": "exact"
+    },
+    {
+      "word": "feedback.",
+      "start": 20.68,
+      "end": 21.02,
+      "match": "exact"
+    },
+    {
+      "word": "That",
+      "start": 21.36,
+      "end": 21.98,
+      "match": "exact"
+    },
+    {
+      "word": "stage",
+      "start": 21.98,
+      "end": 22.26,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 22.26,
+      "end": 22.48,
+      "match": "exact"
+    },
+    {
+      "word": "called",
+      "start": 22.48,
+      "end": 22.64,
+      "match": "exact"
+    },
+    {
+      "word": "reinforcement",
+      "start": 22.64,
+      "end": 23.04,
+      "match": "exact"
+    },
+    {
+      "word": "learning",
+      "start": 23.04,
+      "end": 23.46,
+      "match": "exact"
+    },
+    {
+      "word": "from",
+      "start": 23.46,
+      "end": 23.76,
+      "match": "exact"
+    },
+    {
+      "word": "human",
+      "start": 23.76,
+      "end": 23.96,
+      "match": "exact"
+    },
+    {
+      "word": "feedback,",
+      "start": 23.96,
+      "end": 24.32,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 24.56,
+      "end": 24.92,
+      "match": "exact"
+    },
+    {
+      "word": "it",
+      "start": 24.92,
+      "end": 25.0,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 25.0,
+      "end": 25.06,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 25.06,
+      "end": 25.16,
+      "match": "exact"
+    },
+    {
+      "word": "recipe",
+      "start": 25.16,
+      "end": 25.48,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 25.48,
+      "end": 25.72,
+      "match": "exact"
+    },
+    {
+      "word": "turned",
+      "start": 25.72,
+      "end": 25.94,
+      "match": "exact"
+    },
+    {
+      "word": "raw",
+      "start": 25.94,
+      "end": 26.16,
+      "match": "exact"
+    },
+    {
+      "word": "text",
+      "start": 26.16,
+      "end": 26.44,
+      "match": "exact"
+    },
+    {
+      "word": "predictors",
+      "start": 26.44,
+      "end": 26.98,
+      "match": "exact"
+    },
+    {
+      "word": "into",
+      "start": 26.98,
+      "end": 27.2,
+      "match": "exact"
+    },
+    {
+      "word": "assistants.",
+      "start": 27.2,
+      "end": 27.52,
+      "match": "exact"
+    },
+    {
+      "word": "Here",
+      "start": 27.52,
+      "end": 28.4,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 28.4,
+      "end": 28.68,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 28.68,
+      "end": 28.78,
+      "match": "exact"
+    },
+    {
+      "word": "whole",
+      "start": 28.78,
+      "end": 28.94,
+      "match": "exact"
+    },
+    {
+      "word": "pipeline:",
+      "start": 28.94,
+      "end": 29.26,
+      "match": "exact"
+    },
+    {
+      "word": "demonstrations,",
+      "start": 29.56,
+      "end": 29.92,
+      "match": "exact"
+    },
+    {
+      "word": "preferences,",
+      "start": 30.52,
+      "end": 30.84,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 31.3,
+      "end": 31.4,
+      "match": "exact"
+    },
+    {
+      "word": "reward",
+      "start": 31.4,
+      "end": 31.62,
+      "match": "exact"
+    },
+    {
+      "word": "model,",
+      "start": 31.62,
+      "end": 31.98,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 32.14,
+      "end": 32.5,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 32.5,
+      "end": 32.58,
+      "match": "exact"
+    },
+    {
+      "word": "policy",
+      "start": 32.58,
+      "end": 32.94,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 32.94,
+      "end": 33.14,
+      "match": "exact"
+    },
+    {
+      "word": "learns",
+      "start": 33.14,
+      "end": 33.34,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 33.34,
+      "end": 33.48,
+      "match": "exact"
+    },
+    {
+      "word": "earn",
+      "start": 33.48,
+      "end": 33.66,
+      "match": "exact"
+    },
+    {
+      "word": "its",
+      "start": 33.66,
+      "end": 33.82,
+      "match": "exact"
+    },
+    {
+      "word": "score,",
+      "start": 33.82,
+      "end": 34.1,
+      "match": "exact"
+    },
+    {
+      "word": "with",
+      "start": 34.26,
+      "end": 34.6,
+      "match": "exact"
+    },
+    {
+      "word": "no",
+      "start": 34.6,
+      "end": 34.76,
+      "match": "exact"
+    },
+    {
+      "word": "hand",
+      "start": 34.76,
+      "end": 34.927,
+      "match": "exact"
+    },
+    {
+      "word": "written",
+      "start": 34.927,
+      "end": 35.22,
+      "match": "exact"
+    },
+    {
+      "word": "formula.",
+      "start": 35.22,
+      "end": 35.56,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "In",
+      "start": 0.0,
+      "end": 0.26
+    },
+    {
+      "word": "2022,",
+      "start": 0.26,
+      "end": 0.74
+    },
+    {
+      "word": "OpenAI",
+      "start": 1.16,
+      "end": 1.56
+    },
+    {
+      "word": "tested",
+      "start": 1.56,
+      "end": 1.96
+    },
+    {
+      "word": "a",
+      "start": 1.96,
+      "end": 2.1
+    },
+    {
+      "word": "model",
+      "start": 2.1,
+      "end": 2.32
+    },
+    {
+      "word": "100",
+      "start": 2.32,
+      "end": 2.7
+    },
+    {
+      "word": "times",
+      "start": 2.7,
+      "end": 3.04
+    },
+    {
+      "word": "smaller",
+      "start": 3.04,
+      "end": 3.44
+    },
+    {
+      "word": "than",
+      "start": 3.44,
+      "end": 3.8
+    },
+    {
+      "word": "GPT",
+      "start": 3.8,
+      "end": 4.24
+    },
+    {
+      "word": "-3.",
+      "start": 4.24,
+      "end": 4.44
+    },
+    {
+      "word": "The",
+      "start": 4.66,
+      "end": 5.14
+    },
+    {
+      "word": "1",
+      "start": 5.14,
+      "end": 5.26
+    },
+    {
+      "word": ".3",
+      "start": 5.26,
+      "end": 5.72
+    },
+    {
+      "word": "billion",
+      "start": 5.72,
+      "end": 6.06
+    },
+    {
+      "word": "parameter",
+      "start": 6.06,
+      "end": 6.46
+    },
+    {
+      "word": "version",
+      "start": 6.46,
+      "end": 7.02
+    },
+    {
+      "word": "of",
+      "start": 7.02,
+      "end": 7.4
+    },
+    {
+      "word": "InstructGPT",
+      "start": 7.4,
+      "end": 8.28
+    },
+    {
+      "word": "produced",
+      "start": 8.28,
+      "end": 8.96
+    },
+    {
+      "word": "answers",
+      "start": 8.96,
+      "end": 9.32
+    },
+    {
+      "word": "that",
+      "start": 9.32,
+      "end": 9.74
+    },
+    {
+      "word": "human",
+      "start": 9.74,
+      "end": 9.96
+    },
+    {
+      "word": "raters",
+      "start": 9.96,
+      "end": 10.36
+    },
+    {
+      "word": "preferred",
+      "start": 10.36,
+      "end": 10.68
+    },
+    {
+      "word": "to",
+      "start": 10.68,
+      "end": 10.92
+    },
+    {
+      "word": "the",
+      "start": 10.92,
+      "end": 11.04
+    },
+    {
+      "word": "much",
+      "start": 11.04,
+      "end": 11.16
+    },
+    {
+      "word": "larger",
+      "start": 11.16,
+      "end": 11.6
+    },
+    {
+      "word": "GPT",
+      "start": 11.6,
+      "end": 12.14
+    },
+    {
+      "word": "-3,",
+      "start": 12.14,
+      "end": 12.38
+    },
+    {
+      "word": "at",
+      "start": 12.5,
+      "end": 12.82
+    },
+    {
+      "word": "175",
+      "start": 12.82,
+      "end": 13.16
+    },
+    {
+      "word": "billion",
+      "start": 13.16,
+      "end": 13.82
+    },
+    {
+      "word": "parameters.",
+      "start": 13.82,
+      "end": 14.28
+    },
+    {
+      "word": "Same",
+      "start": 14.72,
+      "end": 15.2
+    },
+    {
+      "word": "architecture,",
+      "start": 15.2,
+      "end": 15.58
+    },
+    {
+      "word": "same",
+      "start": 15.94,
+      "end": 16.26
+    },
+    {
+      "word": "pre",
+      "start": 16.26,
+      "end": 16.44
+    },
+    {
+      "word": "-training",
+      "start": 16.44,
+      "end": 16.7
+    },
+    {
+      "word": "data.",
+      "start": 16.7,
+      "end": 16.94
+    },
+    {
+      "word": "The",
+      "start": 17.88,
+      "end": 18.2
+    },
+    {
+      "word": "only",
+      "start": 18.2,
+      "end": 18.32
+    },
+    {
+      "word": "difference",
+      "start": 18.32,
+      "end": 18.66
+    },
+    {
+      "word": "was",
+      "start": 18.66,
+      "end": 18.92
+    },
+    {
+      "word": "one",
+      "start": 18.92,
+      "end": 19.1
+    },
+    {
+      "word": "final",
+      "start": 19.1,
+      "end": 19.42
+    },
+    {
+      "word": "training",
+      "start": 19.42,
+      "end": 19.66
+    },
+    {
+      "word": "stage",
+      "start": 19.66,
+      "end": 19.94
+    },
+    {
+      "word": "built",
+      "start": 19.94,
+      "end": 20.32
+    },
+    {
+      "word": "on",
+      "start": 20.32,
+      "end": 20.48
+    },
+    {
+      "word": "human",
+      "start": 20.48,
+      "end": 20.68
+    },
+    {
+      "word": "feedback.",
+      "start": 20.68,
+      "end": 21.02
+    },
+    {
+      "word": "That",
+      "start": 21.36,
+      "end": 21.98
+    },
+    {
+      "word": "stage",
+      "start": 21.98,
+      "end": 22.26
+    },
+    {
+      "word": "is",
+      "start": 22.26,
+      "end": 22.48
+    },
+    {
+      "word": "called",
+      "start": 22.48,
+      "end": 22.64
+    },
+    {
+      "word": "reinforcement",
+      "start": 22.64,
+      "end": 23.04
+    },
+    {
+      "word": "learning",
+      "start": 23.04,
+      "end": 23.46
+    },
+    {
+      "word": "from",
+      "start": 23.46,
+      "end": 23.76
+    },
+    {
+      "word": "human",
+      "start": 23.76,
+      "end": 23.96
+    },
+    {
+      "word": "feedback,",
+      "start": 23.96,
+      "end": 24.32
+    },
+    {
+      "word": "and",
+      "start": 24.56,
+      "end": 24.92
+    },
+    {
+      "word": "it",
+      "start": 24.92,
+      "end": 25.0
+    },
+    {
+      "word": "is",
+      "start": 25.0,
+      "end": 25.06
+    },
+    {
+      "word": "the",
+      "start": 25.06,
+      "end": 25.16
+    },
+    {
+      "word": "recipe",
+      "start": 25.16,
+      "end": 25.48
+    },
+    {
+      "word": "that",
+      "start": 25.48,
+      "end": 25.72
+    },
+    {
+      "word": "turned",
+      "start": 25.72,
+      "end": 25.94
+    },
+    {
+      "word": "raw",
+      "start": 25.94,
+      "end": 26.16
+    },
+    {
+      "word": "text",
+      "start": 26.16,
+      "end": 26.44
+    },
+    {
+      "word": "predictors",
+      "start": 26.44,
+      "end": 26.98
+    },
+    {
+      "word": "into",
+      "start": 26.98,
+      "end": 27.2
+    },
+    {
+      "word": "assistants.",
+      "start": 27.2,
+      "end": 27.52
+    },
+    {
+      "word": "Here",
+      "start": 27.52,
+      "end": 28.4
+    },
+    {
+      "word": "is",
+      "start": 28.4,
+      "end": 28.68
+    },
+    {
+      "word": "the",
+      "start": 28.68,
+      "end": 28.78
+    },
+    {
+      "word": "whole",
+      "start": 28.78,
+      "end": 28.94
+    },
+    {
+      "word": "pipeline,",
+      "start": 28.94,
+      "end": 29.26
+    },
+    {
+      "word": "demonstrations,",
+      "start": 29.56,
+      "end": 29.92
+    },
+    {
+      "word": "preferences,",
+      "start": 30.52,
+      "end": 30.84
+    },
+    {
+      "word": "a",
+      "start": 31.3,
+      "end": 31.4
+    },
+    {
+      "word": "reward",
+      "start": 31.4,
+      "end": 31.62
+    },
+    {
+      "word": "model,",
+      "start": 31.62,
+      "end": 31.98
+    },
+    {
+      "word": "and",
+      "start": 32.14,
+      "end": 32.5
+    },
+    {
+      "word": "a",
+      "start": 32.5,
+      "end": 32.58
+    },
+    {
+      "word": "policy",
+      "start": 32.58,
+      "end": 32.94
+    },
+    {
+      "word": "that",
+      "start": 32.94,
+      "end": 33.14
+    },
+    {
+      "word": "learns",
+      "start": 33.14,
+      "end": 33.34
+    },
+    {
+      "word": "to",
+      "start": 33.34,
+      "end": 33.48
+    },
+    {
+      "word": "earn",
+      "start": 33.48,
+      "end": 33.66
+    },
+    {
+      "word": "its",
+      "start": 33.66,
+      "end": 33.82
+    },
+    {
+      "word": "score,",
+      "start": 33.82,
+      "end": 34.1
+    },
+    {
+      "word": "with",
+      "start": 34.26,
+      "end": 34.6
+    },
+    {
+      "word": "no",
+      "start": 34.6,
+      "end": 34.76
+    },
+    {
+      "word": "handwritten",
+      "start": 34.76,
+      "end": 35.22
+    },
+    {
+      "word": "formula.",
+      "start": 35.22,
+      "end": 35.56
+    }
+  ]
+}
