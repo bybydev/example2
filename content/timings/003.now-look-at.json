@@ -1,0 +1,972 @@
+{
+  "audio": "003.now-look-at.mp3",
+  "paragraph": 3,
+  "text": "Now look at what that objective actually rewards. A sentence can be perfectly fluent and completely false. Plausibility and truth are different targets. A model that learns to maximize plausibility will sometimes produce a confident, well-formed sentence that happens to be wrong, and nothing in training marks that sentence as a failure. The loss only cares about the next word, not whether the claim survives a fact check. So the model becomes very good at sounding right, which is not the same skill as being right.",
+  "transcript": "Now look at what that objective actually rewards. A sentence can be perfectly fluent and completely false. Plausibility and truth are different targets. A model that learns to maximize plausibility will sometimes produce a confident, well-formed sentence that happens to be wrong, and nothing in training marks that sentence as a failure. The loss only cares about the next word, not whether the claim survives a fact check. So the model becomes very good at sounding right, which is not the same skill as being right.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 0
+    }
+  ],
+  "duration": 25.36,
+  "failed_words": 0,
+  "failures": [],
+  "extra_heard": [],
+  "words": [
+    {
+      "word": "Now",
+      "start": 0.0,
+      "end": 0.36,
+      "match": "exact"
+    },
+    {
+      "word": "look",
+      "start": 0.36,
+      "end": 0.52,
+      "match": "exact"
+    },
+    {
+      "word": "at",
+      "start": 0.52,
+      "end": 0.68,
+      "match": "exact"
+    },
+    {
+      "word": "what",
+      "start": 0.68,
+      "end": 0.76,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 0.76,
+      "end": 0.92,
+      "match": "exact"
+    },
+    {
+      "word": "objective",
+      "start": 0.92,
+      "end": 1.28,
+      "match": "exact"
+    },
+    {
+      "word": "actually",
+      "start": 1.28,
+      "end": 1.68,
+      "match": "exact"
+    },
+    {
+      "word": "rewards.",
+      "start": 1.68,
+      "end": 2.02,
+      "match": "exact"
+    },
+    {
+      "word": "A",
+      "start": 2.44,
+      "end": 2.92,
+      "match": "exact"
+    },
+    {
+      "word": "sentence",
+      "start": 2.92,
+      "end": 3.2,
+      "match": "exact"
+    },
+    {
+      "word": "can",
+      "start": 3.2,
+      "end": 3.42,
+      "match": "exact"
+    },
+    {
+      "word": "be",
+      "start": 3.42,
+      "end": 3.54,
+      "match": "exact"
+    },
+    {
+      "word": "perfectly",
+      "start": 3.54,
+      "end": 3.88,
+      "match": "exact"
+    },
+    {
+      "word": "fluent",
+      "start": 3.88,
+      "end": 4.28,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 4.28,
+      "end": 4.5,
+      "match": "exact"
+    },
+    {
+      "word": "completely",
+      "start": 4.5,
+      "end": 4.76,
+      "match": "exact"
+    },
+    {
+      "word": "false.",
+      "start": 4.76,
+      "end": 5.18,
+      "match": "exact"
+    },
+    {
+      "word": "Plausibility",
+      "start": 5.78,
+      "end": 6.26,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 6.26,
+      "end": 6.58,
+      "match": "exact"
+    },
+    {
+      "word": "truth",
+      "start": 6.58,
+      "end": 6.8,
+      "match": "exact"
+    },
+    {
+      "word": "are",
+      "start": 6.8,
+      "end": 7.02,
+      "match": "exact"
+    },
+    {
+      "word": "different",
+      "start": 7.02,
+      "end": 7.26,
+      "match": "exact"
+    },
+    {
+      "word": "targets.",
+      "start": 7.26,
+      "end": 7.64,
+      "match": "exact"
+    },
+    {
+      "word": "A",
+      "start": 7.88,
+      "end": 8.34,
+      "match": "exact"
+    },
+    {
+      "word": "model",
+      "start": 8.34,
+      "end": 8.62,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 8.62,
+      "end": 8.76,
+      "match": "exact"
+    },
+    {
+      "word": "learns",
+      "start": 8.76,
+      "end": 9.0,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 9.0,
+      "end": 9.16,
+      "match": "exact"
+    },
+    {
+      "word": "maximize",
+      "start": 9.16,
+      "end": 9.54,
+      "match": "exact"
+    },
+    {
+      "word": "plausibility",
+      "start": 9.54,
+      "end": 10.18,
+      "match": "exact"
+    },
+    {
+      "word": "will",
+      "start": 10.18,
+      "end": 10.48,
+      "match": "exact"
+    },
+    {
+      "word": "sometimes",
+      "start": 10.48,
+      "end": 10.76,
+      "match": "exact"
+    },
+    {
+      "word": "produce",
+      "start": 10.76,
+      "end": 11.16,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 11.16,
+      "end": 11.38,
+      "match": "exact"
+    },
+    {
+      "word": "confident,",
+      "start": 11.38,
+      "end": 11.74,
+      "match": "exact"
+    },
+    {
+      "word": "well-formed",
+      "start": 11.92,
+      "end": 12.42,
+      "match": "exact"
+    },
+    {
+      "word": "sentence",
+      "start": 12.42,
+      "end": 12.74,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 12.74,
+      "end": 13.02,
+      "match": "exact"
+    },
+    {
+      "word": "happens",
+      "start": 13.02,
+      "end": 13.3,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 13.3,
+      "end": 13.42,
+      "match": "exact"
+    },
+    {
+      "word": "be",
+      "start": 13.42,
+      "end": 13.52,
+      "match": "exact"
+    },
+    {
+      "word": "wrong,",
+      "start": 13.52,
+      "end": 13.76,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 13.94,
+      "end": 14.3,
+      "match": "exact"
+    },
+    {
+      "word": "nothing",
+      "start": 14.3,
+      "end": 14.52,
+      "match": "exact"
+    },
+    {
+      "word": "in",
+      "start": 14.52,
+      "end": 14.66,
+      "match": "exact"
+    },
+    {
+      "word": "training",
+      "start": 14.66,
+      "end": 14.94,
+      "match": "exact"
+    },
+    {
+      "word": "marks",
+      "start": 14.94,
+      "end": 15.18,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 15.18,
+      "end": 15.38,
+      "match": "exact"
+    },
+    {
+      "word": "sentence",
+      "start": 15.38,
+      "end": 15.74,
+      "match": "exact"
+    },
+    {
+      "word": "as",
+      "start": 15.74,
+      "end": 15.96,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 15.96,
+      "end": 16.04,
+      "match": "exact"
+    },
+    {
+      "word": "failure.",
+      "start": 16.04,
+      "end": 16.32,
+      "match": "exact"
+    },
+    {
+      "word": "The",
+      "start": 16.54,
+      "end": 17.02,
+      "match": "exact"
+    },
+    {
+      "word": "loss",
+      "start": 17.02,
+      "end": 17.24,
+      "match": "exact"
+    },
+    {
+      "word": "only",
+      "start": 17.24,
+      "end": 17.48,
+      "match": "exact"
+    },
+    {
+      "word": "cares",
+      "start": 17.48,
+      "end": 17.74,
+      "match": "exact"
+    },
+    {
+      "word": "about",
+      "start": 17.74,
+      "end": 17.94,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 17.94,
+      "end": 18.1,
+      "match": "exact"
+    },
+    {
+      "word": "next",
+      "start": 18.1,
+      "end": 18.26,
+      "match": "exact"
+    },
+    {
+      "word": "word,",
+      "start": 18.26,
+      "end": 18.58,
+      "match": "exact"
+    },
+    {
+      "word": "not",
+      "start": 18.68,
+      "end": 18.96,
+      "match": "exact"
+    },
+    {
+      "word": "whether",
+      "start": 18.96,
+      "end": 19.18,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 19.18,
+      "end": 19.34,
+      "match": "exact"
+    },
+    {
+      "word": "claim",
+      "start": 19.34,
+      "end": 19.54,
+      "match": "exact"
+    },
+    {
+      "word": "survives",
+      "start": 19.54,
+      "end": 19.8,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 19.8,
+      "end": 20.06,
+      "match": "exact"
+    },
+    {
+      "word": "fact",
+      "start": 20.06,
+      "end": 20.26,
+      "match": "exact"
+    },
+    {
+      "word": "check.",
+      "start": 20.26,
+      "end": 20.48,
+      "match": "exact"
+    },
+    {
+      "word": "So",
+      "start": 21.0,
+      "end": 21.48,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 21.48,
+      "end": 21.6,
+      "match": "exact"
+    },
+    {
+      "word": "model",
+      "start": 21.6,
+      "end": 21.84,
+      "match": "exact"
+    },
+    {
+      "word": "becomes",
+      "start": 21.84,
+      "end": 22.06,
+      "match": "exact"
+    },
+    {
+      "word": "very",
+      "start": 22.06,
+      "end": 22.38,
+      "match": "exact"
+    },
+    {
+      "word": "good",
+      "start": 22.38,
+      "end": 22.62,
+      "match": "exact"
+    },
+    {
+      "word": "at",
+      "start": 22.62,
+      "end": 22.74,
+      "match": "exact"
+    },
+    {
+      "word": "sounding",
+      "start": 22.74,
+      "end": 22.94,
+      "match": "exact"
+    },
+    {
+      "word": "right,",
+      "start": 22.94,
+      "end": 23.22,
+      "match": "exact"
+    },
+    {
+      "word": "which",
+      "start": 23.36,
+      "end": 23.62,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 23.62,
+      "end": 23.72,
+      "match": "exact"
+    },
+    {
+      "word": "not",
+      "start": 23.72,
+      "end": 23.88,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 23.88,
+      "end": 24.0,
+      "match": "exact"
+    },
+    {
+      "word": "same",
+      "start": 24.0,
+      "end": 24.16,
+      "match": "exact"
+    },
+    {
+      "word": "skill",
+      "start": 24.16,
+      "end": 24.42,
+      "match": "exact"
+    },
+    {
+      "word": "as",
+      "start": 24.42,
+      "end": 24.58,
+      "match": "exact"
+    },
+    {
+      "word": "being",
+      "start": 24.58,
+      "end": 24.74,
+      "match": "exact"
+    },
+    {
+      "word": "right.",
+      "start": 24.74,
+      "end": 24.98,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "Now",
+      "start": 0.0,
+      "end": 0.36
+    },
+    {
+      "word": "look",
+      "start": 0.36,
+      "end": 0.52
+    },
+    {
+      "word": "at",
+      "start": 0.52,
+      "end": 0.68
+    },
+    {
+      "word": "what",
+      "start": 0.68,
+      "end": 0.76
+    },
+    {
+      "word": "that",
+      "start": 0.76,
+      "end": 0.92
+    },
+    {
+      "word": "objective",
+      "start": 0.92,
+      "end": 1.28
+    },
+    {
+      "word": "actually",
+      "start": 1.28,
+      "end": 1.68
+    },
+    {
+      "word": "rewards.",
+      "start": 1.68,
+      "end": 2.02
+    },
+    {
+      "word": "A",
+      "start": 2.44,
+      "end": 2.92
+    },
+    {
+      "word": "sentence",
+      "start": 2.92,
+      "end": 3.2
+    },
+    {
+      "word": "can",
+      "start": 3.2,
+      "end": 3.42
+    },
+    {
+      "word": "be",
+      "start": 3.42,
+      "end": 3.54
+    },
+    {
+      "word": "perfectly",
+      "start": 3.54,
+      "end": 3.88
+    },
+    {
+      "word": "fluent",
+      "start": 3.88,
+      "end": 4.28
+    },
+    {
+      "word": "and",
+      "start": 4.28,
+      "end": 4.5
+    },
+    {
+      "word": "completely",
+      "start": 4.5,
+      "end": 4.76
+    },
+    {
+      "word": "false.",
+      "start": 4.76,
+      "end": 5.18
+    },
+    {
+      "word": "Plausibility",
+      "start": 5.78,
+      "end": 6.26
+    },
+    {
+      "word": "and",
+      "start": 6.26,
+      "end": 6.58
+    },
+    {
+      "word": "truth",
+      "start": 6.58,
+      "end": 6.8
+    },
+    {
+      "word": "are",
+      "start": 6.8,
+      "end": 7.02
+    },
+    {
+      "word": "different",
+      "start": 7.02,
+      "end": 7.26
+    },
+    {
+      "word": "targets.",
+      "start": 7.26,
+      "end": 7.64
+    },
+    {
+      "word": "A",
+      "start": 7.88,
+      "end": 8.34
+    },
+    {
+      "word": "model",
+      "start": 8.34,
+      "end": 8.62
+    },
+    {
+      "word": "that",
+      "start": 8.62,
+      "end": 8.76
+    },
+    {
+      "word": "learns",
+      "start": 8.76,
+      "end": 9.0
+    },
+    {
+      "word": "to",
+      "start": 9.0,
+      "end": 9.16
+    },
+    {
+      "word": "maximize",
+      "start": 9.16,
+      "end": 9.54
+    },
+    {
+      "word": "plausibility",
+      "start": 9.54,
+      "end": 10.18
+    },
+    {
+      "word": "will",
+      "start": 10.18,
+      "end": 10.48
+    },
+    {
+      "word": "sometimes",
+      "start": 10.48,
+      "end": 10.76
+    },
+    {
+      "word": "produce",
+      "start": 10.76,
+      "end": 11.16
+    },
+    {
+      "word": "a",
+      "start": 11.16,
+      "end": 11.38
+    },
+    {
+      "word": "confident,",
+      "start": 11.38,
+      "end": 11.74
+    },
+    {
+      "word": "well",
+      "start": 11.92,
+      "end": 12.14
+    },
+    {
+      "word": "-formed",
+      "start": 12.14,
+      "end": 12.42
+    },
+    {
+      "word": "sentence",
+      "start": 12.42,
+      "end": 12.74
+    },
+    {
+      "word": "that",
+      "start": 12.74,
+      "end": 13.02
+    },
+    {
+      "word": "happens",
+      "start": 13.02,
+      "end": 13.3
+    },
+    {
+      "word": "to",
+      "start": 13.3,
+      "end": 13.42
+    },
+    {
+      "word": "be",
+      "start": 13.42,
+      "end": 13.52
+    },
+    {
+      "word": "wrong,",
+      "start": 13.52,
+      "end": 13.76
+    },
+    {
+      "word": "and",
+      "start": 13.94,
+      "end": 14.3
+    },
+    {
+      "word": "nothing",
+      "start": 14.3,
+      "end": 14.52
+    },
+    {
+      "word": "in",
+      "start": 14.52,
+      "end": 14.66
+    },
+    {
+      "word": "training",
+      "start": 14.66,
+      "end": 14.94
+    },
+    {
+      "word": "marks",
+      "start": 14.94,
+      "end": 15.18
+    },
+    {
+      "word": "that",
+      "start": 15.18,
+      "end": 15.38
+    },
+    {
+      "word": "sentence",
+      "start": 15.38,
+      "end": 15.74
+    },
+    {
+      "word": "as",
+      "start": 15.74,
+      "end": 15.96
+    },
+    {
+      "word": "a",
+      "start": 15.96,
+      "end": 16.04
+    },
+    {
+      "word": "failure.",
+      "start": 16.04,
+      "end": 16.32
+    },
+    {
+      "word": "The",
+      "start": 16.54,
+      "end": 17.02
+    },
+    {
+      "word": "loss",
+      "start": 17.02,
+      "end": 17.24
+    },
+    {
+      "word": "only",
+      "start": 17.24,
+      "end": 17.48
+    },
+    {
+      "word": "cares",
+      "start": 17.48,
+      "end": 17.74
+    },
+    {
+      "word": "about",
+      "start": 17.74,
+      "end": 17.94
+    },
+    {
+      "word": "the",
+      "start": 17.94,
+      "end": 18.1
+    },
+    {
+      "word": "next",
+      "start": 18.1,
+      "end": 18.26
+    },
+    {
+      "word": "word,",
+      "start": 18.26,
+      "end": 18.58
+    },
+    {
+      "word": "not",
+      "start": 18.68,
+      "end": 18.96
+    },
+    {
+      "word": "whether",
+      "start": 18.96,
+      "end": 19.18
+    },
+    {
+      "word": "the",
+      "start": 19.18,
+      "end": 19.34
+    },
+    {
+      "word": "claim",
+      "start": 19.34,
+      "end": 19.54
+    },
+    {
+      "word": "survives",
+      "start": 19.54,
+      "end": 19.8
+    },
+    {
+      "word": "a",
+      "start": 19.8,
+      "end": 20.06
+    },
+    {
+      "word": "fact",
+      "start": 20.06,
+      "end": 20.26
+    },
+    {
+      "word": "check.",
+      "start": 20.26,
+      "end": 20.48
+    },
+    {
+      "word": "So",
+      "start": 21.0,
+      "end": 21.48
+    },
+    {
+      "word": "the",
+      "start": 21.48,
+      "end": 21.6
+    },
+    {
+      "word": "model",
+      "start": 21.6,
+      "end": 21.84
+    },
+    {
+      "word": "becomes",
+      "start": 21.84,
+      "end": 22.06
+    },
+    {
+      "word": "very",
+      "start": 22.06,
+      "end": 22.38
+    },
+    {
+      "word": "good",
+      "start": 22.38,
+      "end": 22.62
+    },
+    {
+      "word": "at",
+      "start": 22.62,
+      "end": 22.74
+    },
+    {
+      "word": "sounding",
+      "start": 22.74,
+      "end": 22.94
+    },
+    {
+      "word": "right,",
+      "start": 22.94,
+      "end": 23.22
+    },
+    {
+      "word": "which",
+      "start": 23.36,
+      "end": 23.62
+    },
+    {
+      "word": "is",
+      "start": 23.62,
+      "end": 23.72
+    },
+    {
+      "word": "not",
+      "start": 23.72,
+      "end": 23.88
+    },
+    {
+      "word": "the",
+      "start": 23.88,
+      "end": 24.0
+    },
+    {
+      "word": "same",
+      "start": 24.0,
+      "end": 24.16
+    },
+    {
+      "word": "skill",
+      "start": 24.16,
+      "end": 24.42
+    },
+    {
+      "word": "as",
+      "start": 24.42,
+      "end": 24.58
+    },
+    {
+      "word": "being",
+      "start": 24.58,
+      "end": 24.74
+    },
+    {
+      "word": "right.",
+      "start": 24.74,
+      "end": 24.98
+    }
+  ]
+}

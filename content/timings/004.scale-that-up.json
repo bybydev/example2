@@ -1,0 +1,1209 @@
+{
+  "audio": "004.scale-that-up.mp3",
+  "paragraph": 4,
+  "text": "Scale that up, and the incentives get worse. Researchers at OpenAI analyzed the modern training pipeline and reached an uncomfortable conclusion. Hallucinations start as errors in binary classification. If a model cannot tell a fact from a falsehood, statistical pressure pushes it toward a guess. Then reinforcement learning adds another push. Most benchmarks grade the final answer as right or wrong. Saying I am not sure earns nothing. A guess at least has a chance. So the model learns to be a good test taker. It guesses when uncertain, and it sounds confident, because confidence is what gets rewarded. The paper calls this an epidemic of penalizing uncertainty.",
+  "transcript": "Scale that up, and the incentives get worse. Researchers at OpenAI analyzed the modern training pipeline and reached an uncomfortable conclusion. Hallucinations start as errors in binary classification. If a model cannot tell a fact from a falsehood, statistical pressure pushes it toward a guess. Then reinforcement learning adds another push. Most benchmarks grade the final answer as right or wrong. Saying, I am not sure, earns nothing. A guess at least has a chance. So the model learns to be a good test taker. It guesses when uncertain, and it sounds confident, because confidence is what gets rewarded. The paper calls this an epidemic of penalizing uncertainty.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 0
+    }
+  ],
+  "duration": 34.52,
+  "failed_words": 0,
+  "failures": [],
+  "extra_heard": [],
+  "words": [
+    {
+      "word": "Scale",
+      "start": 0.0,
+      "end": 0.42,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 0.42,
+      "end": 0.58,
+      "match": "exact"
+    },
+    {
+      "word": "up,",
+      "start": 0.58,
+      "end": 0.88,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 0.92,
+      "end": 1.14,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 1.14,
+      "end": 1.24,
+      "match": "exact"
+    },
+    {
+      "word": "incentives",
+      "start": 1.24,
+      "end": 1.58,
+      "match": "exact"
+    },
+    {
+      "word": "get",
+      "start": 1.58,
+      "end": 1.92,
+      "match": "exact"
+    },
+    {
+      "word": "worse.",
+      "start": 1.92,
+      "end": 2.16,
+      "match": "exact"
+    },
+    {
+      "word": "Researchers",
+      "start": 3.14,
+      "end": 3.62,
+      "match": "exact"
+    },
+    {
+      "word": "at",
+      "start": 3.62,
+      "end": 3.96,
+      "match": "exact"
+    },
+    {
+      "word": "OpenAI",
+      "start": 3.96,
+      "end": 4.3,
+      "match": "exact"
+    },
+    {
+      "word": "analyzed",
+      "start": 4.3,
+      "end": 4.76,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 4.76,
+      "end": 5.04,
+      "match": "exact"
+    },
+    {
+      "word": "modern",
+      "start": 5.04,
+      "end": 5.26,
+      "match": "exact"
+    },
+    {
+      "word": "training",
+      "start": 5.26,
+      "end": 5.5,
+      "match": "exact"
+    },
+    {
+      "word": "pipeline",
+      "start": 5.5,
+      "end": 5.78,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 5.78,
+      "end": 6.2,
+      "match": "exact"
+    },
+    {
+      "word": "reached",
+      "start": 6.2,
+      "end": 6.38,
+      "match": "exact"
+    },
+    {
+      "word": "an",
+      "start": 6.38,
+      "end": 6.6,
+      "match": "exact"
+    },
+    {
+      "word": "uncomfortable",
+      "start": 6.6,
+      "end": 6.92,
+      "match": "exact"
+    },
+    {
+      "word": "conclusion.",
+      "start": 6.92,
+      "end": 7.42,
+      "match": "exact"
+    },
+    {
+      "word": "Hallucinations",
+      "start": 8.18,
+      "end": 8.66,
+      "match": "exact"
+    },
+    {
+      "word": "start",
+      "start": 8.66,
+      "end": 8.92,
+      "match": "exact"
+    },
+    {
+      "word": "as",
+      "start": 8.92,
+      "end": 9.18,
+      "match": "exact"
+    },
+    {
+      "word": "errors",
+      "start": 9.18,
+      "end": 9.5,
+      "match": "exact"
+    },
+    {
+      "word": "in",
+      "start": 9.5,
+      "end": 9.7,
+      "match": "exact"
+    },
+    {
+      "word": "binary",
+      "start": 9.7,
+      "end": 10.02,
+      "match": "exact"
+    },
+    {
+      "word": "classification.",
+      "start": 10.02,
+      "end": 10.48,
+      "match": "exact"
+    },
+    {
+      "word": "If",
+      "start": 11.06,
+      "end": 11.52,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 11.52,
+      "end": 11.6,
+      "match": "exact"
+    },
+    {
+      "word": "model",
+      "start": 11.6,
+      "end": 11.84,
+      "match": "exact"
+    },
+    {
+      "word": "cannot",
+      "start": 11.84,
+      "end": 11.98,
+      "match": "exact"
+    },
+    {
+      "word": "tell",
+      "start": 11.98,
+      "end": 12.26,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 12.26,
+      "end": 12.4,
+      "match": "exact"
+    },
+    {
+      "word": "fact",
+      "start": 12.4,
+      "end": 12.6,
+      "match": "exact"
+    },
+    {
+      "word": "from",
+      "start": 12.6,
+      "end": 12.74,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 12.74,
+      "end": 12.86,
+      "match": "exact"
+    },
+    {
+      "word": "falsehood,",
+      "start": 12.86,
+      "end": 13.3,
+      "match": "exact"
+    },
+    {
+      "word": "statistical",
+      "start": 13.42,
+      "end": 13.82,
+      "match": "exact"
+    },
+    {
+      "word": "pressure",
+      "start": 13.82,
+      "end": 14.2,
+      "match": "exact"
+    },
+    {
+      "word": "pushes",
+      "start": 14.2,
+      "end": 14.66,
+      "match": "exact"
+    },
+    {
+      "word": "it",
+      "start": 14.66,
+      "end": 14.82,
+      "match": "exact"
+    },
+    {
+      "word": "toward",
+      "start": 14.82,
+      "end": 14.98,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 14.98,
+      "end": 15.12,
+      "match": "exact"
+    },
+    {
+      "word": "guess.",
+      "start": 15.12,
+      "end": 15.34,
+      "match": "exact"
+    },
+    {
+      "word": "Then",
+      "start": 15.56,
+      "end": 16.04,
+      "match": "exact"
+    },
+    {
+      "word": "reinforcement",
+      "start": 16.04,
+      "end": 16.38,
+      "match": "exact"
+    },
+    {
+      "word": "learning",
+      "start": 16.38,
+      "end": 16.78,
+      "match": "exact"
+    },
+    {
+      "word": "adds",
+      "start": 16.78,
+      "end": 17.08,
+      "match": "exact"
+    },
+    {
+      "word": "another",
+      "start": 17.08,
+      "end": 17.34,
+      "match": "exact"
+    },
+    {
+      "word": "push.",
+      "start": 17.34,
+      "end": 17.68,
+      "match": "exact"
+    },
+    {
+      "word": "Most",
+      "start": 17.94,
+      "end": 18.38,
+      "match": "exact"
+    },
+    {
+      "word": "benchmarks",
+      "start": 18.38,
+      "end": 18.76,
+      "match": "exact"
+    },
+    {
+      "word": "grade",
+      "start": 18.76,
+      "end": 19.12,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 19.12,
+      "end": 19.26,
+      "match": "exact"
+    },
+    {
+      "word": "final",
+      "start": 19.26,
+      "end": 19.48,
+      "match": "exact"
+    },
+    {
+      "word": "answer",
+      "start": 19.48,
+      "end": 19.84,
+      "match": "exact"
+    },
+    {
+      "word": "as",
+      "start": 19.84,
+      "end": 20.02,
+      "match": "exact"
+    },
+    {
+      "word": "right",
+      "start": 20.02,
+      "end": 20.18,
+      "match": "exact"
+    },
+    {
+      "word": "or",
+      "start": 20.18,
+      "end": 20.36,
+      "match": "exact"
+    },
+    {
+      "word": "wrong.",
+      "start": 20.36,
+      "end": 20.7,
+      "match": "exact"
+    },
+    {
+      "word": "Saying",
+      "start": 20.9,
+      "end": 21.38,
+      "match": "exact"
+    },
+    {
+      "word": "I",
+      "start": 21.46,
+      "end": 21.58,
+      "match": "exact"
+    },
+    {
+      "word": "am",
+      "start": 21.58,
+      "end": 21.7,
+      "match": "exact"
+    },
+    {
+      "word": "not",
+      "start": 21.7,
+      "end": 21.84,
+      "match": "exact"
+    },
+    {
+      "word": "sure",
+      "start": 21.84,
+      "end": 22.06,
+      "match": "exact"
+    },
+    {
+      "word": "earns",
+      "start": 22.22,
+      "end": 22.56,
+      "match": "exact"
+    },
+    {
+      "word": "nothing.",
+      "start": 22.56,
+      "end": 22.86,
+      "match": "exact"
+    },
+    {
+      "word": "A",
+      "start": 23.08,
+      "end": 23.44,
+      "match": "exact"
+    },
+    {
+      "word": "guess",
+      "start": 23.44,
+      "end": 23.64,
+      "match": "exact"
+    },
+    {
+      "word": "at",
+      "start": 23.64,
+      "end": 23.74,
+      "match": "exact"
+    },
+    {
+      "word": "least",
+      "start": 23.74,
+      "end": 23.94,
+      "match": "exact"
+    },
+    {
+      "word": "has",
+      "start": 23.94,
+      "end": 24.12,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 24.12,
+      "end": 24.22,
+      "match": "exact"
+    },
+    {
+      "word": "chance.",
+      "start": 24.22,
+      "end": 24.44,
+      "match": "exact"
+    },
+    {
+      "word": "So",
+      "start": 24.66,
+      "end": 25.04,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 25.04,
+      "end": 25.16,
+      "match": "exact"
+    },
+    {
+      "word": "model",
+      "start": 25.16,
+      "end": 25.42,
+      "match": "exact"
+    },
+    {
+      "word": "learns",
+      "start": 25.42,
+      "end": 25.68,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 25.68,
+      "end": 25.86,
+      "match": "exact"
+    },
+    {
+      "word": "be",
+      "start": 25.86,
+      "end": 25.96,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 25.96,
+      "end": 26.06,
+      "match": "exact"
+    },
+    {
+      "word": "good",
+      "start": 26.06,
+      "end": 26.22,
+      "match": "exact"
+    },
+    {
+      "word": "test",
+      "start": 26.22,
+      "end": 26.44,
+      "match": "exact"
+    },
+    {
+      "word": "taker.",
+      "start": 26.44,
+      "end": 26.78,
+      "match": "exact"
+    },
+    {
+      "word": "It",
+      "start": 26.78,
+      "end": 27.24,
+      "match": "exact"
+    },
+    {
+      "word": "guesses",
+      "start": 27.24,
+      "end": 27.54,
+      "match": "exact"
+    },
+    {
+      "word": "when",
+      "start": 27.54,
+      "end": 27.78,
+      "match": "exact"
+    },
+    {
+      "word": "uncertain,",
+      "start": 27.78,
+      "end": 28.12,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 28.34,
+      "end": 28.56,
+      "match": "exact"
+    },
+    {
+      "word": "it",
+      "start": 28.56,
+      "end": 28.64,
+      "match": "exact"
+    },
+    {
+      "word": "sounds",
+      "start": 28.64,
+      "end": 28.88,
+      "match": "exact"
+    },
+    {
+      "word": "confident,",
+      "start": 28.88,
+      "end": 29.26,
+      "match": "exact"
+    },
+    {
+      "word": "because",
+      "start": 29.34,
+      "end": 29.62,
+      "match": "exact"
+    },
+    {
+      "word": "confidence",
+      "start": 29.62,
+      "end": 30.02,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 30.02,
+      "end": 30.26,
+      "match": "exact"
+    },
+    {
+      "word": "what",
+      "start": 30.26,
+      "end": 30.38,
+      "match": "exact"
+    },
+    {
+      "word": "gets",
+      "start": 30.38,
+      "end": 30.54,
+      "match": "exact"
+    },
+    {
+      "word": "rewarded.",
+      "start": 30.54,
+      "end": 30.8,
+      "match": "exact"
+    },
+    {
+      "word": "The",
+      "start": 31.38,
+      "end": 31.86,
+      "match": "exact"
+    },
+    {
+      "word": "paper",
+      "start": 31.86,
+      "end": 32.06,
+      "match": "exact"
+    },
+    {
+      "word": "calls",
+      "start": 32.06,
+      "end": 32.3,
+      "match": "exact"
+    },
+    {
+      "word": "this",
+      "start": 32.3,
+      "end": 32.48,
+      "match": "exact"
+    },
+    {
+      "word": "an",
+      "start": 32.48,
+      "end": 32.66,
+      "match": "exact"
+    },
+    {
+      "word": "epidemic",
+      "start": 32.66,
+      "end": 33.02,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 33.02,
+      "end": 33.28,
+      "match": "exact"
+    },
+    {
+      "word": "penalizing",
+      "start": 33.28,
+      "end": 33.74,
+      "match": "exact"
+    },
+    {
+      "word": "uncertainty.",
+      "start": 33.74,
+      "end": 34.0,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "Scale",
+      "start": 0.0,
+      "end": 0.42
+    },
+    {
+      "word": "that",
+      "start": 0.42,
+      "end": 0.58
+    },
+    {
+      "word": "up,",
+      "start": 0.58,
+      "end": 0.88
+    },
+    {
+      "word": "and",
+      "start": 0.92,
+      "end": 1.14
+    },
+    {
+      "word": "the",
+      "start": 1.14,
+      "end": 1.24
+    },
+    {
+      "word": "incentives",
+      "start": 1.24,
+      "end": 1.58
+    },
+    {
+      "word": "get",
+      "start": 1.58,
+      "end": 1.92
+    },
+    {
+      "word": "worse.",
+      "start": 1.92,
+      "end": 2.16
+    },
+    {
+      "word": "Researchers",
+      "start": 3.14,
+      "end": 3.62
+    },
+    {
+      "word": "at",
+      "start": 3.62,
+      "end": 3.96
+    },
+    {
+      "word": "OpenAI",
+      "start": 3.96,
+      "end": 4.3
+    },
+    {
+      "word": "analyzed",
+      "start": 4.3,
+      "end": 4.76
+    },
+    {
+      "word": "the",
+      "start": 4.76,
+      "end": 5.04
+    },
+    {
+      "word": "modern",
+      "start": 5.04,
+      "end": 5.26
+    },
+    {
+      "word": "training",
+      "start": 5.26,
+      "end": 5.5
+    },
+    {
+      "word": "pipeline",
+      "start": 5.5,
+      "end": 5.78
+    },
+    {
+      "word": "and",
+      "start": 5.78,
+      "end": 6.2
+    },
+    {
+      "word": "reached",
+      "start": 6.2,
+      "end": 6.38
+    },
+    {
+      "word": "an",
+      "start": 6.38,
+      "end": 6.6
+    },
+    {
+      "word": "uncomfortable",
+      "start": 6.6,
+      "end": 6.92
+    },
+    {
+      "word": "conclusion.",
+      "start": 6.92,
+      "end": 7.42
+    },
+    {
+      "word": "Hallucinations",
+      "start": 8.18,
+      "end": 8.66
+    },
+    {
+      "word": "start",
+      "start": 8.66,
+      "end": 8.92
+    },
+    {
+      "word": "as",
+      "start": 8.92,
+      "end": 9.18
+    },
+    {
+      "word": "errors",
+      "start": 9.18,
+      "end": 9.5
+    },
+    {
+      "word": "in",
+      "start": 9.5,
+      "end": 9.7
+    },
+    {
+      "word": "binary",
+      "start": 9.7,
+      "end": 10.02
+    },
+    {
+      "word": "classification.",
+      "start": 10.02,
+      "end": 10.48
+    },
+    {
+      "word": "If",
+      "start": 11.06,
+      "end": 11.52
+    },
+    {
+      "word": "a",
+      "start": 11.52,
+      "end": 11.6
+    },
+    {
+      "word": "model",
+      "start": 11.6,
+      "end": 11.84
+    },
+    {
+      "word": "cannot",
+      "start": 11.84,
+      "end": 11.98
+    },
+    {
+      "word": "tell",
+      "start": 11.98,
+      "end": 12.26
+    },
+    {
+      "word": "a",
+      "start": 12.26,
+      "end": 12.4
+    },
+    {
+      "word": "fact",
+      "start": 12.4,
+      "end": 12.6
+    },
+    {
+      "word": "from",
+      "start": 12.6,
+      "end": 12.74
+    },
+    {
+      "word": "a",
+      "start": 12.74,
+      "end": 12.86
+    },
+    {
+      "word": "falsehood,",
+      "start": 12.86,
+      "end": 13.3
+    },
+    {
+      "word": "statistical",
+      "start": 13.42,
+      "end": 13.82
+    },
+    {
+      "word": "pressure",
+      "start": 13.82,
+      "end": 14.2
+    },
+    {
+      "word": "pushes",
+      "start": 14.2,
+      "end": 14.66
+    },
+    {
+      "word": "it",
+      "start": 14.66,
+      "end": 14.82
+    },
+    {
+      "word": "toward",
+      "start": 14.82,
+      "end": 14.98
+    },
+    {
+      "word": "a",
+      "start": 14.98,
+      "end": 15.12
+    },
+    {
+      "word": "guess.",
+      "start": 15.12,
+      "end": 15.34
+    },
+    {
+      "word": "Then",
+      "start": 15.56,
+      "end": 16.04
+    },
+    {
+      "word": "reinforcement",
+      "start": 16.04,
+      "end": 16.38
+    },
+    {
+      "word": "learning",
+      "start": 16.38,
+      "end": 16.78
+    },
+    {
+      "word": "adds",
+      "start": 16.78,
+      "end": 17.08
+    },
+    {
+      "word": "another",
+      "start": 17.08,
+      "end": 17.34
+    },
+    {
+      "word": "push.",
+      "start": 17.34,
+      "end": 17.68
+    },
+    {
+      "word": "Most",
+      "start": 17.94,
+      "end": 18.38
+    },
+    {
+      "word": "benchmarks",
+      "start": 18.38,
+      "end": 18.76
+    },
+    {
+      "word": "grade",
+      "start": 18.76,
+      "end": 19.12
+    },
+    {
+      "word": "the",
+      "start": 19.12,
+      "end": 19.26
+    },
+    {
+      "word": "final",
+      "start": 19.26,
+      "end": 19.48
+    },
+    {
+      "word": "answer",
+      "start": 19.48,
+      "end": 19.84
+    },
+    {
+      "word": "as",
+      "start": 19.84,
+      "end": 20.02
+    },
+    {
+      "word": "right",
+      "start": 20.02,
+      "end": 20.18
+    },
+    {
+      "word": "or",
+      "start": 20.18,
+      "end": 20.36
+    },
+    {
+      "word": "wrong.",
+      "start": 20.36,
+      "end": 20.7
+    },
+    {
+      "word": "Saying,",
+      "start": 20.9,
+      "end": 21.38
+    },
+    {
+      "word": "I",
+      "start": 21.46,
+      "end": 21.58
+    },
+    {
+      "word": "am",
+      "start": 21.58,
+      "end": 21.7
+    },
+    {
+      "word": "not",
+      "start": 21.7,
+      "end": 21.84
+    },
+    {
+      "word": "sure,",
+      "start": 21.84,
+      "end": 22.06
+    },
+    {
+      "word": "earns",
+      "start": 22.22,
+      "end": 22.56
+    },
+    {
+      "word": "nothing.",
+      "start": 22.56,
+      "end": 22.86
+    },
+    {
+      "word": "A",
+      "start": 23.08,
+      "end": 23.44
+    },
+    {
+      "word": "guess",
+      "start": 23.44,
+      "end": 23.64
+    },
+    {
+      "word": "at",
+      "start": 23.64,
+      "end": 23.74
+    },
+    {
+      "word": "least",
+      "start": 23.74,
+      "end": 23.94
+    },
+    {
+      "word": "has",
+      "start": 23.94,
+      "end": 24.12
+    },
+    {
+      "word": "a",
+      "start": 24.12,
+      "end": 24.22
+    },
+    {
+      "word": "chance.",
+      "start": 24.22,
+      "end": 24.44
+    },
+    {
+      "word": "So",
+      "start": 24.66,
+      "end": 25.04
+    },
+    {
+      "word": "the",
+      "start": 25.04,
+      "end": 25.16
+    },
+    {
+      "word": "model",
+      "start": 25.16,
+      "end": 25.42
+    },
+    {
+      "word": "learns",
+      "start": 25.42,
+      "end": 25.68
+    },
+    {
+      "word": "to",
+      "start": 25.68,
+      "end": 25.86
+    },
+    {
+      "word": "be",
+      "start": 25.86,
+      "end": 25.96
+    },
+    {
+      "word": "a",
+      "start": 25.96,
+      "end": 26.06
+    },
+    {
+      "word": "good",
+      "start": 26.06,
+      "end": 26.22
+    },
+    {
+      "word": "test",
+      "start": 26.22,
+      "end": 26.44
+    },
+    {
+      "word": "taker.",
+      "start": 26.44,
+      "end": 26.78
+    },
+    {
+      "word": "It",
+      "start": 26.78,
+      "end": 27.24
+    },
+    {
+      "word": "guesses",
+      "start": 27.24,
+      "end": 27.54
+    },
+    {
+      "word": "when",
+      "start": 27.54,
+      "end": 27.78
+    },
+    {
+      "word": "uncertain,",
+      "start": 27.78,
+      "end": 28.12
+    },
+    {
+      "word": "and",
+      "start": 28.34,
+      "end": 28.56
+    },
+    {
+      "word": "it",
+      "start": 28.56,
+      "end": 28.64
+    },
+    {
+      "word": "sounds",
+      "start": 28.64,
+      "end": 28.88
+    },
+    {
+      "word": "confident,",
+      "start": 28.88,
+      "end": 29.26
+    },
+    {
+      "word": "because",
+      "start": 29.34,
+      "end": 29.62
+    },
+    {
+      "word": "confidence",
+      "start": 29.62,
+      "end": 30.02
+    },
+    {
+      "word": "is",
+      "start": 30.02,
+      "end": 30.26
+    },
+    {
+      "word": "what",
+      "start": 30.26,
+      "end": 30.38
+    },
+    {
+      "word": "gets",
+      "start": 30.38,
+      "end": 30.54
+    },
+    {
+      "word": "rewarded.",
+      "start": 30.54,
+      "end": 30.8
+    },
+    {
+      "word": "The",
+      "start": 31.38,
+      "end": 31.86
+    },
+    {
+      "word": "paper",
+      "start": 31.86,
+      "end": 32.06
+    },
+    {
+      "word": "calls",
+      "start": 32.06,
+      "end": 32.3
+    },
+    {
+      "word": "this",
+      "start": 32.3,
+      "end": 32.48
+    },
+    {
+      "word": "an",
+      "start": 32.48,
+      "end": 32.66
+    },
+    {
+      "word": "epidemic",
+      "start": 32.66,
+      "end": 33.02
+    },
+    {
+      "word": "of",
+      "start": 33.02,
+      "end": 33.28
+    },
+    {
+      "word": "penalizing",
+      "start": 33.28,
+      "end": 33.74
+    },
+    {
+      "word": "uncertainty.",
+      "start": 33.74,
+      "end": 34.0
+    }
+  ]
+}

@@ -1,7 +1,15 @@
 RESULT: PASS
-Words: 64   Failed: 1 (1.56%)   Limit: 40 total, 25% per file
+Words: 688   Failed: 4 (0.58%)   Limit: 40 total, 25% per file
 
-001.welcome-to-this.mp3: 0/13 failed   [large-v3 (0 failed)]
-002.here-is-the.mp3: 0/27 failed   [large-v3 (0 failed)]
-003.if-this-helped.mp3: 1/24 failed   [large-v3 (1 failed)]
-    word #7 "Spokio" @ 2.32s: heard "Spokeo"
+001.ask-a-chatbot.mp3: 0/95 failed   [large-v3 (0 failed)]
+002.every-large-language.mp3: 0/83 failed   [large-v3 (0 failed)]
+003.now-look-at.mp3: 0/86 failed   [large-v3 (0 failed)]
+004.scale-that-up.mp3: 0/108 failed   [large-v3 (0 failed)]
+005.this-is-not.mp3: 0/109 failed   [large-v3 (0 failed)]
+    extra words heard, not in script: patterns
+006.so-what-actually.mp3: 1/123 failed   [large-v3 (1 failed)]
+    word #69 "task" @ 22.76s: heard "tasks"
+007.here-is-the.mp3: 2/60 failed   [large-v3 (2 failed)]
+    words #0-1 (2) "Here is" @ 0.00s: heard "Here's"
+008.if-this-helped.mp3: 1/24 failed   [large-v3 (1 failed)]
+    word #7 "Spokio" @ 2.14s: heard "Spokeo"

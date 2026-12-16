@@ -1,0 +1,693 @@
+{
+  "audio": "007.here-is-the.mp3",
+  "paragraph": 7,
+  "text": "Here is the short version. Models predict plausible text, not true text. Training and benchmarks reward confident answers over honest uncertainty. Scale helps, but it does not change the objective. Grounding, abstention, uncertainty detection, and human verification are how you make the failure visible. Hallucination is not a ghost in the machine. It is the bill for optimizing for plausibility.",
+  "transcript": "Here's the short version. Models predict plausible text, not true text. Training and benchmarks reward confident answers over honest uncertainty. Scale helps, but it does not change the objective. Grounding, abstention, uncertainty detection, and human verification are how you make the failure visible. Hallucination is not a ghost in the machine. It is the bill for optimizing for plausibility.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 2
+    }
+  ],
+  "duration": 21.16,
+  "failed_words": 2,
+  "failures": [
+    {
+      "index": 0,
+      "word": "Here",
+      "match": "approx",
+      "heard": "Here's",
+      "start": 0.0
+    },
+    {
+      "index": 1,
+      "word": "is",
+      "match": "approx",
+      "heard": "Here's",
+      "start": 0.293
+    }
+  ],
+  "extra_heard": [],
+  "words": [
+    {
+      "word": "Here",
+      "start": 0.0,
+      "end": 0.293,
+      "match": "approx",
+      "heard": "Here's"
+    },
+    {
+      "word": "is",
+      "start": 0.293,
+      "end": 0.44,
+      "match": "approx",
+      "heard": "Here's"
+    },
+    {
+      "word": "the",
+      "start": 0.44,
+      "end": 0.54,
+      "match": "exact"
+    },
+    {
+      "word": "short",
+      "start": 0.54,
+      "end": 0.76,
+      "match": "exact"
+    },
+    {
+      "word": "version.",
+      "start": 0.76,
+      "end": 1.06,
+      "match": "exact"
+    },
+    {
+      "word": "Models",
+      "start": 1.78,
+      "end": 2.3,
+      "match": "exact"
+    },
+    {
+      "word": "predict",
+      "start": 2.3,
+      "end": 2.48,
+      "match": "exact"
+    },
+    {
+      "word": "plausible",
+      "start": 2.48,
+      "end": 2.82,
+      "match": "exact"
+    },
+    {
+      "word": "text,",
+      "start": 2.82,
+      "end": 3.38,
+      "match": "exact"
+    },
+    {
+      "word": "not",
+      "start": 3.52,
+      "end": 3.82,
+      "match": "exact"
+    },
+    {
+      "word": "true",
+      "start": 3.82,
+      "end": 4.1,
+      "match": "exact"
+    },
+    {
+      "word": "text.",
+      "start": 4.1,
+      "end": 4.38,
+      "match": "exact"
+    },
+    {
+      "word": "Training",
+      "start": 4.78,
+      "end": 5.3,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 5.3,
+      "end": 5.46,
+      "match": "exact"
+    },
+    {
+      "word": "benchmarks",
+      "start": 5.46,
+      "end": 5.78,
+      "match": "exact"
+    },
+    {
+      "word": "reward",
+      "start": 5.78,
+      "end": 6.08,
+      "match": "exact"
+    },
+    {
+      "word": "confident",
+      "start": 6.08,
+      "end": 6.56,
+      "match": "exact"
+    },
+    {
+      "word": "answers",
+      "start": 6.56,
+      "end": 6.94,
+      "match": "exact"
+    },
+    {
+      "word": "over",
+      "start": 6.94,
+      "end": 7.26,
+      "match": "exact"
+    },
+    {
+      "word": "honest",
+      "start": 7.26,
+      "end": 7.56,
+      "match": "exact"
+    },
+    {
+      "word": "uncertainty.",
+      "start": 7.56,
+      "end": 7.86,
+      "match": "exact"
+    },
+    {
+      "word": "Scale",
+      "start": 8.28,
+      "end": 8.7,
+      "match": "exact"
+    },
+    {
+      "word": "helps,",
+      "start": 8.7,
+      "end": 9.04,
+      "match": "exact"
+    },
+    {
+      "word": "but",
+      "start": 9.2,
+      "end": 9.52,
+      "match": "exact"
+    },
+    {
+      "word": "it",
+      "start": 9.52,
+      "end": 9.6,
+      "match": "exact"
+    },
+    {
+      "word": "does",
+      "start": 9.6,
+      "end": 9.68,
+      "match": "exact"
+    },
+    {
+      "word": "not",
+      "start": 9.68,
+      "end": 9.88,
+      "match": "exact"
+    },
+    {
+      "word": "change",
+      "start": 9.88,
+      "end": 10.1,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 10.1,
+      "end": 10.26,
+      "match": "exact"
+    },
+    {
+      "word": "objective.",
+      "start": 10.26,
+      "end": 10.5,
+      "match": "exact"
+    },
+    {
+      "word": "Grounding,",
+      "start": 11.28,
+      "end": 11.8,
+      "match": "exact"
+    },
+    {
+      "word": "abstention,",
+      "start": 11.8,
+      "end": 12.32,
+      "match": "exact"
+    },
+    {
+      "word": "uncertainty",
+      "start": 12.54,
+      "end": 12.94,
+      "match": "exact"
+    },
+    {
+      "word": "detection,",
+      "start": 12.94,
+      "end": 13.34,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 13.54,
+      "end": 13.76,
+      "match": "exact"
+    },
+    {
+      "word": "human",
+      "start": 13.76,
+      "end": 13.94,
+      "match": "exact"
+    },
+    {
+      "word": "verification",
+      "start": 13.94,
+      "end": 14.3,
+      "match": "exact"
+    },
+    {
+      "word": "are",
+      "start": 14.3,
+      "end": 14.74,
+      "match": "exact"
+    },
+    {
+      "word": "how",
+      "start": 14.74,
+      "end": 14.88,
+      "match": "exact"
+    },
+    {
+      "word": "you",
+      "start": 14.88,
+      "end": 15.0,
+      "match": "exact"
+    },
+    {
+      "word": "make",
+      "start": 15.0,
+      "end": 15.18,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 15.18,
+      "end": 15.3,
+      "match": "exact"
+    },
+    {
+      "word": "failure",
+      "start": 15.3,
+      "end": 15.5,
+      "match": "exact"
+    },
+    {
+      "word": "visible.",
+      "start": 15.5,
+      "end": 15.8,
+      "match": "exact"
+    },
+    {
+      "word": "Hallucination",
+      "start": 16.9,
+      "end": 17.42,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 17.42,
+      "end": 17.64,
+      "match": "exact"
+    },
+    {
+      "word": "not",
+      "start": 17.64,
+      "end": 17.8,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 17.8,
+      "end": 17.88,
+      "match": "exact"
+    },
+    {
+      "word": "ghost",
+      "start": 17.88,
+      "end": 18.08,
+      "match": "exact"
+    },
+    {
+      "word": "in",
+      "start": 18.08,
+      "end": 18.26,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 18.26,
+      "end": 18.3,
+      "match": "exact"
+    },
+    {
+      "word": "machine.",
+      "start": 18.3,
+      "end": 18.52,
+      "match": "exact"
+    },
+    {
+      "word": "It",
+      "start": 18.74,
+      "end": 19.02,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 19.02,
+      "end": 19.1,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 19.1,
+      "end": 19.2,
+      "match": "exact"
+    },
+    {
+      "word": "bill",
+      "start": 19.2,
+      "end": 19.4,
+      "match": "exact"
+    },
+    {
+      "word": "for",
+      "start": 19.4,
+      "end": 19.56,
+      "match": "exact"
+    },
+    {
+      "word": "optimizing",
+      "start": 19.56,
+      "end": 19.9,
+      "match": "exact"
+    },
+    {
+      "word": "for",
+      "start": 19.9,
+      "end": 20.28,
+      "match": "exact"
+    },
+    {
+      "word": "plausibility.",
+      "start": 20.28,
+      "end": 20.7,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "Here's",
+      "start": 0.0,
+      "end": 0.44
+    },
+    {
+      "word": "the",
+      "start": 0.44,
+      "end": 0.54
+    },
+    {
+      "word": "short",
+      "start": 0.54,
+      "end": 0.76
+    },
+    {
+      "word": "version.",
+      "start": 0.76,
+      "end": 1.06
+    },
+    {
+      "word": "Models",
+      "start": 1.78,
+      "end": 2.3
+    },
+    {
+      "word": "predict",
+      "start": 2.3,
+      "end": 2.48
+    },
+    {
+      "word": "plausible",
+      "start": 2.48,
+      "end": 2.82
+    },
+    {
+      "word": "text,",
+      "start": 2.82,
+      "end": 3.38
+    },
+    {
+      "word": "not",
+      "start": 3.52,
+      "end": 3.82
+    },
+    {
+      "word": "true",
+      "start": 3.82,
+      "end": 4.1
+    },
+    {
+      "word": "text.",
+      "start": 4.1,
+      "end": 4.38
+    },
+    {
+      "word": "Training",
+      "start": 4.78,
+      "end": 5.3
+    },
+    {
+      "word": "and",
+      "start": 5.3,
+      "end": 5.46
+    },
+    {
+      "word": "benchmarks",
+      "start": 5.46,
+      "end": 5.78
+    },
+    {
+      "word": "reward",
+      "start": 5.78,
+      "end": 6.08
+    },
+    {
+      "word": "confident",
+      "start": 6.08,
+      "end": 6.56
+    },
+    {
+      "word": "answers",
+      "start": 6.56,
+      "end": 6.94
+    },
+    {
+      "word": "over",
+      "start": 6.94,
+      "end": 7.26
+    },
+    {
+      "word": "honest",
+      "start": 7.26,
+      "end": 7.56
+    },
+    {
+      "word": "uncertainty.",
+      "start": 7.56,
+      "end": 7.86
+    },
+    {
+      "word": "Scale",
+      "start": 8.28,
+      "end": 8.7
+    },
+    {
+      "word": "helps,",
+      "start": 8.7,
+      "end": 9.04
+    },
+    {
+      "word": "but",
+      "start": 9.2,
+      "end": 9.52
+    },
+    {
+      "word": "it",
+      "start": 9.52,
+      "end": 9.6
+    },
+    {
+      "word": "does",
+      "start": 9.6,
+      "end": 9.68
+    },
+    {
+      "word": "not",
+      "start": 9.68,
+      "end": 9.88
+    },
+    {
+      "word": "change",
+      "start": 9.88,
+      "end": 10.1
+    },
+    {
+      "word": "the",
+      "start": 10.1,
+      "end": 10.26
+    },
+    {
+      "word": "objective.",
+      "start": 10.26,
+      "end": 10.5
+    },
+    {
+      "word": "Grounding,",
+      "start": 11.28,
+      "end": 11.8
+    },
+    {
+      "word": "abstention,",
+      "start": 11.8,
+      "end": 12.32
+    },
+    {
+      "word": "uncertainty",
+      "start": 12.54,
+      "end": 12.94
+    },
+    {
+      "word": "detection,",
+      "start": 12.94,
+      "end": 13.34
+    },
+    {
+      "word": "and",
+      "start": 13.54,
+      "end": 13.76
+    },
+    {
+      "word": "human",
+      "start": 13.76,
+      "end": 13.94
+    },
+    {
+      "word": "verification",
+      "start": 13.94,
+      "end": 14.3
+    },
+    {
+      "word": "are",
+      "start": 14.3,
+      "end": 14.74
+    },
+    {
+      "word": "how",
+      "start": 14.74,
+      "end": 14.88
+    },
+    {
+      "word": "you",
+      "start": 14.88,
+      "end": 15.0
+    },
+    {
+      "word": "make",
+      "start": 15.0,
+      "end": 15.18
+    },
+    {
+      "word": "the",
+      "start": 15.18,
+      "end": 15.3
+    },
+    {
+      "word": "failure",
+      "start": 15.3,
+      "end": 15.5
+    },
+    {
+      "word": "visible.",
+      "start": 15.5,
+      "end": 15.8
+    },
+    {
+      "word": "Hallucination",
+      "start": 16.9,
+      "end": 17.42
+    },
+    {
+      "word": "is",
+      "start": 17.42,
+      "end": 17.64
+    },
+    {
+      "word": "not",
+      "start": 17.64,
+      "end": 17.8
+    },
+    {
+      "word": "a",
+      "start": 17.8,
+      "end": 17.88
+    },
+    {
+      "word": "ghost",
+      "start": 17.88,
+      "end": 18.08
+    },
+    {
+      "word": "in",
+      "start": 18.08,
+      "end": 18.26
+    },
+    {
+      "word": "the",
+      "start": 18.26,
+      "end": 18.3
+    },
+    {
+      "word": "machine.",
+      "start": 18.3,
+      "end": 18.52
+    },
+    {
+      "word": "It",
+      "start": 18.74,
+      "end": 19.02
+    },
+    {
+      "word": "is",
+      "start": 19.02,
+      "end": 19.1
+    },
+    {
+      "word": "the",
+      "start": 19.1,
+      "end": 19.2
+    },
+    {
+      "word": "bill",
+      "start": 19.2,
+      "end": 19.4
+    },
+    {
+      "word": "for",
+      "start": 19.4,
+      "end": 19.56
+    },
+    {
+      "word": "optimizing",
+      "start": 19.56,
+      "end": 19.9
+    },
+    {
+      "word": "for",
+      "start": 19.9,
+      "end": 20.28
+    },
+    {
+      "word": "plausibility.",
+      "start": 20.28,
+      "end": 20.7
+    }
+  ]
+}

@@ -1,39 +1,426 @@
 1
-00:00:00,500 --> 00:00:01,367
-Welcome to this video.
+00:00:00,500 --> 00:00:03,200
+Ask a chatbot for a court
+case that does not exist,
 
 2
-00:00:01,967 --> 00:00:04,533
-Replace this hook paragraph with
-your real opening narration.
+00:00:03,433 --> 00:00:05,533
+and it will invent one,
+complete with a judge,
 
 3
-00:00:07,500 --> 00:00:08,467
-Here is the main point.
+00:00:05,733 --> 00:00:07,167
+a date, and a confident citation.
 
 4
-00:00:08,733 --> 00:00:13,033
-Split your script into one paragraph
-per blank line so each paragraph maps to
+00:00:07,967 --> 00:00:09,567
+Ask it to summarize a document,
 
 5
-00:00:13,033 --> 00:00:15,767
-one voiceover clip and one
-Whisper timing sidecar.
+00:00:09,767 --> 00:00:11,300
+and it can add a fact
+that was never there.
 
 6
-00:00:17,467 --> 00:00:19,033
-If this helped, hit like,
+00:00:11,533 --> 00:00:12,967
+We call this hallucination,
 
 7
-00:00:19,200 --> 00:00:20,300
-subscribe to Spokio Studio,
+00:00:13,100 --> 00:00:16,133
+and the usual story is that it is
+a bug waiting for a bigger model.
 
 8
-00:00:20,600 --> 00:00:21,600
-and drop a comment below.
+00:00:16,467 --> 00:00:18,233
+But the research says something stranger.
 
 9
-00:00:22,000 --> 00:00:23,833
+00:00:19,033 --> 00:00:20,367
+Hallucination is not a random glitch.
+
+10
+00:00:20,667 --> 00:00:23,200
+It is what happens when a system
+is trained to sound right,
+
+11
+00:00:23,200 --> 00:00:24,267
+and rewarded for answering,
+
+12
+00:00:24,367 --> 00:00:25,333
+even when it does not know.
+
+13
+00:00:28,267 --> 00:00:29,900
+Every large language model is,
+
+14
+00:00:30,067 --> 00:00:32,033
+at its core, a next-token predictor.
+
+15
+00:00:32,367 --> 00:00:36,200
+Given the text so far, it estimates a
+probability for every possible next word,
+
+16
+00:00:36,367 --> 00:00:38,133
+picks one, appends it, and repeats.
+
+17
+00:00:38,767 --> 00:00:40,400
+Nothing in that loop checks a database.
+
+18
+00:00:40,667 --> 00:00:41,800
+Nothing verifies a fact.
+
+19
+00:00:42,033 --> 00:00:45,333
+The only training signal is whether the
+next word was likely in the text it saw.
+
+20
+00:00:46,233 --> 00:00:47,867
+That is how a model learns grammar,
+
+21
+00:00:48,000 --> 00:00:49,733
+style, and a surprising amount of trivia,
+
+22
+00:00:49,900 --> 00:00:51,100
+all from one simple objective:
+
+23
+00:00:51,467 --> 00:00:53,000
+make the observed text more probable.
+
+24
+00:00:54,533 --> 00:00:56,567
+Now look at what that
+objective actually rewards.
+
+25
+00:00:56,967 --> 00:00:59,700
+A sentence can be perfectly
+fluent and completely false.
+
+26
+00:01:00,300 --> 00:01:02,167
+Plausibility and truth
+are different targets.
+
+27
+00:01:02,400 --> 00:01:06,267
+A model that learns to maximize plausibility
+will sometimes produce a confident,
+
+28
+00:01:06,467 --> 00:01:08,300
+well-formed sentence
+that happens to be wrong,
+
+29
+00:01:08,467 --> 00:01:10,867
+and nothing in training marks
+that sentence as a failure.
+
+30
+00:01:11,067 --> 00:01:13,100
+The loss only cares about the next word,
+
+31
+00:01:13,200 --> 00:01:15,000
+not whether the claim
+survives a fact check.
+
+32
+00:01:15,533 --> 00:01:17,767
+So the model becomes very
+good at sounding right,
+
+33
+00:01:17,900 --> 00:01:19,500
+which is not the same
+skill as being right.
+
+34
+00:01:21,300 --> 00:01:23,467
+Scale that up, and the
+incentives get worse.
+
+35
+00:01:24,433 --> 00:01:27,900
+Researchers at OpenAI analyzed the
+modern training pipeline and reached an
+
+36
+00:01:27,900 --> 00:01:28,733
+uncomfortable conclusion.
+
+37
+00:01:29,467 --> 00:01:31,767
+Hallucinations start as errors
+in binary classification.
+
+38
+00:01:32,367 --> 00:01:34,600
+If a model cannot tell
+a fact from a falsehood,
+
+39
+00:01:34,733 --> 00:01:36,633
+statistical pressure
+pushes it toward a guess.
+
+40
+00:01:36,867 --> 00:01:38,967
+Then reinforcement
+learning adds another push.
+
+41
+00:01:39,233 --> 00:01:42,000
+Most benchmarks grade the
+final answer as right or wrong.
+
+42
+00:01:42,200 --> 00:01:44,167
+Saying I am not sure earns nothing.
+
+43
+00:01:44,367 --> 00:01:45,733
+A guess at least has a chance.
+
+44
+00:01:45,967 --> 00:01:48,067
+So the model learns to
+be a good test taker.
+
+45
+00:01:48,067 --> 00:01:49,433
+It guesses when uncertain,
+
+46
+00:01:49,633 --> 00:01:52,100
+and it sounds confident, because
+confidence is what gets rewarded.
+
+47
+00:01:52,667 --> 00:01:55,300
+The paper calls this an epidemic
+of penalizing uncertainty.
+
+48
+00:01:57,233 --> 00:01:58,567
+This is not a small-model problem.
+
+49
+00:01:58,900 --> 00:02:02,000
+A Stanford study tested legal
+research tools built on retrieval,
+
+50
+00:02:02,100 --> 00:02:05,167
+systems specifically marketed
+as eliminating hallucinations.
+
+51
+00:02:05,400 --> 00:02:08,767
+They still hallucinated between
+17 and 33 percent of the time.
+
+52
+00:02:09,033 --> 00:02:09,833
+Retrieval helped.
+
+53
+00:02:10,000 --> 00:02:11,333
+It did not eliminate the failure.
+
+54
+00:02:11,700 --> 00:02:13,267
+Math tells a similar story.
+
+55
+00:02:13,533 --> 00:02:16,200
+When researchers changed the numbers
+in grade school word problems,
+
+56
+00:02:16,433 --> 00:02:18,400
+accuracy dropped across
+every leading model.
+
+57
+00:02:18,700 --> 00:02:19,967
+Add one irrelevant sentence,
+
+58
+00:02:20,167 --> 00:02:22,233
+and performance fell by up to 65 percent.
+
+59
+00:02:22,467 --> 00:02:24,500
+The models were not reasoning
+from first principles.
+
+60
+00:02:24,733 --> 00:02:26,767
+They were matching patterns
+to problems they had seen.
+
+61
+00:02:27,200 --> 00:02:28,967
+And on a public summarization benchmark,
+
+62
+00:02:29,267 --> 00:02:31,967
+even the best models still hallucinate
+in a few percent of summaries.
+
+63
+00:02:33,733 --> 00:02:34,667
+So what actually helps?
+
+64
+00:02:34,800 --> 00:02:35,900
+First, grounding.
+
+65
+00:02:36,267 --> 00:02:39,900
+Give the model the source text and
+require it to answer only from that text,
+
+66
+00:02:40,000 --> 00:02:41,233
+with citations you can check.
+
+67
+00:02:41,500 --> 00:02:43,067
+Second, teach it to abstain.
+
+68
+00:02:43,267 --> 00:02:46,900
+Train and grade models so that admitting
+uncertainty scores better than a confident
+
+69
+00:02:46,900 --> 00:02:47,167
+guess.
+
+70
+00:02:47,600 --> 00:02:48,800
+Third, measure uncertainty.
+
+71
+00:02:49,700 --> 00:02:52,667
+Semantic entropy samples several
+answers and clusters them by meaning.
+
+72
+00:02:52,867 --> 00:02:53,867
+If the meanings disagree,
+
+73
+00:02:54,133 --> 00:02:55,467
+the model is probably confabulating.
+
+74
+00:02:55,767 --> 00:02:57,600
+Across thirty task and model combinations,
+
+75
+00:02:57,933 --> 00:03:00,467
+that signal detected errors far
+better than raw token confidence.
+
+76
+00:03:00,867 --> 00:03:01,700
+Finally, verify.
+
+77
+00:03:02,167 --> 00:03:03,600
+Treat every output as a draft:
+
+78
+00:03:03,833 --> 00:03:05,400
+check the citation, open the source,
+
+79
+00:03:05,600 --> 00:03:06,167
+run the code.
+
+80
+00:03:06,300 --> 00:03:08,067
+None of these fixes make
+hallucination impossible.
+
+81
+00:03:08,467 --> 00:03:11,333
+They make it visible, and that is the
+difference between a useful tool and a
+
+82
+00:03:11,333 --> 00:03:11,567
+liability.
+
+83
+00:03:13,700 --> 00:03:14,767
+Here is the short version.
+
+84
+00:03:15,467 --> 00:03:17,067
+Models predict plausible text,
+
+85
+00:03:17,233 --> 00:03:18,067
+not true text.
+
+86
+00:03:18,467 --> 00:03:21,567
+Training and benchmarks reward confident
+answers over honest uncertainty.
+
+87
+00:03:21,967 --> 00:03:24,200
+Scale helps, but it does
+not change the objective.
+
+88
+00:03:24,967 --> 00:03:27,033
+Grounding, abstention,
+uncertainty detection,
+
+89
+00:03:27,233 --> 00:03:29,500
+and human verification are how
+you make the failure visible.
+
+90
+00:03:30,600 --> 00:03:32,233
+Hallucination is not a
+ghost in the machine.
+
+91
+00:03:32,433 --> 00:03:34,400
+It is the bill for
+optimizing for plausibility.
+
+92
+00:03:36,267 --> 00:03:37,533
+If this helped, hit like,
+
+93
+00:03:37,733 --> 00:03:38,933
+subscribe to Spokio Studio,
+
+94
+00:03:39,300 --> 00:03:40,433
+and drop a comment below.
+
+95
+00:03:40,967 --> 00:03:43,100
 Thanks for watching, and
 see you in the next one.

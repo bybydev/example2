@@ -1,0 +1,1232 @@
+{
+  "audio": "005.this-is-not.mp3",
+  "paragraph": 5,
+  "text": "This is not a small-model problem. A Stanford study tested legal research tools built on retrieval, systems specifically marketed as eliminating hallucinations. They still hallucinated between 17 and 33 percent of the time. Retrieval helped. It did not eliminate the failure. Math tells a similar story. When researchers changed the numbers in grade school word problems, accuracy dropped across every leading model. Add one irrelevant sentence, and performance fell by up to 65 percent. The models were not reasoning from first principles. They were matching patterns to problems they had seen. And on a public summarization benchmark, even the best models still hallucinate in a few percent of summaries.",
+  "transcript": "This is not a small model problem. A Stanford study tested legal research tools built on retrieval, systems specifically marketed as eliminating hallucinations. They still hallucinated between 17 and 33 percent of the time. Retrieval helped. It did not eliminate the failure. Math tells a similar story. When researchers changed the numbers in grade school word problems, accuracy dropped across every leading model. Add one irrelevant sentence, and performance fell by up to 65 percent. The models were not reasoning from first principles. They were matching patterns patterns to problems they had seen. And on a public summarization benchmark, even the best models still hallucinate in a few percent of summaries.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 0
+    }
+  ],
+  "duration": 35.08,
+  "failed_words": 0,
+  "failures": [],
+  "extra_heard": [
+    "patterns"
+  ],
+  "words": [
+    {
+      "word": "This",
+      "start": 0.0,
+      "end": 0.24,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 0.24,
+      "end": 0.36,
+      "match": "exact"
+    },
+    {
+      "word": "not",
+      "start": 0.36,
+      "end": 0.5,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 0.5,
+      "end": 0.6,
+      "match": "exact"
+    },
+    {
+      "word": "small-model",
+      "start": 0.6,
+      "end": 1.02,
+      "match": "exact"
+    },
+    {
+      "word": "problem.",
+      "start": 1.02,
+      "end": 1.34,
+      "match": "exact"
+    },
+    {
+      "word": "A",
+      "start": 1.68,
+      "end": 2.04,
+      "match": "exact"
+    },
+    {
+      "word": "Stanford",
+      "start": 2.04,
+      "end": 2.32,
+      "match": "exact"
+    },
+    {
+      "word": "study",
+      "start": 2.32,
+      "end": 2.64,
+      "match": "exact"
+    },
+    {
+      "word": "tested",
+      "start": 2.64,
+      "end": 2.98,
+      "match": "exact"
+    },
+    {
+      "word": "legal",
+      "start": 2.98,
+      "end": 3.22,
+      "match": "exact"
+    },
+    {
+      "word": "research",
+      "start": 3.22,
+      "end": 3.5,
+      "match": "exact"
+    },
+    {
+      "word": "tools",
+      "start": 3.5,
+      "end": 3.86,
+      "match": "exact"
+    },
+    {
+      "word": "built",
+      "start": 3.86,
+      "end": 4.14,
+      "match": "exact"
+    },
+    {
+      "word": "on",
+      "start": 4.14,
+      "end": 4.28,
+      "match": "exact"
+    },
+    {
+      "word": "retrieval,",
+      "start": 4.28,
+      "end": 4.76,
+      "match": "exact"
+    },
+    {
+      "word": "systems",
+      "start": 4.88,
+      "end": 5.54,
+      "match": "exact"
+    },
+    {
+      "word": "specifically",
+      "start": 5.54,
+      "end": 5.86,
+      "match": "exact"
+    },
+    {
+      "word": "marketed",
+      "start": 5.86,
+      "end": 6.44,
+      "match": "exact"
+    },
+    {
+      "word": "as",
+      "start": 6.44,
+      "end": 6.76,
+      "match": "exact"
+    },
+    {
+      "word": "eliminating",
+      "start": 6.76,
+      "end": 7.12,
+      "match": "exact"
+    },
+    {
+      "word": "hallucinations.",
+      "start": 7.12,
+      "end": 7.94,
+      "match": "exact"
+    },
+    {
+      "word": "They",
+      "start": 8.18,
+      "end": 8.6,
+      "match": "exact"
+    },
+    {
+      "word": "still",
+      "start": 8.6,
+      "end": 8.78,
+      "match": "exact"
+    },
+    {
+      "word": "hallucinated",
+      "start": 8.78,
+      "end": 9.26,
+      "match": "exact"
+    },
+    {
+      "word": "between",
+      "start": 9.26,
+      "end": 9.56,
+      "match": "exact"
+    },
+    {
+      "word": "17",
+      "start": 9.56,
+      "end": 10.04,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 10.04,
+      "end": 10.38,
+      "match": "exact"
+    },
+    {
+      "word": "33",
+      "start": 10.38,
+      "end": 10.7,
+      "match": "exact"
+    },
+    {
+      "word": "percent",
+      "start": 10.7,
+      "end": 11.06,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 11.06,
+      "end": 11.22,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 11.22,
+      "end": 11.26,
+      "match": "exact"
+    },
+    {
+      "word": "time.",
+      "start": 11.26,
+      "end": 11.52,
+      "match": "exact"
+    },
+    {
+      "word": "Retrieval",
+      "start": 11.8,
+      "end": 12.36,
+      "match": "exact"
+    },
+    {
+      "word": "helped.",
+      "start": 12.36,
+      "end": 12.6,
+      "match": "exact"
+    },
+    {
+      "word": "It",
+      "start": 12.78,
+      "end": 13.16,
+      "match": "exact"
+    },
+    {
+      "word": "did",
+      "start": 13.16,
+      "end": 13.26,
+      "match": "exact"
+    },
+    {
+      "word": "not",
+      "start": 13.26,
+      "end": 13.44,
+      "match": "exact"
+    },
+    {
+      "word": "eliminate",
+      "start": 13.44,
+      "end": 13.68,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 13.68,
+      "end": 13.88,
+      "match": "exact"
+    },
+    {
+      "word": "failure.",
+      "start": 13.88,
+      "end": 14.1,
+      "match": "exact"
+    },
+    {
+      "word": "Math",
+      "start": 14.48,
+      "end": 14.98,
+      "match": "exact"
+    },
+    {
+      "word": "tells",
+      "start": 14.98,
+      "end": 15.24,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 15.24,
+      "end": 15.44,
+      "match": "exact"
+    },
+    {
+      "word": "similar",
+      "start": 15.44,
+      "end": 15.64,
+      "match": "exact"
+    },
+    {
+      "word": "story.",
+      "start": 15.64,
+      "end": 16.02,
+      "match": "exact"
+    },
+    {
+      "word": "When",
+      "start": 16.3,
+      "end": 16.72,
+      "match": "exact"
+    },
+    {
+      "word": "researchers",
+      "start": 16.72,
+      "end": 17.02,
+      "match": "exact"
+    },
+    {
+      "word": "changed",
+      "start": 17.02,
+      "end": 17.4,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 17.4,
+      "end": 17.64,
+      "match": "exact"
+    },
+    {
+      "word": "numbers",
+      "start": 17.64,
+      "end": 17.88,
+      "match": "exact"
+    },
+    {
+      "word": "in",
+      "start": 17.88,
+      "end": 18.06,
+      "match": "exact"
+    },
+    {
+      "word": "grade",
+      "start": 18.06,
+      "end": 18.22,
+      "match": "exact"
+    },
+    {
+      "word": "school",
+      "start": 18.22,
+      "end": 18.38,
+      "match": "exact"
+    },
+    {
+      "word": "word",
+      "start": 18.38,
+      "end": 18.6,
+      "match": "exact"
+    },
+    {
+      "word": "problems,",
+      "start": 18.6,
+      "end": 18.98,
+      "match": "exact"
+    },
+    {
+      "word": "accuracy",
+      "start": 19.2,
+      "end": 19.6,
+      "match": "exact"
+    },
+    {
+      "word": "dropped",
+      "start": 19.6,
+      "end": 19.96,
+      "match": "exact"
+    },
+    {
+      "word": "across",
+      "start": 19.96,
+      "end": 20.26,
+      "match": "exact"
+    },
+    {
+      "word": "every",
+      "start": 20.26,
+      "end": 20.62,
+      "match": "exact"
+    },
+    {
+      "word": "leading",
+      "start": 20.62,
+      "end": 20.88,
+      "match": "exact"
+    },
+    {
+      "word": "model.",
+      "start": 20.88,
+      "end": 21.18,
+      "match": "exact"
+    },
+    {
+      "word": "Add",
+      "start": 21.46,
+      "end": 21.84,
+      "match": "exact"
+    },
+    {
+      "word": "one",
+      "start": 21.84,
+      "end": 22.02,
+      "match": "exact"
+    },
+    {
+      "word": "irrelevant",
+      "start": 22.02,
+      "end": 22.3,
+      "match": "exact"
+    },
+    {
+      "word": "sentence,",
+      "start": 22.3,
+      "end": 22.72,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 22.92,
+      "end": 23.2,
+      "match": "exact"
+    },
+    {
+      "word": "performance",
+      "start": 23.2,
+      "end": 23.48,
+      "match": "exact"
+    },
+    {
+      "word": "fell",
+      "start": 23.48,
+      "end": 23.8,
+      "match": "exact"
+    },
+    {
+      "word": "by",
+      "start": 23.8,
+      "end": 23.96,
+      "match": "exact"
+    },
+    {
+      "word": "up",
+      "start": 23.96,
+      "end": 24.1,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 24.1,
+      "end": 24.22,
+      "match": "exact"
+    },
+    {
+      "word": "65",
+      "start": 24.22,
+      "end": 24.56,
+      "match": "exact"
+    },
+    {
+      "word": "percent.",
+      "start": 24.56,
+      "end": 25.0,
+      "match": "exact"
+    },
+    {
+      "word": "The",
+      "start": 25.22,
+      "end": 25.68,
+      "match": "exact"
+    },
+    {
+      "word": "models",
+      "start": 25.68,
+      "end": 25.9,
+      "match": "exact"
+    },
+    {
+      "word": "were",
+      "start": 25.9,
+      "end": 26.04,
+      "match": "exact"
+    },
+    {
+      "word": "not",
+      "start": 26.04,
+      "end": 26.18,
+      "match": "exact"
+    },
+    {
+      "word": "reasoning",
+      "start": 26.18,
+      "end": 26.52,
+      "match": "exact"
+    },
+    {
+      "word": "from",
+      "start": 26.52,
+      "end": 26.72,
+      "match": "exact"
+    },
+    {
+      "word": "first",
+      "start": 26.72,
+      "end": 26.92,
+      "match": "exact"
+    },
+    {
+      "word": "principles.",
+      "start": 26.92,
+      "end": 27.28,
+      "match": "exact"
+    },
+    {
+      "word": "They",
+      "start": 27.5,
+      "end": 27.72,
+      "match": "exact"
+    },
+    {
+      "word": "were",
+      "start": 27.72,
+      "end": 27.82,
+      "match": "exact"
+    },
+    {
+      "word": "matching",
+      "start": 27.82,
+      "end": 28.1,
+      "match": "exact"
+    },
+    {
+      "word": "patterns",
+      "start": 28.1,
+      "end": 28.46,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 28.64,
+      "end": 28.72,
+      "match": "exact"
+    },
+    {
+      "word": "problems",
+      "start": 28.72,
+      "end": 28.96,
+      "match": "exact"
+    },
+    {
+      "word": "they",
+      "start": 28.96,
+      "end": 29.18,
+      "match": "exact"
+    },
+    {
+      "word": "had",
+      "start": 29.18,
+      "end": 29.28,
+      "match": "exact"
+    },
+    {
+      "word": "seen.",
+      "start": 29.28,
+      "end": 29.52,
+      "match": "exact"
+    },
+    {
+      "word": "And",
+      "start": 29.98,
+      "end": 30.38,
+      "match": "exact"
+    },
+    {
+      "word": "on",
+      "start": 30.38,
+      "end": 30.54,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 30.54,
+      "end": 30.64,
+      "match": "exact"
+    },
+    {
+      "word": "public",
+      "start": 30.64,
+      "end": 30.86,
+      "match": "exact"
+    },
+    {
+      "word": "summarization",
+      "start": 30.86,
+      "end": 31.38,
+      "match": "exact"
+    },
+    {
+      "word": "benchmark,",
+      "start": 31.38,
+      "end": 31.72,
+      "match": "exact"
+    },
+    {
+      "word": "even",
+      "start": 32.02,
+      "end": 32.32,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 32.32,
+      "end": 32.46,
+      "match": "exact"
+    },
+    {
+      "word": "best",
+      "start": 32.46,
+      "end": 32.66,
+      "match": "exact"
+    },
+    {
+      "word": "models",
+      "start": 32.66,
+      "end": 33.0,
+      "match": "exact"
+    },
+    {
+      "word": "still",
+      "start": 33.0,
+      "end": 33.18,
+      "match": "exact"
+    },
+    {
+      "word": "hallucinate",
+      "start": 33.18,
+      "end": 33.72,
+      "match": "exact"
+    },
+    {
+      "word": "in",
+      "start": 33.72,
+      "end": 33.86,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 33.86,
+      "end": 33.94,
+      "match": "exact"
+    },
+    {
+      "word": "few",
+      "start": 33.94,
+      "end": 34.06,
+      "match": "exact"
+    },
+    {
+      "word": "percent",
+      "start": 34.06,
+      "end": 34.28,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 34.28,
+      "end": 34.42,
+      "match": "exact"
+    },
+    {
+      "word": "summaries.",
+      "start": 34.42,
+      "end": 34.74,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "This",
+      "start": 0.0,
+      "end": 0.24
+    },
+    {
+      "word": "is",
+      "start": 0.24,
+      "end": 0.36
+    },
+    {
+      "word": "not",
+      "start": 0.36,
+      "end": 0.5
+    },
+    {
+      "word": "a",
+      "start": 0.5,
+      "end": 0.6
+    },
+    {
+      "word": "small",
+      "start": 0.6,
+      "end": 0.8
+    },
+    {
+      "word": "model",
+      "start": 0.8,
+      "end": 1.02
+    },
+    {
+      "word": "problem.",
+      "start": 1.02,
+      "end": 1.34
+    },
+    {
+      "word": "A",
+      "start": 1.68,
+      "end": 2.04
+    },
+    {
+      "word": "Stanford",
+      "start": 2.04,
+      "end": 2.32
+    },
+    {
+      "word": "study",
+      "start": 2.32,
+      "end": 2.64
+    },
+    {
+      "word": "tested",
+      "start": 2.64,
+      "end": 2.98
+    },
+    {
+      "word": "legal",
+      "start": 2.98,
+      "end": 3.22
+    },
+    {
+      "word": "research",
+      "start": 3.22,
+      "end": 3.5
+    },
+    {
+      "word": "tools",
+      "start": 3.5,
+      "end": 3.86
+    },
+    {
+      "word": "built",
+      "start": 3.86,
+      "end": 4.14
+    },
+    {
+      "word": "on",
+      "start": 4.14,
+      "end": 4.28
+    },
+    {
+      "word": "retrieval,",
+      "start": 4.28,
+      "end": 4.76
+    },
+    {
+      "word": "systems",
+      "start": 4.88,
+      "end": 5.54
+    },
+    {
+      "word": "specifically",
+      "start": 5.54,
+      "end": 5.86
+    },
+    {
+      "word": "marketed",
+      "start": 5.86,
+      "end": 6.44
+    },
+    {
+      "word": "as",
+      "start": 6.44,
+      "end": 6.76
+    },
+    {
+      "word": "eliminating",
+      "start": 6.76,
+      "end": 7.12
+    },
+    {
+      "word": "hallucinations.",
+      "start": 7.12,
+      "end": 7.94
+    },
+    {
+      "word": "They",
+      "start": 8.18,
+      "end": 8.6
+    },
+    {
+      "word": "still",
+      "start": 8.6,
+      "end": 8.78
+    },
+    {
+      "word": "hallucinated",
+      "start": 8.78,
+      "end": 9.26
+    },
+    {
+      "word": "between",
+      "start": 9.26,
+      "end": 9.56
+    },
+    {
+      "word": "17",
+      "start": 9.56,
+      "end": 10.04
+    },
+    {
+      "word": "and",
+      "start": 10.04,
+      "end": 10.38
+    },
+    {
+      "word": "33",
+      "start": 10.38,
+      "end": 10.7
+    },
+    {
+      "word": "percent",
+      "start": 10.7,
+      "end": 11.06
+    },
+    {
+      "word": "of",
+      "start": 11.06,
+      "end": 11.22
+    },
+    {
+      "word": "the",
+      "start": 11.22,
+      "end": 11.26
+    },
+    {
+      "word": "time.",
+      "start": 11.26,
+      "end": 11.52
+    },
+    {
+      "word": "Retrieval",
+      "start": 11.8,
+      "end": 12.36
+    },
+    {
+      "word": "helped.",
+      "start": 12.36,
+      "end": 12.6
+    },
+    {
+      "word": "It",
+      "start": 12.78,
+      "end": 13.16
+    },
+    {
+      "word": "did",
+      "start": 13.16,
+      "end": 13.26
+    },
+    {
+      "word": "not",
+      "start": 13.26,
+      "end": 13.44
+    },
+    {
+      "word": "eliminate",
+      "start": 13.44,
+      "end": 13.68
+    },
+    {
+      "word": "the",
+      "start": 13.68,
+      "end": 13.88
+    },
+    {
+      "word": "failure.",
+      "start": 13.88,
+      "end": 14.1
+    },
+    {
+      "word": "Math",
+      "start": 14.48,
+      "end": 14.98
+    },
+    {
+      "word": "tells",
+      "start": 14.98,
+      "end": 15.24
+    },
+    {
+      "word": "a",
+      "start": 15.24,
+      "end": 15.44
+    },
+    {
+      "word": "similar",
+      "start": 15.44,
+      "end": 15.64
+    },
+    {
+      "word": "story.",
+      "start": 15.64,
+      "end": 16.02
+    },
+    {
+      "word": "When",
+      "start": 16.3,
+      "end": 16.72
+    },
+    {
+      "word": "researchers",
+      "start": 16.72,
+      "end": 17.02
+    },
+    {
+      "word": "changed",
+      "start": 17.02,
+      "end": 17.4
+    },
+    {
+      "word": "the",
+      "start": 17.4,
+      "end": 17.64
+    },
+    {
+      "word": "numbers",
+      "start": 17.64,
+      "end": 17.88
+    },
+    {
+      "word": "in",
+      "start": 17.88,
+      "end": 18.06
+    },
+    {
+      "word": "grade",
+      "start": 18.06,
+      "end": 18.22
+    },
+    {
+      "word": "school",
+      "start": 18.22,
+      "end": 18.38
+    },
+    {
+      "word": "word",
+      "start": 18.38,
+      "end": 18.6
+    },
+    {
+      "word": "problems,",
+      "start": 18.6,
+      "end": 18.98
+    },
+    {
+      "word": "accuracy",
+      "start": 19.2,
+      "end": 19.6
+    },
+    {
+      "word": "dropped",
+      "start": 19.6,
+      "end": 19.96
+    },
+    {
+      "word": "across",
+      "start": 19.96,
+      "end": 20.26
+    },
+    {
+      "word": "every",
+      "start": 20.26,
+      "end": 20.62
+    },
+    {
+      "word": "leading",
+      "start": 20.62,
+      "end": 20.88
+    },
+    {
+      "word": "model.",
+      "start": 20.88,
+      "end": 21.18
+    },
+    {
+      "word": "Add",
+      "start": 21.46,
+      "end": 21.84
+    },
+    {
+      "word": "one",
+      "start": 21.84,
+      "end": 22.02
+    },
+    {
+      "word": "irrelevant",
+      "start": 22.02,
+      "end": 22.3
+    },
+    {
+      "word": "sentence,",
+      "start": 22.3,
+      "end": 22.72
+    },
+    {
+      "word": "and",
+      "start": 22.92,
+      "end": 23.2
+    },
+    {
+      "word": "performance",
+      "start": 23.2,
+      "end": 23.48
+    },
+    {
+      "word": "fell",
+      "start": 23.48,
+      "end": 23.8
+    },
+    {
+      "word": "by",
+      "start": 23.8,
+      "end": 23.96
+    },
+    {
+      "word": "up",
+      "start": 23.96,
+      "end": 24.1
+    },
+    {
+      "word": "to",
+      "start": 24.1,
+      "end": 24.22
+    },
+    {
+      "word": "65",
+      "start": 24.22,
+      "end": 24.56
+    },
+    {
+      "word": "percent.",
+      "start": 24.56,
+      "end": 25.0
+    },
+    {
+      "word": "The",
+      "start": 25.22,
+      "end": 25.68
+    },
+    {
+      "word": "models",
+      "start": 25.68,
+      "end": 25.9
+    },
+    {
+      "word": "were",
+      "start": 25.9,
+      "end": 26.04
+    },
+    {
+      "word": "not",
+      "start": 26.04,
+      "end": 26.18
+    },
+    {
+      "word": "reasoning",
+      "start": 26.18,
+      "end": 26.52
+    },
+    {
+      "word": "from",
+      "start": 26.52,
+      "end": 26.72
+    },
+    {
+      "word": "first",
+      "start": 26.72,
+      "end": 26.92
+    },
+    {
+      "word": "principles.",
+      "start": 26.92,
+      "end": 27.28
+    },
+    {
+      "word": "They",
+      "start": 27.5,
+      "end": 27.72
+    },
+    {
+      "word": "were",
+      "start": 27.72,
+      "end": 27.82
+    },
+    {
+      "word": "matching",
+      "start": 27.82,
+      "end": 28.1
+    },
+    {
+      "word": "patterns",
+      "start": 28.1,
+      "end": 28.46
+    },
+    {
+      "word": "patterns",
+      "start": 28.46,
+      "end": 28.64
+    },
+    {
+      "word": "to",
+      "start": 28.64,
+      "end": 28.72
+    },
+    {
+      "word": "problems",
+      "start": 28.72,
+      "end": 28.96
+    },
+    {
+      "word": "they",
+      "start": 28.96,
+      "end": 29.18
+    },
+    {
+      "word": "had",
+      "start": 29.18,
+      "end": 29.28
+    },
+    {
+      "word": "seen.",
+      "start": 29.28,
+      "end": 29.52
+    },
+    {
+      "word": "And",
+      "start": 29.98,
+      "end": 30.38
+    },
+    {
+      "word": "on",
+      "start": 30.38,
+      "end": 30.54
+    },
+    {
+      "word": "a",
+      "start": 30.54,
+      "end": 30.64
+    },
+    {
+      "word": "public",
+      "start": 30.64,
+      "end": 30.86
+    },
+    {
+      "word": "summarization",
+      "start": 30.86,
+      "end": 31.38
+    },
+    {
+      "word": "benchmark,",
+      "start": 31.38,
+      "end": 31.72
+    },
+    {
+      "word": "even",
+      "start": 32.02,
+      "end": 32.32
+    },
+    {
+      "word": "the",
+      "start": 32.32,
+      "end": 32.46
+    },
+    {
+      "word": "best",
+      "start": 32.46,
+      "end": 32.66
+    },
+    {
+      "word": "models",
+      "start": 32.66,
+      "end": 33.0
+    },
+    {
+      "word": "still",
+      "start": 33.0,
+      "end": 33.18
+    },
+    {
+      "word": "hallucinate",
+      "start": 33.18,
+      "end": 33.72
+    },
+    {
+      "word": "in",
+      "start": 33.72,
+      "end": 33.86
+    },
+    {
+      "word": "a",
+      "start": 33.86,
+      "end": 33.94
+    },
+    {
+      "word": "few",
+      "start": 33.94,
+      "end": 34.06
+    },
+    {
+      "word": "percent",
+      "start": 34.06,
+      "end": 34.28
+    },
+    {
+      "word": "of",
+      "start": 34.28,
+      "end": 34.42
+    },
+    {
+      "word": "summaries.",
+      "start": 34.42,
+      "end": 34.74
+    }
+  ]
+}

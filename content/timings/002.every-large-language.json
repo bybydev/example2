@@ -1,0 +1,939 @@
+{
+  "audio": "002.every-large-language.mp3",
+  "paragraph": 2,
+  "text": "Every large language model is, at its core, a next-token predictor. Given the text so far, it estimates a probability for every possible next word, picks one, appends it, and repeats. Nothing in that loop checks a database. Nothing verifies a fact. The only training signal is whether the next word was likely in the text it saw. That is how a model learns grammar, style, and a surprising amount of trivia, all from one simple objective: make the observed text more probable.",
+  "transcript": "Every large language model is, at its core, a next token predictor. Given the text so far, it estimates a probability for every possible next word, picks one, appends it, and repeats. Nothing in that loop checks a database. Nothing verifies a fact. The only training signal is whether the next word was likely in the text it saw. That is how a model learns grammar, style, and a surprising amount of trivia, all from one simple objective, make the observed text more probable.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 0
+    }
+  ],
+  "duration": 25.44,
+  "failed_words": 0,
+  "failures": [],
+  "extra_heard": [],
+  "words": [
+    {
+      "word": "Every",
+      "start": 0.0,
+      "end": 0.36,
+      "match": "exact"
+    },
+    {
+      "word": "large",
+      "start": 0.36,
+      "end": 0.64,
+      "match": "exact"
+    },
+    {
+      "word": "language",
+      "start": 0.64,
+      "end": 0.96,
+      "match": "exact"
+    },
+    {
+      "word": "model",
+      "start": 0.96,
+      "end": 1.2,
+      "match": "exact"
+    },
+    {
+      "word": "is,",
+      "start": 1.2,
+      "end": 1.64,
+      "match": "exact"
+    },
+    {
+      "word": "at",
+      "start": 1.8,
+      "end": 1.96,
+      "match": "exact"
+    },
+    {
+      "word": "its",
+      "start": 1.96,
+      "end": 2.14,
+      "match": "exact"
+    },
+    {
+      "word": "core,",
+      "start": 2.14,
+      "end": 2.38,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 2.58,
+      "end": 2.74,
+      "match": "exact"
+    },
+    {
+      "word": "next-token",
+      "start": 2.74,
+      "end": 3.16,
+      "match": "exact"
+    },
+    {
+      "word": "predictor.",
+      "start": 3.16,
+      "end": 3.76,
+      "match": "exact"
+    },
+    {
+      "word": "Given",
+      "start": 4.1,
+      "end": 4.54,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 4.54,
+      "end": 4.68,
+      "match": "exact"
+    },
+    {
+      "word": "text",
+      "start": 4.68,
+      "end": 4.86,
+      "match": "exact"
+    },
+    {
+      "word": "so",
+      "start": 4.86,
+      "end": 5.02,
+      "match": "exact"
+    },
+    {
+      "word": "far,",
+      "start": 5.02,
+      "end": 5.3,
+      "match": "exact"
+    },
+    {
+      "word": "it",
+      "start": 5.46,
+      "end": 5.58,
+      "match": "exact"
+    },
+    {
+      "word": "estimates",
+      "start": 5.58,
+      "end": 5.9,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 5.9,
+      "end": 6.08,
+      "match": "exact"
+    },
+    {
+      "word": "probability",
+      "start": 6.08,
+      "end": 6.36,
+      "match": "exact"
+    },
+    {
+      "word": "for",
+      "start": 6.36,
+      "end": 6.78,
+      "match": "exact"
+    },
+    {
+      "word": "every",
+      "start": 6.78,
+      "end": 6.98,
+      "match": "exact"
+    },
+    {
+      "word": "possible",
+      "start": 6.98,
+      "end": 7.32,
+      "match": "exact"
+    },
+    {
+      "word": "next",
+      "start": 7.32,
+      "end": 7.6,
+      "match": "exact"
+    },
+    {
+      "word": "word,",
+      "start": 7.6,
+      "end": 7.92,
+      "match": "exact"
+    },
+    {
+      "word": "picks",
+      "start": 8.1,
+      "end": 8.42,
+      "match": "exact"
+    },
+    {
+      "word": "one,",
+      "start": 8.42,
+      "end": 8.64,
+      "match": "exact"
+    },
+    {
+      "word": "appends",
+      "start": 8.84,
+      "end": 9.28,
+      "match": "exact"
+    },
+    {
+      "word": "it,",
+      "start": 9.28,
+      "end": 9.4,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 9.5,
+      "end": 9.68,
+      "match": "exact"
+    },
+    {
+      "word": "repeats.",
+      "start": 9.68,
+      "end": 9.88,
+      "match": "exact"
+    },
+    {
+      "word": "Nothing",
+      "start": 10.5,
+      "end": 10.94,
+      "match": "exact"
+    },
+    {
+      "word": "in",
+      "start": 10.94,
+      "end": 11.1,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 11.1,
+      "end": 11.24,
+      "match": "exact"
+    },
+    {
+      "word": "loop",
+      "start": 11.24,
+      "end": 11.46,
+      "match": "exact"
+    },
+    {
+      "word": "checks",
+      "start": 11.46,
+      "end": 11.74,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 11.74,
+      "end": 11.86,
+      "match": "exact"
+    },
+    {
+      "word": "database.",
+      "start": 11.86,
+      "end": 12.12,
+      "match": "exact"
+    },
+    {
+      "word": "Nothing",
+      "start": 12.4,
+      "end": 12.72,
+      "match": "exact"
+    },
+    {
+      "word": "verifies",
+      "start": 12.72,
+      "end": 13.22,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 13.22,
+      "end": 13.32,
+      "match": "exact"
+    },
+    {
+      "word": "fact.",
+      "start": 13.32,
+      "end": 13.52,
+      "match": "exact"
+    },
+    {
+      "word": "The",
+      "start": 13.76,
+      "end": 14.08,
+      "match": "exact"
+    },
+    {
+      "word": "only",
+      "start": 14.08,
+      "end": 14.26,
+      "match": "exact"
+    },
+    {
+      "word": "training",
+      "start": 14.26,
+      "end": 14.54,
+      "match": "exact"
+    },
+    {
+      "word": "signal",
+      "start": 14.54,
+      "end": 14.86,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 14.86,
+      "end": 15.06,
+      "match": "exact"
+    },
+    {
+      "word": "whether",
+      "start": 15.06,
+      "end": 15.22,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 15.22,
+      "end": 15.4,
+      "match": "exact"
+    },
+    {
+      "word": "next",
+      "start": 15.4,
+      "end": 15.56,
+      "match": "exact"
+    },
+    {
+      "word": "word",
+      "start": 15.56,
+      "end": 15.84,
+      "match": "exact"
+    },
+    {
+      "word": "was",
+      "start": 15.84,
+      "end": 16.0,
+      "match": "exact"
+    },
+    {
+      "word": "likely",
+      "start": 16.0,
+      "end": 16.26,
+      "match": "exact"
+    },
+    {
+      "word": "in",
+      "start": 16.26,
+      "end": 16.48,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 16.48,
+      "end": 16.54,
+      "match": "exact"
+    },
+    {
+      "word": "text",
+      "start": 16.54,
+      "end": 16.78,
+      "match": "exact"
+    },
+    {
+      "word": "it",
+      "start": 16.78,
+      "end": 16.92,
+      "match": "exact"
+    },
+    {
+      "word": "saw.",
+      "start": 16.92,
+      "end": 17.08,
+      "match": "exact"
+    },
+    {
+      "word": "That",
+      "start": 17.98,
+      "end": 18.42,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 18.42,
+      "end": 18.54,
+      "match": "exact"
+    },
+    {
+      "word": "how",
+      "start": 18.54,
+      "end": 18.66,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 18.66,
+      "end": 18.78,
+      "match": "exact"
+    },
+    {
+      "word": "model",
+      "start": 18.78,
+      "end": 19.02,
+      "match": "exact"
+    },
+    {
+      "word": "learns",
+      "start": 19.02,
+      "end": 19.26,
+      "match": "exact"
+    },
+    {
+      "word": "grammar,",
+      "start": 19.26,
+      "end": 19.6,
+      "match": "exact"
+    },
+    {
+      "word": "style,",
+      "start": 19.74,
+      "end": 20.04,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 20.3,
+      "end": 20.44,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 20.44,
+      "end": 20.52,
+      "match": "exact"
+    },
+    {
+      "word": "surprising",
+      "start": 20.52,
+      "end": 20.78,
+      "match": "exact"
+    },
+    {
+      "word": "amount",
+      "start": 20.78,
+      "end": 21.1,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 21.1,
+      "end": 21.22,
+      "match": "exact"
+    },
+    {
+      "word": "trivia,",
+      "start": 21.22,
+      "end": 21.46,
+      "match": "exact"
+    },
+    {
+      "word": "all",
+      "start": 21.64,
+      "end": 21.84,
+      "match": "exact"
+    },
+    {
+      "word": "from",
+      "start": 21.84,
+      "end": 22.04,
+      "match": "exact"
+    },
+    {
+      "word": "one",
+      "start": 22.04,
+      "end": 22.2,
+      "match": "exact"
+    },
+    {
+      "word": "simple",
+      "start": 22.2,
+      "end": 22.52,
+      "match": "exact"
+    },
+    {
+      "word": "objective:",
+      "start": 22.52,
+      "end": 22.84,
+      "match": "exact"
+    },
+    {
+      "word": "make",
+      "start": 23.2,
+      "end": 23.38,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 23.38,
+      "end": 23.54,
+      "match": "exact"
+    },
+    {
+      "word": "observed",
+      "start": 23.54,
+      "end": 23.78,
+      "match": "exact"
+    },
+    {
+      "word": "text",
+      "start": 23.78,
+      "end": 24.16,
+      "match": "exact"
+    },
+    {
+      "word": "more",
+      "start": 24.16,
+      "end": 24.4,
+      "match": "exact"
+    },
+    {
+      "word": "probable.",
+      "start": 24.4,
+      "end": 24.72,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "Every",
+      "start": 0.0,
+      "end": 0.36
+    },
+    {
+      "word": "large",
+      "start": 0.36,
+      "end": 0.64
+    },
+    {
+      "word": "language",
+      "start": 0.64,
+      "end": 0.96
+    },
+    {
+      "word": "model",
+      "start": 0.96,
+      "end": 1.2
+    },
+    {
+      "word": "is,",
+      "start": 1.2,
+      "end": 1.64
+    },
+    {
+      "word": "at",
+      "start": 1.8,
+      "end": 1.96
+    },
+    {
+      "word": "its",
+      "start": 1.96,
+      "end": 2.14
+    },
+    {
+      "word": "core,",
+      "start": 2.14,
+      "end": 2.38
+    },
+    {
+      "word": "a",
+      "start": 2.58,
+      "end": 2.74
+    },
+    {
+      "word": "next",
+      "start": 2.74,
+      "end": 2.96
+    },
+    {
+      "word": "token",
+      "start": 2.96,
+      "end": 3.16
+    },
+    {
+      "word": "predictor.",
+      "start": 3.16,
+      "end": 3.76
+    },
+    {
+      "word": "Given",
+      "start": 4.1,
+      "end": 4.54
+    },
+    {
+      "word": "the",
+      "start": 4.54,
+      "end": 4.68
+    },
+    {
+      "word": "text",
+      "start": 4.68,
+      "end": 4.86
+    },
+    {
+      "word": "so",
+      "start": 4.86,
+      "end": 5.02
+    },
+    {
+      "word": "far,",
+      "start": 5.02,
+      "end": 5.3
+    },
+    {
+      "word": "it",
+      "start": 5.46,
+      "end": 5.58
+    },
+    {
+      "word": "estimates",
+      "start": 5.58,
+      "end": 5.9
+    },
+    {
+      "word": "a",
+      "start": 5.9,
+      "end": 6.08
+    },
+    {
+      "word": "probability",
+      "start": 6.08,
+      "end": 6.36
+    },
+    {
+      "word": "for",
+      "start": 6.36,
+      "end": 6.78
+    },
+    {
+      "word": "every",
+      "start": 6.78,
+      "end": 6.98
+    },
+    {
+      "word": "possible",
+      "start": 6.98,
+      "end": 7.32
+    },
+    {
+      "word": "next",
+      "start": 7.32,
+      "end": 7.6
+    },
+    {
+      "word": "word,",
+      "start": 7.6,
+      "end": 7.92
+    },
+    {
+      "word": "picks",
+      "start": 8.1,
+      "end": 8.42
+    },
+    {
+      "word": "one,",
+      "start": 8.42,
+      "end": 8.64
+    },
+    {
+      "word": "appends",
+      "start": 8.84,
+      "end": 9.28
+    },
+    {
+      "word": "it,",
+      "start": 9.28,
+      "end": 9.4
+    },
+    {
+      "word": "and",
+      "start": 9.5,
+      "end": 9.68
+    },
+    {
+      "word": "repeats.",
+      "start": 9.68,
+      "end": 9.88
+    },
+    {
+      "word": "Nothing",
+      "start": 10.5,
+      "end": 10.94
+    },
+    {
+      "word": "in",
+      "start": 10.94,
+      "end": 11.1
+    },
+    {
+      "word": "that",
+      "start": 11.1,
+      "end": 11.24
+    },
+    {
+      "word": "loop",
+      "start": 11.24,
+      "end": 11.46
+    },
+    {
+      "word": "checks",
+      "start": 11.46,
+      "end": 11.74
+    },
+    {
+      "word": "a",
+      "start": 11.74,
+      "end": 11.86
+    },
+    {
+      "word": "database.",
+      "start": 11.86,
+      "end": 12.12
+    },
+    {
+      "word": "Nothing",
+      "start": 12.4,
+      "end": 12.72
+    },
+    {
+      "word": "verifies",
+      "start": 12.72,
+      "end": 13.22
+    },
+    {
+      "word": "a",
+      "start": 13.22,
+      "end": 13.32
+    },
+    {
+      "word": "fact.",
+      "start": 13.32,
+      "end": 13.52
+    },
+    {
+      "word": "The",
+      "start": 13.76,
+      "end": 14.08
+    },
+    {
+      "word": "only",
+      "start": 14.08,
+      "end": 14.26
+    },
+    {
+      "word": "training",
+      "start": 14.26,
+      "end": 14.54
+    },
+    {
+      "word": "signal",
+      "start": 14.54,
+      "end": 14.86
+    },
+    {
+      "word": "is",
+      "start": 14.86,
+      "end": 15.06
+    },
+    {
+      "word": "whether",
+      "start": 15.06,
+      "end": 15.22
+    },
+    {
+      "word": "the",
+      "start": 15.22,
+      "end": 15.4
+    },
+    {
+      "word": "next",
+      "start": 15.4,
+      "end": 15.56
+    },
+    {
+      "word": "word",
+      "start": 15.56,
+      "end": 15.84
+    },
+    {
+      "word": "was",
+      "start": 15.84,
+      "end": 16.0
+    },
+    {
+      "word": "likely",
+      "start": 16.0,
+      "end": 16.26
+    },
+    {
+      "word": "in",
+      "start": 16.26,
+      "end": 16.48
+    },
+    {
+      "word": "the",
+      "start": 16.48,
+      "end": 16.54
+    },
+    {
+      "word": "text",
+      "start": 16.54,
+      "end": 16.78
+    },
+    {
+      "word": "it",
+      "start": 16.78,
+      "end": 16.92
+    },
+    {
+      "word": "saw.",
+      "start": 16.92,
+      "end": 17.08
+    },
+    {
+      "word": "That",
+      "start": 17.98,
+      "end": 18.42
+    },
+    {
+      "word": "is",
+      "start": 18.42,
+      "end": 18.54
+    },
+    {
+      "word": "how",
+      "start": 18.54,
+      "end": 18.66
+    },
+    {
+      "word": "a",
+      "start": 18.66,
+      "end": 18.78
+    },
+    {
+      "word": "model",
+      "start": 18.78,
+      "end": 19.02
+    },
+    {
+      "word": "learns",
+      "start": 19.02,
+      "end": 19.26
+    },
+    {
+      "word": "grammar,",
+      "start": 19.26,
+      "end": 19.6
+    },
+    {
+      "word": "style,",
+      "start": 19.74,
+      "end": 20.04
+    },
+    {
+      "word": "and",
+      "start": 20.3,
+      "end": 20.44
+    },
+    {
+      "word": "a",
+      "start": 20.44,
+      "end": 20.52
+    },
+    {
+      "word": "surprising",
+      "start": 20.52,
+      "end": 20.78
+    },
+    {
+      "word": "amount",
+      "start": 20.78,
+      "end": 21.1
+    },
+    {
+      "word": "of",
+      "start": 21.1,
+      "end": 21.22
+    },
+    {
+      "word": "trivia,",
+      "start": 21.22,
+      "end": 21.46
+    },
+    {
+      "word": "all",
+      "start": 21.64,
+      "end": 21.84
+    },
+    {
+      "word": "from",
+      "start": 21.84,
+      "end": 22.04
+    },
+    {
+      "word": "one",
+      "start": 22.04,
+      "end": 22.2
+    },
+    {
+      "word": "simple",
+      "start": 22.2,
+      "end": 22.52
+    },
+    {
+      "word": "objective,",
+      "start": 22.52,
+      "end": 22.84
+    },
+    {
+      "word": "make",
+      "start": 23.2,
+      "end": 23.38
+    },
+    {
+      "word": "the",
+      "start": 23.38,
+      "end": 23.54
+    },
+    {
+      "word": "observed",
+      "start": 23.54,
+      "end": 23.78
+    },
+    {
+      "word": "text",
+      "start": 23.78,
+      "end": 24.16
+    },
+    {
+      "word": "more",
+      "start": 24.16,
+      "end": 24.4
+    },
+    {
+      "word": "probable.",
+      "start": 24.4,
+      "end": 24.72
+    }
+  ]
+}
