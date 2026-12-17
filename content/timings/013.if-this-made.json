@@ -1,0 +1,382 @@
+{
+  "audio": "013.if-this-made.mp3",
+  "paragraph": 13,
+  "text": "If this made gradient descent click, hit like, subscribe to Spokio Studio, and leave a comment about which optimizer you actually use. Thanks for watching, and see you in the next one.",
+  "transcript": "If this made gradient descent click, hit like, subscribe to Spokeo Studio, and leave a comment about which optimizer you actually use. Thanks for watching, and see you in the next one.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 1
+    }
+  ],
+  "duration": 9.36,
+  "failed_words": 1,
+  "failures": [
+    {
+      "index": 10,
+      "word": "Spokio",
+      "match": "approx",
+      "heard": "Spokeo",
+      "start": 3.02
+    }
+  ],
+  "extra_heard": [],
+  "words": [
+    {
+      "word": "If",
+      "start": 0.0,
+      "end": 0.3,
+      "match": "exact"
+    },
+    {
+      "word": "this",
+      "start": 0.3,
+      "end": 0.42,
+      "match": "exact"
+    },
+    {
+      "word": "made",
+      "start": 0.42,
+      "end": 0.6,
+      "match": "exact"
+    },
+    {
+      "word": "gradient",
+      "start": 0.6,
+      "end": 0.9,
+      "match": "exact"
+    },
+    {
+      "word": "descent",
+      "start": 0.9,
+      "end": 1.16,
+      "match": "exact"
+    },
+    {
+      "word": "click,",
+      "start": 1.16,
+      "end": 1.46,
+      "match": "exact"
+    },
+    {
+      "word": "hit",
+      "start": 1.62,
+      "end": 1.84,
+      "match": "exact"
+    },
+    {
+      "word": "like,",
+      "start": 1.84,
+      "end": 2.1,
+      "match": "exact"
+    },
+    {
+      "word": "subscribe",
+      "start": 2.26,
+      "end": 2.7,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 2.7,
+      "end": 3.02,
+      "match": "exact"
+    },
+    {
+      "word": "Spokio",
+      "start": 3.02,
+      "end": 3.42,
+      "match": "approx",
+      "heard": "Spokeo"
+    },
+    {
+      "word": "Studio,",
+      "start": 3.42,
+      "end": 3.58,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 3.94,
+      "end": 4.32,
+      "match": "exact"
+    },
+    {
+      "word": "leave",
+      "start": 4.32,
+      "end": 4.46,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 4.46,
+      "end": 4.56,
+      "match": "exact"
+    },
+    {
+      "word": "comment",
+      "start": 4.56,
+      "end": 4.82,
+      "match": "exact"
+    },
+    {
+      "word": "about",
+      "start": 4.82,
+      "end": 5.02,
+      "match": "exact"
+    },
+    {
+      "word": "which",
+      "start": 5.02,
+      "end": 5.22,
+      "match": "exact"
+    },
+    {
+      "word": "optimizer",
+      "start": 5.22,
+      "end": 5.82,
+      "match": "exact"
+    },
+    {
+      "word": "you",
+      "start": 5.82,
+      "end": 5.98,
+      "match": "exact"
+    },
+    {
+      "word": "actually",
+      "start": 5.98,
+      "end": 6.3,
+      "match": "exact"
+    },
+    {
+      "word": "use.",
+      "start": 6.3,
+      "end": 6.7,
+      "match": "exact"
+    },
+    {
+      "word": "Thanks",
+      "start": 7.1,
+      "end": 7.5,
+      "match": "exact"
+    },
+    {
+      "word": "for",
+      "start": 7.5,
+      "end": 7.64,
+      "match": "exact"
+    },
+    {
+      "word": "watching,",
+      "start": 7.64,
+      "end": 7.94,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 8.06,
+      "end": 8.32,
+      "match": "exact"
+    },
+    {
+      "word": "see",
+      "start": 8.32,
+      "end": 8.44,
+      "match": "exact"
+    },
+    {
+      "word": "you",
+      "start": 8.44,
+      "end": 8.56,
+      "match": "exact"
+    },
+    {
+      "word": "in",
+      "start": 8.56,
+      "end": 8.68,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 8.68,
+      "end": 8.72,
+      "match": "exact"
+    },
+    {
+      "word": "next",
+      "start": 8.72,
+      "end": 8.92,
+      "match": "exact"
+    },
+    {
+      "word": "one.",
+      "start": 8.92,
+      "end": 9.1,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "If",
+      "start": 0.0,
+      "end": 0.3
+    },
+    {
+      "word": "this",
+      "start": 0.3,
+      "end": 0.42
+    },
+    {
+      "word": "made",
+      "start": 0.42,
+      "end": 0.6
+    },
+    {
+      "word": "gradient",
+      "start": 0.6,
+      "end": 0.9
+    },
+    {
+      "word": "descent",
+      "start": 0.9,
+      "end": 1.16
+    },
+    {
+      "word": "click,",
+      "start": 1.16,
+      "end": 1.46
+    },
+    {
+      "word": "hit",
+      "start": 1.62,
+      "end": 1.84
+    },
+    {
+      "word": "like,",
+      "start": 1.84,
+      "end": 2.1
+    },
+    {
+      "word": "subscribe",
+      "start": 2.26,
+      "end": 2.7
+    },
+    {
+      "word": "to",
+      "start": 2.7,
+      "end": 3.02
+    },
+    {
+      "word": "Spokeo",
+      "start": 3.02,
+      "end": 3.42
+    },
+    {
+      "word": "Studio,",
+      "start": 3.42,
+      "end": 3.58
+    },
+    {
+      "word": "and",
+      "start": 3.94,
+      "end": 4.32
+    },
+    {
+      "word": "leave",
+      "start": 4.32,
+      "end": 4.46
+    },
+    {
+      "word": "a",
+      "start": 4.46,
+      "end": 4.56
+    },
+    {
+      "word": "comment",
+      "start": 4.56,
+      "end": 4.82
+    },
+    {
+      "word": "about",
+      "start": 4.82,
+      "end": 5.02
+    },
+    {
+      "word": "which",
+      "start": 5.02,
+      "end": 5.22
+    },
+    {
+      "word": "optimizer",
+      "start": 5.22,
+      "end": 5.82
+    },
+    {
+      "word": "you",
+      "start": 5.82,
+      "end": 5.98
+    },
+    {
+      "word": "actually",
+      "start": 5.98,
+      "end": 6.3
+    },
+    {
+      "word": "use.",
+      "start": 6.3,
+      "end": 6.7
+    },
+    {
+      "word": "Thanks",
+      "start": 7.1,
+      "end": 7.5
+    },
+    {
+      "word": "for",
+      "start": 7.5,
+      "end": 7.64
+    },
+    {
+      "word": "watching,",
+      "start": 7.64,
+      "end": 7.94
+    },
+    {
+      "word": "and",
+      "start": 8.06,
+      "end": 8.32
+    },
+    {
+      "word": "see",
+      "start": 8.32,
+      "end": 8.44
+    },
+    {
+      "word": "you",
+      "start": 8.44,
+      "end": 8.56
+    },
+    {
+      "word": "in",
+      "start": 8.56,
+      "end": 8.68
+    },
+    {
+      "word": "the",
+      "start": 8.68,
+      "end": 8.72
+    },
+    {
+      "word": "next",
+      "start": 8.72,
+      "end": 8.92
+    },
+    {
+      "word": "one.",
+      "start": 8.92,
+      "end": 9.1
+    }
+  ]
+}

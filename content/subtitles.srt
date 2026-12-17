@@ -1,39 +1,739 @@
 1
-00:00:00,500 --> 00:00:01,367
-Welcome to this video.
+00:00:00,500 --> 00:00:04,033
+Every frontier model on Earth is trained
+by a loop a student could write in five
 
 2
-00:00:01,967 --> 00:00:04,533
-Replace this hook paragraph with
-your real opening narration.
+00:00:04,033 --> 00:00:04,367
+lines.
 
 3
-00:00:07,500 --> 00:00:08,467
-Here is the main point.
+00:00:04,633 --> 00:00:06,300
+You measure the slope of a loss function,
 
 4
-00:00:08,733 --> 00:00:13,033
-Split your script into one paragraph
-per blank line so each paragraph maps to
+00:00:06,533 --> 00:00:08,533
+then nudge millions of
+weights a little downhill.
 
 5
-00:00:13,033 --> 00:00:15,767
-one voiceover clip and one
-Whisper timing sidecar.
+00:00:09,167 --> 00:00:12,733
+That simple rule powers everything from
+image generators to language models.
 
 6
-00:00:17,467 --> 00:00:19,033
-If this helped, hit like,
+00:00:13,033 --> 00:00:15,033
+Yet teams spend fortunes tuning it,
 
 7
-00:00:19,200 --> 00:00:20,300
-subscribe to Spokio Studio,
+00:00:15,133 --> 00:00:17,767
+and the same rule can converge
+in hours or stall for weeks.
 
 8
-00:00:20,600 --> 00:00:21,600
-and drop a comment below.
+00:00:18,333 --> 00:00:19,767
+The formula is easy.
 
 9
-00:00:22,000 --> 00:00:23,833
+00:00:19,867 --> 00:00:21,100
+The landscape is not.
+
+10
+00:00:22,367 --> 00:00:25,733
+What separates a model that learns
+from one that diverges is the geometry
+
+11
+00:00:25,733 --> 00:00:27,700
+underneath, direction, step size,
+
+12
+00:00:28,033 --> 00:00:28,833
+noise, and memory.
+
+13
+00:00:28,833 --> 00:00:31,900
+Every modern optimizer is
+a variation on one idea.
+
+14
+00:00:34,667 --> 00:00:35,767
+Start with a single parameter.
+
+15
+00:00:36,200 --> 00:00:39,000
+The gradient is the direction
+of steepest uphill slope.
+
+16
+00:00:39,200 --> 00:00:42,033
+Flip its sign, and you point
+straight downhill at that exact spot.
+
+17
+00:00:42,400 --> 00:00:45,933
+The update rule multiplies that direction
+by a learning rate and subtracts it from
+
+18
+00:00:45,933 --> 00:00:46,233
+the weights.
+
+19
+00:00:46,900 --> 00:00:47,833
+Why does this work?
+
+20
+00:00:48,300 --> 00:00:52,533
+A first order Taylor expansion says
+the loss changes roughly in proportion
+
+21
+00:00:52,533 --> 00:00:54,200
+to how your step aligns with the gradient.
+
+22
+00:00:54,733 --> 00:00:55,867
+Move against the gradient,
+
+23
+00:00:55,967 --> 00:00:57,933
+and the first order term
+is guaranteed to drop.
+
+24
+00:00:58,300 --> 00:01:00,000
+That guarantee is strictly local.
+
+25
+00:01:00,000 --> 00:01:01,533
+Once the step gets large,
+
+26
+00:01:01,700 --> 00:01:03,733
+or the surface bends, higher
+order terms take over,
+
+27
+00:01:03,867 --> 00:01:06,233
+and the next update may drift from
+what the linear model promised.
+
+28
+00:01:07,767 --> 00:01:08,900
+Picture a quadratic bowl.
+
+29
+00:01:09,567 --> 00:01:12,400
+Steepness in each direction comes
+from the curvature of the loss.
+
+30
+00:01:12,633 --> 00:01:16,733
+A long narrow valley has huge curvature
+across the walls and tiny curvature along
+
+31
+00:01:16,733 --> 00:01:17,133
+the floor.
+
+32
+00:01:17,333 --> 00:01:20,600
+The ratio of largest to smallest
+curvature is called the condition number.
+
+33
+00:01:20,833 --> 00:01:22,033
+When that number is large,
+
+34
+00:01:22,200 --> 00:01:25,233
+the gradient points almost perpendicular
+to the direction you actually want to
+
+35
+00:01:25,233 --> 00:01:25,533
+travel.
+
+36
+00:01:25,700 --> 00:01:29,600
+So plain gradient descent zigzags across
+the steep walls while creeping along the
+
+37
+00:01:29,600 --> 00:01:30,033
+valley floor.
+
+38
+00:01:30,233 --> 00:01:32,533
+A harmonic oscillator
+analogy makes this exact.
+
+39
+00:01:32,800 --> 00:01:37,067
+In the worst case, gradient descent shrinks
+the error by kappa minus one over kappa
+
+40
+00:01:37,067 --> 00:01:38,000
+plus one on each step.
+
+41
+00:01:38,167 --> 00:01:41,433
+A poor condition number turns a
+smooth problem into a slow grind.
+
+42
+00:01:43,300 --> 00:01:46,133
+The learning rate is where
+most training runs live or die.
+
+43
+00:01:46,333 --> 00:01:49,333
+A tiny step makes every
+update crawl and burn compute.
+
+44
+00:01:49,567 --> 00:01:51,167
+Once the step grows too large,
+
+45
+00:01:51,367 --> 00:01:53,933
+each update overshoots the
+valley and the loss explodes.
+
+46
+00:01:54,233 --> 00:01:56,667
+For a quadratic, the
+stability threshold is clean.
+
+47
+00:01:56,933 --> 00:01:58,233
+Along the sharpest direction,
+
+48
+00:01:58,533 --> 00:02:02,467
+gradient descent converges only when the
+step size times its curvature stays below
+
+49
+00:02:02,467 --> 00:02:02,767
+two.
+
+50
+00:02:03,000 --> 00:02:05,567
+Above that edge, the error
+grows step after step.
+
+51
+00:02:05,867 --> 00:02:07,067
+Inside the stable region,
+
+52
+00:02:07,367 --> 00:02:08,967
+the best rate balances the two extremes.
+
+53
+00:02:09,367 --> 00:02:12,133
+A small learning rate shrinks
+slowly along the flat direction,
+
+54
+00:02:12,133 --> 00:02:14,967
+while a rate near that edge rings
+violently against the steep wall.
+
+55
+00:02:16,067 --> 00:02:20,233
+On a quadratic, the optimal fixed learning
+rate is two divided by the sum of the
+
+56
+00:02:20,233 --> 00:02:21,533
+largest and smallest curvature.
+
+57
+00:02:22,100 --> 00:02:25,800
+That single choice splits the error
+equally between the two slowest modes.
+
+58
+00:02:26,200 --> 00:02:28,300
+In practice, we rarely
+know those curvatures,
+
+59
+00:02:28,533 --> 00:02:31,867
+so we find a good rate by sweeping upward
+with a learning rate range test and
+
+60
+00:02:31,867 --> 00:02:33,267
+watching where the loss starts to climb.
+
+61
+00:02:33,767 --> 00:02:35,233
+A fixed rate is a compromise,
+
+62
+00:02:35,500 --> 00:02:36,667
+so schedules improve on it.
+
+63
+00:02:37,233 --> 00:02:39,467
+Cosine decay lowers the
+rate smoothly toward zero.
+
+64
+00:02:39,467 --> 00:02:43,100
+A warmup phase starts tiny and ramps
+up over the first few hundred steps,
+
+65
+00:02:43,333 --> 00:02:46,700
+which keeps early training from wrecking
+the weights before the optimizer has found
+
+66
+00:02:46,700 --> 00:02:47,433
+a reasonable basin.
+
+67
+00:02:49,633 --> 00:02:52,400
+Real datasets are too large
+to evaluate on every step.
+
+68
+00:02:52,567 --> 00:02:53,700
+So instead of the full batch,
+
+69
+00:02:53,900 --> 00:02:56,333
+we sample a minibatch and
+compute a stochastic gradient.
+
+70
+00:02:56,767 --> 00:02:58,567
+Each minibatch gives a noisy estimate,
+
+71
+00:02:58,567 --> 00:03:00,433
+because it sees only a slice of the data.
+
+72
+00:03:00,700 --> 00:03:02,133
+Yet the noise is unbiased.
+
+73
+00:03:02,267 --> 00:03:04,333
+Average over all possible minibatches,
+
+74
+00:03:04,367 --> 00:03:06,033
+and the estimate equals the true gradient.
+
+75
+00:03:07,400 --> 00:03:10,100
+Picture a cloud of candidate steps
+around the real descent arrow.
+
+76
+00:03:10,400 --> 00:03:11,767
+More samples shrink the spread,
+
+77
+00:03:11,967 --> 00:03:14,600
+because the standard error falls as
+the square root of the batch size.
+
+78
+00:03:14,967 --> 00:03:17,800
+One hundred times more examples
+buys only ten times less noise.
+
+79
+00:03:17,800 --> 00:03:20,867
+The result is a noisy walk that
+still points downhill on average.
+
+80
+00:03:22,167 --> 00:03:25,433
+Batching is a trade-off between noise
+per step and the cost of each step.
+
+81
+00:03:25,733 --> 00:03:27,400
+Larger batches use hardware better,
+
+82
+00:03:27,533 --> 00:03:29,200
+but pass a point of diminishing returns,
+
+83
+00:03:29,500 --> 00:03:32,600
+because doubling the batch only shrinks
+the noise by about forty percent.
+
+84
+00:03:32,600 --> 00:03:34,667
+To scale up without losing accuracy,
+
+85
+00:03:35,067 --> 00:03:38,367
+the linear scaling rule says to raise the
+learning rate in proportion to the batch
+
+86
+00:03:38,367 --> 00:03:38,667
+size.
+
+87
+00:03:39,000 --> 00:03:41,600
+That works only if you
+also add gradual warmup,
+
+88
+00:03:41,633 --> 00:03:42,800
+particularly at the start.
+
+89
+00:03:43,167 --> 00:03:44,400
+In a landmark experiment,
+
+90
+00:03:44,733 --> 00:03:48,000
+a fifty layer residual network used a
+batch of eight thousand spread across two
+
+91
+00:03:48,000 --> 00:03:51,133
+hundred fifty six GPUs,
+matched small batch accuracy,
+
+92
+00:03:51,400 --> 00:03:52,767
+and finished in about one hour,
+
+93
+00:03:52,867 --> 00:03:54,633
+with roughly ninety
+percent scaling efficiency.
+
+94
+00:03:56,633 --> 00:03:58,167
+Gradient descent has no memory.
+
+95
+00:03:58,300 --> 00:04:00,400
+It reacts to whatever the
+current gradient says,
+
+96
+00:04:00,667 --> 00:04:02,667
+even when that direction flips every step.
+
+97
+00:04:03,400 --> 00:04:06,900
+Momentum fixes this by adding a velocity
+that accumulates past gradients.
+
+98
+00:04:07,333 --> 00:04:11,167
+Each update mixes the new gradient with a
+decayed version of the previous velocity,
+
+99
+00:04:11,367 --> 00:04:13,000
+then steps in that combined direction.
+
+100
+00:04:14,567 --> 00:04:16,333
+Think of a ball rolling down a valley.
+
+101
+00:04:16,767 --> 00:04:20,333
+On the steep walls, gradients alternate
+sign and cancel in the running average.
+
+102
+00:04:20,667 --> 00:04:23,400
+Down the valley floor, the gradient
+keeps pointing the same way,
+
+103
+00:04:23,500 --> 00:04:25,800
+so velocity builds up and
+the descent accelerates.
+
+104
+00:04:26,067 --> 00:04:28,967
+That smoothing acts as a low pass
+filter on the gradient signal.
+
+105
+00:04:29,600 --> 00:04:33,067
+Lookahead versions go one step further and
+evaluate the gradient where the velocity
+
+106
+00:04:33,067 --> 00:04:34,133
+is about to carry the weights.
+
+107
+00:04:35,400 --> 00:04:38,433
+On a quadratic bowl, momentum
+has an exact convergence rate.
+
+108
+00:04:38,800 --> 00:04:42,767
+Plain gradient descent contracts error by
+one minus two divided by kappa plus one,
+
+109
+00:04:42,867 --> 00:04:44,967
+which gets painfully close to
+one when the valley is narrow.
+
+110
+00:04:45,633 --> 00:04:47,633
+Momentum replaces kappa
+with its square root.
+
+111
+00:04:47,833 --> 00:04:49,633
+The factor subtracts one from that root,
+
+112
+00:04:49,767 --> 00:04:51,167
+then divides by the root plus one.
+
+113
+00:04:51,333 --> 00:04:54,100
+In effect, it takes the square
+root of the conditioning problem.
+
+114
+00:04:54,833 --> 00:04:56,033
+With a momentum weight beta,
+
+115
+00:04:56,367 --> 00:04:57,867
+the stability window also widens,
+
+116
+00:04:58,033 --> 00:05:00,433
+allowing step sizes up to two
+plus two beta instead of two.
+
+117
+00:05:00,833 --> 00:05:04,533
+That extra headroom lets momentum train
+deep and recurrent networks that the basic
+
+118
+00:05:04,533 --> 00:05:05,767
+update struggles to move at all.
+
+119
+00:05:07,533 --> 00:05:09,367
+Different parameters need
+different step sizes.
+
+120
+00:05:09,867 --> 00:05:12,967
+Adaptive methods give each weight
+its own scale from gradient history.
+
+121
+00:05:13,767 --> 00:05:17,467
+Ada grad divides each step by the square
+root of all squared gradients so far.
+
+122
+00:05:17,667 --> 00:05:19,000
+That helps sparse features,
+
+123
+00:05:19,200 --> 00:05:20,867
+but the rate decays until training stalls.
+
+124
+00:05:22,067 --> 00:05:25,700
+R M S Prop replaces the growing sum
+with a moving average of recent squared
+
+125
+00:05:25,700 --> 00:05:26,133
+gradients.
+
+126
+00:05:26,800 --> 00:05:29,367
+Adam adds momentum and
+variance for every parameter.
+
+127
+00:05:29,700 --> 00:05:30,867
+Because both start at zero,
+
+128
+00:05:31,133 --> 00:05:32,933
+Adam corrects their
+bias early in training.
+
+129
+00:05:32,933 --> 00:05:35,333
+Its default settings use
+a small learning rate,
+
+130
+00:05:35,433 --> 00:05:37,200
+beta one and beta two close to one,
+
+131
+00:05:37,300 --> 00:05:39,367
+and an epsilon of ten
+to the negative eighth.
+
+132
+00:05:40,667 --> 00:05:42,033
+Adam looks like a safe default,
+
+133
+00:05:42,233 --> 00:05:43,333
+but it hides two traps.
+
+134
+00:05:43,600 --> 00:05:44,800
+First, regularization.
+
+135
+00:05:45,433 --> 00:05:48,733
+Classic weight decay adds a small
+nudge toward zero to every update.
+
+136
+00:05:49,100 --> 00:05:50,933
+For plain stochastic gradient descent,
+
+137
+00:05:51,200 --> 00:05:54,000
+that nudge acts like a squared
+penalty scaled by the learning rate.
+
+138
+00:05:54,333 --> 00:05:57,533
+Under Adam, the adaptive denominator
+rescales that gradient term,
+
+139
+00:05:57,633 --> 00:05:59,000
+so decay is no longer pure.
+
+140
+00:05:59,800 --> 00:06:02,833
+Adam W decouples them, applying
+weight decay straight to the weights,
+
+141
+00:06:02,933 --> 00:06:04,167
+which often generalizes better.
+
+142
+00:06:04,667 --> 00:06:06,233
+Trap two is where training ends up.
+
+143
+00:06:06,633 --> 00:06:09,700
+Adaptive methods can converge
+faster yet land in a worse minimum.
+
+144
+00:06:10,000 --> 00:06:12,667
+On some problems, especially
+with careful regularization,
+
+145
+00:06:13,000 --> 00:06:15,033
+momentum reaches lower
+test error than Adam.
+
+146
+00:06:15,100 --> 00:06:17,467
+So choosing an optimizer
+is an empirical question,
+
+147
+00:06:17,633 --> 00:06:18,200
+not a reflex.
+
+148
+00:06:20,467 --> 00:06:21,700
+So when training plateaus,
+
+149
+00:06:21,800 --> 00:06:22,800
+ask four questions.
+
+150
+00:06:23,233 --> 00:06:25,600
+First, how badly
+conditioned is the valley,
+
+151
+00:06:25,767 --> 00:06:27,900
+and would momentum or a
+second order method help?
+
+152
+00:06:28,333 --> 00:06:30,400
+Second, is the learning rate too timid,
+
+153
+00:06:30,433 --> 00:06:32,467
+too aggressive, or in
+need of warmup and decay?
+
+154
+00:06:33,033 --> 00:06:35,933
+Third, is the gradient noise
+from my minibatch healthy,
+
+155
+00:06:36,100 --> 00:06:37,767
+and should the batch
+size scale in proportion?
+
+156
+00:06:38,433 --> 00:06:40,533
+Fourth, am I using adaptive scaling,
+
+157
+00:06:40,733 --> 00:06:42,367
+and is weight decay properly decoupled?
+
+158
+00:06:42,700 --> 00:06:45,800
+Those four questions explain almost
+every optimizer in modern use.
+
+159
+00:06:46,100 --> 00:06:47,700
+Name the problem, then pick the tool.
+
+160
+00:06:48,833 --> 00:06:50,300
+If this made gradient descent click,
+
+161
+00:06:50,467 --> 00:06:52,400
+hit like, subscribe to Spokio Studio,
+
+162
+00:06:52,767 --> 00:06:55,533
+and leave a comment about which
+optimizer you actually use.
+
+163
+00:06:55,933 --> 00:06:57,933
 Thanks for watching, and
 see you in the next one.

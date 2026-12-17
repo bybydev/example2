@@ -1,7 +1,30 @@
 RESULT: PASS
-Words: 64   Failed: 1 (1.56%)   Limit: 40 total, 25% per file
+Words: 1325   Failed: 15 (1.13%)   Limit: 40 total, 25% per file
 
-001.welcome-to-this.mp3: 0/13 failed   [large-v3 (0 failed)]
-002.here-is-the.mp3: 0/27 failed   [large-v3 (0 failed)]
-003.if-this-helped.mp3: 1/24 failed   [large-v3 (1 failed)]
-    word #7 "Spokio" @ 2.32s: heard "Spokeo"
+001.every-frontier-model.mp3: 0/99 failed   [large-v3 (0 failed)]
+002.start-with-a.mp3: 0/110 failed   [large-v3 (0 failed)]
+003.picture-a-quadratic.mp3: 0/115 failed   [large-v3 (0 failed)]
+004.the-learning-rate.mp3: 0/104 failed   [large-v3 (0 failed)]
+005.on-a-quadratic.mp3: 0/111 failed   [large-v3 (0 failed)]
+006.real-datasets-are.mp3: 1/109 failed   [large-v3 (1 failed)]
+    word #61 "candidate" @ 18.70s: heard "candidates"
+007.batching-is-a.mp3: 1/111 failed   [large-v3 (1 failed)]
+    word #87 "thousand" @ 24.84s: heard ",000"
+008.gradient-descent-has.mp3: 0/122 failed   [large-v3 (0 failed)]
+009.on-a-quadratic.mp3: 1/108 failed   [large-v3 (1 failed)]
+    word #17 "minus" @ 5.72s: not heard (timing estimated)
+    extra words heard, not in script: so
+010.different-parameters-need.mp3: 2/104 failed   [large-v3 (2 failed)]
+    word #59 "Adam" @ 19.28s: heard "Atom"
+    word #72 "Adam" @ 23.60s: heard "Atom"
+011.adam-looks-like.mp3: 8/115 failed   [large-v3 (8 failed)]
+    word #0 "Adam" @ 0.00s: heard "Atom"
+    word #20 "toward" @ 6.80s: heard "towards"
+    words #26-27 (2) "plain stochastic" @ 8.96s: heard "planes to cast a"
+    word #43 "Adam," @ 14.18s: heard "Atom,"
+    words #57-58 (2) "Adam W" @ 19.12s: heard "AtomW"
+    word #103 "Adam." @ 34.08s: heard "Atom."
+012.so-when-training.mp3: 1/85 failed   [large-v3 (1 failed)]
+    word #44 "from" @ 14.24s: heard "for"
+013.if-this-made.mp3: 1/32 failed   [large-v3 (1 failed)]
+    word #10 "Spokio" @ 3.02s: heard "Spokeo"

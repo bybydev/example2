@@ -1,0 +1,1239 @@
+{
+  "audio": "006.real-datasets-are.mp3",
+  "paragraph": 6,
+  "text": "Real datasets are too large to evaluate on every step. So instead of the full batch, we sample a minibatch and compute a stochastic gradient. Each minibatch gives a noisy estimate, because it sees only a slice of the data. Yet the noise is unbiased. Average over all possible minibatches, and the estimate equals the true gradient. Picture a cloud of candidate steps around the real descent arrow. More samples shrink the spread, because the standard error falls as the square root of the batch size. One hundred times more examples buys only ten times less noise. The result is a noisy walk that still points downhill on average.",
+  "transcript": "Real datasets are too large to evaluate on every step, so instead of the full batch, we sample a mini-batch and compute a stochastic gradient. Each mini-batch gives a noisy estimate because it sees only a slice of the data. Yet the noise is unbiased, average over all possible mini-batches, and the estimate equals the true gradient. Picture a cloud of candidates steps around the real descent arrow. More samples shrink the spread, because the standard error falls as the square root of the batch size. 100 times more examples buys only 10 times less noise. The result is a noisy walk that still points downhill on average.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 1
+    }
+  ],
+  "duration": 31.72,
+  "failed_words": 1,
+  "failures": [
+    {
+      "index": 61,
+      "word": "candidate",
+      "match": "approx",
+      "heard": "candidates",
+      "start": 18.7
+    }
+  ],
+  "extra_heard": [],
+  "words": [
+    {
+      "word": "Real",
+      "start": 0.0,
+      "end": 0.3,
+      "match": "exact"
+    },
+    {
+      "word": "datasets",
+      "start": 0.3,
+      "end": 0.62,
+      "match": "exact"
+    },
+    {
+      "word": "are",
+      "start": 0.62,
+      "end": 0.94,
+      "match": "exact"
+    },
+    {
+      "word": "too",
+      "start": 0.94,
+      "end": 1.12,
+      "match": "exact"
+    },
+    {
+      "word": "large",
+      "start": 1.12,
+      "end": 1.44,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 1.44,
+      "end": 1.64,
+      "match": "exact"
+    },
+    {
+      "word": "evaluate",
+      "start": 1.64,
+      "end": 2.02,
+      "match": "exact"
+    },
+    {
+      "word": "on",
+      "start": 2.02,
+      "end": 2.24,
+      "match": "exact"
+    },
+    {
+      "word": "every",
+      "start": 2.24,
+      "end": 2.44,
+      "match": "exact"
+    },
+    {
+      "word": "step.",
+      "start": 2.44,
+      "end": 2.76,
+      "match": "exact"
+    },
+    {
+      "word": "So",
+      "start": 2.94,
+      "end": 3.2,
+      "match": "exact"
+    },
+    {
+      "word": "instead",
+      "start": 3.2,
+      "end": 3.4,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 3.4,
+      "end": 3.58,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 3.58,
+      "end": 3.64,
+      "match": "exact"
+    },
+    {
+      "word": "full",
+      "start": 3.64,
+      "end": 3.84,
+      "match": "exact"
+    },
+    {
+      "word": "batch,",
+      "start": 3.84,
+      "end": 4.08,
+      "match": "exact"
+    },
+    {
+      "word": "we",
+      "start": 4.28,
+      "end": 4.42,
+      "match": "exact"
+    },
+    {
+      "word": "sample",
+      "start": 4.42,
+      "end": 4.76,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 4.76,
+      "end": 4.88,
+      "match": "exact"
+    },
+    {
+      "word": "minibatch",
+      "start": 4.88,
+      "end": 5.36,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 5.36,
+      "end": 5.54,
+      "match": "exact"
+    },
+    {
+      "word": "compute",
+      "start": 5.54,
+      "end": 5.8,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 5.8,
+      "end": 6.0,
+      "match": "exact"
+    },
+    {
+      "word": "stochastic",
+      "start": 6.0,
+      "end": 6.44,
+      "match": "exact"
+    },
+    {
+      "word": "gradient.",
+      "start": 6.44,
+      "end": 6.7,
+      "match": "exact"
+    },
+    {
+      "word": "Each",
+      "start": 7.12,
+      "end": 7.48,
+      "match": "exact"
+    },
+    {
+      "word": "minibatch",
+      "start": 7.48,
+      "end": 7.96,
+      "match": "exact"
+    },
+    {
+      "word": "gives",
+      "start": 7.96,
+      "end": 8.12,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 8.12,
+      "end": 8.28,
+      "match": "exact"
+    },
+    {
+      "word": "noisy",
+      "start": 8.28,
+      "end": 8.54,
+      "match": "exact"
+    },
+    {
+      "word": "estimate,",
+      "start": 8.54,
+      "end": 8.92,
+      "match": "exact"
+    },
+    {
+      "word": "because",
+      "start": 8.92,
+      "end": 9.42,
+      "match": "exact"
+    },
+    {
+      "word": "it",
+      "start": 9.42,
+      "end": 9.54,
+      "match": "exact"
+    },
+    {
+      "word": "sees",
+      "start": 9.54,
+      "end": 9.72,
+      "match": "exact"
+    },
+    {
+      "word": "only",
+      "start": 9.72,
+      "end": 9.92,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 9.92,
+      "end": 10.1,
+      "match": "exact"
+    },
+    {
+      "word": "slice",
+      "start": 10.1,
+      "end": 10.26,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 10.26,
+      "end": 10.44,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 10.44,
+      "end": 10.54,
+      "match": "exact"
+    },
+    {
+      "word": "data.",
+      "start": 10.54,
+      "end": 10.8,
+      "match": "exact"
+    },
+    {
+      "word": "Yet",
+      "start": 11.06,
+      "end": 11.38,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 11.38,
+      "end": 11.48,
+      "match": "exact"
+    },
+    {
+      "word": "noise",
+      "start": 11.48,
+      "end": 11.74,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 11.74,
+      "end": 11.94,
+      "match": "exact"
+    },
+    {
+      "word": "unbiased.",
+      "start": 11.94,
+      "end": 12.5,
+      "match": "exact"
+    },
+    {
+      "word": "Average",
+      "start": 12.62,
+      "end": 13.04,
+      "match": "exact"
+    },
+    {
+      "word": "over",
+      "start": 13.04,
+      "end": 13.34,
+      "match": "exact"
+    },
+    {
+      "word": "all",
+      "start": 13.34,
+      "end": 13.58,
+      "match": "exact"
+    },
+    {
+      "word": "possible",
+      "start": 13.58,
+      "end": 13.98,
+      "match": "exact"
+    },
+    {
+      "word": "minibatches,",
+      "start": 13.98,
+      "end": 14.7,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 14.72,
+      "end": 14.98,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 14.98,
+      "end": 15.08,
+      "match": "exact"
+    },
+    {
+      "word": "estimate",
+      "start": 15.08,
+      "end": 15.4,
+      "match": "exact"
+    },
+    {
+      "word": "equals",
+      "start": 15.4,
+      "end": 15.7,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 15.7,
+      "end": 15.94,
+      "match": "exact"
+    },
+    {
+      "word": "true",
+      "start": 15.94,
+      "end": 16.1,
+      "match": "exact"
+    },
+    {
+      "word": "gradient.",
+      "start": 16.1,
+      "end": 16.4,
+      "match": "exact"
+    },
+    {
+      "word": "Picture",
+      "start": 17.76,
+      "end": 18.24,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 18.24,
+      "end": 18.38,
+      "match": "exact"
+    },
+    {
+      "word": "cloud",
+      "start": 18.38,
+      "end": 18.56,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 18.56,
+      "end": 18.7,
+      "match": "exact"
+    },
+    {
+      "word": "candidate",
+      "start": 18.7,
+      "end": 18.98,
+      "match": "approx",
+      "heard": "candidates"
+    },
+    {
+      "word": "steps",
+      "start": 18.98,
+      "end": 19.26,
+      "match": "exact"
+    },
+    {
+      "word": "around",
+      "start": 19.26,
+      "end": 19.56,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 19.56,
+      "end": 19.8,
+      "match": "exact"
+    },
+    {
+      "word": "real",
+      "start": 19.8,
+      "end": 19.94,
+      "match": "exact"
+    },
+    {
+      "word": "descent",
+      "start": 19.94,
+      "end": 20.16,
+      "match": "exact"
+    },
+    {
+      "word": "arrow.",
+      "start": 20.16,
+      "end": 20.46,
+      "match": "exact"
+    },
+    {
+      "word": "More",
+      "start": 20.78,
+      "end": 21.24,
+      "match": "exact"
+    },
+    {
+      "word": "samples",
+      "start": 21.24,
+      "end": 21.58,
+      "match": "exact"
+    },
+    {
+      "word": "shrink",
+      "start": 21.58,
+      "end": 21.78,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 21.78,
+      "end": 21.94,
+      "match": "exact"
+    },
+    {
+      "word": "spread,",
+      "start": 21.94,
+      "end": 22.14,
+      "match": "exact"
+    },
+    {
+      "word": "because",
+      "start": 22.32,
+      "end": 22.7,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 22.7,
+      "end": 22.82,
+      "match": "exact"
+    },
+    {
+      "word": "standard",
+      "start": 22.82,
+      "end": 23.08,
+      "match": "exact"
+    },
+    {
+      "word": "error",
+      "start": 23.08,
+      "end": 23.3,
+      "match": "exact"
+    },
+    {
+      "word": "falls",
+      "start": 23.3,
+      "end": 23.62,
+      "match": "exact"
+    },
+    {
+      "word": "as",
+      "start": 23.62,
+      "end": 23.84,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 23.84,
+      "end": 23.98,
+      "match": "exact"
+    },
+    {
+      "word": "square",
+      "start": 23.98,
+      "end": 24.18,
+      "match": "exact"
+    },
+    {
+      "word": "root",
+      "start": 24.18,
+      "end": 24.38,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 24.38,
+      "end": 24.5,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 24.5,
+      "end": 24.56,
+      "match": "exact"
+    },
+    {
+      "word": "batch",
+      "start": 24.56,
+      "end": 24.72,
+      "match": "exact"
+    },
+    {
+      "word": "size.",
+      "start": 24.72,
+      "end": 24.98,
+      "match": "exact"
+    },
+    {
+      "word": "One",
+      "start": 25.34,
+      "end": 25.395,
+      "match": "exact"
+    },
+    {
+      "word": "hundred",
+      "start": 25.395,
+      "end": 25.78,
+      "match": "exact"
+    },
+    {
+      "word": "times",
+      "start": 25.78,
+      "end": 26.08,
+      "match": "exact"
+    },
+    {
+      "word": "more",
+      "start": 26.08,
+      "end": 26.34,
+      "match": "exact"
+    },
+    {
+      "word": "examples",
+      "start": 26.34,
+      "end": 26.74,
+      "match": "exact"
+    },
+    {
+      "word": "buys",
+      "start": 26.74,
+      "end": 26.98,
+      "match": "exact"
+    },
+    {
+      "word": "only",
+      "start": 26.98,
+      "end": 27.16,
+      "match": "exact"
+    },
+    {
+      "word": "ten",
+      "start": 27.16,
+      "end": 27.42,
+      "match": "exact"
+    },
+    {
+      "word": "times",
+      "start": 27.42,
+      "end": 27.62,
+      "match": "exact"
+    },
+    {
+      "word": "less",
+      "start": 27.62,
+      "end": 27.88,
+      "match": "exact"
+    },
+    {
+      "word": "noise.",
+      "start": 27.88,
+      "end": 28.18,
+      "match": "exact"
+    },
+    {
+      "word": "The",
+      "start": 28.18,
+      "end": 28.76,
+      "match": "exact"
+    },
+    {
+      "word": "result",
+      "start": 28.76,
+      "end": 29.06,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 29.06,
+      "end": 29.24,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 29.24,
+      "end": 29.34,
+      "match": "exact"
+    },
+    {
+      "word": "noisy",
+      "start": 29.34,
+      "end": 29.56,
+      "match": "exact"
+    },
+    {
+      "word": "walk",
+      "start": 29.56,
+      "end": 29.8,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 29.8,
+      "end": 30.04,
+      "match": "exact"
+    },
+    {
+      "word": "still",
+      "start": 30.04,
+      "end": 30.22,
+      "match": "exact"
+    },
+    {
+      "word": "points",
+      "start": 30.22,
+      "end": 30.46,
+      "match": "exact"
+    },
+    {
+      "word": "downhill",
+      "start": 30.46,
+      "end": 30.78,
+      "match": "exact"
+    },
+    {
+      "word": "on",
+      "start": 30.78,
+      "end": 31.02,
+      "match": "exact"
+    },
+    {
+      "word": "average.",
+      "start": 31.02,
+      "end": 31.24,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "Real",
+      "start": 0.0,
+      "end": 0.3
+    },
+    {
+      "word": "datasets",
+      "start": 0.3,
+      "end": 0.62
+    },
+    {
+      "word": "are",
+      "start": 0.62,
+      "end": 0.94
+    },
+    {
+      "word": "too",
+      "start": 0.94,
+      "end": 1.12
+    },
+    {
+      "word": "large",
+      "start": 1.12,
+      "end": 1.44
+    },
+    {
+      "word": "to",
+      "start": 1.44,
+      "end": 1.64
+    },
+    {
+      "word": "evaluate",
+      "start": 1.64,
+      "end": 2.02
+    },
+    {
+      "word": "on",
+      "start": 2.02,
+      "end": 2.24
+    },
+    {
+      "word": "every",
+      "start": 2.24,
+      "end": 2.44
+    },
+    {
+      "word": "step,",
+      "start": 2.44,
+      "end": 2.76
+    },
+    {
+      "word": "so",
+      "start": 2.94,
+      "end": 3.2
+    },
+    {
+      "word": "instead",
+      "start": 3.2,
+      "end": 3.4
+    },
+    {
+      "word": "of",
+      "start": 3.4,
+      "end": 3.58
+    },
+    {
+      "word": "the",
+      "start": 3.58,
+      "end": 3.64
+    },
+    {
+      "word": "full",
+      "start": 3.64,
+      "end": 3.84
+    },
+    {
+      "word": "batch,",
+      "start": 3.84,
+      "end": 4.08
+    },
+    {
+      "word": "we",
+      "start": 4.28,
+      "end": 4.42
+    },
+    {
+      "word": "sample",
+      "start": 4.42,
+      "end": 4.76
+    },
+    {
+      "word": "a",
+      "start": 4.76,
+      "end": 4.88
+    },
+    {
+      "word": "mini",
+      "start": 4.88,
+      "end": 5.06
+    },
+    {
+      "word": "-batch",
+      "start": 5.06,
+      "end": 5.36
+    },
+    {
+      "word": "and",
+      "start": 5.36,
+      "end": 5.54
+    },
+    {
+      "word": "compute",
+      "start": 5.54,
+      "end": 5.8
+    },
+    {
+      "word": "a",
+      "start": 5.8,
+      "end": 6.0
+    },
+    {
+      "word": "stochastic",
+      "start": 6.0,
+      "end": 6.44
+    },
+    {
+      "word": "gradient.",
+      "start": 6.44,
+      "end": 6.7
+    },
+    {
+      "word": "Each",
+      "start": 7.12,
+      "end": 7.48
+    },
+    {
+      "word": "mini",
+      "start": 7.48,
+      "end": 7.7
+    },
+    {
+      "word": "-batch",
+      "start": 7.7,
+      "end": 7.96
+    },
+    {
+      "word": "gives",
+      "start": 7.96,
+      "end": 8.12
+    },
+    {
+      "word": "a",
+      "start": 8.12,
+      "end": 8.28
+    },
+    {
+      "word": "noisy",
+      "start": 8.28,
+      "end": 8.54
+    },
+    {
+      "word": "estimate",
+      "start": 8.54,
+      "end": 8.92
+    },
+    {
+      "word": "because",
+      "start": 8.92,
+      "end": 9.42
+    },
+    {
+      "word": "it",
+      "start": 9.42,
+      "end": 9.54
+    },
+    {
+      "word": "sees",
+      "start": 9.54,
+      "end": 9.72
+    },
+    {
+      "word": "only",
+      "start": 9.72,
+      "end": 9.92
+    },
+    {
+      "word": "a",
+      "start": 9.92,
+      "end": 10.1
+    },
+    {
+      "word": "slice",
+      "start": 10.1,
+      "end": 10.26
+    },
+    {
+      "word": "of",
+      "start": 10.26,
+      "end": 10.44
+    },
+    {
+      "word": "the",
+      "start": 10.44,
+      "end": 10.54
+    },
+    {
+      "word": "data.",
+      "start": 10.54,
+      "end": 10.8
+    },
+    {
+      "word": "Yet",
+      "start": 11.06,
+      "end": 11.38
+    },
+    {
+      "word": "the",
+      "start": 11.38,
+      "end": 11.48
+    },
+    {
+      "word": "noise",
+      "start": 11.48,
+      "end": 11.74
+    },
+    {
+      "word": "is",
+      "start": 11.74,
+      "end": 11.94
+    },
+    {
+      "word": "unbiased,",
+      "start": 11.94,
+      "end": 12.5
+    },
+    {
+      "word": "average",
+      "start": 12.62,
+      "end": 13.04
+    },
+    {
+      "word": "over",
+      "start": 13.04,
+      "end": 13.34
+    },
+    {
+      "word": "all",
+      "start": 13.34,
+      "end": 13.58
+    },
+    {
+      "word": "possible",
+      "start": 13.58,
+      "end": 13.98
+    },
+    {
+      "word": "mini",
+      "start": 13.98,
+      "end": 14.22
+    },
+    {
+      "word": "-batches,",
+      "start": 14.22,
+      "end": 14.7
+    },
+    {
+      "word": "and",
+      "start": 14.72,
+      "end": 14.98
+    },
+    {
+      "word": "the",
+      "start": 14.98,
+      "end": 15.08
+    },
+    {
+      "word": "estimate",
+      "start": 15.08,
+      "end": 15.4
+    },
+    {
+      "word": "equals",
+      "start": 15.4,
+      "end": 15.7
+    },
+    {
+      "word": "the",
+      "start": 15.7,
+      "end": 15.94
+    },
+    {
+      "word": "true",
+      "start": 15.94,
+      "end": 16.1
+    },
+    {
+      "word": "gradient.",
+      "start": 16.1,
+      "end": 16.4
+    },
+    {
+      "word": "Picture",
+      "start": 17.76,
+      "end": 18.24
+    },
+    {
+      "word": "a",
+      "start": 18.24,
+      "end": 18.38
+    },
+    {
+      "word": "cloud",
+      "start": 18.38,
+      "end": 18.56
+    },
+    {
+      "word": "of",
+      "start": 18.56,
+      "end": 18.7
+    },
+    {
+      "word": "candidates",
+      "start": 18.7,
+      "end": 18.98
+    },
+    {
+      "word": "steps",
+      "start": 18.98,
+      "end": 19.26
+    },
+    {
+      "word": "around",
+      "start": 19.26,
+      "end": 19.56
+    },
+    {
+      "word": "the",
+      "start": 19.56,
+      "end": 19.8
+    },
+    {
+      "word": "real",
+      "start": 19.8,
+      "end": 19.94
+    },
+    {
+      "word": "descent",
+      "start": 19.94,
+      "end": 20.16
+    },
+    {
+      "word": "arrow.",
+      "start": 20.16,
+      "end": 20.46
+    },
+    {
+      "word": "More",
+      "start": 20.78,
+      "end": 21.24
+    },
+    {
+      "word": "samples",
+      "start": 21.24,
+      "end": 21.58
+    },
+    {
+      "word": "shrink",
+      "start": 21.58,
+      "end": 21.78
+    },
+    {
+      "word": "the",
+      "start": 21.78,
+      "end": 21.94
+    },
+    {
+      "word": "spread,",
+      "start": 21.94,
+      "end": 22.14
+    },
+    {
+      "word": "because",
+      "start": 22.32,
+      "end": 22.7
+    },
+    {
+      "word": "the",
+      "start": 22.7,
+      "end": 22.82
+    },
+    {
+      "word": "standard",
+      "start": 22.82,
+      "end": 23.08
+    },
+    {
+      "word": "error",
+      "start": 23.08,
+      "end": 23.3
+    },
+    {
+      "word": "falls",
+      "start": 23.3,
+      "end": 23.62
+    },
+    {
+      "word": "as",
+      "start": 23.62,
+      "end": 23.84
+    },
+    {
+      "word": "the",
+      "start": 23.84,
+      "end": 23.98
+    },
+    {
+      "word": "square",
+      "start": 23.98,
+      "end": 24.18
+    },
+    {
+      "word": "root",
+      "start": 24.18,
+      "end": 24.38
+    },
+    {
+      "word": "of",
+      "start": 24.38,
+      "end": 24.5
+    },
+    {
+      "word": "the",
+      "start": 24.5,
+      "end": 24.56
+    },
+    {
+      "word": "batch",
+      "start": 24.56,
+      "end": 24.72
+    },
+    {
+      "word": "size.",
+      "start": 24.72,
+      "end": 24.98
+    },
+    {
+      "word": "100",
+      "start": 25.34,
+      "end": 25.78
+    },
+    {
+      "word": "times",
+      "start": 25.78,
+      "end": 26.08
+    },
+    {
+      "word": "more",
+      "start": 26.08,
+      "end": 26.34
+    },
+    {
+      "word": "examples",
+      "start": 26.34,
+      "end": 26.74
+    },
+    {
+      "word": "buys",
+      "start": 26.74,
+      "end": 26.98
+    },
+    {
+      "word": "only",
+      "start": 26.98,
+      "end": 27.16
+    },
+    {
+      "word": "10",
+      "start": 27.16,
+      "end": 27.42
+    },
+    {
+      "word": "times",
+      "start": 27.42,
+      "end": 27.62
+    },
+    {
+      "word": "less",
+      "start": 27.62,
+      "end": 27.88
+    },
+    {
+      "word": "noise.",
+      "start": 27.88,
+      "end": 28.18
+    },
+    {
+      "word": "The",
+      "start": 28.18,
+      "end": 28.76
+    },
+    {
+      "word": "result",
+      "start": 28.76,
+      "end": 29.06
+    },
+    {
+      "word": "is",
+      "start": 29.06,
+      "end": 29.24
+    },
+    {
+      "word": "a",
+      "start": 29.24,
+      "end": 29.34
+    },
+    {
+      "word": "noisy",
+      "start": 29.34,
+      "end": 29.56
+    },
+    {
+      "word": "walk",
+      "start": 29.56,
+      "end": 29.8
+    },
+    {
+      "word": "that",
+      "start": 29.8,
+      "end": 30.04
+    },
+    {
+      "word": "still",
+      "start": 30.04,
+      "end": 30.22
+    },
+    {
+      "word": "points",
+      "start": 30.22,
+      "end": 30.46
+    },
+    {
+      "word": "downhill",
+      "start": 30.46,
+      "end": 30.78
+    },
+    {
+      "word": "on",
+      "start": 30.78,
+      "end": 31.02
+    },
+    {
+      "word": "average.",
+      "start": 31.02,
+      "end": 31.24
+    }
+  ]
+}

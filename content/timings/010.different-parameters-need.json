@@ -1,0 +1,1162 @@
+{
+  "audio": "010.different-parameters-need.mp3",
+  "paragraph": 10,
+  "text": "Different parameters need different step sizes. Adaptive methods give each weight its own scale from gradient history. Ada grad divides each step by the square root of all squared gradients so far. That helps sparse features, but the rate decays until training stalls. R M S Prop replaces the growing sum with a moving average of recent squared gradients. Adam adds momentum and variance for every parameter. Because both start at zero, Adam corrects their bias early in training. Its default settings use a small learning rate, beta one and beta two close to one, and an epsilon of ten to the negative eighth.",
+  "transcript": "Different parameters need different step sizes. Adaptive methods give each weight its own scale from gradient history. AdaGrad divides each step by the square root of all squared gradients so far. That helps sparse features, but the rate decays until training stalls. RMSProp replaces the growing sum with a moving average of recent squared gradients. Atom adds momentum and variance for every parameter. Because both start at 0, Atom corrects their bias early in training. Its default settings use a small learning rate, beta 1 and beta 2 close to 1, and an epsilon of 10 to the negative eighth.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 2
+    }
+  ],
+  "duration": 32.32,
+  "failed_words": 2,
+  "failures": [
+    {
+      "index": 59,
+      "word": "Adam",
+      "match": "approx",
+      "heard": "Atom",
+      "start": 19.28
+    },
+    {
+      "index": 72,
+      "word": "Adam",
+      "match": "approx",
+      "heard": "Atom",
+      "start": 23.6
+    }
+  ],
+  "extra_heard": [],
+  "words": [
+    {
+      "word": "Different",
+      "start": 0.0,
+      "end": 0.34,
+      "match": "exact"
+    },
+    {
+      "word": "parameters",
+      "start": 0.34,
+      "end": 0.76,
+      "match": "exact"
+    },
+    {
+      "word": "need",
+      "start": 0.76,
+      "end": 1.08,
+      "match": "exact"
+    },
+    {
+      "word": "different",
+      "start": 1.08,
+      "end": 1.38,
+      "match": "exact"
+    },
+    {
+      "word": "step",
+      "start": 1.38,
+      "end": 1.58,
+      "match": "exact"
+    },
+    {
+      "word": "sizes.",
+      "start": 1.58,
+      "end": 1.84,
+      "match": "exact"
+    },
+    {
+      "word": "Adaptive",
+      "start": 2.34,
+      "end": 2.9,
+      "match": "exact"
+    },
+    {
+      "word": "methods",
+      "start": 2.9,
+      "end": 3.08,
+      "match": "exact"
+    },
+    {
+      "word": "give",
+      "start": 3.08,
+      "end": 3.46,
+      "match": "exact"
+    },
+    {
+      "word": "each",
+      "start": 3.46,
+      "end": 3.7,
+      "match": "exact"
+    },
+    {
+      "word": "weight",
+      "start": 3.7,
+      "end": 3.98,
+      "match": "exact"
+    },
+    {
+      "word": "its",
+      "start": 3.98,
+      "end": 4.14,
+      "match": "exact"
+    },
+    {
+      "word": "own",
+      "start": 4.14,
+      "end": 4.28,
+      "match": "exact"
+    },
+    {
+      "word": "scale",
+      "start": 4.28,
+      "end": 4.6,
+      "match": "exact"
+    },
+    {
+      "word": "from",
+      "start": 4.6,
+      "end": 4.84,
+      "match": "exact"
+    },
+    {
+      "word": "gradient",
+      "start": 4.84,
+      "end": 5.14,
+      "match": "exact"
+    },
+    {
+      "word": "history.",
+      "start": 5.14,
+      "end": 5.44,
+      "match": "exact"
+    },
+    {
+      "word": "Ada",
+      "start": 6.22,
+      "end": 6.426,
+      "match": "exact"
+    },
+    {
+      "word": "grad",
+      "start": 6.426,
+      "end": 6.7,
+      "match": "exact"
+    },
+    {
+      "word": "divides",
+      "start": 6.7,
+      "end": 6.98,
+      "match": "exact"
+    },
+    {
+      "word": "each",
+      "start": 6.98,
+      "end": 7.4,
+      "match": "exact"
+    },
+    {
+      "word": "step",
+      "start": 7.4,
+      "end": 7.62,
+      "match": "exact"
+    },
+    {
+      "word": "by",
+      "start": 7.62,
+      "end": 7.84,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 7.84,
+      "end": 7.96,
+      "match": "exact"
+    },
+    {
+      "word": "square",
+      "start": 7.96,
+      "end": 8.2,
+      "match": "exact"
+    },
+    {
+      "word": "root",
+      "start": 8.2,
+      "end": 8.44,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 8.44,
+      "end": 8.64,
+      "match": "exact"
+    },
+    {
+      "word": "all",
+      "start": 8.64,
+      "end": 8.8,
+      "match": "exact"
+    },
+    {
+      "word": "squared",
+      "start": 8.8,
+      "end": 9.1,
+      "match": "exact"
+    },
+    {
+      "word": "gradients",
+      "start": 9.1,
+      "end": 9.52,
+      "match": "exact"
+    },
+    {
+      "word": "so",
+      "start": 9.52,
+      "end": 9.68,
+      "match": "exact"
+    },
+    {
+      "word": "far.",
+      "start": 9.68,
+      "end": 9.92,
+      "match": "exact"
+    },
+    {
+      "word": "That",
+      "start": 10.14,
+      "end": 10.62,
+      "match": "exact"
+    },
+    {
+      "word": "helps",
+      "start": 10.62,
+      "end": 10.9,
+      "match": "exact"
+    },
+    {
+      "word": "sparse",
+      "start": 10.9,
+      "end": 11.18,
+      "match": "exact"
+    },
+    {
+      "word": "features,",
+      "start": 11.18,
+      "end": 11.46,
+      "match": "exact"
+    },
+    {
+      "word": "but",
+      "start": 11.68,
+      "end": 11.82,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 11.82,
+      "end": 11.94,
+      "match": "exact"
+    },
+    {
+      "word": "rate",
+      "start": 11.94,
+      "end": 12.1,
+      "match": "exact"
+    },
+    {
+      "word": "decays",
+      "start": 12.1,
+      "end": 12.5,
+      "match": "exact"
+    },
+    {
+      "word": "until",
+      "start": 12.5,
+      "end": 12.74,
+      "match": "exact"
+    },
+    {
+      "word": "training",
+      "start": 12.74,
+      "end": 13.08,
+      "match": "exact"
+    },
+    {
+      "word": "stalls.",
+      "start": 13.08,
+      "end": 13.32,
+      "match": "exact"
+    },
+    {
+      "word": "R",
+      "start": 14.54,
+      "end": 14.62,
+      "match": "exact"
+    },
+    {
+      "word": "M",
+      "start": 14.62,
+      "end": 14.7,
+      "match": "exact"
+    },
+    {
+      "word": "S",
+      "start": 14.7,
+      "end": 14.78,
+      "match": "exact"
+    },
+    {
+      "word": "Prop",
+      "start": 14.78,
+      "end": 15.1,
+      "match": "exact"
+    },
+    {
+      "word": "replaces",
+      "start": 15.1,
+      "end": 15.56,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 15.56,
+      "end": 15.86,
+      "match": "exact"
+    },
+    {
+      "word": "growing",
+      "start": 15.86,
+      "end": 16.06,
+      "match": "exact"
+    },
+    {
+      "word": "sum",
+      "start": 16.06,
+      "end": 16.36,
+      "match": "exact"
+    },
+    {
+      "word": "with",
+      "start": 16.36,
+      "end": 16.72,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 16.72,
+      "end": 16.8,
+      "match": "exact"
+    },
+    {
+      "word": "moving",
+      "start": 16.8,
+      "end": 17.04,
+      "match": "exact"
+    },
+    {
+      "word": "average",
+      "start": 17.04,
+      "end": 17.3,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 17.3,
+      "end": 17.64,
+      "match": "exact"
+    },
+    {
+      "word": "recent",
+      "start": 17.64,
+      "end": 17.88,
+      "match": "exact"
+    },
+    {
+      "word": "squared",
+      "start": 17.88,
+      "end": 18.16,
+      "match": "exact"
+    },
+    {
+      "word": "gradients.",
+      "start": 18.16,
+      "end": 18.6,
+      "match": "exact"
+    },
+    {
+      "word": "Adam",
+      "start": 19.28,
+      "end": 19.84,
+      "match": "approx",
+      "heard": "Atom"
+    },
+    {
+      "word": "adds",
+      "start": 19.84,
+      "end": 20.0,
+      "match": "exact"
+    },
+    {
+      "word": "momentum",
+      "start": 20.0,
+      "end": 20.5,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 20.5,
+      "end": 20.74,
+      "match": "exact"
+    },
+    {
+      "word": "variance",
+      "start": 20.74,
+      "end": 21.1,
+      "match": "exact"
+    },
+    {
+      "word": "for",
+      "start": 21.1,
+      "end": 21.3,
+      "match": "exact"
+    },
+    {
+      "word": "every",
+      "start": 21.3,
+      "end": 21.46,
+      "match": "exact"
+    },
+    {
+      "word": "parameter.",
+      "start": 21.46,
+      "end": 21.84,
+      "match": "exact"
+    },
+    {
+      "word": "Because",
+      "start": 22.18,
+      "end": 22.52,
+      "match": "exact"
+    },
+    {
+      "word": "both",
+      "start": 22.52,
+      "end": 22.8,
+      "match": "exact"
+    },
+    {
+      "word": "start",
+      "start": 22.8,
+      "end": 23.02,
+      "match": "exact"
+    },
+    {
+      "word": "at",
+      "start": 23.02,
+      "end": 23.16,
+      "match": "exact"
+    },
+    {
+      "word": "zero,",
+      "start": 23.16,
+      "end": 23.32,
+      "match": "exact"
+    },
+    {
+      "word": "Adam",
+      "start": 23.6,
+      "end": 24.0,
+      "match": "approx",
+      "heard": "Atom"
+    },
+    {
+      "word": "corrects",
+      "start": 24.0,
+      "end": 24.36,
+      "match": "exact"
+    },
+    {
+      "word": "their",
+      "start": 24.36,
+      "end": 24.44,
+      "match": "exact"
+    },
+    {
+      "word": "bias",
+      "start": 24.44,
+      "end": 24.7,
+      "match": "exact"
+    },
+    {
+      "word": "early",
+      "start": 24.7,
+      "end": 25.0,
+      "match": "exact"
+    },
+    {
+      "word": "in",
+      "start": 25.0,
+      "end": 25.14,
+      "match": "exact"
+    },
+    {
+      "word": "training.",
+      "start": 25.14,
+      "end": 25.4,
+      "match": "exact"
+    },
+    {
+      "word": "Its",
+      "start": 25.4,
+      "end": 26.02,
+      "match": "exact"
+    },
+    {
+      "word": "default",
+      "start": 26.02,
+      "end": 26.38,
+      "match": "exact"
+    },
+    {
+      "word": "settings",
+      "start": 26.38,
+      "end": 26.72,
+      "match": "exact"
+    },
+    {
+      "word": "use",
+      "start": 26.72,
+      "end": 26.98,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 26.98,
+      "end": 27.1,
+      "match": "exact"
+    },
+    {
+      "word": "small",
+      "start": 27.1,
+      "end": 27.3,
+      "match": "exact"
+    },
+    {
+      "word": "learning",
+      "start": 27.3,
+      "end": 27.52,
+      "match": "exact"
+    },
+    {
+      "word": "rate,",
+      "start": 27.52,
+      "end": 27.8,
+      "match": "exact"
+    },
+    {
+      "word": "beta",
+      "start": 27.9,
+      "end": 28.14,
+      "match": "exact"
+    },
+    {
+      "word": "one",
+      "start": 28.14,
+      "end": 28.32,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 28.32,
+      "end": 28.66,
+      "match": "exact"
+    },
+    {
+      "word": "beta",
+      "start": 28.66,
+      "end": 28.84,
+      "match": "exact"
+    },
+    {
+      "word": "two",
+      "start": 28.84,
+      "end": 29.06,
+      "match": "exact"
+    },
+    {
+      "word": "close",
+      "start": 29.06,
+      "end": 29.34,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 29.34,
+      "end": 29.52,
+      "match": "exact"
+    },
+    {
+      "word": "one,",
+      "start": 29.52,
+      "end": 29.68,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 29.78,
+      "end": 30.26,
+      "match": "exact"
+    },
+    {
+      "word": "an",
+      "start": 30.26,
+      "end": 30.36,
+      "match": "exact"
+    },
+    {
+      "word": "epsilon",
+      "start": 30.36,
+      "end": 30.56,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 30.56,
+      "end": 30.9,
+      "match": "exact"
+    },
+    {
+      "word": "ten",
+      "start": 30.9,
+      "end": 31.08,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 31.08,
+      "end": 31.28,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 31.28,
+      "end": 31.36,
+      "match": "exact"
+    },
+    {
+      "word": "negative",
+      "start": 31.36,
+      "end": 31.54,
+      "match": "exact"
+    },
+    {
+      "word": "eighth.",
+      "start": 31.54,
+      "end": 31.84,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "Different",
+      "start": 0.0,
+      "end": 0.34
+    },
+    {
+      "word": "parameters",
+      "start": 0.34,
+      "end": 0.76
+    },
+    {
+      "word": "need",
+      "start": 0.76,
+      "end": 1.08
+    },
+    {
+      "word": "different",
+      "start": 1.08,
+      "end": 1.38
+    },
+    {
+      "word": "step",
+      "start": 1.38,
+      "end": 1.58
+    },
+    {
+      "word": "sizes.",
+      "start": 1.58,
+      "end": 1.84
+    },
+    {
+      "word": "Adaptive",
+      "start": 2.34,
+      "end": 2.9
+    },
+    {
+      "word": "methods",
+      "start": 2.9,
+      "end": 3.08
+    },
+    {
+      "word": "give",
+      "start": 3.08,
+      "end": 3.46
+    },
+    {
+      "word": "each",
+      "start": 3.46,
+      "end": 3.7
+    },
+    {
+      "word": "weight",
+      "start": 3.7,
+      "end": 3.98
+    },
+    {
+      "word": "its",
+      "start": 3.98,
+      "end": 4.14
+    },
+    {
+      "word": "own",
+      "start": 4.14,
+      "end": 4.28
+    },
+    {
+      "word": "scale",
+      "start": 4.28,
+      "end": 4.6
+    },
+    {
+      "word": "from",
+      "start": 4.6,
+      "end": 4.84
+    },
+    {
+      "word": "gradient",
+      "start": 4.84,
+      "end": 5.14
+    },
+    {
+      "word": "history.",
+      "start": 5.14,
+      "end": 5.44
+    },
+    {
+      "word": "AdaGrad",
+      "start": 6.22,
+      "end": 6.7
+    },
+    {
+      "word": "divides",
+      "start": 6.7,
+      "end": 6.98
+    },
+    {
+      "word": "each",
+      "start": 6.98,
+      "end": 7.4
+    },
+    {
+      "word": "step",
+      "start": 7.4,
+      "end": 7.62
+    },
+    {
+      "word": "by",
+      "start": 7.62,
+      "end": 7.84
+    },
+    {
+      "word": "the",
+      "start": 7.84,
+      "end": 7.96
+    },
+    {
+      "word": "square",
+      "start": 7.96,
+      "end": 8.2
+    },
+    {
+      "word": "root",
+      "start": 8.2,
+      "end": 8.44
+    },
+    {
+      "word": "of",
+      "start": 8.44,
+      "end": 8.64
+    },
+    {
+      "word": "all",
+      "start": 8.64,
+      "end": 8.8
+    },
+    {
+      "word": "squared",
+      "start": 8.8,
+      "end": 9.1
+    },
+    {
+      "word": "gradients",
+      "start": 9.1,
+      "end": 9.52
+    },
+    {
+      "word": "so",
+      "start": 9.52,
+      "end": 9.68
+    },
+    {
+      "word": "far.",
+      "start": 9.68,
+      "end": 9.92
+    },
+    {
+      "word": "That",
+      "start": 10.14,
+      "end": 10.62
+    },
+    {
+      "word": "helps",
+      "start": 10.62,
+      "end": 10.9
+    },
+    {
+      "word": "sparse",
+      "start": 10.9,
+      "end": 11.18
+    },
+    {
+      "word": "features,",
+      "start": 11.18,
+      "end": 11.46
+    },
+    {
+      "word": "but",
+      "start": 11.68,
+      "end": 11.82
+    },
+    {
+      "word": "the",
+      "start": 11.82,
+      "end": 11.94
+    },
+    {
+      "word": "rate",
+      "start": 11.94,
+      "end": 12.1
+    },
+    {
+      "word": "decays",
+      "start": 12.1,
+      "end": 12.5
+    },
+    {
+      "word": "until",
+      "start": 12.5,
+      "end": 12.74
+    },
+    {
+      "word": "training",
+      "start": 12.74,
+      "end": 13.08
+    },
+    {
+      "word": "stalls.",
+      "start": 13.08,
+      "end": 13.32
+    },
+    {
+      "word": "RMSProp",
+      "start": 14.54,
+      "end": 15.1
+    },
+    {
+      "word": "replaces",
+      "start": 15.1,
+      "end": 15.56
+    },
+    {
+      "word": "the",
+      "start": 15.56,
+      "end": 15.86
+    },
+    {
+      "word": "growing",
+      "start": 15.86,
+      "end": 16.06
+    },
+    {
+      "word": "sum",
+      "start": 16.06,
+      "end": 16.36
+    },
+    {
+      "word": "with",
+      "start": 16.36,
+      "end": 16.72
+    },
+    {
+      "word": "a",
+      "start": 16.72,
+      "end": 16.8
+    },
+    {
+      "word": "moving",
+      "start": 16.8,
+      "end": 17.04
+    },
+    {
+      "word": "average",
+      "start": 17.04,
+      "end": 17.3
+    },
+    {
+      "word": "of",
+      "start": 17.3,
+      "end": 17.64
+    },
+    {
+      "word": "recent",
+      "start": 17.64,
+      "end": 17.88
+    },
+    {
+      "word": "squared",
+      "start": 17.88,
+      "end": 18.16
+    },
+    {
+      "word": "gradients.",
+      "start": 18.16,
+      "end": 18.6
+    },
+    {
+      "word": "Atom",
+      "start": 19.28,
+      "end": 19.84
+    },
+    {
+      "word": "adds",
+      "start": 19.84,
+      "end": 20.0
+    },
+    {
+      "word": "momentum",
+      "start": 20.0,
+      "end": 20.5
+    },
+    {
+      "word": "and",
+      "start": 20.5,
+      "end": 20.74
+    },
+    {
+      "word": "variance",
+      "start": 20.74,
+      "end": 21.1
+    },
+    {
+      "word": "for",
+      "start": 21.1,
+      "end": 21.3
+    },
+    {
+      "word": "every",
+      "start": 21.3,
+      "end": 21.46
+    },
+    {
+      "word": "parameter.",
+      "start": 21.46,
+      "end": 21.84
+    },
+    {
+      "word": "Because",
+      "start": 22.18,
+      "end": 22.52
+    },
+    {
+      "word": "both",
+      "start": 22.52,
+      "end": 22.8
+    },
+    {
+      "word": "start",
+      "start": 22.8,
+      "end": 23.02
+    },
+    {
+      "word": "at",
+      "start": 23.02,
+      "end": 23.16
+    },
+    {
+      "word": "0,",
+      "start": 23.16,
+      "end": 23.32
+    },
+    {
+      "word": "Atom",
+      "start": 23.6,
+      "end": 24.0
+    },
+    {
+      "word": "corrects",
+      "start": 24.0,
+      "end": 24.36
+    },
+    {
+      "word": "their",
+      "start": 24.36,
+      "end": 24.44
+    },
+    {
+      "word": "bias",
+      "start": 24.44,
+      "end": 24.7
+    },
+    {
+      "word": "early",
+      "start": 24.7,
+      "end": 25.0
+    },
+    {
+      "word": "in",
+      "start": 25.0,
+      "end": 25.14
+    },
+    {
+      "word": "training.",
+      "start": 25.14,
+      "end": 25.4
+    },
+    {
+      "word": "Its",
+      "start": 25.4,
+      "end": 26.02
+    },
+    {
+      "word": "default",
+      "start": 26.02,
+      "end": 26.38
+    },
+    {
+      "word": "settings",
+      "start": 26.38,
+      "end": 26.72
+    },
+    {
+      "word": "use",
+      "start": 26.72,
+      "end": 26.98
+    },
+    {
+      "word": "a",
+      "start": 26.98,
+      "end": 27.1
+    },
+    {
+      "word": "small",
+      "start": 27.1,
+      "end": 27.3
+    },
+    {
+      "word": "learning",
+      "start": 27.3,
+      "end": 27.52
+    },
+    {
+      "word": "rate,",
+      "start": 27.52,
+      "end": 27.8
+    },
+    {
+      "word": "beta",
+      "start": 27.9,
+      "end": 28.14
+    },
+    {
+      "word": "1",
+      "start": 28.14,
+      "end": 28.32
+    },
+    {
+      "word": "and",
+      "start": 28.32,
+      "end": 28.66
+    },
+    {
+      "word": "beta",
+      "start": 28.66,
+      "end": 28.84
+    },
+    {
+      "word": "2",
+      "start": 28.84,
+      "end": 29.06
+    },
+    {
+      "word": "close",
+      "start": 29.06,
+      "end": 29.34
+    },
+    {
+      "word": "to",
+      "start": 29.34,
+      "end": 29.52
+    },
+    {
+      "word": "1,",
+      "start": 29.52,
+      "end": 29.68
+    },
+    {
+      "word": "and",
+      "start": 29.78,
+      "end": 30.26
+    },
+    {
+      "word": "an",
+      "start": 30.26,
+      "end": 30.36
+    },
+    {
+      "word": "epsilon",
+      "start": 30.36,
+      "end": 30.56
+    },
+    {
+      "word": "of",
+      "start": 30.56,
+      "end": 30.9
+    },
+    {
+      "word": "10",
+      "start": 30.9,
+      "end": 31.08
+    },
+    {
+      "word": "to",
+      "start": 31.08,
+      "end": 31.28
+    },
+    {
+      "word": "the",
+      "start": 31.28,
+      "end": 31.36
+    },
+    {
+      "word": "negative",
+      "start": 31.36,
+      "end": 31.54
+    },
+    {
+      "word": "eighth.",
+      "start": 31.54,
+      "end": 31.84
+    }
+  ]
+}

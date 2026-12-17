@@ -1,0 +1,1231 @@
+{
+  "audio": "002.start-with-a.mp3",
+  "paragraph": 2,
+  "text": "Start with a single parameter. The gradient is the direction of steepest uphill slope. Flip its sign, and you point straight downhill at that exact spot. The update rule multiplies that direction by a learning rate and subtracts it from the weights. Why does this work? A first order Taylor expansion says the loss changes roughly in proportion to how your step aligns with the gradient. Move against the gradient, and the first order term is guaranteed to drop. That guarantee is strictly local. Once the step gets large, or the surface bends, higher order terms take over, and the next update may drift from what the linear model promised.",
+  "transcript": "Start with a single parameter. The gradient is the direction of steepest uphill slope. Flip its sign, and you point straight downhill at that exact spot. The update rule multiplies that direction by a learning rate and subtracts it from the weights. Why does this work? A first order. Taylor Expansion says the loss changes roughly in proportion to how your step aligns with the gradient. Move against the gradient, and the first order term is guaranteed to drop. That guarantee is strictly local. Once the step gets large, or the surface bends, higher order terms take over, and the next update may drift from what the linear model promised.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 0
+    }
+  ],
+  "duration": 32.28,
+  "failed_words": 0,
+  "failures": [],
+  "extra_heard": [],
+  "words": [
+    {
+      "word": "Start",
+      "start": 0.0,
+      "end": 0.38,
+      "match": "exact"
+    },
+    {
+      "word": "with",
+      "start": 0.38,
+      "end": 0.54,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 0.54,
+      "end": 0.66,
+      "match": "exact"
+    },
+    {
+      "word": "single",
+      "start": 0.66,
+      "end": 0.86,
+      "match": "exact"
+    },
+    {
+      "word": "parameter.",
+      "start": 0.86,
+      "end": 1.1,
+      "match": "exact"
+    },
+    {
+      "word": "The",
+      "start": 1.52,
+      "end": 2.0,
+      "match": "exact"
+    },
+    {
+      "word": "gradient",
+      "start": 2.0,
+      "end": 2.28,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 2.28,
+      "end": 2.54,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 2.54,
+      "end": 2.66,
+      "match": "exact"
+    },
+    {
+      "word": "direction",
+      "start": 2.66,
+      "end": 2.98,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 2.98,
+      "end": 3.26,
+      "match": "exact"
+    },
+    {
+      "word": "steepest",
+      "start": 3.26,
+      "end": 3.76,
+      "match": "exact"
+    },
+    {
+      "word": "uphill",
+      "start": 3.76,
+      "end": 3.98,
+      "match": "exact"
+    },
+    {
+      "word": "slope.",
+      "start": 3.98,
+      "end": 4.32,
+      "match": "exact"
+    },
+    {
+      "word": "Flip",
+      "start": 4.52,
+      "end": 4.86,
+      "match": "exact"
+    },
+    {
+      "word": "its",
+      "start": 4.86,
+      "end": 5.02,
+      "match": "exact"
+    },
+    {
+      "word": "sign,",
+      "start": 5.02,
+      "end": 5.28,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 5.4,
+      "end": 5.6,
+      "match": "exact"
+    },
+    {
+      "word": "you",
+      "start": 5.6,
+      "end": 5.66,
+      "match": "exact"
+    },
+    {
+      "word": "point",
+      "start": 5.66,
+      "end": 5.84,
+      "match": "exact"
+    },
+    {
+      "word": "straight",
+      "start": 5.84,
+      "end": 6.06,
+      "match": "exact"
+    },
+    {
+      "word": "downhill",
+      "start": 6.06,
+      "end": 6.42,
+      "match": "exact"
+    },
+    {
+      "word": "at",
+      "start": 6.42,
+      "end": 6.72,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 6.72,
+      "end": 6.84,
+      "match": "exact"
+    },
+    {
+      "word": "exact",
+      "start": 6.84,
+      "end": 7.04,
+      "match": "exact"
+    },
+    {
+      "word": "spot.",
+      "start": 7.04,
+      "end": 7.36,
+      "match": "exact"
+    },
+    {
+      "word": "The",
+      "start": 7.72,
+      "end": 8.2,
+      "match": "exact"
+    },
+    {
+      "word": "update",
+      "start": 8.2,
+      "end": 8.44,
+      "match": "exact"
+    },
+    {
+      "word": "rule",
+      "start": 8.44,
+      "end": 8.66,
+      "match": "exact"
+    },
+    {
+      "word": "multiplies",
+      "start": 8.66,
+      "end": 9.24,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 9.24,
+      "end": 9.36,
+      "match": "exact"
+    },
+    {
+      "word": "direction",
+      "start": 9.36,
+      "end": 9.7,
+      "match": "exact"
+    },
+    {
+      "word": "by",
+      "start": 9.7,
+      "end": 9.92,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 9.92,
+      "end": 10.02,
+      "match": "exact"
+    },
+    {
+      "word": "learning",
+      "start": 10.02,
+      "end": 10.22,
+      "match": "exact"
+    },
+    {
+      "word": "rate",
+      "start": 10.22,
+      "end": 10.48,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 10.48,
+      "end": 10.64,
+      "match": "exact"
+    },
+    {
+      "word": "subtracts",
+      "start": 10.64,
+      "end": 11.1,
+      "match": "exact"
+    },
+    {
+      "word": "it",
+      "start": 11.1,
+      "end": 11.12,
+      "match": "exact"
+    },
+    {
+      "word": "from",
+      "start": 11.12,
+      "end": 11.28,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 11.28,
+      "end": 11.38,
+      "match": "exact"
+    },
+    {
+      "word": "weights.",
+      "start": 11.38,
+      "end": 11.58,
+      "match": "exact"
+    },
+    {
+      "word": "Why",
+      "start": 12.22,
+      "end": 12.7,
+      "match": "exact"
+    },
+    {
+      "word": "does",
+      "start": 12.7,
+      "end": 12.82,
+      "match": "exact"
+    },
+    {
+      "word": "this",
+      "start": 12.82,
+      "end": 12.96,
+      "match": "exact"
+    },
+    {
+      "word": "work?",
+      "start": 12.96,
+      "end": 13.18,
+      "match": "exact"
+    },
+    {
+      "word": "A",
+      "start": 13.62,
+      "end": 14.1,
+      "match": "exact"
+    },
+    {
+      "word": "first",
+      "start": 14.1,
+      "end": 14.3,
+      "match": "exact"
+    },
+    {
+      "word": "order",
+      "start": 14.3,
+      "end": 14.52,
+      "match": "exact"
+    },
+    {
+      "word": "Taylor",
+      "start": 15.18,
+      "end": 15.66,
+      "match": "exact"
+    },
+    {
+      "word": "expansion",
+      "start": 15.66,
+      "end": 16.14,
+      "match": "exact"
+    },
+    {
+      "word": "says",
+      "start": 16.14,
+      "end": 16.34,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 16.34,
+      "end": 16.58,
+      "match": "exact"
+    },
+    {
+      "word": "loss",
+      "start": 16.58,
+      "end": 16.8,
+      "match": "exact"
+    },
+    {
+      "word": "changes",
+      "start": 16.8,
+      "end": 17.1,
+      "match": "exact"
+    },
+    {
+      "word": "roughly",
+      "start": 17.1,
+      "end": 17.46,
+      "match": "exact"
+    },
+    {
+      "word": "in",
+      "start": 17.46,
+      "end": 17.66,
+      "match": "exact"
+    },
+    {
+      "word": "proportion",
+      "start": 17.66,
+      "end": 17.88,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 17.88,
+      "end": 18.2,
+      "match": "exact"
+    },
+    {
+      "word": "how",
+      "start": 18.2,
+      "end": 18.32,
+      "match": "exact"
+    },
+    {
+      "word": "your",
+      "start": 18.32,
+      "end": 18.5,
+      "match": "exact"
+    },
+    {
+      "word": "step",
+      "start": 18.5,
+      "end": 18.7,
+      "match": "exact"
+    },
+    {
+      "word": "aligns",
+      "start": 18.7,
+      "end": 19.12,
+      "match": "exact"
+    },
+    {
+      "word": "with",
+      "start": 19.12,
+      "end": 19.2,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 19.2,
+      "end": 19.28,
+      "match": "exact"
+    },
+    {
+      "word": "gradient.",
+      "start": 19.28,
+      "end": 19.52,
+      "match": "exact"
+    },
+    {
+      "word": "Move",
+      "start": 20.06,
+      "end": 20.54,
+      "match": "exact"
+    },
+    {
+      "word": "against",
+      "start": 20.54,
+      "end": 20.78,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 20.78,
+      "end": 20.92,
+      "match": "exact"
+    },
+    {
+      "word": "gradient,",
+      "start": 20.92,
+      "end": 21.2,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 21.3,
+      "end": 21.46,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 21.46,
+      "end": 21.52,
+      "match": "exact"
+    },
+    {
+      "word": "first",
+      "start": 21.52,
+      "end": 21.7,
+      "match": "exact"
+    },
+    {
+      "word": "order",
+      "start": 21.7,
+      "end": 21.9,
+      "match": "exact"
+    },
+    {
+      "word": "term",
+      "start": 21.9,
+      "end": 22.14,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 22.14,
+      "end": 22.36,
+      "match": "exact"
+    },
+    {
+      "word": "guaranteed",
+      "start": 22.36,
+      "end": 22.74,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 22.74,
+      "end": 23.02,
+      "match": "exact"
+    },
+    {
+      "word": "drop.",
+      "start": 23.02,
+      "end": 23.28,
+      "match": "exact"
+    },
+    {
+      "word": "That",
+      "start": 23.62,
+      "end": 24.1,
+      "match": "exact"
+    },
+    {
+      "word": "guarantee",
+      "start": 24.1,
+      "end": 24.42,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 24.42,
+      "end": 24.76,
+      "match": "exact"
+    },
+    {
+      "word": "strictly",
+      "start": 24.76,
+      "end": 24.96,
+      "match": "exact"
+    },
+    {
+      "word": "local.",
+      "start": 24.96,
+      "end": 25.32,
+      "match": "exact"
+    },
+    {
+      "word": "Once",
+      "start": 25.32,
+      "end": 26.0,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 26.0,
+      "end": 26.22,
+      "match": "exact"
+    },
+    {
+      "word": "step",
+      "start": 26.22,
+      "end": 26.38,
+      "match": "exact"
+    },
+    {
+      "word": "gets",
+      "start": 26.38,
+      "end": 26.54,
+      "match": "exact"
+    },
+    {
+      "word": "large,",
+      "start": 26.54,
+      "end": 26.88,
+      "match": "exact"
+    },
+    {
+      "word": "or",
+      "start": 27.04,
+      "end": 27.16,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 27.16,
+      "end": 27.26,
+      "match": "exact"
+    },
+    {
+      "word": "surface",
+      "start": 27.26,
+      "end": 27.48,
+      "match": "exact"
+    },
+    {
+      "word": "bends,",
+      "start": 27.48,
+      "end": 27.78,
+      "match": "exact"
+    },
+    {
+      "word": "higher",
+      "start": 28.0,
+      "end": 28.18,
+      "match": "exact"
+    },
+    {
+      "word": "order",
+      "start": 28.18,
+      "end": 28.34,
+      "match": "exact"
+    },
+    {
+      "word": "terms",
+      "start": 28.34,
+      "end": 28.62,
+      "match": "exact"
+    },
+    {
+      "word": "take",
+      "start": 28.62,
+      "end": 28.82,
+      "match": "exact"
+    },
+    {
+      "word": "over,",
+      "start": 28.82,
+      "end": 29.08,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 29.2,
+      "end": 29.38,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 29.38,
+      "end": 29.44,
+      "match": "exact"
+    },
+    {
+      "word": "next",
+      "start": 29.44,
+      "end": 29.62,
+      "match": "exact"
+    },
+    {
+      "word": "update",
+      "start": 29.62,
+      "end": 29.92,
+      "match": "exact"
+    },
+    {
+      "word": "may",
+      "start": 29.92,
+      "end": 30.1,
+      "match": "exact"
+    },
+    {
+      "word": "drift",
+      "start": 30.1,
+      "end": 30.34,
+      "match": "exact"
+    },
+    {
+      "word": "from",
+      "start": 30.34,
+      "end": 30.52,
+      "match": "exact"
+    },
+    {
+      "word": "what",
+      "start": 30.52,
+      "end": 30.64,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 30.64,
+      "end": 30.76,
+      "match": "exact"
+    },
+    {
+      "word": "linear",
+      "start": 30.76,
+      "end": 30.94,
+      "match": "exact"
+    },
+    {
+      "word": "model",
+      "start": 30.94,
+      "end": 31.18,
+      "match": "exact"
+    },
+    {
+      "word": "promised.",
+      "start": 31.18,
+      "end": 31.56,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "Start",
+      "start": 0.0,
+      "end": 0.38
+    },
+    {
+      "word": "with",
+      "start": 0.38,
+      "end": 0.54
+    },
+    {
+      "word": "a",
+      "start": 0.54,
+      "end": 0.66
+    },
+    {
+      "word": "single",
+      "start": 0.66,
+      "end": 0.86
+    },
+    {
+      "word": "parameter.",
+      "start": 0.86,
+      "end": 1.1
+    },
+    {
+      "word": "The",
+      "start": 1.52,
+      "end": 2.0
+    },
+    {
+      "word": "gradient",
+      "start": 2.0,
+      "end": 2.28
+    },
+    {
+      "word": "is",
+      "start": 2.28,
+      "end": 2.54
+    },
+    {
+      "word": "the",
+      "start": 2.54,
+      "end": 2.66
+    },
+    {
+      "word": "direction",
+      "start": 2.66,
+      "end": 2.98
+    },
+    {
+      "word": "of",
+      "start": 2.98,
+      "end": 3.26
+    },
+    {
+      "word": "steepest",
+      "start": 3.26,
+      "end": 3.76
+    },
+    {
+      "word": "uphill",
+      "start": 3.76,
+      "end": 3.98
+    },
+    {
+      "word": "slope.",
+      "start": 3.98,
+      "end": 4.32
+    },
+    {
+      "word": "Flip",
+      "start": 4.52,
+      "end": 4.86
+    },
+    {
+      "word": "its",
+      "start": 4.86,
+      "end": 5.02
+    },
+    {
+      "word": "sign,",
+      "start": 5.02,
+      "end": 5.28
+    },
+    {
+      "word": "and",
+      "start": 5.4,
+      "end": 5.6
+    },
+    {
+      "word": "you",
+      "start": 5.6,
+      "end": 5.66
+    },
+    {
+      "word": "point",
+      "start": 5.66,
+      "end": 5.84
+    },
+    {
+      "word": "straight",
+      "start": 5.84,
+      "end": 6.06
+    },
+    {
+      "word": "downhill",
+      "start": 6.06,
+      "end": 6.42
+    },
+    {
+      "word": "at",
+      "start": 6.42,
+      "end": 6.72
+    },
+    {
+      "word": "that",
+      "start": 6.72,
+      "end": 6.84
+    },
+    {
+      "word": "exact",
+      "start": 6.84,
+      "end": 7.04
+    },
+    {
+      "word": "spot.",
+      "start": 7.04,
+      "end": 7.36
+    },
+    {
+      "word": "The",
+      "start": 7.72,
+      "end": 8.2
+    },
+    {
+      "word": "update",
+      "start": 8.2,
+      "end": 8.44
+    },
+    {
+      "word": "rule",
+      "start": 8.44,
+      "end": 8.66
+    },
+    {
+      "word": "multiplies",
+      "start": 8.66,
+      "end": 9.24
+    },
+    {
+      "word": "that",
+      "start": 9.24,
+      "end": 9.36
+    },
+    {
+      "word": "direction",
+      "start": 9.36,
+      "end": 9.7
+    },
+    {
+      "word": "by",
+      "start": 9.7,
+      "end": 9.92
+    },
+    {
+      "word": "a",
+      "start": 9.92,
+      "end": 10.02
+    },
+    {
+      "word": "learning",
+      "start": 10.02,
+      "end": 10.22
+    },
+    {
+      "word": "rate",
+      "start": 10.22,
+      "end": 10.48
+    },
+    {
+      "word": "and",
+      "start": 10.48,
+      "end": 10.64
+    },
+    {
+      "word": "subtracts",
+      "start": 10.64,
+      "end": 11.1
+    },
+    {
+      "word": "it",
+      "start": 11.1,
+      "end": 11.12
+    },
+    {
+      "word": "from",
+      "start": 11.12,
+      "end": 11.28
+    },
+    {
+      "word": "the",
+      "start": 11.28,
+      "end": 11.38
+    },
+    {
+      "word": "weights.",
+      "start": 11.38,
+      "end": 11.58
+    },
+    {
+      "word": "Why",
+      "start": 12.22,
+      "end": 12.7
+    },
+    {
+      "word": "does",
+      "start": 12.7,
+      "end": 12.82
+    },
+    {
+      "word": "this",
+      "start": 12.82,
+      "end": 12.96
+    },
+    {
+      "word": "work?",
+      "start": 12.96,
+      "end": 13.18
+    },
+    {
+      "word": "A",
+      "start": 13.62,
+      "end": 14.1
+    },
+    {
+      "word": "first",
+      "start": 14.1,
+      "end": 14.3
+    },
+    {
+      "word": "order.",
+      "start": 14.3,
+      "end": 14.52
+    },
+    {
+      "word": "Taylor",
+      "start": 15.18,
+      "end": 15.66
+    },
+    {
+      "word": "Expansion",
+      "start": 15.66,
+      "end": 16.14
+    },
+    {
+      "word": "says",
+      "start": 16.14,
+      "end": 16.34
+    },
+    {
+      "word": "the",
+      "start": 16.34,
+      "end": 16.58
+    },
+    {
+      "word": "loss",
+      "start": 16.58,
+      "end": 16.8
+    },
+    {
+      "word": "changes",
+      "start": 16.8,
+      "end": 17.1
+    },
+    {
+      "word": "roughly",
+      "start": 17.1,
+      "end": 17.46
+    },
+    {
+      "word": "in",
+      "start": 17.46,
+      "end": 17.66
+    },
+    {
+      "word": "proportion",
+      "start": 17.66,
+      "end": 17.88
+    },
+    {
+      "word": "to",
+      "start": 17.88,
+      "end": 18.2
+    },
+    {
+      "word": "how",
+      "start": 18.2,
+      "end": 18.32
+    },
+    {
+      "word": "your",
+      "start": 18.32,
+      "end": 18.5
+    },
+    {
+      "word": "step",
+      "start": 18.5,
+      "end": 18.7
+    },
+    {
+      "word": "aligns",
+      "start": 18.7,
+      "end": 19.12
+    },
+    {
+      "word": "with",
+      "start": 19.12,
+      "end": 19.2
+    },
+    {
+      "word": "the",
+      "start": 19.2,
+      "end": 19.28
+    },
+    {
+      "word": "gradient.",
+      "start": 19.28,
+      "end": 19.52
+    },
+    {
+      "word": "Move",
+      "start": 20.06,
+      "end": 20.54
+    },
+    {
+      "word": "against",
+      "start": 20.54,
+      "end": 20.78
+    },
+    {
+      "word": "the",
+      "start": 20.78,
+      "end": 20.92
+    },
+    {
+      "word": "gradient,",
+      "start": 20.92,
+      "end": 21.2
+    },
+    {
+      "word": "and",
+      "start": 21.3,
+      "end": 21.46
+    },
+    {
+      "word": "the",
+      "start": 21.46,
+      "end": 21.52
+    },
+    {
+      "word": "first",
+      "start": 21.52,
+      "end": 21.7
+    },
+    {
+      "word": "order",
+      "start": 21.7,
+      "end": 21.9
+    },
+    {
+      "word": "term",
+      "start": 21.9,
+      "end": 22.14
+    },
+    {
+      "word": "is",
+      "start": 22.14,
+      "end": 22.36
+    },
+    {
+      "word": "guaranteed",
+      "start": 22.36,
+      "end": 22.74
+    },
+    {
+      "word": "to",
+      "start": 22.74,
+      "end": 23.02
+    },
+    {
+      "word": "drop.",
+      "start": 23.02,
+      "end": 23.28
+    },
+    {
+      "word": "That",
+      "start": 23.62,
+      "end": 24.1
+    },
+    {
+      "word": "guarantee",
+      "start": 24.1,
+      "end": 24.42
+    },
+    {
+      "word": "is",
+      "start": 24.42,
+      "end": 24.76
+    },
+    {
+      "word": "strictly",
+      "start": 24.76,
+      "end": 24.96
+    },
+    {
+      "word": "local.",
+      "start": 24.96,
+      "end": 25.32
+    },
+    {
+      "word": "Once",
+      "start": 25.32,
+      "end": 26.0
+    },
+    {
+      "word": "the",
+      "start": 26.0,
+      "end": 26.22
+    },
+    {
+      "word": "step",
+      "start": 26.22,
+      "end": 26.38
+    },
+    {
+      "word": "gets",
+      "start": 26.38,
+      "end": 26.54
+    },
+    {
+      "word": "large,",
+      "start": 26.54,
+      "end": 26.88
+    },
+    {
+      "word": "or",
+      "start": 27.04,
+      "end": 27.16
+    },
+    {
+      "word": "the",
+      "start": 27.16,
+      "end": 27.26
+    },
+    {
+      "word": "surface",
+      "start": 27.26,
+      "end": 27.48
+    },
+    {
+      "word": "bends,",
+      "start": 27.48,
+      "end": 27.78
+    },
+    {
+      "word": "higher",
+      "start": 28.0,
+      "end": 28.18
+    },
+    {
+      "word": "order",
+      "start": 28.18,
+      "end": 28.34
+    },
+    {
+      "word": "terms",
+      "start": 28.34,
+      "end": 28.62
+    },
+    {
+      "word": "take",
+      "start": 28.62,
+      "end": 28.82
+    },
+    {
+      "word": "over,",
+      "start": 28.82,
+      "end": 29.08
+    },
+    {
+      "word": "and",
+      "start": 29.2,
+      "end": 29.38
+    },
+    {
+      "word": "the",
+      "start": 29.38,
+      "end": 29.44
+    },
+    {
+      "word": "next",
+      "start": 29.44,
+      "end": 29.62
+    },
+    {
+      "word": "update",
+      "start": 29.62,
+      "end": 29.92
+    },
+    {
+      "word": "may",
+      "start": 29.92,
+      "end": 30.1
+    },
+    {
+      "word": "drift",
+      "start": 30.1,
+      "end": 30.34
+    },
+    {
+      "word": "from",
+      "start": 30.34,
+      "end": 30.52
+    },
+    {
+      "word": "what",
+      "start": 30.52,
+      "end": 30.64
+    },
+    {
+      "word": "the",
+      "start": 30.64,
+      "end": 30.76
+    },
+    {
+      "word": "linear",
+      "start": 30.76,
+      "end": 30.94
+    },
+    {
+      "word": "model",
+      "start": 30.94,
+      "end": 31.18
+    },
+    {
+      "word": "promised.",
+      "start": 31.18,
+      "end": 31.56
+    }
+  ]
+}

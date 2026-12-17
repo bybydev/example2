@@ -1,0 +1,1286 @@
+{
+  "audio": "003.picture-a-quadratic.mp3",
+  "paragraph": 3,
+  "text": "Picture a quadratic bowl. Steepness in each direction comes from the curvature of the loss. A long narrow valley has huge curvature across the walls and tiny curvature along the floor. The ratio of largest to smallest curvature is called the condition number. When that number is large, the gradient points almost perpendicular to the direction you actually want to travel. So plain gradient descent zigzags across the steep walls while creeping along the valley floor. A harmonic oscillator analogy makes this exact. In the worst case, gradient descent shrinks the error by kappa minus one over kappa plus one on each step. A poor condition number turns a smooth problem into a slow grind.",
+  "transcript": "Picture a quadratic bowl. Steepness in each direction comes from the curvature of the loss. A long, narrow valley has huge curvature across the walls and tiny curvature along the floor. The ratio of largest to smallest curvature is called the condition number. When that number is large, the gradient points almost perpendicular to the direction you actually want to travel. So plain gradient descent zigzags across the steep walls while creeping along the valley floor. A harmonic oscillator analogy makes this exact. In the worst case, gradient descent shrinks the error by kappa minus one over kappa plus one on each step. A poor condition number turns a smooth problem into a slow grind.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 0
+    }
+  ],
+  "duration": 34.12,
+  "failed_words": 0,
+  "failures": [],
+  "extra_heard": [],
+  "words": [
+    {
+      "word": "Picture",
+      "start": 0.0,
+      "end": 0.38,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 0.38,
+      "end": 0.52,
+      "match": "exact"
+    },
+    {
+      "word": "quadratic",
+      "start": 0.52,
+      "end": 0.78,
+      "match": "exact"
+    },
+    {
+      "word": "bowl.",
+      "start": 0.78,
+      "end": 1.12,
+      "match": "exact"
+    },
+    {
+      "word": "Steepness",
+      "start": 1.8,
+      "end": 2.32,
+      "match": "exact"
+    },
+    {
+      "word": "in",
+      "start": 2.32,
+      "end": 2.46,
+      "match": "exact"
+    },
+    {
+      "word": "each",
+      "start": 2.46,
+      "end": 2.66,
+      "match": "exact"
+    },
+    {
+      "word": "direction",
+      "start": 2.66,
+      "end": 3.04,
+      "match": "exact"
+    },
+    {
+      "word": "comes",
+      "start": 3.04,
+      "end": 3.38,
+      "match": "exact"
+    },
+    {
+      "word": "from",
+      "start": 3.38,
+      "end": 3.6,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 3.6,
+      "end": 3.74,
+      "match": "exact"
+    },
+    {
+      "word": "curvature",
+      "start": 3.74,
+      "end": 3.98,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 3.98,
+      "end": 4.3,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 4.3,
+      "end": 4.38,
+      "match": "exact"
+    },
+    {
+      "word": "loss.",
+      "start": 4.38,
+      "end": 4.64,
+      "match": "exact"
+    },
+    {
+      "word": "A",
+      "start": 4.88,
+      "end": 5.18,
+      "match": "exact"
+    },
+    {
+      "word": "long",
+      "start": 5.18,
+      "end": 5.46,
+      "match": "exact"
+    },
+    {
+      "word": "narrow",
+      "start": 5.54,
+      "end": 5.76,
+      "match": "exact"
+    },
+    {
+      "word": "valley",
+      "start": 5.76,
+      "end": 6.1,
+      "match": "exact"
+    },
+    {
+      "word": "has",
+      "start": 6.1,
+      "end": 6.34,
+      "match": "exact"
+    },
+    {
+      "word": "huge",
+      "start": 6.34,
+      "end": 6.64,
+      "match": "exact"
+    },
+    {
+      "word": "curvature",
+      "start": 6.64,
+      "end": 7.04,
+      "match": "exact"
+    },
+    {
+      "word": "across",
+      "start": 7.04,
+      "end": 7.32,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 7.32,
+      "end": 7.6,
+      "match": "exact"
+    },
+    {
+      "word": "walls",
+      "start": 7.6,
+      "end": 7.86,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 7.86,
+      "end": 8.04,
+      "match": "exact"
+    },
+    {
+      "word": "tiny",
+      "start": 8.04,
+      "end": 8.28,
+      "match": "exact"
+    },
+    {
+      "word": "curvature",
+      "start": 8.28,
+      "end": 8.68,
+      "match": "exact"
+    },
+    {
+      "word": "along",
+      "start": 8.68,
+      "end": 8.98,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 8.98,
+      "end": 9.16,
+      "match": "exact"
+    },
+    {
+      "word": "floor.",
+      "start": 9.16,
+      "end": 9.38,
+      "match": "exact"
+    },
+    {
+      "word": "The",
+      "start": 9.56,
+      "end": 9.9,
+      "match": "exact"
+    },
+    {
+      "word": "ratio",
+      "start": 9.9,
+      "end": 10.18,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 10.18,
+      "end": 10.34,
+      "match": "exact"
+    },
+    {
+      "word": "largest",
+      "start": 10.34,
+      "end": 10.72,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 10.72,
+      "end": 10.94,
+      "match": "exact"
+    },
+    {
+      "word": "smallest",
+      "start": 10.94,
+      "end": 11.24,
+      "match": "exact"
+    },
+    {
+      "word": "curvature",
+      "start": 11.24,
+      "end": 11.56,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 11.56,
+      "end": 11.92,
+      "match": "exact"
+    },
+    {
+      "word": "called",
+      "start": 11.92,
+      "end": 12.14,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 12.14,
+      "end": 12.24,
+      "match": "exact"
+    },
+    {
+      "word": "condition",
+      "start": 12.24,
+      "end": 12.48,
+      "match": "exact"
+    },
+    {
+      "word": "number.",
+      "start": 12.48,
+      "end": 12.84,
+      "match": "exact"
+    },
+    {
+      "word": "When",
+      "start": 13.06,
+      "end": 13.48,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 13.48,
+      "end": 13.6,
+      "match": "exact"
+    },
+    {
+      "word": "number",
+      "start": 13.6,
+      "end": 13.8,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 13.8,
+      "end": 13.94,
+      "match": "exact"
+    },
+    {
+      "word": "large,",
+      "start": 13.94,
+      "end": 14.28,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 14.44,
+      "end": 14.54,
+      "match": "exact"
+    },
+    {
+      "word": "gradient",
+      "start": 14.54,
+      "end": 14.82,
+      "match": "exact"
+    },
+    {
+      "word": "points",
+      "start": 14.82,
+      "end": 15.16,
+      "match": "exact"
+    },
+    {
+      "word": "almost",
+      "start": 15.16,
+      "end": 15.48,
+      "match": "exact"
+    },
+    {
+      "word": "perpendicular",
+      "start": 15.48,
+      "end": 15.92,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 15.92,
+      "end": 16.32,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 16.32,
+      "end": 16.42,
+      "match": "exact"
+    },
+    {
+      "word": "direction",
+      "start": 16.42,
+      "end": 16.74,
+      "match": "exact"
+    },
+    {
+      "word": "you",
+      "start": 16.74,
+      "end": 16.94,
+      "match": "exact"
+    },
+    {
+      "word": "actually",
+      "start": 16.94,
+      "end": 17.22,
+      "match": "exact"
+    },
+    {
+      "word": "want",
+      "start": 17.22,
+      "end": 17.4,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 17.4,
+      "end": 17.48,
+      "match": "exact"
+    },
+    {
+      "word": "travel.",
+      "start": 17.48,
+      "end": 17.76,
+      "match": "exact"
+    },
+    {
+      "word": "So",
+      "start": 17.94,
+      "end": 18.36,
+      "match": "exact"
+    },
+    {
+      "word": "plain",
+      "start": 18.36,
+      "end": 18.6,
+      "match": "exact"
+    },
+    {
+      "word": "gradient",
+      "start": 18.6,
+      "end": 18.96,
+      "match": "exact"
+    },
+    {
+      "word": "descent",
+      "start": 18.96,
+      "end": 19.34,
+      "match": "exact"
+    },
+    {
+      "word": "zigzags",
+      "start": 19.34,
+      "end": 20.06,
+      "match": "exact"
+    },
+    {
+      "word": "across",
+      "start": 20.06,
+      "end": 20.24,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 20.24,
+      "end": 20.44,
+      "match": "exact"
+    },
+    {
+      "word": "steep",
+      "start": 20.44,
+      "end": 20.64,
+      "match": "exact"
+    },
+    {
+      "word": "walls",
+      "start": 20.64,
+      "end": 20.96,
+      "match": "exact"
+    },
+    {
+      "word": "while",
+      "start": 20.96,
+      "end": 21.18,
+      "match": "exact"
+    },
+    {
+      "word": "creeping",
+      "start": 21.18,
+      "end": 21.36,
+      "match": "exact"
+    },
+    {
+      "word": "along",
+      "start": 21.36,
+      "end": 21.66,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 21.66,
+      "end": 21.82,
+      "match": "exact"
+    },
+    {
+      "word": "valley",
+      "start": 21.82,
+      "end": 22.0,
+      "match": "exact"
+    },
+    {
+      "word": "floor.",
+      "start": 22.0,
+      "end": 22.26,
+      "match": "exact"
+    },
+    {
+      "word": "A",
+      "start": 22.46,
+      "end": 22.8,
+      "match": "exact"
+    },
+    {
+      "word": "harmonic",
+      "start": 22.8,
+      "end": 23.12,
+      "match": "exact"
+    },
+    {
+      "word": "oscillator",
+      "start": 23.12,
+      "end": 23.44,
+      "match": "exact"
+    },
+    {
+      "word": "analogy",
+      "start": 23.44,
+      "end": 23.86,
+      "match": "exact"
+    },
+    {
+      "word": "makes",
+      "start": 23.86,
+      "end": 24.28,
+      "match": "exact"
+    },
+    {
+      "word": "this",
+      "start": 24.28,
+      "end": 24.5,
+      "match": "exact"
+    },
+    {
+      "word": "exact.",
+      "start": 24.5,
+      "end": 24.78,
+      "match": "exact"
+    },
+    {
+      "word": "In",
+      "start": 25.04,
+      "end": 25.38,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 25.38,
+      "end": 25.48,
+      "match": "exact"
+    },
+    {
+      "word": "worst",
+      "start": 25.48,
+      "end": 25.6,
+      "match": "exact"
+    },
+    {
+      "word": "case,",
+      "start": 25.6,
+      "end": 25.84,
+      "match": "exact"
+    },
+    {
+      "word": "gradient",
+      "start": 26.08,
+      "end": 26.36,
+      "match": "exact"
+    },
+    {
+      "word": "descent",
+      "start": 26.36,
+      "end": 26.72,
+      "match": "exact"
+    },
+    {
+      "word": "shrinks",
+      "start": 26.72,
+      "end": 27.14,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 27.14,
+      "end": 27.26,
+      "match": "exact"
+    },
+    {
+      "word": "error",
+      "start": 27.26,
+      "end": 27.48,
+      "match": "exact"
+    },
+    {
+      "word": "by",
+      "start": 27.48,
+      "end": 27.7,
+      "match": "exact"
+    },
+    {
+      "word": "kappa",
+      "start": 27.7,
+      "end": 28.02,
+      "match": "exact"
+    },
+    {
+      "word": "minus",
+      "start": 28.02,
+      "end": 28.3,
+      "match": "exact"
+    },
+    {
+      "word": "one",
+      "start": 28.3,
+      "end": 28.58,
+      "match": "exact"
+    },
+    {
+      "word": "over",
+      "start": 28.58,
+      "end": 28.92,
+      "match": "exact"
+    },
+    {
+      "word": "kappa",
+      "start": 28.92,
+      "end": 29.3,
+      "match": "exact"
+    },
+    {
+      "word": "plus",
+      "start": 29.3,
+      "end": 29.54,
+      "match": "exact"
+    },
+    {
+      "word": "one",
+      "start": 29.54,
+      "end": 29.74,
+      "match": "exact"
+    },
+    {
+      "word": "on",
+      "start": 29.74,
+      "end": 29.9,
+      "match": "exact"
+    },
+    {
+      "word": "each",
+      "start": 29.9,
+      "end": 30.02,
+      "match": "exact"
+    },
+    {
+      "word": "step.",
+      "start": 30.02,
+      "end": 30.24,
+      "match": "exact"
+    },
+    {
+      "word": "A",
+      "start": 30.4,
+      "end": 30.88,
+      "match": "exact"
+    },
+    {
+      "word": "poor",
+      "start": 30.88,
+      "end": 31.12,
+      "match": "exact"
+    },
+    {
+      "word": "condition",
+      "start": 31.12,
+      "end": 31.4,
+      "match": "exact"
+    },
+    {
+      "word": "number",
+      "start": 31.4,
+      "end": 31.7,
+      "match": "exact"
+    },
+    {
+      "word": "turns",
+      "start": 31.7,
+      "end": 32.06,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 32.06,
+      "end": 32.2,
+      "match": "exact"
+    },
+    {
+      "word": "smooth",
+      "start": 32.2,
+      "end": 32.44,
+      "match": "exact"
+    },
+    {
+      "word": "problem",
+      "start": 32.44,
+      "end": 32.76,
+      "match": "exact"
+    },
+    {
+      "word": "into",
+      "start": 32.76,
+      "end": 33.1,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 33.1,
+      "end": 33.22,
+      "match": "exact"
+    },
+    {
+      "word": "slow",
+      "start": 33.22,
+      "end": 33.42,
+      "match": "exact"
+    },
+    {
+      "word": "grind.",
+      "start": 33.42,
+      "end": 33.66,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "Picture",
+      "start": 0.0,
+      "end": 0.38
+    },
+    {
+      "word": "a",
+      "start": 0.38,
+      "end": 0.52
+    },
+    {
+      "word": "quadratic",
+      "start": 0.52,
+      "end": 0.78
+    },
+    {
+      "word": "bowl.",
+      "start": 0.78,
+      "end": 1.12
+    },
+    {
+      "word": "Steepness",
+      "start": 1.8,
+      "end": 2.32
+    },
+    {
+      "word": "in",
+      "start": 2.32,
+      "end": 2.46
+    },
+    {
+      "word": "each",
+      "start": 2.46,
+      "end": 2.66
+    },
+    {
+      "word": "direction",
+      "start": 2.66,
+      "end": 3.04
+    },
+    {
+      "word": "comes",
+      "start": 3.04,
+      "end": 3.38
+    },
+    {
+      "word": "from",
+      "start": 3.38,
+      "end": 3.6
+    },
+    {
+      "word": "the",
+      "start": 3.6,
+      "end": 3.74
+    },
+    {
+      "word": "curvature",
+      "start": 3.74,
+      "end": 3.98
+    },
+    {
+      "word": "of",
+      "start": 3.98,
+      "end": 4.3
+    },
+    {
+      "word": "the",
+      "start": 4.3,
+      "end": 4.38
+    },
+    {
+      "word": "loss.",
+      "start": 4.38,
+      "end": 4.64
+    },
+    {
+      "word": "A",
+      "start": 4.88,
+      "end": 5.18
+    },
+    {
+      "word": "long,",
+      "start": 5.18,
+      "end": 5.46
+    },
+    {
+      "word": "narrow",
+      "start": 5.54,
+      "end": 5.76
+    },
+    {
+      "word": "valley",
+      "start": 5.76,
+      "end": 6.1
+    },
+    {
+      "word": "has",
+      "start": 6.1,
+      "end": 6.34
+    },
+    {
+      "word": "huge",
+      "start": 6.34,
+      "end": 6.64
+    },
+    {
+      "word": "curvature",
+      "start": 6.64,
+      "end": 7.04
+    },
+    {
+      "word": "across",
+      "start": 7.04,
+      "end": 7.32
+    },
+    {
+      "word": "the",
+      "start": 7.32,
+      "end": 7.6
+    },
+    {
+      "word": "walls",
+      "start": 7.6,
+      "end": 7.86
+    },
+    {
+      "word": "and",
+      "start": 7.86,
+      "end": 8.04
+    },
+    {
+      "word": "tiny",
+      "start": 8.04,
+      "end": 8.28
+    },
+    {
+      "word": "curvature",
+      "start": 8.28,
+      "end": 8.68
+    },
+    {
+      "word": "along",
+      "start": 8.68,
+      "end": 8.98
+    },
+    {
+      "word": "the",
+      "start": 8.98,
+      "end": 9.16
+    },
+    {
+      "word": "floor.",
+      "start": 9.16,
+      "end": 9.38
+    },
+    {
+      "word": "The",
+      "start": 9.56,
+      "end": 9.9
+    },
+    {
+      "word": "ratio",
+      "start": 9.9,
+      "end": 10.18
+    },
+    {
+      "word": "of",
+      "start": 10.18,
+      "end": 10.34
+    },
+    {
+      "word": "largest",
+      "start": 10.34,
+      "end": 10.72
+    },
+    {
+      "word": "to",
+      "start": 10.72,
+      "end": 10.94
+    },
+    {
+      "word": "smallest",
+      "start": 10.94,
+      "end": 11.24
+    },
+    {
+      "word": "curvature",
+      "start": 11.24,
+      "end": 11.56
+    },
+    {
+      "word": "is",
+      "start": 11.56,
+      "end": 11.92
+    },
+    {
+      "word": "called",
+      "start": 11.92,
+      "end": 12.14
+    },
+    {
+      "word": "the",
+      "start": 12.14,
+      "end": 12.24
+    },
+    {
+      "word": "condition",
+      "start": 12.24,
+      "end": 12.48
+    },
+    {
+      "word": "number.",
+      "start": 12.48,
+      "end": 12.84
+    },
+    {
+      "word": "When",
+      "start": 13.06,
+      "end": 13.48
+    },
+    {
+      "word": "that",
+      "start": 13.48,
+      "end": 13.6
+    },
+    {
+      "word": "number",
+      "start": 13.6,
+      "end": 13.8
+    },
+    {
+      "word": "is",
+      "start": 13.8,
+      "end": 13.94
+    },
+    {
+      "word": "large,",
+      "start": 13.94,
+      "end": 14.28
+    },
+    {
+      "word": "the",
+      "start": 14.44,
+      "end": 14.54
+    },
+    {
+      "word": "gradient",
+      "start": 14.54,
+      "end": 14.82
+    },
+    {
+      "word": "points",
+      "start": 14.82,
+      "end": 15.16
+    },
+    {
+      "word": "almost",
+      "start": 15.16,
+      "end": 15.48
+    },
+    {
+      "word": "perpendicular",
+      "start": 15.48,
+      "end": 15.92
+    },
+    {
+      "word": "to",
+      "start": 15.92,
+      "end": 16.32
+    },
+    {
+      "word": "the",
+      "start": 16.32,
+      "end": 16.42
+    },
+    {
+      "word": "direction",
+      "start": 16.42,
+      "end": 16.74
+    },
+    {
+      "word": "you",
+      "start": 16.74,
+      "end": 16.94
+    },
+    {
+      "word": "actually",
+      "start": 16.94,
+      "end": 17.22
+    },
+    {
+      "word": "want",
+      "start": 17.22,
+      "end": 17.4
+    },
+    {
+      "word": "to",
+      "start": 17.4,
+      "end": 17.48
+    },
+    {
+      "word": "travel.",
+      "start": 17.48,
+      "end": 17.76
+    },
+    {
+      "word": "So",
+      "start": 17.94,
+      "end": 18.36
+    },
+    {
+      "word": "plain",
+      "start": 18.36,
+      "end": 18.6
+    },
+    {
+      "word": "gradient",
+      "start": 18.6,
+      "end": 18.96
+    },
+    {
+      "word": "descent",
+      "start": 18.96,
+      "end": 19.34
+    },
+    {
+      "word": "zigzags",
+      "start": 19.34,
+      "end": 20.06
+    },
+    {
+      "word": "across",
+      "start": 20.06,
+      "end": 20.24
+    },
+    {
+      "word": "the",
+      "start": 20.24,
+      "end": 20.44
+    },
+    {
+      "word": "steep",
+      "start": 20.44,
+      "end": 20.64
+    },
+    {
+      "word": "walls",
+      "start": 20.64,
+      "end": 20.96
+    },
+    {
+      "word": "while",
+      "start": 20.96,
+      "end": 21.18
+    },
+    {
+      "word": "creeping",
+      "start": 21.18,
+      "end": 21.36
+    },
+    {
+      "word": "along",
+      "start": 21.36,
+      "end": 21.66
+    },
+    {
+      "word": "the",
+      "start": 21.66,
+      "end": 21.82
+    },
+    {
+      "word": "valley",
+      "start": 21.82,
+      "end": 22.0
+    },
+    {
+      "word": "floor.",
+      "start": 22.0,
+      "end": 22.26
+    },
+    {
+      "word": "A",
+      "start": 22.46,
+      "end": 22.8
+    },
+    {
+      "word": "harmonic",
+      "start": 22.8,
+      "end": 23.12
+    },
+    {
+      "word": "oscillator",
+      "start": 23.12,
+      "end": 23.44
+    },
+    {
+      "word": "analogy",
+      "start": 23.44,
+      "end": 23.86
+    },
+    {
+      "word": "makes",
+      "start": 23.86,
+      "end": 24.28
+    },
+    {
+      "word": "this",
+      "start": 24.28,
+      "end": 24.5
+    },
+    {
+      "word": "exact.",
+      "start": 24.5,
+      "end": 24.78
+    },
+    {
+      "word": "In",
+      "start": 25.04,
+      "end": 25.38
+    },
+    {
+      "word": "the",
+      "start": 25.38,
+      "end": 25.48
+    },
+    {
+      "word": "worst",
+      "start": 25.48,
+      "end": 25.6
+    },
+    {
+      "word": "case,",
+      "start": 25.6,
+      "end": 25.84
+    },
+    {
+      "word": "gradient",
+      "start": 26.08,
+      "end": 26.36
+    },
+    {
+      "word": "descent",
+      "start": 26.36,
+      "end": 26.72
+    },
+    {
+      "word": "shrinks",
+      "start": 26.72,
+      "end": 27.14
+    },
+    {
+      "word": "the",
+      "start": 27.14,
+      "end": 27.26
+    },
+    {
+      "word": "error",
+      "start": 27.26,
+      "end": 27.48
+    },
+    {
+      "word": "by",
+      "start": 27.48,
+      "end": 27.7
+    },
+    {
+      "word": "kappa",
+      "start": 27.7,
+      "end": 28.02
+    },
+    {
+      "word": "minus",
+      "start": 28.02,
+      "end": 28.3
+    },
+    {
+      "word": "one",
+      "start": 28.3,
+      "end": 28.58
+    },
+    {
+      "word": "over",
+      "start": 28.58,
+      "end": 28.92
+    },
+    {
+      "word": "kappa",
+      "start": 28.92,
+      "end": 29.3
+    },
+    {
+      "word": "plus",
+      "start": 29.3,
+      "end": 29.54
+    },
+    {
+      "word": "one",
+      "start": 29.54,
+      "end": 29.74
+    },
+    {
+      "word": "on",
+      "start": 29.74,
+      "end": 29.9
+    },
+    {
+      "word": "each",
+      "start": 29.9,
+      "end": 30.02
+    },
+    {
+      "word": "step.",
+      "start": 30.02,
+      "end": 30.24
+    },
+    {
+      "word": "A",
+      "start": 30.4,
+      "end": 30.88
+    },
+    {
+      "word": "poor",
+      "start": 30.88,
+      "end": 31.12
+    },
+    {
+      "word": "condition",
+      "start": 31.12,
+      "end": 31.4
+    },
+    {
+      "word": "number",
+      "start": 31.4,
+      "end": 31.7
+    },
+    {
+      "word": "turns",
+      "start": 31.7,
+      "end": 32.06
+    },
+    {
+      "word": "a",
+      "start": 32.06,
+      "end": 32.2
+    },
+    {
+      "word": "smooth",
+      "start": 32.2,
+      "end": 32.44
+    },
+    {
+      "word": "problem",
+      "start": 32.44,
+      "end": 32.76
+    },
+    {
+      "word": "into",
+      "start": 32.76,
+      "end": 33.1
+    },
+    {
+      "word": "a",
+      "start": 33.1,
+      "end": 33.22
+    },
+    {
+      "word": "slow",
+      "start": 33.22,
+      "end": 33.42
+    },
+    {
+      "word": "grind.",
+      "start": 33.42,
+      "end": 33.66
+    }
+  ]
+}

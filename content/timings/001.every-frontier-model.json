@@ -1,0 +1,1110 @@
+{
+  "audio": "001.every-frontier-model.mp3",
+  "paragraph": 1,
+  "text": "Every frontier model on Earth is trained by a loop a student could write in five lines. You measure the slope of a loss function, then nudge millions of weights a little downhill. That simple rule powers everything from image generators to language models. Yet teams spend fortunes tuning it, and the same rule can converge in hours or stall for weeks. The formula is easy. The landscape is not. What separates a model that learns from one that diverges is the geometry underneath, direction, step size, noise, and memory. Every modern optimizer is a variation on one idea.",
+  "transcript": "Every frontier model on earth is trained by a loop a student could write in five lines. You measure the slope of a loss function, then nudge millions of weights a little downhill. That simple rule powers everything from image generators to language models. Yet teams spend fortunes tuning it, and the same rule can converge in hours or stall for weeks. The formula is easy. The landscape is not. What separates a model that learns from one that diverges is the geometry underneath, direction, step size, noise, and memory. Every modern optimizer is a variation on one idea.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 0
+    }
+  ],
+  "duration": 31.76,
+  "failed_words": 0,
+  "failures": [],
+  "extra_heard": [],
+  "words": [
+    {
+      "word": "Every",
+      "start": 0.0,
+      "end": 0.32,
+      "match": "exact"
+    },
+    {
+      "word": "frontier",
+      "start": 0.32,
+      "end": 0.68,
+      "match": "exact"
+    },
+    {
+      "word": "model",
+      "start": 0.68,
+      "end": 0.94,
+      "match": "exact"
+    },
+    {
+      "word": "on",
+      "start": 0.94,
+      "end": 1.18,
+      "match": "exact"
+    },
+    {
+      "word": "Earth",
+      "start": 1.18,
+      "end": 1.4,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 1.4,
+      "end": 1.58,
+      "match": "exact"
+    },
+    {
+      "word": "trained",
+      "start": 1.58,
+      "end": 1.86,
+      "match": "exact"
+    },
+    {
+      "word": "by",
+      "start": 1.86,
+      "end": 2.08,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 2.08,
+      "end": 2.2,
+      "match": "exact"
+    },
+    {
+      "word": "loop",
+      "start": 2.2,
+      "end": 2.4,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 2.4,
+      "end": 2.56,
+      "match": "exact"
+    },
+    {
+      "word": "student",
+      "start": 2.56,
+      "end": 2.8,
+      "match": "exact"
+    },
+    {
+      "word": "could",
+      "start": 2.8,
+      "end": 2.96,
+      "match": "exact"
+    },
+    {
+      "word": "write",
+      "start": 2.96,
+      "end": 3.2,
+      "match": "exact"
+    },
+    {
+      "word": "in",
+      "start": 3.2,
+      "end": 3.34,
+      "match": "exact"
+    },
+    {
+      "word": "five",
+      "start": 3.34,
+      "end": 3.52,
+      "match": "exact"
+    },
+    {
+      "word": "lines.",
+      "start": 3.52,
+      "end": 3.88,
+      "match": "exact"
+    },
+    {
+      "word": "You",
+      "start": 4.12,
+      "end": 4.56,
+      "match": "exact"
+    },
+    {
+      "word": "measure",
+      "start": 4.56,
+      "end": 4.8,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 4.8,
+      "end": 4.96,
+      "match": "exact"
+    },
+    {
+      "word": "slope",
+      "start": 4.96,
+      "end": 5.14,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 5.14,
+      "end": 5.28,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 5.28,
+      "end": 5.34,
+      "match": "exact"
+    },
+    {
+      "word": "loss",
+      "start": 5.34,
+      "end": 5.5,
+      "match": "exact"
+    },
+    {
+      "word": "function,",
+      "start": 5.5,
+      "end": 5.8,
+      "match": "exact"
+    },
+    {
+      "word": "then",
+      "start": 6.04,
+      "end": 6.32,
+      "match": "exact"
+    },
+    {
+      "word": "nudge",
+      "start": 6.32,
+      "end": 6.66,
+      "match": "exact"
+    },
+    {
+      "word": "millions",
+      "start": 6.66,
+      "end": 6.94,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 6.94,
+      "end": 7.22,
+      "match": "exact"
+    },
+    {
+      "word": "weights",
+      "start": 7.22,
+      "end": 7.42,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 7.42,
+      "end": 7.6,
+      "match": "exact"
+    },
+    {
+      "word": "little",
+      "start": 7.6,
+      "end": 7.72,
+      "match": "exact"
+    },
+    {
+      "word": "downhill.",
+      "start": 7.72,
+      "end": 8.04,
+      "match": "exact"
+    },
+    {
+      "word": "That",
+      "start": 8.66,
+      "end": 9.18,
+      "match": "exact"
+    },
+    {
+      "word": "simple",
+      "start": 9.18,
+      "end": 9.42,
+      "match": "exact"
+    },
+    {
+      "word": "rule",
+      "start": 9.42,
+      "end": 9.72,
+      "match": "exact"
+    },
+    {
+      "word": "powers",
+      "start": 9.72,
+      "end": 10.06,
+      "match": "exact"
+    },
+    {
+      "word": "everything",
+      "start": 10.06,
+      "end": 10.4,
+      "match": "exact"
+    },
+    {
+      "word": "from",
+      "start": 10.4,
+      "end": 10.68,
+      "match": "exact"
+    },
+    {
+      "word": "image",
+      "start": 10.68,
+      "end": 10.94,
+      "match": "exact"
+    },
+    {
+      "word": "generators",
+      "start": 10.94,
+      "end": 11.28,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 11.28,
+      "end": 11.64,
+      "match": "exact"
+    },
+    {
+      "word": "language",
+      "start": 11.64,
+      "end": 11.92,
+      "match": "exact"
+    },
+    {
+      "word": "models.",
+      "start": 11.92,
+      "end": 12.24,
+      "match": "exact"
+    },
+    {
+      "word": "Yet",
+      "start": 12.52,
+      "end": 12.94,
+      "match": "exact"
+    },
+    {
+      "word": "teams",
+      "start": 12.94,
+      "end": 13.28,
+      "match": "exact"
+    },
+    {
+      "word": "spend",
+      "start": 13.28,
+      "end": 13.54,
+      "match": "exact"
+    },
+    {
+      "word": "fortunes",
+      "start": 13.54,
+      "end": 14.1,
+      "match": "exact"
+    },
+    {
+      "word": "tuning",
+      "start": 14.1,
+      "end": 14.34,
+      "match": "exact"
+    },
+    {
+      "word": "it,",
+      "start": 14.34,
+      "end": 14.52,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 14.62,
+      "end": 14.84,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 14.84,
+      "end": 14.94,
+      "match": "exact"
+    },
+    {
+      "word": "same",
+      "start": 14.94,
+      "end": 15.14,
+      "match": "exact"
+    },
+    {
+      "word": "rule",
+      "start": 15.14,
+      "end": 15.34,
+      "match": "exact"
+    },
+    {
+      "word": "can",
+      "start": 15.34,
+      "end": 15.5,
+      "match": "exact"
+    },
+    {
+      "word": "converge",
+      "start": 15.5,
+      "end": 15.84,
+      "match": "exact"
+    },
+    {
+      "word": "in",
+      "start": 15.84,
+      "end": 16.02,
+      "match": "exact"
+    },
+    {
+      "word": "hours",
+      "start": 16.02,
+      "end": 16.32,
+      "match": "exact"
+    },
+    {
+      "word": "or",
+      "start": 16.32,
+      "end": 16.54,
+      "match": "exact"
+    },
+    {
+      "word": "stall",
+      "start": 16.54,
+      "end": 16.82,
+      "match": "exact"
+    },
+    {
+      "word": "for",
+      "start": 16.82,
+      "end": 17.0,
+      "match": "exact"
+    },
+    {
+      "word": "weeks.",
+      "start": 17.0,
+      "end": 17.28,
+      "match": "exact"
+    },
+    {
+      "word": "The",
+      "start": 17.82,
+      "end": 18.34,
+      "match": "exact"
+    },
+    {
+      "word": "formula",
+      "start": 18.34,
+      "end": 18.58,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 18.58,
+      "end": 18.96,
+      "match": "exact"
+    },
+    {
+      "word": "easy.",
+      "start": 18.96,
+      "end": 19.26,
+      "match": "exact"
+    },
+    {
+      "word": "The",
+      "start": 19.38,
+      "end": 19.82,
+      "match": "exact"
+    },
+    {
+      "word": "landscape",
+      "start": 19.82,
+      "end": 20.12,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 20.12,
+      "end": 20.42,
+      "match": "exact"
+    },
+    {
+      "word": "not.",
+      "start": 20.42,
+      "end": 20.6,
+      "match": "exact"
+    },
+    {
+      "word": "What",
+      "start": 21.86,
+      "end": 22.38,
+      "match": "exact"
+    },
+    {
+      "word": "separates",
+      "start": 22.38,
+      "end": 22.68,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 22.68,
+      "end": 22.88,
+      "match": "exact"
+    },
+    {
+      "word": "model",
+      "start": 22.88,
+      "end": 23.12,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 23.12,
+      "end": 23.3,
+      "match": "exact"
+    },
+    {
+      "word": "learns",
+      "start": 23.3,
+      "end": 23.54,
+      "match": "exact"
+    },
+    {
+      "word": "from",
+      "start": 23.54,
+      "end": 23.74,
+      "match": "exact"
+    },
+    {
+      "word": "one",
+      "start": 23.74,
+      "end": 23.94,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 23.94,
+      "end": 24.1,
+      "match": "exact"
+    },
+    {
+      "word": "diverges",
+      "start": 24.1,
+      "end": 24.54,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 24.54,
+      "end": 24.82,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 24.82,
+      "end": 24.94,
+      "match": "exact"
+    },
+    {
+      "word": "geometry",
+      "start": 24.94,
+      "end": 25.24,
+      "match": "exact"
+    },
+    {
+      "word": "underneath,",
+      "start": 25.24,
+      "end": 25.62,
+      "match": "exact"
+    },
+    {
+      "word": "direction,",
+      "start": 25.96,
+      "end": 26.3,
+      "match": "exact"
+    },
+    {
+      "word": "step",
+      "start": 26.62,
+      "end": 26.9,
+      "match": "exact"
+    },
+    {
+      "word": "size,",
+      "start": 26.9,
+      "end": 27.2,
+      "match": "exact"
+    },
+    {
+      "word": "noise,",
+      "start": 27.52,
+      "end": 27.78,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 27.98,
+      "end": 28.14,
+      "match": "exact"
+    },
+    {
+      "word": "memory.",
+      "start": 28.14,
+      "end": 28.34,
+      "match": "exact"
+    },
+    {
+      "word": "Every",
+      "start": 28.34,
+      "end": 29.3,
+      "match": "exact"
+    },
+    {
+      "word": "modern",
+      "start": 29.3,
+      "end": 29.64,
+      "match": "exact"
+    },
+    {
+      "word": "optimizer",
+      "start": 29.64,
+      "end": 30.18,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 30.18,
+      "end": 30.32,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 30.32,
+      "end": 30.4,
+      "match": "exact"
+    },
+    {
+      "word": "variation",
+      "start": 30.4,
+      "end": 30.74,
+      "match": "exact"
+    },
+    {
+      "word": "on",
+      "start": 30.74,
+      "end": 31.02,
+      "match": "exact"
+    },
+    {
+      "word": "one",
+      "start": 31.02,
+      "end": 31.16,
+      "match": "exact"
+    },
+    {
+      "word": "idea.",
+      "start": 31.16,
+      "end": 31.4,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "Every",
+      "start": 0.0,
+      "end": 0.32
+    },
+    {
+      "word": "frontier",
+      "start": 0.32,
+      "end": 0.68
+    },
+    {
+      "word": "model",
+      "start": 0.68,
+      "end": 0.94
+    },
+    {
+      "word": "on",
+      "start": 0.94,
+      "end": 1.18
+    },
+    {
+      "word": "earth",
+      "start": 1.18,
+      "end": 1.4
+    },
+    {
+      "word": "is",
+      "start": 1.4,
+      "end": 1.58
+    },
+    {
+      "word": "trained",
+      "start": 1.58,
+      "end": 1.86
+    },
+    {
+      "word": "by",
+      "start": 1.86,
+      "end": 2.08
+    },
+    {
+      "word": "a",
+      "start": 2.08,
+      "end": 2.2
+    },
+    {
+      "word": "loop",
+      "start": 2.2,
+      "end": 2.4
+    },
+    {
+      "word": "a",
+      "start": 2.4,
+      "end": 2.56
+    },
+    {
+      "word": "student",
+      "start": 2.56,
+      "end": 2.8
+    },
+    {
+      "word": "could",
+      "start": 2.8,
+      "end": 2.96
+    },
+    {
+      "word": "write",
+      "start": 2.96,
+      "end": 3.2
+    },
+    {
+      "word": "in",
+      "start": 3.2,
+      "end": 3.34
+    },
+    {
+      "word": "five",
+      "start": 3.34,
+      "end": 3.52
+    },
+    {
+      "word": "lines.",
+      "start": 3.52,
+      "end": 3.88
+    },
+    {
+      "word": "You",
+      "start": 4.12,
+      "end": 4.56
+    },
+    {
+      "word": "measure",
+      "start": 4.56,
+      "end": 4.8
+    },
+    {
+      "word": "the",
+      "start": 4.8,
+      "end": 4.96
+    },
+    {
+      "word": "slope",
+      "start": 4.96,
+      "end": 5.14
+    },
+    {
+      "word": "of",
+      "start": 5.14,
+      "end": 5.28
+    },
+    {
+      "word": "a",
+      "start": 5.28,
+      "end": 5.34
+    },
+    {
+      "word": "loss",
+      "start": 5.34,
+      "end": 5.5
+    },
+    {
+      "word": "function,",
+      "start": 5.5,
+      "end": 5.8
+    },
+    {
+      "word": "then",
+      "start": 6.04,
+      "end": 6.32
+    },
+    {
+      "word": "nudge",
+      "start": 6.32,
+      "end": 6.66
+    },
+    {
+      "word": "millions",
+      "start": 6.66,
+      "end": 6.94
+    },
+    {
+      "word": "of",
+      "start": 6.94,
+      "end": 7.22
+    },
+    {
+      "word": "weights",
+      "start": 7.22,
+      "end": 7.42
+    },
+    {
+      "word": "a",
+      "start": 7.42,
+      "end": 7.6
+    },
+    {
+      "word": "little",
+      "start": 7.6,
+      "end": 7.72
+    },
+    {
+      "word": "downhill.",
+      "start": 7.72,
+      "end": 8.04
+    },
+    {
+      "word": "That",
+      "start": 8.66,
+      "end": 9.18
+    },
+    {
+      "word": "simple",
+      "start": 9.18,
+      "end": 9.42
+    },
+    {
+      "word": "rule",
+      "start": 9.42,
+      "end": 9.72
+    },
+    {
+      "word": "powers",
+      "start": 9.72,
+      "end": 10.06
+    },
+    {
+      "word": "everything",
+      "start": 10.06,
+      "end": 10.4
+    },
+    {
+      "word": "from",
+      "start": 10.4,
+      "end": 10.68
+    },
+    {
+      "word": "image",
+      "start": 10.68,
+      "end": 10.94
+    },
+    {
+      "word": "generators",
+      "start": 10.94,
+      "end": 11.28
+    },
+    {
+      "word": "to",
+      "start": 11.28,
+      "end": 11.64
+    },
+    {
+      "word": "language",
+      "start": 11.64,
+      "end": 11.92
+    },
+    {
+      "word": "models.",
+      "start": 11.92,
+      "end": 12.24
+    },
+    {
+      "word": "Yet",
+      "start": 12.52,
+      "end": 12.94
+    },
+    {
+      "word": "teams",
+      "start": 12.94,
+      "end": 13.28
+    },
+    {
+      "word": "spend",
+      "start": 13.28,
+      "end": 13.54
+    },
+    {
+      "word": "fortunes",
+      "start": 13.54,
+      "end": 14.1
+    },
+    {
+      "word": "tuning",
+      "start": 14.1,
+      "end": 14.34
+    },
+    {
+      "word": "it,",
+      "start": 14.34,
+      "end": 14.52
+    },
+    {
+      "word": "and",
+      "start": 14.62,
+      "end": 14.84
+    },
+    {
+      "word": "the",
+      "start": 14.84,
+      "end": 14.94
+    },
+    {
+      "word": "same",
+      "start": 14.94,
+      "end": 15.14
+    },
+    {
+      "word": "rule",
+      "start": 15.14,
+      "end": 15.34
+    },
+    {
+      "word": "can",
+      "start": 15.34,
+      "end": 15.5
+    },
+    {
+      "word": "converge",
+      "start": 15.5,
+      "end": 15.84
+    },
+    {
+      "word": "in",
+      "start": 15.84,
+      "end": 16.02
+    },
+    {
+      "word": "hours",
+      "start": 16.02,
+      "end": 16.32
+    },
+    {
+      "word": "or",
+      "start": 16.32,
+      "end": 16.54
+    },
+    {
+      "word": "stall",
+      "start": 16.54,
+      "end": 16.82
+    },
+    {
+      "word": "for",
+      "start": 16.82,
+      "end": 17.0
+    },
+    {
+      "word": "weeks.",
+      "start": 17.0,
+      "end": 17.28
+    },
+    {
+      "word": "The",
+      "start": 17.82,
+      "end": 18.34
+    },
+    {
+      "word": "formula",
+      "start": 18.34,
+      "end": 18.58
+    },
+    {
+      "word": "is",
+      "start": 18.58,
+      "end": 18.96
+    },
+    {
+      "word": "easy.",
+      "start": 18.96,
+      "end": 19.26
+    },
+    {
+      "word": "The",
+      "start": 19.38,
+      "end": 19.82
+    },
+    {
+      "word": "landscape",
+      "start": 19.82,
+      "end": 20.12
+    },
+    {
+      "word": "is",
+      "start": 20.12,
+      "end": 20.42
+    },
+    {
+      "word": "not.",
+      "start": 20.42,
+      "end": 20.6
+    },
+    {
+      "word": "What",
+      "start": 21.86,
+      "end": 22.38
+    },
+    {
+      "word": "separates",
+      "start": 22.38,
+      "end": 22.68
+    },
+    {
+      "word": "a",
+      "start": 22.68,
+      "end": 22.88
+    },
+    {
+      "word": "model",
+      "start": 22.88,
+      "end": 23.12
+    },
+    {
+      "word": "that",
+      "start": 23.12,
+      "end": 23.3
+    },
+    {
+      "word": "learns",
+      "start": 23.3,
+      "end": 23.54
+    },
+    {
+      "word": "from",
+      "start": 23.54,
+      "end": 23.74
+    },
+    {
+      "word": "one",
+      "start": 23.74,
+      "end": 23.94
+    },
+    {
+      "word": "that",
+      "start": 23.94,
+      "end": 24.1
+    },
+    {
+      "word": "diverges",
+      "start": 24.1,
+      "end": 24.54
+    },
+    {
+      "word": "is",
+      "start": 24.54,
+      "end": 24.82
+    },
+    {
+      "word": "the",
+      "start": 24.82,
+      "end": 24.94
+    },
+    {
+      "word": "geometry",
+      "start": 24.94,
+      "end": 25.24
+    },
+    {
+      "word": "underneath,",
+      "start": 25.24,
+      "end": 25.62
+    },
+    {
+      "word": "direction,",
+      "start": 25.96,
+      "end": 26.3
+    },
+    {
+      "word": "step",
+      "start": 26.62,
+      "end": 26.9
+    },
+    {
+      "word": "size,",
+      "start": 26.9,
+      "end": 27.2
+    },
+    {
+      "word": "noise,",
+      "start": 27.52,
+      "end": 27.78
+    },
+    {
+      "word": "and",
+      "start": 27.98,
+      "end": 28.14
+    },
+    {
+      "word": "memory.",
+      "start": 28.14,
+      "end": 28.34
+    },
+    {
+      "word": "Every",
+      "start": 28.34,
+      "end": 29.3
+    },
+    {
+      "word": "modern",
+      "start": 29.3,
+      "end": 29.64
+    },
+    {
+      "word": "optimizer",
+      "start": 29.64,
+      "end": 30.18
+    },
+    {
+      "word": "is",
+      "start": 30.18,
+      "end": 30.32
+    },
+    {
+      "word": "a",
+      "start": 30.32,
+      "end": 30.4
+    },
+    {
+      "word": "variation",
+      "start": 30.4,
+      "end": 30.74
+    },
+    {
+      "word": "on",
+      "start": 30.74,
+      "end": 31.02
+    },
+    {
+      "word": "one",
+      "start": 31.02,
+      "end": 31.16
+    },
+    {
+      "word": "idea.",
+      "start": 31.16,
+      "end": 31.4
+    }
+  ]
+}

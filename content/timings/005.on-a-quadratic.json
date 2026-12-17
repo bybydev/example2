@@ -1,0 +1,1247 @@
+{
+  "audio": "005.on-a-quadratic.mp3",
+  "paragraph": 5,
+  "text": "On a quadratic, the optimal fixed learning rate is two divided by the sum of the largest and smallest curvature. That single choice splits the error equally between the two slowest modes. In practice, we rarely know those curvatures, so we find a good rate by sweeping upward with a learning rate range test and watching where the loss starts to climb. A fixed rate is a compromise, so schedules improve on it. Cosine decay lowers the rate smoothly toward zero. A warmup phase starts tiny and ramps up over the first few hundred steps, which keeps early training from wrecking the weights before the optimizer has found a reasonable basin.",
+  "transcript": "On a quadratic, the optimal fixed learning rate is 2 divided by the sum of the largest and smallest curvature. That single choice splits the error equally between the two slowest modes. In practice, we rarely know those curvatures, so we find a good rate by sweeping upward with a learning rate range test and watching where the loss starts to climb. A fixed rate is a compromise, so schedules improve on it. Cosine decay lowers the rate smoothly toward zero. A warm-up phase starts tiny and ramps up over the first few hundred steps, which keeps early training from wrecking the weights before the optimizer has found a reasonable basin.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 0
+    }
+  ],
+  "duration": 32.16,
+  "failed_words": 0,
+  "failures": [],
+  "extra_heard": [],
+  "words": [
+    {
+      "word": "On",
+      "start": 0.0,
+      "end": 0.28,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 0.28,
+      "end": 0.34,
+      "match": "exact"
+    },
+    {
+      "word": "quadratic,",
+      "start": 0.34,
+      "end": 0.68,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 0.98,
+      "end": 1.36,
+      "match": "exact"
+    },
+    {
+      "word": "optimal",
+      "start": 1.36,
+      "end": 1.68,
+      "match": "exact"
+    },
+    {
+      "word": "fixed",
+      "start": 1.68,
+      "end": 1.98,
+      "match": "exact"
+    },
+    {
+      "word": "learning",
+      "start": 1.98,
+      "end": 2.24,
+      "match": "exact"
+    },
+    {
+      "word": "rate",
+      "start": 2.24,
+      "end": 2.54,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 2.54,
+      "end": 2.78,
+      "match": "exact"
+    },
+    {
+      "word": "two",
+      "start": 2.78,
+      "end": 2.98,
+      "match": "exact"
+    },
+    {
+      "word": "divided",
+      "start": 2.98,
+      "end": 3.22,
+      "match": "exact"
+    },
+    {
+      "word": "by",
+      "start": 3.22,
+      "end": 3.52,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 3.52,
+      "end": 3.62,
+      "match": "exact"
+    },
+    {
+      "word": "sum",
+      "start": 3.62,
+      "end": 3.84,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 3.84,
+      "end": 4.06,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 4.06,
+      "end": 4.16,
+      "match": "exact"
+    },
+    {
+      "word": "largest",
+      "start": 4.16,
+      "end": 4.5,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 4.5,
+      "end": 4.76,
+      "match": "exact"
+    },
+    {
+      "word": "smallest",
+      "start": 4.76,
+      "end": 5.1,
+      "match": "exact"
+    },
+    {
+      "word": "curvature.",
+      "start": 5.1,
+      "end": 5.46,
+      "match": "exact"
+    },
+    {
+      "word": "That",
+      "start": 6.02,
+      "end": 6.5,
+      "match": "exact"
+    },
+    {
+      "word": "single",
+      "start": 6.5,
+      "end": 6.74,
+      "match": "exact"
+    },
+    {
+      "word": "choice",
+      "start": 6.74,
+      "end": 7.12,
+      "match": "exact"
+    },
+    {
+      "word": "splits",
+      "start": 7.12,
+      "end": 7.58,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 7.58,
+      "end": 7.78,
+      "match": "exact"
+    },
+    {
+      "word": "error",
+      "start": 7.78,
+      "end": 8.04,
+      "match": "exact"
+    },
+    {
+      "word": "equally",
+      "start": 8.04,
+      "end": 8.38,
+      "match": "exact"
+    },
+    {
+      "word": "between",
+      "start": 8.38,
+      "end": 8.74,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 8.74,
+      "end": 8.92,
+      "match": "exact"
+    },
+    {
+      "word": "two",
+      "start": 8.92,
+      "end": 9.08,
+      "match": "exact"
+    },
+    {
+      "word": "slowest",
+      "start": 9.08,
+      "end": 9.5,
+      "match": "exact"
+    },
+    {
+      "word": "modes.",
+      "start": 9.5,
+      "end": 9.74,
+      "match": "exact"
+    },
+    {
+      "word": "In",
+      "start": 10.14,
+      "end": 10.54,
+      "match": "exact"
+    },
+    {
+      "word": "practice,",
+      "start": 10.54,
+      "end": 10.9,
+      "match": "exact"
+    },
+    {
+      "word": "we",
+      "start": 11.06,
+      "end": 11.24,
+      "match": "exact"
+    },
+    {
+      "word": "rarely",
+      "start": 11.24,
+      "end": 11.48,
+      "match": "exact"
+    },
+    {
+      "word": "know",
+      "start": 11.48,
+      "end": 11.72,
+      "match": "exact"
+    },
+    {
+      "word": "those",
+      "start": 11.72,
+      "end": 11.88,
+      "match": "exact"
+    },
+    {
+      "word": "curvatures,",
+      "start": 11.88,
+      "end": 12.24,
+      "match": "exact"
+    },
+    {
+      "word": "so",
+      "start": 12.48,
+      "end": 12.88,
+      "match": "exact"
+    },
+    {
+      "word": "we",
+      "start": 12.88,
+      "end": 12.96,
+      "match": "exact"
+    },
+    {
+      "word": "find",
+      "start": 12.96,
+      "end": 13.14,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 13.14,
+      "end": 13.22,
+      "match": "exact"
+    },
+    {
+      "word": "good",
+      "start": 13.22,
+      "end": 13.36,
+      "match": "exact"
+    },
+    {
+      "word": "rate",
+      "start": 13.36,
+      "end": 13.58,
+      "match": "exact"
+    },
+    {
+      "word": "by",
+      "start": 13.58,
+      "end": 13.72,
+      "match": "exact"
+    },
+    {
+      "word": "sweeping",
+      "start": 13.72,
+      "end": 13.96,
+      "match": "exact"
+    },
+    {
+      "word": "upward",
+      "start": 13.96,
+      "end": 14.34,
+      "match": "exact"
+    },
+    {
+      "word": "with",
+      "start": 14.34,
+      "end": 14.58,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 14.58,
+      "end": 14.64,
+      "match": "exact"
+    },
+    {
+      "word": "learning",
+      "start": 14.64,
+      "end": 14.82,
+      "match": "exact"
+    },
+    {
+      "word": "rate",
+      "start": 14.82,
+      "end": 15.0,
+      "match": "exact"
+    },
+    {
+      "word": "range",
+      "start": 15.0,
+      "end": 15.22,
+      "match": "exact"
+    },
+    {
+      "word": "test",
+      "start": 15.22,
+      "end": 15.5,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 15.5,
+      "end": 15.8,
+      "match": "exact"
+    },
+    {
+      "word": "watching",
+      "start": 15.8,
+      "end": 16.12,
+      "match": "exact"
+    },
+    {
+      "word": "where",
+      "start": 16.12,
+      "end": 16.28,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 16.28,
+      "end": 16.4,
+      "match": "exact"
+    },
+    {
+      "word": "loss",
+      "start": 16.4,
+      "end": 16.58,
+      "match": "exact"
+    },
+    {
+      "word": "starts",
+      "start": 16.58,
+      "end": 16.78,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 16.78,
+      "end": 16.98,
+      "match": "exact"
+    },
+    {
+      "word": "climb.",
+      "start": 16.98,
+      "end": 17.2,
+      "match": "exact"
+    },
+    {
+      "word": "A",
+      "start": 17.7,
+      "end": 18.18,
+      "match": "exact"
+    },
+    {
+      "word": "fixed",
+      "start": 18.18,
+      "end": 18.38,
+      "match": "exact"
+    },
+    {
+      "word": "rate",
+      "start": 18.38,
+      "end": 18.58,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 18.58,
+      "end": 18.74,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 18.74,
+      "end": 18.84,
+      "match": "exact"
+    },
+    {
+      "word": "compromise,",
+      "start": 18.84,
+      "end": 19.16,
+      "match": "exact"
+    },
+    {
+      "word": "so",
+      "start": 19.44,
+      "end": 19.68,
+      "match": "exact"
+    },
+    {
+      "word": "schedules",
+      "start": 19.68,
+      "end": 20.0,
+      "match": "exact"
+    },
+    {
+      "word": "improve",
+      "start": 20.0,
+      "end": 20.22,
+      "match": "exact"
+    },
+    {
+      "word": "on",
+      "start": 20.22,
+      "end": 20.46,
+      "match": "exact"
+    },
+    {
+      "word": "it.",
+      "start": 20.46,
+      "end": 20.6,
+      "match": "exact"
+    },
+    {
+      "word": "Cosine",
+      "start": 21.18,
+      "end": 21.66,
+      "match": "exact"
+    },
+    {
+      "word": "decay",
+      "start": 21.66,
+      "end": 21.78,
+      "match": "exact"
+    },
+    {
+      "word": "lowers",
+      "start": 21.78,
+      "end": 22.16,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 22.16,
+      "end": 22.36,
+      "match": "exact"
+    },
+    {
+      "word": "rate",
+      "start": 22.36,
+      "end": 22.54,
+      "match": "exact"
+    },
+    {
+      "word": "smoothly",
+      "start": 22.54,
+      "end": 22.84,
+      "match": "exact"
+    },
+    {
+      "word": "toward",
+      "start": 22.84,
+      "end": 23.14,
+      "match": "exact"
+    },
+    {
+      "word": "zero.",
+      "start": 23.14,
+      "end": 23.4,
+      "match": "exact"
+    },
+    {
+      "word": "A",
+      "start": 23.4,
+      "end": 24.0,
+      "match": "exact"
+    },
+    {
+      "word": "warmup",
+      "start": 24.0,
+      "end": 24.4,
+      "match": "exact"
+    },
+    {
+      "word": "phase",
+      "start": 24.4,
+      "end": 24.58,
+      "match": "exact"
+    },
+    {
+      "word": "starts",
+      "start": 24.58,
+      "end": 24.86,
+      "match": "exact"
+    },
+    {
+      "word": "tiny",
+      "start": 24.86,
+      "end": 25.24,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 25.24,
+      "end": 25.48,
+      "match": "exact"
+    },
+    {
+      "word": "ramps",
+      "start": 25.48,
+      "end": 25.82,
+      "match": "exact"
+    },
+    {
+      "word": "up",
+      "start": 25.82,
+      "end": 25.88,
+      "match": "exact"
+    },
+    {
+      "word": "over",
+      "start": 25.88,
+      "end": 26.08,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 26.08,
+      "end": 26.2,
+      "match": "exact"
+    },
+    {
+      "word": "first",
+      "start": 26.2,
+      "end": 26.38,
+      "match": "exact"
+    },
+    {
+      "word": "few",
+      "start": 26.38,
+      "end": 26.56,
+      "match": "exact"
+    },
+    {
+      "word": "hundred",
+      "start": 26.56,
+      "end": 26.74,
+      "match": "exact"
+    },
+    {
+      "word": "steps,",
+      "start": 26.74,
+      "end": 27.04,
+      "match": "exact"
+    },
+    {
+      "word": "which",
+      "start": 27.26,
+      "end": 27.66,
+      "match": "exact"
+    },
+    {
+      "word": "keeps",
+      "start": 27.66,
+      "end": 27.88,
+      "match": "exact"
+    },
+    {
+      "word": "early",
+      "start": 27.88,
+      "end": 28.08,
+      "match": "exact"
+    },
+    {
+      "word": "training",
+      "start": 28.08,
+      "end": 28.44,
+      "match": "exact"
+    },
+    {
+      "word": "from",
+      "start": 28.44,
+      "end": 28.7,
+      "match": "exact"
+    },
+    {
+      "word": "wrecking",
+      "start": 28.7,
+      "end": 29.02,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 29.02,
+      "end": 29.1,
+      "match": "exact"
+    },
+    {
+      "word": "weights",
+      "start": 29.1,
+      "end": 29.32,
+      "match": "exact"
+    },
+    {
+      "word": "before",
+      "start": 29.32,
+      "end": 29.6,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 29.6,
+      "end": 29.78,
+      "match": "exact"
+    },
+    {
+      "word": "optimizer",
+      "start": 29.78,
+      "end": 30.3,
+      "match": "exact"
+    },
+    {
+      "word": "has",
+      "start": 30.3,
+      "end": 30.42,
+      "match": "exact"
+    },
+    {
+      "word": "found",
+      "start": 30.42,
+      "end": 30.64,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 30.64,
+      "end": 30.76,
+      "match": "exact"
+    },
+    {
+      "word": "reasonable",
+      "start": 30.76,
+      "end": 31.04,
+      "match": "exact"
+    },
+    {
+      "word": "basin.",
+      "start": 31.04,
+      "end": 31.36,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "On",
+      "start": 0.0,
+      "end": 0.28
+    },
+    {
+      "word": "a",
+      "start": 0.28,
+      "end": 0.34
+    },
+    {
+      "word": "quadratic,",
+      "start": 0.34,
+      "end": 0.68
+    },
+    {
+      "word": "the",
+      "start": 0.98,
+      "end": 1.36
+    },
+    {
+      "word": "optimal",
+      "start": 1.36,
+      "end": 1.68
+    },
+    {
+      "word": "fixed",
+      "start": 1.68,
+      "end": 1.98
+    },
+    {
+      "word": "learning",
+      "start": 1.98,
+      "end": 2.24
+    },
+    {
+      "word": "rate",
+      "start": 2.24,
+      "end": 2.54
+    },
+    {
+      "word": "is",
+      "start": 2.54,
+      "end": 2.78
+    },
+    {
+      "word": "2",
+      "start": 2.78,
+      "end": 2.98
+    },
+    {
+      "word": "divided",
+      "start": 2.98,
+      "end": 3.22
+    },
+    {
+      "word": "by",
+      "start": 3.22,
+      "end": 3.52
+    },
+    {
+      "word": "the",
+      "start": 3.52,
+      "end": 3.62
+    },
+    {
+      "word": "sum",
+      "start": 3.62,
+      "end": 3.84
+    },
+    {
+      "word": "of",
+      "start": 3.84,
+      "end": 4.06
+    },
+    {
+      "word": "the",
+      "start": 4.06,
+      "end": 4.16
+    },
+    {
+      "word": "largest",
+      "start": 4.16,
+      "end": 4.5
+    },
+    {
+      "word": "and",
+      "start": 4.5,
+      "end": 4.76
+    },
+    {
+      "word": "smallest",
+      "start": 4.76,
+      "end": 5.1
+    },
+    {
+      "word": "curvature.",
+      "start": 5.1,
+      "end": 5.46
+    },
+    {
+      "word": "That",
+      "start": 6.02,
+      "end": 6.5
+    },
+    {
+      "word": "single",
+      "start": 6.5,
+      "end": 6.74
+    },
+    {
+      "word": "choice",
+      "start": 6.74,
+      "end": 7.12
+    },
+    {
+      "word": "splits",
+      "start": 7.12,
+      "end": 7.58
+    },
+    {
+      "word": "the",
+      "start": 7.58,
+      "end": 7.78
+    },
+    {
+      "word": "error",
+      "start": 7.78,
+      "end": 8.04
+    },
+    {
+      "word": "equally",
+      "start": 8.04,
+      "end": 8.38
+    },
+    {
+      "word": "between",
+      "start": 8.38,
+      "end": 8.74
+    },
+    {
+      "word": "the",
+      "start": 8.74,
+      "end": 8.92
+    },
+    {
+      "word": "two",
+      "start": 8.92,
+      "end": 9.08
+    },
+    {
+      "word": "slowest",
+      "start": 9.08,
+      "end": 9.5
+    },
+    {
+      "word": "modes.",
+      "start": 9.5,
+      "end": 9.74
+    },
+    {
+      "word": "In",
+      "start": 10.14,
+      "end": 10.54
+    },
+    {
+      "word": "practice,",
+      "start": 10.54,
+      "end": 10.9
+    },
+    {
+      "word": "we",
+      "start": 11.06,
+      "end": 11.24
+    },
+    {
+      "word": "rarely",
+      "start": 11.24,
+      "end": 11.48
+    },
+    {
+      "word": "know",
+      "start": 11.48,
+      "end": 11.72
+    },
+    {
+      "word": "those",
+      "start": 11.72,
+      "end": 11.88
+    },
+    {
+      "word": "curvatures,",
+      "start": 11.88,
+      "end": 12.24
+    },
+    {
+      "word": "so",
+      "start": 12.48,
+      "end": 12.88
+    },
+    {
+      "word": "we",
+      "start": 12.88,
+      "end": 12.96
+    },
+    {
+      "word": "find",
+      "start": 12.96,
+      "end": 13.14
+    },
+    {
+      "word": "a",
+      "start": 13.14,
+      "end": 13.22
+    },
+    {
+      "word": "good",
+      "start": 13.22,
+      "end": 13.36
+    },
+    {
+      "word": "rate",
+      "start": 13.36,
+      "end": 13.58
+    },
+    {
+      "word": "by",
+      "start": 13.58,
+      "end": 13.72
+    },
+    {
+      "word": "sweeping",
+      "start": 13.72,
+      "end": 13.96
+    },
+    {
+      "word": "upward",
+      "start": 13.96,
+      "end": 14.34
+    },
+    {
+      "word": "with",
+      "start": 14.34,
+      "end": 14.58
+    },
+    {
+      "word": "a",
+      "start": 14.58,
+      "end": 14.64
+    },
+    {
+      "word": "learning",
+      "start": 14.64,
+      "end": 14.82
+    },
+    {
+      "word": "rate",
+      "start": 14.82,
+      "end": 15.0
+    },
+    {
+      "word": "range",
+      "start": 15.0,
+      "end": 15.22
+    },
+    {
+      "word": "test",
+      "start": 15.22,
+      "end": 15.5
+    },
+    {
+      "word": "and",
+      "start": 15.5,
+      "end": 15.8
+    },
+    {
+      "word": "watching",
+      "start": 15.8,
+      "end": 16.12
+    },
+    {
+      "word": "where",
+      "start": 16.12,
+      "end": 16.28
+    },
+    {
+      "word": "the",
+      "start": 16.28,
+      "end": 16.4
+    },
+    {
+      "word": "loss",
+      "start": 16.4,
+      "end": 16.58
+    },
+    {
+      "word": "starts",
+      "start": 16.58,
+      "end": 16.78
+    },
+    {
+      "word": "to",
+      "start": 16.78,
+      "end": 16.98
+    },
+    {
+      "word": "climb.",
+      "start": 16.98,
+      "end": 17.2
+    },
+    {
+      "word": "A",
+      "start": 17.7,
+      "end": 18.18
+    },
+    {
+      "word": "fixed",
+      "start": 18.18,
+      "end": 18.38
+    },
+    {
+      "word": "rate",
+      "start": 18.38,
+      "end": 18.58
+    },
+    {
+      "word": "is",
+      "start": 18.58,
+      "end": 18.74
+    },
+    {
+      "word": "a",
+      "start": 18.74,
+      "end": 18.84
+    },
+    {
+      "word": "compromise,",
+      "start": 18.84,
+      "end": 19.16
+    },
+    {
+      "word": "so",
+      "start": 19.44,
+      "end": 19.68
+    },
+    {
+      "word": "schedules",
+      "start": 19.68,
+      "end": 20.0
+    },
+    {
+      "word": "improve",
+      "start": 20.0,
+      "end": 20.22
+    },
+    {
+      "word": "on",
+      "start": 20.22,
+      "end": 20.46
+    },
+    {
+      "word": "it.",
+      "start": 20.46,
+      "end": 20.6
+    },
+    {
+      "word": "Cosine",
+      "start": 21.18,
+      "end": 21.66
+    },
+    {
+      "word": "decay",
+      "start": 21.66,
+      "end": 21.78
+    },
+    {
+      "word": "lowers",
+      "start": 21.78,
+      "end": 22.16
+    },
+    {
+      "word": "the",
+      "start": 22.16,
+      "end": 22.36
+    },
+    {
+      "word": "rate",
+      "start": 22.36,
+      "end": 22.54
+    },
+    {
+      "word": "smoothly",
+      "start": 22.54,
+      "end": 22.84
+    },
+    {
+      "word": "toward",
+      "start": 22.84,
+      "end": 23.14
+    },
+    {
+      "word": "zero.",
+      "start": 23.14,
+      "end": 23.4
+    },
+    {
+      "word": "A",
+      "start": 23.4,
+      "end": 24.0
+    },
+    {
+      "word": "warm",
+      "start": 24.0,
+      "end": 24.22
+    },
+    {
+      "word": "-up",
+      "start": 24.22,
+      "end": 24.4
+    },
+    {
+      "word": "phase",
+      "start": 24.4,
+      "end": 24.58
+    },
+    {
+      "word": "starts",
+      "start": 24.58,
+      "end": 24.86
+    },
+    {
+      "word": "tiny",
+      "start": 24.86,
+      "end": 25.24
+    },
+    {
+      "word": "and",
+      "start": 25.24,
+      "end": 25.48
+    },
+    {
+      "word": "ramps",
+      "start": 25.48,
+      "end": 25.82
+    },
+    {
+      "word": "up",
+      "start": 25.82,
+      "end": 25.88
+    },
+    {
+      "word": "over",
+      "start": 25.88,
+      "end": 26.08
+    },
+    {
+      "word": "the",
+      "start": 26.08,
+      "end": 26.2
+    },
+    {
+      "word": "first",
+      "start": 26.2,
+      "end": 26.38
+    },
+    {
+      "word": "few",
+      "start": 26.38,
+      "end": 26.56
+    },
+    {
+      "word": "hundred",
+      "start": 26.56,
+      "end": 26.74
+    },
+    {
+      "word": "steps,",
+      "start": 26.74,
+      "end": 27.04
+    },
+    {
+      "word": "which",
+      "start": 27.26,
+      "end": 27.66
+    },
+    {
+      "word": "keeps",
+      "start": 27.66,
+      "end": 27.88
+    },
+    {
+      "word": "early",
+      "start": 27.88,
+      "end": 28.08
+    },
+    {
+      "word": "training",
+      "start": 28.08,
+      "end": 28.44
+    },
+    {
+      "word": "from",
+      "start": 28.44,
+      "end": 28.7
+    },
+    {
+      "word": "wrecking",
+      "start": 28.7,
+      "end": 29.02
+    },
+    {
+      "word": "the",
+      "start": 29.02,
+      "end": 29.1
+    },
+    {
+      "word": "weights",
+      "start": 29.1,
+      "end": 29.32
+    },
+    {
+      "word": "before",
+      "start": 29.32,
+      "end": 29.6
+    },
+    {
+      "word": "the",
+      "start": 29.6,
+      "end": 29.78
+    },
+    {
+      "word": "optimizer",
+      "start": 29.78,
+      "end": 30.3
+    },
+    {
+      "word": "has",
+      "start": 30.3,
+      "end": 30.42
+    },
+    {
+      "word": "found",
+      "start": 30.42,
+      "end": 30.64
+    },
+    {
+      "word": "a",
+      "start": 30.64,
+      "end": 30.76
+    },
+    {
+      "word": "reasonable",
+      "start": 30.76,
+      "end": 31.04
+    },
+    {
+      "word": "basin.",
+      "start": 31.04,
+      "end": 31.36
+    }
+  ]
+}

@@ -5,43 +5,97 @@
   "fps": 30,
   "width": 1920,
   "height": 1080,
-  "totalFrames": 734,
-  "totalSeconds": 24.467,
+  "totalFrames": 12555,
+  "totalSeconds": 418.5,
   "chapters": [
     {
       "id": "01-hook",
       "compositionId": "Chapter01Hook",
       "title": "Hook",
       "startFrame": 0,
-      "durationInFrames": 210,
+      "durationInFrames": 1025,
       "startSeconds": 0.0,
-      "durationSeconds": 7.0,
+      "durationSeconds": 34.167,
       "paragraphs": [
         1
       ]
     },
     {
-      "id": "02-main-point",
-      "compositionId": "Chapter02MainPoint",
-      "title": "Main Point",
-      "startFrame": 210,
-      "durationInFrames": 299,
-      "startSeconds": 7.0,
-      "durationSeconds": 9.967,
+      "id": "02-loss-landscape",
+      "compositionId": "Chapter02LossLandscape",
+      "title": "Loss Landscape",
+      "startFrame": 1025,
+      "durationInFrames": 2059,
+      "startSeconds": 34.167,
+      "durationSeconds": 68.633,
       "paragraphs": [
-        2
+        2,
+        3
       ]
     },
     {
-      "id": "03-outro",
-      "compositionId": "Chapter03Outro",
-      "title": "Outro",
-      "startFrame": 509,
-      "durationInFrames": 225,
-      "startSeconds": 16.967,
-      "durationSeconds": 7.5,
+      "id": "03-step-size",
+      "compositionId": "Chapter03StepSize",
+      "title": "Step Size",
+      "startFrame": 3084,
+      "durationInFrames": 1990,
+      "startSeconds": 102.8,
+      "durationSeconds": 66.333,
       "paragraphs": [
-        3
+        4,
+        5
+      ]
+    },
+    {
+      "id": "04-noise-and-batching",
+      "compositionId": "Chapter04NoiseAndBatching",
+      "title": "Noise & Batching",
+      "startFrame": 5074,
+      "durationInFrames": 2010,
+      "startSeconds": 169.133,
+      "durationSeconds": 67.0,
+      "paragraphs": [
+        6,
+        7
+      ]
+    },
+    {
+      "id": "05-momentum",
+      "compositionId": "Chapter05Momentum",
+      "title": "Momentum",
+      "startFrame": 7084,
+      "durationInFrames": 2127,
+      "startSeconds": 236.133,
+      "durationSeconds": 70.9,
+      "paragraphs": [
+        8,
+        9
+      ]
+    },
+    {
+      "id": "06-adaptive-methods",
+      "compositionId": "Chapter06AdaptiveMethods",
+      "title": "Adaptive Methods",
+      "startFrame": 9211,
+      "durationInFrames": 2188,
+      "startSeconds": 307.033,
+      "durationSeconds": 72.933,
+      "paragraphs": [
+        10,
+        11
+      ]
+    },
+    {
+      "id": "07-recap-and-outro",
+      "compositionId": "Chapter07RecapAndOutro",
+      "title": "Recap & Outro",
+      "startFrame": 11399,
+      "durationInFrames": 1156,
+      "startSeconds": 379.967,
+      "durationSeconds": 38.533,
+      "paragraphs": [
+        12,
+        13
       ]
     }
   ],
@@ -50,369 +104,6804 @@
       "paragraph": 1,
       "chapterId": "01-hook",
       "startFrame": 0,
-      "durationInFrames": 162,
+      "durationInFrames": 977,
       "leadFrames": 15,
-      "voiceFrames": 138,
-      "audioFile": "voiceover/001.welcome-to-this.mp3",
+      "voiceFrames": 953,
+      "audioFile": "voiceover/001.every-frontier-model.mp3",
       "timingSource": "whisper",
-      "text": "Welcome to this video. Replace this hook paragraph with your real opening narration.",
+      "text": "Every frontier model on Earth is trained by a loop a student could write in five lines. You measure the slope of a loss function, then nudge millions of weights a little downhill. That simple rule powers everything from image generators to language models. Yet teams spend fortunes tuning it, and the same rule can converge in hours or stall for weeks. The formula is easy. The landscape is not. What separates a model that learns from one that diverges is the geometry underneath, direction, step size, noise, and memory. Every modern optimizer is a variation on one idea.",
       "words": [
         {
-          "w": "Welcome",
+          "w": "Every",
           "s": 15,
-          "e": 26
+          "e": 25
         },
         {
-          "w": "to",
-          "s": 26,
-          "e": 31
+          "w": "frontier",
+          "s": 25,
+          "e": 35
         },
         {
-          "w": "this",
-          "s": 31,
-          "e": 34
+          "w": "model",
+          "s": 35,
+          "e": 43
         },
         {
-          "w": "video.",
-          "s": 34,
-          "e": 41
+          "w": "on",
+          "s": 43,
+          "e": 50
         },
         {
-          "w": "Replace",
-          "s": 59,
-          "e": 73
+          "w": "Earth",
+          "s": 50,
+          "e": 57
         },
         {
-          "w": "this",
-          "s": 73,
+          "w": "is",
+          "s": 57,
+          "e": 62
+        },
+        {
+          "w": "trained",
+          "s": 62,
+          "e": 71
+        },
+        {
+          "w": "by",
+          "s": 71,
           "e": 77
         },
         {
-          "w": "hook",
+          "w": "a",
           "s": 77,
-          "e": 82
+          "e": 81
         },
         {
-          "w": "paragraph",
-          "s": 82,
+          "w": "loop",
+          "s": 81,
+          "e": 87
+        },
+        {
+          "w": "a",
+          "s": 87,
           "e": 92
         },
         {
-          "w": "with",
+          "w": "student",
           "s": 92,
+          "e": 99
+        },
+        {
+          "w": "could",
+          "s": 99,
           "e": 104
         },
         {
-          "w": "your",
+          "w": "write",
           "s": 104,
-          "e": 109
+          "e": 111
         },
         {
-          "w": "real",
-          "s": 109,
-          "e": 116
+          "w": "in",
+          "s": 111,
+          "e": 115
         },
         {
-          "w": "opening",
-          "s": 116,
-          "e": 126
+          "w": "five",
+          "s": 115,
+          "e": 121
         },
         {
-          "w": "narration.",
-          "s": 126,
-          "e": 136
+          "w": "lines.",
+          "s": 121,
+          "e": 131
+        },
+        {
+          "w": "You",
+          "s": 139,
+          "e": 152
+        },
+        {
+          "w": "measure",
+          "s": 152,
+          "e": 159
+        },
+        {
+          "w": "the",
+          "s": 159,
+          "e": 164
+        },
+        {
+          "w": "slope",
+          "s": 164,
+          "e": 169
+        },
+        {
+          "w": "of",
+          "s": 169,
+          "e": 173
+        },
+        {
+          "w": "a",
+          "s": 173,
+          "e": 175
+        },
+        {
+          "w": "loss",
+          "s": 175,
+          "e": 180
+        },
+        {
+          "w": "function,",
+          "s": 180,
+          "e": 189
+        },
+        {
+          "w": "then",
+          "s": 196,
+          "e": 205
+        },
+        {
+          "w": "nudge",
+          "s": 205,
+          "e": 215
+        },
+        {
+          "w": "millions",
+          "s": 215,
+          "e": 223
+        },
+        {
+          "w": "of",
+          "s": 223,
+          "e": 232
+        },
+        {
+          "w": "weights",
+          "s": 232,
+          "e": 238
+        },
+        {
+          "w": "a",
+          "s": 238,
+          "e": 243
+        },
+        {
+          "w": "little",
+          "s": 243,
+          "e": 247
+        },
+        {
+          "w": "downhill.",
+          "s": 247,
+          "e": 256
+        },
+        {
+          "w": "That",
+          "s": 275,
+          "e": 290
+        },
+        {
+          "w": "simple",
+          "s": 290,
+          "e": 298
+        },
+        {
+          "w": "rule",
+          "s": 298,
+          "e": 307
+        },
+        {
+          "w": "powers",
+          "s": 307,
+          "e": 317
+        },
+        {
+          "w": "everything",
+          "s": 317,
+          "e": 327
+        },
+        {
+          "w": "from",
+          "s": 327,
+          "e": 335
+        },
+        {
+          "w": "image",
+          "s": 335,
+          "e": 343
+        },
+        {
+          "w": "generators",
+          "s": 343,
+          "e": 353
+        },
+        {
+          "w": "to",
+          "s": 353,
+          "e": 364
+        },
+        {
+          "w": "language",
+          "s": 364,
+          "e": 373
+        },
+        {
+          "w": "models.",
+          "s": 373,
+          "e": 382
+        },
+        {
+          "w": "Yet",
+          "s": 391,
+          "e": 403
+        },
+        {
+          "w": "teams",
+          "s": 403,
+          "e": 413
+        },
+        {
+          "w": "spend",
+          "s": 413,
+          "e": 421
+        },
+        {
+          "w": "fortunes",
+          "s": 421,
+          "e": 438
+        },
+        {
+          "w": "tuning",
+          "s": 438,
+          "e": 445
+        },
+        {
+          "w": "it,",
+          "s": 445,
+          "e": 451
+        },
+        {
+          "w": "and",
+          "s": 454,
+          "e": 460
+        },
+        {
+          "w": "the",
+          "s": 460,
+          "e": 463
+        },
+        {
+          "w": "same",
+          "s": 463,
+          "e": 469
+        },
+        {
+          "w": "rule",
+          "s": 469,
+          "e": 475
+        },
+        {
+          "w": "can",
+          "s": 475,
+          "e": 480
+        },
+        {
+          "w": "converge",
+          "s": 480,
+          "e": 490
+        },
+        {
+          "w": "in",
+          "s": 490,
+          "e": 496
+        },
+        {
+          "w": "hours",
+          "s": 496,
+          "e": 505
+        },
+        {
+          "w": "or",
+          "s": 505,
+          "e": 511
+        },
+        {
+          "w": "stall",
+          "s": 511,
+          "e": 520
+        },
+        {
+          "w": "for",
+          "s": 520,
+          "e": 525
+        },
+        {
+          "w": "weeks.",
+          "s": 525,
+          "e": 533
+        },
+        {
+          "w": "The",
+          "s": 550,
+          "e": 565
+        },
+        {
+          "w": "formula",
+          "s": 565,
+          "e": 572
+        },
+        {
+          "w": "is",
+          "s": 572,
+          "e": 584
+        },
+        {
+          "w": "easy.",
+          "s": 584,
+          "e": 593
+        },
+        {
+          "w": "The",
+          "s": 596,
+          "e": 610
+        },
+        {
+          "w": "landscape",
+          "s": 610,
+          "e": 619
+        },
+        {
+          "w": "is",
+          "s": 619,
+          "e": 628
+        },
+        {
+          "w": "not.",
+          "s": 628,
+          "e": 633
+        },
+        {
+          "w": "What",
+          "s": 671,
+          "e": 686
+        },
+        {
+          "w": "separates",
+          "s": 686,
+          "e": 695
+        },
+        {
+          "w": "a",
+          "s": 695,
+          "e": 701
+        },
+        {
+          "w": "model",
+          "s": 701,
+          "e": 709
+        },
+        {
+          "w": "that",
+          "s": 709,
+          "e": 714
+        },
+        {
+          "w": "learns",
+          "s": 714,
+          "e": 721
+        },
+        {
+          "w": "from",
+          "s": 721,
+          "e": 727
+        },
+        {
+          "w": "one",
+          "s": 727,
+          "e": 733
+        },
+        {
+          "w": "that",
+          "s": 733,
+          "e": 738
+        },
+        {
+          "w": "diverges",
+          "s": 738,
+          "e": 751
+        },
+        {
+          "w": "is",
+          "s": 751,
+          "e": 760
+        },
+        {
+          "w": "the",
+          "s": 760,
+          "e": 763
+        },
+        {
+          "w": "geometry",
+          "s": 763,
+          "e": 772
+        },
+        {
+          "w": "underneath,",
+          "s": 772,
+          "e": 784
+        },
+        {
+          "w": "direction,",
+          "s": 794,
+          "e": 804
+        },
+        {
+          "w": "step",
+          "s": 814,
+          "e": 822
+        },
+        {
+          "w": "size,",
+          "s": 822,
+          "e": 831
+        },
+        {
+          "w": "noise,",
+          "s": 841,
+          "e": 848
+        },
+        {
+          "w": "and",
+          "s": 854,
+          "e": 859
+        },
+        {
+          "w": "memory.",
+          "s": 859,
+          "e": 865
+        },
+        {
+          "w": "Every",
+          "s": 865,
+          "e": 894
+        },
+        {
+          "w": "modern",
+          "s": 894,
+          "e": 904
+        },
+        {
+          "w": "optimizer",
+          "s": 904,
+          "e": 920
+        },
+        {
+          "w": "is",
+          "s": 920,
+          "e": 925
+        },
+        {
+          "w": "a",
+          "s": 925,
+          "e": 927
+        },
+        {
+          "w": "variation",
+          "s": 927,
+          "e": 937
+        },
+        {
+          "w": "on",
+          "s": 937,
+          "e": 946
+        },
+        {
+          "w": "one",
+          "s": 946,
+          "e": 950
+        },
+        {
+          "w": "idea.",
+          "s": 950,
+          "e": 957
         }
       ]
     },
     {
       "paragraph": 2,
-      "chapterId": "02-main-point",
-      "startFrame": 210,
-      "durationInFrames": 281,
+      "chapterId": "02-loss-landscape",
+      "startFrame": 1025,
+      "durationInFrames": 993,
       "leadFrames": 15,
-      "voiceFrames": 257,
-      "audioFile": "voiceover/002.here-is-the.mp3",
+      "voiceFrames": 969,
+      "audioFile": "voiceover/002.start-with-a.mp3",
       "timingSource": "whisper",
-      "text": "Here is the main point. Split your script into one paragraph per blank line so each paragraph maps to one voiceover clip and one Whisper timing sidecar.",
+      "text": "Start with a single parameter. The gradient is the direction of steepest uphill slope. Flip its sign, and you point straight downhill at that exact spot. The update rule multiplies that direction by a learning rate and subtracts it from the weights. Why does this work? A first order Taylor expansion says the loss changes roughly in proportion to how your step aligns with the gradient. Move against the gradient, and the first order term is guaranteed to drop. That guarantee is strictly local. Once the step gets large, or the surface bends, higher order terms take over, and the next update may drift from what the linear model promised.",
       "words": [
         {
-          "w": "Here",
+          "w": "Start",
           "s": 15,
-          "e": 25
+          "e": 26
+        },
+        {
+          "w": "with",
+          "s": 26,
+          "e": 31
+        },
+        {
+          "w": "a",
+          "s": 31,
+          "e": 35
+        },
+        {
+          "w": "single",
+          "s": 35,
+          "e": 41
+        },
+        {
+          "w": "parameter.",
+          "s": 41,
+          "e": 48
+        },
+        {
+          "w": "The",
+          "s": 61,
+          "e": 75
+        },
+        {
+          "w": "gradient",
+          "s": 75,
+          "e": 83
         },
         {
           "w": "is",
-          "s": 25,
-          "e": 29
+          "s": 83,
+          "e": 91
         },
         {
           "w": "the",
-          "s": 29,
-          "e": 32
-        },
-        {
-          "w": "main",
-          "s": 32,
-          "e": 37
-        },
-        {
-          "w": "point.",
-          "s": 37,
-          "e": 44
-        },
-        {
-          "w": "Split",
-          "s": 52,
-          "e": 66
-        },
-        {
-          "w": "your",
-          "s": 66,
-          "e": 72
-        },
-        {
-          "w": "script",
-          "s": 72,
-          "e": 82
-        },
-        {
-          "w": "into",
-          "s": 82,
-          "e": 88
-        },
-        {
-          "w": "one",
-          "s": 88,
+          "s": 91,
           "e": 95
         },
         {
-          "w": "paragraph",
+          "w": "direction",
           "s": 95,
-          "e": 109
+          "e": 104
         },
         {
-          "w": "per",
-          "s": 109,
+          "w": "of",
+          "s": 104,
+          "e": 113
+        },
+        {
+          "w": "steepest",
+          "s": 113,
+          "e": 128
+        },
+        {
+          "w": "uphill",
+          "s": 128,
+          "e": 134
+        },
+        {
+          "w": "slope.",
+          "s": 134,
+          "e": 145
+        },
+        {
+          "w": "Flip",
+          "s": 151,
+          "e": 161
+        },
+        {
+          "w": "its",
+          "s": 161,
+          "e": 166
+        },
+        {
+          "w": "sign,",
+          "s": 166,
+          "e": 173
+        },
+        {
+          "w": "and",
+          "s": 177,
+          "e": 183
+        },
+        {
+          "w": "you",
+          "s": 183,
+          "e": 185
+        },
+        {
+          "w": "point",
+          "s": 185,
+          "e": 190
+        },
+        {
+          "w": "straight",
+          "s": 190,
+          "e": 197
+        },
+        {
+          "w": "downhill",
+          "s": 197,
+          "e": 208
+        },
+        {
+          "w": "at",
+          "s": 208,
+          "e": 217
+        },
+        {
+          "w": "that",
+          "s": 217,
+          "e": 220
+        },
+        {
+          "w": "exact",
+          "s": 220,
+          "e": 226
+        },
+        {
+          "w": "spot.",
+          "s": 226,
+          "e": 236
+        },
+        {
+          "w": "The",
+          "s": 247,
+          "e": 261
+        },
+        {
+          "w": "update",
+          "s": 261,
+          "e": 268
+        },
+        {
+          "w": "rule",
+          "s": 268,
+          "e": 275
+        },
+        {
+          "w": "multiplies",
+          "s": 275,
+          "e": 292
+        },
+        {
+          "w": "that",
+          "s": 292,
+          "e": 296
+        },
+        {
+          "w": "direction",
+          "s": 296,
+          "e": 306
+        },
+        {
+          "w": "by",
+          "s": 306,
+          "e": 313
+        },
+        {
+          "w": "a",
+          "s": 313,
+          "e": 316
+        },
+        {
+          "w": "learning",
+          "s": 316,
+          "e": 322
+        },
+        {
+          "w": "rate",
+          "s": 322,
+          "e": 329
+        },
+        {
+          "w": "and",
+          "s": 329,
+          "e": 334
+        },
+        {
+          "w": "subtracts",
+          "s": 334,
+          "e": 348
+        },
+        {
+          "w": "it",
+          "s": 348,
+          "e": 350
+        },
+        {
+          "w": "from",
+          "s": 349,
+          "e": 353
+        },
+        {
+          "w": "the",
+          "s": 353,
+          "e": 356
+        },
+        {
+          "w": "weights.",
+          "s": 356,
+          "e": 362
+        },
+        {
+          "w": "Why",
+          "s": 382,
+          "e": 396
+        },
+        {
+          "w": "does",
+          "s": 396,
+          "e": 400
+        },
+        {
+          "w": "this",
+          "s": 400,
+          "e": 404
+        },
+        {
+          "w": "work?",
+          "s": 404,
+          "e": 410
+        },
+        {
+          "w": "A",
+          "s": 424,
+          "e": 438
+        },
+        {
+          "w": "first",
+          "s": 438,
+          "e": 444
+        },
+        {
+          "w": "order",
+          "s": 444,
+          "e": 451
+        },
+        {
+          "w": "Taylor",
+          "s": 470,
+          "e": 485
+        },
+        {
+          "w": "expansion",
+          "s": 485,
+          "e": 499
+        },
+        {
+          "w": "says",
+          "s": 499,
+          "e": 505
+        },
+        {
+          "w": "the",
+          "s": 505,
+          "e": 512
+        },
+        {
+          "w": "loss",
+          "s": 512,
+          "e": 519
+        },
+        {
+          "w": "changes",
+          "s": 519,
+          "e": 528
+        },
+        {
+          "w": "roughly",
+          "s": 528,
+          "e": 539
+        },
+        {
+          "w": "in",
+          "s": 539,
+          "e": 545
+        },
+        {
+          "w": "proportion",
+          "s": 545,
+          "e": 551
+        },
+        {
+          "w": "to",
+          "s": 551,
+          "e": 561
+        },
+        {
+          "w": "how",
+          "s": 561,
+          "e": 565
+        },
+        {
+          "w": "your",
+          "s": 565,
+          "e": 570
+        },
+        {
+          "w": "step",
+          "s": 570,
+          "e": 576
+        },
+        {
+          "w": "aligns",
+          "s": 576,
+          "e": 589
+        },
+        {
+          "w": "with",
+          "s": 589,
+          "e": 591
+        },
+        {
+          "w": "the",
+          "s": 591,
+          "e": 593
+        },
+        {
+          "w": "gradient.",
+          "s": 593,
+          "e": 601
+        },
+        {
+          "w": "Move",
+          "s": 617,
+          "e": 631
+        },
+        {
+          "w": "against",
+          "s": 631,
+          "e": 638
+        },
+        {
+          "w": "the",
+          "s": 638,
+          "e": 643
+        },
+        {
+          "w": "gradient,",
+          "s": 643,
+          "e": 651
+        },
+        {
+          "w": "and",
+          "s": 654,
+          "e": 659
+        },
+        {
+          "w": "the",
+          "s": 659,
+          "e": 661
+        },
+        {
+          "w": "first",
+          "s": 661,
+          "e": 666
+        },
+        {
+          "w": "order",
+          "s": 666,
+          "e": 672
+        },
+        {
+          "w": "term",
+          "s": 672,
+          "e": 679
+        },
+        {
+          "w": "is",
+          "s": 679,
+          "e": 686
+        },
+        {
+          "w": "guaranteed",
+          "s": 686,
+          "e": 697
+        },
+        {
+          "w": "to",
+          "s": 697,
+          "e": 706
+        },
+        {
+          "w": "drop.",
+          "s": 706,
+          "e": 713
+        },
+        {
+          "w": "That",
+          "s": 724,
+          "e": 738
+        },
+        {
+          "w": "guarantee",
+          "s": 738,
+          "e": 748
+        },
+        {
+          "w": "is",
+          "s": 748,
+          "e": 758
+        },
+        {
+          "w": "strictly",
+          "s": 758,
+          "e": 764
+        },
+        {
+          "w": "local.",
+          "s": 764,
+          "e": 775
+        },
+        {
+          "w": "Once",
+          "s": 775,
+          "e": 795
+        },
+        {
+          "w": "the",
+          "s": 795,
+          "e": 802
+        },
+        {
+          "w": "step",
+          "s": 802,
+          "e": 806
+        },
+        {
+          "w": "gets",
+          "s": 806,
+          "e": 811
+        },
+        {
+          "w": "large,",
+          "s": 811,
+          "e": 821
+        },
+        {
+          "w": "or",
+          "s": 826,
+          "e": 830
+        },
+        {
+          "w": "the",
+          "s": 830,
+          "e": 833
+        },
+        {
+          "w": "surface",
+          "s": 833,
+          "e": 839
+        },
+        {
+          "w": "bends,",
+          "s": 839,
+          "e": 848
+        },
+        {
+          "w": "higher",
+          "s": 855,
+          "e": 860
+        },
+        {
+          "w": "order",
+          "s": 860,
+          "e": 865
+        },
+        {
+          "w": "terms",
+          "s": 865,
+          "e": 874
+        },
+        {
+          "w": "take",
+          "s": 874,
+          "e": 880
+        },
+        {
+          "w": "over,",
+          "s": 880,
+          "e": 887
+        },
+        {
+          "w": "and",
+          "s": 891,
+          "e": 896
+        },
+        {
+          "w": "the",
+          "s": 896,
+          "e": 898
+        },
+        {
+          "w": "next",
+          "s": 898,
+          "e": 904
+        },
+        {
+          "w": "update",
+          "s": 904,
+          "e": 913
+        },
+        {
+          "w": "may",
+          "s": 913,
+          "e": 918
+        },
+        {
+          "w": "drift",
+          "s": 918,
+          "e": 925
+        },
+        {
+          "w": "from",
+          "s": 925,
+          "e": 931
+        },
+        {
+          "w": "what",
+          "s": 931,
+          "e": 934
+        },
+        {
+          "w": "the",
+          "s": 934,
+          "e": 938
+        },
+        {
+          "w": "linear",
+          "s": 938,
+          "e": 943
+        },
+        {
+          "w": "model",
+          "s": 943,
+          "e": 950
+        },
+        {
+          "w": "promised.",
+          "s": 950,
+          "e": 962
+        }
+      ]
+    },
+    {
+      "paragraph": 3,
+      "chapterId": "02-loss-landscape",
+      "startFrame": 2018,
+      "durationInFrames": 1048,
+      "leadFrames": 15,
+      "voiceFrames": 1024,
+      "audioFile": "voiceover/003.picture-a-quadratic.mp3",
+      "timingSource": "whisper",
+      "text": "Picture a quadratic bowl. Steepness in each direction comes from the curvature of the loss. A long narrow valley has huge curvature across the walls and tiny curvature along the floor. The ratio of largest to smallest curvature is called the condition number. When that number is large, the gradient points almost perpendicular to the direction you actually want to travel. So plain gradient descent zigzags across the steep walls while creeping along the valley floor. A harmonic oscillator analogy makes this exact. In the worst case, gradient descent shrinks the error by kappa minus one over kappa plus one on each step. A poor condition number turns a smooth problem into a slow grind.",
+      "words": [
+        {
+          "w": "Picture",
+          "s": 15,
+          "e": 26
+        },
+        {
+          "w": "a",
+          "s": 26,
+          "e": 31
+        },
+        {
+          "w": "quadratic",
+          "s": 31,
+          "e": 38
+        },
+        {
+          "w": "bowl.",
+          "s": 38,
+          "e": 49
+        },
+        {
+          "w": "Steepness",
+          "s": 69,
+          "e": 85
+        },
+        {
+          "w": "in",
+          "s": 85,
+          "e": 89
+        },
+        {
+          "w": "each",
+          "s": 89,
+          "e": 95
+        },
+        {
+          "w": "direction",
+          "s": 95,
+          "e": 106
+        },
+        {
+          "w": "comes",
+          "s": 106,
+          "e": 116
+        },
+        {
+          "w": "from",
+          "s": 116,
+          "e": 123
+        },
+        {
+          "w": "the",
+          "s": 123,
+          "e": 127
+        },
+        {
+          "w": "curvature",
+          "s": 127,
+          "e": 134
+        },
+        {
+          "w": "of",
+          "s": 134,
+          "e": 144
+        },
+        {
+          "w": "the",
+          "s": 144,
+          "e": 146
+        },
+        {
+          "w": "loss.",
+          "s": 146,
+          "e": 154
+        },
+        {
+          "w": "A",
+          "s": 161,
+          "e": 170
+        },
+        {
+          "w": "long",
+          "s": 170,
+          "e": 179
+        },
+        {
+          "w": "narrow",
+          "s": 181,
+          "e": 188
+        },
+        {
+          "w": "valley",
+          "s": 188,
+          "e": 198
+        },
+        {
+          "w": "has",
+          "s": 198,
+          "e": 205
+        },
+        {
+          "w": "huge",
+          "s": 205,
+          "e": 214
+        },
+        {
+          "w": "curvature",
+          "s": 214,
+          "e": 226
+        },
+        {
+          "w": "across",
+          "s": 226,
+          "e": 235
+        },
+        {
+          "w": "the",
+          "s": 235,
+          "e": 243
+        },
+        {
+          "w": "walls",
+          "s": 243,
+          "e": 251
+        },
+        {
+          "w": "and",
+          "s": 251,
+          "e": 256
+        },
+        {
+          "w": "tiny",
+          "s": 256,
+          "e": 263
+        },
+        {
+          "w": "curvature",
+          "s": 263,
+          "e": 275
+        },
+        {
+          "w": "along",
+          "s": 275,
+          "e": 284
+        },
+        {
+          "w": "the",
+          "s": 284,
+          "e": 290
+        },
+        {
+          "w": "floor.",
+          "s": 290,
+          "e": 296
+        },
+        {
+          "w": "The",
+          "s": 302,
+          "e": 312
+        },
+        {
+          "w": "ratio",
+          "s": 312,
+          "e": 320
+        },
+        {
+          "w": "of",
+          "s": 320,
+          "e": 325
+        },
+        {
+          "w": "largest",
+          "s": 325,
+          "e": 337
+        },
+        {
+          "w": "to",
+          "s": 337,
+          "e": 343
+        },
+        {
+          "w": "smallest",
+          "s": 343,
+          "e": 352
+        },
+        {
+          "w": "curvature",
+          "s": 352,
+          "e": 362
+        },
+        {
+          "w": "is",
+          "s": 362,
+          "e": 373
+        },
+        {
+          "w": "called",
+          "s": 373,
+          "e": 379
+        },
+        {
+          "w": "the",
+          "s": 379,
+          "e": 382
+        },
+        {
+          "w": "condition",
+          "s": 382,
+          "e": 389
+        },
+        {
+          "w": "number.",
+          "s": 389,
+          "e": 400
+        },
+        {
+          "w": "When",
+          "s": 407,
+          "e": 419
+        },
+        {
+          "w": "that",
+          "s": 419,
+          "e": 423
+        },
+        {
+          "w": "number",
+          "s": 423,
+          "e": 429
+        },
+        {
+          "w": "is",
+          "s": 429,
+          "e": 433
+        },
+        {
+          "w": "large,",
+          "s": 433,
+          "e": 443
+        },
+        {
+          "w": "the",
+          "s": 448,
+          "e": 451
+        },
+        {
+          "w": "gradient",
+          "s": 451,
+          "e": 460
+        },
+        {
+          "w": "points",
+          "s": 460,
+          "e": 470
+        },
+        {
+          "w": "almost",
+          "s": 470,
+          "e": 479
+        },
+        {
+          "w": "perpendicular",
+          "s": 479,
+          "e": 493
+        },
+        {
+          "w": "to",
+          "s": 493,
+          "e": 505
+        },
+        {
+          "w": "the",
+          "s": 505,
+          "e": 508
+        },
+        {
+          "w": "direction",
+          "s": 508,
+          "e": 517
+        },
+        {
+          "w": "you",
+          "s": 517,
+          "e": 523
+        },
+        {
+          "w": "actually",
+          "s": 523,
+          "e": 532
+        },
+        {
+          "w": "want",
+          "s": 532,
+          "e": 537
+        },
+        {
+          "w": "to",
+          "s": 537,
+          "e": 539
+        },
+        {
+          "w": "travel.",
+          "s": 539,
+          "e": 548
+        },
+        {
+          "w": "So",
+          "s": 553,
+          "e": 566
+        },
+        {
+          "w": "plain",
+          "s": 566,
+          "e": 573
+        },
+        {
+          "w": "gradient",
+          "s": 573,
+          "e": 584
+        },
+        {
+          "w": "descent",
+          "s": 584,
+          "e": 595
+        },
+        {
+          "w": "zigzags",
+          "s": 595,
+          "e": 617
+        },
+        {
+          "w": "across",
+          "s": 617,
+          "e": 622
+        },
+        {
+          "w": "the",
+          "s": 622,
+          "e": 628
+        },
+        {
+          "w": "steep",
+          "s": 628,
+          "e": 634
+        },
+        {
+          "w": "walls",
+          "s": 634,
+          "e": 644
+        },
+        {
+          "w": "while",
+          "s": 644,
+          "e": 650
+        },
+        {
+          "w": "creeping",
+          "s": 650,
+          "e": 656
+        },
+        {
+          "w": "along",
+          "s": 656,
+          "e": 665
+        },
+        {
+          "w": "the",
+          "s": 665,
+          "e": 670
+        },
+        {
+          "w": "valley",
+          "s": 670,
+          "e": 675
+        },
+        {
+          "w": "floor.",
+          "s": 675,
+          "e": 683
+        },
+        {
+          "w": "A",
+          "s": 689,
+          "e": 699
+        },
+        {
+          "w": "harmonic",
+          "s": 699,
+          "e": 709
+        },
+        {
+          "w": "oscillator",
+          "s": 709,
+          "e": 718
+        },
+        {
+          "w": "analogy",
+          "s": 718,
+          "e": 731
+        },
+        {
+          "w": "makes",
+          "s": 731,
+          "e": 743
+        },
+        {
+          "w": "this",
+          "s": 743,
+          "e": 750
+        },
+        {
+          "w": "exact.",
+          "s": 750,
+          "e": 758
+        },
+        {
+          "w": "In",
+          "s": 766,
+          "e": 776
+        },
+        {
+          "w": "the",
+          "s": 776,
+          "e": 779
+        },
+        {
+          "w": "worst",
+          "s": 779,
+          "e": 783
+        },
+        {
+          "w": "case,",
+          "s": 783,
+          "e": 790
+        },
+        {
+          "w": "gradient",
+          "s": 797,
+          "e": 806
+        },
+        {
+          "w": "descent",
+          "s": 806,
+          "e": 817
+        },
+        {
+          "w": "shrinks",
+          "s": 817,
+          "e": 829
+        },
+        {
+          "w": "the",
+          "s": 829,
+          "e": 833
+        },
+        {
+          "w": "error",
+          "s": 833,
+          "e": 839
+        },
+        {
+          "w": "by",
+          "s": 839,
+          "e": 846
+        },
+        {
+          "w": "kappa",
+          "s": 846,
+          "e": 856
+        },
+        {
+          "w": "minus",
+          "s": 856,
+          "e": 864
+        },
+        {
+          "w": "one",
+          "s": 864,
+          "e": 872
+        },
+        {
+          "w": "over",
+          "s": 872,
+          "e": 883
+        },
+        {
+          "w": "kappa",
+          "s": 883,
+          "e": 894
+        },
+        {
+          "w": "plus",
+          "s": 894,
+          "e": 901
+        },
+        {
+          "w": "one",
+          "s": 901,
+          "e": 907
+        },
+        {
+          "w": "on",
+          "s": 907,
+          "e": 912
+        },
+        {
+          "w": "each",
+          "s": 912,
+          "e": 916
+        },
+        {
+          "w": "step.",
+          "s": 916,
+          "e": 922
+        },
+        {
+          "w": "A",
+          "s": 927,
+          "e": 941
+        },
+        {
+          "w": "poor",
+          "s": 941,
+          "e": 949
+        },
+        {
+          "w": "condition",
+          "s": 949,
+          "e": 957
+        },
+        {
+          "w": "number",
+          "s": 957,
+          "e": 966
+        },
+        {
+          "w": "turns",
+          "s": 966,
+          "e": 977
+        },
+        {
+          "w": "a",
+          "s": 977,
+          "e": 981
+        },
+        {
+          "w": "smooth",
+          "s": 981,
+          "e": 988
+        },
+        {
+          "w": "problem",
+          "s": 988,
+          "e": 998
+        },
+        {
+          "w": "into",
+          "s": 998,
+          "e": 1008
+        },
+        {
+          "w": "a",
+          "s": 1008,
+          "e": 1012
+        },
+        {
+          "w": "slow",
+          "s": 1012,
+          "e": 1018
+        },
+        {
+          "w": "grind.",
+          "s": 1018,
+          "e": 1025
+        }
+      ]
+    },
+    {
+      "paragraph": 4,
+      "chapterId": "03-step-size",
+      "startFrame": 3084,
+      "durationInFrames": 983,
+      "leadFrames": 15,
+      "voiceFrames": 959,
+      "audioFile": "voiceover/004.the-learning-rate.mp3",
+      "timingSource": "whisper",
+      "text": "The learning rate is where most training runs live or die. A tiny step makes every update crawl and burn compute. Once the step grows too large, each update overshoots the valley and the loss explodes. For a quadratic, the stability threshold is clean. Along the sharpest direction, gradient descent converges only when the step size times its curvature stays below two. Above that edge, the error grows step after step. Inside the stable region, the best rate balances the two extremes. A small learning rate shrinks slowly along the flat direction, while a rate near that edge rings violently against the steep wall.",
+      "words": [
+        {
+          "w": "The",
+          "s": 15,
+          "e": 22
+        },
+        {
+          "w": "learning",
+          "s": 22,
+          "e": 28
+        },
+        {
+          "w": "rate",
+          "s": 28,
+          "e": 35
+        },
+        {
+          "w": "is",
+          "s": 35,
+          "e": 41
+        },
+        {
+          "w": "where",
+          "s": 41,
+          "e": 46
+        },
+        {
+          "w": "most",
+          "s": 46,
+          "e": 52
+        },
+        {
+          "w": "training",
+          "s": 52,
+          "e": 63
+        },
+        {
+          "w": "runs",
+          "s": 63,
+          "e": 71
+        },
+        {
+          "w": "live",
+          "s": 71,
+          "e": 82
+        },
+        {
+          "w": "or",
+          "s": 82,
+          "e": 92
+        },
+        {
+          "w": "die.",
+          "s": 92,
+          "e": 100
+        },
+        {
+          "w": "A",
+          "s": 106,
           "e": 118
         },
         {
-          "w": "blank",
+          "w": "tiny",
           "s": 118,
           "e": 125
         },
         {
-          "w": "line",
+          "w": "step",
           "s": 125,
-          "e": 134
+          "e": 133
         },
         {
-          "w": "so",
-          "s": 138,
-          "e": 143
+          "w": "makes",
+          "s": 133,
+          "e": 140
+        },
+        {
+          "w": "every",
+          "s": 140,
+          "e": 148
+        },
+        {
+          "w": "update",
+          "s": 148,
+          "e": 161
+        },
+        {
+          "w": "crawl",
+          "s": 161,
+          "e": 169
+        },
+        {
+          "w": "and",
+          "s": 169,
+          "e": 179
+        },
+        {
+          "w": "burn",
+          "s": 179,
+          "e": 185
+        },
+        {
+          "w": "compute.",
+          "s": 185,
+          "e": 196
+        },
+        {
+          "w": "Once",
+          "s": 203,
+          "e": 218
+        },
+        {
+          "w": "the",
+          "s": 218,
+          "e": 223
+        },
+        {
+          "w": "step",
+          "s": 223,
+          "e": 228
+        },
+        {
+          "w": "grows",
+          "s": 228,
+          "e": 233
+        },
+        {
+          "w": "too",
+          "s": 233,
+          "e": 242
+        },
+        {
+          "w": "large,",
+          "s": 242,
+          "e": 251
         },
         {
           "w": "each",
-          "s": 143,
-          "e": 149
+          "s": 257,
+          "e": 265
         },
         {
-          "w": "paragraph",
-          "s": 149,
-          "e": 162
+          "w": "update",
+          "s": 265,
+          "e": 274
         },
         {
-          "w": "maps",
-          "s": 162,
-          "e": 173
+          "w": "overshoots",
+          "s": 274,
+          "e": 292
+        },
+        {
+          "w": "the",
+          "s": 292,
+          "e": 296
+        },
+        {
+          "w": "valley",
+          "s": 296,
+          "e": 303
+        },
+        {
+          "w": "and",
+          "s": 303,
+          "e": 311
+        },
+        {
+          "w": "the",
+          "s": 311,
+          "e": 314
+        },
+        {
+          "w": "loss",
+          "s": 314,
+          "e": 320
+        },
+        {
+          "w": "explodes.",
+          "s": 320,
+          "e": 334
+        },
+        {
+          "w": "For",
+          "s": 343,
+          "e": 352
+        },
+        {
+          "w": "a",
+          "s": 352,
+          "e": 354
+        },
+        {
+          "w": "quadratic,",
+          "s": 354,
+          "e": 364
+        },
+        {
+          "w": "the",
+          "s": 373,
+          "e": 379
+        },
+        {
+          "w": "stability",
+          "s": 379,
+          "e": 388
+        },
+        {
+          "w": "threshold",
+          "s": 388,
+          "e": 400
+        },
+        {
+          "w": "is",
+          "s": 400,
+          "e": 409
+        },
+        {
+          "w": "clean.",
+          "s": 409,
+          "e": 416
+        },
+        {
+          "w": "Along",
+          "s": 424,
+          "e": 438
+        },
+        {
+          "w": "the",
+          "s": 438,
+          "e": 443
+        },
+        {
+          "w": "sharpest",
+          "s": 443,
+          "e": 455
+        },
+        {
+          "w": "direction,",
+          "s": 455,
+          "e": 463
+        },
+        {
+          "w": "gradient",
+          "s": 472,
+          "e": 483
+        },
+        {
+          "w": "descent",
+          "s": 483,
+          "e": 493
+        },
+        {
+          "w": "converges",
+          "s": 493,
+          "e": 513
+        },
+        {
+          "w": "only",
+          "s": 513,
+          "e": 521
+        },
+        {
+          "w": "when",
+          "s": 521,
+          "e": 529
+        },
+        {
+          "w": "the",
+          "s": 529,
+          "e": 532
+        },
+        {
+          "w": "step",
+          "s": 532,
+          "e": 538
+        },
+        {
+          "w": "size",
+          "s": 538,
+          "e": 545
+        },
+        {
+          "w": "times",
+          "s": 545,
+          "e": 554
+        },
+        {
+          "w": "its",
+          "s": 554,
+          "e": 562
+        },
+        {
+          "w": "curvature",
+          "s": 562,
+          "e": 570
+        },
+        {
+          "w": "stays",
+          "s": 570,
+          "e": 580
+        },
+        {
+          "w": "below",
+          "s": 580,
+          "e": 590
+        },
+        {
+          "w": "two.",
+          "s": 590,
+          "e": 599
+        },
+        {
+          "w": "Above",
+          "s": 606,
+          "e": 622
+        },
+        {
+          "w": "that",
+          "s": 622,
+          "e": 629
+        },
+        {
+          "w": "edge,",
+          "s": 629,
+          "e": 638
+        },
+        {
+          "w": "the",
+          "s": 640,
+          "e": 643
+        },
+        {
+          "w": "error",
+          "s": 643,
+          "e": 649
+        },
+        {
+          "w": "grows",
+          "s": 649,
+          "e": 659
+        },
+        {
+          "w": "step",
+          "s": 659,
+          "e": 667
+        },
+        {
+          "w": "after",
+          "s": 667,
+          "e": 676
+        },
+        {
+          "w": "step.",
+          "s": 676,
+          "e": 683
+        },
+        {
+          "w": "Inside",
+          "s": 692,
+          "e": 707
+        },
+        {
+          "w": "the",
+          "s": 707,
+          "e": 714
+        },
+        {
+          "w": "stable",
+          "s": 714,
+          "e": 721
+        },
+        {
+          "w": "region,",
+          "s": 721,
+          "e": 728
+        },
+        {
+          "w": "the",
+          "s": 737,
+          "e": 741
+        },
+        {
+          "w": "best",
+          "s": 741,
+          "e": 747
+        },
+        {
+          "w": "rate",
+          "s": 747,
+          "e": 754
+        },
+        {
+          "w": "balances",
+          "s": 754,
+          "e": 766
+        },
+        {
+          "w": "the",
+          "s": 766,
+          "e": 771
+        },
+        {
+          "w": "two",
+          "s": 771,
+          "e": 775
+        },
+        {
+          "w": "extremes.",
+          "s": 775,
+          "e": 785
+        },
+        {
+          "w": "A",
+          "s": 797,
+          "e": 809
+        },
+        {
+          "w": "small",
+          "s": 809,
+          "e": 816
+        },
+        {
+          "w": "learning",
+          "s": 816,
+          "e": 824
+        },
+        {
+          "w": "rate",
+          "s": 824,
+          "e": 831
+        },
+        {
+          "w": "shrinks",
+          "s": 831,
+          "e": 840
+        },
+        {
+          "w": "slowly",
+          "s": 840,
+          "e": 848
+        },
+        {
+          "w": "along",
+          "s": 848,
+          "e": 858
+        },
+        {
+          "w": "the",
+          "s": 858,
+          "e": 863
+        },
+        {
+          "w": "flat",
+          "s": 863,
+          "e": 868
+        },
+        {
+          "w": "direction,",
+          "s": 868,
+          "e": 880
+        },
+        {
+          "w": "while",
+          "s": 880,
+          "e": 895
+        },
+        {
+          "w": "a",
+          "s": 895,
+          "e": 899
+        },
+        {
+          "w": "rate",
+          "s": 899,
+          "e": 904
+        },
+        {
+          "w": "near",
+          "s": 904,
+          "e": 908
+        },
+        {
+          "w": "that",
+          "s": 908,
+          "e": 913
+        },
+        {
+          "w": "edge",
+          "s": 913,
+          "e": 920
+        },
+        {
+          "w": "rings",
+          "s": 920,
+          "e": 927
+        },
+        {
+          "w": "violently",
+          "s": 927,
+          "e": 938
+        },
+        {
+          "w": "against",
+          "s": 938,
+          "e": 948
+        },
+        {
+          "w": "the",
+          "s": 948,
+          "e": 954
+        },
+        {
+          "w": "steep",
+          "s": 954,
+          "e": 959
+        },
+        {
+          "w": "wall.",
+          "s": 959,
+          "e": 965
+        }
+      ]
+    },
+    {
+      "paragraph": 5,
+      "chapterId": "03-step-size",
+      "startFrame": 4067,
+      "durationInFrames": 989,
+      "leadFrames": 15,
+      "voiceFrames": 965,
+      "audioFile": "voiceover/005.on-a-quadratic.mp3",
+      "timingSource": "whisper",
+      "text": "On a quadratic, the optimal fixed learning rate is two divided by the sum of the largest and smallest curvature. That single choice splits the error equally between the two slowest modes. In practice, we rarely know those curvatures, so we find a good rate by sweeping upward with a learning rate range test and watching where the loss starts to climb. A fixed rate is a compromise, so schedules improve on it. Cosine decay lowers the rate smoothly toward zero. A warmup phase starts tiny and ramps up over the first few hundred steps, which keeps early training from wrecking the weights before the optimizer has found a reasonable basin.",
+      "words": [
+        {
+          "w": "On",
+          "s": 15,
+          "e": 23
+        },
+        {
+          "w": "a",
+          "s": 23,
+          "e": 25
+        },
+        {
+          "w": "quadratic,",
+          "s": 25,
+          "e": 35
+        },
+        {
+          "w": "the",
+          "s": 44,
+          "e": 56
+        },
+        {
+          "w": "optimal",
+          "s": 56,
+          "e": 65
+        },
+        {
+          "w": "fixed",
+          "s": 65,
+          "e": 74
+        },
+        {
+          "w": "learning",
+          "s": 74,
+          "e": 82
+        },
+        {
+          "w": "rate",
+          "s": 82,
+          "e": 91
+        },
+        {
+          "w": "is",
+          "s": 91,
+          "e": 98
+        },
+        {
+          "w": "two",
+          "s": 98,
+          "e": 104
+        },
+        {
+          "w": "divided",
+          "s": 104,
+          "e": 112
+        },
+        {
+          "w": "by",
+          "s": 112,
+          "e": 121
+        },
+        {
+          "w": "the",
+          "s": 121,
+          "e": 124
+        },
+        {
+          "w": "sum",
+          "s": 124,
+          "e": 130
+        },
+        {
+          "w": "of",
+          "s": 130,
+          "e": 137
+        },
+        {
+          "w": "the",
+          "s": 137,
+          "e": 140
+        },
+        {
+          "w": "largest",
+          "s": 140,
+          "e": 150
+        },
+        {
+          "w": "and",
+          "s": 150,
+          "e": 158
+        },
+        {
+          "w": "smallest",
+          "s": 158,
+          "e": 168
+        },
+        {
+          "w": "curvature.",
+          "s": 168,
+          "e": 179
+        },
+        {
+          "w": "That",
+          "s": 196,
+          "e": 210
+        },
+        {
+          "w": "single",
+          "s": 210,
+          "e": 217
+        },
+        {
+          "w": "choice",
+          "s": 217,
+          "e": 229
+        },
+        {
+          "w": "splits",
+          "s": 229,
+          "e": 242
+        },
+        {
+          "w": "the",
+          "s": 242,
+          "e": 248
+        },
+        {
+          "w": "error",
+          "s": 248,
+          "e": 256
+        },
+        {
+          "w": "equally",
+          "s": 256,
+          "e": 266
+        },
+        {
+          "w": "between",
+          "s": 266,
+          "e": 277
+        },
+        {
+          "w": "the",
+          "s": 277,
+          "e": 283
+        },
+        {
+          "w": "two",
+          "s": 283,
+          "e": 287
+        },
+        {
+          "w": "slowest",
+          "s": 287,
+          "e": 300
+        },
+        {
+          "w": "modes.",
+          "s": 300,
+          "e": 307
+        },
+        {
+          "w": "In",
+          "s": 319,
+          "e": 331
+        },
+        {
+          "w": "practice,",
+          "s": 331,
+          "e": 342
+        },
+        {
+          "w": "we",
+          "s": 347,
+          "e": 352
+        },
+        {
+          "w": "rarely",
+          "s": 352,
+          "e": 359
+        },
+        {
+          "w": "know",
+          "s": 359,
+          "e": 367
+        },
+        {
+          "w": "those",
+          "s": 367,
+          "e": 371
+        },
+        {
+          "w": "curvatures,",
+          "s": 371,
+          "e": 382
+        },
+        {
+          "w": "so",
+          "s": 389,
+          "e": 401
+        },
+        {
+          "w": "we",
+          "s": 401,
+          "e": 404
+        },
+        {
+          "w": "find",
+          "s": 404,
+          "e": 409
+        },
+        {
+          "w": "a",
+          "s": 409,
+          "e": 412
+        },
+        {
+          "w": "good",
+          "s": 412,
+          "e": 416
+        },
+        {
+          "w": "rate",
+          "s": 416,
+          "e": 422
+        },
+        {
+          "w": "by",
+          "s": 422,
+          "e": 427
+        },
+        {
+          "w": "sweeping",
+          "s": 427,
+          "e": 434
+        },
+        {
+          "w": "upward",
+          "s": 434,
+          "e": 445
+        },
+        {
+          "w": "with",
+          "s": 445,
+          "e": 452
+        },
+        {
+          "w": "a",
+          "s": 452,
+          "e": 454
+        },
+        {
+          "w": "learning",
+          "s": 454,
+          "e": 460
+        },
+        {
+          "w": "rate",
+          "s": 460,
+          "e": 465
+        },
+        {
+          "w": "range",
+          "s": 465,
+          "e": 472
+        },
+        {
+          "w": "test",
+          "s": 472,
+          "e": 480
+        },
+        {
+          "w": "and",
+          "s": 480,
+          "e": 489
+        },
+        {
+          "w": "watching",
+          "s": 489,
+          "e": 499
+        },
+        {
+          "w": "where",
+          "s": 499,
+          "e": 503
+        },
+        {
+          "w": "the",
+          "s": 503,
+          "e": 507
+        },
+        {
+          "w": "loss",
+          "s": 507,
+          "e": 512
+        },
+        {
+          "w": "starts",
+          "s": 512,
+          "e": 518
         },
         {
           "w": "to",
+          "s": 518,
+          "e": 524
+        },
+        {
+          "w": "climb.",
+          "s": 524,
+          "e": 531
+        },
+        {
+          "w": "A",
+          "s": 546,
+          "e": 560
+        },
+        {
+          "w": "fixed",
+          "s": 560,
+          "e": 566
+        },
+        {
+          "w": "rate",
+          "s": 566,
+          "e": 572
+        },
+        {
+          "w": "is",
+          "s": 572,
+          "e": 577
+        },
+        {
+          "w": "a",
+          "s": 577,
+          "e": 580
+        },
+        {
+          "w": "compromise,",
+          "s": 580,
+          "e": 590
+        },
+        {
+          "w": "so",
+          "s": 598,
+          "e": 605
+        },
+        {
+          "w": "schedules",
+          "s": 605,
+          "e": 615
+        },
+        {
+          "w": "improve",
+          "s": 615,
+          "e": 622
+        },
+        {
+          "w": "on",
+          "s": 622,
+          "e": 629
+        },
+        {
+          "w": "it.",
+          "s": 629,
+          "e": 633
+        },
+        {
+          "w": "Cosine",
+          "s": 650,
+          "e": 665
+        },
+        {
+          "w": "decay",
+          "s": 665,
+          "e": 668
+        },
+        {
+          "w": "lowers",
+          "s": 668,
+          "e": 680
+        },
+        {
+          "w": "the",
+          "s": 680,
+          "e": 686
+        },
+        {
+          "w": "rate",
+          "s": 686,
+          "e": 691
+        },
+        {
+          "w": "smoothly",
+          "s": 691,
+          "e": 700
+        },
+        {
+          "w": "toward",
+          "s": 700,
+          "e": 709
+        },
+        {
+          "w": "zero.",
+          "s": 709,
+          "e": 717
+        },
+        {
+          "w": "A",
+          "s": 717,
+          "e": 735
+        },
+        {
+          "w": "warmup",
+          "s": 735,
+          "e": 747
+        },
+        {
+          "w": "phase",
+          "s": 747,
+          "e": 752
+        },
+        {
+          "w": "starts",
+          "s": 752,
+          "e": 761
+        },
+        {
+          "w": "tiny",
+          "s": 761,
+          "e": 772
+        },
+        {
+          "w": "and",
+          "s": 772,
+          "e": 779
+        },
+        {
+          "w": "ramps",
+          "s": 779,
+          "e": 790
+        },
+        {
+          "w": "up",
+          "s": 790,
+          "e": 792
+        },
+        {
+          "w": "over",
+          "s": 791,
+          "e": 797
+        },
+        {
+          "w": "the",
+          "s": 797,
+          "e": 801
+        },
+        {
+          "w": "first",
+          "s": 801,
+          "e": 806
+        },
+        {
+          "w": "few",
+          "s": 806,
+          "e": 812
+        },
+        {
+          "w": "hundred",
+          "s": 812,
+          "e": 817
+        },
+        {
+          "w": "steps,",
+          "s": 817,
+          "e": 826
+        },
+        {
+          "w": "which",
+          "s": 833,
+          "e": 845
+        },
+        {
+          "w": "keeps",
+          "s": 845,
+          "e": 851
+        },
+        {
+          "w": "early",
+          "s": 851,
+          "e": 857
+        },
+        {
+          "w": "training",
+          "s": 857,
+          "e": 868
+        },
+        {
+          "w": "from",
+          "s": 868,
+          "e": 876
+        },
+        {
+          "w": "wrecking",
+          "s": 876,
+          "e": 886
+        },
+        {
+          "w": "the",
+          "s": 886,
+          "e": 888
+        },
+        {
+          "w": "weights",
+          "s": 888,
+          "e": 895
+        },
+        {
+          "w": "before",
+          "s": 895,
+          "e": 903
+        },
+        {
+          "w": "the",
+          "s": 903,
+          "e": 908
+        },
+        {
+          "w": "optimizer",
+          "s": 908,
+          "e": 924
+        },
+        {
+          "w": "has",
+          "s": 924,
+          "e": 928
+        },
+        {
+          "w": "found",
+          "s": 928,
+          "e": 934
+        },
+        {
+          "w": "a",
+          "s": 934,
+          "e": 938
+        },
+        {
+          "w": "reasonable",
+          "s": 938,
+          "e": 946
+        },
+        {
+          "w": "basin.",
+          "s": 946,
+          "e": 956
+        }
+      ]
+    },
+    {
+      "paragraph": 6,
+      "chapterId": "04-noise-and-batching",
+      "startFrame": 5074,
+      "durationInFrames": 976,
+      "leadFrames": 15,
+      "voiceFrames": 952,
+      "audioFile": "voiceover/006.real-datasets-are.mp3",
+      "timingSource": "whisper",
+      "text": "Real datasets are too large to evaluate on every step. So instead of the full batch, we sample a minibatch and compute a stochastic gradient. Each minibatch gives a noisy estimate, because it sees only a slice of the data. Yet the noise is unbiased. Average over all possible minibatches, and the estimate equals the true gradient. Picture a cloud of candidate steps around the real descent arrow. More samples shrink the spread, because the standard error falls as the square root of the batch size. One hundred times more examples buys only ten times less noise. The result is a noisy walk that still points downhill on average.",
+      "words": [
+        {
+          "w": "Real",
+          "s": 15,
+          "e": 24
+        },
+        {
+          "w": "datasets",
+          "s": 24,
+          "e": 34
+        },
+        {
+          "w": "are",
+          "s": 34,
+          "e": 43
+        },
+        {
+          "w": "too",
+          "s": 43,
+          "e": 49
+        },
+        {
+          "w": "large",
+          "s": 49,
+          "e": 58
+        },
+        {
+          "w": "to",
+          "s": 58,
+          "e": 64
+        },
+        {
+          "w": "evaluate",
+          "s": 64,
+          "e": 76
+        },
+        {
+          "w": "on",
+          "s": 76,
+          "e": 82
+        },
+        {
+          "w": "every",
+          "s": 82,
+          "e": 88
+        },
+        {
+          "w": "step.",
+          "s": 88,
+          "e": 98
+        },
+        {
+          "w": "So",
+          "s": 103,
+          "e": 111
+        },
+        {
+          "w": "instead",
+          "s": 111,
+          "e": 117
+        },
+        {
+          "w": "of",
+          "s": 117,
+          "e": 122
+        },
+        {
+          "w": "the",
+          "s": 122,
+          "e": 124
+        },
+        {
+          "w": "full",
+          "s": 124,
+          "e": 130
+        },
+        {
+          "w": "batch,",
+          "s": 130,
+          "e": 137
+        },
+        {
+          "w": "we",
+          "s": 143,
+          "e": 148
+        },
+        {
+          "w": "sample",
+          "s": 148,
+          "e": 158
+        },
+        {
+          "w": "a",
+          "s": 158,
+          "e": 161
+        },
+        {
+          "w": "minibatch",
+          "s": 161,
+          "e": 176
+        },
+        {
+          "w": "and",
+          "s": 176,
+          "e": 181
+        },
+        {
+          "w": "compute",
+          "s": 181,
+          "e": 189
+        },
+        {
+          "w": "a",
+          "s": 189,
+          "e": 195
+        },
+        {
+          "w": "stochastic",
+          "s": 195,
+          "e": 208
+        },
+        {
+          "w": "gradient.",
+          "s": 208,
+          "e": 216
+        },
+        {
+          "w": "Each",
+          "s": 229,
+          "e": 239
+        },
+        {
+          "w": "minibatch",
+          "s": 239,
+          "e": 254
+        },
+        {
+          "w": "gives",
+          "s": 254,
+          "e": 259
+        },
+        {
+          "w": "a",
+          "s": 259,
+          "e": 263
+        },
+        {
+          "w": "noisy",
+          "s": 263,
+          "e": 271
+        },
+        {
+          "w": "estimate,",
+          "s": 271,
+          "e": 283
+        },
+        {
+          "w": "because",
+          "s": 283,
+          "e": 298
+        },
+        {
+          "w": "it",
+          "s": 298,
+          "e": 301
+        },
+        {
+          "w": "sees",
+          "s": 301,
+          "e": 307
+        },
+        {
+          "w": "only",
+          "s": 307,
+          "e": 313
+        },
+        {
+          "w": "a",
+          "s": 313,
+          "e": 318
+        },
+        {
+          "w": "slice",
+          "s": 318,
+          "e": 323
+        },
+        {
+          "w": "of",
+          "s": 323,
+          "e": 328
+        },
+        {
+          "w": "the",
+          "s": 328,
+          "e": 331
+        },
+        {
+          "w": "data.",
+          "s": 331,
+          "e": 339
+        },
+        {
+          "w": "Yet",
+          "s": 347,
+          "e": 356
+        },
+        {
+          "w": "the",
+          "s": 356,
+          "e": 359
+        },
+        {
+          "w": "noise",
+          "s": 359,
+          "e": 367
+        },
+        {
+          "w": "is",
+          "s": 367,
+          "e": 373
+        },
+        {
+          "w": "unbiased.",
+          "s": 373,
+          "e": 390
+        },
+        {
+          "w": "Average",
+          "s": 394,
+          "e": 406
+        },
+        {
+          "w": "over",
+          "s": 406,
+          "e": 415
+        },
+        {
+          "w": "all",
+          "s": 415,
+          "e": 422
+        },
+        {
+          "w": "possible",
+          "s": 422,
+          "e": 434
+        },
+        {
+          "w": "minibatches,",
+          "s": 434,
+          "e": 456
+        },
+        {
+          "w": "and",
+          "s": 457,
+          "e": 464
+        },
+        {
+          "w": "the",
+          "s": 464,
+          "e": 467
+        },
+        {
+          "w": "estimate",
+          "s": 467,
+          "e": 477
+        },
+        {
+          "w": "equals",
+          "s": 477,
+          "e": 486
+        },
+        {
+          "w": "the",
+          "s": 486,
+          "e": 493
+        },
+        {
+          "w": "true",
+          "s": 493,
+          "e": 498
+        },
+        {
+          "w": "gradient.",
+          "s": 498,
+          "e": 507
+        },
+        {
+          "w": "Picture",
+          "s": 548,
+          "e": 562
+        },
+        {
+          "w": "a",
+          "s": 562,
+          "e": 566
+        },
+        {
+          "w": "cloud",
+          "s": 566,
+          "e": 572
+        },
+        {
+          "w": "of",
+          "s": 572,
+          "e": 576
+        },
+        {
+          "w": "candidate",
+          "s": 576,
+          "e": 584
+        },
+        {
+          "w": "steps",
+          "s": 584,
+          "e": 593
+        },
+        {
+          "w": "around",
+          "s": 593,
+          "e": 602
+        },
+        {
+          "w": "the",
+          "s": 602,
+          "e": 609
+        },
+        {
+          "w": "real",
+          "s": 609,
+          "e": 613
+        },
+        {
+          "w": "descent",
+          "s": 613,
+          "e": 620
+        },
+        {
+          "w": "arrow.",
+          "s": 620,
+          "e": 629
+        },
+        {
+          "w": "More",
+          "s": 638,
+          "e": 652
+        },
+        {
+          "w": "samples",
+          "s": 652,
+          "e": 662
+        },
+        {
+          "w": "shrink",
+          "s": 662,
+          "e": 668
+        },
+        {
+          "w": "the",
+          "s": 668,
+          "e": 673
+        },
+        {
+          "w": "spread,",
+          "s": 673,
+          "e": 679
+        },
+        {
+          "w": "because",
+          "s": 685,
+          "e": 696
+        },
+        {
+          "w": "the",
+          "s": 696,
+          "e": 700
+        },
+        {
+          "w": "standard",
+          "s": 700,
+          "e": 707
+        },
+        {
+          "w": "error",
+          "s": 707,
+          "e": 714
+        },
+        {
+          "w": "falls",
+          "s": 714,
+          "e": 724
+        },
+        {
+          "w": "as",
+          "s": 724,
+          "e": 730
+        },
+        {
+          "w": "the",
+          "s": 730,
+          "e": 734
+        },
+        {
+          "w": "square",
+          "s": 734,
+          "e": 740
+        },
+        {
+          "w": "root",
+          "s": 740,
+          "e": 746
+        },
+        {
+          "w": "of",
+          "s": 746,
+          "e": 750
+        },
+        {
+          "w": "the",
+          "s": 750,
+          "e": 752
+        },
+        {
+          "w": "batch",
+          "s": 752,
+          "e": 757
+        },
+        {
+          "w": "size.",
+          "s": 757,
+          "e": 764
+        },
+        {
+          "w": "One",
+          "s": 775,
+          "e": 777
+        },
+        {
+          "w": "hundred",
+          "s": 777,
+          "e": 788
+        },
+        {
+          "w": "times",
+          "s": 788,
+          "e": 797
+        },
+        {
+          "w": "more",
+          "s": 797,
+          "e": 805
+        },
+        {
+          "w": "examples",
+          "s": 805,
+          "e": 817
+        },
+        {
+          "w": "buys",
+          "s": 817,
+          "e": 824
+        },
+        {
+          "w": "only",
+          "s": 824,
+          "e": 830
+        },
+        {
+          "w": "ten",
+          "s": 830,
+          "e": 838
+        },
+        {
+          "w": "times",
+          "s": 838,
+          "e": 844
+        },
+        {
+          "w": "less",
+          "s": 844,
+          "e": 851
+        },
+        {
+          "w": "noise.",
+          "s": 851,
+          "e": 860
+        },
+        {
+          "w": "The",
+          "s": 860,
+          "e": 878
+        },
+        {
+          "w": "result",
+          "s": 878,
+          "e": 887
+        },
+        {
+          "w": "is",
+          "s": 887,
+          "e": 892
+        },
+        {
+          "w": "a",
+          "s": 892,
+          "e": 895
+        },
+        {
+          "w": "noisy",
+          "s": 895,
+          "e": 902
+        },
+        {
+          "w": "walk",
+          "s": 902,
+          "e": 909
+        },
+        {
+          "w": "that",
+          "s": 909,
+          "e": 916
+        },
+        {
+          "w": "still",
+          "s": 916,
+          "e": 922
+        },
+        {
+          "w": "points",
+          "s": 922,
+          "e": 929
+        },
+        {
+          "w": "downhill",
+          "s": 929,
+          "e": 938
+        },
+        {
+          "w": "on",
+          "s": 938,
+          "e": 946
+        },
+        {
+          "w": "average.",
+          "s": 946,
+          "e": 952
+        }
+      ]
+    },
+    {
+      "paragraph": 7,
+      "chapterId": "04-noise-and-batching",
+      "startFrame": 6050,
+      "durationInFrames": 1016,
+      "leadFrames": 15,
+      "voiceFrames": 992,
+      "audioFile": "voiceover/007.batching-is-a.mp3",
+      "timingSource": "whisper",
+      "text": "Batching is a trade-off between noise per step and the cost of each step. Larger batches use hardware better, but pass a point of diminishing returns, because doubling the batch only shrinks the noise by about forty percent. To scale up without losing accuracy, the linear scaling rule says to raise the learning rate in proportion to the batch size. That works only if you also add gradual warmup, particularly at the start. In a landmark experiment, a fifty layer residual network used a batch of eight thousand spread across two hundred fifty six GPUs, matched small batch accuracy, and finished in about one hour, with roughly ninety percent scaling efficiency.",
+      "words": [
+        {
+          "w": "Batching",
+          "s": 15,
+          "e": 28
+        },
+        {
+          "w": "is",
+          "s": 28,
+          "e": 32
+        },
+        {
+          "w": "a",
+          "s": 32,
+          "e": 35
+        },
+        {
+          "w": "trade-off",
+          "s": 35,
+          "e": 47
+        },
+        {
+          "w": "between",
+          "s": 47,
+          "e": 56
+        },
+        {
+          "w": "noise",
+          "s": 56,
+          "e": 65
+        },
+        {
+          "w": "per",
+          "s": 65,
+          "e": 71
+        },
+        {
+          "w": "step",
+          "s": 71,
+          "e": 78
+        },
+        {
+          "w": "and",
+          "s": 78,
+          "e": 85
+        },
+        {
+          "w": "the",
+          "s": 85,
+          "e": 88
+        },
+        {
+          "w": "cost",
+          "s": 88,
+          "e": 97
+        },
+        {
+          "w": "of",
+          "s": 97,
+          "e": 101
+        },
+        {
+          "w": "each",
+          "s": 101,
+          "e": 105
+        },
+        {
+          "w": "step.",
+          "s": 105,
+          "e": 113
+        },
+        {
+          "w": "Larger",
+          "s": 122,
+          "e": 137
+        },
+        {
+          "w": "batches",
+          "s": 137,
+          "e": 148
+        },
+        {
+          "w": "use",
+          "s": 148,
+          "e": 152
+        },
+        {
+          "w": "hardware",
+          "s": 152,
+          "e": 161
+        },
+        {
+          "w": "better,",
+          "s": 161,
+          "e": 172
+        },
+        {
+          "w": "but",
+          "s": 176,
+          "e": 187
+        },
+        {
+          "w": "pass",
+          "s": 187,
+          "e": 193
+        },
+        {
+          "w": "a",
+          "s": 193,
+          "e": 196
+        },
+        {
+          "w": "point",
+          "s": 196,
+          "e": 202
+        },
+        {
+          "w": "of",
+          "s": 202,
+          "e": 206
+        },
+        {
+          "w": "diminishing",
+          "s": 206,
+          "e": 218
+        },
+        {
+          "w": "returns,",
+          "s": 218,
+          "e": 226
+        },
+        {
+          "w": "because",
+          "s": 235,
+          "e": 247
+        },
+        {
+          "w": "doubling",
+          "s": 247,
+          "e": 257
+        },
+        {
+          "w": "the",
+          "s": 257,
+          "e": 262
+        },
+        {
+          "w": "batch",
+          "s": 262,
+          "e": 269
+        },
+        {
+          "w": "only",
+          "s": 269,
+          "e": 275
+        },
+        {
+          "w": "shrinks",
+          "s": 275,
+          "e": 286
+        },
+        {
+          "w": "the",
+          "s": 286,
+          "e": 290
+        },
+        {
+          "w": "noise",
+          "s": 290,
+          "e": 298
+        },
+        {
+          "w": "by",
+          "s": 298,
+          "e": 303
+        },
+        {
+          "w": "about",
+          "s": 303,
+          "e": 308
+        },
+        {
+          "w": "forty",
+          "s": 308,
+          "e": 316
+        },
+        {
+          "w": "percent.",
+          "s": 316,
+          "e": 328
+        },
+        {
+          "w": "To",
+          "s": 328,
+          "e": 352
+        },
+        {
+          "w": "scale",
+          "s": 352,
+          "e": 360
+        },
+        {
+          "w": "up",
+          "s": 360,
+          "e": 365
+        },
+        {
+          "w": "without",
+          "s": 365,
+          "e": 370
+        },
+        {
+          "w": "losing",
+          "s": 370,
+          "e": 378
+        },
+        {
+          "w": "accuracy,",
+          "s": 378,
+          "e": 390
+        },
+        {
+          "w": "the",
+          "s": 402,
+          "e": 409
+        },
+        {
+          "w": "linear",
+          "s": 409,
+          "e": 416
+        },
+        {
+          "w": "scaling",
+          "s": 416,
+          "e": 424
+        },
+        {
+          "w": "rule",
+          "s": 424,
+          "e": 434
+        },
+        {
+          "w": "says",
+          "s": 434,
+          "e": 442
+        },
+        {
+          "w": "to",
+          "s": 442,
+          "e": 447
+        },
+        {
+          "w": "raise",
+          "s": 447,
+          "e": 454
+        },
+        {
+          "w": "the",
+          "s": 454,
+          "e": 460
+        },
+        {
+          "w": "learning",
+          "s": 460,
+          "e": 466
+        },
+        {
+          "w": "rate",
+          "s": 466,
+          "e": 473
+        },
+        {
+          "w": "in",
+          "s": 473,
+          "e": 477
+        },
+        {
+          "w": "proportion",
+          "s": 477,
+          "e": 484
+        },
+        {
+          "w": "to",
+          "s": 484,
+          "e": 493
+        },
+        {
+          "w": "the",
+          "s": 493,
+          "e": 497
+        },
+        {
+          "w": "batch",
+          "s": 497,
+          "e": 501
+        },
+        {
+          "w": "size.",
+          "s": 501,
+          "e": 510
+        },
+        {
+          "w": "That",
+          "s": 520,
+          "e": 534
+        },
+        {
+          "w": "works",
+          "s": 534,
+          "e": 541
+        },
+        {
+          "w": "only",
+          "s": 541,
+          "e": 548
+        },
+        {
+          "w": "if",
+          "s": 548,
+          "e": 553
+        },
+        {
+          "w": "you",
+          "s": 553,
+          "e": 556
+        },
+        {
+          "w": "also",
+          "s": 556,
+          "e": 562
+        },
+        {
+          "w": "add",
+          "s": 562,
+          "e": 571
+        },
+        {
+          "w": "gradual",
+          "s": 571,
+          "e": 583
+        },
+        {
+          "w": "warmup,",
+          "s": 583,
+          "e": 598
+        },
+        {
+          "w": "particularly",
+          "s": 599,
+          "e": 611
+        },
+        {
+          "w": "at",
+          "s": 611,
+          "e": 623
+        },
+        {
+          "w": "the",
+          "s": 623,
+          "e": 626
+        },
+        {
+          "w": "start.",
+          "s": 626,
+          "e": 634
+        },
+        {
+          "w": "In",
+          "s": 645,
+          "e": 659
+        },
+        {
+          "w": "a",
+          "s": 659,
+          "e": 662
+        },
+        {
+          "w": "landmark",
+          "s": 662,
+          "e": 670
+        },
+        {
+          "w": "experiment,",
+          "s": 670,
+          "e": 682
+        },
+        {
+          "w": "a",
+          "s": 692,
+          "e": 696
+        },
+        {
+          "w": "fifty",
+          "s": 696,
+          "e": 703
+        },
+        {
+          "w": "layer",
+          "s": 703,
+          "e": 713
+        },
+        {
+          "w": "residual",
+          "s": 713,
+          "e": 719
+        },
+        {
+          "w": "network",
+          "s": 719,
+          "e": 733
+        },
+        {
+          "w": "used",
+          "s": 733,
+          "e": 742
+        },
+        {
+          "w": "a",
+          "s": 742,
+          "e": 746
+        },
+        {
+          "w": "batch",
+          "s": 746,
+          "e": 752
+        },
+        {
+          "w": "of",
+          "s": 752,
+          "e": 757
+        },
+        {
+          "w": "eight",
+          "s": 757,
+          "e": 760
+        },
+        {
+          "w": "thousand",
+          "s": 760,
+          "e": 772
+        },
+        {
+          "w": "spread",
+          "s": 772,
+          "e": 779
+        },
+        {
+          "w": "across",
+          "s": 779,
+          "e": 788
+        },
+        {
+          "w": "two",
+          "s": 788,
+          "e": 790
+        },
+        {
+          "w": "hundred",
+          "s": 789,
+          "e": 800
+        },
+        {
+          "w": "fifty",
+          "s": 800,
+          "e": 803
+        },
+        {
+          "w": "six",
+          "s": 803,
+          "e": 805
+        },
+        {
+          "w": "GPUs,",
+          "s": 805,
+          "e": 841
+        },
+        {
+          "w": "matched",
+          "s": 841,
+          "e": 856
+        },
+        {
+          "w": "small",
+          "s": 856,
+          "e": 864
+        },
+        {
+          "w": "batch",
+          "s": 864,
+          "e": 871
+        },
+        {
+          "w": "accuracy,",
+          "s": 871,
+          "e": 884
+        },
+        {
+          "w": "and",
+          "s": 892,
+          "e": 901
+        },
+        {
+          "w": "finished",
+          "s": 901,
+          "e": 910
+        },
+        {
+          "w": "in",
+          "s": 910,
+          "e": 914
+        },
+        {
+          "w": "about",
+          "s": 914,
+          "e": 919
+        },
+        {
+          "w": "one",
+          "s": 919,
+          "e": 925
+        },
+        {
+          "w": "hour,",
+          "s": 925,
+          "e": 933
+        },
+        {
+          "w": "with",
+          "s": 936,
+          "e": 946
+        },
+        {
+          "w": "roughly",
+          "s": 946,
+          "e": 953
+        },
+        {
+          "w": "ninety",
+          "s": 953,
+          "e": 962
+        },
+        {
+          "w": "percent",
+          "s": 962,
+          "e": 970
+        },
+        {
+          "w": "scaling",
+          "s": 970,
+          "e": 983
+        },
+        {
+          "w": "efficiency.",
+          "s": 983,
+          "e": 989
+        }
+      ]
+    },
+    {
+      "paragraph": 8,
+      "chapterId": "05-momentum",
+      "startFrame": 7084,
+      "durationInFrames": 1163,
+      "leadFrames": 15,
+      "voiceFrames": 1139,
+      "audioFile": "voiceover/008.gradient-descent-has.mp3",
+      "timingSource": "whisper",
+      "text": "Gradient descent has no memory. It reacts to whatever the current gradient says, even when that direction flips every step. Momentum fixes this by adding a velocity that accumulates past gradients. Each update mixes the new gradient with a decayed version of the previous velocity, then steps in that combined direction. Think of a ball rolling down a valley. On the steep walls, gradients alternate sign and cancel in the running average. Down the valley floor, the gradient keeps pointing the same way, so velocity builds up and the descent accelerates. That smoothing acts as a low pass filter on the gradient signal. Lookahead versions go one step further and evaluate the gradient where the velocity is about to carry the weights.",
+      "words": [
+        {
+          "w": "Gradient",
+          "s": 15,
+          "e": 29
+        },
+        {
+          "w": "descent",
+          "s": 29,
+          "e": 35
+        },
+        {
+          "w": "has",
+          "s": 35,
+          "e": 46
+        },
+        {
+          "w": "no",
+          "s": 46,
+          "e": 53
+        },
+        {
+          "w": "memory.",
+          "s": 53,
+          "e": 61
+        },
+        {
+          "w": "It",
+          "s": 65,
+          "e": 75
+        },
+        {
+          "w": "reacts",
+          "s": 75,
+          "e": 83
+        },
+        {
+          "w": "to",
+          "s": 83,
+          "e": 90
+        },
+        {
+          "w": "whatever",
+          "s": 90,
+          "e": 95
+        },
+        {
+          "w": "the",
+          "s": 95,
+          "e": 102
+        },
+        {
+          "w": "current",
+          "s": 102,
+          "e": 108
+        },
+        {
+          "w": "gradient",
+          "s": 108,
+          "e": 118
+        },
+        {
+          "w": "says,",
+          "s": 118,
+          "e": 128
+        },
+        {
+          "w": "even",
+          "s": 136,
+          "e": 151
+        },
+        {
+          "w": "when",
+          "s": 151,
+          "e": 155
+        },
+        {
+          "w": "that",
+          "s": 155,
+          "e": 160
+        },
+        {
+          "w": "direction",
+          "s": 160,
+          "e": 169
+        },
+        {
+          "w": "flips",
+          "s": 169,
+          "e": 178
+        },
+        {
+          "w": "every",
+          "s": 178,
+          "e": 187
+        },
+        {
+          "w": "step.",
+          "s": 187,
+          "e": 196
+        },
+        {
+          "w": "Momentum",
+          "s": 218,
+          "e": 233
+        },
+        {
+          "w": "fixes",
+          "s": 233,
+          "e": 239
+        },
+        {
+          "w": "this",
+          "s": 239,
+          "e": 251
+        },
+        {
+          "w": "by",
+          "s": 251,
+          "e": 256
+        },
+        {
+          "w": "adding",
+          "s": 256,
+          "e": 263
+        },
+        {
+          "w": "a",
+          "s": 263,
+          "e": 268
+        },
+        {
+          "w": "velocity",
+          "s": 268,
+          "e": 276
+        },
+        {
+          "w": "that",
+          "s": 276,
+          "e": 287
+        },
+        {
+          "w": "accumulates",
+          "s": 287,
+          "e": 302
+        },
+        {
+          "w": "past",
+          "s": 302,
+          "e": 307
+        },
+        {
+          "w": "gradients.",
+          "s": 307,
+          "e": 323
+        },
+        {
+          "w": "Each",
+          "s": 336,
+          "e": 350
+        },
+        {
+          "w": "update",
+          "s": 350,
+          "e": 359
+        },
+        {
+          "w": "mixes",
+          "s": 359,
+          "e": 371
+        },
+        {
+          "w": "the",
+          "s": 371,
+          "e": 377
+        },
+        {
+          "w": "new",
+          "s": 377,
+          "e": 382
+        },
+        {
+          "w": "gradient",
+          "s": 382,
+          "e": 392
+        },
+        {
+          "w": "with",
+          "s": 392,
+          "e": 399
+        },
+        {
+          "w": "a",
+          "s": 399,
+          "e": 401
+        },
+        {
+          "w": "decayed",
+          "s": 401,
+          "e": 413
+        },
+        {
+          "w": "version",
+          "s": 413,
+          "e": 419
+        },
+        {
+          "w": "of",
+          "s": 419,
+          "e": 427
+        },
+        {
+          "w": "the",
+          "s": 427,
+          "e": 429
+        },
+        {
+          "w": "previous",
+          "s": 428,
+          "e": 436
+        },
+        {
+          "w": "velocity,",
+          "s": 436,
+          "e": 451
+        },
+        {
+          "w": "then",
+          "s": 457,
+          "e": 468
+        },
+        {
+          "w": "steps",
+          "s": 468,
+          "e": 476
+        },
+        {
+          "w": "in",
+          "s": 476,
+          "e": 484
+        },
+        {
+          "w": "that",
+          "s": 484,
+          "e": 488
+        },
+        {
+          "w": "combined",
+          "s": 488,
+          "e": 495
+        },
+        {
+          "w": "direction.",
+          "s": 495,
+          "e": 506
+        },
+        {
+          "w": "Think",
+          "s": 553,
+          "e": 568
+        },
+        {
+          "w": "of",
+          "s": 568,
+          "e": 572
+        },
+        {
+          "w": "a",
+          "s": 572,
+          "e": 574
+        },
+        {
+          "w": "ball",
+          "s": 574,
+          "e": 581
+        },
+        {
+          "w": "rolling",
+          "s": 581,
+          "e": 589
+        },
+        {
+          "w": "down",
+          "s": 589,
+          "e": 596
+        },
+        {
+          "w": "a",
+          "s": 596,
+          "e": 600
+        },
+        {
+          "w": "valley.",
+          "s": 600,
+          "e": 606
+        },
+        {
+          "w": "On",
+          "s": 619,
+          "e": 634
+        },
+        {
+          "w": "the",
+          "s": 634,
+          "e": 637
+        },
+        {
+          "w": "steep",
+          "s": 637,
+          "e": 642
+        },
+        {
+          "w": "walls,",
+          "s": 642,
+          "e": 650
+        },
+        {
+          "w": "gradients",
+          "s": 658,
+          "e": 671
+        },
+        {
+          "w": "alternate",
+          "s": 671,
+          "e": 680
+        },
+        {
+          "w": "sign",
+          "s": 680,
+          "e": 690
+        },
+        {
+          "w": "and",
+          "s": 690,
+          "e": 698
+        },
+        {
+          "w": "cancel",
+          "s": 698,
+          "e": 706
+        },
+        {
+          "w": "in",
+          "s": 706,
+          "e": 712
+        },
+        {
+          "w": "the",
+          "s": 712,
+          "e": 714
+        },
+        {
+          "w": "running",
+          "s": 712,
+          "e": 717
+        },
+        {
+          "w": "average.",
+          "s": 717,
+          "e": 726
+        },
+        {
+          "w": "Down",
+          "s": 736,
+          "e": 750
+        },
+        {
+          "w": "the",
+          "s": 750,
+          "e": 754
+        },
+        {
+          "w": "valley",
+          "s": 754,
+          "e": 760
+        },
+        {
+          "w": "floor,",
+          "s": 760,
+          "e": 766
+        },
+        {
+          "w": "the",
+          "s": 773,
+          "e": 778
+        },
+        {
+          "w": "gradient",
+          "s": 778,
+          "e": 787
+        },
+        {
+          "w": "keeps",
+          "s": 787,
+          "e": 794
+        },
+        {
+          "w": "pointing",
+          "s": 794,
+          "e": 802
+        },
+        {
+          "w": "the",
+          "s": 802,
+          "e": 806
+        },
+        {
+          "w": "same",
+          "s": 806,
+          "e": 812
+        },
+        {
+          "w": "way,",
+          "s": 812,
+          "e": 818
+        },
+        {
+          "w": "so",
+          "s": 821,
+          "e": 827
+        },
+        {
+          "w": "velocity",
+          "s": 827,
+          "e": 836
+        },
+        {
+          "w": "builds",
+          "s": 836,
+          "e": 847
+        },
+        {
+          "w": "up",
+          "s": 847,
+          "e": 856
+        },
+        {
+          "w": "and",
+          "s": 856,
+          "e": 860
+        },
+        {
+          "w": "the",
+          "s": 860,
+          "e": 863
+        },
+        {
+          "w": "descent",
+          "s": 863,
+          "e": 870
+        },
+        {
+          "w": "accelerates.",
+          "s": 870,
+          "e": 890
+        },
+        {
+          "w": "That",
+          "s": 898,
+          "e": 911
+        },
+        {
+          "w": "smoothing",
+          "s": 911,
+          "e": 925
+        },
+        {
+          "w": "acts",
+          "s": 925,
+          "e": 930
+        },
+        {
+          "w": "as",
+          "s": 930,
+          "e": 935
+        },
+        {
+          "w": "a",
+          "s": 935,
+          "e": 939
+        },
+        {
+          "w": "low",
+          "s": 939,
+          "e": 943
+        },
+        {
+          "w": "pass",
+          "s": 943,
+          "e": 949
+        },
+        {
+          "w": "filter",
+          "s": 949,
+          "e": 959
+        },
+        {
+          "w": "on",
+          "s": 959,
+          "e": 966
+        },
+        {
+          "w": "the",
+          "s": 966,
+          "e": 968
+        },
+        {
+          "w": "gradient",
+          "s": 968,
+          "e": 975
+        },
+        {
+          "w": "signal.",
+          "s": 975,
+          "e": 985
+        },
+        {
+          "w": "Lookahead",
+          "s": 1004,
+          "e": 1018
+        },
+        {
+          "w": "versions",
+          "s": 1018,
+          "e": 1025
+        },
+        {
+          "w": "go",
+          "s": 1025,
+          "e": 1034
+        },
+        {
+          "w": "one",
+          "s": 1034,
+          "e": 1039
+        },
+        {
+          "w": "step",
+          "s": 1039,
+          "e": 1047
+        },
+        {
+          "w": "further",
+          "s": 1047,
+          "e": 1057
+        },
+        {
+          "w": "and",
+          "s": 1057,
+          "e": 1064
+        },
+        {
+          "w": "evaluate",
+          "s": 1064,
+          "e": 1073
+        },
+        {
+          "w": "the",
+          "s": 1073,
+          "e": 1081
+        },
+        {
+          "w": "gradient",
+          "s": 1081,
+          "e": 1088
+        },
+        {
+          "w": "where",
+          "s": 1088,
+          "e": 1095
+        },
+        {
+          "w": "the",
+          "s": 1095,
+          "e": 1098
+        },
+        {
+          "w": "velocity",
+          "s": 1098,
+          "e": 1108
+        },
+        {
+          "w": "is",
+          "s": 1108,
+          "e": 1116
+        },
+        {
+          "w": "about",
+          "s": 1116,
+          "e": 1121
+        },
+        {
+          "w": "to",
+          "s": 1121,
+          "e": 1125
+        },
+        {
+          "w": "carry",
+          "s": 1125,
+          "e": 1130
+        },
+        {
+          "w": "the",
+          "s": 1130,
+          "e": 1135
+        },
+        {
+          "w": "weights.",
+          "s": 1135,
+          "e": 1140
+        }
+      ]
+    },
+    {
+      "paragraph": 9,
+      "chapterId": "05-momentum",
+      "startFrame": 8247,
+      "durationInFrames": 946,
+      "leadFrames": 15,
+      "voiceFrames": 922,
+      "audioFile": "voiceover/009.on-a-quadratic.mp3",
+      "timingSource": "whisper",
+      "text": "On a quadratic bowl, momentum has an exact convergence rate. Plain gradient descent contracts error by one minus two divided by kappa plus one, which gets painfully close to one when the valley is narrow. Momentum replaces kappa with its square root. The factor subtracts one from that root, then divides by the root plus one. In effect, it takes the square root of the conditioning problem. With a momentum weight beta, the stability window also widens, allowing step sizes up to two plus two beta instead of two. That extra headroom lets momentum train deep and recurrent networks that the basic update struggles to move at all.",
+      "words": [
+        {
+          "w": "On",
+          "s": 15,
+          "e": 23
+        },
+        {
+          "w": "a",
+          "s": 23,
+          "e": 26
+        },
+        {
+          "w": "quadratic",
+          "s": 26,
+          "e": 34
+        },
+        {
+          "w": "bowl,",
+          "s": 34,
+          "e": 43
+        },
+        {
+          "w": "momentum",
+          "s": 49,
+          "e": 60
+        },
+        {
+          "w": "has",
+          "s": 60,
+          "e": 68
+        },
+        {
+          "w": "an",
+          "s": 68,
+          "e": 72
+        },
+        {
+          "w": "exact",
+          "s": 72,
+          "e": 81
+        },
+        {
+          "w": "convergence",
+          "s": 81,
+          "e": 92
+        },
+        {
+          "w": "rate.",
+          "s": 92,
+          "e": 106
+        },
+        {
+          "w": "Plain",
+          "s": 117,
+          "e": 131
+        },
+        {
+          "w": "gradient",
+          "s": 131,
+          "e": 136
+        },
+        {
+          "w": "descent",
+          "s": 136,
+          "e": 146
+        },
+        {
+          "w": "contracts",
+          "s": 146,
+          "e": 160
+        },
+        {
+          "w": "error",
+          "s": 160,
+          "e": 173
+        },
+        {
+          "w": "by",
           "s": 173,
           "e": 181
         },
         {
           "w": "one",
           "s": 181,
-          "e": 188
+          "e": 187
         },
         {
-          "w": "voiceover",
-          "s": 188,
-          "e": 202
+          "w": "minus",
+          "s": 187,
+          "e": 189
         },
         {
-          "w": "clip",
-          "s": 202,
-          "e": 209
+          "w": "two",
+          "s": 187,
+          "e": 199
         },
         {
-          "w": "and",
-          "s": 209,
-          "e": 222
+          "w": "divided",
+          "s": 199,
+          "e": 207
         },
         {
-          "w": "one",
-          "s": 222,
+          "w": "by",
+          "s": 207,
+          "e": 215
+        },
+        {
+          "w": "kappa",
+          "s": 215,
+          "e": 224
+        },
+        {
+          "w": "plus",
+          "s": 224,
           "e": 229
         },
         {
-          "w": "Whisper",
+          "w": "one,",
           "s": 229,
-          "e": 238
+          "e": 236
         },
         {
-          "w": "timing",
-          "s": 238,
-          "e": 248
+          "w": "which",
+          "s": 239,
+          "e": 246
         },
         {
-          "w": "sidecar.",
-          "s": 248,
-          "e": 263
+          "w": "gets",
+          "s": 246,
+          "e": 251
+        },
+        {
+          "w": "painfully",
+          "s": 251,
+          "e": 262
+        },
+        {
+          "w": "close",
+          "s": 262,
+          "e": 269
+        },
+        {
+          "w": "to",
+          "s": 269,
+          "e": 275
+        },
+        {
+          "w": "one",
+          "s": 275,
+          "e": 278
+        },
+        {
+          "w": "when",
+          "s": 278,
+          "e": 283
+        },
+        {
+          "w": "the",
+          "s": 283,
+          "e": 286
+        },
+        {
+          "w": "valley",
+          "s": 286,
+          "e": 292
+        },
+        {
+          "w": "is",
+          "s": 292,
+          "e": 295
+        },
+        {
+          "w": "narrow.",
+          "s": 295,
+          "e": 302
+        },
+        {
+          "w": "Momentum",
+          "s": 322,
+          "e": 336
+        },
+        {
+          "w": "replaces",
+          "s": 336,
+          "e": 344
+        },
+        {
+          "w": "kappa",
+          "s": 344,
+          "e": 359
+        },
+        {
+          "w": "with",
+          "s": 359,
+          "e": 364
+        },
+        {
+          "w": "its",
+          "s": 364,
+          "e": 370
+        },
+        {
+          "w": "square",
+          "s": 370,
+          "e": 374
+        },
+        {
+          "w": "root.",
+          "s": 374,
+          "e": 382
+        },
+        {
+          "w": "The",
+          "s": 388,
+          "e": 398
+        },
+        {
+          "w": "factor",
+          "s": 398,
+          "e": 407
+        },
+        {
+          "w": "subtracts",
+          "s": 407,
+          "e": 424
+        },
+        {
+          "w": "one",
+          "s": 424,
+          "e": 427
+        },
+        {
+          "w": "from",
+          "s": 427,
+          "e": 432
+        },
+        {
+          "w": "that",
+          "s": 432,
+          "e": 436
+        },
+        {
+          "w": "root,",
+          "s": 436,
+          "e": 442
+        },
+        {
+          "w": "then",
+          "s": 446,
+          "e": 455
+        },
+        {
+          "w": "divides",
+          "s": 455,
+          "e": 464
+        },
+        {
+          "w": "by",
+          "s": 464,
+          "e": 470
+        },
+        {
+          "w": "the",
+          "s": 470,
+          "e": 473
+        },
+        {
+          "w": "root",
+          "s": 473,
+          "e": 476
+        },
+        {
+          "w": "plus",
+          "s": 476,
+          "e": 481
+        },
+        {
+          "w": "one.",
+          "s": 481,
+          "e": 488
+        },
+        {
+          "w": "In",
+          "s": 493,
+          "e": 506
+        },
+        {
+          "w": "effect,",
+          "s": 506,
+          "e": 514
+        },
+        {
+          "w": "it",
+          "s": 519,
+          "e": 526
+        },
+        {
+          "w": "takes",
+          "s": 526,
+          "e": 532
+        },
+        {
+          "w": "the",
+          "s": 532,
+          "e": 536
+        },
+        {
+          "w": "square",
+          "s": 536,
+          "e": 542
+        },
+        {
+          "w": "root",
+          "s": 542,
+          "e": 551
+        },
+        {
+          "w": "of",
+          "s": 551,
+          "e": 556
+        },
+        {
+          "w": "the",
+          "s": 556,
+          "e": 558
+        },
+        {
+          "w": "conditioning",
+          "s": 557,
+          "e": 565
+        },
+        {
+          "w": "problem.",
+          "s": 565,
+          "e": 576
+        },
+        {
+          "w": "With",
+          "s": 598,
+          "e": 612
+        },
+        {
+          "w": "a",
+          "s": 612,
+          "e": 614
+        },
+        {
+          "w": "momentum",
+          "s": 614,
+          "e": 620
+        },
+        {
+          "w": "weight",
+          "s": 620,
+          "e": 629
+        },
+        {
+          "w": "beta,",
+          "s": 629,
+          "e": 634
+        },
+        {
+          "w": "the",
+          "s": 644,
+          "e": 650
+        },
+        {
+          "w": "stability",
+          "s": 650,
+          "e": 658
+        },
+        {
+          "w": "window",
+          "s": 658,
+          "e": 668
+        },
+        {
+          "w": "also",
+          "s": 668,
+          "e": 679
+        },
+        {
+          "w": "widens,",
+          "s": 679,
+          "e": 689
+        },
+        {
+          "w": "allowing",
+          "s": 694,
+          "e": 700
+        },
+        {
+          "w": "step",
+          "s": 700,
+          "e": 708
+        },
+        {
+          "w": "sizes",
+          "s": 708,
+          "e": 716
+        },
+        {
+          "w": "up",
+          "s": 716,
+          "e": 722
+        },
+        {
+          "w": "to",
+          "s": 722,
+          "e": 725
+        },
+        {
+          "w": "two",
+          "s": 725,
+          "e": 731
+        },
+        {
+          "w": "plus",
+          "s": 731,
+          "e": 736
+        },
+        {
+          "w": "two",
+          "s": 736,
+          "e": 740
+        },
+        {
+          "w": "beta",
+          "s": 740,
+          "e": 747
+        },
+        {
+          "w": "instead",
+          "s": 747,
+          "e": 755
+        },
+        {
+          "w": "of",
+          "s": 755,
+          "e": 763
+        },
+        {
+          "w": "two.",
+          "s": 763,
+          "e": 766
+        },
+        {
+          "w": "That",
+          "s": 778,
+          "e": 792
+        },
+        {
+          "w": "extra",
+          "s": 792,
+          "e": 799
+        },
+        {
+          "w": "headroom",
+          "s": 799,
+          "e": 811
+        },
+        {
+          "w": "lets",
+          "s": 811,
+          "e": 817
+        },
+        {
+          "w": "momentum",
+          "s": 817,
+          "e": 825
+        },
+        {
+          "w": "train",
+          "s": 825,
+          "e": 835
+        },
+        {
+          "w": "deep",
+          "s": 835,
+          "e": 845
+        },
+        {
+          "w": "and",
+          "s": 845,
+          "e": 849
+        },
+        {
+          "w": "recurrent",
+          "s": 849,
+          "e": 861
+        },
+        {
+          "w": "networks",
+          "s": 861,
+          "e": 868
+        },
+        {
+          "w": "that",
+          "s": 875,
+          "e": 878
+        },
+        {
+          "w": "the",
+          "s": 878,
+          "e": 880
+        },
+        {
+          "w": "basic",
+          "s": 880,
+          "e": 889
+        },
+        {
+          "w": "update",
+          "s": 889,
+          "e": 898
+        },
+        {
+          "w": "struggles",
+          "s": 898,
+          "e": 908
+        },
+        {
+          "w": "to",
+          "s": 908,
+          "e": 914
+        },
+        {
+          "w": "move",
+          "s": 914,
+          "e": 919
+        },
+        {
+          "w": "at",
+          "s": 919,
+          "e": 921
+        },
+        {
+          "w": "all.",
+          "s": 921,
+          "e": 926
         }
       ]
     },
     {
-      "paragraph": 3,
-      "chapterId": "03-outro",
-      "startFrame": 509,
-      "durationInFrames": 225,
+      "paragraph": 10,
+      "chapterId": "06-adaptive-methods",
+      "startFrame": 9211,
+      "durationInFrames": 994,
       "leadFrames": 15,
-      "voiceFrames": 201,
-      "audioFile": "voiceover/003.if-this-helped.mp3",
+      "voiceFrames": 970,
+      "audioFile": "voiceover/010.different-parameters-need.mp3",
       "timingSource": "whisper",
-      "text": "If this helped, hit like, subscribe to Spokio Studio, and drop a comment below. Thanks for watching, and see you in the next one.",
+      "text": "Different parameters need different step sizes. Adaptive methods give each weight its own scale from gradient history. Ada grad divides each step by the square root of all squared gradients so far. That helps sparse features, but the rate decays until training stalls. R M S Prop replaces the growing sum with a moving average of recent squared gradients. Adam adds momentum and variance for every parameter. Because both start at zero, Adam corrects their bias early in training. Its default settings use a small learning rate, beta one and beta two close to one, and an epsilon of ten to the negative eighth.",
       "words": [
         {
-          "w": "If",
+          "w": "Different",
+          "s": 15,
+          "e": 25
+        },
+        {
+          "w": "parameters",
+          "s": 25,
+          "e": 38
+        },
+        {
+          "w": "need",
+          "s": 38,
+          "e": 47
+        },
+        {
+          "w": "different",
+          "s": 47,
+          "e": 56
+        },
+        {
+          "w": "step",
+          "s": 56,
+          "e": 62
+        },
+        {
+          "w": "sizes.",
+          "s": 62,
+          "e": 70
+        },
+        {
+          "w": "Adaptive",
+          "s": 85,
+          "e": 102
+        },
+        {
+          "w": "methods",
+          "s": 102,
+          "e": 107
+        },
+        {
+          "w": "give",
+          "s": 107,
+          "e": 119
+        },
+        {
+          "w": "each",
+          "s": 119,
+          "e": 126
+        },
+        {
+          "w": "weight",
+          "s": 126,
+          "e": 134
+        },
+        {
+          "w": "its",
+          "s": 134,
+          "e": 139
+        },
+        {
+          "w": "own",
+          "s": 139,
+          "e": 143
+        },
+        {
+          "w": "scale",
+          "s": 143,
+          "e": 153
+        },
+        {
+          "w": "from",
+          "s": 153,
+          "e": 160
+        },
+        {
+          "w": "gradient",
+          "s": 160,
+          "e": 169
+        },
+        {
+          "w": "history.",
+          "s": 169,
+          "e": 178
+        },
+        {
+          "w": "Ada",
+          "s": 202,
+          "e": 208
+        },
+        {
+          "w": "grad",
+          "s": 208,
+          "e": 216
+        },
+        {
+          "w": "divides",
+          "s": 216,
+          "e": 224
+        },
+        {
+          "w": "each",
+          "s": 224,
+          "e": 237
+        },
+        {
+          "w": "step",
+          "s": 237,
+          "e": 244
+        },
+        {
+          "w": "by",
+          "s": 244,
+          "e": 250
+        },
+        {
+          "w": "the",
+          "s": 250,
+          "e": 254
+        },
+        {
+          "w": "square",
+          "s": 254,
+          "e": 261
+        },
+        {
+          "w": "root",
+          "s": 261,
+          "e": 268
+        },
+        {
+          "w": "of",
+          "s": 268,
+          "e": 274
+        },
+        {
+          "w": "all",
+          "s": 274,
+          "e": 279
+        },
+        {
+          "w": "squared",
+          "s": 279,
+          "e": 288
+        },
+        {
+          "w": "gradients",
+          "s": 288,
+          "e": 301
+        },
+        {
+          "w": "so",
+          "s": 301,
+          "e": 305
+        },
+        {
+          "w": "far.",
+          "s": 305,
+          "e": 313
+        },
+        {
+          "w": "That",
+          "s": 319,
+          "e": 334
+        },
+        {
+          "w": "helps",
+          "s": 334,
+          "e": 342
+        },
+        {
+          "w": "sparse",
+          "s": 342,
+          "e": 350
+        },
+        {
+          "w": "features,",
+          "s": 350,
+          "e": 359
+        },
+        {
+          "w": "but",
+          "s": 365,
+          "e": 370
+        },
+        {
+          "w": "the",
+          "s": 370,
+          "e": 373
+        },
+        {
+          "w": "rate",
+          "s": 373,
+          "e": 378
+        },
+        {
+          "w": "decays",
+          "s": 378,
+          "e": 390
+        },
+        {
+          "w": "until",
+          "s": 390,
+          "e": 397
+        },
+        {
+          "w": "training",
+          "s": 397,
+          "e": 407
+        },
+        {
+          "w": "stalls.",
+          "s": 407,
+          "e": 415
+        },
+        {
+          "w": "R",
+          "s": 451,
+          "e": 454
+        },
+        {
+          "w": "M",
+          "s": 454,
+          "e": 456
+        },
+        {
+          "w": "S",
+          "s": 456,
+          "e": 458
+        },
+        {
+          "w": "Prop",
+          "s": 458,
+          "e": 468
+        },
+        {
+          "w": "replaces",
+          "s": 468,
+          "e": 482
+        },
+        {
+          "w": "the",
+          "s": 482,
+          "e": 491
+        },
+        {
+          "w": "growing",
+          "s": 491,
+          "e": 497
+        },
+        {
+          "w": "sum",
+          "s": 497,
+          "e": 506
+        },
+        {
+          "w": "with",
+          "s": 506,
+          "e": 517
+        },
+        {
+          "w": "a",
+          "s": 517,
+          "e": 519
+        },
+        {
+          "w": "moving",
+          "s": 519,
+          "e": 526
+        },
+        {
+          "w": "average",
+          "s": 526,
+          "e": 534
+        },
+        {
+          "w": "of",
+          "s": 534,
+          "e": 544
+        },
+        {
+          "w": "recent",
+          "s": 544,
+          "e": 551
+        },
+        {
+          "w": "squared",
+          "s": 551,
+          "e": 560
+        },
+        {
+          "w": "gradients.",
+          "s": 560,
+          "e": 573
+        },
+        {
+          "w": "Adam",
+          "s": 593,
+          "e": 610
+        },
+        {
+          "w": "adds",
+          "s": 610,
+          "e": 615
+        },
+        {
+          "w": "momentum",
+          "s": 615,
+          "e": 630
+        },
+        {
+          "w": "and",
+          "s": 630,
+          "e": 637
+        },
+        {
+          "w": "variance",
+          "s": 637,
+          "e": 648
+        },
+        {
+          "w": "for",
+          "s": 648,
+          "e": 654
+        },
+        {
+          "w": "every",
+          "s": 654,
+          "e": 659
+        },
+        {
+          "w": "parameter.",
+          "s": 659,
+          "e": 670
+        },
+        {
+          "w": "Because",
+          "s": 680,
+          "e": 691
+        },
+        {
+          "w": "both",
+          "s": 691,
+          "e": 699
+        },
+        {
+          "w": "start",
+          "s": 699,
+          "e": 706
+        },
+        {
+          "w": "at",
+          "s": 706,
+          "e": 710
+        },
+        {
+          "w": "zero,",
+          "s": 710,
+          "e": 715
+        },
+        {
+          "w": "Adam",
+          "s": 723,
+          "e": 735
+        },
+        {
+          "w": "corrects",
+          "s": 735,
+          "e": 746
+        },
+        {
+          "w": "their",
+          "s": 746,
+          "e": 748
+        },
+        {
+          "w": "bias",
+          "s": 748,
+          "e": 756
+        },
+        {
+          "w": "early",
+          "s": 756,
+          "e": 765
+        },
+        {
+          "w": "in",
+          "s": 765,
+          "e": 769
+        },
+        {
+          "w": "training.",
+          "s": 769,
+          "e": 777
+        },
+        {
+          "w": "Its",
+          "s": 777,
+          "e": 796
+        },
+        {
+          "w": "default",
+          "s": 796,
+          "e": 806
+        },
+        {
+          "w": "settings",
+          "s": 806,
+          "e": 817
+        },
+        {
+          "w": "use",
+          "s": 817,
+          "e": 824
+        },
+        {
+          "w": "a",
+          "s": 824,
+          "e": 828
+        },
+        {
+          "w": "small",
+          "s": 828,
+          "e": 834
+        },
+        {
+          "w": "learning",
+          "s": 834,
+          "e": 841
+        },
+        {
+          "w": "rate,",
+          "s": 841,
+          "e": 849
+        },
+        {
+          "w": "beta",
+          "s": 852,
+          "e": 859
+        },
+        {
+          "w": "one",
+          "s": 859,
+          "e": 865
+        },
+        {
+          "w": "and",
+          "s": 865,
+          "e": 875
+        },
+        {
+          "w": "beta",
+          "s": 875,
+          "e": 880
+        },
+        {
+          "w": "two",
+          "s": 880,
+          "e": 887
+        },
+        {
+          "w": "close",
+          "s": 887,
+          "e": 895
+        },
+        {
+          "w": "to",
+          "s": 895,
+          "e": 901
+        },
+        {
+          "w": "one,",
+          "s": 901,
+          "e": 905
+        },
+        {
+          "w": "and",
+          "s": 908,
+          "e": 923
+        },
+        {
+          "w": "an",
+          "s": 923,
+          "e": 926
+        },
+        {
+          "w": "epsilon",
+          "s": 926,
+          "e": 932
+        },
+        {
+          "w": "of",
+          "s": 932,
+          "e": 942
+        },
+        {
+          "w": "ten",
+          "s": 942,
+          "e": 947
+        },
+        {
+          "w": "to",
+          "s": 947,
+          "e": 953
+        },
+        {
+          "w": "the",
+          "s": 953,
+          "e": 956
+        },
+        {
+          "w": "negative",
+          "s": 956,
+          "e": 961
+        },
+        {
+          "w": "eighth.",
+          "s": 961,
+          "e": 970
+        }
+      ]
+    },
+    {
+      "paragraph": 11,
+      "chapterId": "06-adaptive-methods",
+      "startFrame": 10205,
+      "durationInFrames": 1176,
+      "leadFrames": 15,
+      "voiceFrames": 1152,
+      "audioFile": "voiceover/011.adam-looks-like.mp3",
+      "timingSource": "whisper",
+      "text": "Adam looks like a safe default, but it hides two traps. First, regularization. Classic weight decay adds a small nudge toward zero to every update. For plain stochastic gradient descent, that nudge acts like a squared penalty scaled by the learning rate. Under Adam, the adaptive denominator rescales that gradient term, so decay is no longer pure. Adam W decouples them, applying weight decay straight to the weights, which often generalizes better. Trap two is where training ends up. Adaptive methods can converge faster yet land in a worse minimum. On some problems, especially with careful regularization, momentum reaches lower test error than Adam. So choosing an optimizer is an empirical question, not a reflex.",
+      "words": [
+        {
+          "w": "Adam",
+          "s": 15,
+          "e": 28
+        },
+        {
+          "w": "looks",
+          "s": 28,
+          "e": 31
+        },
+        {
+          "w": "like",
+          "s": 31,
+          "e": 37
+        },
+        {
+          "w": "a",
+          "s": 37,
+          "e": 40
+        },
+        {
+          "w": "safe",
+          "s": 40,
+          "e": 46
+        },
+        {
+          "w": "default,",
+          "s": 46,
+          "e": 56
+        },
+        {
+          "w": "but",
+          "s": 62,
+          "e": 69
+        },
+        {
+          "w": "it",
+          "s": 69,
+          "e": 71
+        },
+        {
+          "w": "hides",
+          "s": 71,
+          "e": 81
+        },
+        {
+          "w": "two",
+          "s": 81,
+          "e": 86
+        },
+        {
+          "w": "traps.",
+          "s": 86,
+          "e": 95
+        },
+        {
+          "w": "First,",
+          "s": 103,
+          "e": 116
+        },
+        {
+          "w": "regularization.",
+          "s": 121,
+          "e": 139
+        },
+        {
+          "w": "Classic",
+          "s": 158,
+          "e": 174
+        },
+        {
+          "w": "weight",
+          "s": 174,
+          "e": 181
+        },
+        {
+          "w": "decay",
+          "s": 181,
+          "e": 186
+        },
+        {
+          "w": "adds",
+          "s": 186,
+          "e": 198
+        },
+        {
+          "w": "a",
+          "s": 198,
+          "e": 203
+        },
+        {
+          "w": "small",
+          "s": 203,
+          "e": 209
+        },
+        {
+          "w": "nudge",
+          "s": 209,
+          "e": 219
+        },
+        {
+          "w": "toward",
+          "s": 219,
+          "e": 227
+        },
+        {
+          "w": "zero",
+          "s": 227,
+          "e": 236
+        },
+        {
+          "w": "to",
+          "s": 236,
+          "e": 241
+        },
+        {
+          "w": "every",
+          "s": 241,
+          "e": 247
+        },
+        {
+          "w": "update.",
+          "s": 247,
+          "e": 257
+        },
+        {
+          "w": "For",
+          "s": 268,
+          "e": 284
+        },
+        {
+          "w": "plain",
+          "s": 284,
+          "e": 292
+        },
+        {
+          "w": "stochastic",
+          "s": 292,
+          "e": 307
+        },
+        {
+          "w": "gradient",
+          "s": 307,
+          "e": 314
+        },
+        {
+          "w": "descent,",
+          "s": 314,
+          "e": 323
+        },
+        {
+          "w": "that",
+          "s": 331,
+          "e": 340
+        },
+        {
+          "w": "nudge",
+          "s": 340,
+          "e": 347
+        },
+        {
+          "w": "acts",
+          "s": 347,
+          "e": 353
+        },
+        {
+          "w": "like",
+          "s": 353,
+          "e": 361
+        },
+        {
+          "w": "a",
+          "s": 361,
+          "e": 364
+        },
+        {
+          "w": "squared",
+          "s": 364,
+          "e": 372
+        },
+        {
+          "w": "penalty",
+          "s": 372,
+          "e": 380
+        },
+        {
+          "w": "scaled",
+          "s": 380,
+          "e": 392
+        },
+        {
+          "w": "by",
+          "s": 392,
+          "e": 398
+        },
+        {
+          "w": "the",
+          "s": 398,
+          "e": 401
+        },
+        {
+          "w": "learning",
+          "s": 401,
+          "e": 407
+        },
+        {
+          "w": "rate.",
+          "s": 407,
+          "e": 415
+        },
+        {
+          "w": "Under",
+          "s": 425,
+          "e": 440
+        },
+        {
+          "w": "Adam,",
+          "s": 440,
+          "e": 452
+        },
+        {
+          "w": "the",
+          "s": 452,
+          "e": 455
+        },
+        {
+          "w": "adaptive",
+          "s": 455,
+          "e": 465
+        },
+        {
+          "w": "denominator",
+          "s": 465,
+          "e": 473
+        },
+        {
+          "w": "rescales",
+          "s": 473,
+          "e": 499
+        },
+        {
+          "w": "that",
+          "s": 499,
+          "e": 502
+        },
+        {
+          "w": "gradient",
+          "s": 502,
+          "e": 511
+        },
+        {
+          "w": "term,",
+          "s": 511,
+          "e": 521
+        },
+        {
+          "w": "so",
+          "s": 524,
+          "e": 531
+        },
+        {
+          "w": "decay",
+          "s": 531,
+          "e": 536
+        },
+        {
+          "w": "is",
+          "s": 536,
+          "e": 545
+        },
+        {
+          "w": "no",
+          "s": 545,
+          "e": 550
+        },
+        {
+          "w": "longer",
+          "s": 550,
+          "e": 558
+        },
+        {
+          "w": "pure.",
+          "s": 558,
+          "e": 565
+        },
+        {
+          "w": "Adam",
+          "s": 589,
+          "e": 601
+        },
+        {
+          "w": "W",
+          "s": 601,
+          "e": 604
+        },
+        {
+          "w": "decouples",
+          "s": 604,
+          "e": 622
+        },
+        {
+          "w": "them,",
+          "s": 622,
+          "e": 628
+        },
+        {
+          "w": "applying",
+          "s": 631,
+          "e": 640
+        },
+        {
+          "w": "weight",
+          "s": 640,
+          "e": 649
+        },
+        {
+          "w": "decay",
+          "s": 649,
+          "e": 655
+        },
+        {
+          "w": "straight",
+          "s": 655,
+          "e": 664
+        },
+        {
+          "w": "to",
+          "s": 664,
+          "e": 671
+        },
+        {
+          "w": "the",
+          "s": 671,
+          "e": 673
+        },
+        {
+          "w": "weights,",
+          "s": 673,
+          "e": 680
+        },
+        {
+          "w": "which",
+          "s": 683,
+          "e": 688
+        },
+        {
+          "w": "often",
+          "s": 688,
+          "e": 695
+        },
+        {
+          "w": "generalizes",
+          "s": 695,
+          "e": 712
+        },
+        {
+          "w": "better.",
+          "s": 712,
+          "e": 720
+        },
+        {
+          "w": "Trap",
+          "s": 735,
+          "e": 747
+        },
+        {
+          "w": "two",
+          "s": 747,
+          "e": 751
+        },
+        {
+          "w": "is",
+          "s": 751,
+          "e": 755
+        },
+        {
+          "w": "where",
+          "s": 755,
+          "e": 760
+        },
+        {
+          "w": "training",
+          "s": 760,
+          "e": 768
+        },
+        {
+          "w": "ends",
+          "s": 768,
+          "e": 775
+        },
+        {
+          "w": "up.",
+          "s": 775,
+          "e": 782
+        },
+        {
+          "w": "Adaptive",
+          "s": 794,
+          "e": 810
+        },
+        {
+          "w": "methods",
+          "s": 810,
+          "e": 817
+        },
+        {
+          "w": "can",
+          "s": 817,
+          "e": 825
+        },
+        {
+          "w": "converge",
+          "s": 825,
+          "e": 833
+        },
+        {
+          "w": "faster",
+          "s": 833,
+          "e": 845
+        },
+        {
+          "w": "yet",
+          "s": 851,
+          "e": 858
+        },
+        {
+          "w": "land",
+          "s": 858,
+          "e": 866
+        },
+        {
+          "w": "in",
+          "s": 866,
+          "e": 871
+        },
+        {
+          "w": "a",
+          "s": 871,
+          "e": 873
+        },
+        {
+          "w": "worse",
+          "s": 872,
+          "e": 877
+        },
+        {
+          "w": "minimum.",
+          "s": 877,
+          "e": 886
+        },
+        {
+          "w": "On",
+          "s": 895,
+          "e": 910
+        },
+        {
+          "w": "some",
+          "s": 910,
+          "e": 916
+        },
+        {
+          "w": "problems,",
+          "s": 916,
+          "e": 929
+        },
+        {
+          "w": "especially",
+          "s": 932,
+          "e": 940
+        },
+        {
+          "w": "with",
+          "s": 940,
+          "e": 949
+        },
+        {
+          "w": "careful",
+          "s": 949,
+          "e": 956
+        },
+        {
+          "w": "regularization,",
+          "s": 956,
+          "e": 975
+        },
+        {
+          "w": "momentum",
+          "s": 985,
+          "e": 994
+        },
+        {
+          "w": "reaches",
+          "s": 994,
+          "e": 1005
+        },
+        {
+          "w": "lower",
+          "s": 1005,
+          "e": 1015
+        },
+        {
+          "w": "test",
+          "s": 1015,
+          "e": 1023
+        },
+        {
+          "w": "error",
+          "s": 1023,
+          "e": 1032
+        },
+        {
+          "w": "than",
+          "s": 1032,
+          "e": 1037
+        },
+        {
+          "w": "Adam.",
+          "s": 1037,
+          "e": 1046
+        },
+        {
+          "w": "So",
+          "s": 1048,
+          "e": 1061
+        },
+        {
+          "w": "choosing",
+          "s": 1061,
+          "e": 1070
+        },
+        {
+          "w": "an",
+          "s": 1070,
+          "e": 1075
+        },
+        {
+          "w": "optimizer",
+          "s": 1075,
+          "e": 1090
+        },
+        {
+          "w": "is",
+          "s": 1090,
+          "e": 1094
+        },
+        {
+          "w": "an",
+          "s": 1094,
+          "e": 1097
+        },
+        {
+          "w": "empirical",
+          "s": 1097,
+          "e": 1106
+        },
+        {
+          "w": "question,",
+          "s": 1106,
+          "e": 1119
+        },
+        {
+          "w": "not",
+          "s": 1124,
+          "e": 1131
+        },
+        {
+          "w": "a",
+          "s": 1131,
+          "e": 1135
+        },
+        {
+          "w": "reflex.",
+          "s": 1135,
+          "e": 1141
+        }
+      ]
+    },
+    {
+      "paragraph": 12,
+      "chapterId": "07-recap-and-outro",
+      "startFrame": 11399,
+      "durationInFrames": 851,
+      "leadFrames": 15,
+      "voiceFrames": 827,
+      "audioFile": "voiceover/012.so-when-training.mp3",
+      "timingSource": "whisper",
+      "text": "So when training plateaus, ask four questions. First, how badly conditioned is the valley, and would momentum or a second order method help? Second, is the learning rate too timid, too aggressive, or in need of warmup and decay? Third, is the gradient noise from my minibatch healthy, and should the batch size scale in proportion? Fourth, am I using adaptive scaling, and is weight decay properly decoupled? Those four questions explain almost every optimizer in modern use. Name the problem, then pick the tool.",
+      "words": [
+        {
+          "w": "So",
           "s": 15,
           "e": 23
         },
         {
-          "w": "this",
+          "w": "when",
           "s": 23,
-          "e": 28
+          "e": 26
         },
         {
-          "w": "helped,",
-          "s": 28,
-          "e": 37
+          "w": "training",
+          "s": 26,
+          "e": 34
         },
         {
-          "w": "hit",
-          "s": 41,
-          "e": 55
+          "w": "plateaus,",
+          "s": 34,
+          "e": 52
         },
         {
-          "w": "like,",
+          "w": "ask",
           "s": 55,
-          "e": 62
+          "e": 65
         },
         {
-          "w": "subscribe",
-          "s": 67,
-          "e": 78
+          "w": "four",
+          "s": 65,
+          "e": 71
         },
         {
-          "w": "to",
-          "s": 78,
+          "w": "questions.",
+          "s": 71,
           "e": 85
         },
         {
-          "w": "Spokio",
-          "s": 85,
-          "e": 95
+          "w": "First,",
+          "s": 98,
+          "e": 112
         },
         {
-          "w": "Studio,",
-          "s": 95,
-          "e": 100
-        },
-        {
-          "w": "and",
-          "s": 109,
-          "e": 118
-        },
-        {
-          "w": "drop",
+          "w": "how",
           "s": 118,
-          "e": 123
+          "e": 129
         },
         {
-          "w": "a",
-          "s": 123,
-          "e": 126
-        },
-        {
-          "w": "comment",
-          "s": 126,
-          "e": 132
-        },
-        {
-          "w": "below.",
-          "s": 132,
+          "w": "badly",
+          "s": 129,
           "e": 139
         },
         {
-          "w": "Thanks",
+          "w": "conditioned",
+          "s": 139,
+          "e": 151
+        },
+        {
+          "w": "is",
           "s": 151,
-          "e": 161
-        },
-        {
-          "w": "for",
-          "s": 161,
-          "e": 164
-        },
-        {
-          "w": "watching,",
-          "s": 164,
-          "e": 173
-        },
-        {
-          "w": "and",
-          "s": 177,
-          "e": 186
-        },
-        {
-          "w": "see",
-          "s": 186,
-          "e": 189
-        },
-        {
-          "w": "you",
-          "s": 189,
-          "e": 193
-        },
-        {
-          "w": "in",
-          "s": 193,
-          "e": 196
+          "e": 157
         },
         {
           "w": "the",
-          "s": 196,
+          "s": 157,
+          "e": 161
+        },
+        {
+          "w": "valley,",
+          "s": 161,
+          "e": 169
+        },
+        {
+          "w": "and",
+          "s": 174,
+          "e": 184
+        },
+        {
+          "w": "would",
+          "s": 184,
+          "e": 187
+        },
+        {
+          "w": "momentum",
+          "s": 187,
           "e": 198
         },
         {
+          "w": "or",
+          "s": 198,
+          "e": 205
+        },
+        {
+          "w": "a",
+          "s": 205,
+          "e": 209
+        },
+        {
+          "w": "second",
+          "s": 209,
+          "e": 215
+        },
+        {
+          "w": "order",
+          "s": 215,
+          "e": 221
+        },
+        {
+          "w": "method",
+          "s": 221,
+          "e": 228
+        },
+        {
+          "w": "help?",
+          "s": 228,
+          "e": 238
+        },
+        {
+          "w": "Second,",
+          "s": 251,
+          "e": 264
+        },
+        {
+          "w": "is",
+          "s": 271,
+          "e": 275
+        },
+        {
+          "w": "the",
+          "s": 275,
+          "e": 279
+        },
+        {
+          "w": "learning",
+          "s": 279,
+          "e": 286
+        },
+        {
+          "w": "rate",
+          "s": 286,
+          "e": 292
+        },
+        {
+          "w": "too",
+          "s": 292,
+          "e": 299
+        },
+        {
+          "w": "timid,",
+          "s": 299,
+          "e": 313
+        },
+        {
+          "w": "too",
+          "s": 314,
+          "e": 320
+        },
+        {
+          "w": "aggressive,",
+          "s": 320,
+          "e": 333
+        },
+        {
+          "w": "or",
+          "s": 340,
+          "e": 344
+        },
+        {
+          "w": "in",
+          "s": 344,
+          "e": 348
+        },
+        {
+          "w": "need",
+          "s": 348,
+          "e": 353
+        },
+        {
+          "w": "of",
+          "s": 353,
+          "e": 356
+        },
+        {
+          "w": "warmup",
+          "s": 356,
+          "e": 367
+        },
+        {
+          "w": "and",
+          "s": 367,
+          "e": 370
+        },
+        {
+          "w": "decay?",
+          "s": 370,
+          "e": 375
+        },
+        {
+          "w": "Third,",
+          "s": 392,
+          "e": 406
+        },
+        {
+          "w": "is",
+          "s": 412,
+          "e": 421
+        },
+        {
+          "w": "the",
+          "s": 421,
+          "e": 424
+        },
+        {
+          "w": "gradient",
+          "s": 424,
+          "e": 432
+        },
+        {
+          "w": "noise",
+          "s": 432,
+          "e": 442
+        },
+        {
+          "w": "from",
+          "s": 442,
+          "e": 452
+        },
+        {
+          "w": "my",
+          "s": 452,
+          "e": 455
+        },
+        {
+          "w": "minibatch",
+          "s": 455,
+          "e": 470
+        },
+        {
+          "w": "healthy,",
+          "s": 470,
+          "e": 479
+        },
+        {
+          "w": "and",
+          "s": 484,
+          "e": 491
+        },
+        {
+          "w": "should",
+          "s": 491,
+          "e": 494
+        },
+        {
+          "w": "the",
+          "s": 494,
+          "e": 498
+        },
+        {
+          "w": "batch",
+          "s": 498,
+          "e": 504
+        },
+        {
+          "w": "size",
+          "s": 504,
+          "e": 511
+        },
+        {
+          "w": "scale",
+          "s": 511,
+          "e": 521
+        },
+        {
+          "w": "in",
+          "s": 521,
+          "e": 527
+        },
+        {
+          "w": "proportion?",
+          "s": 527,
+          "e": 534
+        },
+        {
+          "w": "Fourth,",
+          "s": 554,
+          "e": 567
+        },
+        {
+          "w": "am",
+          "s": 573,
+          "e": 584
+        },
+        {
+          "w": "I",
+          "s": 584,
+          "e": 586
+        },
+        {
+          "w": "using",
+          "s": 586,
+          "e": 594
+        },
+        {
+          "w": "adaptive",
+          "s": 594,
+          "e": 602
+        },
+        {
+          "w": "scaling,",
+          "s": 602,
+          "e": 617
+        },
+        {
+          "w": "and",
+          "s": 623,
+          "e": 629
+        },
+        {
+          "w": "is",
+          "s": 629,
+          "e": 631
+        },
+        {
+          "w": "weight",
+          "s": 631,
+          "e": 637
+        },
+        {
+          "w": "decay",
+          "s": 637,
+          "e": 642
+        },
+        {
+          "w": "properly",
+          "s": 642,
+          "e": 652
+        },
+        {
+          "w": "decoupled?",
+          "s": 652,
+          "e": 672
+        },
+        {
+          "w": "Those",
+          "s": 682,
+          "e": 695
+        },
+        {
+          "w": "four",
+          "s": 695,
+          "e": 701
+        },
+        {
+          "w": "questions",
+          "s": 701,
+          "e": 713
+        },
+        {
+          "w": "explain",
+          "s": 713,
+          "e": 722
+        },
+        {
+          "w": "almost",
+          "s": 722,
+          "e": 731
+        },
+        {
+          "w": "every",
+          "s": 731,
+          "e": 740
+        },
+        {
+          "w": "optimizer",
+          "s": 740,
+          "e": 757
+        },
+        {
+          "w": "in",
+          "s": 757,
+          "e": 761
+        },
+        {
+          "w": "modern",
+          "s": 761,
+          "e": 767
+        },
+        {
+          "w": "use.",
+          "s": 767,
+          "e": 775
+        },
+        {
+          "w": "Name",
+          "s": 784,
+          "e": 796
+        },
+        {
+          "w": "the",
+          "s": 796,
+          "e": 800
+        },
+        {
+          "w": "problem,",
+          "s": 800,
+          "e": 809
+        },
+        {
+          "w": "then",
+          "s": 813,
+          "e": 817
+        },
+        {
+          "w": "pick",
+          "s": 817,
+          "e": 823
+        },
+        {
+          "w": "the",
+          "s": 823,
+          "e": 827
+        },
+        {
+          "w": "tool.",
+          "s": 827,
+          "e": 832
+        }
+      ]
+    },
+    {
+      "paragraph": 13,
+      "chapterId": "07-recap-and-outro",
+      "startFrame": 12250,
+      "durationInFrames": 305,
+      "leadFrames": 15,
+      "voiceFrames": 281,
+      "audioFile": "voiceover/013.if-this-made.mp3",
+      "timingSource": "whisper",
+      "text": "If this made gradient descent click, hit like, subscribe to Spokio Studio, and leave a comment about which optimizer you actually use. Thanks for watching, and see you in the next one.",
+      "words": [
+        {
+          "w": "If",
+          "s": 15,
+          "e": 24
+        },
+        {
+          "w": "this",
+          "s": 24,
+          "e": 28
+        },
+        {
+          "w": "made",
+          "s": 28,
+          "e": 33
+        },
+        {
+          "w": "gradient",
+          "s": 33,
+          "e": 42
+        },
+        {
+          "w": "descent",
+          "s": 42,
+          "e": 50
+        },
+        {
+          "w": "click,",
+          "s": 50,
+          "e": 59
+        },
+        {
+          "w": "hit",
+          "s": 64,
+          "e": 70
+        },
+        {
+          "w": "like,",
+          "s": 70,
+          "e": 78
+        },
+        {
+          "w": "subscribe",
+          "s": 83,
+          "e": 96
+        },
+        {
+          "w": "to",
+          "s": 96,
+          "e": 106
+        },
+        {
+          "w": "Spokio",
+          "s": 106,
+          "e": 118
+        },
+        {
+          "w": "Studio,",
+          "s": 118,
+          "e": 122
+        },
+        {
+          "w": "and",
+          "s": 133,
+          "e": 145
+        },
+        {
+          "w": "leave",
+          "s": 145,
+          "e": 149
+        },
+        {
+          "w": "a",
+          "s": 149,
+          "e": 152
+        },
+        {
+          "w": "comment",
+          "s": 152,
+          "e": 160
+        },
+        {
+          "w": "about",
+          "s": 160,
+          "e": 166
+        },
+        {
+          "w": "which",
+          "s": 166,
+          "e": 172
+        },
+        {
+          "w": "optimizer",
+          "s": 172,
+          "e": 190
+        },
+        {
+          "w": "you",
+          "s": 190,
+          "e": 194
+        },
+        {
+          "w": "actually",
+          "s": 194,
+          "e": 204
+        },
+        {
+          "w": "use.",
+          "s": 204,
+          "e": 216
+        },
+        {
+          "w": "Thanks",
+          "s": 228,
+          "e": 240
+        },
+        {
+          "w": "for",
+          "s": 240,
+          "e": 244
+        },
+        {
+          "w": "watching,",
+          "s": 244,
+          "e": 253
+        },
+        {
+          "w": "and",
+          "s": 257,
+          "e": 265
+        },
+        {
+          "w": "see",
+          "s": 265,
+          "e": 268
+        },
+        {
+          "w": "you",
+          "s": 268,
+          "e": 272
+        },
+        {
+          "w": "in",
+          "s": 272,
+          "e": 275
+        },
+        {
+          "w": "the",
+          "s": 275,
+          "e": 277
+        },
+        {
           "w": "next",
-          "s": 197,
-          "e": 201
+          "s": 277,
+          "e": 283
         },
         {
           "w": "one.",
-          "s": 201,
-          "e": 206
+          "s": 283,
+          "e": 288
         }
       ]
     }
   ],
   "brandSting": {
     "afterChapterId": "01-hook",
-    "beforeChapterId": "02-main-point",
-    "startFrame": 162,
+    "beforeChapterId": "02-loss-landscape",
+    "startFrame": 977,
     "durationInFrames": 60,
     "exitOverlapFrames": 12,
-    "startSeconds": 5.4,
+    "startSeconds": 32.567,
     "durationSeconds": 2.0,
     "sound": "bass",
     "volume": 0.32

@@ -1,0 +1,1220 @@
+{
+  "audio": "009.on-a-quadratic.mp3",
+  "paragraph": 9,
+  "text": "On a quadratic bowl, momentum has an exact convergence rate. Plain gradient descent contracts error by one minus two divided by kappa plus one, which gets painfully close to one when the valley is narrow. Momentum replaces kappa with its square root. The factor subtracts one from that root, then divides by the root plus one. In effect, it takes the square root of the conditioning problem. With a momentum weight beta, the stability window also widens, allowing step sizes up to two plus two beta instead of two. That extra headroom lets momentum train deep and recurrent networks that the basic update struggles to move at all.",
+  "transcript": "On a quadratic bowl, momentum has an exact convergence rate. Plain gradient descent contracts error by 1-2 divided by kappa plus 1, which gets painfully close to 1 when the valley is narrow. Momentum replaces kappa with its square root. The factor subtracts 1 from that root, then divides by the root plus 1. In effect, it takes the square root of the conditioning problem. With a momentum weight beta, the stability window also widens, allowing step sizes up to 2 plus 2 beta instead of 2. That extra headroom lets momentum train deep and recurrent networks so that the basic update struggles to move at all.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 1
+    }
+  ],
+  "duration": 30.72,
+  "failed_words": 1,
+  "failures": [
+    {
+      "index": 17,
+      "word": "minus",
+      "match": "interpolated",
+      "heard": "",
+      "start": 5.72
+    }
+  ],
+  "extra_heard": [
+    "so"
+  ],
+  "words": [
+    {
+      "word": "On",
+      "start": 0.0,
+      "end": 0.26,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 0.26,
+      "end": 0.36,
+      "match": "exact"
+    },
+    {
+      "word": "quadratic",
+      "start": 0.36,
+      "end": 0.64,
+      "match": "exact"
+    },
+    {
+      "word": "bowl,",
+      "start": 0.64,
+      "end": 0.94,
+      "match": "exact"
+    },
+    {
+      "word": "momentum",
+      "start": 1.14,
+      "end": 1.5,
+      "match": "exact"
+    },
+    {
+      "word": "has",
+      "start": 1.5,
+      "end": 1.76,
+      "match": "exact"
+    },
+    {
+      "word": "an",
+      "start": 1.76,
+      "end": 1.9,
+      "match": "exact"
+    },
+    {
+      "word": "exact",
+      "start": 1.9,
+      "end": 2.2,
+      "match": "exact"
+    },
+    {
+      "word": "convergence",
+      "start": 2.2,
+      "end": 2.56,
+      "match": "exact"
+    },
+    {
+      "word": "rate.",
+      "start": 2.56,
+      "end": 3.02,
+      "match": "exact"
+    },
+    {
+      "word": "Plain",
+      "start": 3.4,
+      "end": 3.86,
+      "match": "exact"
+    },
+    {
+      "word": "gradient",
+      "start": 3.86,
+      "end": 4.04,
+      "match": "exact"
+    },
+    {
+      "word": "descent",
+      "start": 4.04,
+      "end": 4.38,
+      "match": "exact"
+    },
+    {
+      "word": "contracts",
+      "start": 4.38,
+      "end": 4.84,
+      "match": "exact"
+    },
+    {
+      "word": "error",
+      "start": 4.84,
+      "end": 5.26,
+      "match": "exact"
+    },
+    {
+      "word": "by",
+      "start": 5.26,
+      "end": 5.52,
+      "match": "exact"
+    },
+    {
+      "word": "one",
+      "start": 5.52,
+      "end": 5.72,
+      "match": "exact"
+    },
+    {
+      "word": "minus",
+      "start": 5.72,
+      "end": 5.72,
+      "match": "interpolated",
+      "heard": ""
+    },
+    {
+      "word": "two",
+      "start": 5.72,
+      "end": 6.12,
+      "match": "exact"
+    },
+    {
+      "word": "divided",
+      "start": 6.12,
+      "end": 6.4,
+      "match": "exact"
+    },
+    {
+      "word": "by",
+      "start": 6.4,
+      "end": 6.68,
+      "match": "exact"
+    },
+    {
+      "word": "kappa",
+      "start": 6.68,
+      "end": 6.96,
+      "match": "exact"
+    },
+    {
+      "word": "plus",
+      "start": 6.96,
+      "end": 7.14,
+      "match": "exact"
+    },
+    {
+      "word": "one,",
+      "start": 7.14,
+      "end": 7.36,
+      "match": "exact"
+    },
+    {
+      "word": "which",
+      "start": 7.48,
+      "end": 7.7,
+      "match": "exact"
+    },
+    {
+      "word": "gets",
+      "start": 7.7,
+      "end": 7.86,
+      "match": "exact"
+    },
+    {
+      "word": "painfully",
+      "start": 7.86,
+      "end": 8.24,
+      "match": "exact"
+    },
+    {
+      "word": "close",
+      "start": 8.24,
+      "end": 8.48,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 8.48,
+      "end": 8.66,
+      "match": "exact"
+    },
+    {
+      "word": "one",
+      "start": 8.66,
+      "end": 8.78,
+      "match": "exact"
+    },
+    {
+      "word": "when",
+      "start": 8.78,
+      "end": 8.92,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 8.92,
+      "end": 9.02,
+      "match": "exact"
+    },
+    {
+      "word": "valley",
+      "start": 9.02,
+      "end": 9.22,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 9.22,
+      "end": 9.34,
+      "match": "exact"
+    },
+    {
+      "word": "narrow.",
+      "start": 9.34,
+      "end": 9.56,
+      "match": "exact"
+    },
+    {
+      "word": "Momentum",
+      "start": 10.24,
+      "end": 10.7,
+      "match": "exact"
+    },
+    {
+      "word": "replaces",
+      "start": 10.7,
+      "end": 10.96,
+      "match": "exact"
+    },
+    {
+      "word": "kappa",
+      "start": 10.96,
+      "end": 11.46,
+      "match": "exact"
+    },
+    {
+      "word": "with",
+      "start": 11.46,
+      "end": 11.64,
+      "match": "exact"
+    },
+    {
+      "word": "its",
+      "start": 11.64,
+      "end": 11.82,
+      "match": "exact"
+    },
+    {
+      "word": "square",
+      "start": 11.82,
+      "end": 11.98,
+      "match": "exact"
+    },
+    {
+      "word": "root.",
+      "start": 11.98,
+      "end": 12.22,
+      "match": "exact"
+    },
+    {
+      "word": "The",
+      "start": 12.44,
+      "end": 12.78,
+      "match": "exact"
+    },
+    {
+      "word": "factor",
+      "start": 12.78,
+      "end": 13.06,
+      "match": "exact"
+    },
+    {
+      "word": "subtracts",
+      "start": 13.06,
+      "end": 13.64,
+      "match": "exact"
+    },
+    {
+      "word": "one",
+      "start": 13.64,
+      "end": 13.72,
+      "match": "exact"
+    },
+    {
+      "word": "from",
+      "start": 13.72,
+      "end": 13.9,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 13.9,
+      "end": 14.02,
+      "match": "exact"
+    },
+    {
+      "word": "root,",
+      "start": 14.02,
+      "end": 14.22,
+      "match": "exact"
+    },
+    {
+      "word": "then",
+      "start": 14.36,
+      "end": 14.66,
+      "match": "exact"
+    },
+    {
+      "word": "divides",
+      "start": 14.66,
+      "end": 14.96,
+      "match": "exact"
+    },
+    {
+      "word": "by",
+      "start": 14.96,
+      "end": 15.16,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 15.16,
+      "end": 15.26,
+      "match": "exact"
+    },
+    {
+      "word": "root",
+      "start": 15.26,
+      "end": 15.38,
+      "match": "exact"
+    },
+    {
+      "word": "plus",
+      "start": 15.38,
+      "end": 15.54,
+      "match": "exact"
+    },
+    {
+      "word": "one.",
+      "start": 15.54,
+      "end": 15.76,
+      "match": "exact"
+    },
+    {
+      "word": "In",
+      "start": 15.94,
+      "end": 16.38,
+      "match": "exact"
+    },
+    {
+      "word": "effect,",
+      "start": 16.38,
+      "end": 16.62,
+      "match": "exact"
+    },
+    {
+      "word": "it",
+      "start": 16.8,
+      "end": 17.02,
+      "match": "exact"
+    },
+    {
+      "word": "takes",
+      "start": 17.02,
+      "end": 17.22,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 17.22,
+      "end": 17.36,
+      "match": "exact"
+    },
+    {
+      "word": "square",
+      "start": 17.36,
+      "end": 17.58,
+      "match": "exact"
+    },
+    {
+      "word": "root",
+      "start": 17.58,
+      "end": 17.86,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 17.86,
+      "end": 18.02,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 18.02,
+      "end": 18.08,
+      "match": "exact"
+    },
+    {
+      "word": "conditioning",
+      "start": 18.08,
+      "end": 18.34,
+      "match": "exact"
+    },
+    {
+      "word": "problem.",
+      "start": 18.34,
+      "end": 18.7,
+      "match": "exact"
+    },
+    {
+      "word": "With",
+      "start": 19.44,
+      "end": 19.9,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 19.9,
+      "end": 19.96,
+      "match": "exact"
+    },
+    {
+      "word": "momentum",
+      "start": 19.96,
+      "end": 20.18,
+      "match": "exact"
+    },
+    {
+      "word": "weight",
+      "start": 20.18,
+      "end": 20.48,
+      "match": "exact"
+    },
+    {
+      "word": "beta,",
+      "start": 20.48,
+      "end": 20.64,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 20.96,
+      "end": 21.18,
+      "match": "exact"
+    },
+    {
+      "word": "stability",
+      "start": 21.18,
+      "end": 21.42,
+      "match": "exact"
+    },
+    {
+      "word": "window",
+      "start": 21.42,
+      "end": 21.78,
+      "match": "exact"
+    },
+    {
+      "word": "also",
+      "start": 21.78,
+      "end": 22.12,
+      "match": "exact"
+    },
+    {
+      "word": "widens,",
+      "start": 22.12,
+      "end": 22.48,
+      "match": "exact"
+    },
+    {
+      "word": "allowing",
+      "start": 22.64,
+      "end": 22.84,
+      "match": "exact"
+    },
+    {
+      "word": "step",
+      "start": 22.84,
+      "end": 23.1,
+      "match": "exact"
+    },
+    {
+      "word": "sizes",
+      "start": 23.1,
+      "end": 23.38,
+      "match": "exact"
+    },
+    {
+      "word": "up",
+      "start": 23.38,
+      "end": 23.58,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 23.58,
+      "end": 23.68,
+      "match": "exact"
+    },
+    {
+      "word": "two",
+      "start": 23.68,
+      "end": 23.88,
+      "match": "exact"
+    },
+    {
+      "word": "plus",
+      "start": 23.88,
+      "end": 24.02,
+      "match": "exact"
+    },
+    {
+      "word": "two",
+      "start": 24.02,
+      "end": 24.18,
+      "match": "exact"
+    },
+    {
+      "word": "beta",
+      "start": 24.18,
+      "end": 24.4,
+      "match": "exact"
+    },
+    {
+      "word": "instead",
+      "start": 24.4,
+      "end": 24.68,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 24.68,
+      "end": 24.92,
+      "match": "exact"
+    },
+    {
+      "word": "two.",
+      "start": 24.92,
+      "end": 25.04,
+      "match": "exact"
+    },
+    {
+      "word": "That",
+      "start": 25.44,
+      "end": 25.9,
+      "match": "exact"
+    },
+    {
+      "word": "extra",
+      "start": 25.9,
+      "end": 26.14,
+      "match": "exact"
+    },
+    {
+      "word": "headroom",
+      "start": 26.14,
+      "end": 26.54,
+      "match": "exact"
+    },
+    {
+      "word": "lets",
+      "start": 26.54,
+      "end": 26.72,
+      "match": "exact"
+    },
+    {
+      "word": "momentum",
+      "start": 26.72,
+      "end": 27.0,
+      "match": "exact"
+    },
+    {
+      "word": "train",
+      "start": 27.0,
+      "end": 27.34,
+      "match": "exact"
+    },
+    {
+      "word": "deep",
+      "start": 27.34,
+      "end": 27.66,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 27.66,
+      "end": 27.8,
+      "match": "exact"
+    },
+    {
+      "word": "recurrent",
+      "start": 27.8,
+      "end": 28.2,
+      "match": "exact"
+    },
+    {
+      "word": "networks",
+      "start": 28.2,
+      "end": 28.44,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 28.66,
+      "end": 28.78,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 28.78,
+      "end": 28.84,
+      "match": "exact"
+    },
+    {
+      "word": "basic",
+      "start": 28.84,
+      "end": 29.12,
+      "match": "exact"
+    },
+    {
+      "word": "update",
+      "start": 29.12,
+      "end": 29.42,
+      "match": "exact"
+    },
+    {
+      "word": "struggles",
+      "start": 29.42,
+      "end": 29.78,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 29.78,
+      "end": 29.96,
+      "match": "exact"
+    },
+    {
+      "word": "move",
+      "start": 29.96,
+      "end": 30.12,
+      "match": "exact"
+    },
+    {
+      "word": "at",
+      "start": 30.12,
+      "end": 30.2,
+      "match": "exact"
+    },
+    {
+      "word": "all.",
+      "start": 30.2,
+      "end": 30.36,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "On",
+      "start": 0.0,
+      "end": 0.26
+    },
+    {
+      "word": "a",
+      "start": 0.26,
+      "end": 0.36
+    },
+    {
+      "word": "quadratic",
+      "start": 0.36,
+      "end": 0.64
+    },
+    {
+      "word": "bowl,",
+      "start": 0.64,
+      "end": 0.94
+    },
+    {
+      "word": "momentum",
+      "start": 1.14,
+      "end": 1.5
+    },
+    {
+      "word": "has",
+      "start": 1.5,
+      "end": 1.76
+    },
+    {
+      "word": "an",
+      "start": 1.76,
+      "end": 1.9
+    },
+    {
+      "word": "exact",
+      "start": 1.9,
+      "end": 2.2
+    },
+    {
+      "word": "convergence",
+      "start": 2.2,
+      "end": 2.56
+    },
+    {
+      "word": "rate.",
+      "start": 2.56,
+      "end": 3.02
+    },
+    {
+      "word": "Plain",
+      "start": 3.4,
+      "end": 3.86
+    },
+    {
+      "word": "gradient",
+      "start": 3.86,
+      "end": 4.04
+    },
+    {
+      "word": "descent",
+      "start": 4.04,
+      "end": 4.38
+    },
+    {
+      "word": "contracts",
+      "start": 4.38,
+      "end": 4.84
+    },
+    {
+      "word": "error",
+      "start": 4.84,
+      "end": 5.26
+    },
+    {
+      "word": "by",
+      "start": 5.26,
+      "end": 5.52
+    },
+    {
+      "word": "1",
+      "start": 5.52,
+      "end": 5.72
+    },
+    {
+      "word": "-2",
+      "start": 5.72,
+      "end": 6.12
+    },
+    {
+      "word": "divided",
+      "start": 6.12,
+      "end": 6.4
+    },
+    {
+      "word": "by",
+      "start": 6.4,
+      "end": 6.68
+    },
+    {
+      "word": "kappa",
+      "start": 6.68,
+      "end": 6.96
+    },
+    {
+      "word": "plus",
+      "start": 6.96,
+      "end": 7.14
+    },
+    {
+      "word": "1,",
+      "start": 7.14,
+      "end": 7.36
+    },
+    {
+      "word": "which",
+      "start": 7.48,
+      "end": 7.7
+    },
+    {
+      "word": "gets",
+      "start": 7.7,
+      "end": 7.86
+    },
+    {
+      "word": "painfully",
+      "start": 7.86,
+      "end": 8.24
+    },
+    {
+      "word": "close",
+      "start": 8.24,
+      "end": 8.48
+    },
+    {
+      "word": "to",
+      "start": 8.48,
+      "end": 8.66
+    },
+    {
+      "word": "1",
+      "start": 8.66,
+      "end": 8.78
+    },
+    {
+      "word": "when",
+      "start": 8.78,
+      "end": 8.92
+    },
+    {
+      "word": "the",
+      "start": 8.92,
+      "end": 9.02
+    },
+    {
+      "word": "valley",
+      "start": 9.02,
+      "end": 9.22
+    },
+    {
+      "word": "is",
+      "start": 9.22,
+      "end": 9.34
+    },
+    {
+      "word": "narrow.",
+      "start": 9.34,
+      "end": 9.56
+    },
+    {
+      "word": "Momentum",
+      "start": 10.24,
+      "end": 10.7
+    },
+    {
+      "word": "replaces",
+      "start": 10.7,
+      "end": 10.96
+    },
+    {
+      "word": "kappa",
+      "start": 10.96,
+      "end": 11.46
+    },
+    {
+      "word": "with",
+      "start": 11.46,
+      "end": 11.64
+    },
+    {
+      "word": "its",
+      "start": 11.64,
+      "end": 11.82
+    },
+    {
+      "word": "square",
+      "start": 11.82,
+      "end": 11.98
+    },
+    {
+      "word": "root.",
+      "start": 11.98,
+      "end": 12.22
+    },
+    {
+      "word": "The",
+      "start": 12.44,
+      "end": 12.78
+    },
+    {
+      "word": "factor",
+      "start": 12.78,
+      "end": 13.06
+    },
+    {
+      "word": "subtracts",
+      "start": 13.06,
+      "end": 13.64
+    },
+    {
+      "word": "1",
+      "start": 13.64,
+      "end": 13.72
+    },
+    {
+      "word": "from",
+      "start": 13.72,
+      "end": 13.9
+    },
+    {
+      "word": "that",
+      "start": 13.9,
+      "end": 14.02
+    },
+    {
+      "word": "root,",
+      "start": 14.02,
+      "end": 14.22
+    },
+    {
+      "word": "then",
+      "start": 14.36,
+      "end": 14.66
+    },
+    {
+      "word": "divides",
+      "start": 14.66,
+      "end": 14.96
+    },
+    {
+      "word": "by",
+      "start": 14.96,
+      "end": 15.16
+    },
+    {
+      "word": "the",
+      "start": 15.16,
+      "end": 15.26
+    },
+    {
+      "word": "root",
+      "start": 15.26,
+      "end": 15.38
+    },
+    {
+      "word": "plus",
+      "start": 15.38,
+      "end": 15.54
+    },
+    {
+      "word": "1.",
+      "start": 15.54,
+      "end": 15.76
+    },
+    {
+      "word": "In",
+      "start": 15.94,
+      "end": 16.38
+    },
+    {
+      "word": "effect,",
+      "start": 16.38,
+      "end": 16.62
+    },
+    {
+      "word": "it",
+      "start": 16.8,
+      "end": 17.02
+    },
+    {
+      "word": "takes",
+      "start": 17.02,
+      "end": 17.22
+    },
+    {
+      "word": "the",
+      "start": 17.22,
+      "end": 17.36
+    },
+    {
+      "word": "square",
+      "start": 17.36,
+      "end": 17.58
+    },
+    {
+      "word": "root",
+      "start": 17.58,
+      "end": 17.86
+    },
+    {
+      "word": "of",
+      "start": 17.86,
+      "end": 18.02
+    },
+    {
+      "word": "the",
+      "start": 18.02,
+      "end": 18.08
+    },
+    {
+      "word": "conditioning",
+      "start": 18.08,
+      "end": 18.34
+    },
+    {
+      "word": "problem.",
+      "start": 18.34,
+      "end": 18.7
+    },
+    {
+      "word": "With",
+      "start": 19.44,
+      "end": 19.9
+    },
+    {
+      "word": "a",
+      "start": 19.9,
+      "end": 19.96
+    },
+    {
+      "word": "momentum",
+      "start": 19.96,
+      "end": 20.18
+    },
+    {
+      "word": "weight",
+      "start": 20.18,
+      "end": 20.48
+    },
+    {
+      "word": "beta,",
+      "start": 20.48,
+      "end": 20.64
+    },
+    {
+      "word": "the",
+      "start": 20.96,
+      "end": 21.18
+    },
+    {
+      "word": "stability",
+      "start": 21.18,
+      "end": 21.42
+    },
+    {
+      "word": "window",
+      "start": 21.42,
+      "end": 21.78
+    },
+    {
+      "word": "also",
+      "start": 21.78,
+      "end": 22.12
+    },
+    {
+      "word": "widens,",
+      "start": 22.12,
+      "end": 22.48
+    },
+    {
+      "word": "allowing",
+      "start": 22.64,
+      "end": 22.84
+    },
+    {
+      "word": "step",
+      "start": 22.84,
+      "end": 23.1
+    },
+    {
+      "word": "sizes",
+      "start": 23.1,
+      "end": 23.38
+    },
+    {
+      "word": "up",
+      "start": 23.38,
+      "end": 23.58
+    },
+    {
+      "word": "to",
+      "start": 23.58,
+      "end": 23.68
+    },
+    {
+      "word": "2",
+      "start": 23.68,
+      "end": 23.88
+    },
+    {
+      "word": "plus",
+      "start": 23.88,
+      "end": 24.02
+    },
+    {
+      "word": "2",
+      "start": 24.02,
+      "end": 24.18
+    },
+    {
+      "word": "beta",
+      "start": 24.18,
+      "end": 24.4
+    },
+    {
+      "word": "instead",
+      "start": 24.4,
+      "end": 24.68
+    },
+    {
+      "word": "of",
+      "start": 24.68,
+      "end": 24.92
+    },
+    {
+      "word": "2.",
+      "start": 24.92,
+      "end": 25.04
+    },
+    {
+      "word": "That",
+      "start": 25.44,
+      "end": 25.9
+    },
+    {
+      "word": "extra",
+      "start": 25.9,
+      "end": 26.14
+    },
+    {
+      "word": "headroom",
+      "start": 26.14,
+      "end": 26.54
+    },
+    {
+      "word": "lets",
+      "start": 26.54,
+      "end": 26.72
+    },
+    {
+      "word": "momentum",
+      "start": 26.72,
+      "end": 27.0
+    },
+    {
+      "word": "train",
+      "start": 27.0,
+      "end": 27.34
+    },
+    {
+      "word": "deep",
+      "start": 27.34,
+      "end": 27.66
+    },
+    {
+      "word": "and",
+      "start": 27.66,
+      "end": 27.8
+    },
+    {
+      "word": "recurrent",
+      "start": 27.8,
+      "end": 28.2
+    },
+    {
+      "word": "networks",
+      "start": 28.2,
+      "end": 28.44
+    },
+    {
+      "word": "so",
+      "start": 28.44,
+      "end": 28.66
+    },
+    {
+      "word": "that",
+      "start": 28.66,
+      "end": 28.78
+    },
+    {
+      "word": "the",
+      "start": 28.78,
+      "end": 28.84
+    },
+    {
+      "word": "basic",
+      "start": 28.84,
+      "end": 29.12
+    },
+    {
+      "word": "update",
+      "start": 29.12,
+      "end": 29.42
+    },
+    {
+      "word": "struggles",
+      "start": 29.42,
+      "end": 29.78
+    },
+    {
+      "word": "to",
+      "start": 29.78,
+      "end": 29.96
+    },
+    {
+      "word": "move",
+      "start": 29.96,
+      "end": 30.12
+    },
+    {
+      "word": "at",
+      "start": 30.12,
+      "end": 30.2
+    },
+    {
+      "word": "all.",
+      "start": 30.2,
+      "end": 30.36
+    }
+  ]
+}

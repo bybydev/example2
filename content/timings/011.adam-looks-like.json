@@ -1,0 +1,1351 @@
+{
+  "audio": "011.adam-looks-like.mp3",
+  "paragraph": 11,
+  "text": "Adam looks like a safe default, but it hides two traps. First, regularization. Classic weight decay adds a small nudge toward zero to every update. For plain stochastic gradient descent, that nudge acts like a squared penalty scaled by the learning rate. Under Adam, the adaptive denominator rescales that gradient term, so decay is no longer pure. Adam W decouples them, applying weight decay straight to the weights, which often generalizes better. Trap two is where training ends up. Adaptive methods can converge faster yet land in a worse minimum. On some problems, especially with careful regularization, momentum reaches lower test error than Adam. So choosing an optimizer is an empirical question, not a reflex.",
+  "transcript": "Atom looks like a safe default, but it hides two traps. First, regularization. Classic weight decay adds a small nudge towards zero to every update. For planes to cast a gradient descent, that nudge acts like a squared penalty scaled by the learning rate. Under Atom, the adaptive denominator rescales that gradient term, so decay is no longer pure. AtomW decouples them, applying weight decay straight to the weights, which often generalizes better. Trap2 is where training ends up. Adaptive methods can converge faster, yet land in a worse minimum. On some problems, especially with careful regularization, momentum reaches lower test error than Atom. So choosing an optimizer is an empirical question, not a reflex.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 8
+    }
+  ],
+  "duration": 38.4,
+  "failed_words": 8,
+  "failures": [
+    {
+      "index": 0,
+      "word": "Adam",
+      "match": "approx",
+      "heard": "Atom",
+      "start": 0.0
+    },
+    {
+      "index": 20,
+      "word": "toward",
+      "match": "approx",
+      "heard": "towards",
+      "start": 6.8
+    },
+    {
+      "index": 26,
+      "word": "plain",
+      "match": "approx",
+      "heard": "planes to cast a",
+      "start": 8.96
+    },
+    {
+      "index": 27,
+      "word": "stochastic",
+      "match": "approx",
+      "heard": "planes to cast a",
+      "start": 9.22
+    },
+    {
+      "index": 43,
+      "word": "Adam,",
+      "match": "approx",
+      "heard": "Atom,",
+      "start": 14.18
+    },
+    {
+      "index": 57,
+      "word": "Adam",
+      "match": "approx",
+      "heard": "AtomW",
+      "start": 19.12
+    },
+    {
+      "index": 58,
+      "word": "W",
+      "match": "approx",
+      "heard": "AtomW",
+      "start": 19.536
+    },
+    {
+      "index": 103,
+      "word": "Adam.",
+      "match": "approx",
+      "heard": "Atom.",
+      "start": 34.08
+    }
+  ],
+  "extra_heard": [],
+  "words": [
+    {
+      "word": "Adam",
+      "start": 0.0,
+      "end": 0.42,
+      "match": "approx",
+      "heard": "Atom"
+    },
+    {
+      "word": "looks",
+      "start": 0.42,
+      "end": 0.52,
+      "match": "exact"
+    },
+    {
+      "word": "like",
+      "start": 0.52,
+      "end": 0.72,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 0.72,
+      "end": 0.82,
+      "match": "exact"
+    },
+    {
+      "word": "safe",
+      "start": 0.82,
+      "end": 1.02,
+      "match": "exact"
+    },
+    {
+      "word": "default,",
+      "start": 1.02,
+      "end": 1.36,
+      "match": "exact"
+    },
+    {
+      "word": "but",
+      "start": 1.56,
+      "end": 1.8,
+      "match": "exact"
+    },
+    {
+      "word": "it",
+      "start": 1.8,
+      "end": 1.86,
+      "match": "exact"
+    },
+    {
+      "word": "hides",
+      "start": 1.86,
+      "end": 2.2,
+      "match": "exact"
+    },
+    {
+      "word": "two",
+      "start": 2.2,
+      "end": 2.38,
+      "match": "exact"
+    },
+    {
+      "word": "traps.",
+      "start": 2.38,
+      "end": 2.68,
+      "match": "exact"
+    },
+    {
+      "word": "First,",
+      "start": 2.92,
+      "end": 3.36,
+      "match": "exact"
+    },
+    {
+      "word": "regularization.",
+      "start": 3.54,
+      "end": 4.14,
+      "match": "exact"
+    },
+    {
+      "word": "Classic",
+      "start": 4.78,
+      "end": 5.3,
+      "match": "exact"
+    },
+    {
+      "word": "weight",
+      "start": 5.3,
+      "end": 5.52,
+      "match": "exact"
+    },
+    {
+      "word": "decay",
+      "start": 5.52,
+      "end": 5.7,
+      "match": "exact"
+    },
+    {
+      "word": "adds",
+      "start": 5.7,
+      "end": 6.1,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 6.1,
+      "end": 6.26,
+      "match": "exact"
+    },
+    {
+      "word": "small",
+      "start": 6.26,
+      "end": 6.46,
+      "match": "exact"
+    },
+    {
+      "word": "nudge",
+      "start": 6.46,
+      "end": 6.8,
+      "match": "exact"
+    },
+    {
+      "word": "toward",
+      "start": 6.8,
+      "end": 7.08,
+      "match": "approx",
+      "heard": "towards"
+    },
+    {
+      "word": "zero",
+      "start": 7.08,
+      "end": 7.36,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 7.36,
+      "end": 7.54,
+      "match": "exact"
+    },
+    {
+      "word": "every",
+      "start": 7.54,
+      "end": 7.72,
+      "match": "exact"
+    },
+    {
+      "word": "update.",
+      "start": 7.72,
+      "end": 8.08,
+      "match": "exact"
+    },
+    {
+      "word": "For",
+      "start": 8.44,
+      "end": 8.96,
+      "match": "exact"
+    },
+    {
+      "word": "plain",
+      "start": 8.96,
+      "end": 9.22,
+      "match": "approx",
+      "heard": "planes to cast a"
+    },
+    {
+      "word": "stochastic",
+      "start": 9.22,
+      "end": 9.74,
+      "match": "approx",
+      "heard": "planes to cast a"
+    },
+    {
+      "word": "gradient",
+      "start": 9.74,
+      "end": 9.96,
+      "match": "exact"
+    },
+    {
+      "word": "descent,",
+      "start": 9.96,
+      "end": 10.28,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 10.54,
+      "end": 10.84,
+      "match": "exact"
+    },
+    {
+      "word": "nudge",
+      "start": 10.84,
+      "end": 11.08,
+      "match": "exact"
+    },
+    {
+      "word": "acts",
+      "start": 11.08,
+      "end": 11.28,
+      "match": "exact"
+    },
+    {
+      "word": "like",
+      "start": 11.28,
+      "end": 11.52,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 11.52,
+      "end": 11.62,
+      "match": "exact"
+    },
+    {
+      "word": "squared",
+      "start": 11.62,
+      "end": 11.9,
+      "match": "exact"
+    },
+    {
+      "word": "penalty",
+      "start": 11.9,
+      "end": 12.16,
+      "match": "exact"
+    },
+    {
+      "word": "scaled",
+      "start": 12.16,
+      "end": 12.56,
+      "match": "exact"
+    },
+    {
+      "word": "by",
+      "start": 12.56,
+      "end": 12.78,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 12.78,
+      "end": 12.88,
+      "match": "exact"
+    },
+    {
+      "word": "learning",
+      "start": 12.88,
+      "end": 13.06,
+      "match": "exact"
+    },
+    {
+      "word": "rate.",
+      "start": 13.06,
+      "end": 13.32,
+      "match": "exact"
+    },
+    {
+      "word": "Under",
+      "start": 13.66,
+      "end": 14.18,
+      "match": "exact"
+    },
+    {
+      "word": "Adam,",
+      "start": 14.18,
+      "end": 14.58,
+      "match": "approx",
+      "heard": "Atom,"
+    },
+    {
+      "word": "the",
+      "start": 14.58,
+      "end": 14.68,
+      "match": "exact"
+    },
+    {
+      "word": "adaptive",
+      "start": 14.68,
+      "end": 15.0,
+      "match": "exact"
+    },
+    {
+      "word": "denominator",
+      "start": 15.0,
+      "end": 15.28,
+      "match": "exact"
+    },
+    {
+      "word": "rescales",
+      "start": 15.28,
+      "end": 16.12,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 16.12,
+      "end": 16.24,
+      "match": "exact"
+    },
+    {
+      "word": "gradient",
+      "start": 16.24,
+      "end": 16.52,
+      "match": "exact"
+    },
+    {
+      "word": "term,",
+      "start": 16.52,
+      "end": 16.86,
+      "match": "exact"
+    },
+    {
+      "word": "so",
+      "start": 16.98,
+      "end": 17.2,
+      "match": "exact"
+    },
+    {
+      "word": "decay",
+      "start": 17.2,
+      "end": 17.38,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 17.38,
+      "end": 17.66,
+      "match": "exact"
+    },
+    {
+      "word": "no",
+      "start": 17.66,
+      "end": 17.82,
+      "match": "exact"
+    },
+    {
+      "word": "longer",
+      "start": 17.82,
+      "end": 18.1,
+      "match": "exact"
+    },
+    {
+      "word": "pure.",
+      "start": 18.1,
+      "end": 18.34,
+      "match": "exact"
+    },
+    {
+      "word": "Adam",
+      "start": 19.12,
+      "end": 19.536,
+      "match": "approx",
+      "heard": "AtomW"
+    },
+    {
+      "word": "W",
+      "start": 19.536,
+      "end": 19.64,
+      "match": "approx",
+      "heard": "AtomW"
+    },
+    {
+      "word": "decouples",
+      "start": 19.64,
+      "end": 20.22,
+      "match": "exact"
+    },
+    {
+      "word": "them,",
+      "start": 20.22,
+      "end": 20.42,
+      "match": "exact"
+    },
+    {
+      "word": "applying",
+      "start": 20.52,
+      "end": 20.84,
+      "match": "exact"
+    },
+    {
+      "word": "weight",
+      "start": 20.84,
+      "end": 21.12,
+      "match": "exact"
+    },
+    {
+      "word": "decay",
+      "start": 21.12,
+      "end": 21.34,
+      "match": "exact"
+    },
+    {
+      "word": "straight",
+      "start": 21.34,
+      "end": 21.62,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 21.62,
+      "end": 21.86,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 21.86,
+      "end": 21.94,
+      "match": "exact"
+    },
+    {
+      "word": "weights,",
+      "start": 21.94,
+      "end": 22.18,
+      "match": "exact"
+    },
+    {
+      "word": "which",
+      "start": 22.28,
+      "end": 22.42,
+      "match": "exact"
+    },
+    {
+      "word": "often",
+      "start": 22.42,
+      "end": 22.68,
+      "match": "exact"
+    },
+    {
+      "word": "generalizes",
+      "start": 22.68,
+      "end": 23.24,
+      "match": "exact"
+    },
+    {
+      "word": "better.",
+      "start": 23.24,
+      "end": 23.5,
+      "match": "exact"
+    },
+    {
+      "word": "Trap",
+      "start": 24.0,
+      "end": 24.416,
+      "match": "exact"
+    },
+    {
+      "word": "two",
+      "start": 24.416,
+      "end": 24.52,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 24.52,
+      "end": 24.68,
+      "match": "exact"
+    },
+    {
+      "word": "where",
+      "start": 24.68,
+      "end": 24.82,
+      "match": "exact"
+    },
+    {
+      "word": "training",
+      "start": 24.82,
+      "end": 25.1,
+      "match": "exact"
+    },
+    {
+      "word": "ends",
+      "start": 25.1,
+      "end": 25.34,
+      "match": "exact"
+    },
+    {
+      "word": "up.",
+      "start": 25.34,
+      "end": 25.58,
+      "match": "exact"
+    },
+    {
+      "word": "Adaptive",
+      "start": 25.98,
+      "end": 26.5,
+      "match": "exact"
+    },
+    {
+      "word": "methods",
+      "start": 26.5,
+      "end": 26.72,
+      "match": "exact"
+    },
+    {
+      "word": "can",
+      "start": 26.72,
+      "end": 27.0,
+      "match": "exact"
+    },
+    {
+      "word": "converge",
+      "start": 27.0,
+      "end": 27.26,
+      "match": "exact"
+    },
+    {
+      "word": "faster",
+      "start": 27.26,
+      "end": 27.66,
+      "match": "exact"
+    },
+    {
+      "word": "yet",
+      "start": 27.88,
+      "end": 28.1,
+      "match": "exact"
+    },
+    {
+      "word": "land",
+      "start": 28.1,
+      "end": 28.36,
+      "match": "exact"
+    },
+    {
+      "word": "in",
+      "start": 28.36,
+      "end": 28.54,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 28.54,
+      "end": 28.58,
+      "match": "exact"
+    },
+    {
+      "word": "worse",
+      "start": 28.58,
+      "end": 28.72,
+      "match": "exact"
+    },
+    {
+      "word": "minimum.",
+      "start": 28.72,
+      "end": 29.04,
+      "match": "exact"
+    },
+    {
+      "word": "On",
+      "start": 29.32,
+      "end": 29.84,
+      "match": "exact"
+    },
+    {
+      "word": "some",
+      "start": 29.84,
+      "end": 30.04,
+      "match": "exact"
+    },
+    {
+      "word": "problems,",
+      "start": 30.04,
+      "end": 30.48,
+      "match": "exact"
+    },
+    {
+      "word": "especially",
+      "start": 30.56,
+      "end": 30.82,
+      "match": "exact"
+    },
+    {
+      "word": "with",
+      "start": 30.82,
+      "end": 31.12,
+      "match": "exact"
+    },
+    {
+      "word": "careful",
+      "start": 31.12,
+      "end": 31.38,
+      "match": "exact"
+    },
+    {
+      "word": "regularization,",
+      "start": 31.38,
+      "end": 32.0,
+      "match": "exact"
+    },
+    {
+      "word": "momentum",
+      "start": 32.32,
+      "end": 32.62,
+      "match": "exact"
+    },
+    {
+      "word": "reaches",
+      "start": 32.62,
+      "end": 33.0,
+      "match": "exact"
+    },
+    {
+      "word": "lower",
+      "start": 33.0,
+      "end": 33.34,
+      "match": "exact"
+    },
+    {
+      "word": "test",
+      "start": 33.34,
+      "end": 33.6,
+      "match": "exact"
+    },
+    {
+      "word": "error",
+      "start": 33.6,
+      "end": 33.9,
+      "match": "exact"
+    },
+    {
+      "word": "than",
+      "start": 33.9,
+      "end": 34.08,
+      "match": "exact"
+    },
+    {
+      "word": "Adam.",
+      "start": 34.08,
+      "end": 34.38,
+      "match": "approx",
+      "heard": "Atom."
+    },
+    {
+      "word": "So",
+      "start": 34.42,
+      "end": 34.88,
+      "match": "exact"
+    },
+    {
+      "word": "choosing",
+      "start": 34.88,
+      "end": 35.18,
+      "match": "exact"
+    },
+    {
+      "word": "an",
+      "start": 35.18,
+      "end": 35.32,
+      "match": "exact"
+    },
+    {
+      "word": "optimizer",
+      "start": 35.32,
+      "end": 35.82,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 35.82,
+      "end": 35.96,
+      "match": "exact"
+    },
+    {
+      "word": "an",
+      "start": 35.96,
+      "end": 36.06,
+      "match": "exact"
+    },
+    {
+      "word": "empirical",
+      "start": 36.06,
+      "end": 36.36,
+      "match": "exact"
+    },
+    {
+      "word": "question,",
+      "start": 36.36,
+      "end": 36.8,
+      "match": "exact"
+    },
+    {
+      "word": "not",
+      "start": 36.98,
+      "end": 37.2,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 37.2,
+      "end": 37.32,
+      "match": "exact"
+    },
+    {
+      "word": "reflex.",
+      "start": 37.32,
+      "end": 37.54,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "Atom",
+      "start": 0.0,
+      "end": 0.42
+    },
+    {
+      "word": "looks",
+      "start": 0.42,
+      "end": 0.52
+    },
+    {
+      "word": "like",
+      "start": 0.52,
+      "end": 0.72
+    },
+    {
+      "word": "a",
+      "start": 0.72,
+      "end": 0.82
+    },
+    {
+      "word": "safe",
+      "start": 0.82,
+      "end": 1.02
+    },
+    {
+      "word": "default,",
+      "start": 1.02,
+      "end": 1.36
+    },
+    {
+      "word": "but",
+      "start": 1.56,
+      "end": 1.8
+    },
+    {
+      "word": "it",
+      "start": 1.8,
+      "end": 1.86
+    },
+    {
+      "word": "hides",
+      "start": 1.86,
+      "end": 2.2
+    },
+    {
+      "word": "two",
+      "start": 2.2,
+      "end": 2.38
+    },
+    {
+      "word": "traps.",
+      "start": 2.38,
+      "end": 2.68
+    },
+    {
+      "word": "First,",
+      "start": 2.92,
+      "end": 3.36
+    },
+    {
+      "word": "regularization.",
+      "start": 3.54,
+      "end": 4.14
+    },
+    {
+      "word": "Classic",
+      "start": 4.78,
+      "end": 5.3
+    },
+    {
+      "word": "weight",
+      "start": 5.3,
+      "end": 5.52
+    },
+    {
+      "word": "decay",
+      "start": 5.52,
+      "end": 5.7
+    },
+    {
+      "word": "adds",
+      "start": 5.7,
+      "end": 6.1
+    },
+    {
+      "word": "a",
+      "start": 6.1,
+      "end": 6.26
+    },
+    {
+      "word": "small",
+      "start": 6.26,
+      "end": 6.46
+    },
+    {
+      "word": "nudge",
+      "start": 6.46,
+      "end": 6.8
+    },
+    {
+      "word": "towards",
+      "start": 6.8,
+      "end": 7.08
+    },
+    {
+      "word": "zero",
+      "start": 7.08,
+      "end": 7.36
+    },
+    {
+      "word": "to",
+      "start": 7.36,
+      "end": 7.54
+    },
+    {
+      "word": "every",
+      "start": 7.54,
+      "end": 7.72
+    },
+    {
+      "word": "update.",
+      "start": 7.72,
+      "end": 8.08
+    },
+    {
+      "word": "For",
+      "start": 8.44,
+      "end": 8.96
+    },
+    {
+      "word": "planes",
+      "start": 8.96,
+      "end": 9.26
+    },
+    {
+      "word": "to",
+      "start": 9.26,
+      "end": 9.38
+    },
+    {
+      "word": "cast",
+      "start": 9.38,
+      "end": 9.6
+    },
+    {
+      "word": "a",
+      "start": 9.6,
+      "end": 9.74
+    },
+    {
+      "word": "gradient",
+      "start": 9.74,
+      "end": 9.96
+    },
+    {
+      "word": "descent,",
+      "start": 9.96,
+      "end": 10.28
+    },
+    {
+      "word": "that",
+      "start": 10.54,
+      "end": 10.84
+    },
+    {
+      "word": "nudge",
+      "start": 10.84,
+      "end": 11.08
+    },
+    {
+      "word": "acts",
+      "start": 11.08,
+      "end": 11.28
+    },
+    {
+      "word": "like",
+      "start": 11.28,
+      "end": 11.52
+    },
+    {
+      "word": "a",
+      "start": 11.52,
+      "end": 11.62
+    },
+    {
+      "word": "squared",
+      "start": 11.62,
+      "end": 11.9
+    },
+    {
+      "word": "penalty",
+      "start": 11.9,
+      "end": 12.16
+    },
+    {
+      "word": "scaled",
+      "start": 12.16,
+      "end": 12.56
+    },
+    {
+      "word": "by",
+      "start": 12.56,
+      "end": 12.78
+    },
+    {
+      "word": "the",
+      "start": 12.78,
+      "end": 12.88
+    },
+    {
+      "word": "learning",
+      "start": 12.88,
+      "end": 13.06
+    },
+    {
+      "word": "rate.",
+      "start": 13.06,
+      "end": 13.32
+    },
+    {
+      "word": "Under",
+      "start": 13.66,
+      "end": 14.18
+    },
+    {
+      "word": "Atom,",
+      "start": 14.18,
+      "end": 14.58
+    },
+    {
+      "word": "the",
+      "start": 14.58,
+      "end": 14.68
+    },
+    {
+      "word": "adaptive",
+      "start": 14.68,
+      "end": 15.0
+    },
+    {
+      "word": "denominator",
+      "start": 15.0,
+      "end": 15.28
+    },
+    {
+      "word": "rescales",
+      "start": 15.28,
+      "end": 16.12
+    },
+    {
+      "word": "that",
+      "start": 16.12,
+      "end": 16.24
+    },
+    {
+      "word": "gradient",
+      "start": 16.24,
+      "end": 16.52
+    },
+    {
+      "word": "term,",
+      "start": 16.52,
+      "end": 16.86
+    },
+    {
+      "word": "so",
+      "start": 16.98,
+      "end": 17.2
+    },
+    {
+      "word": "decay",
+      "start": 17.2,
+      "end": 17.38
+    },
+    {
+      "word": "is",
+      "start": 17.38,
+      "end": 17.66
+    },
+    {
+      "word": "no",
+      "start": 17.66,
+      "end": 17.82
+    },
+    {
+      "word": "longer",
+      "start": 17.82,
+      "end": 18.1
+    },
+    {
+      "word": "pure.",
+      "start": 18.1,
+      "end": 18.34
+    },
+    {
+      "word": "AtomW",
+      "start": 19.12,
+      "end": 19.64
+    },
+    {
+      "word": "decouples",
+      "start": 19.64,
+      "end": 20.22
+    },
+    {
+      "word": "them,",
+      "start": 20.22,
+      "end": 20.42
+    },
+    {
+      "word": "applying",
+      "start": 20.52,
+      "end": 20.84
+    },
+    {
+      "word": "weight",
+      "start": 20.84,
+      "end": 21.12
+    },
+    {
+      "word": "decay",
+      "start": 21.12,
+      "end": 21.34
+    },
+    {
+      "word": "straight",
+      "start": 21.34,
+      "end": 21.62
+    },
+    {
+      "word": "to",
+      "start": 21.62,
+      "end": 21.86
+    },
+    {
+      "word": "the",
+      "start": 21.86,
+      "end": 21.94
+    },
+    {
+      "word": "weights,",
+      "start": 21.94,
+      "end": 22.18
+    },
+    {
+      "word": "which",
+      "start": 22.28,
+      "end": 22.42
+    },
+    {
+      "word": "often",
+      "start": 22.42,
+      "end": 22.68
+    },
+    {
+      "word": "generalizes",
+      "start": 22.68,
+      "end": 23.24
+    },
+    {
+      "word": "better.",
+      "start": 23.24,
+      "end": 23.5
+    },
+    {
+      "word": "Trap2",
+      "start": 24.0,
+      "end": 24.52
+    },
+    {
+      "word": "is",
+      "start": 24.52,
+      "end": 24.68
+    },
+    {
+      "word": "where",
+      "start": 24.68,
+      "end": 24.82
+    },
+    {
+      "word": "training",
+      "start": 24.82,
+      "end": 25.1
+    },
+    {
+      "word": "ends",
+      "start": 25.1,
+      "end": 25.34
+    },
+    {
+      "word": "up.",
+      "start": 25.34,
+      "end": 25.58
+    },
+    {
+      "word": "Adaptive",
+      "start": 25.98,
+      "end": 26.5
+    },
+    {
+      "word": "methods",
+      "start": 26.5,
+      "end": 26.72
+    },
+    {
+      "word": "can",
+      "start": 26.72,
+      "end": 27.0
+    },
+    {
+      "word": "converge",
+      "start": 27.0,
+      "end": 27.26
+    },
+    {
+      "word": "faster,",
+      "start": 27.26,
+      "end": 27.66
+    },
+    {
+      "word": "yet",
+      "start": 27.88,
+      "end": 28.1
+    },
+    {
+      "word": "land",
+      "start": 28.1,
+      "end": 28.36
+    },
+    {
+      "word": "in",
+      "start": 28.36,
+      "end": 28.54
+    },
+    {
+      "word": "a",
+      "start": 28.54,
+      "end": 28.58
+    },
+    {
+      "word": "worse",
+      "start": 28.58,
+      "end": 28.72
+    },
+    {
+      "word": "minimum.",
+      "start": 28.72,
+      "end": 29.04
+    },
+    {
+      "word": "On",
+      "start": 29.32,
+      "end": 29.84
+    },
+    {
+      "word": "some",
+      "start": 29.84,
+      "end": 30.04
+    },
+    {
+      "word": "problems,",
+      "start": 30.04,
+      "end": 30.48
+    },
+    {
+      "word": "especially",
+      "start": 30.56,
+      "end": 30.82
+    },
+    {
+      "word": "with",
+      "start": 30.82,
+      "end": 31.12
+    },
+    {
+      "word": "careful",
+      "start": 31.12,
+      "end": 31.38
+    },
+    {
+      "word": "regularization,",
+      "start": 31.38,
+      "end": 32.0
+    },
+    {
+      "word": "momentum",
+      "start": 32.32,
+      "end": 32.62
+    },
+    {
+      "word": "reaches",
+      "start": 32.62,
+      "end": 33.0
+    },
+    {
+      "word": "lower",
+      "start": 33.0,
+      "end": 33.34
+    },
+    {
+      "word": "test",
+      "start": 33.34,
+      "end": 33.6
+    },
+    {
+      "word": "error",
+      "start": 33.6,
+      "end": 33.9
+    },
+    {
+      "word": "than",
+      "start": 33.9,
+      "end": 34.08
+    },
+    {
+      "word": "Atom.",
+      "start": 34.08,
+      "end": 34.38
+    },
+    {
+      "word": "So",
+      "start": 34.42,
+      "end": 34.88
+    },
+    {
+      "word": "choosing",
+      "start": 34.88,
+      "end": 35.18
+    },
+    {
+      "word": "an",
+      "start": 35.18,
+      "end": 35.32
+    },
+    {
+      "word": "optimizer",
+      "start": 35.32,
+      "end": 35.82
+    },
+    {
+      "word": "is",
+      "start": 35.82,
+      "end": 35.96
+    },
+    {
+      "word": "an",
+      "start": 35.96,
+      "end": 36.06
+    },
+    {
+      "word": "empirical",
+      "start": 36.06,
+      "end": 36.36
+    },
+    {
+      "word": "question,",
+      "start": 36.36,
+      "end": 36.8
+    },
+    {
+      "word": "not",
+      "start": 36.98,
+      "end": 37.2
+    },
+    {
+      "word": "a",
+      "start": 37.2,
+      "end": 37.32
+    },
+    {
+      "word": "reflex.",
+      "start": 37.32,
+      "end": 37.54
+    }
+  ]
+}

@@ -1,0 +1,1363 @@
+{
+  "audio": "008.gradient-descent-has.mp3",
+  "paragraph": 8,
+  "text": "Gradient descent has no memory. It reacts to whatever the current gradient says, even when that direction flips every step. Momentum fixes this by adding a velocity that accumulates past gradients. Each update mixes the new gradient with a decayed version of the previous velocity, then steps in that combined direction. Think of a ball rolling down a valley. On the steep walls, gradients alternate sign and cancel in the running average. Down the valley floor, the gradient keeps pointing the same way, so velocity builds up and the descent accelerates. That smoothing acts as a low pass filter on the gradient signal. Lookahead versions go one step further and evaluate the gradient where the velocity is about to carry the weights.",
+  "transcript": "Gradient descent has no memory. It reacts to whatever the current gradient says, even when that direction flips every step. Momentum fixes this by adding a velocity that accumulates past gradients. Each update mixes the new gradient with a decayed version of the previous velocity, then steps in that combined direction. Think of a ball rolling down a valley. On the steep walls, gradients alternate sign and cancel in the running average. Down the valley floor, the gradient keeps pointing the same way, so velocity builds up and the descent accelerates. That smoothing acts as a low pass filter on the gradient signal. Lookahead versions go one step further and evaluate the gradient where the velocity is about to carry the weights.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 0
+    }
+  ],
+  "duration": 37.96,
+  "failed_words": 0,
+  "failures": [],
+  "extra_heard": [],
+  "words": [
+    {
+      "word": "Gradient",
+      "start": 0.0,
+      "end": 0.48,
+      "match": "exact"
+    },
+    {
+      "word": "descent",
+      "start": 0.48,
+      "end": 0.66,
+      "match": "exact"
+    },
+    {
+      "word": "has",
+      "start": 0.66,
+      "end": 1.04,
+      "match": "exact"
+    },
+    {
+      "word": "no",
+      "start": 1.04,
+      "end": 1.26,
+      "match": "exact"
+    },
+    {
+      "word": "memory.",
+      "start": 1.26,
+      "end": 1.52,
+      "match": "exact"
+    },
+    {
+      "word": "It",
+      "start": 1.68,
+      "end": 2.0,
+      "match": "exact"
+    },
+    {
+      "word": "reacts",
+      "start": 2.0,
+      "end": 2.26,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 2.26,
+      "end": 2.5,
+      "match": "exact"
+    },
+    {
+      "word": "whatever",
+      "start": 2.5,
+      "end": 2.68,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 2.68,
+      "end": 2.9,
+      "match": "exact"
+    },
+    {
+      "word": "current",
+      "start": 2.9,
+      "end": 3.1,
+      "match": "exact"
+    },
+    {
+      "word": "gradient",
+      "start": 3.1,
+      "end": 3.44,
+      "match": "exact"
+    },
+    {
+      "word": "says,",
+      "start": 3.44,
+      "end": 3.78,
+      "match": "exact"
+    },
+    {
+      "word": "even",
+      "start": 4.04,
+      "end": 4.52,
+      "match": "exact"
+    },
+    {
+      "word": "when",
+      "start": 4.52,
+      "end": 4.68,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 4.68,
+      "end": 4.82,
+      "match": "exact"
+    },
+    {
+      "word": "direction",
+      "start": 4.82,
+      "end": 5.12,
+      "match": "exact"
+    },
+    {
+      "word": "flips",
+      "start": 5.12,
+      "end": 5.42,
+      "match": "exact"
+    },
+    {
+      "word": "every",
+      "start": 5.42,
+      "end": 5.74,
+      "match": "exact"
+    },
+    {
+      "word": "step.",
+      "start": 5.74,
+      "end": 6.02,
+      "match": "exact"
+    },
+    {
+      "word": "Momentum",
+      "start": 6.78,
+      "end": 7.26,
+      "match": "exact"
+    },
+    {
+      "word": "fixes",
+      "start": 7.26,
+      "end": 7.48,
+      "match": "exact"
+    },
+    {
+      "word": "this",
+      "start": 7.48,
+      "end": 7.86,
+      "match": "exact"
+    },
+    {
+      "word": "by",
+      "start": 7.86,
+      "end": 8.04,
+      "match": "exact"
+    },
+    {
+      "word": "adding",
+      "start": 8.04,
+      "end": 8.26,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 8.26,
+      "end": 8.42,
+      "match": "exact"
+    },
+    {
+      "word": "velocity",
+      "start": 8.42,
+      "end": 8.7,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 8.7,
+      "end": 9.08,
+      "match": "exact"
+    },
+    {
+      "word": "accumulates",
+      "start": 9.08,
+      "end": 9.58,
+      "match": "exact"
+    },
+    {
+      "word": "past",
+      "start": 9.58,
+      "end": 9.74,
+      "match": "exact"
+    },
+    {
+      "word": "gradients.",
+      "start": 9.74,
+      "end": 10.28,
+      "match": "exact"
+    },
+    {
+      "word": "Each",
+      "start": 10.7,
+      "end": 11.18,
+      "match": "exact"
+    },
+    {
+      "word": "update",
+      "start": 11.18,
+      "end": 11.48,
+      "match": "exact"
+    },
+    {
+      "word": "mixes",
+      "start": 11.48,
+      "end": 11.86,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 11.86,
+      "end": 12.08,
+      "match": "exact"
+    },
+    {
+      "word": "new",
+      "start": 12.08,
+      "end": 12.24,
+      "match": "exact"
+    },
+    {
+      "word": "gradient",
+      "start": 12.24,
+      "end": 12.58,
+      "match": "exact"
+    },
+    {
+      "word": "with",
+      "start": 12.58,
+      "end": 12.8,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 12.8,
+      "end": 12.88,
+      "match": "exact"
+    },
+    {
+      "word": "decayed",
+      "start": 12.88,
+      "end": 13.26,
+      "match": "exact"
+    },
+    {
+      "word": "version",
+      "start": 13.26,
+      "end": 13.48,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 13.48,
+      "end": 13.72,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 13.72,
+      "end": 13.76,
+      "match": "exact"
+    },
+    {
+      "word": "previous",
+      "start": 13.76,
+      "end": 14.04,
+      "match": "exact"
+    },
+    {
+      "word": "velocity,",
+      "start": 14.04,
+      "end": 14.52,
+      "match": "exact"
+    },
+    {
+      "word": "then",
+      "start": 14.72,
+      "end": 15.1,
+      "match": "exact"
+    },
+    {
+      "word": "steps",
+      "start": 15.1,
+      "end": 15.36,
+      "match": "exact"
+    },
+    {
+      "word": "in",
+      "start": 15.36,
+      "end": 15.62,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 15.62,
+      "end": 15.76,
+      "match": "exact"
+    },
+    {
+      "word": "combined",
+      "start": 15.76,
+      "end": 16.0,
+      "match": "exact"
+    },
+    {
+      "word": "direction.",
+      "start": 16.0,
+      "end": 16.38,
+      "match": "exact"
+    },
+    {
+      "word": "Think",
+      "start": 17.94,
+      "end": 18.42,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 18.42,
+      "end": 18.56,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 18.56,
+      "end": 18.64,
+      "match": "exact"
+    },
+    {
+      "word": "ball",
+      "start": 18.64,
+      "end": 18.86,
+      "match": "exact"
+    },
+    {
+      "word": "rolling",
+      "start": 18.86,
+      "end": 19.14,
+      "match": "exact"
+    },
+    {
+      "word": "down",
+      "start": 19.14,
+      "end": 19.36,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 19.36,
+      "end": 19.5,
+      "match": "exact"
+    },
+    {
+      "word": "valley.",
+      "start": 19.5,
+      "end": 19.7,
+      "match": "exact"
+    },
+    {
+      "word": "On",
+      "start": 20.14,
+      "end": 20.62,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 20.62,
+      "end": 20.72,
+      "match": "exact"
+    },
+    {
+      "word": "steep",
+      "start": 20.72,
+      "end": 20.9,
+      "match": "exact"
+    },
+    {
+      "word": "walls,",
+      "start": 20.9,
+      "end": 21.18,
+      "match": "exact"
+    },
+    {
+      "word": "gradients",
+      "start": 21.44,
+      "end": 21.86,
+      "match": "exact"
+    },
+    {
+      "word": "alternate",
+      "start": 21.86,
+      "end": 22.16,
+      "match": "exact"
+    },
+    {
+      "word": "sign",
+      "start": 22.16,
+      "end": 22.5,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 22.5,
+      "end": 22.76,
+      "match": "exact"
+    },
+    {
+      "word": "cancel",
+      "start": 22.76,
+      "end": 23.04,
+      "match": "exact"
+    },
+    {
+      "word": "in",
+      "start": 23.04,
+      "end": 23.22,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 23.22,
+      "end": 23.24,
+      "match": "exact"
+    },
+    {
+      "word": "running",
+      "start": 23.24,
+      "end": 23.4,
+      "match": "exact"
+    },
+    {
+      "word": "average.",
+      "start": 23.4,
+      "end": 23.7,
+      "match": "exact"
+    },
+    {
+      "word": "Down",
+      "start": 24.02,
+      "end": 24.5,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 24.5,
+      "end": 24.64,
+      "match": "exact"
+    },
+    {
+      "word": "valley",
+      "start": 24.64,
+      "end": 24.82,
+      "match": "exact"
+    },
+    {
+      "word": "floor,",
+      "start": 24.82,
+      "end": 25.04,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 25.26,
+      "end": 25.44,
+      "match": "exact"
+    },
+    {
+      "word": "gradient",
+      "start": 25.44,
+      "end": 25.72,
+      "match": "exact"
+    },
+    {
+      "word": "keeps",
+      "start": 25.72,
+      "end": 25.96,
+      "match": "exact"
+    },
+    {
+      "word": "pointing",
+      "start": 25.96,
+      "end": 26.22,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 26.22,
+      "end": 26.38,
+      "match": "exact"
+    },
+    {
+      "word": "same",
+      "start": 26.38,
+      "end": 26.56,
+      "match": "exact"
+    },
+    {
+      "word": "way,",
+      "start": 26.56,
+      "end": 26.78,
+      "match": "exact"
+    },
+    {
+      "word": "so",
+      "start": 26.88,
+      "end": 27.06,
+      "match": "exact"
+    },
+    {
+      "word": "velocity",
+      "start": 27.06,
+      "end": 27.36,
+      "match": "exact"
+    },
+    {
+      "word": "builds",
+      "start": 27.36,
+      "end": 27.74,
+      "match": "exact"
+    },
+    {
+      "word": "up",
+      "start": 27.74,
+      "end": 28.02,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 28.02,
+      "end": 28.18,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 28.18,
+      "end": 28.28,
+      "match": "exact"
+    },
+    {
+      "word": "descent",
+      "start": 28.28,
+      "end": 28.5,
+      "match": "exact"
+    },
+    {
+      "word": "accelerates.",
+      "start": 28.5,
+      "end": 29.18,
+      "match": "exact"
+    },
+    {
+      "word": "That",
+      "start": 29.42,
+      "end": 29.86,
+      "match": "exact"
+    },
+    {
+      "word": "smoothing",
+      "start": 29.86,
+      "end": 30.32,
+      "match": "exact"
+    },
+    {
+      "word": "acts",
+      "start": 30.32,
+      "end": 30.5,
+      "match": "exact"
+    },
+    {
+      "word": "as",
+      "start": 30.5,
+      "end": 30.68,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 30.68,
+      "end": 30.8,
+      "match": "exact"
+    },
+    {
+      "word": "low",
+      "start": 30.8,
+      "end": 30.94,
+      "match": "exact"
+    },
+    {
+      "word": "pass",
+      "start": 30.94,
+      "end": 31.12,
+      "match": "exact"
+    },
+    {
+      "word": "filter",
+      "start": 31.12,
+      "end": 31.46,
+      "match": "exact"
+    },
+    {
+      "word": "on",
+      "start": 31.46,
+      "end": 31.7,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 31.7,
+      "end": 31.78,
+      "match": "exact"
+    },
+    {
+      "word": "gradient",
+      "start": 31.78,
+      "end": 32.0,
+      "match": "exact"
+    },
+    {
+      "word": "signal.",
+      "start": 32.0,
+      "end": 32.32,
+      "match": "exact"
+    },
+    {
+      "word": "Lookahead",
+      "start": 32.98,
+      "end": 33.42,
+      "match": "exact"
+    },
+    {
+      "word": "versions",
+      "start": 33.42,
+      "end": 33.66,
+      "match": "exact"
+    },
+    {
+      "word": "go",
+      "start": 33.66,
+      "end": 33.96,
+      "match": "exact"
+    },
+    {
+      "word": "one",
+      "start": 33.96,
+      "end": 34.14,
+      "match": "exact"
+    },
+    {
+      "word": "step",
+      "start": 34.14,
+      "end": 34.4,
+      "match": "exact"
+    },
+    {
+      "word": "further",
+      "start": 34.4,
+      "end": 34.72,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 34.72,
+      "end": 34.98,
+      "match": "exact"
+    },
+    {
+      "word": "evaluate",
+      "start": 34.98,
+      "end": 35.26,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 35.26,
+      "end": 35.52,
+      "match": "exact"
+    },
+    {
+      "word": "gradient",
+      "start": 35.52,
+      "end": 35.78,
+      "match": "exact"
+    },
+    {
+      "word": "where",
+      "start": 35.78,
+      "end": 36.0,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 36.0,
+      "end": 36.1,
+      "match": "exact"
+    },
+    {
+      "word": "velocity",
+      "start": 36.1,
+      "end": 36.44,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 36.44,
+      "end": 36.7,
+      "match": "exact"
+    },
+    {
+      "word": "about",
+      "start": 36.7,
+      "end": 36.86,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 36.86,
+      "end": 37.0,
+      "match": "exact"
+    },
+    {
+      "word": "carry",
+      "start": 37.0,
+      "end": 37.18,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 37.18,
+      "end": 37.34,
+      "match": "exact"
+    },
+    {
+      "word": "weights.",
+      "start": 37.34,
+      "end": 37.5,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "Gradient",
+      "start": 0.0,
+      "end": 0.48
+    },
+    {
+      "word": "descent",
+      "start": 0.48,
+      "end": 0.66
+    },
+    {
+      "word": "has",
+      "start": 0.66,
+      "end": 1.04
+    },
+    {
+      "word": "no",
+      "start": 1.04,
+      "end": 1.26
+    },
+    {
+      "word": "memory.",
+      "start": 1.26,
+      "end": 1.52
+    },
+    {
+      "word": "It",
+      "start": 1.68,
+      "end": 2.0
+    },
+    {
+      "word": "reacts",
+      "start": 2.0,
+      "end": 2.26
+    },
+    {
+      "word": "to",
+      "start": 2.26,
+      "end": 2.5
+    },
+    {
+      "word": "whatever",
+      "start": 2.5,
+      "end": 2.68
+    },
+    {
+      "word": "the",
+      "start": 2.68,
+      "end": 2.9
+    },
+    {
+      "word": "current",
+      "start": 2.9,
+      "end": 3.1
+    },
+    {
+      "word": "gradient",
+      "start": 3.1,
+      "end": 3.44
+    },
+    {
+      "word": "says,",
+      "start": 3.44,
+      "end": 3.78
+    },
+    {
+      "word": "even",
+      "start": 4.04,
+      "end": 4.52
+    },
+    {
+      "word": "when",
+      "start": 4.52,
+      "end": 4.68
+    },
+    {
+      "word": "that",
+      "start": 4.68,
+      "end": 4.82
+    },
+    {
+      "word": "direction",
+      "start": 4.82,
+      "end": 5.12
+    },
+    {
+      "word": "flips",
+      "start": 5.12,
+      "end": 5.42
+    },
+    {
+      "word": "every",
+      "start": 5.42,
+      "end": 5.74
+    },
+    {
+      "word": "step.",
+      "start": 5.74,
+      "end": 6.02
+    },
+    {
+      "word": "Momentum",
+      "start": 6.78,
+      "end": 7.26
+    },
+    {
+      "word": "fixes",
+      "start": 7.26,
+      "end": 7.48
+    },
+    {
+      "word": "this",
+      "start": 7.48,
+      "end": 7.86
+    },
+    {
+      "word": "by",
+      "start": 7.86,
+      "end": 8.04
+    },
+    {
+      "word": "adding",
+      "start": 8.04,
+      "end": 8.26
+    },
+    {
+      "word": "a",
+      "start": 8.26,
+      "end": 8.42
+    },
+    {
+      "word": "velocity",
+      "start": 8.42,
+      "end": 8.7
+    },
+    {
+      "word": "that",
+      "start": 8.7,
+      "end": 9.08
+    },
+    {
+      "word": "accumulates",
+      "start": 9.08,
+      "end": 9.58
+    },
+    {
+      "word": "past",
+      "start": 9.58,
+      "end": 9.74
+    },
+    {
+      "word": "gradients.",
+      "start": 9.74,
+      "end": 10.28
+    },
+    {
+      "word": "Each",
+      "start": 10.7,
+      "end": 11.18
+    },
+    {
+      "word": "update",
+      "start": 11.18,
+      "end": 11.48
+    },
+    {
+      "word": "mixes",
+      "start": 11.48,
+      "end": 11.86
+    },
+    {
+      "word": "the",
+      "start": 11.86,
+      "end": 12.08
+    },
+    {
+      "word": "new",
+      "start": 12.08,
+      "end": 12.24
+    },
+    {
+      "word": "gradient",
+      "start": 12.24,
+      "end": 12.58
+    },
+    {
+      "word": "with",
+      "start": 12.58,
+      "end": 12.8
+    },
+    {
+      "word": "a",
+      "start": 12.8,
+      "end": 12.88
+    },
+    {
+      "word": "decayed",
+      "start": 12.88,
+      "end": 13.26
+    },
+    {
+      "word": "version",
+      "start": 13.26,
+      "end": 13.48
+    },
+    {
+      "word": "of",
+      "start": 13.48,
+      "end": 13.72
+    },
+    {
+      "word": "the",
+      "start": 13.72,
+      "end": 13.76
+    },
+    {
+      "word": "previous",
+      "start": 13.76,
+      "end": 14.04
+    },
+    {
+      "word": "velocity,",
+      "start": 14.04,
+      "end": 14.52
+    },
+    {
+      "word": "then",
+      "start": 14.72,
+      "end": 15.1
+    },
+    {
+      "word": "steps",
+      "start": 15.1,
+      "end": 15.36
+    },
+    {
+      "word": "in",
+      "start": 15.36,
+      "end": 15.62
+    },
+    {
+      "word": "that",
+      "start": 15.62,
+      "end": 15.76
+    },
+    {
+      "word": "combined",
+      "start": 15.76,
+      "end": 16.0
+    },
+    {
+      "word": "direction.",
+      "start": 16.0,
+      "end": 16.38
+    },
+    {
+      "word": "Think",
+      "start": 17.94,
+      "end": 18.42
+    },
+    {
+      "word": "of",
+      "start": 18.42,
+      "end": 18.56
+    },
+    {
+      "word": "a",
+      "start": 18.56,
+      "end": 18.64
+    },
+    {
+      "word": "ball",
+      "start": 18.64,
+      "end": 18.86
+    },
+    {
+      "word": "rolling",
+      "start": 18.86,
+      "end": 19.14
+    },
+    {
+      "word": "down",
+      "start": 19.14,
+      "end": 19.36
+    },
+    {
+      "word": "a",
+      "start": 19.36,
+      "end": 19.5
+    },
+    {
+      "word": "valley.",
+      "start": 19.5,
+      "end": 19.7
+    },
+    {
+      "word": "On",
+      "start": 20.14,
+      "end": 20.62
+    },
+    {
+      "word": "the",
+      "start": 20.62,
+      "end": 20.72
+    },
+    {
+      "word": "steep",
+      "start": 20.72,
+      "end": 20.9
+    },
+    {
+      "word": "walls,",
+      "start": 20.9,
+      "end": 21.18
+    },
+    {
+      "word": "gradients",
+      "start": 21.44,
+      "end": 21.86
+    },
+    {
+      "word": "alternate",
+      "start": 21.86,
+      "end": 22.16
+    },
+    {
+      "word": "sign",
+      "start": 22.16,
+      "end": 22.5
+    },
+    {
+      "word": "and",
+      "start": 22.5,
+      "end": 22.76
+    },
+    {
+      "word": "cancel",
+      "start": 22.76,
+      "end": 23.04
+    },
+    {
+      "word": "in",
+      "start": 23.04,
+      "end": 23.22
+    },
+    {
+      "word": "the",
+      "start": 23.22,
+      "end": 23.24
+    },
+    {
+      "word": "running",
+      "start": 23.24,
+      "end": 23.4
+    },
+    {
+      "word": "average.",
+      "start": 23.4,
+      "end": 23.7
+    },
+    {
+      "word": "Down",
+      "start": 24.02,
+      "end": 24.5
+    },
+    {
+      "word": "the",
+      "start": 24.5,
+      "end": 24.64
+    },
+    {
+      "word": "valley",
+      "start": 24.64,
+      "end": 24.82
+    },
+    {
+      "word": "floor,",
+      "start": 24.82,
+      "end": 25.04
+    },
+    {
+      "word": "the",
+      "start": 25.26,
+      "end": 25.44
+    },
+    {
+      "word": "gradient",
+      "start": 25.44,
+      "end": 25.72
+    },
+    {
+      "word": "keeps",
+      "start": 25.72,
+      "end": 25.96
+    },
+    {
+      "word": "pointing",
+      "start": 25.96,
+      "end": 26.22
+    },
+    {
+      "word": "the",
+      "start": 26.22,
+      "end": 26.38
+    },
+    {
+      "word": "same",
+      "start": 26.38,
+      "end": 26.56
+    },
+    {
+      "word": "way,",
+      "start": 26.56,
+      "end": 26.78
+    },
+    {
+      "word": "so",
+      "start": 26.88,
+      "end": 27.06
+    },
+    {
+      "word": "velocity",
+      "start": 27.06,
+      "end": 27.36
+    },
+    {
+      "word": "builds",
+      "start": 27.36,
+      "end": 27.74
+    },
+    {
+      "word": "up",
+      "start": 27.74,
+      "end": 28.02
+    },
+    {
+      "word": "and",
+      "start": 28.02,
+      "end": 28.18
+    },
+    {
+      "word": "the",
+      "start": 28.18,
+      "end": 28.28
+    },
+    {
+      "word": "descent",
+      "start": 28.28,
+      "end": 28.5
+    },
+    {
+      "word": "accelerates.",
+      "start": 28.5,
+      "end": 29.18
+    },
+    {
+      "word": "That",
+      "start": 29.42,
+      "end": 29.86
+    },
+    {
+      "word": "smoothing",
+      "start": 29.86,
+      "end": 30.32
+    },
+    {
+      "word": "acts",
+      "start": 30.32,
+      "end": 30.5
+    },
+    {
+      "word": "as",
+      "start": 30.5,
+      "end": 30.68
+    },
+    {
+      "word": "a",
+      "start": 30.68,
+      "end": 30.8
+    },
+    {
+      "word": "low",
+      "start": 30.8,
+      "end": 30.94
+    },
+    {
+      "word": "pass",
+      "start": 30.94,
+      "end": 31.12
+    },
+    {
+      "word": "filter",
+      "start": 31.12,
+      "end": 31.46
+    },
+    {
+      "word": "on",
+      "start": 31.46,
+      "end": 31.7
+    },
+    {
+      "word": "the",
+      "start": 31.7,
+      "end": 31.78
+    },
+    {
+      "word": "gradient",
+      "start": 31.78,
+      "end": 32.0
+    },
+    {
+      "word": "signal.",
+      "start": 32.0,
+      "end": 32.32
+    },
+    {
+      "word": "Lookahead",
+      "start": 32.98,
+      "end": 33.42
+    },
+    {
+      "word": "versions",
+      "start": 33.42,
+      "end": 33.66
+    },
+    {
+      "word": "go",
+      "start": 33.66,
+      "end": 33.96
+    },
+    {
+      "word": "one",
+      "start": 33.96,
+      "end": 34.14
+    },
+    {
+      "word": "step",
+      "start": 34.14,
+      "end": 34.4
+    },
+    {
+      "word": "further",
+      "start": 34.4,
+      "end": 34.72
+    },
+    {
+      "word": "and",
+      "start": 34.72,
+      "end": 34.98
+    },
+    {
+      "word": "evaluate",
+      "start": 34.98,
+      "end": 35.26
+    },
+    {
+      "word": "the",
+      "start": 35.26,
+      "end": 35.52
+    },
+    {
+      "word": "gradient",
+      "start": 35.52,
+      "end": 35.78
+    },
+    {
+      "word": "where",
+      "start": 35.78,
+      "end": 36.0
+    },
+    {
+      "word": "the",
+      "start": 36.0,
+      "end": 36.1
+    },
+    {
+      "word": "velocity",
+      "start": 36.1,
+      "end": 36.44
+    },
+    {
+      "word": "is",
+      "start": 36.44,
+      "end": 36.7
+    },
+    {
+      "word": "about",
+      "start": 36.7,
+      "end": 36.86
+    },
+    {
+      "word": "to",
+      "start": 36.86,
+      "end": 37.0
+    },
+    {
+      "word": "carry",
+      "start": 37.0,
+      "end": 37.18
+    },
+    {
+      "word": "the",
+      "start": 37.18,
+      "end": 37.34
+    },
+    {
+      "word": "weights.",
+      "start": 37.34,
+      "end": 37.5
+    }
+  ]
+}

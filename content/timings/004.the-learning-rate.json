@@ -1,0 +1,1165 @@
+{
+  "audio": "004.the-learning-rate.mp3",
+  "paragraph": 4,
+  "text": "The learning rate is where most training runs live or die. A tiny step makes every update crawl and burn compute. Once the step grows too large, each update overshoots the valley and the loss explodes. For a quadratic, the stability threshold is clean. Along the sharpest direction, gradient descent converges only when the step size times its curvature stays below two. Above that edge, the error grows step after step. Inside the stable region, the best rate balances the two extremes. A small learning rate shrinks slowly along the flat direction, while a rate near that edge rings violently against the steep wall.",
+  "transcript": "The learning rate is where most training runs live or die. A tiny step makes every update crawl and burn compute. Once the step grows too large, each update overshoots the valley and the loss explodes. For a quadratic, the stability threshold is clean. Along the sharpest direction, gradient descent converges only when the step size times its curvature stays below 2. Above that edge, the error grows step after step. Inside the stable region, the best rate balances the two extremes. A small learning rate shrinks slowly along the flat direction, while a rate near that edge rings violently against the steep wall.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 0
+    }
+  ],
+  "duration": 31.96,
+  "failed_words": 0,
+  "failures": [],
+  "extra_heard": [],
+  "words": [
+    {
+      "word": "The",
+      "start": 0.0,
+      "end": 0.24,
+      "match": "exact"
+    },
+    {
+      "word": "learning",
+      "start": 0.24,
+      "end": 0.44,
+      "match": "exact"
+    },
+    {
+      "word": "rate",
+      "start": 0.44,
+      "end": 0.68,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 0.68,
+      "end": 0.88,
+      "match": "exact"
+    },
+    {
+      "word": "where",
+      "start": 0.88,
+      "end": 1.02,
+      "match": "exact"
+    },
+    {
+      "word": "most",
+      "start": 1.02,
+      "end": 1.22,
+      "match": "exact"
+    },
+    {
+      "word": "training",
+      "start": 1.22,
+      "end": 1.6,
+      "match": "exact"
+    },
+    {
+      "word": "runs",
+      "start": 1.6,
+      "end": 1.88,
+      "match": "exact"
+    },
+    {
+      "word": "live",
+      "start": 1.88,
+      "end": 2.22,
+      "match": "exact"
+    },
+    {
+      "word": "or",
+      "start": 2.22,
+      "end": 2.58,
+      "match": "exact"
+    },
+    {
+      "word": "die.",
+      "start": 2.58,
+      "end": 2.82,
+      "match": "exact"
+    },
+    {
+      "word": "A",
+      "start": 3.02,
+      "end": 3.44,
+      "match": "exact"
+    },
+    {
+      "word": "tiny",
+      "start": 3.44,
+      "end": 3.66,
+      "match": "exact"
+    },
+    {
+      "word": "step",
+      "start": 3.66,
+      "end": 3.94,
+      "match": "exact"
+    },
+    {
+      "word": "makes",
+      "start": 3.94,
+      "end": 4.18,
+      "match": "exact"
+    },
+    {
+      "word": "every",
+      "start": 4.18,
+      "end": 4.44,
+      "match": "exact"
+    },
+    {
+      "word": "update",
+      "start": 4.44,
+      "end": 4.86,
+      "match": "exact"
+    },
+    {
+      "word": "crawl",
+      "start": 4.86,
+      "end": 5.12,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 5.12,
+      "end": 5.48,
+      "match": "exact"
+    },
+    {
+      "word": "burn",
+      "start": 5.48,
+      "end": 5.68,
+      "match": "exact"
+    },
+    {
+      "word": "compute.",
+      "start": 5.68,
+      "end": 6.02,
+      "match": "exact"
+    },
+    {
+      "word": "Once",
+      "start": 6.28,
+      "end": 6.76,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 6.76,
+      "end": 6.92,
+      "match": "exact"
+    },
+    {
+      "word": "step",
+      "start": 6.92,
+      "end": 7.1,
+      "match": "exact"
+    },
+    {
+      "word": "grows",
+      "start": 7.1,
+      "end": 7.28,
+      "match": "exact"
+    },
+    {
+      "word": "too",
+      "start": 7.28,
+      "end": 7.56,
+      "match": "exact"
+    },
+    {
+      "word": "large,",
+      "start": 7.56,
+      "end": 7.88,
+      "match": "exact"
+    },
+    {
+      "word": "each",
+      "start": 8.06,
+      "end": 8.32,
+      "match": "exact"
+    },
+    {
+      "word": "update",
+      "start": 8.32,
+      "end": 8.62,
+      "match": "exact"
+    },
+    {
+      "word": "overshoots",
+      "start": 8.62,
+      "end": 9.22,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 9.22,
+      "end": 9.36,
+      "match": "exact"
+    },
+    {
+      "word": "valley",
+      "start": 9.36,
+      "end": 9.6,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 9.6,
+      "end": 9.86,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 9.86,
+      "end": 9.98,
+      "match": "exact"
+    },
+    {
+      "word": "loss",
+      "start": 9.98,
+      "end": 10.16,
+      "match": "exact"
+    },
+    {
+      "word": "explodes.",
+      "start": 10.16,
+      "end": 10.64,
+      "match": "exact"
+    },
+    {
+      "word": "For",
+      "start": 10.92,
+      "end": 11.22,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 11.22,
+      "end": 11.3,
+      "match": "exact"
+    },
+    {
+      "word": "quadratic,",
+      "start": 11.3,
+      "end": 11.64,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 11.92,
+      "end": 12.12,
+      "match": "exact"
+    },
+    {
+      "word": "stability",
+      "start": 12.12,
+      "end": 12.44,
+      "match": "exact"
+    },
+    {
+      "word": "threshold",
+      "start": 12.44,
+      "end": 12.82,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 12.82,
+      "end": 13.12,
+      "match": "exact"
+    },
+    {
+      "word": "clean.",
+      "start": 13.12,
+      "end": 13.36,
+      "match": "exact"
+    },
+    {
+      "word": "Along",
+      "start": 13.62,
+      "end": 14.1,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 14.1,
+      "end": 14.28,
+      "match": "exact"
+    },
+    {
+      "word": "sharpest",
+      "start": 14.28,
+      "end": 14.66,
+      "match": "exact"
+    },
+    {
+      "word": "direction,",
+      "start": 14.66,
+      "end": 14.92,
+      "match": "exact"
+    },
+    {
+      "word": "gradient",
+      "start": 15.24,
+      "end": 15.6,
+      "match": "exact"
+    },
+    {
+      "word": "descent",
+      "start": 15.6,
+      "end": 15.94,
+      "match": "exact"
+    },
+    {
+      "word": "converges",
+      "start": 15.94,
+      "end": 16.6,
+      "match": "exact"
+    },
+    {
+      "word": "only",
+      "start": 16.6,
+      "end": 16.86,
+      "match": "exact"
+    },
+    {
+      "word": "when",
+      "start": 16.86,
+      "end": 17.14,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 17.14,
+      "end": 17.24,
+      "match": "exact"
+    },
+    {
+      "word": "step",
+      "start": 17.24,
+      "end": 17.44,
+      "match": "exact"
+    },
+    {
+      "word": "size",
+      "start": 17.44,
+      "end": 17.68,
+      "match": "exact"
+    },
+    {
+      "word": "times",
+      "start": 17.68,
+      "end": 17.98,
+      "match": "exact"
+    },
+    {
+      "word": "its",
+      "start": 17.98,
+      "end": 18.22,
+      "match": "exact"
+    },
+    {
+      "word": "curvature",
+      "start": 18.22,
+      "end": 18.5,
+      "match": "exact"
+    },
+    {
+      "word": "stays",
+      "start": 18.5,
+      "end": 18.84,
+      "match": "exact"
+    },
+    {
+      "word": "below",
+      "start": 18.84,
+      "end": 19.18,
+      "match": "exact"
+    },
+    {
+      "word": "two.",
+      "start": 19.18,
+      "end": 19.46,
+      "match": "exact"
+    },
+    {
+      "word": "Above",
+      "start": 19.7,
+      "end": 20.22,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 20.22,
+      "end": 20.46,
+      "match": "exact"
+    },
+    {
+      "word": "edge,",
+      "start": 20.46,
+      "end": 20.76,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 20.84,
+      "end": 20.92,
+      "match": "exact"
+    },
+    {
+      "word": "error",
+      "start": 20.92,
+      "end": 21.14,
+      "match": "exact"
+    },
+    {
+      "word": "grows",
+      "start": 21.14,
+      "end": 21.46,
+      "match": "exact"
+    },
+    {
+      "word": "step",
+      "start": 21.46,
+      "end": 21.72,
+      "match": "exact"
+    },
+    {
+      "word": "after",
+      "start": 21.72,
+      "end": 22.04,
+      "match": "exact"
+    },
+    {
+      "word": "step.",
+      "start": 22.04,
+      "end": 22.28,
+      "match": "exact"
+    },
+    {
+      "word": "Inside",
+      "start": 22.56,
+      "end": 23.08,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 23.08,
+      "end": 23.3,
+      "match": "exact"
+    },
+    {
+      "word": "stable",
+      "start": 23.3,
+      "end": 23.52,
+      "match": "exact"
+    },
+    {
+      "word": "region,",
+      "start": 23.52,
+      "end": 23.78,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 24.06,
+      "end": 24.2,
+      "match": "exact"
+    },
+    {
+      "word": "best",
+      "start": 24.2,
+      "end": 24.4,
+      "match": "exact"
+    },
+    {
+      "word": "rate",
+      "start": 24.4,
+      "end": 24.62,
+      "match": "exact"
+    },
+    {
+      "word": "balances",
+      "start": 24.62,
+      "end": 25.02,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 25.02,
+      "end": 25.2,
+      "match": "exact"
+    },
+    {
+      "word": "two",
+      "start": 25.2,
+      "end": 25.34,
+      "match": "exact"
+    },
+    {
+      "word": "extremes.",
+      "start": 25.34,
+      "end": 25.68,
+      "match": "exact"
+    },
+    {
+      "word": "A",
+      "start": 26.06,
+      "end": 26.46,
+      "match": "exact"
+    },
+    {
+      "word": "small",
+      "start": 26.46,
+      "end": 26.7,
+      "match": "exact"
+    },
+    {
+      "word": "learning",
+      "start": 26.7,
+      "end": 26.98,
+      "match": "exact"
+    },
+    {
+      "word": "rate",
+      "start": 26.98,
+      "end": 27.2,
+      "match": "exact"
+    },
+    {
+      "word": "shrinks",
+      "start": 27.2,
+      "end": 27.5,
+      "match": "exact"
+    },
+    {
+      "word": "slowly",
+      "start": 27.5,
+      "end": 27.78,
+      "match": "exact"
+    },
+    {
+      "word": "along",
+      "start": 27.78,
+      "end": 28.1,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 28.1,
+      "end": 28.26,
+      "match": "exact"
+    },
+    {
+      "word": "flat",
+      "start": 28.26,
+      "end": 28.44,
+      "match": "exact"
+    },
+    {
+      "word": "direction,",
+      "start": 28.44,
+      "end": 28.82,
+      "match": "exact"
+    },
+    {
+      "word": "while",
+      "start": 28.82,
+      "end": 29.32,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 29.32,
+      "end": 29.48,
+      "match": "exact"
+    },
+    {
+      "word": "rate",
+      "start": 29.48,
+      "end": 29.64,
+      "match": "exact"
+    },
+    {
+      "word": "near",
+      "start": 29.64,
+      "end": 29.78,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 29.78,
+      "end": 29.94,
+      "match": "exact"
+    },
+    {
+      "word": "edge",
+      "start": 29.94,
+      "end": 30.18,
+      "match": "exact"
+    },
+    {
+      "word": "rings",
+      "start": 30.18,
+      "end": 30.4,
+      "match": "exact"
+    },
+    {
+      "word": "violently",
+      "start": 30.4,
+      "end": 30.78,
+      "match": "exact"
+    },
+    {
+      "word": "against",
+      "start": 30.78,
+      "end": 31.1,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 31.1,
+      "end": 31.3,
+      "match": "exact"
+    },
+    {
+      "word": "steep",
+      "start": 31.3,
+      "end": 31.46,
+      "match": "exact"
+    },
+    {
+      "word": "wall.",
+      "start": 31.46,
+      "end": 31.68,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "The",
+      "start": 0.0,
+      "end": 0.24
+    },
+    {
+      "word": "learning",
+      "start": 0.24,
+      "end": 0.44
+    },
+    {
+      "word": "rate",
+      "start": 0.44,
+      "end": 0.68
+    },
+    {
+      "word": "is",
+      "start": 0.68,
+      "end": 0.88
+    },
+    {
+      "word": "where",
+      "start": 0.88,
+      "end": 1.02
+    },
+    {
+      "word": "most",
+      "start": 1.02,
+      "end": 1.22
+    },
+    {
+      "word": "training",
+      "start": 1.22,
+      "end": 1.6
+    },
+    {
+      "word": "runs",
+      "start": 1.6,
+      "end": 1.88
+    },
+    {
+      "word": "live",
+      "start": 1.88,
+      "end": 2.22
+    },
+    {
+      "word": "or",
+      "start": 2.22,
+      "end": 2.58
+    },
+    {
+      "word": "die.",
+      "start": 2.58,
+      "end": 2.82
+    },
+    {
+      "word": "A",
+      "start": 3.02,
+      "end": 3.44
+    },
+    {
+      "word": "tiny",
+      "start": 3.44,
+      "end": 3.66
+    },
+    {
+      "word": "step",
+      "start": 3.66,
+      "end": 3.94
+    },
+    {
+      "word": "makes",
+      "start": 3.94,
+      "end": 4.18
+    },
+    {
+      "word": "every",
+      "start": 4.18,
+      "end": 4.44
+    },
+    {
+      "word": "update",
+      "start": 4.44,
+      "end": 4.86
+    },
+    {
+      "word": "crawl",
+      "start": 4.86,
+      "end": 5.12
+    },
+    {
+      "word": "and",
+      "start": 5.12,
+      "end": 5.48
+    },
+    {
+      "word": "burn",
+      "start": 5.48,
+      "end": 5.68
+    },
+    {
+      "word": "compute.",
+      "start": 5.68,
+      "end": 6.02
+    },
+    {
+      "word": "Once",
+      "start": 6.28,
+      "end": 6.76
+    },
+    {
+      "word": "the",
+      "start": 6.76,
+      "end": 6.92
+    },
+    {
+      "word": "step",
+      "start": 6.92,
+      "end": 7.1
+    },
+    {
+      "word": "grows",
+      "start": 7.1,
+      "end": 7.28
+    },
+    {
+      "word": "too",
+      "start": 7.28,
+      "end": 7.56
+    },
+    {
+      "word": "large,",
+      "start": 7.56,
+      "end": 7.88
+    },
+    {
+      "word": "each",
+      "start": 8.06,
+      "end": 8.32
+    },
+    {
+      "word": "update",
+      "start": 8.32,
+      "end": 8.62
+    },
+    {
+      "word": "overshoots",
+      "start": 8.62,
+      "end": 9.22
+    },
+    {
+      "word": "the",
+      "start": 9.22,
+      "end": 9.36
+    },
+    {
+      "word": "valley",
+      "start": 9.36,
+      "end": 9.6
+    },
+    {
+      "word": "and",
+      "start": 9.6,
+      "end": 9.86
+    },
+    {
+      "word": "the",
+      "start": 9.86,
+      "end": 9.98
+    },
+    {
+      "word": "loss",
+      "start": 9.98,
+      "end": 10.16
+    },
+    {
+      "word": "explodes.",
+      "start": 10.16,
+      "end": 10.64
+    },
+    {
+      "word": "For",
+      "start": 10.92,
+      "end": 11.22
+    },
+    {
+      "word": "a",
+      "start": 11.22,
+      "end": 11.3
+    },
+    {
+      "word": "quadratic,",
+      "start": 11.3,
+      "end": 11.64
+    },
+    {
+      "word": "the",
+      "start": 11.92,
+      "end": 12.12
+    },
+    {
+      "word": "stability",
+      "start": 12.12,
+      "end": 12.44
+    },
+    {
+      "word": "threshold",
+      "start": 12.44,
+      "end": 12.82
+    },
+    {
+      "word": "is",
+      "start": 12.82,
+      "end": 13.12
+    },
+    {
+      "word": "clean.",
+      "start": 13.12,
+      "end": 13.36
+    },
+    {
+      "word": "Along",
+      "start": 13.62,
+      "end": 14.1
+    },
+    {
+      "word": "the",
+      "start": 14.1,
+      "end": 14.28
+    },
+    {
+      "word": "sharpest",
+      "start": 14.28,
+      "end": 14.66
+    },
+    {
+      "word": "direction,",
+      "start": 14.66,
+      "end": 14.92
+    },
+    {
+      "word": "gradient",
+      "start": 15.24,
+      "end": 15.6
+    },
+    {
+      "word": "descent",
+      "start": 15.6,
+      "end": 15.94
+    },
+    {
+      "word": "converges",
+      "start": 15.94,
+      "end": 16.6
+    },
+    {
+      "word": "only",
+      "start": 16.6,
+      "end": 16.86
+    },
+    {
+      "word": "when",
+      "start": 16.86,
+      "end": 17.14
+    },
+    {
+      "word": "the",
+      "start": 17.14,
+      "end": 17.24
+    },
+    {
+      "word": "step",
+      "start": 17.24,
+      "end": 17.44
+    },
+    {
+      "word": "size",
+      "start": 17.44,
+      "end": 17.68
+    },
+    {
+      "word": "times",
+      "start": 17.68,
+      "end": 17.98
+    },
+    {
+      "word": "its",
+      "start": 17.98,
+      "end": 18.22
+    },
+    {
+      "word": "curvature",
+      "start": 18.22,
+      "end": 18.5
+    },
+    {
+      "word": "stays",
+      "start": 18.5,
+      "end": 18.84
+    },
+    {
+      "word": "below",
+      "start": 18.84,
+      "end": 19.18
+    },
+    {
+      "word": "2.",
+      "start": 19.18,
+      "end": 19.46
+    },
+    {
+      "word": "Above",
+      "start": 19.7,
+      "end": 20.22
+    },
+    {
+      "word": "that",
+      "start": 20.22,
+      "end": 20.46
+    },
+    {
+      "word": "edge,",
+      "start": 20.46,
+      "end": 20.76
+    },
+    {
+      "word": "the",
+      "start": 20.84,
+      "end": 20.92
+    },
+    {
+      "word": "error",
+      "start": 20.92,
+      "end": 21.14
+    },
+    {
+      "word": "grows",
+      "start": 21.14,
+      "end": 21.46
+    },
+    {
+      "word": "step",
+      "start": 21.46,
+      "end": 21.72
+    },
+    {
+      "word": "after",
+      "start": 21.72,
+      "end": 22.04
+    },
+    {
+      "word": "step.",
+      "start": 22.04,
+      "end": 22.28
+    },
+    {
+      "word": "Inside",
+      "start": 22.56,
+      "end": 23.08
+    },
+    {
+      "word": "the",
+      "start": 23.08,
+      "end": 23.3
+    },
+    {
+      "word": "stable",
+      "start": 23.3,
+      "end": 23.52
+    },
+    {
+      "word": "region,",
+      "start": 23.52,
+      "end": 23.78
+    },
+    {
+      "word": "the",
+      "start": 24.06,
+      "end": 24.2
+    },
+    {
+      "word": "best",
+      "start": 24.2,
+      "end": 24.4
+    },
+    {
+      "word": "rate",
+      "start": 24.4,
+      "end": 24.62
+    },
+    {
+      "word": "balances",
+      "start": 24.62,
+      "end": 25.02
+    },
+    {
+      "word": "the",
+      "start": 25.02,
+      "end": 25.2
+    },
+    {
+      "word": "two",
+      "start": 25.2,
+      "end": 25.34
+    },
+    {
+      "word": "extremes.",
+      "start": 25.34,
+      "end": 25.68
+    },
+    {
+      "word": "A",
+      "start": 26.06,
+      "end": 26.46
+    },
+    {
+      "word": "small",
+      "start": 26.46,
+      "end": 26.7
+    },
+    {
+      "word": "learning",
+      "start": 26.7,
+      "end": 26.98
+    },
+    {
+      "word": "rate",
+      "start": 26.98,
+      "end": 27.2
+    },
+    {
+      "word": "shrinks",
+      "start": 27.2,
+      "end": 27.5
+    },
+    {
+      "word": "slowly",
+      "start": 27.5,
+      "end": 27.78
+    },
+    {
+      "word": "along",
+      "start": 27.78,
+      "end": 28.1
+    },
+    {
+      "word": "the",
+      "start": 28.1,
+      "end": 28.26
+    },
+    {
+      "word": "flat",
+      "start": 28.26,
+      "end": 28.44
+    },
+    {
+      "word": "direction,",
+      "start": 28.44,
+      "end": 28.82
+    },
+    {
+      "word": "while",
+      "start": 28.82,
+      "end": 29.32
+    },
+    {
+      "word": "a",
+      "start": 29.32,
+      "end": 29.48
+    },
+    {
+      "word": "rate",
+      "start": 29.48,
+      "end": 29.64
+    },
+    {
+      "word": "near",
+      "start": 29.64,
+      "end": 29.78
+    },
+    {
+      "word": "that",
+      "start": 29.78,
+      "end": 29.94
+    },
+    {
+      "word": "edge",
+      "start": 29.94,
+      "end": 30.18
+    },
+    {
+      "word": "rings",
+      "start": 30.18,
+      "end": 30.4
+    },
+    {
+      "word": "violently",
+      "start": 30.4,
+      "end": 30.78
+    },
+    {
+      "word": "against",
+      "start": 30.78,
+      "end": 31.1
+    },
+    {
+      "word": "the",
+      "start": 31.1,
+      "end": 31.3
+    },
+    {
+      "word": "steep",
+      "start": 31.3,
+      "end": 31.46
+    },
+    {
+      "word": "wall.",
+      "start": 31.46,
+      "end": 31.68
+    }
+  ]
+}
