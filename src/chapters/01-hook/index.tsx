@@ -189,9 +189,9 @@ export const HookChapter: React.FC<ChapterComponentProps> = ({ chapter, clips })
                 fontSize: 52,
                 fontWeight: 700,
                 color: TOKENS.colors.accentWarm,
-                transform: "rotate(-2deg)",
                 transformOrigin: "left center",
                 ...honestStyle,
+                transform: `${honestStyle.transform} rotate(-2deg)`,
               }}
             >
               small + honest — you can trust it

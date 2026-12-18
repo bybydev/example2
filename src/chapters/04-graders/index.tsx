@@ -10,7 +10,7 @@ import {
   slideUpStyle,
   springAt,
 } from "../../ui/motion";
-import { Card, Pill, SceneBeat } from "../../ui/primitives";
+import { Card, GaugeRing, Pill, SceneBeat } from "../../ui/primitives";
 import { SvgLink, SvgPathDraw } from "../../ui/diagrams";
 import { Stage } from "../../ui/Stage";
 import type { ChapterComponentProps } from "../index";

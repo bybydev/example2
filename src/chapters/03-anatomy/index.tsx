@@ -214,7 +214,7 @@ export const AnatomyChapter: React.FC<ChapterComponentProps> = ({ chapter, clips
   // P4 — Four Parts
   const experimentCue = cueFrame(partsClip, "experiment", 62, chapter.startFrame);
   const datasetCue = cueFrame(partsClip, "dataset", 175, chapter.startFrame);
-  const taskCue = cueFrame(partsClip, "task", 270, chapter.startFrame);
+  const taskSlotCue = cueFrame(partsClip, "task", 270, chapter.startFrame);
   const graderCue = cueFrame(partsClip, "grader", 360, chapter.startFrame);
   const thresholdCue = cueFrame(partsClip, "threshold", 450, chapter.startFrame);
   const folderCue = cueFrame(partsClip, "folder", 560, chapter.startFrame);
@@ -260,7 +260,7 @@ export const AnatomyChapter: React.FC<ChapterComponentProps> = ({ chapter, clips
       {/* P4 SFX */}
       <Sfx name="pop-in" from={experimentCue} volume={0.26} />
       <Sfx name="slide" from={datasetCue} volume={0.24} />
-      <Sfx name="click-subtle" from={taskCue} volume={0.26} />
+      <Sfx name="click-subtle" from={taskSlotCue} volume={0.26} />
       <Sfx name="magnetic-snap" from={graderCue} volume={0.26} />
       <Sfx name="tick-digital" from={thresholdCue} volume={0.24} />
       <Sfx name="data-blip" from={folderCue} volume={0.24} />
@@ -356,7 +356,7 @@ export const AnatomyChapter: React.FC<ChapterComponentProps> = ({ chapter, clips
               title="Answer + cite policy"
               detail="The exact job your system must do per input."
               tone="cyan"
-              cue={taskCue}
+              cue={taskSlotCue}
               frame={frame}
               fps={fps}
               icon={<AnswerIcon size={32} />}
