@@ -1,39 +1,657 @@
 1
-00:00:00,500 --> 00:00:01,367
-Welcome to this video.
+00:00:00,500 --> 00:00:03,033
+In 2022, OpenAI ran a strange experiment.
 
 2
-00:00:01,967 --> 00:00:04,533
-Replace this hook paragraph with
-your real opening narration.
+00:00:03,433 --> 00:00:06,233
+They took a small model
+with 1.3 billion parameters,
 
 3
-00:00:07,500 --> 00:00:08,467
-Here is the main point.
+00:00:06,633 --> 00:00:08,200
+fine-tuned it on human feedback,
 
 4
-00:00:08,733 --> 00:00:13,033
-Split your script into one paragraph
-per blank line so each paragraph maps to
+00:00:08,467 --> 00:00:10,433
+and asked people to compare it with GPT-3,
 
 5
-00:00:13,033 --> 00:00:15,767
-one voiceover clip and one
-Whisper timing sidecar.
+00:00:10,600 --> 00:00:12,300
+a model more than a hundred times larger.
 
 6
-00:00:17,467 --> 00:00:19,033
-If this helped, hit like,
+00:00:12,533 --> 00:00:13,833
+The small model won.
 
 7
-00:00:19,200 --> 00:00:20,300
-subscribe to Spokio Studio,
+00:00:14,033 --> 00:00:15,033
+It was not smarter.
 
 8
-00:00:20,600 --> 00:00:21,600
-and drop a comment below.
+00:00:15,133 --> 00:00:15,933
+It had read less.
 
 9
-00:00:22,000 --> 00:00:23,833
+00:00:16,167 --> 00:00:17,733
+But it had been taught how to behave.
+
+10
+00:00:18,567 --> 00:00:20,633
+That second phase, after pretraining,
+
+11
+00:00:20,767 --> 00:00:21,733
+is called post-training.
+
+12
+00:00:21,933 --> 00:00:24,333
+And today, it is where most
+of a model's personality,
+
+13
+00:00:24,667 --> 00:00:27,167
+reliability, and reasoning
+ability is actually made.
+
+14
+00:00:27,167 --> 00:00:31,100
+The difference between a clever demo and
+a dependable product is mostly this phase.
+
+15
+00:00:34,267 --> 00:00:35,267
+Start with the base model.
+
+16
+00:00:35,633 --> 00:00:37,433
+Pretraining is simple in principle.
+
+17
+00:00:37,700 --> 00:00:40,000
+Predict the next token, billions of times,
+
+18
+00:00:40,200 --> 00:00:41,567
+across trillions of tokens.
+
+19
+00:00:41,900 --> 00:00:45,600
+The result is a model that has absorbed
+an enormous amount of language and world
+
+20
+00:00:45,600 --> 00:00:45,967
+knowledge.
+
+21
+00:00:46,133 --> 00:00:48,200
+But it has no idea what
+it is supposed to do.
+
+22
+00:00:48,600 --> 00:00:51,133
+Ask it a question, and it may
+answer with another question,
+
+23
+00:00:51,300 --> 00:00:54,100
+a list of exam prompts, or a
+continuation that never stops.
+
+24
+00:00:54,300 --> 00:00:56,200
+It is a very well read autocomplete,
+
+25
+00:00:56,300 --> 00:00:56,900
+not an assistant.
+
+26
+00:00:58,233 --> 00:01:01,800
+Post-training is the set of methods that
+turn that raw predictor into a useful
+
+27
+00:01:01,800 --> 00:01:02,200
+product.
+
+28
+00:01:02,467 --> 00:01:03,967
+It usually happens in three layers.
+
+29
+00:01:04,267 --> 00:01:08,133
+First, supervised fine-tuning shows the
+model thousands of examples of good answers.
+
+30
+00:01:08,467 --> 00:01:11,900
+Second, preference training teaches
+it which of two answers people prefer.
+
+31
+00:01:12,367 --> 00:01:14,767
+Third, reinforcement
+learning lets it practice,
+
+32
+00:01:14,967 --> 00:01:16,467
+score its own attempts, and improve.
+
+33
+00:01:17,100 --> 00:01:18,867
+Each layer solves a different problem.
+
+34
+00:01:19,233 --> 00:01:21,033
+Together they define the model's manners,
+
+35
+00:01:21,233 --> 00:01:22,500
+its judgment, and increasingly,
+
+36
+00:01:22,833 --> 00:01:24,567
+its ability to think before it speaks.
+
+37
+00:01:26,333 --> 00:01:28,400
+Supervised fine-tuning is imitation.
+
+38
+00:01:28,800 --> 00:01:31,367
+You collect prompts and
+write the ideal response,
+
+39
+00:01:31,633 --> 00:01:32,967
+or hire people to write it.
+
+40
+00:01:33,100 --> 00:01:34,500
+The model reads the prompt,
+
+41
+00:01:34,667 --> 00:01:37,967
+produces an answer, and is pushed
+toward the human answer token by token.
+
+42
+00:01:38,200 --> 00:01:41,567
+The trick is that the loss is
+usually applied only to the response,
+
+43
+00:01:41,800 --> 00:01:42,500
+not the prompt.
+
+44
+00:01:42,767 --> 00:01:44,467
+This teaches format, tone,
+
+45
+00:01:44,667 --> 00:01:46,200
+and task structure very efficiently.
+
+46
+00:01:46,500 --> 00:01:49,100
+It is also where a model learns
+to sound like an assistant.
+
+47
+00:01:49,467 --> 00:01:51,200
+But every imitator has a ceiling.
+
+48
+00:01:51,200 --> 00:01:53,433
+The model can only be as
+good as the demonstrations,
+
+49
+00:01:53,767 --> 00:01:55,867
+and it never learns to
+recover from its own mistakes.
+
+50
+00:01:57,333 --> 00:01:59,900
+This is why data quality
+matters more than data quantity.
+
+51
+00:02:00,267 --> 00:02:04,400
+A small set of carefully written demonstrations
+can outperform a huge pile of noisy
+
+52
+00:02:04,400 --> 00:02:04,667
+ones.
+
+53
+00:02:05,067 --> 00:02:07,800
+Open recipes like Tulu
+3 show that curation,
+
+54
+00:02:07,867 --> 00:02:11,400
+decontamination, and evaluation are as
+important as the training algorithm.
+
+55
+00:02:11,800 --> 00:02:13,100
+The practical rule is simple.
+
+56
+00:02:13,333 --> 00:02:15,167
+Show the model the behavior you want,
+
+57
+00:02:15,267 --> 00:02:17,667
+in the format you want, with the
+reasoning you want it to imitate.
+
+58
+00:02:18,033 --> 00:02:19,367
+When those demonstrations disagree,
+
+59
+00:02:19,733 --> 00:02:20,767
+the model starts to hedge.
+
+60
+00:02:20,933 --> 00:02:24,000
+If they are shallow, it learns to
+sound confident without being right.
+
+61
+00:02:25,800 --> 00:02:28,333
+Supervised fine-tuning gives
+you a model that can answer.
+
+62
+00:02:28,633 --> 00:02:31,133
+Preference training shapes the
+answers people actually want.
+
+63
+00:02:31,967 --> 00:02:35,167
+The classic recipe is reinforcement
+learning from human feedback.
+
+64
+00:02:35,533 --> 00:02:38,433
+You show people two responses
+and ask which is better.
+
+65
+00:02:38,933 --> 00:02:40,767
+Those rankings train a reward model,
+
+66
+00:02:40,933 --> 00:02:42,333
+a stand-in for human judgment.
+
+67
+00:02:43,033 --> 00:02:45,967
+Then the language model is
+optimized against that reward,
+
+68
+00:02:46,233 --> 00:02:49,167
+usually with a penalty for drifting
+too far from its starting point.
+
+69
+00:02:49,733 --> 00:02:52,233
+This is the pipeline behind InstructGPT.
+
+70
+00:02:52,233 --> 00:02:54,800
+It is powerful, but it adds moving parts,
+
+71
+00:02:54,967 --> 00:02:56,467
+and the reward model is only a proxy.
+
+72
+00:02:58,067 --> 00:03:00,733
+Direct preference optimization
+simplifies the same idea.
+
+73
+00:03:01,000 --> 00:03:04,167
+Instead of training a separate reward
+model and running reinforcement learning,
+
+74
+00:03:04,533 --> 00:03:07,300
+DPO turns preference pairs
+into a classification loss.
+
+75
+00:03:07,633 --> 00:03:10,667
+It is stable, cheap, and
+often works surprisingly well.
+
+76
+00:03:11,167 --> 00:03:13,600
+But every preference method
+shares a failure mode.
+
+77
+00:03:14,200 --> 00:03:15,933
+Optimize too hard against a proxy,
+
+78
+00:03:16,033 --> 00:03:17,333
+and the model finds the gap.
+
+79
+00:03:17,633 --> 00:03:21,033
+It learns to produce answers that score
+well rather than answers that are good.
+
+80
+00:03:21,633 --> 00:03:24,033
+Researchers call this
+reward overoptimization.
+
+81
+00:03:24,367 --> 00:03:26,133
+The lesson is not to avoid optimization.
+
+82
+00:03:26,133 --> 00:03:29,067
+It is to keep measuring
+against real human judgment,
+
+83
+00:03:29,133 --> 00:03:31,267
+and to stop before the
+proxy becomes the target.
+
+84
+00:03:33,333 --> 00:03:35,200
+Preference training works
+when the goal is taste.
+
+85
+00:03:35,400 --> 00:03:37,167
+But many tasks have a right answer.
+
+86
+00:03:37,400 --> 00:03:38,900
+A math problem can be checked.
+
+87
+00:03:39,067 --> 00:03:40,667
+Code can be run against tests.
+
+88
+00:03:40,867 --> 00:03:41,900
+A proof can be verified.
+
+89
+00:03:42,500 --> 00:03:45,500
+This is the setting for reinforcement
+learning with verifiable rewards.
+
+90
+00:03:46,033 --> 00:03:48,233
+Instead of asking a human
+to score every attempt,
+
+91
+00:03:48,433 --> 00:03:50,533
+you write a program that can
+tell success from failure.
+
+92
+00:03:50,933 --> 00:03:52,500
+The model generates many attempts,
+
+93
+00:03:52,767 --> 00:03:53,800
+receives a reward signal,
+
+94
+00:03:53,967 --> 00:03:55,800
+and gradually learns
+which strategies work.
+
+95
+00:03:56,100 --> 00:03:58,267
+No human label is needed for each rollout,
+
+96
+00:03:58,367 --> 00:04:00,900
+so you can train on far more attempts
+than you could ever annotate.
+
+97
+00:04:03,400 --> 00:04:05,167
+Group relative policy optimization,
+
+98
+00:04:05,367 --> 00:04:07,433
+or GRPO, makes this practical.
+
+99
+00:04:07,900 --> 00:04:10,500
+For each prompt, the model
+samples a group of answers.
+
+100
+00:04:10,767 --> 00:04:12,100
+Each answer gets a score,
+
+101
+00:04:12,233 --> 00:04:13,800
+and the group average
+becomes the baseline.
+
+102
+00:04:14,100 --> 00:04:16,300
+That removes the need for
+a separate value network,
+
+103
+00:04:16,533 --> 00:04:17,733
+which cuts memory and compute.
+
+104
+00:04:18,400 --> 00:04:21,967
+In 2025, DeepSeek used
+this approach to train R1.
+
+105
+00:04:22,267 --> 00:04:24,333
+Their most striking result was R1-Zero,
+
+106
+00:04:24,667 --> 00:04:26,667
+a model trained with pure
+reinforcement learning,
+
+107
+00:04:26,667 --> 00:04:28,300
+without a supervised reasoning dataset.
+
+108
+00:04:28,800 --> 00:04:30,933
+Long chains of thought
+emerged on their own,
+
+109
+00:04:31,000 --> 00:04:33,500
+along with behaviors like
+self-checking and backtracking.
+
+110
+00:04:33,967 --> 00:04:35,533
+The model was not shown how to reason.
+
+111
+00:04:35,700 --> 00:04:37,433
+It was rewarded for
+getting the answer right.
+
+112
+00:04:38,900 --> 00:04:41,133
+R1 also showed how
+post-training compounds.
+
+113
+00:04:41,600 --> 00:04:43,367
+Once a strong reasoning model exists,
+
+114
+00:04:43,767 --> 00:04:46,333
+its traces can be used to
+fine-tune smaller models,
+
+115
+00:04:46,500 --> 00:04:48,067
+a process called distillation.
+
+116
+00:04:48,467 --> 00:04:51,533
+The small model learns to imitate
+the big model's reasoning style,
+
+117
+00:04:51,533 --> 00:04:55,533
+and can outperform a model trained on
+the same task with plain supervised data.
+
+118
+00:04:55,967 --> 00:04:57,833
+But reinforcement learning is not magic.
+
+119
+00:04:58,233 --> 00:05:00,667
+Rewards can be gamed,
+verifiers can be wrong,
+
+120
+00:05:00,833 --> 00:05:04,267
+and a model can learn a shortcut that
+passes the test without learning the skill.
+
+121
+00:05:04,633 --> 00:05:07,667
+The quality of the reward function
+becomes the ceiling for the model.
+
+122
+00:05:09,400 --> 00:05:11,733
+So what does a modern
+post-training recipe look like?
+
+123
+00:05:12,033 --> 00:05:13,467
+Start with a strong base model.
+
+124
+00:05:13,667 --> 00:05:15,733
+Run supervised fine-tuning on a small,
+
+125
+00:05:15,833 --> 00:05:16,767
+clean set of demonstrations.
+
+126
+00:05:17,333 --> 00:05:19,867
+Add preference optimization
+to shape tone and judgment.
+
+127
+00:05:20,400 --> 00:05:22,067
+Then, if the task has a verifier,
+
+128
+00:05:22,300 --> 00:05:23,900
+run reinforcement learning at scale.
+
+129
+00:05:25,100 --> 00:05:26,467
+Evaluate after every stage,
+
+130
+00:05:26,567 --> 00:05:28,933
+because each stage can fix one
+behavior and break another.
+
+131
+00:05:29,200 --> 00:05:30,833
+And keep the data flywheel turning.
+
+132
+00:05:31,133 --> 00:05:33,133
+The best models are not built in one shot.
+
+133
+00:05:33,233 --> 00:05:34,233
+They are measured, corrected,
+
+134
+00:05:34,467 --> 00:05:35,433
+and retrained in a loop.
+
+135
+00:05:37,167 --> 00:05:40,600
+Post-training is the difference between
+reading everything and knowing what to do.
+
+136
+00:05:40,733 --> 00:05:42,100
+Pretraining supplies knowledge.
+
+137
+00:05:42,633 --> 00:05:44,433
+Supervised fine-tuning supplies examples.
+
+138
+00:05:44,900 --> 00:05:46,367
+Preference training supplies judgment.
+
+139
+00:05:46,967 --> 00:05:48,467
+Reinforcement learning supplies practice.
+
+140
+00:05:48,767 --> 00:05:51,533
+Put them together, and you get an
+assistant that follows instructions,
+
+141
+00:05:51,800 --> 00:05:52,900
+respects human preferences,
+
+142
+00:05:53,133 --> 00:05:54,567
+and can reason through hard problems.
+
+143
+00:05:54,867 --> 00:05:56,533
+The weights are the same kind of weights.
+
+144
+00:05:56,733 --> 00:05:58,033
+The behavior is manufactured.
+
+145
+00:05:59,767 --> 00:06:01,333
+If this helped, hit like,
+
+146
+00:06:01,500 --> 00:06:02,600
+subscribe to Spokio Studio,
+
+147
+00:06:02,900 --> 00:06:03,900
+and drop a comment below.
+
+148
+00:06:04,300 --> 00:06:06,133
 Thanks for watching, and
 see you in the next one.

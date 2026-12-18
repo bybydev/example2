@@ -1,0 +1,995 @@
+{
+  "audio": "005.this-is-why.mp3",
+  "paragraph": 5,
+  "text": "This is why data quality matters more than data quantity. A small set of carefully written demonstrations can outperform a huge pile of noisy ones. Open recipes like Tulu 3 show that curation, decontamination, and evaluation are as important as the training algorithm. The practical rule is simple. Show the model the behavior you want, in the format you want, with the reasoning you want it to imitate. When those demonstrations disagree, the model starts to hedge. If they are shallow, it learns to sound confident without being right.",
+  "transcript": "This is why data quality matters more than data quantity. A small set of carefully written demonstrations can outperform a huge pile of noisy ones. Open recipes like Tulu3 show that curation, decontamination, and evaluation are as important as the training algorithm. The practical rule is simple. Show the model the behavior you want, in the format you want, with the reasoning you want it to imitate. When those demonstrations disagree, the model starts to hedge. If they are shallow, it learns to sound confident without being right.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 0
+    }
+  ],
+  "duration": 27.04,
+  "failed_words": 0,
+  "failures": [],
+  "extra_heard": [],
+  "words": [
+    {
+      "word": "This",
+      "start": 0.0,
+      "end": 0.28,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 0.28,
+      "end": 0.38,
+      "match": "exact"
+    },
+    {
+      "word": "why",
+      "start": 0.38,
+      "end": 0.52,
+      "match": "exact"
+    },
+    {
+      "word": "data",
+      "start": 0.52,
+      "end": 0.74,
+      "match": "exact"
+    },
+    {
+      "word": "quality",
+      "start": 0.74,
+      "end": 1.0,
+      "match": "exact"
+    },
+    {
+      "word": "matters",
+      "start": 1.0,
+      "end": 1.44,
+      "match": "exact"
+    },
+    {
+      "word": "more",
+      "start": 1.44,
+      "end": 1.76,
+      "match": "exact"
+    },
+    {
+      "word": "than",
+      "start": 1.76,
+      "end": 1.94,
+      "match": "exact"
+    },
+    {
+      "word": "data",
+      "start": 1.94,
+      "end": 2.14,
+      "match": "exact"
+    },
+    {
+      "word": "quantity.",
+      "start": 2.14,
+      "end": 2.56,
+      "match": "exact"
+    },
+    {
+      "word": "A",
+      "start": 2.94,
+      "end": 3.42,
+      "match": "exact"
+    },
+    {
+      "word": "small",
+      "start": 3.42,
+      "end": 3.62,
+      "match": "exact"
+    },
+    {
+      "word": "set",
+      "start": 3.62,
+      "end": 3.82,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 3.82,
+      "end": 3.98,
+      "match": "exact"
+    },
+    {
+      "word": "carefully",
+      "start": 3.98,
+      "end": 4.2,
+      "match": "exact"
+    },
+    {
+      "word": "written",
+      "start": 4.2,
+      "end": 4.52,
+      "match": "exact"
+    },
+    {
+      "word": "demonstrations",
+      "start": 4.52,
+      "end": 4.98,
+      "match": "exact"
+    },
+    {
+      "word": "can",
+      "start": 4.98,
+      "end": 5.44,
+      "match": "exact"
+    },
+    {
+      "word": "outperform",
+      "start": 5.44,
+      "end": 5.86,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 5.86,
+      "end": 6.12,
+      "match": "exact"
+    },
+    {
+      "word": "huge",
+      "start": 6.12,
+      "end": 6.32,
+      "match": "exact"
+    },
+    {
+      "word": "pile",
+      "start": 6.32,
+      "end": 6.62,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 6.62,
+      "end": 6.84,
+      "match": "exact"
+    },
+    {
+      "word": "noisy",
+      "start": 6.84,
+      "end": 7.06,
+      "match": "exact"
+    },
+    {
+      "word": "ones.",
+      "start": 7.06,
+      "end": 7.34,
+      "match": "exact"
+    },
+    {
+      "word": "Open",
+      "start": 7.72,
+      "end": 8.1,
+      "match": "exact"
+    },
+    {
+      "word": "recipes",
+      "start": 8.1,
+      "end": 8.42,
+      "match": "exact"
+    },
+    {
+      "word": "like",
+      "start": 8.42,
+      "end": 8.78,
+      "match": "exact"
+    },
+    {
+      "word": "Tulu",
+      "start": 8.78,
+      "end": 9.148,
+      "match": "exact"
+    },
+    {
+      "word": "3",
+      "start": 9.148,
+      "end": 9.24,
+      "match": "exact"
+    },
+    {
+      "word": "show",
+      "start": 9.24,
+      "end": 9.6,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 9.6,
+      "end": 9.82,
+      "match": "exact"
+    },
+    {
+      "word": "curation,",
+      "start": 9.82,
+      "end": 10.46,
+      "match": "exact"
+    },
+    {
+      "word": "decontamination,",
+      "start": 10.52,
+      "end": 11.44,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 11.52,
+      "end": 11.76,
+      "match": "exact"
+    },
+    {
+      "word": "evaluation",
+      "start": 11.76,
+      "end": 12.1,
+      "match": "exact"
+    },
+    {
+      "word": "are",
+      "start": 12.1,
+      "end": 12.62,
+      "match": "exact"
+    },
+    {
+      "word": "as",
+      "start": 12.62,
+      "end": 12.76,
+      "match": "exact"
+    },
+    {
+      "word": "important",
+      "start": 12.76,
+      "end": 13.14,
+      "match": "exact"
+    },
+    {
+      "word": "as",
+      "start": 13.14,
+      "end": 13.38,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 13.38,
+      "end": 13.46,
+      "match": "exact"
+    },
+    {
+      "word": "training",
+      "start": 13.46,
+      "end": 13.7,
+      "match": "exact"
+    },
+    {
+      "word": "algorithm.",
+      "start": 13.7,
+      "end": 14.08,
+      "match": "exact"
+    },
+    {
+      "word": "The",
+      "start": 14.46,
+      "end": 14.82,
+      "match": "exact"
+    },
+    {
+      "word": "practical",
+      "start": 14.82,
+      "end": 15.08,
+      "match": "exact"
+    },
+    {
+      "word": "rule",
+      "start": 15.08,
+      "end": 15.32,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 15.32,
+      "end": 15.5,
+      "match": "exact"
+    },
+    {
+      "word": "simple.",
+      "start": 15.5,
+      "end": 15.78,
+      "match": "exact"
+    },
+    {
+      "word": "Show",
+      "start": 16.0,
+      "end": 16.48,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 16.48,
+      "end": 16.62,
+      "match": "exact"
+    },
+    {
+      "word": "model",
+      "start": 16.62,
+      "end": 16.9,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 16.9,
+      "end": 17.02,
+      "match": "exact"
+    },
+    {
+      "word": "behavior",
+      "start": 17.02,
+      "end": 17.26,
+      "match": "exact"
+    },
+    {
+      "word": "you",
+      "start": 17.26,
+      "end": 17.5,
+      "match": "exact"
+    },
+    {
+      "word": "want,",
+      "start": 17.5,
+      "end": 17.82,
+      "match": "exact"
+    },
+    {
+      "word": "in",
+      "start": 17.92,
+      "end": 18.04,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 18.04,
+      "end": 18.12,
+      "match": "exact"
+    },
+    {
+      "word": "format",
+      "start": 18.12,
+      "end": 18.42,
+      "match": "exact"
+    },
+    {
+      "word": "you",
+      "start": 18.42,
+      "end": 18.58,
+      "match": "exact"
+    },
+    {
+      "word": "want,",
+      "start": 18.58,
+      "end": 18.84,
+      "match": "exact"
+    },
+    {
+      "word": "with",
+      "start": 18.98,
+      "end": 19.1,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 19.1,
+      "end": 19.22,
+      "match": "exact"
+    },
+    {
+      "word": "reasoning",
+      "start": 19.22,
+      "end": 19.56,
+      "match": "exact"
+    },
+    {
+      "word": "you",
+      "start": 19.56,
+      "end": 19.74,
+      "match": "exact"
+    },
+    {
+      "word": "want",
+      "start": 19.74,
+      "end": 19.9,
+      "match": "exact"
+    },
+    {
+      "word": "it",
+      "start": 19.9,
+      "end": 20.0,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 20.0,
+      "end": 20.1,
+      "match": "exact"
+    },
+    {
+      "word": "imitate.",
+      "start": 20.1,
+      "end": 20.34,
+      "match": "exact"
+    },
+    {
+      "word": "When",
+      "start": 20.7,
+      "end": 21.04,
+      "match": "exact"
+    },
+    {
+      "word": "those",
+      "start": 21.04,
+      "end": 21.16,
+      "match": "exact"
+    },
+    {
+      "word": "demonstrations",
+      "start": 21.16,
+      "end": 21.58,
+      "match": "exact"
+    },
+    {
+      "word": "disagree,",
+      "start": 21.58,
+      "end": 22.04,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 22.4,
+      "end": 22.56,
+      "match": "exact"
+    },
+    {
+      "word": "model",
+      "start": 22.56,
+      "end": 22.78,
+      "match": "exact"
+    },
+    {
+      "word": "starts",
+      "start": 22.78,
+      "end": 22.96,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 22.96,
+      "end": 23.2,
+      "match": "exact"
+    },
+    {
+      "word": "hedge.",
+      "start": 23.2,
+      "end": 23.44,
+      "match": "exact"
+    },
+    {
+      "word": "If",
+      "start": 23.6,
+      "end": 24.02,
+      "match": "exact"
+    },
+    {
+      "word": "they",
+      "start": 24.02,
+      "end": 24.1,
+      "match": "exact"
+    },
+    {
+      "word": "are",
+      "start": 24.1,
+      "end": 24.16,
+      "match": "exact"
+    },
+    {
+      "word": "shallow,",
+      "start": 24.16,
+      "end": 24.52,
+      "match": "exact"
+    },
+    {
+      "word": "it",
+      "start": 24.72,
+      "end": 24.88,
+      "match": "exact"
+    },
+    {
+      "word": "learns",
+      "start": 24.88,
+      "end": 25.08,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 25.08,
+      "end": 25.24,
+      "match": "exact"
+    },
+    {
+      "word": "sound",
+      "start": 25.24,
+      "end": 25.44,
+      "match": "exact"
+    },
+    {
+      "word": "confident",
+      "start": 25.44,
+      "end": 25.88,
+      "match": "exact"
+    },
+    {
+      "word": "without",
+      "start": 25.88,
+      "end": 26.16,
+      "match": "exact"
+    },
+    {
+      "word": "being",
+      "start": 26.16,
+      "end": 26.38,
+      "match": "exact"
+    },
+    {
+      "word": "right.",
+      "start": 26.38,
+      "end": 26.66,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "This",
+      "start": 0.0,
+      "end": 0.28
+    },
+    {
+      "word": "is",
+      "start": 0.28,
+      "end": 0.38
+    },
+    {
+      "word": "why",
+      "start": 0.38,
+      "end": 0.52
+    },
+    {
+      "word": "data",
+      "start": 0.52,
+      "end": 0.74
+    },
+    {
+      "word": "quality",
+      "start": 0.74,
+      "end": 1.0
+    },
+    {
+      "word": "matters",
+      "start": 1.0,
+      "end": 1.44
+    },
+    {
+      "word": "more",
+      "start": 1.44,
+      "end": 1.76
+    },
+    {
+      "word": "than",
+      "start": 1.76,
+      "end": 1.94
+    },
+    {
+      "word": "data",
+      "start": 1.94,
+      "end": 2.14
+    },
+    {
+      "word": "quantity.",
+      "start": 2.14,
+      "end": 2.56
+    },
+    {
+      "word": "A",
+      "start": 2.94,
+      "end": 3.42
+    },
+    {
+      "word": "small",
+      "start": 3.42,
+      "end": 3.62
+    },
+    {
+      "word": "set",
+      "start": 3.62,
+      "end": 3.82
+    },
+    {
+      "word": "of",
+      "start": 3.82,
+      "end": 3.98
+    },
+    {
+      "word": "carefully",
+      "start": 3.98,
+      "end": 4.2
+    },
+    {
+      "word": "written",
+      "start": 4.2,
+      "end": 4.52
+    },
+    {
+      "word": "demonstrations",
+      "start": 4.52,
+      "end": 4.98
+    },
+    {
+      "word": "can",
+      "start": 4.98,
+      "end": 5.44
+    },
+    {
+      "word": "outperform",
+      "start": 5.44,
+      "end": 5.86
+    },
+    {
+      "word": "a",
+      "start": 5.86,
+      "end": 6.12
+    },
+    {
+      "word": "huge",
+      "start": 6.12,
+      "end": 6.32
+    },
+    {
+      "word": "pile",
+      "start": 6.32,
+      "end": 6.62
+    },
+    {
+      "word": "of",
+      "start": 6.62,
+      "end": 6.84
+    },
+    {
+      "word": "noisy",
+      "start": 6.84,
+      "end": 7.06
+    },
+    {
+      "word": "ones.",
+      "start": 7.06,
+      "end": 7.34
+    },
+    {
+      "word": "Open",
+      "start": 7.72,
+      "end": 8.1
+    },
+    {
+      "word": "recipes",
+      "start": 8.1,
+      "end": 8.42
+    },
+    {
+      "word": "like",
+      "start": 8.42,
+      "end": 8.78
+    },
+    {
+      "word": "Tulu3",
+      "start": 8.78,
+      "end": 9.24
+    },
+    {
+      "word": "show",
+      "start": 9.24,
+      "end": 9.6
+    },
+    {
+      "word": "that",
+      "start": 9.6,
+      "end": 9.82
+    },
+    {
+      "word": "curation,",
+      "start": 9.82,
+      "end": 10.46
+    },
+    {
+      "word": "decontamination,",
+      "start": 10.52,
+      "end": 11.44
+    },
+    {
+      "word": "and",
+      "start": 11.52,
+      "end": 11.76
+    },
+    {
+      "word": "evaluation",
+      "start": 11.76,
+      "end": 12.1
+    },
+    {
+      "word": "are",
+      "start": 12.1,
+      "end": 12.62
+    },
+    {
+      "word": "as",
+      "start": 12.62,
+      "end": 12.76
+    },
+    {
+      "word": "important",
+      "start": 12.76,
+      "end": 13.14
+    },
+    {
+      "word": "as",
+      "start": 13.14,
+      "end": 13.38
+    },
+    {
+      "word": "the",
+      "start": 13.38,
+      "end": 13.46
+    },
+    {
+      "word": "training",
+      "start": 13.46,
+      "end": 13.7
+    },
+    {
+      "word": "algorithm.",
+      "start": 13.7,
+      "end": 14.08
+    },
+    {
+      "word": "The",
+      "start": 14.46,
+      "end": 14.82
+    },
+    {
+      "word": "practical",
+      "start": 14.82,
+      "end": 15.08
+    },
+    {
+      "word": "rule",
+      "start": 15.08,
+      "end": 15.32
+    },
+    {
+      "word": "is",
+      "start": 15.32,
+      "end": 15.5
+    },
+    {
+      "word": "simple.",
+      "start": 15.5,
+      "end": 15.78
+    },
+    {
+      "word": "Show",
+      "start": 16.0,
+      "end": 16.48
+    },
+    {
+      "word": "the",
+      "start": 16.48,
+      "end": 16.62
+    },
+    {
+      "word": "model",
+      "start": 16.62,
+      "end": 16.9
+    },
+    {
+      "word": "the",
+      "start": 16.9,
+      "end": 17.02
+    },
+    {
+      "word": "behavior",
+      "start": 17.02,
+      "end": 17.26
+    },
+    {
+      "word": "you",
+      "start": 17.26,
+      "end": 17.5
+    },
+    {
+      "word": "want,",
+      "start": 17.5,
+      "end": 17.82
+    },
+    {
+      "word": "in",
+      "start": 17.92,
+      "end": 18.04
+    },
+    {
+      "word": "the",
+      "start": 18.04,
+      "end": 18.12
+    },
+    {
+      "word": "format",
+      "start": 18.12,
+      "end": 18.42
+    },
+    {
+      "word": "you",
+      "start": 18.42,
+      "end": 18.58
+    },
+    {
+      "word": "want,",
+      "start": 18.58,
+      "end": 18.84
+    },
+    {
+      "word": "with",
+      "start": 18.98,
+      "end": 19.1
+    },
+    {
+      "word": "the",
+      "start": 19.1,
+      "end": 19.22
+    },
+    {
+      "word": "reasoning",
+      "start": 19.22,
+      "end": 19.56
+    },
+    {
+      "word": "you",
+      "start": 19.56,
+      "end": 19.74
+    },
+    {
+      "word": "want",
+      "start": 19.74,
+      "end": 19.9
+    },
+    {
+      "word": "it",
+      "start": 19.9,
+      "end": 20.0
+    },
+    {
+      "word": "to",
+      "start": 20.0,
+      "end": 20.1
+    },
+    {
+      "word": "imitate.",
+      "start": 20.1,
+      "end": 20.34
+    },
+    {
+      "word": "When",
+      "start": 20.7,
+      "end": 21.04
+    },
+    {
+      "word": "those",
+      "start": 21.04,
+      "end": 21.16
+    },
+    {
+      "word": "demonstrations",
+      "start": 21.16,
+      "end": 21.58
+    },
+    {
+      "word": "disagree,",
+      "start": 21.58,
+      "end": 22.04
+    },
+    {
+      "word": "the",
+      "start": 22.4,
+      "end": 22.56
+    },
+    {
+      "word": "model",
+      "start": 22.56,
+      "end": 22.78
+    },
+    {
+      "word": "starts",
+      "start": 22.78,
+      "end": 22.96
+    },
+    {
+      "word": "to",
+      "start": 22.96,
+      "end": 23.2
+    },
+    {
+      "word": "hedge.",
+      "start": 23.2,
+      "end": 23.44
+    },
+    {
+      "word": "If",
+      "start": 23.6,
+      "end": 24.02
+    },
+    {
+      "word": "they",
+      "start": 24.02,
+      "end": 24.1
+    },
+    {
+      "word": "are",
+      "start": 24.1,
+      "end": 24.16
+    },
+    {
+      "word": "shallow,",
+      "start": 24.16,
+      "end": 24.52
+    },
+    {
+      "word": "it",
+      "start": 24.72,
+      "end": 24.88
+    },
+    {
+      "word": "learns",
+      "start": 24.88,
+      "end": 25.08
+    },
+    {
+      "word": "to",
+      "start": 25.08,
+      "end": 25.24
+    },
+    {
+      "word": "sound",
+      "start": 25.24,
+      "end": 25.44
+    },
+    {
+      "word": "confident",
+      "start": 25.44,
+      "end": 25.88
+    },
+    {
+      "word": "without",
+      "start": 25.88,
+      "end": 26.16
+    },
+    {
+      "word": "being",
+      "start": 26.16,
+      "end": 26.38
+    },
+    {
+      "word": "right.",
+      "start": 26.38,
+      "end": 26.66
+    }
+  ]
+}

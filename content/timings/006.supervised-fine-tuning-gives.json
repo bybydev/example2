@@ -1,0 +1,1021 @@
+{
+  "audio": "006.supervised-fine-tuning-gives.mp3",
+  "paragraph": 6,
+  "text": "Supervised fine-tuning gives you a model that can answer. Preference training shapes the answers people actually want. The classic recipe is reinforcement learning from human feedback. You show people two responses and ask which is better. Those rankings train a reward model, a stand-in for human judgment. Then the language model is optimized against that reward, usually with a penalty for drifting too far from its starting point. This is the pipeline behind InstructGPT. It is powerful, but it adds moving parts, and the reward model is only a proxy.",
+  "transcript": "Supervised fine-tuning gives you a model that can answer. Preference training shapes the answers people actually want. The classic recipe is reinforcement learning from human feedback. You show people two responses and ask which is better. Those rankings train a reward model, a stand-in for human judgment. Then, the language model is optimized against that reward, usually with a penalty for drifting too far from its starting point. This is the pipeline behind InstructGPT. It is powerful, but it adds moving parts, and the reward model is only a proxy.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 0
+    }
+  ],
+  "duration": 31.44,
+  "failed_words": 0,
+  "failures": [],
+  "extra_heard": [],
+  "words": [
+    {
+      "word": "Supervised",
+      "start": 0.0,
+      "end": 0.72,
+      "match": "exact"
+    },
+    {
+      "word": "fine-tuning",
+      "start": 0.72,
+      "end": 1.26,
+      "match": "exact"
+    },
+    {
+      "word": "gives",
+      "start": 1.26,
+      "end": 1.5,
+      "match": "exact"
+    },
+    {
+      "word": "you",
+      "start": 1.5,
+      "end": 1.66,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 1.66,
+      "end": 1.74,
+      "match": "exact"
+    },
+    {
+      "word": "model",
+      "start": 1.74,
+      "end": 1.96,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 1.96,
+      "end": 2.1,
+      "match": "exact"
+    },
+    {
+      "word": "can",
+      "start": 2.1,
+      "end": 2.24,
+      "match": "exact"
+    },
+    {
+      "word": "answer.",
+      "start": 2.24,
+      "end": 2.52,
+      "match": "exact"
+    },
+    {
+      "word": "Preference",
+      "start": 2.84,
+      "end": 3.38,
+      "match": "exact"
+    },
+    {
+      "word": "training",
+      "start": 3.38,
+      "end": 3.64,
+      "match": "exact"
+    },
+    {
+      "word": "shapes",
+      "start": 3.64,
+      "end": 3.96,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 3.96,
+      "end": 4.14,
+      "match": "exact"
+    },
+    {
+      "word": "answers",
+      "start": 4.14,
+      "end": 4.4,
+      "match": "exact"
+    },
+    {
+      "word": "people",
+      "start": 4.4,
+      "end": 4.66,
+      "match": "exact"
+    },
+    {
+      "word": "actually",
+      "start": 4.66,
+      "end": 5.02,
+      "match": "exact"
+    },
+    {
+      "word": "want.",
+      "start": 5.02,
+      "end": 5.34,
+      "match": "exact"
+    },
+    {
+      "word": "The",
+      "start": 6.16,
+      "end": 6.7,
+      "match": "exact"
+    },
+    {
+      "word": "classic",
+      "start": 6.7,
+      "end": 7.0,
+      "match": "exact"
+    },
+    {
+      "word": "recipe",
+      "start": 7.0,
+      "end": 7.34,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 7.34,
+      "end": 7.64,
+      "match": "exact"
+    },
+    {
+      "word": "reinforcement",
+      "start": 7.64,
+      "end": 8.02,
+      "match": "exact"
+    },
+    {
+      "word": "learning",
+      "start": 8.02,
+      "end": 8.48,
+      "match": "exact"
+    },
+    {
+      "word": "from",
+      "start": 8.48,
+      "end": 8.78,
+      "match": "exact"
+    },
+    {
+      "word": "human",
+      "start": 8.78,
+      "end": 9.02,
+      "match": "exact"
+    },
+    {
+      "word": "feedback.",
+      "start": 9.02,
+      "end": 9.36,
+      "match": "exact"
+    },
+    {
+      "word": "You",
+      "start": 9.72,
+      "end": 10.26,
+      "match": "exact"
+    },
+    {
+      "word": "show",
+      "start": 10.26,
+      "end": 10.46,
+      "match": "exact"
+    },
+    {
+      "word": "people",
+      "start": 10.46,
+      "end": 10.72,
+      "match": "exact"
+    },
+    {
+      "word": "two",
+      "start": 10.72,
+      "end": 10.92,
+      "match": "exact"
+    },
+    {
+      "word": "responses",
+      "start": 10.92,
+      "end": 11.44,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 11.44,
+      "end": 11.84,
+      "match": "exact"
+    },
+    {
+      "word": "ask",
+      "start": 11.84,
+      "end": 12.12,
+      "match": "exact"
+    },
+    {
+      "word": "which",
+      "start": 12.12,
+      "end": 12.32,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 12.32,
+      "end": 12.42,
+      "match": "exact"
+    },
+    {
+      "word": "better.",
+      "start": 12.42,
+      "end": 12.64,
+      "match": "exact"
+    },
+    {
+      "word": "Those",
+      "start": 13.14,
+      "end": 13.68,
+      "match": "exact"
+    },
+    {
+      "word": "rankings",
+      "start": 13.68,
+      "end": 13.98,
+      "match": "exact"
+    },
+    {
+      "word": "train",
+      "start": 13.98,
+      "end": 14.3,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 14.3,
+      "end": 14.44,
+      "match": "exact"
+    },
+    {
+      "word": "reward",
+      "start": 14.44,
+      "end": 14.64,
+      "match": "exact"
+    },
+    {
+      "word": "model,",
+      "start": 14.64,
+      "end": 14.98,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 15.12,
+      "end": 15.38,
+      "match": "exact"
+    },
+    {
+      "word": "stand-in",
+      "start": 15.38,
+      "end": 15.84,
+      "match": "exact"
+    },
+    {
+      "word": "for",
+      "start": 15.84,
+      "end": 15.98,
+      "match": "exact"
+    },
+    {
+      "word": "human",
+      "start": 15.98,
+      "end": 16.18,
+      "match": "exact"
+    },
+    {
+      "word": "judgment.",
+      "start": 16.18,
+      "end": 16.54,
+      "match": "exact"
+    },
+    {
+      "word": "Then",
+      "start": 17.24,
+      "end": 17.78,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 17.9,
+      "end": 18.2,
+      "match": "exact"
+    },
+    {
+      "word": "language",
+      "start": 18.2,
+      "end": 18.5,
+      "match": "exact"
+    },
+    {
+      "word": "model",
+      "start": 18.5,
+      "end": 18.74,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 18.74,
+      "end": 18.96,
+      "match": "exact"
+    },
+    {
+      "word": "optimized",
+      "start": 18.96,
+      "end": 19.3,
+      "match": "exact"
+    },
+    {
+      "word": "against",
+      "start": 19.3,
+      "end": 19.7,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 19.7,
+      "end": 19.92,
+      "match": "exact"
+    },
+    {
+      "word": "reward,",
+      "start": 19.92,
+      "end": 20.16,
+      "match": "exact"
+    },
+    {
+      "word": "usually",
+      "start": 20.42,
+      "end": 20.82,
+      "match": "exact"
+    },
+    {
+      "word": "with",
+      "start": 20.82,
+      "end": 21.04,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 21.04,
+      "end": 21.1,
+      "match": "exact"
+    },
+    {
+      "word": "penalty",
+      "start": 21.1,
+      "end": 21.38,
+      "match": "exact"
+    },
+    {
+      "word": "for",
+      "start": 21.38,
+      "end": 21.64,
+      "match": "exact"
+    },
+    {
+      "word": "drifting",
+      "start": 21.64,
+      "end": 21.88,
+      "match": "exact"
+    },
+    {
+      "word": "too",
+      "start": 21.88,
+      "end": 22.2,
+      "match": "exact"
+    },
+    {
+      "word": "far",
+      "start": 22.2,
+      "end": 22.48,
+      "match": "exact"
+    },
+    {
+      "word": "from",
+      "start": 22.48,
+      "end": 22.72,
+      "match": "exact"
+    },
+    {
+      "word": "its",
+      "start": 22.72,
+      "end": 22.84,
+      "match": "exact"
+    },
+    {
+      "word": "starting",
+      "start": 22.84,
+      "end": 23.08,
+      "match": "exact"
+    },
+    {
+      "word": "point.",
+      "start": 23.08,
+      "end": 23.38,
+      "match": "exact"
+    },
+    {
+      "word": "This",
+      "start": 23.94,
+      "end": 24.48,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 24.48,
+      "end": 24.64,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 24.64,
+      "end": 24.78,
+      "match": "exact"
+    },
+    {
+      "word": "pipeline",
+      "start": 24.78,
+      "end": 25.08,
+      "match": "exact"
+    },
+    {
+      "word": "behind",
+      "start": 25.08,
+      "end": 25.44,
+      "match": "exact"
+    },
+    {
+      "word": "InstructGPT.",
+      "start": 25.44,
+      "end": 26.42,
+      "match": "exact"
+    },
+    {
+      "word": "It",
+      "start": 26.42,
+      "end": 27.08,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 27.08,
+      "end": 27.24,
+      "match": "exact"
+    },
+    {
+      "word": "powerful,",
+      "start": 27.24,
+      "end": 27.56,
+      "match": "exact"
+    },
+    {
+      "word": "but",
+      "start": 27.78,
+      "end": 28.14,
+      "match": "exact"
+    },
+    {
+      "word": "it",
+      "start": 28.14,
+      "end": 28.24,
+      "match": "exact"
+    },
+    {
+      "word": "adds",
+      "start": 28.24,
+      "end": 28.4,
+      "match": "exact"
+    },
+    {
+      "word": "moving",
+      "start": 28.4,
+      "end": 28.64,
+      "match": "exact"
+    },
+    {
+      "word": "parts,",
+      "start": 28.64,
+      "end": 29.0,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 29.18,
+      "end": 29.38,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 29.38,
+      "end": 29.44,
+      "match": "exact"
+    },
+    {
+      "word": "reward",
+      "start": 29.44,
+      "end": 29.66,
+      "match": "exact"
+    },
+    {
+      "word": "model",
+      "start": 29.66,
+      "end": 29.98,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 29.98,
+      "end": 30.16,
+      "match": "exact"
+    },
+    {
+      "word": "only",
+      "start": 30.16,
+      "end": 30.34,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 30.34,
+      "end": 30.44,
+      "match": "exact"
+    },
+    {
+      "word": "proxy.",
+      "start": 30.44,
+      "end": 30.66,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "Supervised",
+      "start": 0.0,
+      "end": 0.72
+    },
+    {
+      "word": "fine",
+      "start": 0.72,
+      "end": 0.96
+    },
+    {
+      "word": "-tuning",
+      "start": 0.96,
+      "end": 1.26
+    },
+    {
+      "word": "gives",
+      "start": 1.26,
+      "end": 1.5
+    },
+    {
+      "word": "you",
+      "start": 1.5,
+      "end": 1.66
+    },
+    {
+      "word": "a",
+      "start": 1.66,
+      "end": 1.74
+    },
+    {
+      "word": "model",
+      "start": 1.74,
+      "end": 1.96
+    },
+    {
+      "word": "that",
+      "start": 1.96,
+      "end": 2.1
+    },
+    {
+      "word": "can",
+      "start": 2.1,
+      "end": 2.24
+    },
+    {
+      "word": "answer.",
+      "start": 2.24,
+      "end": 2.52
+    },
+    {
+      "word": "Preference",
+      "start": 2.84,
+      "end": 3.38
+    },
+    {
+      "word": "training",
+      "start": 3.38,
+      "end": 3.64
+    },
+    {
+      "word": "shapes",
+      "start": 3.64,
+      "end": 3.96
+    },
+    {
+      "word": "the",
+      "start": 3.96,
+      "end": 4.14
+    },
+    {
+      "word": "answers",
+      "start": 4.14,
+      "end": 4.4
+    },
+    {
+      "word": "people",
+      "start": 4.4,
+      "end": 4.66
+    },
+    {
+      "word": "actually",
+      "start": 4.66,
+      "end": 5.02
+    },
+    {
+      "word": "want.",
+      "start": 5.02,
+      "end": 5.34
+    },
+    {
+      "word": "The",
+      "start": 6.16,
+      "end": 6.7
+    },
+    {
+      "word": "classic",
+      "start": 6.7,
+      "end": 7.0
+    },
+    {
+      "word": "recipe",
+      "start": 7.0,
+      "end": 7.34
+    },
+    {
+      "word": "is",
+      "start": 7.34,
+      "end": 7.64
+    },
+    {
+      "word": "reinforcement",
+      "start": 7.64,
+      "end": 8.02
+    },
+    {
+      "word": "learning",
+      "start": 8.02,
+      "end": 8.48
+    },
+    {
+      "word": "from",
+      "start": 8.48,
+      "end": 8.78
+    },
+    {
+      "word": "human",
+      "start": 8.78,
+      "end": 9.02
+    },
+    {
+      "word": "feedback.",
+      "start": 9.02,
+      "end": 9.36
+    },
+    {
+      "word": "You",
+      "start": 9.72,
+      "end": 10.26
+    },
+    {
+      "word": "show",
+      "start": 10.26,
+      "end": 10.46
+    },
+    {
+      "word": "people",
+      "start": 10.46,
+      "end": 10.72
+    },
+    {
+      "word": "two",
+      "start": 10.72,
+      "end": 10.92
+    },
+    {
+      "word": "responses",
+      "start": 10.92,
+      "end": 11.44
+    },
+    {
+      "word": "and",
+      "start": 11.44,
+      "end": 11.84
+    },
+    {
+      "word": "ask",
+      "start": 11.84,
+      "end": 12.12
+    },
+    {
+      "word": "which",
+      "start": 12.12,
+      "end": 12.32
+    },
+    {
+      "word": "is",
+      "start": 12.32,
+      "end": 12.42
+    },
+    {
+      "word": "better.",
+      "start": 12.42,
+      "end": 12.64
+    },
+    {
+      "word": "Those",
+      "start": 13.14,
+      "end": 13.68
+    },
+    {
+      "word": "rankings",
+      "start": 13.68,
+      "end": 13.98
+    },
+    {
+      "word": "train",
+      "start": 13.98,
+      "end": 14.3
+    },
+    {
+      "word": "a",
+      "start": 14.3,
+      "end": 14.44
+    },
+    {
+      "word": "reward",
+      "start": 14.44,
+      "end": 14.64
+    },
+    {
+      "word": "model,",
+      "start": 14.64,
+      "end": 14.98
+    },
+    {
+      "word": "a",
+      "start": 15.12,
+      "end": 15.38
+    },
+    {
+      "word": "stand",
+      "start": 15.38,
+      "end": 15.64
+    },
+    {
+      "word": "-in",
+      "start": 15.64,
+      "end": 15.84
+    },
+    {
+      "word": "for",
+      "start": 15.84,
+      "end": 15.98
+    },
+    {
+      "word": "human",
+      "start": 15.98,
+      "end": 16.18
+    },
+    {
+      "word": "judgment.",
+      "start": 16.18,
+      "end": 16.54
+    },
+    {
+      "word": "Then,",
+      "start": 17.24,
+      "end": 17.78
+    },
+    {
+      "word": "the",
+      "start": 17.9,
+      "end": 18.2
+    },
+    {
+      "word": "language",
+      "start": 18.2,
+      "end": 18.5
+    },
+    {
+      "word": "model",
+      "start": 18.5,
+      "end": 18.74
+    },
+    {
+      "word": "is",
+      "start": 18.74,
+      "end": 18.96
+    },
+    {
+      "word": "optimized",
+      "start": 18.96,
+      "end": 19.3
+    },
+    {
+      "word": "against",
+      "start": 19.3,
+      "end": 19.7
+    },
+    {
+      "word": "that",
+      "start": 19.7,
+      "end": 19.92
+    },
+    {
+      "word": "reward,",
+      "start": 19.92,
+      "end": 20.16
+    },
+    {
+      "word": "usually",
+      "start": 20.42,
+      "end": 20.82
+    },
+    {
+      "word": "with",
+      "start": 20.82,
+      "end": 21.04
+    },
+    {
+      "word": "a",
+      "start": 21.04,
+      "end": 21.1
+    },
+    {
+      "word": "penalty",
+      "start": 21.1,
+      "end": 21.38
+    },
+    {
+      "word": "for",
+      "start": 21.38,
+      "end": 21.64
+    },
+    {
+      "word": "drifting",
+      "start": 21.64,
+      "end": 21.88
+    },
+    {
+      "word": "too",
+      "start": 21.88,
+      "end": 22.2
+    },
+    {
+      "word": "far",
+      "start": 22.2,
+      "end": 22.48
+    },
+    {
+      "word": "from",
+      "start": 22.48,
+      "end": 22.72
+    },
+    {
+      "word": "its",
+      "start": 22.72,
+      "end": 22.84
+    },
+    {
+      "word": "starting",
+      "start": 22.84,
+      "end": 23.08
+    },
+    {
+      "word": "point.",
+      "start": 23.08,
+      "end": 23.38
+    },
+    {
+      "word": "This",
+      "start": 23.94,
+      "end": 24.48
+    },
+    {
+      "word": "is",
+      "start": 24.48,
+      "end": 24.64
+    },
+    {
+      "word": "the",
+      "start": 24.64,
+      "end": 24.78
+    },
+    {
+      "word": "pipeline",
+      "start": 24.78,
+      "end": 25.08
+    },
+    {
+      "word": "behind",
+      "start": 25.08,
+      "end": 25.44
+    },
+    {
+      "word": "InstructGPT.",
+      "start": 25.44,
+      "end": 26.42
+    },
+    {
+      "word": "It",
+      "start": 26.42,
+      "end": 27.08
+    },
+    {
+      "word": "is",
+      "start": 27.08,
+      "end": 27.24
+    },
+    {
+      "word": "powerful,",
+      "start": 27.24,
+      "end": 27.56
+    },
+    {
+      "word": "but",
+      "start": 27.78,
+      "end": 28.14
+    },
+    {
+      "word": "it",
+      "start": 28.14,
+      "end": 28.24
+    },
+    {
+      "word": "adds",
+      "start": 28.24,
+      "end": 28.4
+    },
+    {
+      "word": "moving",
+      "start": 28.4,
+      "end": 28.64
+    },
+    {
+      "word": "parts,",
+      "start": 28.64,
+      "end": 29.0
+    },
+    {
+      "word": "and",
+      "start": 29.18,
+      "end": 29.38
+    },
+    {
+      "word": "the",
+      "start": 29.38,
+      "end": 29.44
+    },
+    {
+      "word": "reward",
+      "start": 29.44,
+      "end": 29.66
+    },
+    {
+      "word": "model",
+      "start": 29.66,
+      "end": 29.98
+    },
+    {
+      "word": "is",
+      "start": 29.98,
+      "end": 30.16
+    },
+    {
+      "word": "only",
+      "start": 30.16,
+      "end": 30.34
+    },
+    {
+      "word": "a",
+      "start": 30.34,
+      "end": 30.44
+    },
+    {
+      "word": "proxy.",
+      "start": 30.44,
+      "end": 30.66
+    }
+  ]
+}

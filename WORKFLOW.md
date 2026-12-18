@@ -12,14 +12,14 @@ Follow **Steps 0 → 7** in order (**Step 8 is optional** — only run it if the
 
 ## Progress Checklist
 
-- [ ] **Step 0:** Research topic & write concrete video plan (`content/plan.md`) — *AI (Normal: wait for approval; Auto: lock defaults & proceed)*
-- [ ] **Step 1:** Draft storyboard with voiceover & choreography (`content/storyboard.md`) — *Both (Normal: wait for approval; Auto: lint with `doctor --storyboard` & proceed)*
-- [ ] **Step 2:** Configure video (`video.config.json`) & extract TTS-friendly narration (`content/voiceover.md`) — *Both (Normal: wait for approval; Auto: proceed)*
-- [ ] **Step 3:** Sync voiceover, Whisper timings, timeline & SRT (`mycli remotion sync -s tts --keep-session`) — *Both (Normal: ask permission & stop before Step 4; Auto: autonomous verify/rephrase/resync loop up to 4 passes)*
-- [ ] **Step 4:** Implement chapter visuals, diagrams & SFX (`src/chapters/`) + mandatory post-Step-4 audit — *AI (Normal: stop for review; Auto: proceed once audit is clean)*
-- [ ] **Step 5:** Design YouTube thumbnail(s) (`src/Thumbnail.tsx`) & persist title pairings (`content/youtube-metadata.md`) — *Both (Normal: propose & confirm; Auto: implement 3 A/B/C variants & proceed)*
-- [ ] **Step 6:** Finalize YouTube publishing metadata (`content/youtube-metadata.md`) — *Both (Normal: draft & confirm; Auto: finalize & proceed)*
-- [ ] **Step 7:** Run preflight health check (`mycli remotion doctor`) & local commit — *Both (Normal: wait to commit; Auto: commit locally & report summary)*
+- [x] **Step 0:** Research topic & write concrete video plan (`content/plan.md`) — *AI (Normal: wait for approval; Auto: lock defaults & proceed)*
+- [x] **Step 1:** Draft storyboard with voiceover & choreography (`content/storyboard.md`) — *Both (Normal: wait for approval; Auto: lint with `doctor --storyboard` & proceed)*
+- [x] **Step 2:** Configure video (`video.config.json`) & extract TTS-friendly narration (`content/voiceover.md`) — *Both (Normal: wait for approval; Auto: proceed)*
+- [x] **Step 3:** Sync voiceover, Whisper timings, timeline & SRT (`mycli remotion sync -s tts --keep-session`) — *Both (Normal: ask permission & stop before Step 4; Auto: autonomous verify/rephrase/resync loop up to 4 passes)*
+- [x] **Step 4:** Implement chapter visuals, diagrams & SFX (`src/chapters/`) + mandatory post-Step-4 audit — *AI (Normal: stop for review; Auto: proceed once audit is clean)*
+- [x] **Step 5:** Design YouTube thumbnail(s) (`src/Thumbnail.tsx`) & persist title pairings (`content/youtube-metadata.md`) — *Both (Normal: propose & confirm; Auto: implement 3 A/B/C variants & proceed)*
+- [x] **Step 6:** Finalize YouTube publishing metadata (`content/youtube-metadata.md`) — *Both (Normal: draft & confirm; Auto: finalize & proceed)*
+- [x] **Step 7:** Run preflight health check (`mycli remotion doctor`) & local commit — *Both (Normal: wait to commit; Auto: commit locally & report summary)*
 - [ ] **Step 8 *(Optional — only if user explicitly asks)*:** Social launch kit (`content/social-assets.json`, `src/social/shorts/`, `content/social-launch.md`) — *Both*
 
 ---
@@ -41,9 +41,9 @@ Follow **Steps 0 → 7** in order (**Step 8 is optional** — only run it if the
   - *Normal mode:* Save the draft to `content/plan.md`, present a concise summary with rationale, and update `content/plan.md` with any human tweaks before Step 1. *Auto mode:* Lock in the strongest defaults in `content/plan.md` and proceed directly to Step 1.
 - **Output:** Approved/finalized `content/plan.md`.
 - **Pass condition:**
-  - [ ] Topic researched against primary/authoritative sources (no guessed facts or stale benchmarks) with exact URLs recorded in `content/plan.md`.
-  - [ ] Concrete plan with well-reasoned defaults written to `content/plan.md` without a kickoff questionnaire.
-  - [ ] Human approves/adjusts `content/plan.md` to start Step 1 *(Normal mode)*, or Auto mode locks defaults and advances.
+  - [x] Topic researched against primary/authoritative sources (no guessed facts or stale benchmarks) with exact URLs recorded in `content/plan.md`.
+  - [x] Concrete plan with well-reasoned defaults written to `content/plan.md` without a kickoff questionnaire.
+  - [x] Human approves/adjusts `content/plan.md` to start Step 1 *(Normal mode)*, or Auto mode locks defaults and advances.
 
 ### Step 1 — Plan & Write Storyboard
 - **Owner:** Both (AI + Human) — *Normal: wait for explicit human approval before Step 2; Auto: lint with `doctor --storyboard` and proceed*
@@ -54,9 +54,9 @@ Follow **Steps 0 → 7** in order (**Step 8 is optional** — only run it if the
   - Run `mycli remotion doctor --storyboard` and fix reported errors and actionable warnings (optional before human review in Normal mode; mandatory before advancing in Auto mode).
 - **Output:** Approved/linted `content/storyboard.md`.
 - **Pass condition:**
-  - [ ] Every chapter has clear goals, drafted voiceover text per beat, varied full-canvas visual beats with concise spatial choreography, and cue/SFX notes.
-  - [ ] `01-hook` is tight before the brand sting (target 25–45s, `<60s`, checked by `doctor --storyboard`).
-  - [ ] Human explicitly approves `content/storyboard.md` to proceed to Step 2 *(Normal mode)*, or `doctor --storyboard` passes cleanly *(Auto mode)*.
+  - [x] Every chapter has clear goals, drafted voiceover text per beat, varied full-canvas visual beats with concise spatial choreography, and cue/SFX notes.
+  - [x] `01-hook` is tight before the brand sting (target 25–45s, `<60s`, checked by `doctor --storyboard`).
+  - [x] Human explicitly approves `content/storyboard.md` to proceed to Step 2 *(Normal mode)*, or `doctor --storyboard` passes cleanly *(Auto mode)*.
 
 ### Step 2 — Configure Video & Extract TTS-Friendly Narration Script
 - **Owner:** Both (AI + Human) — *Normal: stop and wait for approval before Step 3; Auto: proceed straight to Step 3*
@@ -67,9 +67,9 @@ Follow **Steps 0 → 7** in order (**Step 8 is optional** — only run it if the
   - Optionally add custom chapter assets under `public/assets/<chapter-id>/` or swap `public/music/bg-ambient.mp3`. If using a non-default `--voice` override for Step 3, note its path in `content/plan.md` (or gitignored `work/session-log.md`).
 - **Output:** Updated `video.config.json` and `content/voiceover.md`.
 - **Pass condition:**
-  - [ ] Every chapter in `video.config.json` has a unique kebab-case `id` and contiguous 1-based `paragraphs` with no gaps or overlaps.
-  - [ ] Paragraph count in `content/voiceover.md` matches `video.config.json`, stays aligned with `content/storyboard.md`, and preserves all planned `cueFrame()` words.
-  - [ ] `brandSting` in `video.config.json` matches the storyboard marker (or is explicitly disabled with `"enabled": false`).
+  - [x] Every chapter in `video.config.json` has a unique kebab-case `id` and contiguous 1-based `paragraphs` with no gaps or overlaps.
+  - [x] Paragraph count in `content/voiceover.md` matches `video.config.json`, stays aligned with `content/storyboard.md`, and preserves all planned `cueFrame()` words.
+  - [x] `brandSting` in `video.config.json` matches the storyboard marker (or is explicitly disabled with `"enabled": false`).
 
 ### Step 3 — Sync Voiceover, Whisper Timings, Timeline & SRT
 - **Owner:** Both (AI + Human) — *Normal: ask permission before running `sync` (Colab GPU) and stop before Step 4; Auto: run autonomous sync/verify/rephrase/resync loop (Pass 0 = initial sync + up to 4 resync retries) and proceed once clean*
@@ -88,10 +88,10 @@ Follow **Steps 0 → 7** in order (**Step 8 is optional** — only run it if the
     - **Auto mode:** If any clip fails, stutters (`extra words heard`), drops phrases, has abnormal duration/dead-air outliers, exceeds `60s` in `01-hook` (with `brandSting` enabled), or has no usable nearby `cueFrame()` word, rephrase **only** the affected paragraph(s) in `content/voiceover.md` (keeping `content/storyboard.md` synced and paragraph count unchanged) and re-run `mycli remotion sync -s tts --keep-session`, repeating for up to **4 resync retries** after Pass 0. Proceed directly to Step 4 once clean; stop and escalate if still failing after Pass 4.
 - **Output:** `public/voiceover/*.mp3`, `content/timings/*.json`, `content/timings/alignment_report.txt`, `src/generated/timeline.json`, `content/subtitles.srt`, `content/youtube-chapters.txt`, and updated `work/session-log.md` *(gitignored)*.
 - **Pass condition:**
-  - [ ] Every paragraph in `content/voiceover.md` has a non-empty MP3 and JSON sidecar.
-  - [ ] `content/timings/alignment_report.txt` reports `RESULT: PASS` with no multi-word `extra words heard` TTS stutter loops, abnormal dead-air/speed outliers, or unmapped `cueFrame()` words in `content/timings/*.json`; `src/generated/timeline.json` has `timingSource: "whisper"` for all clips, non-zero `totalFrames`, and `01-hook` actual duration `< 60s` when `brandSting` is enabled after `01-hook`.
-  - [ ] `content/subtitles.srt` and `content/youtube-chapters.txt` are populated.
-  - [ ] Human explicitly confirms synced audio is final and approves moving to Step 4 *(Normal mode)*, or autonomous sync/repair loop passes cleanly *(Auto mode)*.
+  - [x] Every paragraph in `content/voiceover.md` has a non-empty MP3 and JSON sidecar.
+  - [x] `content/timings/alignment_report.txt` reports `RESULT: PASS` with no multi-word `extra words heard` TTS stutter loops, abnormal dead-air/speed outliers, or unmapped `cueFrame()` words in `content/timings/*.json`; `src/generated/timeline.json` has `timingSource: "whisper"` for all clips, non-zero `totalFrames`, and `01-hook` actual duration `< 60s` when `brandSting` is enabled after `01-hook`.
+  - [x] `content/subtitles.srt` and `content/youtube-chapters.txt` are populated.
+  - [x] Human explicitly confirms synced audio is final and approves moving to Step 4 *(Normal mode)*, or autonomous sync/repair loop passes cleanly *(Auto mode)*.
 
 ### Step 4 — Implement Chapter Visuals, Diagrams & SFX (+ Audit)
 - **Owner:** AI — *Normal: stop for human review before Step 5; Auto: proceed to Step 5 once audit is clean*
@@ -103,10 +103,10 @@ Follow **Steps 0 → 7** in order (**Step 8 is optional** — only run it if the
   - **Mandatory Post-Step-4 Audit:** Before moving to Step 5, audit every chapter and beat against `src/generated/timeline.json` and the spoken clips using the full 9-point rubric in [docs/visual-and-motion.md](docs/visual-and-motion.md#4-mandatory-post-step-4-audit-rubric) (pacing, empty screens, layout balance/vertical flow, SVG geometry/safe zones, long static holds, premature spoilers, late/cut-off cues, voiceover sync, and static TypeScript/import/prop/`<Sfx name>` verification). Fix every issue cleanly and log per-chapter audit status/fixes in gitignored `work/session-log.md` before advancing.
 - **Output:** Implemented `src/chapters/<id>/index.tsx` files, updated `src/chapters/index.ts`, and audit notes in `work/session-log.md` *(gitignored)*.
 - **Pass condition:**
-  - [ ] Every chapter in `video.config.json` is mapped in `src/chapters/index.ts` and unused starter folders are removed.
-  - [ ] Animations and `<Sfx>` triggers are anchored via `cueFrame()`/`wordFrame()`, long SFX are trimmed/balanced, and `{ keepAtEnd: true }` is set on each chapter's last beat.
-  - [ ] All hard visual invariants and layout defaults in [docs/visual-and-motion.md](docs/visual-and-motion.md) are satisfied within `1920×1080` safe zones.
-  - [ ] Completed the 9-point Post-Step-4 Audit (including static TypeScript/import/prop/`<Sfx name>` check) across all chapters, fixed every issue cleanly, and recorded audit completion/fixes in `work/session-log.md` before moving to Step 5.
+  - [x] Every chapter in `video.config.json` is mapped in `src/chapters/index.ts` and unused starter folders are removed.
+  - [x] Animations and `<Sfx>` triggers are anchored via `cueFrame()`/`wordFrame()`, long SFX are trimmed/balanced, and `{ keepAtEnd: true }` is set on each chapter's last beat.
+  - [x] All hard visual invariants and layout defaults in [docs/visual-and-motion.md](docs/visual-and-motion.md) are satisfied within `1920×1080` safe zones.
+  - [x] Completed the 9-point Post-Step-4 Audit (including static TypeScript/import/prop/`<Sfx name>` check) across all chapters, fixed every issue cleanly, and recorded audit completion/fixes in `work/session-log.md` before moving to Step 5.
 
 ### Step 5 — Design YouTube Thumbnail(s) & Persist Title Pairings
 - **Owner:** Both (AI + Human) — *Normal: propose & wait for choice, then stop after implementing; Auto: default to 3 variants & proceed*
@@ -121,10 +121,10 @@ Follow **Steps 0 → 7** in order (**Step 8 is optional** — only run it if the
   - **Persist title + thumbnail pairings for Step 6:** Write the chosen primary title, A/B title ideas, and thumbnail variant summaries into the top sections (`Recommended Title`, `Alternative A/B Title Ideas`, `Thumbnails`) of `content/youtube-metadata.md` so Step 6 can resume cleanly from disk. Leave `video.config.json → title` untouched (internal project title), or run `mycli remotion timeline` if you edit `video.config.json` so `timeline.json` stays in sync.
 - **Output:** Updated `src/Thumbnail.tsx` and title/thumbnail sections populated in `content/youtube-metadata.md`.
 - **Pass condition:**
-  - [ ] Primary `Thumbnail` follows the signature left title-keywords + right bespoke illustration layout.
-  - [ ] Every thumbnail variant headline is legible at mobile sizes, matches the channel palette, and uses valid string-literal `EXTRA_THUMBNAILS` entries.
-  - [ ] Bottom-right duration badge zone (`x: 1030..1280, y: 610..720`) is unobstructed on all variants.
-  - [ ] Chosen primary title, A/B title ideas, and thumbnail summaries are persisted in `content/youtube-metadata.md`.
+  - [x] Primary `Thumbnail` follows the signature left title-keywords + right bespoke illustration layout.
+  - [x] Every thumbnail variant headline is legible at mobile sizes, matches the channel palette, and uses valid string-literal `EXTRA_THUMBNAILS` entries.
+  - [x] Bottom-right duration badge zone (`x: 1030..1280, y: 610..720`) is unobstructed on all variants.
+  - [x] Chosen primary title, A/B title ideas, and thumbnail summaries are persisted in `content/youtube-metadata.md`.
 
 ### Step 6 — Finalize YouTube Publishing Metadata
 - **Owner:** Both (AI + Human) — *Normal: draft, ask about links/prompts, and stop; Auto: finalize & proceed*
@@ -134,8 +134,8 @@ Follow **Steps 0 → 7** in order (**Step 8 is optional** — only run it if the
   - *Normal mode:* Ask if the user wants to add or swap any links/prompts and wait for approval before Step 7. *Auto mode:* Finalize directly and proceed to Step 7.
 - **Output:** Publish-ready `content/youtube-metadata.md`.
 - **Pass condition:**
-  - [ ] No `<placeholder>` text remains.
-  - [ ] Chapter timestamps match `content/youtube-chapters.txt` starting at `00:00`, references match `content/plan.md`, and tags stay under 500 characters.
+  - [x] No `<placeholder>` text remains.
+  - [x] Chapter timestamps match `content/youtube-chapters.txt` starting at `00:00`, references match `content/plan.md`, and tags stay under 500 characters.
 
 ### Step 7 — Preflight Health Check (`doctor`) & Commit
 - **Owner:** Both (AI + Human) — *Normal: report clean `doctor` and wait for approval to commit; Auto: commit locally (never `git push`) and deliver final summary*
@@ -149,8 +149,8 @@ Follow **Steps 0 → 7** in order (**Step 8 is optional** — only run it if the
   - *Auto mode:* Present a concise end-to-end summary (drawing from `src/generated/timeline.json` and `work/session-log.md`) covering the final runtime, any Step 3 rephrases (plus a note if `--keep-session` left a warm Colab session), Post-Step-4 audit fixes, thumbnail variants, `doctor` result (including any advisory warnings left intact), and local commit hash.
 - **Output:** Clean `mycli remotion doctor` report and committed workspace.
 - **Pass condition:**
-  - [ ] `mycli remotion doctor` exits with 0 errors and no unresolved actionable warnings (including `Brand sting: ... (in sync)` when enabled).
-  - [ ] All updated source code, config, docs, and generated assets are committed locally (verified via `git status`).
+  - [x] `mycli remotion doctor` exits with 0 errors and no unresolved actionable warnings (including `Brand sting: ... (in sync)` when enabled).
+  - [x] All updated source code, config, docs, and generated assets are committed locally (verified via `git status`).
 
 ### Step 8 — Social Launch Kit *(Optional — Only If Explicitly Requested)*
 - **Owner:** Both (AI + Human) — **do not start unless the user explicitly asks**

@@ -1,0 +1,1175 @@
+{
+  "audio": "009.group-relative-policy.mp3",
+  "paragraph": 9,
+  "text": "Group relative policy optimization, or GRPO, makes this practical. For each prompt, the model samples a group of answers. Each answer gets a score, and the group average becomes the baseline. That removes the need for a separate value network, which cuts memory and compute. In 2025, DeepSeek used this approach to train R1. Their most striking result was R1-Zero, a model trained with pure reinforcement learning, without a supervised reasoning dataset. Long chains of thought emerged on their own, along with behaviors like self-checking and backtracking. The model was not shown how to reason. It was rewarded for getting the answer right.",
+  "transcript": "Group Relative Policy Optimization, or GRPO, makes this practical. For each prompt, the model samples a group of answers. Each answer gets a score, and the group average becomes the baseline. That removes the need for a separate value network, which cuts memory and compute. In 2025, DeepSeq used this approach to train R1. Their most striking result was R10, a model trained with pure reinforcement learning without a supervised reasoning dataset. Long chains of thought emerged on their own, along with with behaviors like self-checking and backtracking. The model was not shown how to reason. It was rewarded for getting the answer right.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 1
+    }
+  ],
+  "duration": 34.68,
+  "failed_words": 1,
+  "failures": [
+    {
+      "index": 47,
+      "word": "DeepSeek",
+      "match": "approx",
+      "heard": "DeepSeq",
+      "start": 16.52
+    }
+  ],
+  "extra_heard": [
+    "with"
+  ],
+  "words": [
+    {
+      "word": "Group",
+      "start": 0.0,
+      "end": 0.28,
+      "match": "exact"
+    },
+    {
+      "word": "relative",
+      "start": 0.28,
+      "end": 0.74,
+      "match": "exact"
+    },
+    {
+      "word": "policy",
+      "start": 0.74,
+      "end": 1.0,
+      "match": "exact"
+    },
+    {
+      "word": "optimization,",
+      "start": 1.0,
+      "end": 1.78,
+      "match": "exact"
+    },
+    {
+      "word": "or",
+      "start": 1.96,
+      "end": 2.24,
+      "match": "exact"
+    },
+    {
+      "word": "GRPO,",
+      "start": 2.24,
+      "end": 2.68,
+      "match": "exact"
+    },
+    {
+      "word": "makes",
+      "start": 2.94,
+      "end": 3.44,
+      "match": "exact"
+    },
+    {
+      "word": "this",
+      "start": 3.44,
+      "end": 3.64,
+      "match": "exact"
+    },
+    {
+      "word": "practical.",
+      "start": 3.64,
+      "end": 4.02,
+      "match": "exact"
+    },
+    {
+      "word": "For",
+      "start": 4.5,
+      "end": 5.02,
+      "match": "exact"
+    },
+    {
+      "word": "each",
+      "start": 5.02,
+      "end": 5.22,
+      "match": "exact"
+    },
+    {
+      "word": "prompt,",
+      "start": 5.22,
+      "end": 5.56,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 5.72,
+      "end": 5.8,
+      "match": "exact"
+    },
+    {
+      "word": "model",
+      "start": 5.8,
+      "end": 6.04,
+      "match": "exact"
+    },
+    {
+      "word": "samples",
+      "start": 6.04,
+      "end": 6.38,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 6.38,
+      "end": 6.56,
+      "match": "exact"
+    },
+    {
+      "word": "group",
+      "start": 6.56,
+      "end": 6.7,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 6.7,
+      "end": 6.82,
+      "match": "exact"
+    },
+    {
+      "word": "answers.",
+      "start": 6.82,
+      "end": 7.1,
+      "match": "exact"
+    },
+    {
+      "word": "Each",
+      "start": 7.38,
+      "end": 7.74,
+      "match": "exact"
+    },
+    {
+      "word": "answer",
+      "start": 7.74,
+      "end": 8.06,
+      "match": "exact"
+    },
+    {
+      "word": "gets",
+      "start": 8.06,
+      "end": 8.3,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 8.3,
+      "end": 8.44,
+      "match": "exact"
+    },
+    {
+      "word": "score,",
+      "start": 8.44,
+      "end": 8.7,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 8.82,
+      "end": 9.14,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 9.14,
+      "end": 9.24,
+      "match": "exact"
+    },
+    {
+      "word": "group",
+      "start": 9.24,
+      "end": 9.36,
+      "match": "exact"
+    },
+    {
+      "word": "average",
+      "start": 9.36,
+      "end": 9.6,
+      "match": "exact"
+    },
+    {
+      "word": "becomes",
+      "start": 9.6,
+      "end": 9.92,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 9.92,
+      "end": 10.16,
+      "match": "exact"
+    },
+    {
+      "word": "baseline.",
+      "start": 10.16,
+      "end": 10.4,
+      "match": "exact"
+    },
+    {
+      "word": "That",
+      "start": 10.7,
+      "end": 11.18,
+      "match": "exact"
+    },
+    {
+      "word": "removes",
+      "start": 11.18,
+      "end": 11.38,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 11.38,
+      "end": 11.58,
+      "match": "exact"
+    },
+    {
+      "word": "need",
+      "start": 11.58,
+      "end": 11.78,
+      "match": "exact"
+    },
+    {
+      "word": "for",
+      "start": 11.78,
+      "end": 11.94,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 11.94,
+      "end": 12.06,
+      "match": "exact"
+    },
+    {
+      "word": "separate",
+      "start": 12.06,
+      "end": 12.3,
+      "match": "exact"
+    },
+    {
+      "word": "value",
+      "start": 12.3,
+      "end": 12.58,
+      "match": "exact"
+    },
+    {
+      "word": "network,",
+      "start": 12.58,
+      "end": 12.9,
+      "match": "exact"
+    },
+    {
+      "word": "which",
+      "start": 13.14,
+      "end": 13.36,
+      "match": "exact"
+    },
+    {
+      "word": "cuts",
+      "start": 13.36,
+      "end": 13.52,
+      "match": "exact"
+    },
+    {
+      "word": "memory",
+      "start": 13.52,
+      "end": 13.82,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 13.82,
+      "end": 14.06,
+      "match": "exact"
+    },
+    {
+      "word": "compute.",
+      "start": 14.06,
+      "end": 14.32,
+      "match": "exact"
+    },
+    {
+      "word": "In",
+      "start": 15.0,
+      "end": 15.52,
+      "match": "exact"
+    },
+    {
+      "word": "2025,",
+      "start": 15.52,
+      "end": 16.0,
+      "match": "exact"
+    },
+    {
+      "word": "DeepSeek",
+      "start": 16.52,
+      "end": 17.06,
+      "match": "approx",
+      "heard": "DeepSeq"
+    },
+    {
+      "word": "used",
+      "start": 17.06,
+      "end": 17.24,
+      "match": "exact"
+    },
+    {
+      "word": "this",
+      "start": 17.24,
+      "end": 17.5,
+      "match": "exact"
+    },
+    {
+      "word": "approach",
+      "start": 17.5,
+      "end": 17.74,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 17.74,
+      "end": 18.02,
+      "match": "exact"
+    },
+    {
+      "word": "train",
+      "start": 18.02,
+      "end": 18.24,
+      "match": "exact"
+    },
+    {
+      "word": "R1.",
+      "start": 18.24,
+      "end": 18.58,
+      "match": "exact"
+    },
+    {
+      "word": "Their",
+      "start": 18.86,
+      "end": 19.38,
+      "match": "exact"
+    },
+    {
+      "word": "most",
+      "start": 19.38,
+      "end": 19.52,
+      "match": "exact"
+    },
+    {
+      "word": "striking",
+      "start": 19.52,
+      "end": 19.78,
+      "match": "exact"
+    },
+    {
+      "word": "result",
+      "start": 19.78,
+      "end": 20.04,
+      "match": "exact"
+    },
+    {
+      "word": "was",
+      "start": 20.04,
+      "end": 20.42,
+      "match": "exact"
+    },
+    {
+      "word": "R1-Zero,",
+      "start": 20.42,
+      "end": 20.92,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 21.26,
+      "end": 21.58,
+      "match": "exact"
+    },
+    {
+      "word": "model",
+      "start": 21.58,
+      "end": 21.8,
+      "match": "exact"
+    },
+    {
+      "word": "trained",
+      "start": 21.8,
+      "end": 22.1,
+      "match": "exact"
+    },
+    {
+      "word": "with",
+      "start": 22.1,
+      "end": 22.3,
+      "match": "exact"
+    },
+    {
+      "word": "pure",
+      "start": 22.3,
+      "end": 22.54,
+      "match": "exact"
+    },
+    {
+      "word": "reinforcement",
+      "start": 22.54,
+      "end": 22.88,
+      "match": "exact"
+    },
+    {
+      "word": "learning,",
+      "start": 22.88,
+      "end": 23.28,
+      "match": "exact"
+    },
+    {
+      "word": "without",
+      "start": 23.28,
+      "end": 23.68,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 23.68,
+      "end": 23.84,
+      "match": "exact"
+    },
+    {
+      "word": "supervised",
+      "start": 23.84,
+      "end": 24.18,
+      "match": "exact"
+    },
+    {
+      "word": "reasoning",
+      "start": 24.18,
+      "end": 24.5,
+      "match": "exact"
+    },
+    {
+      "word": "dataset.",
+      "start": 24.5,
+      "end": 24.9,
+      "match": "exact"
+    },
+    {
+      "word": "Long",
+      "start": 25.4,
+      "end": 25.92,
+      "match": "exact"
+    },
+    {
+      "word": "chains",
+      "start": 25.92,
+      "end": 26.16,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 26.16,
+      "end": 26.36,
+      "match": "exact"
+    },
+    {
+      "word": "thought",
+      "start": 26.36,
+      "end": 26.58,
+      "match": "exact"
+    },
+    {
+      "word": "emerged",
+      "start": 26.58,
+      "end": 26.86,
+      "match": "exact"
+    },
+    {
+      "word": "on",
+      "start": 26.86,
+      "end": 27.12,
+      "match": "exact"
+    },
+    {
+      "word": "their",
+      "start": 27.12,
+      "end": 27.24,
+      "match": "exact"
+    },
+    {
+      "word": "own,",
+      "start": 27.24,
+      "end": 27.52,
+      "match": "exact"
+    },
+    {
+      "word": "along",
+      "start": 27.6,
+      "end": 27.96,
+      "match": "exact"
+    },
+    {
+      "word": "with",
+      "start": 27.96,
+      "end": 28.18,
+      "match": "exact"
+    },
+    {
+      "word": "behaviors",
+      "start": 28.26,
+      "end": 28.46,
+      "match": "exact"
+    },
+    {
+      "word": "like",
+      "start": 28.46,
+      "end": 28.76,
+      "match": "exact"
+    },
+    {
+      "word": "self-checking",
+      "start": 28.76,
+      "end": 29.42,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 29.42,
+      "end": 29.58,
+      "match": "exact"
+    },
+    {
+      "word": "backtracking.",
+      "start": 29.58,
+      "end": 30.1,
+      "match": "exact"
+    },
+    {
+      "word": "The",
+      "start": 30.58,
+      "end": 30.96,
+      "match": "exact"
+    },
+    {
+      "word": "model",
+      "start": 30.96,
+      "end": 31.2,
+      "match": "exact"
+    },
+    {
+      "word": "was",
+      "start": 31.2,
+      "end": 31.32,
+      "match": "exact"
+    },
+    {
+      "word": "not",
+      "start": 31.32,
+      "end": 31.48,
+      "match": "exact"
+    },
+    {
+      "word": "shown",
+      "start": 31.48,
+      "end": 31.66,
+      "match": "exact"
+    },
+    {
+      "word": "how",
+      "start": 31.66,
+      "end": 31.8,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 31.8,
+      "end": 31.9,
+      "match": "exact"
+    },
+    {
+      "word": "reason.",
+      "start": 31.9,
+      "end": 32.12,
+      "match": "exact"
+    },
+    {
+      "word": "It",
+      "start": 32.3,
+      "end": 32.68,
+      "match": "exact"
+    },
+    {
+      "word": "was",
+      "start": 32.68,
+      "end": 32.78,
+      "match": "exact"
+    },
+    {
+      "word": "rewarded",
+      "start": 32.78,
+      "end": 33.06,
+      "match": "exact"
+    },
+    {
+      "word": "for",
+      "start": 33.06,
+      "end": 33.28,
+      "match": "exact"
+    },
+    {
+      "word": "getting",
+      "start": 33.28,
+      "end": 33.46,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 33.46,
+      "end": 33.64,
+      "match": "exact"
+    },
+    {
+      "word": "answer",
+      "start": 33.64,
+      "end": 33.82,
+      "match": "exact"
+    },
+    {
+      "word": "right.",
+      "start": 33.82,
+      "end": 34.04,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "Group",
+      "start": 0.0,
+      "end": 0.28
+    },
+    {
+      "word": "Relative",
+      "start": 0.28,
+      "end": 0.74
+    },
+    {
+      "word": "Policy",
+      "start": 0.74,
+      "end": 1.0
+    },
+    {
+      "word": "Optimization,",
+      "start": 1.0,
+      "end": 1.78
+    },
+    {
+      "word": "or",
+      "start": 1.96,
+      "end": 2.24
+    },
+    {
+      "word": "GRPO,",
+      "start": 2.24,
+      "end": 2.68
+    },
+    {
+      "word": "makes",
+      "start": 2.94,
+      "end": 3.44
+    },
+    {
+      "word": "this",
+      "start": 3.44,
+      "end": 3.64
+    },
+    {
+      "word": "practical.",
+      "start": 3.64,
+      "end": 4.02
+    },
+    {
+      "word": "For",
+      "start": 4.5,
+      "end": 5.02
+    },
+    {
+      "word": "each",
+      "start": 5.02,
+      "end": 5.22
+    },
+    {
+      "word": "prompt,",
+      "start": 5.22,
+      "end": 5.56
+    },
+    {
+      "word": "the",
+      "start": 5.72,
+      "end": 5.8
+    },
+    {
+      "word": "model",
+      "start": 5.8,
+      "end": 6.04
+    },
+    {
+      "word": "samples",
+      "start": 6.04,
+      "end": 6.38
+    },
+    {
+      "word": "a",
+      "start": 6.38,
+      "end": 6.56
+    },
+    {
+      "word": "group",
+      "start": 6.56,
+      "end": 6.7
+    },
+    {
+      "word": "of",
+      "start": 6.7,
+      "end": 6.82
+    },
+    {
+      "word": "answers.",
+      "start": 6.82,
+      "end": 7.1
+    },
+    {
+      "word": "Each",
+      "start": 7.38,
+      "end": 7.74
+    },
+    {
+      "word": "answer",
+      "start": 7.74,
+      "end": 8.06
+    },
+    {
+      "word": "gets",
+      "start": 8.06,
+      "end": 8.3
+    },
+    {
+      "word": "a",
+      "start": 8.3,
+      "end": 8.44
+    },
+    {
+      "word": "score,",
+      "start": 8.44,
+      "end": 8.7
+    },
+    {
+      "word": "and",
+      "start": 8.82,
+      "end": 9.14
+    },
+    {
+      "word": "the",
+      "start": 9.14,
+      "end": 9.24
+    },
+    {
+      "word": "group",
+      "start": 9.24,
+      "end": 9.36
+    },
+    {
+      "word": "average",
+      "start": 9.36,
+      "end": 9.6
+    },
+    {
+      "word": "becomes",
+      "start": 9.6,
+      "end": 9.92
+    },
+    {
+      "word": "the",
+      "start": 9.92,
+      "end": 10.16
+    },
+    {
+      "word": "baseline.",
+      "start": 10.16,
+      "end": 10.4
+    },
+    {
+      "word": "That",
+      "start": 10.7,
+      "end": 11.18
+    },
+    {
+      "word": "removes",
+      "start": 11.18,
+      "end": 11.38
+    },
+    {
+      "word": "the",
+      "start": 11.38,
+      "end": 11.58
+    },
+    {
+      "word": "need",
+      "start": 11.58,
+      "end": 11.78
+    },
+    {
+      "word": "for",
+      "start": 11.78,
+      "end": 11.94
+    },
+    {
+      "word": "a",
+      "start": 11.94,
+      "end": 12.06
+    },
+    {
+      "word": "separate",
+      "start": 12.06,
+      "end": 12.3
+    },
+    {
+      "word": "value",
+      "start": 12.3,
+      "end": 12.58
+    },
+    {
+      "word": "network,",
+      "start": 12.58,
+      "end": 12.9
+    },
+    {
+      "word": "which",
+      "start": 13.14,
+      "end": 13.36
+    },
+    {
+      "word": "cuts",
+      "start": 13.36,
+      "end": 13.52
+    },
+    {
+      "word": "memory",
+      "start": 13.52,
+      "end": 13.82
+    },
+    {
+      "word": "and",
+      "start": 13.82,
+      "end": 14.06
+    },
+    {
+      "word": "compute.",
+      "start": 14.06,
+      "end": 14.32
+    },
+    {
+      "word": "In",
+      "start": 15.0,
+      "end": 15.52
+    },
+    {
+      "word": "2025,",
+      "start": 15.52,
+      "end": 16.0
+    },
+    {
+      "word": "DeepSeq",
+      "start": 16.52,
+      "end": 17.06
+    },
+    {
+      "word": "used",
+      "start": 17.06,
+      "end": 17.24
+    },
+    {
+      "word": "this",
+      "start": 17.24,
+      "end": 17.5
+    },
+    {
+      "word": "approach",
+      "start": 17.5,
+      "end": 17.74
+    },
+    {
+      "word": "to",
+      "start": 17.74,
+      "end": 18.02
+    },
+    {
+      "word": "train",
+      "start": 18.02,
+      "end": 18.24
+    },
+    {
+      "word": "R1.",
+      "start": 18.24,
+      "end": 18.58
+    },
+    {
+      "word": "Their",
+      "start": 18.86,
+      "end": 19.38
+    },
+    {
+      "word": "most",
+      "start": 19.38,
+      "end": 19.52
+    },
+    {
+      "word": "striking",
+      "start": 19.52,
+      "end": 19.78
+    },
+    {
+      "word": "result",
+      "start": 19.78,
+      "end": 20.04
+    },
+    {
+      "word": "was",
+      "start": 20.04,
+      "end": 20.42
+    },
+    {
+      "word": "R10,",
+      "start": 20.42,
+      "end": 20.92
+    },
+    {
+      "word": "a",
+      "start": 21.26,
+      "end": 21.58
+    },
+    {
+      "word": "model",
+      "start": 21.58,
+      "end": 21.8
+    },
+    {
+      "word": "trained",
+      "start": 21.8,
+      "end": 22.1
+    },
+    {
+      "word": "with",
+      "start": 22.1,
+      "end": 22.3
+    },
+    {
+      "word": "pure",
+      "start": 22.3,
+      "end": 22.54
+    },
+    {
+      "word": "reinforcement",
+      "start": 22.54,
+      "end": 22.88
+    },
+    {
+      "word": "learning",
+      "start": 22.88,
+      "end": 23.28
+    },
+    {
+      "word": "without",
+      "start": 23.28,
+      "end": 23.68
+    },
+    {
+      "word": "a",
+      "start": 23.68,
+      "end": 23.84
+    },
+    {
+      "word": "supervised",
+      "start": 23.84,
+      "end": 24.18
+    },
+    {
+      "word": "reasoning",
+      "start": 24.18,
+      "end": 24.5
+    },
+    {
+      "word": "dataset.",
+      "start": 24.5,
+      "end": 24.9
+    },
+    {
+      "word": "Long",
+      "start": 25.4,
+      "end": 25.92
+    },
+    {
+      "word": "chains",
+      "start": 25.92,
+      "end": 26.16
+    },
+    {
+      "word": "of",
+      "start": 26.16,
+      "end": 26.36
+    },
+    {
+      "word": "thought",
+      "start": 26.36,
+      "end": 26.58
+    },
+    {
+      "word": "emerged",
+      "start": 26.58,
+      "end": 26.86
+    },
+    {
+      "word": "on",
+      "start": 26.86,
+      "end": 27.12
+    },
+    {
+      "word": "their",
+      "start": 27.12,
+      "end": 27.24
+    },
+    {
+      "word": "own,",
+      "start": 27.24,
+      "end": 27.52
+    },
+    {
+      "word": "along",
+      "start": 27.6,
+      "end": 27.96
+    },
+    {
+      "word": "with",
+      "start": 27.96,
+      "end": 28.18
+    },
+    {
+      "word": "with",
+      "start": 28.18,
+      "end": 28.26
+    },
+    {
+      "word": "behaviors",
+      "start": 28.26,
+      "end": 28.46
+    },
+    {
+      "word": "like",
+      "start": 28.46,
+      "end": 28.76
+    },
+    {
+      "word": "self",
+      "start": 28.76,
+      "end": 29.02
+    },
+    {
+      "word": "-checking",
+      "start": 29.02,
+      "end": 29.42
+    },
+    {
+      "word": "and",
+      "start": 29.42,
+      "end": 29.58
+    },
+    {
+      "word": "backtracking.",
+      "start": 29.58,
+      "end": 30.1
+    },
+    {
+      "word": "The",
+      "start": 30.58,
+      "end": 30.96
+    },
+    {
+      "word": "model",
+      "start": 30.96,
+      "end": 31.2
+    },
+    {
+      "word": "was",
+      "start": 31.2,
+      "end": 31.32
+    },
+    {
+      "word": "not",
+      "start": 31.32,
+      "end": 31.48
+    },
+    {
+      "word": "shown",
+      "start": 31.48,
+      "end": 31.66
+    },
+    {
+      "word": "how",
+      "start": 31.66,
+      "end": 31.8
+    },
+    {
+      "word": "to",
+      "start": 31.8,
+      "end": 31.9
+    },
+    {
+      "word": "reason.",
+      "start": 31.9,
+      "end": 32.12
+    },
+    {
+      "word": "It",
+      "start": 32.3,
+      "end": 32.68
+    },
+    {
+      "word": "was",
+      "start": 32.68,
+      "end": 32.78
+    },
+    {
+      "word": "rewarded",
+      "start": 32.78,
+      "end": 33.06
+    },
+    {
+      "word": "for",
+      "start": 33.06,
+      "end": 33.28
+    },
+    {
+      "word": "getting",
+      "start": 33.28,
+      "end": 33.46
+    },
+    {
+      "word": "the",
+      "start": 33.46,
+      "end": 33.64
+    },
+    {
+      "word": "answer",
+      "start": 33.64,
+      "end": 33.82
+    },
+    {
+      "word": "right.",
+      "start": 33.82,
+      "end": 34.04
+    }
+  ]
+}

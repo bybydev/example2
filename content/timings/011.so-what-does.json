@@ -1,0 +1,944 @@
+{
+  "audio": "011.so-what-does.mp3",
+  "paragraph": 11,
+  "text": "So what does a modern post-training recipe look like? Start with a strong base model. Run supervised fine-tuning on a small, clean set of demonstrations. Add preference optimization to shape tone and judgment. Then, if the task has a verifier, run reinforcement learning at scale. Evaluate after every stage, because each stage can fix one behavior and break another. And keep the data flywheel turning. The best models are not built in one shot. They are measured, corrected, and retrained in a loop.",
+  "transcript": "So what does a modern post-training recipe look like? Start with a strong base model. Run supervised fine-tuning on a small, clean set of demonstrations. Add preference optimization to shape, tone, and judgment. Then, if the task has a verifier, run reinforcement learning at scale. Evaluate after every stage, because each stage can fix one behavior and break another. And keep the data flywheel-turning. The best models are not built in one shot. They are measured, corrected, and retrained in a loop.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 0
+    }
+  ],
+  "duration": 26.36,
+  "failed_words": 0,
+  "failures": [],
+  "extra_heard": [],
+  "words": [
+    {
+      "word": "So",
+      "start": 0.0,
+      "end": 0.3,
+      "match": "exact"
+    },
+    {
+      "word": "what",
+      "start": 0.3,
+      "end": 0.42,
+      "match": "exact"
+    },
+    {
+      "word": "does",
+      "start": 0.42,
+      "end": 0.58,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 0.58,
+      "end": 0.68,
+      "match": "exact"
+    },
+    {
+      "word": "modern",
+      "start": 0.68,
+      "end": 0.98,
+      "match": "exact"
+    },
+    {
+      "word": "post-training",
+      "start": 0.98,
+      "end": 1.52,
+      "match": "exact"
+    },
+    {
+      "word": "recipe",
+      "start": 1.52,
+      "end": 1.72,
+      "match": "exact"
+    },
+    {
+      "word": "look",
+      "start": 1.72,
+      "end": 2.06,
+      "match": "exact"
+    },
+    {
+      "word": "like?",
+      "start": 2.06,
+      "end": 2.32,
+      "match": "exact"
+    },
+    {
+      "word": "Start",
+      "start": 2.64,
+      "end": 3.12,
+      "match": "exact"
+    },
+    {
+      "word": "with",
+      "start": 3.12,
+      "end": 3.34,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 3.34,
+      "end": 3.4,
+      "match": "exact"
+    },
+    {
+      "word": "strong",
+      "start": 3.4,
+      "end": 3.62,
+      "match": "exact"
+    },
+    {
+      "word": "base",
+      "start": 3.62,
+      "end": 3.8,
+      "match": "exact"
+    },
+    {
+      "word": "model.",
+      "start": 3.8,
+      "end": 4.08,
+      "match": "exact"
+    },
+    {
+      "word": "Run",
+      "start": 4.26,
+      "end": 4.58,
+      "match": "exact"
+    },
+    {
+      "word": "supervised",
+      "start": 4.58,
+      "end": 5.06,
+      "match": "exact"
+    },
+    {
+      "word": "fine-tuning",
+      "start": 5.06,
+      "end": 5.84,
+      "match": "exact"
+    },
+    {
+      "word": "on",
+      "start": 5.84,
+      "end": 5.98,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 5.98,
+      "end": 6.08,
+      "match": "exact"
+    },
+    {
+      "word": "small,",
+      "start": 6.08,
+      "end": 6.32,
+      "match": "exact"
+    },
+    {
+      "word": "clean",
+      "start": 6.42,
+      "end": 6.58,
+      "match": "exact"
+    },
+    {
+      "word": "set",
+      "start": 6.58,
+      "end": 6.88,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 6.88,
+      "end": 7.0,
+      "match": "exact"
+    },
+    {
+      "word": "demonstrations.",
+      "start": 7.0,
+      "end": 7.36,
+      "match": "exact"
+    },
+    {
+      "word": "Add",
+      "start": 7.94,
+      "end": 8.42,
+      "match": "exact"
+    },
+    {
+      "word": "preference",
+      "start": 8.42,
+      "end": 8.78,
+      "match": "exact"
+    },
+    {
+      "word": "optimization",
+      "start": 8.78,
+      "end": 9.16,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 9.16,
+      "end": 9.64,
+      "match": "exact"
+    },
+    {
+      "word": "shape",
+      "start": 9.64,
+      "end": 9.88,
+      "match": "exact"
+    },
+    {
+      "word": "tone",
+      "start": 9.88,
+      "end": 10.1,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 10.14,
+      "end": 10.26,
+      "match": "exact"
+    },
+    {
+      "word": "judgment.",
+      "start": 10.26,
+      "end": 10.48,
+      "match": "exact"
+    },
+    {
+      "word": "Then,",
+      "start": 11.0,
+      "end": 11.48,
+      "match": "exact"
+    },
+    {
+      "word": "if",
+      "start": 11.58,
+      "end": 11.8,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 11.8,
+      "end": 11.88,
+      "match": "exact"
+    },
+    {
+      "word": "task",
+      "start": 11.88,
+      "end": 12.12,
+      "match": "exact"
+    },
+    {
+      "word": "has",
+      "start": 12.12,
+      "end": 12.24,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 12.24,
+      "end": 12.32,
+      "match": "exact"
+    },
+    {
+      "word": "verifier,",
+      "start": 12.32,
+      "end": 12.66,
+      "match": "exact"
+    },
+    {
+      "word": "run",
+      "start": 12.9,
+      "end": 13.32,
+      "match": "exact"
+    },
+    {
+      "word": "reinforcement",
+      "start": 13.32,
+      "end": 13.68,
+      "match": "exact"
+    },
+    {
+      "word": "learning",
+      "start": 13.68,
+      "end": 14.1,
+      "match": "exact"
+    },
+    {
+      "word": "at",
+      "start": 14.1,
+      "end": 14.28,
+      "match": "exact"
+    },
+    {
+      "word": "scale.",
+      "start": 14.28,
+      "end": 14.5,
+      "match": "exact"
+    },
+    {
+      "word": "Evaluate",
+      "start": 15.7,
+      "end": 16.18,
+      "match": "exact"
+    },
+    {
+      "word": "after",
+      "start": 16.18,
+      "end": 16.4,
+      "match": "exact"
+    },
+    {
+      "word": "every",
+      "start": 16.4,
+      "end": 16.68,
+      "match": "exact"
+    },
+    {
+      "word": "stage,",
+      "start": 16.68,
+      "end": 17.06,
+      "match": "exact"
+    },
+    {
+      "word": "because",
+      "start": 17.16,
+      "end": 17.44,
+      "match": "exact"
+    },
+    {
+      "word": "each",
+      "start": 17.44,
+      "end": 17.66,
+      "match": "exact"
+    },
+    {
+      "word": "stage",
+      "start": 17.66,
+      "end": 17.96,
+      "match": "exact"
+    },
+    {
+      "word": "can",
+      "start": 17.96,
+      "end": 18.16,
+      "match": "exact"
+    },
+    {
+      "word": "fix",
+      "start": 18.16,
+      "end": 18.38,
+      "match": "exact"
+    },
+    {
+      "word": "one",
+      "start": 18.38,
+      "end": 18.54,
+      "match": "exact"
+    },
+    {
+      "word": "behavior",
+      "start": 18.54,
+      "end": 18.9,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 18.9,
+      "end": 19.16,
+      "match": "exact"
+    },
+    {
+      "word": "break",
+      "start": 19.16,
+      "end": 19.3,
+      "match": "exact"
+    },
+    {
+      "word": "another.",
+      "start": 19.3,
+      "end": 19.54,
+      "match": "exact"
+    },
+    {
+      "word": "And",
+      "start": 19.8,
+      "end": 20.28,
+      "match": "exact"
+    },
+    {
+      "word": "keep",
+      "start": 20.28,
+      "end": 20.42,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 20.42,
+      "end": 20.58,
+      "match": "exact"
+    },
+    {
+      "word": "data",
+      "start": 20.58,
+      "end": 20.74,
+      "match": "exact"
+    },
+    {
+      "word": "flywheel",
+      "start": 20.74,
+      "end": 21.14,
+      "match": "exact"
+    },
+    {
+      "word": "turning.",
+      "start": 21.14,
+      "end": 21.44,
+      "match": "exact"
+    },
+    {
+      "word": "The",
+      "start": 21.72,
+      "end": 22.2,
+      "match": "exact"
+    },
+    {
+      "word": "best",
+      "start": 22.2,
+      "end": 22.32,
+      "match": "exact"
+    },
+    {
+      "word": "models",
+      "start": 22.32,
+      "end": 22.62,
+      "match": "exact"
+    },
+    {
+      "word": "are",
+      "start": 22.62,
+      "end": 22.76,
+      "match": "exact"
+    },
+    {
+      "word": "not",
+      "start": 22.76,
+      "end": 22.9,
+      "match": "exact"
+    },
+    {
+      "word": "built",
+      "start": 22.9,
+      "end": 23.14,
+      "match": "exact"
+    },
+    {
+      "word": "in",
+      "start": 23.14,
+      "end": 23.32,
+      "match": "exact"
+    },
+    {
+      "word": "one",
+      "start": 23.32,
+      "end": 23.48,
+      "match": "exact"
+    },
+    {
+      "word": "shot.",
+      "start": 23.48,
+      "end": 23.72,
+      "match": "exact"
+    },
+    {
+      "word": "They",
+      "start": 23.84,
+      "end": 24.04,
+      "match": "exact"
+    },
+    {
+      "word": "are",
+      "start": 24.04,
+      "end": 24.12,
+      "match": "exact"
+    },
+    {
+      "word": "measured,",
+      "start": 24.12,
+      "end": 24.42,
+      "match": "exact"
+    },
+    {
+      "word": "corrected,",
+      "start": 24.56,
+      "end": 24.82,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 25.06,
+      "end": 25.22,
+      "match": "exact"
+    },
+    {
+      "word": "retrained",
+      "start": 25.22,
+      "end": 25.64,
+      "match": "exact"
+    },
+    {
+      "word": "in",
+      "start": 25.64,
+      "end": 25.82,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 25.82,
+      "end": 25.88,
+      "match": "exact"
+    },
+    {
+      "word": "loop.",
+      "start": 25.88,
+      "end": 26.04,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "So",
+      "start": 0.0,
+      "end": 0.3
+    },
+    {
+      "word": "what",
+      "start": 0.3,
+      "end": 0.42
+    },
+    {
+      "word": "does",
+      "start": 0.42,
+      "end": 0.58
+    },
+    {
+      "word": "a",
+      "start": 0.58,
+      "end": 0.68
+    },
+    {
+      "word": "modern",
+      "start": 0.68,
+      "end": 0.98
+    },
+    {
+      "word": "post",
+      "start": 0.98,
+      "end": 1.2
+    },
+    {
+      "word": "-training",
+      "start": 1.2,
+      "end": 1.52
+    },
+    {
+      "word": "recipe",
+      "start": 1.52,
+      "end": 1.72
+    },
+    {
+      "word": "look",
+      "start": 1.72,
+      "end": 2.06
+    },
+    {
+      "word": "like?",
+      "start": 2.06,
+      "end": 2.32
+    },
+    {
+      "word": "Start",
+      "start": 2.64,
+      "end": 3.12
+    },
+    {
+      "word": "with",
+      "start": 3.12,
+      "end": 3.34
+    },
+    {
+      "word": "a",
+      "start": 3.34,
+      "end": 3.4
+    },
+    {
+      "word": "strong",
+      "start": 3.4,
+      "end": 3.62
+    },
+    {
+      "word": "base",
+      "start": 3.62,
+      "end": 3.8
+    },
+    {
+      "word": "model.",
+      "start": 3.8,
+      "end": 4.08
+    },
+    {
+      "word": "Run",
+      "start": 4.26,
+      "end": 4.58
+    },
+    {
+      "word": "supervised",
+      "start": 4.58,
+      "end": 5.06
+    },
+    {
+      "word": "fine",
+      "start": 5.06,
+      "end": 5.44
+    },
+    {
+      "word": "-tuning",
+      "start": 5.44,
+      "end": 5.84
+    },
+    {
+      "word": "on",
+      "start": 5.84,
+      "end": 5.98
+    },
+    {
+      "word": "a",
+      "start": 5.98,
+      "end": 6.08
+    },
+    {
+      "word": "small,",
+      "start": 6.08,
+      "end": 6.32
+    },
+    {
+      "word": "clean",
+      "start": 6.42,
+      "end": 6.58
+    },
+    {
+      "word": "set",
+      "start": 6.58,
+      "end": 6.88
+    },
+    {
+      "word": "of",
+      "start": 6.88,
+      "end": 7.0
+    },
+    {
+      "word": "demonstrations.",
+      "start": 7.0,
+      "end": 7.36
+    },
+    {
+      "word": "Add",
+      "start": 7.94,
+      "end": 8.42
+    },
+    {
+      "word": "preference",
+      "start": 8.42,
+      "end": 8.78
+    },
+    {
+      "word": "optimization",
+      "start": 8.78,
+      "end": 9.16
+    },
+    {
+      "word": "to",
+      "start": 9.16,
+      "end": 9.64
+    },
+    {
+      "word": "shape,",
+      "start": 9.64,
+      "end": 9.88
+    },
+    {
+      "word": "tone,",
+      "start": 9.88,
+      "end": 10.1
+    },
+    {
+      "word": "and",
+      "start": 10.14,
+      "end": 10.26
+    },
+    {
+      "word": "judgment.",
+      "start": 10.26,
+      "end": 10.48
+    },
+    {
+      "word": "Then,",
+      "start": 11.0,
+      "end": 11.48
+    },
+    {
+      "word": "if",
+      "start": 11.58,
+      "end": 11.8
+    },
+    {
+      "word": "the",
+      "start": 11.8,
+      "end": 11.88
+    },
+    {
+      "word": "task",
+      "start": 11.88,
+      "end": 12.12
+    },
+    {
+      "word": "has",
+      "start": 12.12,
+      "end": 12.24
+    },
+    {
+      "word": "a",
+      "start": 12.24,
+      "end": 12.32
+    },
+    {
+      "word": "verifier,",
+      "start": 12.32,
+      "end": 12.66
+    },
+    {
+      "word": "run",
+      "start": 12.9,
+      "end": 13.32
+    },
+    {
+      "word": "reinforcement",
+      "start": 13.32,
+      "end": 13.68
+    },
+    {
+      "word": "learning",
+      "start": 13.68,
+      "end": 14.1
+    },
+    {
+      "word": "at",
+      "start": 14.1,
+      "end": 14.28
+    },
+    {
+      "word": "scale.",
+      "start": 14.28,
+      "end": 14.5
+    },
+    {
+      "word": "Evaluate",
+      "start": 15.7,
+      "end": 16.18
+    },
+    {
+      "word": "after",
+      "start": 16.18,
+      "end": 16.4
+    },
+    {
+      "word": "every",
+      "start": 16.4,
+      "end": 16.68
+    },
+    {
+      "word": "stage,",
+      "start": 16.68,
+      "end": 17.06
+    },
+    {
+      "word": "because",
+      "start": 17.16,
+      "end": 17.44
+    },
+    {
+      "word": "each",
+      "start": 17.44,
+      "end": 17.66
+    },
+    {
+      "word": "stage",
+      "start": 17.66,
+      "end": 17.96
+    },
+    {
+      "word": "can",
+      "start": 17.96,
+      "end": 18.16
+    },
+    {
+      "word": "fix",
+      "start": 18.16,
+      "end": 18.38
+    },
+    {
+      "word": "one",
+      "start": 18.38,
+      "end": 18.54
+    },
+    {
+      "word": "behavior",
+      "start": 18.54,
+      "end": 18.9
+    },
+    {
+      "word": "and",
+      "start": 18.9,
+      "end": 19.16
+    },
+    {
+      "word": "break",
+      "start": 19.16,
+      "end": 19.3
+    },
+    {
+      "word": "another.",
+      "start": 19.3,
+      "end": 19.54
+    },
+    {
+      "word": "And",
+      "start": 19.8,
+      "end": 20.28
+    },
+    {
+      "word": "keep",
+      "start": 20.28,
+      "end": 20.42
+    },
+    {
+      "word": "the",
+      "start": 20.42,
+      "end": 20.58
+    },
+    {
+      "word": "data",
+      "start": 20.58,
+      "end": 20.74
+    },
+    {
+      "word": "flywheel",
+      "start": 20.74,
+      "end": 21.14
+    },
+    {
+      "word": "-turning.",
+      "start": 21.14,
+      "end": 21.44
+    },
+    {
+      "word": "The",
+      "start": 21.72,
+      "end": 22.2
+    },
+    {
+      "word": "best",
+      "start": 22.2,
+      "end": 22.32
+    },
+    {
+      "word": "models",
+      "start": 22.32,
+      "end": 22.62
+    },
+    {
+      "word": "are",
+      "start": 22.62,
+      "end": 22.76
+    },
+    {
+      "word": "not",
+      "start": 22.76,
+      "end": 22.9
+    },
+    {
+      "word": "built",
+      "start": 22.9,
+      "end": 23.14
+    },
+    {
+      "word": "in",
+      "start": 23.14,
+      "end": 23.32
+    },
+    {
+      "word": "one",
+      "start": 23.32,
+      "end": 23.48
+    },
+    {
+      "word": "shot.",
+      "start": 23.48,
+      "end": 23.72
+    },
+    {
+      "word": "They",
+      "start": 23.84,
+      "end": 24.04
+    },
+    {
+      "word": "are",
+      "start": 24.04,
+      "end": 24.12
+    },
+    {
+      "word": "measured,",
+      "start": 24.12,
+      "end": 24.42
+    },
+    {
+      "word": "corrected,",
+      "start": 24.56,
+      "end": 24.82
+    },
+    {
+      "word": "and",
+      "start": 25.06,
+      "end": 25.22
+    },
+    {
+      "word": "retrained",
+      "start": 25.22,
+      "end": 25.64
+    },
+    {
+      "word": "in",
+      "start": 25.64,
+      "end": 25.82
+    },
+    {
+      "word": "a",
+      "start": 25.82,
+      "end": 25.88
+    },
+    {
+      "word": "loop.",
+      "start": 25.88,
+      "end": 26.04
+    }
+  ]
+}

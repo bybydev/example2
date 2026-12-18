@@ -1,0 +1,906 @@
+{
+  "audio": "002.start-with-the.mp3",
+  "paragraph": 2,
+  "text": "Start with the base model. Pretraining is simple in principle. Predict the next token, billions of times, across trillions of tokens. The result is a model that has absorbed an enormous amount of language and world knowledge. But it has no idea what it is supposed to do. Ask it a question, and it may answer with another question, a list of exam prompts, or a continuation that never stops. It is a very well read autocomplete, not an assistant.",
+  "transcript": "Start with the base model. Pre-training is simple in principle. Predict the next token, billions of times, across trillions of tokens. The result is a model that has absorbed an enormous amount of language and world knowledge, but it has no idea what it is supposed to do. Ask it a question, and it may answer with another question, a list of exam prompts, or a continuation that never stops. It is a very well-read autocomplete, not an assistant.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 0
+    }
+  ],
+  "duration": 23.16,
+  "failed_words": 0,
+  "failures": [],
+  "extra_heard": [],
+  "words": [
+    {
+      "word": "Start",
+      "start": 0.0,
+      "end": 0.28,
+      "match": "exact"
+    },
+    {
+      "word": "with",
+      "start": 0.28,
+      "end": 0.48,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 0.48,
+      "end": 0.6,
+      "match": "exact"
+    },
+    {
+      "word": "base",
+      "start": 0.6,
+      "end": 0.76,
+      "match": "exact"
+    },
+    {
+      "word": "model.",
+      "start": 0.76,
+      "end": 1.0,
+      "match": "exact"
+    },
+    {
+      "word": "Pretraining",
+      "start": 1.38,
+      "end": 2.12,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 2.12,
+      "end": 2.28,
+      "match": "exact"
+    },
+    {
+      "word": "simple",
+      "start": 2.28,
+      "end": 2.62,
+      "match": "exact"
+    },
+    {
+      "word": "in",
+      "start": 2.62,
+      "end": 2.82,
+      "match": "exact"
+    },
+    {
+      "word": "principle.",
+      "start": 2.82,
+      "end": 3.16,
+      "match": "exact"
+    },
+    {
+      "word": "Predict",
+      "start": 3.42,
+      "end": 3.84,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 3.84,
+      "end": 4.04,
+      "match": "exact"
+    },
+    {
+      "word": "next",
+      "start": 4.04,
+      "end": 4.22,
+      "match": "exact"
+    },
+    {
+      "word": "token,",
+      "start": 4.22,
+      "end": 4.58,
+      "match": "exact"
+    },
+    {
+      "word": "billions",
+      "start": 4.72,
+      "end": 5.18,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 5.18,
+      "end": 5.44,
+      "match": "exact"
+    },
+    {
+      "word": "times,",
+      "start": 5.44,
+      "end": 5.74,
+      "match": "exact"
+    },
+    {
+      "word": "across",
+      "start": 5.94,
+      "end": 6.26,
+      "match": "exact"
+    },
+    {
+      "word": "trillions",
+      "start": 6.26,
+      "end": 6.82,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 6.82,
+      "end": 7.02,
+      "match": "exact"
+    },
+    {
+      "word": "tokens.",
+      "start": 7.02,
+      "end": 7.3,
+      "match": "exact"
+    },
+    {
+      "word": "The",
+      "start": 7.64,
+      "end": 8.06,
+      "match": "exact"
+    },
+    {
+      "word": "result",
+      "start": 8.06,
+      "end": 8.34,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 8.34,
+      "end": 8.54,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 8.54,
+      "end": 8.66,
+      "match": "exact"
+    },
+    {
+      "word": "model",
+      "start": 8.66,
+      "end": 8.92,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 8.92,
+      "end": 9.06,
+      "match": "exact"
+    },
+    {
+      "word": "has",
+      "start": 9.06,
+      "end": 9.16,
+      "match": "exact"
+    },
+    {
+      "word": "absorbed",
+      "start": 9.16,
+      "end": 9.48,
+      "match": "exact"
+    },
+    {
+      "word": "an",
+      "start": 9.48,
+      "end": 9.68,
+      "match": "exact"
+    },
+    {
+      "word": "enormous",
+      "start": 9.68,
+      "end": 9.98,
+      "match": "exact"
+    },
+    {
+      "word": "amount",
+      "start": 9.98,
+      "end": 10.32,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 10.32,
+      "end": 10.54,
+      "match": "exact"
+    },
+    {
+      "word": "language",
+      "start": 10.54,
+      "end": 10.84,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 10.84,
+      "end": 11.1,
+      "match": "exact"
+    },
+    {
+      "word": "world",
+      "start": 11.1,
+      "end": 11.32,
+      "match": "exact"
+    },
+    {
+      "word": "knowledge.",
+      "start": 11.32,
+      "end": 11.7,
+      "match": "exact"
+    },
+    {
+      "word": "But",
+      "start": 11.88,
+      "end": 12.32,
+      "match": "exact"
+    },
+    {
+      "word": "it",
+      "start": 12.32,
+      "end": 12.42,
+      "match": "exact"
+    },
+    {
+      "word": "has",
+      "start": 12.42,
+      "end": 12.46,
+      "match": "exact"
+    },
+    {
+      "word": "no",
+      "start": 12.46,
+      "end": 12.66,
+      "match": "exact"
+    },
+    {
+      "word": "idea",
+      "start": 12.66,
+      "end": 12.98,
+      "match": "exact"
+    },
+    {
+      "word": "what",
+      "start": 12.98,
+      "end": 13.14,
+      "match": "exact"
+    },
+    {
+      "word": "it",
+      "start": 13.14,
+      "end": 13.26,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 13.26,
+      "end": 13.34,
+      "match": "exact"
+    },
+    {
+      "word": "supposed",
+      "start": 13.34,
+      "end": 13.52,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 13.52,
+      "end": 13.78,
+      "match": "exact"
+    },
+    {
+      "word": "do.",
+      "start": 13.78,
+      "end": 13.94,
+      "match": "exact"
+    },
+    {
+      "word": "Ask",
+      "start": 14.34,
+      "end": 14.76,
+      "match": "exact"
+    },
+    {
+      "word": "it",
+      "start": 14.76,
+      "end": 14.9,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 14.9,
+      "end": 14.96,
+      "match": "exact"
+    },
+    {
+      "word": "question,",
+      "start": 14.96,
+      "end": 15.24,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 15.4,
+      "end": 15.62,
+      "match": "exact"
+    },
+    {
+      "word": "it",
+      "start": 15.62,
+      "end": 15.7,
+      "match": "exact"
+    },
+    {
+      "word": "may",
+      "start": 15.7,
+      "end": 15.78,
+      "match": "exact"
+    },
+    {
+      "word": "answer",
+      "start": 15.78,
+      "end": 16.12,
+      "match": "exact"
+    },
+    {
+      "word": "with",
+      "start": 16.12,
+      "end": 16.26,
+      "match": "exact"
+    },
+    {
+      "word": "another",
+      "start": 16.26,
+      "end": 16.42,
+      "match": "exact"
+    },
+    {
+      "word": "question,",
+      "start": 16.42,
+      "end": 16.88,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 17.02,
+      "end": 17.22,
+      "match": "exact"
+    },
+    {
+      "word": "list",
+      "start": 17.22,
+      "end": 17.46,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 17.46,
+      "end": 17.56,
+      "match": "exact"
+    },
+    {
+      "word": "exam",
+      "start": 17.56,
+      "end": 17.76,
+      "match": "exact"
+    },
+    {
+      "word": "prompts,",
+      "start": 17.76,
+      "end": 18.14,
+      "match": "exact"
+    },
+    {
+      "word": "or",
+      "start": 18.34,
+      "end": 18.48,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 18.48,
+      "end": 18.56,
+      "match": "exact"
+    },
+    {
+      "word": "continuation",
+      "start": 18.56,
+      "end": 18.92,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 18.92,
+      "end": 19.3,
+      "match": "exact"
+    },
+    {
+      "word": "never",
+      "start": 19.3,
+      "end": 19.48,
+      "match": "exact"
+    },
+    {
+      "word": "stops.",
+      "start": 19.48,
+      "end": 19.84,
+      "match": "exact"
+    },
+    {
+      "word": "It",
+      "start": 20.04,
+      "end": 20.44,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 20.44,
+      "end": 20.52,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 20.52,
+      "end": 20.6,
+      "match": "exact"
+    },
+    {
+      "word": "very",
+      "start": 20.6,
+      "end": 20.76,
+      "match": "exact"
+    },
+    {
+      "word": "well",
+      "start": 20.76,
+      "end": 20.96,
+      "match": "exact"
+    },
+    {
+      "word": "read",
+      "start": 20.96,
+      "end": 21.24,
+      "match": "exact"
+    },
+    {
+      "word": "autocomplete,",
+      "start": 21.24,
+      "end": 21.92,
+      "match": "exact"
+    },
+    {
+      "word": "not",
+      "start": 22.04,
+      "end": 22.26,
+      "match": "exact"
+    },
+    {
+      "word": "an",
+      "start": 22.26,
+      "end": 22.4,
+      "match": "exact"
+    },
+    {
+      "word": "assistant.",
+      "start": 22.4,
+      "end": 22.62,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "Start",
+      "start": 0.0,
+      "end": 0.28
+    },
+    {
+      "word": "with",
+      "start": 0.28,
+      "end": 0.48
+    },
+    {
+      "word": "the",
+      "start": 0.48,
+      "end": 0.6
+    },
+    {
+      "word": "base",
+      "start": 0.6,
+      "end": 0.76
+    },
+    {
+      "word": "model.",
+      "start": 0.76,
+      "end": 1.0
+    },
+    {
+      "word": "Pre",
+      "start": 1.38,
+      "end": 1.8
+    },
+    {
+      "word": "-training",
+      "start": 1.8,
+      "end": 2.12
+    },
+    {
+      "word": "is",
+      "start": 2.12,
+      "end": 2.28
+    },
+    {
+      "word": "simple",
+      "start": 2.28,
+      "end": 2.62
+    },
+    {
+      "word": "in",
+      "start": 2.62,
+      "end": 2.82
+    },
+    {
+      "word": "principle.",
+      "start": 2.82,
+      "end": 3.16
+    },
+    {
+      "word": "Predict",
+      "start": 3.42,
+      "end": 3.84
+    },
+    {
+      "word": "the",
+      "start": 3.84,
+      "end": 4.04
+    },
+    {
+      "word": "next",
+      "start": 4.04,
+      "end": 4.22
+    },
+    {
+      "word": "token,",
+      "start": 4.22,
+      "end": 4.58
+    },
+    {
+      "word": "billions",
+      "start": 4.72,
+      "end": 5.18
+    },
+    {
+      "word": "of",
+      "start": 5.18,
+      "end": 5.44
+    },
+    {
+      "word": "times,",
+      "start": 5.44,
+      "end": 5.74
+    },
+    {
+      "word": "across",
+      "start": 5.94,
+      "end": 6.26
+    },
+    {
+      "word": "trillions",
+      "start": 6.26,
+      "end": 6.82
+    },
+    {
+      "word": "of",
+      "start": 6.82,
+      "end": 7.02
+    },
+    {
+      "word": "tokens.",
+      "start": 7.02,
+      "end": 7.3
+    },
+    {
+      "word": "The",
+      "start": 7.64,
+      "end": 8.06
+    },
+    {
+      "word": "result",
+      "start": 8.06,
+      "end": 8.34
+    },
+    {
+      "word": "is",
+      "start": 8.34,
+      "end": 8.54
+    },
+    {
+      "word": "a",
+      "start": 8.54,
+      "end": 8.66
+    },
+    {
+      "word": "model",
+      "start": 8.66,
+      "end": 8.92
+    },
+    {
+      "word": "that",
+      "start": 8.92,
+      "end": 9.06
+    },
+    {
+      "word": "has",
+      "start": 9.06,
+      "end": 9.16
+    },
+    {
+      "word": "absorbed",
+      "start": 9.16,
+      "end": 9.48
+    },
+    {
+      "word": "an",
+      "start": 9.48,
+      "end": 9.68
+    },
+    {
+      "word": "enormous",
+      "start": 9.68,
+      "end": 9.98
+    },
+    {
+      "word": "amount",
+      "start": 9.98,
+      "end": 10.32
+    },
+    {
+      "word": "of",
+      "start": 10.32,
+      "end": 10.54
+    },
+    {
+      "word": "language",
+      "start": 10.54,
+      "end": 10.84
+    },
+    {
+      "word": "and",
+      "start": 10.84,
+      "end": 11.1
+    },
+    {
+      "word": "world",
+      "start": 11.1,
+      "end": 11.32
+    },
+    {
+      "word": "knowledge,",
+      "start": 11.32,
+      "end": 11.7
+    },
+    {
+      "word": "but",
+      "start": 11.88,
+      "end": 12.32
+    },
+    {
+      "word": "it",
+      "start": 12.32,
+      "end": 12.42
+    },
+    {
+      "word": "has",
+      "start": 12.42,
+      "end": 12.46
+    },
+    {
+      "word": "no",
+      "start": 12.46,
+      "end": 12.66
+    },
+    {
+      "word": "idea",
+      "start": 12.66,
+      "end": 12.98
+    },
+    {
+      "word": "what",
+      "start": 12.98,
+      "end": 13.14
+    },
+    {
+      "word": "it",
+      "start": 13.14,
+      "end": 13.26
+    },
+    {
+      "word": "is",
+      "start": 13.26,
+      "end": 13.34
+    },
+    {
+      "word": "supposed",
+      "start": 13.34,
+      "end": 13.52
+    },
+    {
+      "word": "to",
+      "start": 13.52,
+      "end": 13.78
+    },
+    {
+      "word": "do.",
+      "start": 13.78,
+      "end": 13.94
+    },
+    {
+      "word": "Ask",
+      "start": 14.34,
+      "end": 14.76
+    },
+    {
+      "word": "it",
+      "start": 14.76,
+      "end": 14.9
+    },
+    {
+      "word": "a",
+      "start": 14.9,
+      "end": 14.96
+    },
+    {
+      "word": "question,",
+      "start": 14.96,
+      "end": 15.24
+    },
+    {
+      "word": "and",
+      "start": 15.4,
+      "end": 15.62
+    },
+    {
+      "word": "it",
+      "start": 15.62,
+      "end": 15.7
+    },
+    {
+      "word": "may",
+      "start": 15.7,
+      "end": 15.78
+    },
+    {
+      "word": "answer",
+      "start": 15.78,
+      "end": 16.12
+    },
+    {
+      "word": "with",
+      "start": 16.12,
+      "end": 16.26
+    },
+    {
+      "word": "another",
+      "start": 16.26,
+      "end": 16.42
+    },
+    {
+      "word": "question,",
+      "start": 16.42,
+      "end": 16.88
+    },
+    {
+      "word": "a",
+      "start": 17.02,
+      "end": 17.22
+    },
+    {
+      "word": "list",
+      "start": 17.22,
+      "end": 17.46
+    },
+    {
+      "word": "of",
+      "start": 17.46,
+      "end": 17.56
+    },
+    {
+      "word": "exam",
+      "start": 17.56,
+      "end": 17.76
+    },
+    {
+      "word": "prompts,",
+      "start": 17.76,
+      "end": 18.14
+    },
+    {
+      "word": "or",
+      "start": 18.34,
+      "end": 18.48
+    },
+    {
+      "word": "a",
+      "start": 18.48,
+      "end": 18.56
+    },
+    {
+      "word": "continuation",
+      "start": 18.56,
+      "end": 18.92
+    },
+    {
+      "word": "that",
+      "start": 18.92,
+      "end": 19.3
+    },
+    {
+      "word": "never",
+      "start": 19.3,
+      "end": 19.48
+    },
+    {
+      "word": "stops.",
+      "start": 19.48,
+      "end": 19.84
+    },
+    {
+      "word": "It",
+      "start": 20.04,
+      "end": 20.44
+    },
+    {
+      "word": "is",
+      "start": 20.44,
+      "end": 20.52
+    },
+    {
+      "word": "a",
+      "start": 20.52,
+      "end": 20.6
+    },
+    {
+      "word": "very",
+      "start": 20.6,
+      "end": 20.76
+    },
+    {
+      "word": "well",
+      "start": 20.76,
+      "end": 20.96
+    },
+    {
+      "word": "-read",
+      "start": 20.96,
+      "end": 21.24
+    },
+    {
+      "word": "autocomplete,",
+      "start": 21.24,
+      "end": 21.92
+    },
+    {
+      "word": "not",
+      "start": 22.04,
+      "end": 22.26
+    },
+    {
+      "word": "an",
+      "start": 22.26,
+      "end": 22.4
+    },
+    {
+      "word": "assistant.",
+      "start": 22.4,
+      "end": 22.62
+    }
+  ]
+}

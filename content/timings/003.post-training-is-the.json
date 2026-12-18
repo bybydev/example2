@@ -1,0 +1,900 @@
+{
+  "audio": "003.post-training-is-the.mp3",
+  "paragraph": 3,
+  "text": "Post-training is the set of methods that turn that raw predictor into a useful product. It usually happens in three layers. First, supervised fine-tuning shows the model thousands of examples of good answers. Second, preference training teaches it which of two answers people prefer. Third, reinforcement learning lets it practice, score its own attempts, and improve. Each layer solves a different problem. Together they define the model's manners, its judgment, and increasingly, its ability to think before it speaks.",
+  "transcript": "Post-training is the set of methods that turn that raw predictor into a useful product. It usually happens in three layers. First, supervised fine-tuning shows the model thousands of examples of good answers. Second, preference training teaches it which of two answers people prefer. Third, reinforcement learning lets it practice, score its own attempts, and improve. Each layer solves a different problem. Together, they define the model's manners, its judgment, and increasingly, its ability to think before it speaks.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 0
+    }
+  ],
+  "duration": 26.68,
+  "failed_words": 0,
+  "failures": [],
+  "extra_heard": [],
+  "words": [
+    {
+      "word": "Post-training",
+      "start": 0.0,
+      "end": 0.64,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 0.64,
+      "end": 0.82,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 0.82,
+      "end": 0.94,
+      "match": "exact"
+    },
+    {
+      "word": "set",
+      "start": 0.94,
+      "end": 1.14,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 1.14,
+      "end": 1.24,
+      "match": "exact"
+    },
+    {
+      "word": "methods",
+      "start": 1.24,
+      "end": 1.56,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 1.56,
+      "end": 1.8,
+      "match": "exact"
+    },
+    {
+      "word": "turn",
+      "start": 1.8,
+      "end": 2.04,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 2.04,
+      "end": 2.2,
+      "match": "exact"
+    },
+    {
+      "word": "raw",
+      "start": 2.2,
+      "end": 2.36,
+      "match": "exact"
+    },
+    {
+      "word": "predictor",
+      "start": 2.36,
+      "end": 2.86,
+      "match": "exact"
+    },
+    {
+      "word": "into",
+      "start": 2.86,
+      "end": 3.1,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 3.1,
+      "end": 3.26,
+      "match": "exact"
+    },
+    {
+      "word": "useful",
+      "start": 3.26,
+      "end": 3.56,
+      "match": "exact"
+    },
+    {
+      "word": "product.",
+      "start": 3.56,
+      "end": 3.96,
+      "match": "exact"
+    },
+    {
+      "word": "It",
+      "start": 4.24,
+      "end": 4.64,
+      "match": "exact"
+    },
+    {
+      "word": "usually",
+      "start": 4.64,
+      "end": 4.84,
+      "match": "exact"
+    },
+    {
+      "word": "happens",
+      "start": 4.84,
+      "end": 5.12,
+      "match": "exact"
+    },
+    {
+      "word": "in",
+      "start": 5.12,
+      "end": 5.3,
+      "match": "exact"
+    },
+    {
+      "word": "three",
+      "start": 5.3,
+      "end": 5.44,
+      "match": "exact"
+    },
+    {
+      "word": "layers.",
+      "start": 5.44,
+      "end": 5.72,
+      "match": "exact"
+    },
+    {
+      "word": "First,",
+      "start": 6.02,
+      "end": 6.48,
+      "match": "exact"
+    },
+    {
+      "word": "supervised",
+      "start": 6.68,
+      "end": 7.02,
+      "match": "exact"
+    },
+    {
+      "word": "fine-tuning",
+      "start": 7.02,
+      "end": 7.74,
+      "match": "exact"
+    },
+    {
+      "word": "shows",
+      "start": 7.74,
+      "end": 7.96,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 7.96,
+      "end": 8.18,
+      "match": "exact"
+    },
+    {
+      "word": "model",
+      "start": 8.18,
+      "end": 8.4,
+      "match": "exact"
+    },
+    {
+      "word": "thousands",
+      "start": 8.4,
+      "end": 8.76,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 8.76,
+      "end": 8.96,
+      "match": "exact"
+    },
+    {
+      "word": "examples",
+      "start": 8.96,
+      "end": 9.24,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 9.24,
+      "end": 9.5,
+      "match": "exact"
+    },
+    {
+      "word": "good",
+      "start": 9.5,
+      "end": 9.6,
+      "match": "exact"
+    },
+    {
+      "word": "answers.",
+      "start": 9.6,
+      "end": 9.9,
+      "match": "exact"
+    },
+    {
+      "word": "Second,",
+      "start": 10.22,
+      "end": 10.74,
+      "match": "exact"
+    },
+    {
+      "word": "preference",
+      "start": 10.98,
+      "end": 11.48,
+      "match": "exact"
+    },
+    {
+      "word": "training",
+      "start": 11.48,
+      "end": 11.78,
+      "match": "exact"
+    },
+    {
+      "word": "teaches",
+      "start": 11.78,
+      "end": 12.14,
+      "match": "exact"
+    },
+    {
+      "word": "it",
+      "start": 12.14,
+      "end": 12.32,
+      "match": "exact"
+    },
+    {
+      "word": "which",
+      "start": 12.32,
+      "end": 12.46,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 12.46,
+      "end": 12.62,
+      "match": "exact"
+    },
+    {
+      "word": "two",
+      "start": 12.62,
+      "end": 12.74,
+      "match": "exact"
+    },
+    {
+      "word": "answers",
+      "start": 12.74,
+      "end": 13.08,
+      "match": "exact"
+    },
+    {
+      "word": "people",
+      "start": 13.08,
+      "end": 13.34,
+      "match": "exact"
+    },
+    {
+      "word": "prefer.",
+      "start": 13.34,
+      "end": 13.66,
+      "match": "exact"
+    },
+    {
+      "word": "Third,",
+      "start": 14.14,
+      "end": 14.66,
+      "match": "exact"
+    },
+    {
+      "word": "reinforcement",
+      "start": 14.92,
+      "end": 15.34,
+      "match": "exact"
+    },
+    {
+      "word": "learning",
+      "start": 15.34,
+      "end": 15.76,
+      "match": "exact"
+    },
+    {
+      "word": "lets",
+      "start": 15.76,
+      "end": 16.06,
+      "match": "exact"
+    },
+    {
+      "word": "it",
+      "start": 16.06,
+      "end": 16.14,
+      "match": "exact"
+    },
+    {
+      "word": "practice,",
+      "start": 16.14,
+      "end": 16.52,
+      "match": "exact"
+    },
+    {
+      "word": "score",
+      "start": 16.72,
+      "end": 17.02,
+      "match": "exact"
+    },
+    {
+      "word": "its",
+      "start": 17.02,
+      "end": 17.16,
+      "match": "exact"
+    },
+    {
+      "word": "own",
+      "start": 17.16,
+      "end": 17.26,
+      "match": "exact"
+    },
+    {
+      "word": "attempts,",
+      "start": 17.26,
+      "end": 17.66,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 17.78,
+      "end": 17.98,
+      "match": "exact"
+    },
+    {
+      "word": "improve.",
+      "start": 17.98,
+      "end": 18.24,
+      "match": "exact"
+    },
+    {
+      "word": "Each",
+      "start": 18.88,
+      "end": 19.4,
+      "match": "exact"
+    },
+    {
+      "word": "layer",
+      "start": 19.4,
+      "end": 19.66,
+      "match": "exact"
+    },
+    {
+      "word": "solves",
+      "start": 19.66,
+      "end": 19.96,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 19.96,
+      "end": 20.16,
+      "match": "exact"
+    },
+    {
+      "word": "different",
+      "start": 20.16,
+      "end": 20.32,
+      "match": "exact"
+    },
+    {
+      "word": "problem.",
+      "start": 20.32,
+      "end": 20.64,
+      "match": "exact"
+    },
+    {
+      "word": "Together",
+      "start": 21.0,
+      "end": 21.44,
+      "match": "exact"
+    },
+    {
+      "word": "they",
+      "start": 21.64,
+      "end": 21.78,
+      "match": "exact"
+    },
+    {
+      "word": "define",
+      "start": 21.78,
+      "end": 22.0,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 22.0,
+      "end": 22.22,
+      "match": "exact"
+    },
+    {
+      "word": "model's",
+      "start": 22.22,
+      "end": 22.5,
+      "match": "exact"
+    },
+    {
+      "word": "manners,",
+      "start": 22.5,
+      "end": 22.8,
+      "match": "exact"
+    },
+    {
+      "word": "its",
+      "start": 23.0,
+      "end": 23.16,
+      "match": "exact"
+    },
+    {
+      "word": "judgment,",
+      "start": 23.16,
+      "end": 23.54,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 23.76,
+      "end": 23.98,
+      "match": "exact"
+    },
+    {
+      "word": "increasingly,",
+      "start": 23.98,
+      "end": 24.26,
+      "match": "exact"
+    },
+    {
+      "word": "its",
+      "start": 24.6,
+      "end": 24.96,
+      "match": "exact"
+    },
+    {
+      "word": "ability",
+      "start": 24.96,
+      "end": 25.24,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 25.24,
+      "end": 25.44,
+      "match": "exact"
+    },
+    {
+      "word": "think",
+      "start": 25.44,
+      "end": 25.68,
+      "match": "exact"
+    },
+    {
+      "word": "before",
+      "start": 25.68,
+      "end": 25.92,
+      "match": "exact"
+    },
+    {
+      "word": "it",
+      "start": 25.92,
+      "end": 26.12,
+      "match": "exact"
+    },
+    {
+      "word": "speaks.",
+      "start": 26.12,
+      "end": 26.34,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "Post",
+      "start": 0.0,
+      "end": 0.38
+    },
+    {
+      "word": "-training",
+      "start": 0.38,
+      "end": 0.64
+    },
+    {
+      "word": "is",
+      "start": 0.64,
+      "end": 0.82
+    },
+    {
+      "word": "the",
+      "start": 0.82,
+      "end": 0.94
+    },
+    {
+      "word": "set",
+      "start": 0.94,
+      "end": 1.14
+    },
+    {
+      "word": "of",
+      "start": 1.14,
+      "end": 1.24
+    },
+    {
+      "word": "methods",
+      "start": 1.24,
+      "end": 1.56
+    },
+    {
+      "word": "that",
+      "start": 1.56,
+      "end": 1.8
+    },
+    {
+      "word": "turn",
+      "start": 1.8,
+      "end": 2.04
+    },
+    {
+      "word": "that",
+      "start": 2.04,
+      "end": 2.2
+    },
+    {
+      "word": "raw",
+      "start": 2.2,
+      "end": 2.36
+    },
+    {
+      "word": "predictor",
+      "start": 2.36,
+      "end": 2.86
+    },
+    {
+      "word": "into",
+      "start": 2.86,
+      "end": 3.1
+    },
+    {
+      "word": "a",
+      "start": 3.1,
+      "end": 3.26
+    },
+    {
+      "word": "useful",
+      "start": 3.26,
+      "end": 3.56
+    },
+    {
+      "word": "product.",
+      "start": 3.56,
+      "end": 3.96
+    },
+    {
+      "word": "It",
+      "start": 4.24,
+      "end": 4.64
+    },
+    {
+      "word": "usually",
+      "start": 4.64,
+      "end": 4.84
+    },
+    {
+      "word": "happens",
+      "start": 4.84,
+      "end": 5.12
+    },
+    {
+      "word": "in",
+      "start": 5.12,
+      "end": 5.3
+    },
+    {
+      "word": "three",
+      "start": 5.3,
+      "end": 5.44
+    },
+    {
+      "word": "layers.",
+      "start": 5.44,
+      "end": 5.72
+    },
+    {
+      "word": "First,",
+      "start": 6.02,
+      "end": 6.48
+    },
+    {
+      "word": "supervised",
+      "start": 6.68,
+      "end": 7.02
+    },
+    {
+      "word": "fine",
+      "start": 7.02,
+      "end": 7.46
+    },
+    {
+      "word": "-tuning",
+      "start": 7.46,
+      "end": 7.74
+    },
+    {
+      "word": "shows",
+      "start": 7.74,
+      "end": 7.96
+    },
+    {
+      "word": "the",
+      "start": 7.96,
+      "end": 8.18
+    },
+    {
+      "word": "model",
+      "start": 8.18,
+      "end": 8.4
+    },
+    {
+      "word": "thousands",
+      "start": 8.4,
+      "end": 8.76
+    },
+    {
+      "word": "of",
+      "start": 8.76,
+      "end": 8.96
+    },
+    {
+      "word": "examples",
+      "start": 8.96,
+      "end": 9.24
+    },
+    {
+      "word": "of",
+      "start": 9.24,
+      "end": 9.5
+    },
+    {
+      "word": "good",
+      "start": 9.5,
+      "end": 9.6
+    },
+    {
+      "word": "answers.",
+      "start": 9.6,
+      "end": 9.9
+    },
+    {
+      "word": "Second,",
+      "start": 10.22,
+      "end": 10.74
+    },
+    {
+      "word": "preference",
+      "start": 10.98,
+      "end": 11.48
+    },
+    {
+      "word": "training",
+      "start": 11.48,
+      "end": 11.78
+    },
+    {
+      "word": "teaches",
+      "start": 11.78,
+      "end": 12.14
+    },
+    {
+      "word": "it",
+      "start": 12.14,
+      "end": 12.32
+    },
+    {
+      "word": "which",
+      "start": 12.32,
+      "end": 12.46
+    },
+    {
+      "word": "of",
+      "start": 12.46,
+      "end": 12.62
+    },
+    {
+      "word": "two",
+      "start": 12.62,
+      "end": 12.74
+    },
+    {
+      "word": "answers",
+      "start": 12.74,
+      "end": 13.08
+    },
+    {
+      "word": "people",
+      "start": 13.08,
+      "end": 13.34
+    },
+    {
+      "word": "prefer.",
+      "start": 13.34,
+      "end": 13.66
+    },
+    {
+      "word": "Third,",
+      "start": 14.14,
+      "end": 14.66
+    },
+    {
+      "word": "reinforcement",
+      "start": 14.92,
+      "end": 15.34
+    },
+    {
+      "word": "learning",
+      "start": 15.34,
+      "end": 15.76
+    },
+    {
+      "word": "lets",
+      "start": 15.76,
+      "end": 16.06
+    },
+    {
+      "word": "it",
+      "start": 16.06,
+      "end": 16.14
+    },
+    {
+      "word": "practice,",
+      "start": 16.14,
+      "end": 16.52
+    },
+    {
+      "word": "score",
+      "start": 16.72,
+      "end": 17.02
+    },
+    {
+      "word": "its",
+      "start": 17.02,
+      "end": 17.16
+    },
+    {
+      "word": "own",
+      "start": 17.16,
+      "end": 17.26
+    },
+    {
+      "word": "attempts,",
+      "start": 17.26,
+      "end": 17.66
+    },
+    {
+      "word": "and",
+      "start": 17.78,
+      "end": 17.98
+    },
+    {
+      "word": "improve.",
+      "start": 17.98,
+      "end": 18.24
+    },
+    {
+      "word": "Each",
+      "start": 18.88,
+      "end": 19.4
+    },
+    {
+      "word": "layer",
+      "start": 19.4,
+      "end": 19.66
+    },
+    {
+      "word": "solves",
+      "start": 19.66,
+      "end": 19.96
+    },
+    {
+      "word": "a",
+      "start": 19.96,
+      "end": 20.16
+    },
+    {
+      "word": "different",
+      "start": 20.16,
+      "end": 20.32
+    },
+    {
+      "word": "problem.",
+      "start": 20.32,
+      "end": 20.64
+    },
+    {
+      "word": "Together,",
+      "start": 21.0,
+      "end": 21.44
+    },
+    {
+      "word": "they",
+      "start": 21.64,
+      "end": 21.78
+    },
+    {
+      "word": "define",
+      "start": 21.78,
+      "end": 22.0
+    },
+    {
+      "word": "the",
+      "start": 22.0,
+      "end": 22.22
+    },
+    {
+      "word": "model's",
+      "start": 22.22,
+      "end": 22.5
+    },
+    {
+      "word": "manners,",
+      "start": 22.5,
+      "end": 22.8
+    },
+    {
+      "word": "its",
+      "start": 23.0,
+      "end": 23.16
+    },
+    {
+      "word": "judgment,",
+      "start": 23.16,
+      "end": 23.54
+    },
+    {
+      "word": "and",
+      "start": 23.76,
+      "end": 23.98
+    },
+    {
+      "word": "increasingly,",
+      "start": 23.98,
+      "end": 24.26
+    },
+    {
+      "word": "its",
+      "start": 24.6,
+      "end": 24.96
+    },
+    {
+      "word": "ability",
+      "start": 24.96,
+      "end": 25.24
+    },
+    {
+      "word": "to",
+      "start": 25.24,
+      "end": 25.44
+    },
+    {
+      "word": "think",
+      "start": 25.44,
+      "end": 25.68
+    },
+    {
+      "word": "before",
+      "start": 25.68,
+      "end": 25.92
+    },
+    {
+      "word": "it",
+      "start": 25.92,
+      "end": 26.12
+    },
+    {
+      "word": "speaks.",
+      "start": 26.12,
+      "end": 26.34
+    }
+  ]
+}

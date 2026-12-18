@@ -1,0 +1,1115 @@
+{
+  "audio": "007.direct-preference-optimization.mp3",
+  "paragraph": 7,
+  "text": "Direct preference optimization simplifies the same idea. Instead of training a separate reward model and running reinforcement learning, DPO turns preference pairs into a classification loss. It is stable, cheap, and often works surprisingly well. But every preference method shares a failure mode. Optimize too hard against a proxy, and the model finds the gap. It learns to produce answers that score well rather than answers that are good. Researchers call this reward overoptimization. The lesson is not to avoid optimization. It is to keep measuring against real human judgment, and to stop before the proxy becomes the target.",
+  "transcript": "Direct preference optimization simplifies the same idea. Instead of training a separate reward model and running reinforcement learning, DPO turns preference pairs into a classification loss. It is stable, cheap, and often works surprisingly well. But every preference method shares a failure mode. Optimize too hard against a proxy, and the model finds the gap. It learns to produce answers that score well rather than answers that are good. Researchers call this reward over-optimization. The lesson is not to avoid optimization. It is to keep measuring against real human judgment, and to stop before the proxy becomes the target.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 0
+    }
+  ],
+  "duration": 33.84,
+  "failed_words": 0,
+  "failures": [],
+  "extra_heard": [],
+  "words": [
+    {
+      "word": "Direct",
+      "start": 0.0,
+      "end": 0.32,
+      "match": "exact"
+    },
+    {
+      "word": "preference",
+      "start": 0.32,
+      "end": 0.66,
+      "match": "exact"
+    },
+    {
+      "word": "optimization",
+      "start": 0.66,
+      "end": 1.2,
+      "match": "exact"
+    },
+    {
+      "word": "simplifies",
+      "start": 1.2,
+      "end": 2.02,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 2.02,
+      "end": 2.16,
+      "match": "exact"
+    },
+    {
+      "word": "same",
+      "start": 2.16,
+      "end": 2.34,
+      "match": "exact"
+    },
+    {
+      "word": "idea.",
+      "start": 2.34,
+      "end": 2.66,
+      "match": "exact"
+    },
+    {
+      "word": "Instead",
+      "start": 2.94,
+      "end": 3.5,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 3.5,
+      "end": 3.66,
+      "match": "exact"
+    },
+    {
+      "word": "training",
+      "start": 3.66,
+      "end": 3.9,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 3.9,
+      "end": 4.02,
+      "match": "exact"
+    },
+    {
+      "word": "separate",
+      "start": 4.02,
+      "end": 4.26,
+      "match": "exact"
+    },
+    {
+      "word": "reward",
+      "start": 4.26,
+      "end": 4.54,
+      "match": "exact"
+    },
+    {
+      "word": "model",
+      "start": 4.54,
+      "end": 4.86,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 4.86,
+      "end": 5.12,
+      "match": "exact"
+    },
+    {
+      "word": "running",
+      "start": 5.12,
+      "end": 5.32,
+      "match": "exact"
+    },
+    {
+      "word": "reinforcement",
+      "start": 5.32,
+      "end": 5.66,
+      "match": "exact"
+    },
+    {
+      "word": "learning,",
+      "start": 5.66,
+      "end": 6.1,
+      "match": "exact"
+    },
+    {
+      "word": "DPO",
+      "start": 6.46,
+      "end": 6.88,
+      "match": "exact"
+    },
+    {
+      "word": "turns",
+      "start": 6.88,
+      "end": 7.14,
+      "match": "exact"
+    },
+    {
+      "word": "preference",
+      "start": 7.14,
+      "end": 7.6,
+      "match": "exact"
+    },
+    {
+      "word": "pairs",
+      "start": 7.6,
+      "end": 7.88,
+      "match": "exact"
+    },
+    {
+      "word": "into",
+      "start": 7.88,
+      "end": 8.24,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 8.24,
+      "end": 8.38,
+      "match": "exact"
+    },
+    {
+      "word": "classification",
+      "start": 8.38,
+      "end": 8.76,
+      "match": "exact"
+    },
+    {
+      "word": "loss.",
+      "start": 8.76,
+      "end": 9.24,
+      "match": "exact"
+    },
+    {
+      "word": "It",
+      "start": 9.56,
+      "end": 9.88,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 9.88,
+      "end": 9.96,
+      "match": "exact"
+    },
+    {
+      "word": "stable,",
+      "start": 9.96,
+      "end": 10.36,
+      "match": "exact"
+    },
+    {
+      "word": "cheap,",
+      "start": 10.44,
+      "end": 10.9,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 11.04,
+      "end": 11.32,
+      "match": "exact"
+    },
+    {
+      "word": "often",
+      "start": 11.32,
+      "end": 11.56,
+      "match": "exact"
+    },
+    {
+      "word": "works",
+      "start": 11.56,
+      "end": 11.82,
+      "match": "exact"
+    },
+    {
+      "word": "surprisingly",
+      "start": 11.82,
+      "end": 12.14,
+      "match": "exact"
+    },
+    {
+      "word": "well.",
+      "start": 12.14,
+      "end": 12.6,
+      "match": "exact"
+    },
+    {
+      "word": "But",
+      "start": 13.1,
+      "end": 13.66,
+      "match": "exact"
+    },
+    {
+      "word": "every",
+      "start": 13.66,
+      "end": 13.84,
+      "match": "exact"
+    },
+    {
+      "word": "preference",
+      "start": 13.84,
+      "end": 14.22,
+      "match": "exact"
+    },
+    {
+      "word": "method",
+      "start": 14.22,
+      "end": 14.48,
+      "match": "exact"
+    },
+    {
+      "word": "shares",
+      "start": 14.48,
+      "end": 14.8,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 14.8,
+      "end": 15.0,
+      "match": "exact"
+    },
+    {
+      "word": "failure",
+      "start": 15.0,
+      "end": 15.24,
+      "match": "exact"
+    },
+    {
+      "word": "mode.",
+      "start": 15.24,
+      "end": 15.52,
+      "match": "exact"
+    },
+    {
+      "word": "Optimize",
+      "start": 16.14,
+      "end": 16.7,
+      "match": "exact"
+    },
+    {
+      "word": "too",
+      "start": 16.7,
+      "end": 16.86,
+      "match": "exact"
+    },
+    {
+      "word": "hard",
+      "start": 16.86,
+      "end": 17.1,
+      "match": "exact"
+    },
+    {
+      "word": "against",
+      "start": 17.1,
+      "end": 17.34,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 17.34,
+      "end": 17.5,
+      "match": "exact"
+    },
+    {
+      "word": "proxy,",
+      "start": 17.5,
+      "end": 17.86,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 17.98,
+      "end": 18.28,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 18.28,
+      "end": 18.38,
+      "match": "exact"
+    },
+    {
+      "word": "model",
+      "start": 18.38,
+      "end": 18.6,
+      "match": "exact"
+    },
+    {
+      "word": "finds",
+      "start": 18.6,
+      "end": 18.86,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 18.86,
+      "end": 19.06,
+      "match": "exact"
+    },
+    {
+      "word": "gap.",
+      "start": 19.06,
+      "end": 19.28,
+      "match": "exact"
+    },
+    {
+      "word": "It",
+      "start": 19.56,
+      "end": 20.04,
+      "match": "exact"
+    },
+    {
+      "word": "learns",
+      "start": 20.04,
+      "end": 20.2,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 20.2,
+      "end": 20.34,
+      "match": "exact"
+    },
+    {
+      "word": "produce",
+      "start": 20.34,
+      "end": 20.54,
+      "match": "exact"
+    },
+    {
+      "word": "answers",
+      "start": 20.54,
+      "end": 20.88,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 20.88,
+      "end": 21.14,
+      "match": "exact"
+    },
+    {
+      "word": "score",
+      "start": 21.14,
+      "end": 21.34,
+      "match": "exact"
+    },
+    {
+      "word": "well",
+      "start": 21.34,
+      "end": 21.6,
+      "match": "exact"
+    },
+    {
+      "word": "rather",
+      "start": 21.6,
+      "end": 21.94,
+      "match": "exact"
+    },
+    {
+      "word": "than",
+      "start": 21.94,
+      "end": 22.16,
+      "match": "exact"
+    },
+    {
+      "word": "answers",
+      "start": 22.16,
+      "end": 22.44,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 22.44,
+      "end": 22.68,
+      "match": "exact"
+    },
+    {
+      "word": "are",
+      "start": 22.68,
+      "end": 22.76,
+      "match": "exact"
+    },
+    {
+      "word": "good.",
+      "start": 22.76,
+      "end": 22.98,
+      "match": "exact"
+    },
+    {
+      "word": "Researchers",
+      "start": 23.56,
+      "end": 24.12,
+      "match": "exact"
+    },
+    {
+      "word": "call",
+      "start": 24.12,
+      "end": 24.48,
+      "match": "exact"
+    },
+    {
+      "word": "this",
+      "start": 24.48,
+      "end": 24.72,
+      "match": "exact"
+    },
+    {
+      "word": "reward",
+      "start": 24.72,
+      "end": 25.04,
+      "match": "exact"
+    },
+    {
+      "word": "overoptimization.",
+      "start": 25.04,
+      "end": 25.96,
+      "match": "exact"
+    },
+    {
+      "word": "The",
+      "start": 26.3,
+      "end": 26.7,
+      "match": "exact"
+    },
+    {
+      "word": "lesson",
+      "start": 26.7,
+      "end": 26.98,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 26.98,
+      "end": 27.12,
+      "match": "exact"
+    },
+    {
+      "word": "not",
+      "start": 27.12,
+      "end": 27.28,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 27.28,
+      "end": 27.42,
+      "match": "exact"
+    },
+    {
+      "word": "avoid",
+      "start": 27.42,
+      "end": 27.68,
+      "match": "exact"
+    },
+    {
+      "word": "optimization.",
+      "start": 27.68,
+      "end": 28.08,
+      "match": "exact"
+    },
+    {
+      "word": "It",
+      "start": 28.08,
+      "end": 28.9,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 28.9,
+      "end": 29.08,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 29.08,
+      "end": 29.18,
+      "match": "exact"
+    },
+    {
+      "word": "keep",
+      "start": 29.18,
+      "end": 29.36,
+      "match": "exact"
+    },
+    {
+      "word": "measuring",
+      "start": 29.36,
+      "end": 29.68,
+      "match": "exact"
+    },
+    {
+      "word": "against",
+      "start": 29.68,
+      "end": 30.02,
+      "match": "exact"
+    },
+    {
+      "word": "real",
+      "start": 30.02,
+      "end": 30.32,
+      "match": "exact"
+    },
+    {
+      "word": "human",
+      "start": 30.32,
+      "end": 30.6,
+      "match": "exact"
+    },
+    {
+      "word": "judgment,",
+      "start": 30.6,
+      "end": 31.0,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 31.08,
+      "end": 31.48,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 31.48,
+      "end": 31.54,
+      "match": "exact"
+    },
+    {
+      "word": "stop",
+      "start": 31.54,
+      "end": 31.8,
+      "match": "exact"
+    },
+    {
+      "word": "before",
+      "start": 31.8,
+      "end": 32.0,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 32.0,
+      "end": 32.18,
+      "match": "exact"
+    },
+    {
+      "word": "proxy",
+      "start": 32.18,
+      "end": 32.5,
+      "match": "exact"
+    },
+    {
+      "word": "becomes",
+      "start": 32.5,
+      "end": 32.72,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 32.72,
+      "end": 32.94,
+      "match": "exact"
+    },
+    {
+      "word": "target.",
+      "start": 32.94,
+      "end": 33.2,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "Direct",
+      "start": 0.0,
+      "end": 0.32
+    },
+    {
+      "word": "preference",
+      "start": 0.32,
+      "end": 0.66
+    },
+    {
+      "word": "optimization",
+      "start": 0.66,
+      "end": 1.2
+    },
+    {
+      "word": "simplifies",
+      "start": 1.2,
+      "end": 2.02
+    },
+    {
+      "word": "the",
+      "start": 2.02,
+      "end": 2.16
+    },
+    {
+      "word": "same",
+      "start": 2.16,
+      "end": 2.34
+    },
+    {
+      "word": "idea.",
+      "start": 2.34,
+      "end": 2.66
+    },
+    {
+      "word": "Instead",
+      "start": 2.94,
+      "end": 3.5
+    },
+    {
+      "word": "of",
+      "start": 3.5,
+      "end": 3.66
+    },
+    {
+      "word": "training",
+      "start": 3.66,
+      "end": 3.9
+    },
+    {
+      "word": "a",
+      "start": 3.9,
+      "end": 4.02
+    },
+    {
+      "word": "separate",
+      "start": 4.02,
+      "end": 4.26
+    },
+    {
+      "word": "reward",
+      "start": 4.26,
+      "end": 4.54
+    },
+    {
+      "word": "model",
+      "start": 4.54,
+      "end": 4.86
+    },
+    {
+      "word": "and",
+      "start": 4.86,
+      "end": 5.12
+    },
+    {
+      "word": "running",
+      "start": 5.12,
+      "end": 5.32
+    },
+    {
+      "word": "reinforcement",
+      "start": 5.32,
+      "end": 5.66
+    },
+    {
+      "word": "learning,",
+      "start": 5.66,
+      "end": 6.1
+    },
+    {
+      "word": "DPO",
+      "start": 6.46,
+      "end": 6.88
+    },
+    {
+      "word": "turns",
+      "start": 6.88,
+      "end": 7.14
+    },
+    {
+      "word": "preference",
+      "start": 7.14,
+      "end": 7.6
+    },
+    {
+      "word": "pairs",
+      "start": 7.6,
+      "end": 7.88
+    },
+    {
+      "word": "into",
+      "start": 7.88,
+      "end": 8.24
+    },
+    {
+      "word": "a",
+      "start": 8.24,
+      "end": 8.38
+    },
+    {
+      "word": "classification",
+      "start": 8.38,
+      "end": 8.76
+    },
+    {
+      "word": "loss.",
+      "start": 8.76,
+      "end": 9.24
+    },
+    {
+      "word": "It",
+      "start": 9.56,
+      "end": 9.88
+    },
+    {
+      "word": "is",
+      "start": 9.88,
+      "end": 9.96
+    },
+    {
+      "word": "stable,",
+      "start": 9.96,
+      "end": 10.36
+    },
+    {
+      "word": "cheap,",
+      "start": 10.44,
+      "end": 10.9
+    },
+    {
+      "word": "and",
+      "start": 11.04,
+      "end": 11.32
+    },
+    {
+      "word": "often",
+      "start": 11.32,
+      "end": 11.56
+    },
+    {
+      "word": "works",
+      "start": 11.56,
+      "end": 11.82
+    },
+    {
+      "word": "surprisingly",
+      "start": 11.82,
+      "end": 12.14
+    },
+    {
+      "word": "well.",
+      "start": 12.14,
+      "end": 12.6
+    },
+    {
+      "word": "But",
+      "start": 13.1,
+      "end": 13.66
+    },
+    {
+      "word": "every",
+      "start": 13.66,
+      "end": 13.84
+    },
+    {
+      "word": "preference",
+      "start": 13.84,
+      "end": 14.22
+    },
+    {
+      "word": "method",
+      "start": 14.22,
+      "end": 14.48
+    },
+    {
+      "word": "shares",
+      "start": 14.48,
+      "end": 14.8
+    },
+    {
+      "word": "a",
+      "start": 14.8,
+      "end": 15.0
+    },
+    {
+      "word": "failure",
+      "start": 15.0,
+      "end": 15.24
+    },
+    {
+      "word": "mode.",
+      "start": 15.24,
+      "end": 15.52
+    },
+    {
+      "word": "Optimize",
+      "start": 16.14,
+      "end": 16.7
+    },
+    {
+      "word": "too",
+      "start": 16.7,
+      "end": 16.86
+    },
+    {
+      "word": "hard",
+      "start": 16.86,
+      "end": 17.1
+    },
+    {
+      "word": "against",
+      "start": 17.1,
+      "end": 17.34
+    },
+    {
+      "word": "a",
+      "start": 17.34,
+      "end": 17.5
+    },
+    {
+      "word": "proxy,",
+      "start": 17.5,
+      "end": 17.86
+    },
+    {
+      "word": "and",
+      "start": 17.98,
+      "end": 18.28
+    },
+    {
+      "word": "the",
+      "start": 18.28,
+      "end": 18.38
+    },
+    {
+      "word": "model",
+      "start": 18.38,
+      "end": 18.6
+    },
+    {
+      "word": "finds",
+      "start": 18.6,
+      "end": 18.86
+    },
+    {
+      "word": "the",
+      "start": 18.86,
+      "end": 19.06
+    },
+    {
+      "word": "gap.",
+      "start": 19.06,
+      "end": 19.28
+    },
+    {
+      "word": "It",
+      "start": 19.56,
+      "end": 20.04
+    },
+    {
+      "word": "learns",
+      "start": 20.04,
+      "end": 20.2
+    },
+    {
+      "word": "to",
+      "start": 20.2,
+      "end": 20.34
+    },
+    {
+      "word": "produce",
+      "start": 20.34,
+      "end": 20.54
+    },
+    {
+      "word": "answers",
+      "start": 20.54,
+      "end": 20.88
+    },
+    {
+      "word": "that",
+      "start": 20.88,
+      "end": 21.14
+    },
+    {
+      "word": "score",
+      "start": 21.14,
+      "end": 21.34
+    },
+    {
+      "word": "well",
+      "start": 21.34,
+      "end": 21.6
+    },
+    {
+      "word": "rather",
+      "start": 21.6,
+      "end": 21.94
+    },
+    {
+      "word": "than",
+      "start": 21.94,
+      "end": 22.16
+    },
+    {
+      "word": "answers",
+      "start": 22.16,
+      "end": 22.44
+    },
+    {
+      "word": "that",
+      "start": 22.44,
+      "end": 22.68
+    },
+    {
+      "word": "are",
+      "start": 22.68,
+      "end": 22.76
+    },
+    {
+      "word": "good.",
+      "start": 22.76,
+      "end": 22.98
+    },
+    {
+      "word": "Researchers",
+      "start": 23.56,
+      "end": 24.12
+    },
+    {
+      "word": "call",
+      "start": 24.12,
+      "end": 24.48
+    },
+    {
+      "word": "this",
+      "start": 24.48,
+      "end": 24.72
+    },
+    {
+      "word": "reward",
+      "start": 24.72,
+      "end": 25.04
+    },
+    {
+      "word": "over",
+      "start": 25.04,
+      "end": 25.38
+    },
+    {
+      "word": "-optimization.",
+      "start": 25.38,
+      "end": 25.96
+    },
+    {
+      "word": "The",
+      "start": 26.3,
+      "end": 26.7
+    },
+    {
+      "word": "lesson",
+      "start": 26.7,
+      "end": 26.98
+    },
+    {
+      "word": "is",
+      "start": 26.98,
+      "end": 27.12
+    },
+    {
+      "word": "not",
+      "start": 27.12,
+      "end": 27.28
+    },
+    {
+      "word": "to",
+      "start": 27.28,
+      "end": 27.42
+    },
+    {
+      "word": "avoid",
+      "start": 27.42,
+      "end": 27.68
+    },
+    {
+      "word": "optimization.",
+      "start": 27.68,
+      "end": 28.08
+    },
+    {
+      "word": "It",
+      "start": 28.08,
+      "end": 28.9
+    },
+    {
+      "word": "is",
+      "start": 28.9,
+      "end": 29.08
+    },
+    {
+      "word": "to",
+      "start": 29.08,
+      "end": 29.18
+    },
+    {
+      "word": "keep",
+      "start": 29.18,
+      "end": 29.36
+    },
+    {
+      "word": "measuring",
+      "start": 29.36,
+      "end": 29.68
+    },
+    {
+      "word": "against",
+      "start": 29.68,
+      "end": 30.02
+    },
+    {
+      "word": "real",
+      "start": 30.02,
+      "end": 30.32
+    },
+    {
+      "word": "human",
+      "start": 30.32,
+      "end": 30.6
+    },
+    {
+      "word": "judgment,",
+      "start": 30.6,
+      "end": 31.0
+    },
+    {
+      "word": "and",
+      "start": 31.08,
+      "end": 31.48
+    },
+    {
+      "word": "to",
+      "start": 31.48,
+      "end": 31.54
+    },
+    {
+      "word": "stop",
+      "start": 31.54,
+      "end": 31.8
+    },
+    {
+      "word": "before",
+      "start": 31.8,
+      "end": 32.0
+    },
+    {
+      "word": "the",
+      "start": 32.0,
+      "end": 32.18
+    },
+    {
+      "word": "proxy",
+      "start": 32.18,
+      "end": 32.5
+    },
+    {
+      "word": "becomes",
+      "start": 32.5,
+      "end": 32.72
+    },
+    {
+      "word": "the",
+      "start": 32.72,
+      "end": 32.94
+    },
+    {
+      "word": "target.",
+      "start": 32.94,
+      "end": 33.2
+    }
+  ]
+}
