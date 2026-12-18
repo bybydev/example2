@@ -1,180 +1,717 @@
 {
   "audio": "002.here-is-the.mp3",
   "paragraph": 2,
-  "text": "Here is the main point. Split your script into one paragraph per blank line so each paragraph maps to one voiceover clip and one Whisper timing sidecar.",
-  "transcript": "Here is the main point. Split your script into one paragraph per blank line, so each paragraph maps to one voiceover clip and one whisper timing sidecar.",
+  "text": "Here is the core idea. A token can be a single character, part of a word, a whole common word, or a piece of punctuation. Spaces and capitalization matter too. The word red on its own and the same word with a leading space can become different tokens. The tokenizer turns text into a sequence of integer IDs, and each ID points to a vector, a list of numbers the model actually computes with. From that point on, the transformer never sees your letters again. It attends across token vectors and predicts the next token, one step at a time. That is why tokenization is the bridge between human text and everything the model does.",
+  "transcript": "Here is the core idea. A token can be a single character, part of a word, a whole common word, or a piece of punctuation. Spaces and capitalization matter too. The word read on its own, and the same word with a leading space, can become different tokens. The tokenizer turns text into a sequence of integer IDs, and each ID points to a vector, a list of numbers the model actually computes with. From that point on, the transformer never sees your letters again. It attends across token vectors and predicts the next token, one step at a time. That is why tokenization is the bridge between human text and everything the model does.",
   "model": "large-v3",
   "attempts": [
     {
       "model": "large-v3",
-      "failed": 0
+      "failed": 1
     }
   ],
-  "duration": 8.56,
-  "failed_words": 0,
-  "failures": [],
+  "duration": 34.68,
+  "failed_words": 1,
+  "failures": [
+    {
+      "index": 32,
+      "word": "red",
+      "match": "approx",
+      "heard": "read",
+      "start": 10.04
+    }
+  ],
   "extra_heard": [],
   "words": [
     {
       "word": "Here",
       "start": 0.0,
-      "end": 0.32,
+      "end": 0.3,
       "match": "exact"
     },
     {
       "word": "is",
-      "start": 0.32,
-      "end": 0.46,
+      "start": 0.3,
+      "end": 0.44,
       "match": "exact"
     },
     {
       "word": "the",
-      "start": 0.46,
-      "end": 0.56,
+      "start": 0.44,
+      "end": 0.54,
       "match": "exact"
     },
     {
-      "word": "main",
-      "start": 0.56,
+      "word": "core",
+      "start": 0.54,
       "end": 0.74,
       "match": "exact"
     },
     {
-      "word": "point.",
+      "word": "idea.",
       "start": 0.74,
-      "end": 0.98,
+      "end": 1.02,
       "match": "exact"
     },
     {
-      "word": "Split",
-      "start": 1.22,
-      "end": 1.7,
+      "word": "A",
+      "start": 1.26,
+      "end": 1.74,
       "match": "exact"
     },
     {
-      "word": "your",
-      "start": 1.7,
-      "end": 1.9,
+      "word": "token",
+      "start": 1.74,
+      "end": 1.96,
       "match": "exact"
     },
     {
-      "word": "script",
-      "start": 1.9,
-      "end": 2.22,
+      "word": "can",
+      "start": 1.96,
+      "end": 2.12,
       "match": "exact"
     },
     {
-      "word": "into",
-      "start": 2.22,
-      "end": 2.44,
+      "word": "be",
+      "start": 2.12,
+      "end": 2.26,
       "match": "exact"
     },
     {
-      "word": "one",
-      "start": 2.44,
-      "end": 2.66,
+      "word": "a",
+      "start": 2.26,
+      "end": 2.36,
       "match": "exact"
     },
     {
-      "word": "paragraph",
-      "start": 2.66,
-      "end": 3.14,
+      "word": "single",
+      "start": 2.36,
+      "end": 2.6,
       "match": "exact"
     },
     {
-      "word": "per",
-      "start": 3.14,
-      "end": 3.42,
+      "word": "character,",
+      "start": 2.6,
+      "end": 2.94,
       "match": "exact"
     },
     {
-      "word": "blank",
-      "start": 3.42,
-      "end": 3.68,
+      "word": "part",
+      "start": 3.22,
+      "end": 3.54,
       "match": "exact"
     },
     {
-      "word": "line",
-      "start": 3.68,
-      "end": 3.96,
+      "word": "of",
+      "start": 3.54,
+      "end": 3.7,
       "match": "exact"
     },
     {
-      "word": "so",
-      "start": 4.1,
-      "end": 4.28,
+      "word": "a",
+      "start": 3.7,
+      "end": 3.74,
       "match": "exact"
     },
     {
-      "word": "each",
-      "start": 4.28,
-      "end": 4.48,
+      "word": "word,",
+      "start": 3.74,
+      "end": 4.02,
       "match": "exact"
     },
     {
-      "word": "paragraph",
-      "start": 4.48,
-      "end": 4.9,
+      "word": "a",
+      "start": 4.2,
+      "end": 4.38,
       "match": "exact"
     },
     {
-      "word": "maps",
-      "start": 4.9,
-      "end": 5.28,
+      "word": "whole",
+      "start": 4.38,
+      "end": 4.52,
       "match": "exact"
     },
     {
-      "word": "to",
+      "word": "common",
+      "start": 4.52,
+      "end": 4.8,
+      "match": "exact"
+    },
+    {
+      "word": "word,",
+      "start": 4.8,
+      "end": 5.12,
+      "match": "exact"
+    },
+    {
+      "word": "or",
       "start": 5.28,
-      "end": 5.52,
+      "end": 5.5,
       "match": "exact"
     },
     {
-      "word": "one",
-      "start": 5.52,
-      "end": 5.76,
+      "word": "a",
+      "start": 5.5,
+      "end": 5.56,
       "match": "exact"
     },
     {
-      "word": "voiceover",
-      "start": 5.76,
-      "end": 6.22,
+      "word": "piece",
+      "start": 5.56,
+      "end": 5.74,
       "match": "exact"
     },
     {
-      "word": "clip",
-      "start": 6.22,
-      "end": 6.46,
+      "word": "of",
+      "start": 5.74,
+      "end": 5.86,
+      "match": "exact"
+    },
+    {
+      "word": "punctuation.",
+      "start": 5.86,
+      "end": 6.34,
+      "match": "exact"
+    },
+    {
+      "word": "Spaces",
+      "start": 7.0,
+      "end": 7.48,
       "match": "exact"
     },
     {
       "word": "and",
-      "start": 6.46,
-      "end": 6.9,
+      "start": 7.48,
+      "end": 7.66,
+      "match": "exact"
+    },
+    {
+      "word": "capitalization",
+      "start": 7.66,
+      "end": 8.3,
+      "match": "exact"
+    },
+    {
+      "word": "matter",
+      "start": 8.3,
+      "end": 8.68,
+      "match": "exact"
+    },
+    {
+      "word": "too.",
+      "start": 8.68,
+      "end": 8.98,
+      "match": "exact"
+    },
+    {
+      "word": "The",
+      "start": 9.38,
+      "end": 9.86,
+      "match": "exact"
+    },
+    {
+      "word": "word",
+      "start": 9.86,
+      "end": 10.04,
+      "match": "exact"
+    },
+    {
+      "word": "red",
+      "start": 10.04,
+      "end": 10.3,
+      "match": "approx",
+      "heard": "read"
+    },
+    {
+      "word": "on",
+      "start": 10.3,
+      "end": 10.5,
+      "match": "exact"
+    },
+    {
+      "word": "its",
+      "start": 10.5,
+      "end": 10.62,
+      "match": "exact"
+    },
+    {
+      "word": "own",
+      "start": 10.62,
+      "end": 10.96,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 11.02,
+      "end": 11.3,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 11.3,
+      "end": 11.42,
+      "match": "exact"
+    },
+    {
+      "word": "same",
+      "start": 11.42,
+      "end": 11.62,
+      "match": "exact"
+    },
+    {
+      "word": "word",
+      "start": 11.62,
+      "end": 11.88,
+      "match": "exact"
+    },
+    {
+      "word": "with",
+      "start": 11.88,
+      "end": 12.04,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 12.04,
+      "end": 12.1,
+      "match": "exact"
+    },
+    {
+      "word": "leading",
+      "start": 12.1,
+      "end": 12.24,
+      "match": "exact"
+    },
+    {
+      "word": "space",
+      "start": 12.24,
+      "end": 12.6,
+      "match": "exact"
+    },
+    {
+      "word": "can",
+      "start": 12.84,
+      "end": 12.96,
+      "match": "exact"
+    },
+    {
+      "word": "become",
+      "start": 12.96,
+      "end": 13.14,
+      "match": "exact"
+    },
+    {
+      "word": "different",
+      "start": 13.14,
+      "end": 13.44,
+      "match": "exact"
+    },
+    {
+      "word": "tokens.",
+      "start": 13.44,
+      "end": 13.8,
+      "match": "exact"
+    },
+    {
+      "word": "The",
+      "start": 14.28,
+      "end": 14.76,
+      "match": "exact"
+    },
+    {
+      "word": "tokenizer",
+      "start": 14.76,
+      "end": 15.18,
+      "match": "exact"
+    },
+    {
+      "word": "turns",
+      "start": 15.18,
+      "end": 15.52,
+      "match": "exact"
+    },
+    {
+      "word": "text",
+      "start": 15.52,
+      "end": 15.86,
+      "match": "exact"
+    },
+    {
+      "word": "into",
+      "start": 15.86,
+      "end": 16.16,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 16.16,
+      "end": 16.28,
+      "match": "exact"
+    },
+    {
+      "word": "sequence",
+      "start": 16.28,
+      "end": 16.62,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 16.62,
+      "end": 16.84,
+      "match": "exact"
+    },
+    {
+      "word": "integer",
+      "start": 16.84,
+      "end": 17.06,
+      "match": "exact"
+    },
+    {
+      "word": "IDs,",
+      "start": 17.06,
+      "end": 17.48,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 17.76,
+      "end": 18.04,
+      "match": "exact"
+    },
+    {
+      "word": "each",
+      "start": 18.04,
+      "end": 18.2,
+      "match": "exact"
+    },
+    {
+      "word": "ID",
+      "start": 18.2,
+      "end": 18.42,
+      "match": "exact"
+    },
+    {
+      "word": "points",
+      "start": 18.42,
+      "end": 18.72,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 18.72,
+      "end": 18.92,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 18.92,
+      "end": 19.04,
+      "match": "exact"
+    },
+    {
+      "word": "vector,",
+      "start": 19.04,
+      "end": 19.34,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 19.46,
+      "end": 19.68,
+      "match": "exact"
+    },
+    {
+      "word": "list",
+      "start": 19.68,
+      "end": 19.9,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 19.9,
+      "end": 20.0,
+      "match": "exact"
+    },
+    {
+      "word": "numbers",
+      "start": 20.0,
+      "end": 20.28,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 20.28,
+      "end": 20.5,
+      "match": "exact"
+    },
+    {
+      "word": "model",
+      "start": 20.5,
+      "end": 20.74,
+      "match": "exact"
+    },
+    {
+      "word": "actually",
+      "start": 20.74,
+      "end": 21.04,
+      "match": "exact"
+    },
+    {
+      "word": "computes",
+      "start": 21.04,
+      "end": 21.46,
+      "match": "exact"
+    },
+    {
+      "word": "with.",
+      "start": 21.46,
+      "end": 21.64,
+      "match": "exact"
+    },
+    {
+      "word": "From",
+      "start": 22.02,
+      "end": 22.3,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 22.3,
+      "end": 22.44,
+      "match": "exact"
+    },
+    {
+      "word": "point",
+      "start": 22.44,
+      "end": 22.62,
+      "match": "exact"
+    },
+    {
+      "word": "on,",
+      "start": 22.62,
+      "end": 22.86,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 22.94,
+      "end": 23.02,
+      "match": "exact"
+    },
+    {
+      "word": "transformer",
+      "start": 23.02,
+      "end": 23.36,
+      "match": "exact"
+    },
+    {
+      "word": "never",
+      "start": 23.36,
+      "end": 23.74,
+      "match": "exact"
+    },
+    {
+      "word": "sees",
+      "start": 23.74,
+      "end": 24.04,
+      "match": "exact"
+    },
+    {
+      "word": "your",
+      "start": 24.04,
+      "end": 24.22,
+      "match": "exact"
+    },
+    {
+      "word": "letters",
+      "start": 24.22,
+      "end": 24.46,
+      "match": "exact"
+    },
+    {
+      "word": "again.",
+      "start": 24.46,
+      "end": 24.68,
+      "match": "exact"
+    },
+    {
+      "word": "It",
+      "start": 24.96,
+      "end": 25.34,
+      "match": "exact"
+    },
+    {
+      "word": "attends",
+      "start": 25.34,
+      "end": 25.58,
+      "match": "exact"
+    },
+    {
+      "word": "across",
+      "start": 25.58,
+      "end": 25.82,
+      "match": "exact"
+    },
+    {
+      "word": "token",
+      "start": 25.82,
+      "end": 26.24,
+      "match": "exact"
+    },
+    {
+      "word": "vectors",
+      "start": 26.24,
+      "end": 26.6,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 26.6,
+      "end": 26.92,
+      "match": "exact"
+    },
+    {
+      "word": "predicts",
+      "start": 26.92,
+      "end": 27.32,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 27.32,
+      "end": 27.38,
+      "match": "exact"
+    },
+    {
+      "word": "next",
+      "start": 27.38,
+      "end": 27.54,
+      "match": "exact"
+    },
+    {
+      "word": "token,",
+      "start": 27.54,
+      "end": 27.9,
       "match": "exact"
     },
     {
       "word": "one",
-      "start": 6.9,
-      "end": 7.12,
+      "start": 28.04,
+      "end": 28.24,
       "match": "exact"
     },
     {
-      "word": "Whisper",
-      "start": 7.12,
-      "end": 7.44,
+      "word": "step",
+      "start": 28.24,
+      "end": 28.48,
       "match": "exact"
     },
     {
-      "word": "timing",
-      "start": 7.44,
-      "end": 7.76,
+      "word": "at",
+      "start": 28.48,
+      "end": 28.64,
       "match": "exact"
     },
     {
-      "word": "sidecar.",
-      "start": 7.76,
-      "end": 8.26,
+      "word": "a",
+      "start": 28.64,
+      "end": 28.68,
+      "match": "exact"
+    },
+    {
+      "word": "time.",
+      "start": 28.68,
+      "end": 28.94,
+      "match": "exact"
+    },
+    {
+      "word": "That",
+      "start": 30.0,
+      "end": 30.46,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 30.46,
+      "end": 30.58,
+      "match": "exact"
+    },
+    {
+      "word": "why",
+      "start": 30.58,
+      "end": 30.7,
+      "match": "exact"
+    },
+    {
+      "word": "tokenization",
+      "start": 30.7,
+      "end": 31.18,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 31.18,
+      "end": 31.64,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 31.64,
+      "end": 31.74,
+      "match": "exact"
+    },
+    {
+      "word": "bridge",
+      "start": 31.74,
+      "end": 31.96,
+      "match": "exact"
+    },
+    {
+      "word": "between",
+      "start": 31.96,
+      "end": 32.28,
+      "match": "exact"
+    },
+    {
+      "word": "human",
+      "start": 32.28,
+      "end": 32.58,
+      "match": "exact"
+    },
+    {
+      "word": "text",
+      "start": 32.58,
+      "end": 32.86,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 32.86,
+      "end": 33.16,
+      "match": "exact"
+    },
+    {
+      "word": "everything",
+      "start": 33.16,
+      "end": 33.4,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 33.4,
+      "end": 33.66,
+      "match": "exact"
+    },
+    {
+      "word": "model",
+      "start": 33.66,
+      "end": 33.86,
+      "match": "exact"
+    },
+    {
+      "word": "does.",
+      "start": 33.86,
+      "end": 34.1,
       "match": "exact"
     }
   ],
@@ -182,137 +719,577 @@
     {
       "word": "Here",
       "start": 0.0,
-      "end": 0.32
+      "end": 0.3
     },
     {
       "word": "is",
-      "start": 0.32,
-      "end": 0.46
+      "start": 0.3,
+      "end": 0.44
     },
     {
       "word": "the",
-      "start": 0.46,
-      "end": 0.56
+      "start": 0.44,
+      "end": 0.54
     },
     {
-      "word": "main",
-      "start": 0.56,
+      "word": "core",
+      "start": 0.54,
       "end": 0.74
     },
     {
-      "word": "point.",
+      "word": "idea.",
       "start": 0.74,
-      "end": 0.98
+      "end": 1.02
     },
     {
-      "word": "Split",
-      "start": 1.22,
-      "end": 1.7
+      "word": "A",
+      "start": 1.26,
+      "end": 1.74
     },
     {
-      "word": "your",
-      "start": 1.7,
-      "end": 1.9
+      "word": "token",
+      "start": 1.74,
+      "end": 1.96
     },
     {
-      "word": "script",
-      "start": 1.9,
-      "end": 2.22
+      "word": "can",
+      "start": 1.96,
+      "end": 2.12
     },
     {
-      "word": "into",
-      "start": 2.22,
-      "end": 2.44
+      "word": "be",
+      "start": 2.12,
+      "end": 2.26
     },
     {
-      "word": "one",
-      "start": 2.44,
-      "end": 2.66
+      "word": "a",
+      "start": 2.26,
+      "end": 2.36
     },
     {
-      "word": "paragraph",
-      "start": 2.66,
-      "end": 3.14
+      "word": "single",
+      "start": 2.36,
+      "end": 2.6
     },
     {
-      "word": "per",
-      "start": 3.14,
-      "end": 3.42
+      "word": "character,",
+      "start": 2.6,
+      "end": 2.94
     },
     {
-      "word": "blank",
-      "start": 3.42,
-      "end": 3.68
+      "word": "part",
+      "start": 3.22,
+      "end": 3.54
     },
     {
-      "word": "line,",
-      "start": 3.68,
-      "end": 3.96
+      "word": "of",
+      "start": 3.54,
+      "end": 3.7
     },
     {
-      "word": "so",
-      "start": 4.1,
-      "end": 4.28
+      "word": "a",
+      "start": 3.7,
+      "end": 3.74
     },
     {
-      "word": "each",
-      "start": 4.28,
-      "end": 4.48
+      "word": "word,",
+      "start": 3.74,
+      "end": 4.02
     },
     {
-      "word": "paragraph",
-      "start": 4.48,
-      "end": 4.9
+      "word": "a",
+      "start": 4.2,
+      "end": 4.38
     },
     {
-      "word": "maps",
-      "start": 4.9,
-      "end": 5.28
+      "word": "whole",
+      "start": 4.38,
+      "end": 4.52
     },
     {
-      "word": "to",
+      "word": "common",
+      "start": 4.52,
+      "end": 4.8
+    },
+    {
+      "word": "word,",
+      "start": 4.8,
+      "end": 5.12
+    },
+    {
+      "word": "or",
       "start": 5.28,
-      "end": 5.52
+      "end": 5.5
     },
     {
-      "word": "one",
-      "start": 5.52,
-      "end": 5.76
+      "word": "a",
+      "start": 5.5,
+      "end": 5.56
     },
     {
-      "word": "voiceover",
-      "start": 5.76,
-      "end": 6.22
+      "word": "piece",
+      "start": 5.56,
+      "end": 5.74
     },
     {
-      "word": "clip",
-      "start": 6.22,
-      "end": 6.46
+      "word": "of",
+      "start": 5.74,
+      "end": 5.86
+    },
+    {
+      "word": "punctuation.",
+      "start": 5.86,
+      "end": 6.34
+    },
+    {
+      "word": "Spaces",
+      "start": 7.0,
+      "end": 7.48
     },
     {
       "word": "and",
-      "start": 6.46,
-      "end": 6.9
+      "start": 7.48,
+      "end": 7.66
+    },
+    {
+      "word": "capitalization",
+      "start": 7.66,
+      "end": 8.3
+    },
+    {
+      "word": "matter",
+      "start": 8.3,
+      "end": 8.68
+    },
+    {
+      "word": "too.",
+      "start": 8.68,
+      "end": 8.98
+    },
+    {
+      "word": "The",
+      "start": 9.38,
+      "end": 9.86
+    },
+    {
+      "word": "word",
+      "start": 9.86,
+      "end": 10.04
+    },
+    {
+      "word": "read",
+      "start": 10.04,
+      "end": 10.3
+    },
+    {
+      "word": "on",
+      "start": 10.3,
+      "end": 10.5
+    },
+    {
+      "word": "its",
+      "start": 10.5,
+      "end": 10.62
+    },
+    {
+      "word": "own,",
+      "start": 10.62,
+      "end": 10.96
+    },
+    {
+      "word": "and",
+      "start": 11.02,
+      "end": 11.3
+    },
+    {
+      "word": "the",
+      "start": 11.3,
+      "end": 11.42
+    },
+    {
+      "word": "same",
+      "start": 11.42,
+      "end": 11.62
+    },
+    {
+      "word": "word",
+      "start": 11.62,
+      "end": 11.88
+    },
+    {
+      "word": "with",
+      "start": 11.88,
+      "end": 12.04
+    },
+    {
+      "word": "a",
+      "start": 12.04,
+      "end": 12.1
+    },
+    {
+      "word": "leading",
+      "start": 12.1,
+      "end": 12.24
+    },
+    {
+      "word": "space,",
+      "start": 12.24,
+      "end": 12.6
+    },
+    {
+      "word": "can",
+      "start": 12.84,
+      "end": 12.96
+    },
+    {
+      "word": "become",
+      "start": 12.96,
+      "end": 13.14
+    },
+    {
+      "word": "different",
+      "start": 13.14,
+      "end": 13.44
+    },
+    {
+      "word": "tokens.",
+      "start": 13.44,
+      "end": 13.8
+    },
+    {
+      "word": "The",
+      "start": 14.28,
+      "end": 14.76
+    },
+    {
+      "word": "tokenizer",
+      "start": 14.76,
+      "end": 15.18
+    },
+    {
+      "word": "turns",
+      "start": 15.18,
+      "end": 15.52
+    },
+    {
+      "word": "text",
+      "start": 15.52,
+      "end": 15.86
+    },
+    {
+      "word": "into",
+      "start": 15.86,
+      "end": 16.16
+    },
+    {
+      "word": "a",
+      "start": 16.16,
+      "end": 16.28
+    },
+    {
+      "word": "sequence",
+      "start": 16.28,
+      "end": 16.62
+    },
+    {
+      "word": "of",
+      "start": 16.62,
+      "end": 16.84
+    },
+    {
+      "word": "integer",
+      "start": 16.84,
+      "end": 17.06
+    },
+    {
+      "word": "IDs,",
+      "start": 17.06,
+      "end": 17.48
+    },
+    {
+      "word": "and",
+      "start": 17.76,
+      "end": 18.04
+    },
+    {
+      "word": "each",
+      "start": 18.04,
+      "end": 18.2
+    },
+    {
+      "word": "ID",
+      "start": 18.2,
+      "end": 18.42
+    },
+    {
+      "word": "points",
+      "start": 18.42,
+      "end": 18.72
+    },
+    {
+      "word": "to",
+      "start": 18.72,
+      "end": 18.92
+    },
+    {
+      "word": "a",
+      "start": 18.92,
+      "end": 19.04
+    },
+    {
+      "word": "vector,",
+      "start": 19.04,
+      "end": 19.34
+    },
+    {
+      "word": "a",
+      "start": 19.46,
+      "end": 19.68
+    },
+    {
+      "word": "list",
+      "start": 19.68,
+      "end": 19.9
+    },
+    {
+      "word": "of",
+      "start": 19.9,
+      "end": 20.0
+    },
+    {
+      "word": "numbers",
+      "start": 20.0,
+      "end": 20.28
+    },
+    {
+      "word": "the",
+      "start": 20.28,
+      "end": 20.5
+    },
+    {
+      "word": "model",
+      "start": 20.5,
+      "end": 20.74
+    },
+    {
+      "word": "actually",
+      "start": 20.74,
+      "end": 21.04
+    },
+    {
+      "word": "computes",
+      "start": 21.04,
+      "end": 21.46
+    },
+    {
+      "word": "with.",
+      "start": 21.46,
+      "end": 21.64
+    },
+    {
+      "word": "From",
+      "start": 22.02,
+      "end": 22.3
+    },
+    {
+      "word": "that",
+      "start": 22.3,
+      "end": 22.44
+    },
+    {
+      "word": "point",
+      "start": 22.44,
+      "end": 22.62
+    },
+    {
+      "word": "on,",
+      "start": 22.62,
+      "end": 22.86
+    },
+    {
+      "word": "the",
+      "start": 22.94,
+      "end": 23.02
+    },
+    {
+      "word": "transformer",
+      "start": 23.02,
+      "end": 23.36
+    },
+    {
+      "word": "never",
+      "start": 23.36,
+      "end": 23.74
+    },
+    {
+      "word": "sees",
+      "start": 23.74,
+      "end": 24.04
+    },
+    {
+      "word": "your",
+      "start": 24.04,
+      "end": 24.22
+    },
+    {
+      "word": "letters",
+      "start": 24.22,
+      "end": 24.46
+    },
+    {
+      "word": "again.",
+      "start": 24.46,
+      "end": 24.68
+    },
+    {
+      "word": "It",
+      "start": 24.96,
+      "end": 25.34
+    },
+    {
+      "word": "attends",
+      "start": 25.34,
+      "end": 25.58
+    },
+    {
+      "word": "across",
+      "start": 25.58,
+      "end": 25.82
+    },
+    {
+      "word": "token",
+      "start": 25.82,
+      "end": 26.24
+    },
+    {
+      "word": "vectors",
+      "start": 26.24,
+      "end": 26.6
+    },
+    {
+      "word": "and",
+      "start": 26.6,
+      "end": 26.92
+    },
+    {
+      "word": "predicts",
+      "start": 26.92,
+      "end": 27.32
+    },
+    {
+      "word": "the",
+      "start": 27.32,
+      "end": 27.38
+    },
+    {
+      "word": "next",
+      "start": 27.38,
+      "end": 27.54
+    },
+    {
+      "word": "token,",
+      "start": 27.54,
+      "end": 27.9
     },
     {
       "word": "one",
-      "start": 6.9,
-      "end": 7.12
+      "start": 28.04,
+      "end": 28.24
     },
     {
-      "word": "whisper",
-      "start": 7.12,
-      "end": 7.44
+      "word": "step",
+      "start": 28.24,
+      "end": 28.48
     },
     {
-      "word": "timing",
-      "start": 7.44,
-      "end": 7.76
+      "word": "at",
+      "start": 28.48,
+      "end": 28.64
     },
     {
-      "word": "sidecar.",
-      "start": 7.76,
-      "end": 8.26
+      "word": "a",
+      "start": 28.64,
+      "end": 28.68
+    },
+    {
+      "word": "time.",
+      "start": 28.68,
+      "end": 28.94
+    },
+    {
+      "word": "That",
+      "start": 30.0,
+      "end": 30.46
+    },
+    {
+      "word": "is",
+      "start": 30.46,
+      "end": 30.58
+    },
+    {
+      "word": "why",
+      "start": 30.58,
+      "end": 30.7
+    },
+    {
+      "word": "tokenization",
+      "start": 30.7,
+      "end": 31.18
+    },
+    {
+      "word": "is",
+      "start": 31.18,
+      "end": 31.64
+    },
+    {
+      "word": "the",
+      "start": 31.64,
+      "end": 31.74
+    },
+    {
+      "word": "bridge",
+      "start": 31.74,
+      "end": 31.96
+    },
+    {
+      "word": "between",
+      "start": 31.96,
+      "end": 32.28
+    },
+    {
+      "word": "human",
+      "start": 32.28,
+      "end": 32.58
+    },
+    {
+      "word": "text",
+      "start": 32.58,
+      "end": 32.86
+    },
+    {
+      "word": "and",
+      "start": 32.86,
+      "end": 33.16
+    },
+    {
+      "word": "everything",
+      "start": 33.16,
+      "end": 33.4
+    },
+    {
+      "word": "the",
+      "start": 33.4,
+      "end": 33.66
+    },
+    {
+      "word": "model",
+      "start": 33.66,
+      "end": 33.86
+    },
+    {
+      "word": "does.",
+      "start": 33.86,
+      "end": 34.1
     }
   ]
 }

@@ -1,0 +1,1176 @@
+{
+  "audio": "004.this-is-what.mp3",
+  "paragraph": 4,
+  "text": "This is what that looks like on real text. A common word like token might be a single token, while a longer word such as encoding can split into two smaller pieces. Each piece already exists in the vocabulary, so even words the model never saw during training can still be turned into a short sequence of known tokens. That is also why a leading space often belongs to the token, and why token rules differ between model families. The same sentence can even change its token count across model versions, so check the count with the target tokenizer instead of reusing an old estimate.",
+  "transcript": "This is what that looks like on real text. A common word like token might be a single token, while a longer word such as encoding can split into two smaller pieces. Each piece already exists in the vocabulary, so even words the model never saw during training can still be turned into a short sequence of known tokens. That is also why a leading space often belongs to the token, and why token rules differ between model families. The same sentence can even change its token count across model versions, so check the count with the target tokenizer instead of reusing an old estimate.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 0
+    }
+  ],
+  "duration": 27.92,
+  "failed_words": 0,
+  "failures": [],
+  "extra_heard": [],
+  "words": [
+    {
+      "word": "This",
+      "start": 0.0,
+      "end": 0.22,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 0.22,
+      "end": 0.32,
+      "match": "exact"
+    },
+    {
+      "word": "what",
+      "start": 0.32,
+      "end": 0.44,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 0.44,
+      "end": 0.54,
+      "match": "exact"
+    },
+    {
+      "word": "looks",
+      "start": 0.54,
+      "end": 0.72,
+      "match": "exact"
+    },
+    {
+      "word": "like",
+      "start": 0.72,
+      "end": 0.88,
+      "match": "exact"
+    },
+    {
+      "word": "on",
+      "start": 0.88,
+      "end": 1.0,
+      "match": "exact"
+    },
+    {
+      "word": "real",
+      "start": 1.0,
+      "end": 1.14,
+      "match": "exact"
+    },
+    {
+      "word": "text.",
+      "start": 1.14,
+      "end": 1.42,
+      "match": "exact"
+    },
+    {
+      "word": "A",
+      "start": 1.66,
+      "end": 2.06,
+      "match": "exact"
+    },
+    {
+      "word": "common",
+      "start": 2.06,
+      "end": 2.34,
+      "match": "exact"
+    },
+    {
+      "word": "word",
+      "start": 2.34,
+      "end": 2.58,
+      "match": "exact"
+    },
+    {
+      "word": "like",
+      "start": 2.58,
+      "end": 2.76,
+      "match": "exact"
+    },
+    {
+      "word": "token",
+      "start": 2.76,
+      "end": 3.08,
+      "match": "exact"
+    },
+    {
+      "word": "might",
+      "start": 3.08,
+      "end": 3.36,
+      "match": "exact"
+    },
+    {
+      "word": "be",
+      "start": 3.36,
+      "end": 3.56,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 3.56,
+      "end": 3.68,
+      "match": "exact"
+    },
+    {
+      "word": "single",
+      "start": 3.68,
+      "end": 3.9,
+      "match": "exact"
+    },
+    {
+      "word": "token,",
+      "start": 3.9,
+      "end": 4.2,
+      "match": "exact"
+    },
+    {
+      "word": "while",
+      "start": 4.34,
+      "end": 4.74,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 4.74,
+      "end": 4.9,
+      "match": "exact"
+    },
+    {
+      "word": "longer",
+      "start": 4.9,
+      "end": 5.12,
+      "match": "exact"
+    },
+    {
+      "word": "word",
+      "start": 5.12,
+      "end": 5.44,
+      "match": "exact"
+    },
+    {
+      "word": "such",
+      "start": 5.44,
+      "end": 5.64,
+      "match": "exact"
+    },
+    {
+      "word": "as",
+      "start": 5.64,
+      "end": 5.78,
+      "match": "exact"
+    },
+    {
+      "word": "encoding",
+      "start": 5.78,
+      "end": 6.0,
+      "match": "exact"
+    },
+    {
+      "word": "can",
+      "start": 6.0,
+      "end": 6.36,
+      "match": "exact"
+    },
+    {
+      "word": "split",
+      "start": 6.36,
+      "end": 6.6,
+      "match": "exact"
+    },
+    {
+      "word": "into",
+      "start": 6.6,
+      "end": 6.84,
+      "match": "exact"
+    },
+    {
+      "word": "two",
+      "start": 6.84,
+      "end": 7.06,
+      "match": "exact"
+    },
+    {
+      "word": "smaller",
+      "start": 7.06,
+      "end": 7.32,
+      "match": "exact"
+    },
+    {
+      "word": "pieces.",
+      "start": 7.32,
+      "end": 7.6,
+      "match": "exact"
+    },
+    {
+      "word": "Each",
+      "start": 8.16,
+      "end": 8.6,
+      "match": "exact"
+    },
+    {
+      "word": "piece",
+      "start": 8.6,
+      "end": 8.84,
+      "match": "exact"
+    },
+    {
+      "word": "already",
+      "start": 8.84,
+      "end": 9.16,
+      "match": "exact"
+    },
+    {
+      "word": "exists",
+      "start": 9.16,
+      "end": 9.6,
+      "match": "exact"
+    },
+    {
+      "word": "in",
+      "start": 9.6,
+      "end": 9.78,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 9.78,
+      "end": 9.84,
+      "match": "exact"
+    },
+    {
+      "word": "vocabulary,",
+      "start": 9.84,
+      "end": 10.18,
+      "match": "exact"
+    },
+    {
+      "word": "so",
+      "start": 10.5,
+      "end": 10.84,
+      "match": "exact"
+    },
+    {
+      "word": "even",
+      "start": 10.84,
+      "end": 11.08,
+      "match": "exact"
+    },
+    {
+      "word": "words",
+      "start": 11.08,
+      "end": 11.42,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 11.42,
+      "end": 11.58,
+      "match": "exact"
+    },
+    {
+      "word": "model",
+      "start": 11.58,
+      "end": 11.76,
+      "match": "exact"
+    },
+    {
+      "word": "never",
+      "start": 11.76,
+      "end": 11.96,
+      "match": "exact"
+    },
+    {
+      "word": "saw",
+      "start": 11.96,
+      "end": 12.22,
+      "match": "exact"
+    },
+    {
+      "word": "during",
+      "start": 12.22,
+      "end": 12.42,
+      "match": "exact"
+    },
+    {
+      "word": "training",
+      "start": 12.42,
+      "end": 12.82,
+      "match": "exact"
+    },
+    {
+      "word": "can",
+      "start": 12.82,
+      "end": 13.08,
+      "match": "exact"
+    },
+    {
+      "word": "still",
+      "start": 13.08,
+      "end": 13.3,
+      "match": "exact"
+    },
+    {
+      "word": "be",
+      "start": 13.3,
+      "end": 13.42,
+      "match": "exact"
+    },
+    {
+      "word": "turned",
+      "start": 13.42,
+      "end": 13.66,
+      "match": "exact"
+    },
+    {
+      "word": "into",
+      "start": 13.66,
+      "end": 13.88,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 13.88,
+      "end": 14.0,
+      "match": "exact"
+    },
+    {
+      "word": "short",
+      "start": 14.0,
+      "end": 14.2,
+      "match": "exact"
+    },
+    {
+      "word": "sequence",
+      "start": 14.2,
+      "end": 14.58,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 14.58,
+      "end": 14.78,
+      "match": "exact"
+    },
+    {
+      "word": "known",
+      "start": 14.78,
+      "end": 14.92,
+      "match": "exact"
+    },
+    {
+      "word": "tokens.",
+      "start": 14.92,
+      "end": 15.26,
+      "match": "exact"
+    },
+    {
+      "word": "That",
+      "start": 15.7,
+      "end": 16.14,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 16.14,
+      "end": 16.26,
+      "match": "exact"
+    },
+    {
+      "word": "also",
+      "start": 16.26,
+      "end": 16.52,
+      "match": "exact"
+    },
+    {
+      "word": "why",
+      "start": 16.52,
+      "end": 16.74,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 16.74,
+      "end": 16.88,
+      "match": "exact"
+    },
+    {
+      "word": "leading",
+      "start": 16.88,
+      "end": 17.02,
+      "match": "exact"
+    },
+    {
+      "word": "space",
+      "start": 17.02,
+      "end": 17.22,
+      "match": "exact"
+    },
+    {
+      "word": "often",
+      "start": 17.22,
+      "end": 17.6,
+      "match": "exact"
+    },
+    {
+      "word": "belongs",
+      "start": 17.6,
+      "end": 18.0,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 18.0,
+      "end": 18.18,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 18.18,
+      "end": 18.24,
+      "match": "exact"
+    },
+    {
+      "word": "token,",
+      "start": 18.24,
+      "end": 18.52,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 18.64,
+      "end": 18.98,
+      "match": "exact"
+    },
+    {
+      "word": "why",
+      "start": 18.98,
+      "end": 19.08,
+      "match": "exact"
+    },
+    {
+      "word": "token",
+      "start": 19.08,
+      "end": 19.34,
+      "match": "exact"
+    },
+    {
+      "word": "rules",
+      "start": 19.34,
+      "end": 19.58,
+      "match": "exact"
+    },
+    {
+      "word": "differ",
+      "start": 19.58,
+      "end": 19.9,
+      "match": "exact"
+    },
+    {
+      "word": "between",
+      "start": 19.9,
+      "end": 20.2,
+      "match": "exact"
+    },
+    {
+      "word": "model",
+      "start": 20.2,
+      "end": 20.46,
+      "match": "exact"
+    },
+    {
+      "word": "families.",
+      "start": 20.46,
+      "end": 20.84,
+      "match": "exact"
+    },
+    {
+      "word": "The",
+      "start": 21.24,
+      "end": 21.68,
+      "match": "exact"
+    },
+    {
+      "word": "same",
+      "start": 21.68,
+      "end": 21.84,
+      "match": "exact"
+    },
+    {
+      "word": "sentence",
+      "start": 21.84,
+      "end": 22.12,
+      "match": "exact"
+    },
+    {
+      "word": "can",
+      "start": 22.12,
+      "end": 22.32,
+      "match": "exact"
+    },
+    {
+      "word": "even",
+      "start": 22.32,
+      "end": 22.48,
+      "match": "exact"
+    },
+    {
+      "word": "change",
+      "start": 22.48,
+      "end": 22.76,
+      "match": "exact"
+    },
+    {
+      "word": "its",
+      "start": 22.76,
+      "end": 22.92,
+      "match": "exact"
+    },
+    {
+      "word": "token",
+      "start": 22.92,
+      "end": 23.12,
+      "match": "exact"
+    },
+    {
+      "word": "count",
+      "start": 23.12,
+      "end": 23.38,
+      "match": "exact"
+    },
+    {
+      "word": "across",
+      "start": 23.38,
+      "end": 23.6,
+      "match": "exact"
+    },
+    {
+      "word": "model",
+      "start": 23.6,
+      "end": 23.88,
+      "match": "exact"
+    },
+    {
+      "word": "versions,",
+      "start": 23.88,
+      "end": 24.2,
+      "match": "exact"
+    },
+    {
+      "word": "so",
+      "start": 24.4,
+      "end": 24.7,
+      "match": "exact"
+    },
+    {
+      "word": "check",
+      "start": 24.7,
+      "end": 24.9,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 24.9,
+      "end": 25.06,
+      "match": "exact"
+    },
+    {
+      "word": "count",
+      "start": 25.06,
+      "end": 25.26,
+      "match": "exact"
+    },
+    {
+      "word": "with",
+      "start": 25.26,
+      "end": 25.42,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 25.42,
+      "end": 25.5,
+      "match": "exact"
+    },
+    {
+      "word": "target",
+      "start": 25.5,
+      "end": 25.72,
+      "match": "exact"
+    },
+    {
+      "word": "tokenizer",
+      "start": 25.72,
+      "end": 26.2,
+      "match": "exact"
+    },
+    {
+      "word": "instead",
+      "start": 26.2,
+      "end": 26.56,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 26.56,
+      "end": 26.76,
+      "match": "exact"
+    },
+    {
+      "word": "reusing",
+      "start": 26.76,
+      "end": 27.04,
+      "match": "exact"
+    },
+    {
+      "word": "an",
+      "start": 27.04,
+      "end": 27.16,
+      "match": "exact"
+    },
+    {
+      "word": "old",
+      "start": 27.16,
+      "end": 27.28,
+      "match": "exact"
+    },
+    {
+      "word": "estimate.",
+      "start": 27.28,
+      "end": 27.56,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "This",
+      "start": 0.0,
+      "end": 0.22
+    },
+    {
+      "word": "is",
+      "start": 0.22,
+      "end": 0.32
+    },
+    {
+      "word": "what",
+      "start": 0.32,
+      "end": 0.44
+    },
+    {
+      "word": "that",
+      "start": 0.44,
+      "end": 0.54
+    },
+    {
+      "word": "looks",
+      "start": 0.54,
+      "end": 0.72
+    },
+    {
+      "word": "like",
+      "start": 0.72,
+      "end": 0.88
+    },
+    {
+      "word": "on",
+      "start": 0.88,
+      "end": 1.0
+    },
+    {
+      "word": "real",
+      "start": 1.0,
+      "end": 1.14
+    },
+    {
+      "word": "text.",
+      "start": 1.14,
+      "end": 1.42
+    },
+    {
+      "word": "A",
+      "start": 1.66,
+      "end": 2.06
+    },
+    {
+      "word": "common",
+      "start": 2.06,
+      "end": 2.34
+    },
+    {
+      "word": "word",
+      "start": 2.34,
+      "end": 2.58
+    },
+    {
+      "word": "like",
+      "start": 2.58,
+      "end": 2.76
+    },
+    {
+      "word": "token",
+      "start": 2.76,
+      "end": 3.08
+    },
+    {
+      "word": "might",
+      "start": 3.08,
+      "end": 3.36
+    },
+    {
+      "word": "be",
+      "start": 3.36,
+      "end": 3.56
+    },
+    {
+      "word": "a",
+      "start": 3.56,
+      "end": 3.68
+    },
+    {
+      "word": "single",
+      "start": 3.68,
+      "end": 3.9
+    },
+    {
+      "word": "token,",
+      "start": 3.9,
+      "end": 4.2
+    },
+    {
+      "word": "while",
+      "start": 4.34,
+      "end": 4.74
+    },
+    {
+      "word": "a",
+      "start": 4.74,
+      "end": 4.9
+    },
+    {
+      "word": "longer",
+      "start": 4.9,
+      "end": 5.12
+    },
+    {
+      "word": "word",
+      "start": 5.12,
+      "end": 5.44
+    },
+    {
+      "word": "such",
+      "start": 5.44,
+      "end": 5.64
+    },
+    {
+      "word": "as",
+      "start": 5.64,
+      "end": 5.78
+    },
+    {
+      "word": "encoding",
+      "start": 5.78,
+      "end": 6.0
+    },
+    {
+      "word": "can",
+      "start": 6.0,
+      "end": 6.36
+    },
+    {
+      "word": "split",
+      "start": 6.36,
+      "end": 6.6
+    },
+    {
+      "word": "into",
+      "start": 6.6,
+      "end": 6.84
+    },
+    {
+      "word": "two",
+      "start": 6.84,
+      "end": 7.06
+    },
+    {
+      "word": "smaller",
+      "start": 7.06,
+      "end": 7.32
+    },
+    {
+      "word": "pieces.",
+      "start": 7.32,
+      "end": 7.6
+    },
+    {
+      "word": "Each",
+      "start": 8.16,
+      "end": 8.6
+    },
+    {
+      "word": "piece",
+      "start": 8.6,
+      "end": 8.84
+    },
+    {
+      "word": "already",
+      "start": 8.84,
+      "end": 9.16
+    },
+    {
+      "word": "exists",
+      "start": 9.16,
+      "end": 9.6
+    },
+    {
+      "word": "in",
+      "start": 9.6,
+      "end": 9.78
+    },
+    {
+      "word": "the",
+      "start": 9.78,
+      "end": 9.84
+    },
+    {
+      "word": "vocabulary,",
+      "start": 9.84,
+      "end": 10.18
+    },
+    {
+      "word": "so",
+      "start": 10.5,
+      "end": 10.84
+    },
+    {
+      "word": "even",
+      "start": 10.84,
+      "end": 11.08
+    },
+    {
+      "word": "words",
+      "start": 11.08,
+      "end": 11.42
+    },
+    {
+      "word": "the",
+      "start": 11.42,
+      "end": 11.58
+    },
+    {
+      "word": "model",
+      "start": 11.58,
+      "end": 11.76
+    },
+    {
+      "word": "never",
+      "start": 11.76,
+      "end": 11.96
+    },
+    {
+      "word": "saw",
+      "start": 11.96,
+      "end": 12.22
+    },
+    {
+      "word": "during",
+      "start": 12.22,
+      "end": 12.42
+    },
+    {
+      "word": "training",
+      "start": 12.42,
+      "end": 12.82
+    },
+    {
+      "word": "can",
+      "start": 12.82,
+      "end": 13.08
+    },
+    {
+      "word": "still",
+      "start": 13.08,
+      "end": 13.3
+    },
+    {
+      "word": "be",
+      "start": 13.3,
+      "end": 13.42
+    },
+    {
+      "word": "turned",
+      "start": 13.42,
+      "end": 13.66
+    },
+    {
+      "word": "into",
+      "start": 13.66,
+      "end": 13.88
+    },
+    {
+      "word": "a",
+      "start": 13.88,
+      "end": 14.0
+    },
+    {
+      "word": "short",
+      "start": 14.0,
+      "end": 14.2
+    },
+    {
+      "word": "sequence",
+      "start": 14.2,
+      "end": 14.58
+    },
+    {
+      "word": "of",
+      "start": 14.58,
+      "end": 14.78
+    },
+    {
+      "word": "known",
+      "start": 14.78,
+      "end": 14.92
+    },
+    {
+      "word": "tokens.",
+      "start": 14.92,
+      "end": 15.26
+    },
+    {
+      "word": "That",
+      "start": 15.7,
+      "end": 16.14
+    },
+    {
+      "word": "is",
+      "start": 16.14,
+      "end": 16.26
+    },
+    {
+      "word": "also",
+      "start": 16.26,
+      "end": 16.52
+    },
+    {
+      "word": "why",
+      "start": 16.52,
+      "end": 16.74
+    },
+    {
+      "word": "a",
+      "start": 16.74,
+      "end": 16.88
+    },
+    {
+      "word": "leading",
+      "start": 16.88,
+      "end": 17.02
+    },
+    {
+      "word": "space",
+      "start": 17.02,
+      "end": 17.22
+    },
+    {
+      "word": "often",
+      "start": 17.22,
+      "end": 17.6
+    },
+    {
+      "word": "belongs",
+      "start": 17.6,
+      "end": 18.0
+    },
+    {
+      "word": "to",
+      "start": 18.0,
+      "end": 18.18
+    },
+    {
+      "word": "the",
+      "start": 18.18,
+      "end": 18.24
+    },
+    {
+      "word": "token,",
+      "start": 18.24,
+      "end": 18.52
+    },
+    {
+      "word": "and",
+      "start": 18.64,
+      "end": 18.98
+    },
+    {
+      "word": "why",
+      "start": 18.98,
+      "end": 19.08
+    },
+    {
+      "word": "token",
+      "start": 19.08,
+      "end": 19.34
+    },
+    {
+      "word": "rules",
+      "start": 19.34,
+      "end": 19.58
+    },
+    {
+      "word": "differ",
+      "start": 19.58,
+      "end": 19.9
+    },
+    {
+      "word": "between",
+      "start": 19.9,
+      "end": 20.2
+    },
+    {
+      "word": "model",
+      "start": 20.2,
+      "end": 20.46
+    },
+    {
+      "word": "families.",
+      "start": 20.46,
+      "end": 20.84
+    },
+    {
+      "word": "The",
+      "start": 21.24,
+      "end": 21.68
+    },
+    {
+      "word": "same",
+      "start": 21.68,
+      "end": 21.84
+    },
+    {
+      "word": "sentence",
+      "start": 21.84,
+      "end": 22.12
+    },
+    {
+      "word": "can",
+      "start": 22.12,
+      "end": 22.32
+    },
+    {
+      "word": "even",
+      "start": 22.32,
+      "end": 22.48
+    },
+    {
+      "word": "change",
+      "start": 22.48,
+      "end": 22.76
+    },
+    {
+      "word": "its",
+      "start": 22.76,
+      "end": 22.92
+    },
+    {
+      "word": "token",
+      "start": 22.92,
+      "end": 23.12
+    },
+    {
+      "word": "count",
+      "start": 23.12,
+      "end": 23.38
+    },
+    {
+      "word": "across",
+      "start": 23.38,
+      "end": 23.6
+    },
+    {
+      "word": "model",
+      "start": 23.6,
+      "end": 23.88
+    },
+    {
+      "word": "versions,",
+      "start": 23.88,
+      "end": 24.2
+    },
+    {
+      "word": "so",
+      "start": 24.4,
+      "end": 24.7
+    },
+    {
+      "word": "check",
+      "start": 24.7,
+      "end": 24.9
+    },
+    {
+      "word": "the",
+      "start": 24.9,
+      "end": 25.06
+    },
+    {
+      "word": "count",
+      "start": 25.06,
+      "end": 25.26
+    },
+    {
+      "word": "with",
+      "start": 25.26,
+      "end": 25.42
+    },
+    {
+      "word": "the",
+      "start": 25.42,
+      "end": 25.5
+    },
+    {
+      "word": "target",
+      "start": 25.5,
+      "end": 25.72
+    },
+    {
+      "word": "tokenizer",
+      "start": 25.72,
+      "end": 26.2
+    },
+    {
+      "word": "instead",
+      "start": 26.2,
+      "end": 26.56
+    },
+    {
+      "word": "of",
+      "start": 26.56,
+      "end": 26.76
+    },
+    {
+      "word": "reusing",
+      "start": 26.76,
+      "end": 27.04
+    },
+    {
+      "word": "an",
+      "start": 27.04,
+      "end": 27.16
+    },
+    {
+      "word": "old",
+      "start": 27.16,
+      "end": 27.28
+    },
+    {
+      "word": "estimate.",
+      "start": 27.28,
+      "end": 27.56
+    }
+  ]
+}

@@ -5,43 +5,81 @@
   "fps": 30,
   "width": 1920,
   "height": 1080,
-  "totalFrames": 734,
-  "totalSeconds": 24.467,
+  "totalFrames": 7599,
+  "totalSeconds": 253.3,
   "chapters": [
     {
       "id": "01-hook",
       "compositionId": "Chapter01Hook",
       "title": "Hook",
       "startFrame": 0,
-      "durationInFrames": 210,
+      "durationInFrames": 929,
       "startSeconds": 0.0,
-      "durationSeconds": 7.0,
+      "durationSeconds": 30.967,
       "paragraphs": [
         1
       ]
     },
     {
-      "id": "02-main-point",
-      "compositionId": "Chapter02MainPoint",
-      "title": "Main Point",
-      "startFrame": 210,
-      "durationInFrames": 299,
-      "startSeconds": 7.0,
-      "durationSeconds": 9.967,
+      "id": "02-not-words",
+      "compositionId": "Chapter02NotWords",
+      "title": "Tokens, Not Words",
+      "startFrame": 929,
+      "durationInFrames": 1083,
+      "startSeconds": 30.967,
+      "durationSeconds": 36.1,
       "paragraphs": [
         2
       ]
     },
     {
-      "id": "03-outro",
-      "compositionId": "Chapter03Outro",
-      "title": "Outro",
-      "startFrame": 509,
-      "durationInFrames": 225,
-      "startSeconds": 16.967,
-      "durationSeconds": 7.5,
+      "id": "03-bpe",
+      "compositionId": "Chapter03Bpe",
+      "title": "Byte Pair Encoding",
+      "startFrame": 2012,
+      "durationInFrames": 2032,
+      "startSeconds": 67.067,
+      "durationSeconds": 67.733,
       "paragraphs": [
-        3
+        3,
+        4
+      ]
+    },
+    {
+      "id": "04-consequences",
+      "compositionId": "Chapter04Consequences",
+      "title": "Why Tokens Matter",
+      "startFrame": 4044,
+      "durationInFrames": 2446,
+      "startSeconds": 134.8,
+      "durationSeconds": 81.533,
+      "paragraphs": [
+        5,
+        6
+      ]
+    },
+    {
+      "id": "05-recap",
+      "compositionId": "Chapter05Recap",
+      "title": "Recap",
+      "startFrame": 6490,
+      "durationInFrames": 809,
+      "startSeconds": 216.333,
+      "durationSeconds": 26.967,
+      "paragraphs": [
+        7
+      ]
+    },
+    {
+      "id": "06-outro",
+      "compositionId": "Chapter06Outro",
+      "title": "Outro",
+      "startFrame": 7299,
+      "durationInFrames": 300,
+      "startSeconds": 243.3,
+      "durationSeconds": 10.0,
+      "paragraphs": [
+        8
       ]
     }
   ],
@@ -50,236 +88,3821 @@
       "paragraph": 1,
       "chapterId": "01-hook",
       "startFrame": 0,
-      "durationInFrames": 162,
+      "durationInFrames": 881,
       "leadFrames": 15,
-      "voiceFrames": 138,
-      "audioFile": "voiceover/001.welcome-to-this.mp3",
+      "voiceFrames": 857,
+      "audioFile": "voiceover/001.ask-a-language.mp3",
       "timingSource": "whisper",
-      "text": "Welcome to this video. Replace this hook paragraph with your real opening narration.",
+      "text": "Ask a language model how many times the letter r appears in strawberry, and it may stumble. Translate the same question into another language, and the price can multiply. Even a model upgrade can change how many tokens the exact same sentence becomes. None of that is a reasoning bug. Language models never read letters or words the way we do. They read tokens, the small chunks that text is chopped into before the model sees anything. Once you understand tokens, context limits, usage bills, and a lot of strange model behavior all start to make sense.",
       "words": [
         {
-          "w": "Welcome",
+          "w": "Ask",
           "s": 15,
           "e": 26
         },
         {
-          "w": "to",
+          "w": "a",
           "s": 26,
-          "e": 31
+          "e": 29
         },
         {
-          "w": "this",
-          "s": 31,
-          "e": 34
+          "w": "language",
+          "s": 29,
+          "e": 37
         },
         {
-          "w": "video.",
-          "s": 34,
-          "e": 41
+          "w": "model",
+          "s": 37,
+          "e": 44
         },
         {
-          "w": "Replace",
+          "w": "how",
+          "s": 44,
+          "e": 53
+        },
+        {
+          "w": "many",
+          "s": 53,
+          "e": 59
+        },
+        {
+          "w": "times",
           "s": 59,
-          "e": 73
+          "e": 70
         },
         {
-          "w": "this",
-          "s": 73,
-          "e": 77
+          "w": "the",
+          "s": 70,
+          "e": 76
         },
         {
-          "w": "hook",
-          "s": 77,
+          "w": "letter",
+          "s": 76,
           "e": 82
         },
         {
-          "w": "paragraph",
+          "w": "r",
           "s": 82,
-          "e": 92
+          "e": 89
         },
         {
-          "w": "with",
-          "s": 92,
+          "w": "appears",
+          "s": 89,
           "e": 104
         },
         {
-          "w": "your",
+          "w": "in",
           "s": 104,
-          "e": 109
+          "e": 110
         },
         {
-          "w": "real",
-          "s": 109,
-          "e": 116
+          "w": "strawberry,",
+          "s": 110,
+          "e": 121
         },
         {
-          "w": "opening",
-          "s": 116,
-          "e": 126
+          "w": "and",
+          "s": 129,
+          "e": 141
         },
         {
-          "w": "narration.",
-          "s": 126,
-          "e": 136
+          "w": "it",
+          "s": 141,
+          "e": 143
+        },
+        {
+          "w": "may",
+          "s": 143,
+          "e": 147
+        },
+        {
+          "w": "stumble.",
+          "s": 147,
+          "e": 156
+        },
+        {
+          "w": "Translate",
+          "s": 175,
+          "e": 189
+        },
+        {
+          "w": "the",
+          "s": 189,
+          "e": 193
+        },
+        {
+          "w": "same",
+          "s": 193,
+          "e": 198
+        },
+        {
+          "w": "question",
+          "s": 198,
+          "e": 209
+        },
+        {
+          "w": "into",
+          "s": 209,
+          "e": 217
+        },
+        {
+          "w": "another",
+          "s": 217,
+          "e": 224
+        },
+        {
+          "w": "language,",
+          "s": 224,
+          "e": 236
+        },
+        {
+          "w": "and",
+          "s": 241,
+          "e": 246
+        },
+        {
+          "w": "the",
+          "s": 246,
+          "e": 248
+        },
+        {
+          "w": "price",
+          "s": 248,
+          "e": 255
+        },
+        {
+          "w": "can",
+          "s": 255,
+          "e": 260
+        },
+        {
+          "w": "multiply.",
+          "s": 260,
+          "e": 268
+        },
+        {
+          "w": "Even",
+          "s": 281,
+          "e": 296
+        },
+        {
+          "w": "a",
+          "s": 296,
+          "e": 299
+        },
+        {
+          "w": "model",
+          "s": 299,
+          "e": 306
+        },
+        {
+          "w": "upgrade",
+          "s": 306,
+          "e": 314
+        },
+        {
+          "w": "can",
+          "s": 314,
+          "e": 324
+        },
+        {
+          "w": "change",
+          "s": 324,
+          "e": 331
+        },
+        {
+          "w": "how",
+          "s": 331,
+          "e": 336
+        },
+        {
+          "w": "many",
+          "s": 336,
+          "e": 340
+        },
+        {
+          "w": "tokens",
+          "s": 340,
+          "e": 348
+        },
+        {
+          "w": "the",
+          "s": 348,
+          "e": 356
+        },
+        {
+          "w": "exact",
+          "s": 356,
+          "e": 362
+        },
+        {
+          "w": "same",
+          "s": 362,
+          "e": 370
+        },
+        {
+          "w": "sentence",
+          "s": 370,
+          "e": 379
+        },
+        {
+          "w": "becomes.",
+          "s": 379,
+          "e": 390
+        },
+        {
+          "w": "None",
+          "s": 400,
+          "e": 414
+        },
+        {
+          "w": "of",
+          "s": 414,
+          "e": 418
+        },
+        {
+          "w": "that",
+          "s": 418,
+          "e": 421
+        },
+        {
+          "w": "is",
+          "s": 421,
+          "e": 425
+        },
+        {
+          "w": "a",
+          "s": 425,
+          "e": 427
+        },
+        {
+          "w": "reasoning",
+          "s": 427,
+          "e": 435
+        },
+        {
+          "w": "bug.",
+          "s": 435,
+          "e": 442
+        },
+        {
+          "w": "Language",
+          "s": 454,
+          "e": 468
+        },
+        {
+          "w": "models",
+          "s": 468,
+          "e": 476
+        },
+        {
+          "w": "never",
+          "s": 476,
+          "e": 485
+        },
+        {
+          "w": "read",
+          "s": 485,
+          "e": 495
+        },
+        {
+          "w": "letters",
+          "s": 495,
+          "e": 506
+        },
+        {
+          "w": "or",
+          "s": 506,
+          "e": 512
+        },
+        {
+          "w": "words",
+          "s": 512,
+          "e": 521
+        },
+        {
+          "w": "the",
+          "s": 521,
+          "e": 526
+        },
+        {
+          "w": "way",
+          "s": 526,
+          "e": 530
+        },
+        {
+          "w": "we",
+          "s": 530,
+          "e": 534
+        },
+        {
+          "w": "do.",
+          "s": 534,
+          "e": 539
+        },
+        {
+          "w": "They",
+          "s": 544,
+          "e": 555
+        },
+        {
+          "w": "read",
+          "s": 555,
+          "e": 560
+        },
+        {
+          "w": "tokens,",
+          "s": 560,
+          "e": 569
+        },
+        {
+          "w": "the",
+          "s": 579,
+          "e": 584
+        },
+        {
+          "w": "small",
+          "s": 584,
+          "e": 590
+        },
+        {
+          "w": "chunks",
+          "s": 590,
+          "e": 601
+        },
+        {
+          "w": "that",
+          "s": 601,
+          "e": 605
+        },
+        {
+          "w": "text",
+          "s": 605,
+          "e": 613
+        },
+        {
+          "w": "is",
+          "s": 613,
+          "e": 617
+        },
+        {
+          "w": "chopped",
+          "s": 617,
+          "e": 623
+        },
+        {
+          "w": "into",
+          "s": 623,
+          "e": 631
+        },
+        {
+          "w": "before",
+          "s": 631,
+          "e": 640
+        },
+        {
+          "w": "the",
+          "s": 640,
+          "e": 645
+        },
+        {
+          "w": "model",
+          "s": 645,
+          "e": 650
+        },
+        {
+          "w": "sees",
+          "s": 650,
+          "e": 656
+        },
+        {
+          "w": "anything.",
+          "s": 656,
+          "e": 666
+        },
+        {
+          "w": "Once",
+          "s": 677,
+          "e": 691
+        },
+        {
+          "w": "you",
+          "s": 691,
+          "e": 694
+        },
+        {
+          "w": "understand",
+          "s": 694,
+          "e": 703
+        },
+        {
+          "w": "tokens,",
+          "s": 703,
+          "e": 714
+        },
+        {
+          "w": "context",
+          "s": 724,
+          "e": 734
+        },
+        {
+          "w": "limits,",
+          "s": 734,
+          "e": 745
+        },
+        {
+          "w": "usage",
+          "s": 754,
+          "e": 761
+        },
+        {
+          "w": "bills,",
+          "s": 761,
+          "e": 771
+        },
+        {
+          "w": "and",
+          "s": 778,
+          "e": 787
+        },
+        {
+          "w": "a",
+          "s": 787,
+          "e": 790
+        },
+        {
+          "w": "lot",
+          "s": 790,
+          "e": 793
+        },
+        {
+          "w": "of",
+          "s": 793,
+          "e": 795
+        },
+        {
+          "w": "strange",
+          "s": 794,
+          "e": 800
+        },
+        {
+          "w": "model",
+          "s": 800,
+          "e": 809
+        },
+        {
+          "w": "behavior",
+          "s": 809,
+          "e": 818
+        },
+        {
+          "w": "all",
+          "s": 818,
+          "e": 829
+        },
+        {
+          "w": "start",
+          "s": 829,
+          "e": 835
+        },
+        {
+          "w": "to",
+          "s": 835,
+          "e": 841
+        },
+        {
+          "w": "make",
+          "s": 841,
+          "e": 844
+        },
+        {
+          "w": "sense.",
+          "s": 844,
+          "e": 853
         }
       ]
     },
     {
       "paragraph": 2,
-      "chapterId": "02-main-point",
-      "startFrame": 210,
-      "durationInFrames": 281,
+      "chapterId": "02-not-words",
+      "startFrame": 929,
+      "durationInFrames": 1065,
       "leadFrames": 15,
-      "voiceFrames": 257,
+      "voiceFrames": 1041,
       "audioFile": "voiceover/002.here-is-the.mp3",
       "timingSource": "whisper",
-      "text": "Here is the main point. Split your script into one paragraph per blank line so each paragraph maps to one voiceover clip and one Whisper timing sidecar.",
+      "text": "Here is the core idea. A token can be a single character, part of a word, a whole common word, or a piece of punctuation. Spaces and capitalization matter too. The word red on its own and the same word with a leading space can become different tokens. The tokenizer turns text into a sequence of integer IDs, and each ID points to a vector, a list of numbers the model actually computes with. From that point on, the transformer never sees your letters again. It attends across token vectors and predicts the next token, one step at a time. That is why tokenization is the bridge between human text and everything the model does.",
       "words": [
         {
           "w": "Here",
           "s": 15,
-          "e": 25
+          "e": 24
         },
         {
           "w": "is",
-          "s": 25,
-          "e": 29
+          "s": 24,
+          "e": 28
         },
         {
           "w": "the",
-          "s": 29,
-          "e": 32
+          "s": 28,
+          "e": 31
         },
         {
-          "w": "main",
-          "s": 32,
+          "w": "core",
+          "s": 31,
           "e": 37
         },
         {
-          "w": "point.",
+          "w": "idea.",
           "s": 37,
-          "e": 44
+          "e": 46
         },
         {
-          "w": "Split",
-          "s": 52,
-          "e": 66
+          "w": "A",
+          "s": 53,
+          "e": 67
         },
         {
-          "w": "your",
-          "s": 66,
-          "e": 72
+          "w": "token",
+          "s": 67,
+          "e": 74
         },
         {
-          "w": "script",
-          "s": 72,
-          "e": 82
+          "w": "can",
+          "s": 74,
+          "e": 79
         },
         {
-          "w": "into",
-          "s": 82,
-          "e": 88
+          "w": "be",
+          "s": 79,
+          "e": 83
         },
         {
-          "w": "one",
-          "s": 88,
-          "e": 95
+          "w": "a",
+          "s": 83,
+          "e": 86
         },
         {
-          "w": "paragraph",
-          "s": 95,
-          "e": 109
+          "w": "single",
+          "s": 86,
+          "e": 93
         },
         {
-          "w": "per",
-          "s": 109,
-          "e": 118
+          "w": "character,",
+          "s": 93,
+          "e": 103
         },
         {
-          "w": "blank",
-          "s": 118,
-          "e": 125
+          "w": "part",
+          "s": 112,
+          "e": 121
         },
         {
-          "w": "line",
-          "s": 125,
-          "e": 134
+          "w": "of",
+          "s": 121,
+          "e": 126
         },
         {
-          "w": "so",
-          "s": 138,
-          "e": 143
+          "w": "a",
+          "s": 126,
+          "e": 128
         },
         {
-          "w": "each",
-          "s": 143,
-          "e": 149
+          "w": "word,",
+          "s": 127,
+          "e": 136
         },
         {
-          "w": "paragraph",
-          "s": 149,
-          "e": 162
+          "w": "a",
+          "s": 141,
+          "e": 146
         },
         {
-          "w": "maps",
-          "s": 162,
-          "e": 173
+          "w": "whole",
+          "s": 146,
+          "e": 151
         },
         {
-          "w": "to",
+          "w": "common",
+          "s": 151,
+          "e": 159
+        },
+        {
+          "w": "word,",
+          "s": 159,
+          "e": 169
+        },
+        {
+          "w": "or",
           "s": 173,
-          "e": 181
+          "e": 180
         },
         {
-          "w": "one",
-          "s": 181,
-          "e": 188
+          "w": "a",
+          "s": 180,
+          "e": 182
         },
         {
-          "w": "voiceover",
-          "s": 188,
-          "e": 202
+          "w": "piece",
+          "s": 182,
+          "e": 187
         },
         {
-          "w": "clip",
-          "s": 202,
-          "e": 209
+          "w": "of",
+          "s": 187,
+          "e": 191
+        },
+        {
+          "w": "punctuation.",
+          "s": 191,
+          "e": 205
+        },
+        {
+          "w": "Spaces",
+          "s": 225,
+          "e": 239
         },
         {
           "w": "and",
-          "s": 209,
-          "e": 222
+          "s": 239,
+          "e": 245
+        },
+        {
+          "w": "capitalization",
+          "s": 245,
+          "e": 264
+        },
+        {
+          "w": "matter",
+          "s": 264,
+          "e": 275
+        },
+        {
+          "w": "too.",
+          "s": 275,
+          "e": 284
+        },
+        {
+          "w": "The",
+          "s": 296,
+          "e": 311
+        },
+        {
+          "w": "word",
+          "s": 311,
+          "e": 316
+        },
+        {
+          "w": "red",
+          "s": 316,
+          "e": 324
+        },
+        {
+          "w": "on",
+          "s": 324,
+          "e": 330
+        },
+        {
+          "w": "its",
+          "s": 330,
+          "e": 334
+        },
+        {
+          "w": "own",
+          "s": 334,
+          "e": 344
+        },
+        {
+          "w": "and",
+          "s": 346,
+          "e": 354
+        },
+        {
+          "w": "the",
+          "s": 354,
+          "e": 358
+        },
+        {
+          "w": "same",
+          "s": 358,
+          "e": 364
+        },
+        {
+          "w": "word",
+          "s": 364,
+          "e": 371
+        },
+        {
+          "w": "with",
+          "s": 371,
+          "e": 376
+        },
+        {
+          "w": "a",
+          "s": 376,
+          "e": 378
+        },
+        {
+          "w": "leading",
+          "s": 378,
+          "e": 382
+        },
+        {
+          "w": "space",
+          "s": 382,
+          "e": 393
+        },
+        {
+          "w": "can",
+          "s": 400,
+          "e": 404
+        },
+        {
+          "w": "become",
+          "s": 404,
+          "e": 409
+        },
+        {
+          "w": "different",
+          "s": 409,
+          "e": 418
+        },
+        {
+          "w": "tokens.",
+          "s": 418,
+          "e": 429
+        },
+        {
+          "w": "The",
+          "s": 443,
+          "e": 458
+        },
+        {
+          "w": "tokenizer",
+          "s": 458,
+          "e": 470
+        },
+        {
+          "w": "turns",
+          "s": 470,
+          "e": 481
+        },
+        {
+          "w": "text",
+          "s": 481,
+          "e": 491
+        },
+        {
+          "w": "into",
+          "s": 491,
+          "e": 500
+        },
+        {
+          "w": "a",
+          "s": 500,
+          "e": 503
+        },
+        {
+          "w": "sequence",
+          "s": 503,
+          "e": 514
+        },
+        {
+          "w": "of",
+          "s": 514,
+          "e": 520
+        },
+        {
+          "w": "integer",
+          "s": 520,
+          "e": 527
+        },
+        {
+          "w": "IDs,",
+          "s": 527,
+          "e": 539
+        },
+        {
+          "w": "and",
+          "s": 548,
+          "e": 556
+        },
+        {
+          "w": "each",
+          "s": 556,
+          "e": 561
+        },
+        {
+          "w": "ID",
+          "s": 561,
+          "e": 568
+        },
+        {
+          "w": "points",
+          "s": 568,
+          "e": 577
+        },
+        {
+          "w": "to",
+          "s": 577,
+          "e": 583
+        },
+        {
+          "w": "a",
+          "s": 583,
+          "e": 586
+        },
+        {
+          "w": "vector,",
+          "s": 586,
+          "e": 595
+        },
+        {
+          "w": "a",
+          "s": 599,
+          "e": 605
+        },
+        {
+          "w": "list",
+          "s": 605,
+          "e": 612
+        },
+        {
+          "w": "of",
+          "s": 612,
+          "e": 615
+        },
+        {
+          "w": "numbers",
+          "s": 615,
+          "e": 623
+        },
+        {
+          "w": "the",
+          "s": 623,
+          "e": 630
+        },
+        {
+          "w": "model",
+          "s": 630,
+          "e": 637
+        },
+        {
+          "w": "actually",
+          "s": 637,
+          "e": 646
+        },
+        {
+          "w": "computes",
+          "s": 646,
+          "e": 659
+        },
+        {
+          "w": "with.",
+          "s": 659,
+          "e": 664
+        },
+        {
+          "w": "From",
+          "s": 676,
+          "e": 684
+        },
+        {
+          "w": "that",
+          "s": 684,
+          "e": 688
+        },
+        {
+          "w": "point",
+          "s": 688,
+          "e": 694
+        },
+        {
+          "w": "on,",
+          "s": 694,
+          "e": 701
+        },
+        {
+          "w": "the",
+          "s": 703,
+          "e": 706
+        },
+        {
+          "w": "transformer",
+          "s": 706,
+          "e": 716
+        },
+        {
+          "w": "never",
+          "s": 716,
+          "e": 727
+        },
+        {
+          "w": "sees",
+          "s": 727,
+          "e": 736
+        },
+        {
+          "w": "your",
+          "s": 736,
+          "e": 742
+        },
+        {
+          "w": "letters",
+          "s": 742,
+          "e": 749
+        },
+        {
+          "w": "again.",
+          "s": 749,
+          "e": 755
+        },
+        {
+          "w": "It",
+          "s": 764,
+          "e": 775
+        },
+        {
+          "w": "attends",
+          "s": 775,
+          "e": 782
+        },
+        {
+          "w": "across",
+          "s": 782,
+          "e": 790
+        },
+        {
+          "w": "token",
+          "s": 790,
+          "e": 802
+        },
+        {
+          "w": "vectors",
+          "s": 802,
+          "e": 813
+        },
+        {
+          "w": "and",
+          "s": 813,
+          "e": 823
+        },
+        {
+          "w": "predicts",
+          "s": 823,
+          "e": 835
+        },
+        {
+          "w": "the",
+          "s": 835,
+          "e": 837
+        },
+        {
+          "w": "next",
+          "s": 836,
+          "e": 841
+        },
+        {
+          "w": "token,",
+          "s": 841,
+          "e": 852
         },
         {
           "w": "one",
-          "s": 222,
-          "e": 229
+          "s": 856,
+          "e": 862
         },
         {
-          "w": "Whisper",
-          "s": 229,
-          "e": 238
+          "w": "step",
+          "s": 862,
+          "e": 869
         },
         {
-          "w": "timing",
-          "s": 238,
-          "e": 248
+          "w": "at",
+          "s": 869,
+          "e": 874
         },
         {
-          "w": "sidecar.",
-          "s": 248,
-          "e": 263
+          "w": "a",
+          "s": 874,
+          "e": 876
+        },
+        {
+          "w": "time.",
+          "s": 875,
+          "e": 883
+        },
+        {
+          "w": "That",
+          "s": 915,
+          "e": 929
+        },
+        {
+          "w": "is",
+          "s": 929,
+          "e": 932
+        },
+        {
+          "w": "why",
+          "s": 932,
+          "e": 936
+        },
+        {
+          "w": "tokenization",
+          "s": 936,
+          "e": 950
+        },
+        {
+          "w": "is",
+          "s": 950,
+          "e": 964
+        },
+        {
+          "w": "the",
+          "s": 964,
+          "e": 967
+        },
+        {
+          "w": "bridge",
+          "s": 967,
+          "e": 974
+        },
+        {
+          "w": "between",
+          "s": 974,
+          "e": 983
+        },
+        {
+          "w": "human",
+          "s": 983,
+          "e": 992
+        },
+        {
+          "w": "text",
+          "s": 992,
+          "e": 1001
+        },
+        {
+          "w": "and",
+          "s": 1001,
+          "e": 1010
+        },
+        {
+          "w": "everything",
+          "s": 1010,
+          "e": 1017
+        },
+        {
+          "w": "the",
+          "s": 1017,
+          "e": 1025
+        },
+        {
+          "w": "model",
+          "s": 1025,
+          "e": 1031
+        },
+        {
+          "w": "does.",
+          "s": 1031,
+          "e": 1038
         }
       ]
     },
     {
       "paragraph": 3,
-      "chapterId": "03-outro",
-      "startFrame": 509,
-      "durationInFrames": 225,
+      "chapterId": "03-bpe",
+      "startFrame": 2012,
+      "durationInFrames": 1152,
+      "leadFrames": 15,
+      "voiceFrames": 1128,
+      "audioFile": "voiceover/003.how-does-a.mp3",
+      "timingSource": "whisper",
+      "text": "How does a model decide what counts as a token? Most modern models use byte pair encoding, a technique from data compression popularized for translation in 2016. Byte level tokenizers start from raw bytes. The algorithm scans huge piles of text, finds neighboring pieces that appear most often together, and combines them into one new token. Then it repeats that step tens of thousands of times. Common words and word pieces get their own slots in the vocabulary, while rare words stay split into smaller pieces. That gives a fixed table, from fifty thousand tokens in GPT two models to over a hundred thousand with GPT four and roughly two hundred thousand for newer OpenAI encodings.",
+      "words": [
+        {
+          "w": "How",
+          "s": 15,
+          "e": 23
+        },
+        {
+          "w": "does",
+          "s": 23,
+          "e": 28
+        },
+        {
+          "w": "a",
+          "s": 28,
+          "e": 31
+        },
+        {
+          "w": "model",
+          "s": 31,
+          "e": 37
+        },
+        {
+          "w": "decide",
+          "s": 37,
+          "e": 45
+        },
+        {
+          "w": "what",
+          "s": 45,
+          "e": 55
+        },
+        {
+          "w": "counts",
+          "s": 55,
+          "e": 63
+        },
+        {
+          "w": "as",
+          "s": 63,
+          "e": 67
+        },
+        {
+          "w": "a",
+          "s": 67,
+          "e": 69
+        },
+        {
+          "w": "token?",
+          "s": 69,
+          "e": 76
+        },
+        {
+          "w": "Most",
+          "s": 86,
+          "e": 102
+        },
+        {
+          "w": "modern",
+          "s": 102,
+          "e": 113
+        },
+        {
+          "w": "models",
+          "s": 113,
+          "e": 123
+        },
+        {
+          "w": "use",
+          "s": 123,
+          "e": 132
+        },
+        {
+          "w": "byte",
+          "s": 132,
+          "e": 140
+        },
+        {
+          "w": "pair",
+          "s": 140,
+          "e": 147
+        },
+        {
+          "w": "encoding,",
+          "s": 147,
+          "e": 155
+        },
+        {
+          "w": "a",
+          "s": 166,
+          "e": 174
+        },
+        {
+          "w": "technique",
+          "s": 174,
+          "e": 183
+        },
+        {
+          "w": "from",
+          "s": 183,
+          "e": 190
+        },
+        {
+          "w": "data",
+          "s": 190,
+          "e": 196
+        },
+        {
+          "w": "compression",
+          "s": 196,
+          "e": 205
+        },
+        {
+          "w": "popularized",
+          "s": 205,
+          "e": 234
+        },
+        {
+          "w": "for",
+          "s": 234,
+          "e": 239
+        },
+        {
+          "w": "translation",
+          "s": 239,
+          "e": 250
+        },
+        {
+          "w": "in",
+          "s": 250,
+          "e": 261
+        },
+        {
+          "w": "2016.",
+          "s": 261,
+          "e": 274
+        },
+        {
+          "w": "Byte",
+          "s": 295,
+          "e": 306
+        },
+        {
+          "w": "level",
+          "s": 306,
+          "e": 310
+        },
+        {
+          "w": "tokenizers",
+          "s": 310,
+          "e": 326
+        },
+        {
+          "w": "start",
+          "s": 326,
+          "e": 337
+        },
+        {
+          "w": "from",
+          "s": 337,
+          "e": 345
+        },
+        {
+          "w": "raw",
+          "s": 345,
+          "e": 351
+        },
+        {
+          "w": "bytes.",
+          "s": 351,
+          "e": 361
+        },
+        {
+          "w": "The",
+          "s": 369,
+          "e": 385
+        },
+        {
+          "w": "algorithm",
+          "s": 385,
+          "e": 394
+        },
+        {
+          "w": "scans",
+          "s": 394,
+          "e": 404
+        },
+        {
+          "w": "huge",
+          "s": 404,
+          "e": 414
+        },
+        {
+          "w": "piles",
+          "s": 414,
+          "e": 424
+        },
+        {
+          "w": "of",
+          "s": 424,
+          "e": 432
+        },
+        {
+          "w": "text,",
+          "s": 432,
+          "e": 440
+        },
+        {
+          "w": "finds",
+          "s": 447,
+          "e": 459
+        },
+        {
+          "w": "neighboring",
+          "s": 459,
+          "e": 469
+        },
+        {
+          "w": "pieces",
+          "s": 469,
+          "e": 480
+        },
+        {
+          "w": "that",
+          "s": 480,
+          "e": 490
+        },
+        {
+          "w": "appear",
+          "s": 490,
+          "e": 496
+        },
+        {
+          "w": "most",
+          "s": 496,
+          "e": 504
+        },
+        {
+          "w": "often",
+          "s": 504,
+          "e": 514
+        },
+        {
+          "w": "together,",
+          "s": 514,
+          "e": 521
+        },
+        {
+          "w": "and",
+          "s": 529,
+          "e": 539
+        },
+        {
+          "w": "combines",
+          "s": 539,
+          "e": 547
+        },
+        {
+          "w": "them",
+          "s": 547,
+          "e": 556
+        },
+        {
+          "w": "into",
+          "s": 556,
+          "e": 562
+        },
+        {
+          "w": "one",
+          "s": 562,
+          "e": 569
+        },
+        {
+          "w": "new",
+          "s": 569,
+          "e": 576
+        },
+        {
+          "w": "token.",
+          "s": 576,
+          "e": 586
+        },
+        {
+          "w": "Then",
+          "s": 596,
+          "e": 612
+        },
+        {
+          "w": "it",
+          "s": 612,
+          "e": 614
+        },
+        {
+          "w": "repeats",
+          "s": 614,
+          "e": 622
+        },
+        {
+          "w": "that",
+          "s": 622,
+          "e": 629
+        },
+        {
+          "w": "step",
+          "s": 629,
+          "e": 638
+        },
+        {
+          "w": "tens",
+          "s": 638,
+          "e": 649
+        },
+        {
+          "w": "of",
+          "s": 649,
+          "e": 656
+        },
+        {
+          "w": "thousands",
+          "s": 656,
+          "e": 664
+        },
+        {
+          "w": "of",
+          "s": 664,
+          "e": 671
+        },
+        {
+          "w": "times.",
+          "s": 671,
+          "e": 679
+        },
+        {
+          "w": "Common",
+          "s": 691,
+          "e": 706
+        },
+        {
+          "w": "words",
+          "s": 706,
+          "e": 716
+        },
+        {
+          "w": "and",
+          "s": 716,
+          "e": 724
+        },
+        {
+          "w": "word",
+          "s": 724,
+          "e": 728
+        },
+        {
+          "w": "pieces",
+          "s": 728,
+          "e": 734
+        },
+        {
+          "w": "get",
+          "s": 734,
+          "e": 745
+        },
+        {
+          "w": "their",
+          "s": 745,
+          "e": 749
+        },
+        {
+          "w": "own",
+          "s": 749,
+          "e": 754
+        },
+        {
+          "w": "slots",
+          "s": 754,
+          "e": 762
+        },
+        {
+          "w": "in",
+          "s": 762,
+          "e": 768
+        },
+        {
+          "w": "the",
+          "s": 768,
+          "e": 770
+        },
+        {
+          "w": "vocabulary,",
+          "s": 770,
+          "e": 782
+        },
+        {
+          "w": "while",
+          "s": 792,
+          "e": 800
+        },
+        {
+          "w": "rare",
+          "s": 800,
+          "e": 806
+        },
+        {
+          "w": "words",
+          "s": 806,
+          "e": 815
+        },
+        {
+          "w": "stay",
+          "s": 815,
+          "e": 821
+        },
+        {
+          "w": "split",
+          "s": 821,
+          "e": 829
+        },
+        {
+          "w": "into",
+          "s": 829,
+          "e": 835
+        },
+        {
+          "w": "smaller",
+          "s": 835,
+          "e": 842
+        },
+        {
+          "w": "pieces.",
+          "s": 842,
+          "e": 853
+        },
+        {
+          "w": "That",
+          "s": 853,
+          "e": 878
+        },
+        {
+          "w": "gives",
+          "s": 878,
+          "e": 885
+        },
+        {
+          "w": "a",
+          "s": 885,
+          "e": 889
+        },
+        {
+          "w": "fixed",
+          "s": 889,
+          "e": 896
+        },
+        {
+          "w": "table,",
+          "s": 896,
+          "e": 908
+        },
+        {
+          "w": "from",
+          "s": 908,
+          "e": 919
+        },
+        {
+          "w": "fifty",
+          "s": 919,
+          "e": 927
+        },
+        {
+          "w": "thousand",
+          "s": 927,
+          "e": 938
+        },
+        {
+          "w": "tokens",
+          "s": 938,
+          "e": 946
+        },
+        {
+          "w": "in",
+          "s": 946,
+          "e": 954
+        },
+        {
+          "w": "GPT",
+          "s": 954,
+          "e": 967
+        },
+        {
+          "w": "two",
+          "s": 967,
+          "e": 972
+        },
+        {
+          "w": "models",
+          "s": 972,
+          "e": 980
+        },
+        {
+          "w": "to",
+          "s": 980,
+          "e": 991
+        },
+        {
+          "w": "over",
+          "s": 991,
+          "e": 997
+        },
+        {
+          "w": "a",
+          "s": 997,
+          "e": 999
+        },
+        {
+          "w": "hundred",
+          "s": 999,
+          "e": 1009
+        },
+        {
+          "w": "thousand",
+          "s": 1009,
+          "e": 1021
+        },
+        {
+          "w": "with",
+          "s": 1021,
+          "e": 1025
+        },
+        {
+          "w": "GPT",
+          "s": 1025,
+          "e": 1038
+        },
+        {
+          "w": "four",
+          "s": 1038,
+          "e": 1043
+        },
+        {
+          "w": "and",
+          "s": 1043,
+          "e": 1052
+        },
+        {
+          "w": "roughly",
+          "s": 1052,
+          "e": 1060
+        },
+        {
+          "w": "two",
+          "s": 1060,
+          "e": 1062
+        },
+        {
+          "w": "hundred",
+          "s": 1061,
+          "e": 1073
+        },
+        {
+          "w": "thousand",
+          "s": 1073,
+          "e": 1085
+        },
+        {
+          "w": "for",
+          "s": 1085,
+          "e": 1091
+        },
+        {
+          "w": "newer",
+          "s": 1091,
+          "e": 1098
+        },
+        {
+          "w": "OpenAI",
+          "s": 1098,
+          "e": 1113
+        },
+        {
+          "w": "encodings.",
+          "s": 1113,
+          "e": 1131
+        }
+      ]
+    },
+    {
+      "paragraph": 4,
+      "chapterId": "03-bpe",
+      "startFrame": 3164,
+      "durationInFrames": 862,
+      "leadFrames": 15,
+      "voiceFrames": 838,
+      "audioFile": "voiceover/004.this-is-what.mp3",
+      "timingSource": "whisper",
+      "text": "This is what that looks like on real text. A common word like token might be a single token, while a longer word such as encoding can split into two smaller pieces. Each piece already exists in the vocabulary, so even words the model never saw during training can still be turned into a short sequence of known tokens. That is also why a leading space often belongs to the token, and why token rules differ between model families. The same sentence can even change its token count across model versions, so check the count with the target tokenizer instead of reusing an old estimate.",
+      "words": [
+        {
+          "w": "This",
+          "s": 15,
+          "e": 22
+        },
+        {
+          "w": "is",
+          "s": 22,
+          "e": 25
+        },
+        {
+          "w": "what",
+          "s": 25,
+          "e": 28
+        },
+        {
+          "w": "that",
+          "s": 28,
+          "e": 31
+        },
+        {
+          "w": "looks",
+          "s": 31,
+          "e": 37
+        },
+        {
+          "w": "like",
+          "s": 37,
+          "e": 41
+        },
+        {
+          "w": "on",
+          "s": 41,
+          "e": 45
+        },
+        {
+          "w": "real",
+          "s": 45,
+          "e": 49
+        },
+        {
+          "w": "text.",
+          "s": 49,
+          "e": 58
+        },
+        {
+          "w": "A",
+          "s": 65,
+          "e": 77
+        },
+        {
+          "w": "common",
+          "s": 77,
+          "e": 85
+        },
+        {
+          "w": "word",
+          "s": 85,
+          "e": 92
+        },
+        {
+          "w": "like",
+          "s": 92,
+          "e": 98
+        },
+        {
+          "w": "token",
+          "s": 98,
+          "e": 107
+        },
+        {
+          "w": "might",
+          "s": 107,
+          "e": 116
+        },
+        {
+          "w": "be",
+          "s": 116,
+          "e": 122
+        },
+        {
+          "w": "a",
+          "s": 122,
+          "e": 125
+        },
+        {
+          "w": "single",
+          "s": 125,
+          "e": 132
+        },
+        {
+          "w": "token,",
+          "s": 132,
+          "e": 141
+        },
+        {
+          "w": "while",
+          "s": 145,
+          "e": 157
+        },
+        {
+          "w": "a",
+          "s": 157,
+          "e": 162
+        },
+        {
+          "w": "longer",
+          "s": 162,
+          "e": 169
+        },
+        {
+          "w": "word",
+          "s": 169,
+          "e": 178
+        },
+        {
+          "w": "such",
+          "s": 178,
+          "e": 184
+        },
+        {
+          "w": "as",
+          "s": 184,
+          "e": 188
+        },
+        {
+          "w": "encoding",
+          "s": 188,
+          "e": 195
+        },
+        {
+          "w": "can",
+          "s": 195,
+          "e": 206
+        },
+        {
+          "w": "split",
+          "s": 206,
+          "e": 213
+        },
+        {
+          "w": "into",
+          "s": 213,
+          "e": 220
+        },
+        {
+          "w": "two",
+          "s": 220,
+          "e": 227
+        },
+        {
+          "w": "smaller",
+          "s": 227,
+          "e": 235
+        },
+        {
+          "w": "pieces.",
+          "s": 235,
+          "e": 243
+        },
+        {
+          "w": "Each",
+          "s": 260,
+          "e": 273
+        },
+        {
+          "w": "piece",
+          "s": 273,
+          "e": 280
+        },
+        {
+          "w": "already",
+          "s": 280,
+          "e": 290
+        },
+        {
+          "w": "exists",
+          "s": 290,
+          "e": 303
+        },
+        {
+          "w": "in",
+          "s": 303,
+          "e": 308
+        },
+        {
+          "w": "the",
+          "s": 308,
+          "e": 310
+        },
+        {
+          "w": "vocabulary,",
+          "s": 310,
+          "e": 320
+        },
+        {
+          "w": "so",
+          "s": 330,
+          "e": 340
+        },
+        {
+          "w": "even",
+          "s": 340,
+          "e": 347
+        },
+        {
+          "w": "words",
+          "s": 347,
+          "e": 358
+        },
+        {
+          "w": "the",
+          "s": 358,
+          "e": 362
+        },
+        {
+          "w": "model",
+          "s": 362,
+          "e": 368
+        },
+        {
+          "w": "never",
+          "s": 368,
+          "e": 374
+        },
+        {
+          "w": "saw",
+          "s": 374,
+          "e": 382
+        },
+        {
+          "w": "during",
+          "s": 382,
+          "e": 388
+        },
+        {
+          "w": "training",
+          "s": 388,
+          "e": 400
+        },
+        {
+          "w": "can",
+          "s": 400,
+          "e": 407
+        },
+        {
+          "w": "still",
+          "s": 407,
+          "e": 414
+        },
+        {
+          "w": "be",
+          "s": 414,
+          "e": 418
+        },
+        {
+          "w": "turned",
+          "s": 418,
+          "e": 425
+        },
+        {
+          "w": "into",
+          "s": 425,
+          "e": 431
+        },
+        {
+          "w": "a",
+          "s": 431,
+          "e": 435
+        },
+        {
+          "w": "short",
+          "s": 435,
+          "e": 441
+        },
+        {
+          "w": "sequence",
+          "s": 441,
+          "e": 452
+        },
+        {
+          "w": "of",
+          "s": 452,
+          "e": 458
+        },
+        {
+          "w": "known",
+          "s": 458,
+          "e": 463
+        },
+        {
+          "w": "tokens.",
+          "s": 463,
+          "e": 473
+        },
+        {
+          "w": "That",
+          "s": 486,
+          "e": 499
+        },
+        {
+          "w": "is",
+          "s": 499,
+          "e": 503
+        },
+        {
+          "w": "also",
+          "s": 503,
+          "e": 511
+        },
+        {
+          "w": "why",
+          "s": 511,
+          "e": 517
+        },
+        {
+          "w": "a",
+          "s": 517,
+          "e": 521
+        },
+        {
+          "w": "leading",
+          "s": 521,
+          "e": 526
+        },
+        {
+          "w": "space",
+          "s": 526,
+          "e": 532
+        },
+        {
+          "w": "often",
+          "s": 532,
+          "e": 543
+        },
+        {
+          "w": "belongs",
+          "s": 543,
+          "e": 555
+        },
+        {
+          "w": "to",
+          "s": 555,
+          "e": 560
+        },
+        {
+          "w": "the",
+          "s": 560,
+          "e": 562
+        },
+        {
+          "w": "token,",
+          "s": 562,
+          "e": 571
+        },
+        {
+          "w": "and",
+          "s": 574,
+          "e": 584
+        },
+        {
+          "w": "why",
+          "s": 584,
+          "e": 587
+        },
+        {
+          "w": "token",
+          "s": 587,
+          "e": 595
+        },
+        {
+          "w": "rules",
+          "s": 595,
+          "e": 602
+        },
+        {
+          "w": "differ",
+          "s": 602,
+          "e": 612
+        },
+        {
+          "w": "between",
+          "s": 612,
+          "e": 621
+        },
+        {
+          "w": "model",
+          "s": 621,
+          "e": 629
+        },
+        {
+          "w": "families.",
+          "s": 629,
+          "e": 640
+        },
+        {
+          "w": "The",
+          "s": 652,
+          "e": 665
+        },
+        {
+          "w": "same",
+          "s": 665,
+          "e": 670
+        },
+        {
+          "w": "sentence",
+          "s": 670,
+          "e": 679
+        },
+        {
+          "w": "can",
+          "s": 679,
+          "e": 685
+        },
+        {
+          "w": "even",
+          "s": 685,
+          "e": 689
+        },
+        {
+          "w": "change",
+          "s": 689,
+          "e": 698
+        },
+        {
+          "w": "its",
+          "s": 698,
+          "e": 703
+        },
+        {
+          "w": "token",
+          "s": 703,
+          "e": 709
+        },
+        {
+          "w": "count",
+          "s": 709,
+          "e": 716
+        },
+        {
+          "w": "across",
+          "s": 716,
+          "e": 723
+        },
+        {
+          "w": "model",
+          "s": 723,
+          "e": 731
+        },
+        {
+          "w": "versions,",
+          "s": 731,
+          "e": 741
+        },
+        {
+          "w": "so",
+          "s": 747,
+          "e": 756
+        },
+        {
+          "w": "check",
+          "s": 756,
+          "e": 762
+        },
+        {
+          "w": "the",
+          "s": 762,
+          "e": 767
+        },
+        {
+          "w": "count",
+          "s": 767,
+          "e": 773
+        },
+        {
+          "w": "with",
+          "s": 773,
+          "e": 778
+        },
+        {
+          "w": "the",
+          "s": 778,
+          "e": 780
+        },
+        {
+          "w": "target",
+          "s": 780,
+          "e": 787
+        },
+        {
+          "w": "tokenizer",
+          "s": 787,
+          "e": 801
+        },
+        {
+          "w": "instead",
+          "s": 801,
+          "e": 812
+        },
+        {
+          "w": "of",
+          "s": 812,
+          "e": 818
+        },
+        {
+          "w": "reusing",
+          "s": 818,
+          "e": 826
+        },
+        {
+          "w": "an",
+          "s": 826,
+          "e": 830
+        },
+        {
+          "w": "old",
+          "s": 830,
+          "e": 833
+        },
+        {
+          "w": "estimate.",
+          "s": 833,
+          "e": 842
+        }
+      ]
+    },
+    {
+      "paragraph": 5,
+      "chapterId": "04-consequences",
+      "startFrame": 4044,
+      "durationInFrames": 1224,
+      "leadFrames": 15,
+      "voiceFrames": 1200,
+      "audioFile": "voiceover/005.that-matters-because.mp3",
+      "timingSource": "whisper",
+      "text": "That matters because tokens measure both limits and money. A model's context window caps the tokens it can handle in one request, including input, output, and for reasoning models, hidden reasoning tokens billed as output. Every provider charges per million tokens, with different rates for input, cached input, and output. As of December 2026, Claude Sonnet five point five lists two dollars per million input tokens and ten for output, with cached input at ten cents. GPT six point one Terra lists one dollar input, five dollars output, and five cents cached. Because rates and tokenizers differ, the cheapest sticker price does not always win. More tokens can erase a price advantage, and output usually costs several times more than input.",
+      "words": [
+        {
+          "w": "That",
+          "s": 15,
+          "e": 24
+        },
+        {
+          "w": "matters",
+          "s": 24,
+          "e": 32
+        },
+        {
+          "w": "because",
+          "s": 32,
+          "e": 38
+        },
+        {
+          "w": "tokens",
+          "s": 38,
+          "e": 48
+        },
+        {
+          "w": "measure",
+          "s": 48,
+          "e": 59
+        },
+        {
+          "w": "both",
+          "s": 59,
+          "e": 66
+        },
+        {
+          "w": "limits",
+          "s": 66,
+          "e": 77
+        },
+        {
+          "w": "and",
+          "s": 77,
+          "e": 82
+        },
+        {
+          "w": "money.",
+          "s": 82,
+          "e": 90
+        },
+        {
+          "w": "A",
+          "s": 105,
+          "e": 114
+        },
+        {
+          "w": "model's",
+          "s": 114,
+          "e": 124
+        },
+        {
+          "w": "context",
+          "s": 124,
+          "e": 133
+        },
+        {
+          "w": "window",
+          "s": 133,
+          "e": 143
+        },
+        {
+          "w": "caps",
+          "s": 143,
+          "e": 152
+        },
+        {
+          "w": "the",
+          "s": 152,
+          "e": 159
+        },
+        {
+          "w": "tokens",
+          "s": 159,
+          "e": 168
+        },
+        {
+          "w": "it",
+          "s": 168,
+          "e": 173
+        },
+        {
+          "w": "can",
+          "s": 173,
+          "e": 175
+        },
+        {
+          "w": "handle",
+          "s": 175,
+          "e": 185
+        },
+        {
+          "w": "in",
+          "s": 185,
+          "e": 190
+        },
+        {
+          "w": "one",
+          "s": 190,
+          "e": 194
+        },
+        {
+          "w": "request,",
+          "s": 194,
+          "e": 203
+        },
+        {
+          "w": "including",
+          "s": 209,
+          "e": 217
+        },
+        {
+          "w": "input,",
+          "s": 217,
+          "e": 229
+        },
+        {
+          "w": "output,",
+          "s": 235,
+          "e": 243
+        },
+        {
+          "w": "and",
+          "s": 246,
+          "e": 254
+        },
+        {
+          "w": "for",
+          "s": 254,
+          "e": 257
+        },
+        {
+          "w": "reasoning",
+          "s": 257,
+          "e": 265
+        },
+        {
+          "w": "models,",
+          "s": 265,
+          "e": 274
+        },
+        {
+          "w": "hidden",
+          "s": 280,
+          "e": 286
+        },
+        {
+          "w": "reasoning",
+          "s": 286,
+          "e": 294
+        },
+        {
+          "w": "tokens",
+          "s": 294,
+          "e": 304
+        },
+        {
+          "w": "billed",
+          "s": 304,
+          "e": 314
+        },
+        {
+          "w": "as",
+          "s": 314,
+          "e": 317
+        },
+        {
+          "w": "output.",
+          "s": 317,
+          "e": 324
+        },
+        {
+          "w": "Every",
+          "s": 335,
+          "e": 352
+        },
+        {
+          "w": "provider",
+          "s": 352,
+          "e": 362
+        },
+        {
+          "w": "charges",
+          "s": 362,
+          "e": 374
+        },
+        {
+          "w": "per",
+          "s": 374,
+          "e": 380
+        },
+        {
+          "w": "million",
+          "s": 380,
+          "e": 387
+        },
+        {
+          "w": "tokens,",
+          "s": 387,
+          "e": 398
+        },
+        {
+          "w": "with",
+          "s": 403,
+          "e": 416
+        },
+        {
+          "w": "different",
+          "s": 416,
+          "e": 423
+        },
+        {
+          "w": "rates",
+          "s": 423,
+          "e": 432
+        },
+        {
+          "w": "for",
+          "s": 432,
+          "e": 436
+        },
+        {
+          "w": "input,",
+          "s": 436,
+          "e": 445
+        },
+        {
+          "w": "cached",
+          "s": 451,
+          "e": 461
+        },
+        {
+          "w": "input,",
+          "s": 461,
+          "e": 470
+        },
+        {
+          "w": "and",
+          "s": 476,
+          "e": 480
+        },
+        {
+          "w": "output.",
+          "s": 480,
+          "e": 487
+        },
+        {
+          "w": "As",
+          "s": 500,
+          "e": 517
+        },
+        {
+          "w": "of",
+          "s": 517,
+          "e": 520
+        },
+        {
+          "w": "December",
+          "s": 520,
+          "e": 527
+        },
+        {
+          "w": "2026,",
+          "s": 527,
+          "e": 546
+        },
+        {
+          "w": "Claude",
+          "s": 557,
+          "e": 568
+        },
+        {
+          "w": "Sonnet",
+          "s": 568,
+          "e": 579
+        },
+        {
+          "w": "five",
+          "s": 579,
+          "e": 585
+        },
+        {
+          "w": "point",
+          "s": 585,
+          "e": 587
+        },
+        {
+          "w": "five",
+          "s": 585,
+          "e": 601
+        },
+        {
+          "w": "lists",
+          "s": 601,
+          "e": 611
+        },
+        {
+          "w": "two",
+          "s": 611,
+          "e": 619
+        },
+        {
+          "w": "dollars",
+          "s": 619,
+          "e": 621
+        },
+        {
+          "w": "per",
+          "s": 619,
+          "e": 634
+        },
+        {
+          "w": "million",
+          "s": 634,
+          "e": 641
+        },
+        {
+          "w": "input",
+          "s": 641,
+          "e": 650
+        },
+        {
+          "w": "tokens",
+          "s": 650,
+          "e": 662
+        },
+        {
+          "w": "and",
+          "s": 667,
+          "e": 672
+        },
+        {
+          "w": "ten",
+          "s": 672,
+          "e": 677
+        },
+        {
+          "w": "for",
+          "s": 677,
+          "e": 682
+        },
+        {
+          "w": "output,",
+          "s": 682,
+          "e": 690
+        },
+        {
+          "w": "with",
+          "s": 697,
+          "e": 706
+        },
+        {
+          "w": "cached",
+          "s": 706,
+          "e": 715
+        },
+        {
+          "w": "input",
+          "s": 715,
+          "e": 722
+        },
+        {
+          "w": "at",
+          "s": 722,
+          "e": 729
+        },
+        {
+          "w": "ten",
+          "s": 737,
+          "e": 739
+        },
+        {
+          "w": "cents.",
+          "s": 737,
+          "e": 784
+        },
+        {
+          "w": "GPT",
+          "s": 784,
+          "e": 800
+        },
+        {
+          "w": "six",
+          "s": 800,
+          "e": 807
+        },
+        {
+          "w": "point",
+          "s": 807,
+          "e": 809
+        },
+        {
+          "w": "one",
+          "s": 807,
+          "e": 821
+        },
+        {
+          "w": "Terra",
+          "s": 821,
+          "e": 827
+        },
+        {
+          "w": "lists",
+          "s": 827,
+          "e": 836
+        },
+        {
+          "w": "one",
+          "s": 836,
+          "e": 852
+        },
+        {
+          "w": "dollar",
+          "s": 852,
+          "e": 854
+        },
+        {
+          "w": "input,",
+          "s": 852,
+          "e": 860
+        },
+        {
+          "w": "five",
+          "s": 869,
+          "e": 884
+        },
+        {
+          "w": "dollars",
+          "s": 884,
+          "e": 886
+        },
+        {
+          "w": "output,",
+          "s": 884,
+          "e": 893
+        },
+        {
+          "w": "and",
+          "s": 899,
+          "e": 903
+        },
+        {
+          "w": "five",
+          "s": 903,
+          "e": 905
+        },
+        {
+          "w": "cents",
+          "s": 905,
+          "e": 918
+        },
+        {
+          "w": "cached.",
+          "s": 918,
+          "e": 933
+        },
+        {
+          "w": "Because",
+          "s": 946,
+          "e": 962
+        },
+        {
+          "w": "rates",
+          "s": 962,
+          "e": 972
+        },
+        {
+          "w": "and",
+          "s": 972,
+          "e": 976
+        },
+        {
+          "w": "tokenizers",
+          "s": 976,
+          "e": 987
+        },
+        {
+          "w": "differ,",
+          "s": 987,
+          "e": 997
+        },
+        {
+          "w": "the",
+          "s": 1003,
+          "e": 1011
+        },
+        {
+          "w": "cheapest",
+          "s": 1011,
+          "e": 1021
+        },
+        {
+          "w": "sticker",
+          "s": 1021,
+          "e": 1027
+        },
+        {
+          "w": "price",
+          "s": 1027,
+          "e": 1036
+        },
+        {
+          "w": "does",
+          "s": 1036,
+          "e": 1043
+        },
+        {
+          "w": "not",
+          "s": 1043,
+          "e": 1048
+        },
+        {
+          "w": "always",
+          "s": 1048,
+          "e": 1055
+        },
+        {
+          "w": "win.",
+          "s": 1055,
+          "e": 1063
+        },
+        {
+          "w": "More",
+          "s": 1078,
+          "e": 1094
+        },
+        {
+          "w": "tokens",
+          "s": 1094,
+          "e": 1103
+        },
+        {
+          "w": "can",
+          "s": 1103,
+          "e": 1110
+        },
+        {
+          "w": "erase",
+          "s": 1110,
+          "e": 1116
+        },
+        {
+          "w": "a",
+          "s": 1116,
+          "e": 1120
+        },
+        {
+          "w": "price",
+          "s": 1120,
+          "e": 1126
+        },
+        {
+          "w": "advantage,",
+          "s": 1126,
+          "e": 1133
+        },
+        {
+          "w": "and",
+          "s": 1142,
+          "e": 1150
+        },
+        {
+          "w": "output",
+          "s": 1150,
+          "e": 1158
+        },
+        {
+          "w": "usually",
+          "s": 1158,
+          "e": 1165
+        },
+        {
+          "w": "costs",
+          "s": 1165,
+          "e": 1177
+        },
+        {
+          "w": "several",
+          "s": 1177,
+          "e": 1186
+        },
+        {
+          "w": "times",
+          "s": 1186,
+          "e": 1190
+        },
+        {
+          "w": "more",
+          "s": 1190,
+          "e": 1199
+        },
+        {
+          "w": "than",
+          "s": 1199,
+          "e": 1204
+        },
+        {
+          "w": "input.",
+          "s": 1204,
+          "e": 1210
+        }
+      ]
+    },
+    {
+      "paragraph": 6,
+      "chapterId": "04-consequences",
+      "startFrame": 5268,
+      "durationInFrames": 1204,
+      "leadFrames": 15,
+      "voiceFrames": 1180,
+      "audioFile": "voiceover/006.tokens-explain-model.mp3",
+      "timingSource": "whisper",
+      "text": "Tokens explain model quirks. When strawberry arrives as one unit, not a stream of letters, counting the letter r becomes guesswork. Numbers can split into digit groups, making arithmetic harder. Tokenization creates a multilingual tax. A 2023 study tested seventeen tokenizers and found the same sentence translated into other languages can need up to fifteen times more tokens, meaning higher cost, slower responses, and less room in the window. Tokenizers change. Anthropic says Claude models from four point seven onward use a newer tokenizer with roughly thirty percent more tokens than earlier models. So count with the right tokenizer, leave room for reasoning and output, and treat tokens as chunks, not words.",
+      "words": [
+        {
+          "w": "Tokens",
+          "s": 15,
+          "e": 32
+        },
+        {
+          "w": "explain",
+          "s": 32,
+          "e": 41
+        },
+        {
+          "w": "model",
+          "s": 41,
+          "e": 58
+        },
+        {
+          "w": "quirks.",
+          "s": 58,
+          "e": 76
+        },
+        {
+          "w": "When",
+          "s": 80,
+          "e": 92
+        },
+        {
+          "w": "strawberry",
+          "s": 92,
+          "e": 103
+        },
+        {
+          "w": "arrives",
+          "s": 103,
+          "e": 117
+        },
+        {
+          "w": "as",
+          "s": 117,
+          "e": 125
+        },
+        {
+          "w": "one",
+          "s": 125,
+          "e": 129
+        },
+        {
+          "w": "unit,",
+          "s": 129,
+          "e": 139
+        },
+        {
+          "w": "not",
+          "s": 144,
+          "e": 152
+        },
+        {
+          "w": "a",
+          "s": 152,
+          "e": 156
+        },
+        {
+          "w": "stream",
+          "s": 156,
+          "e": 162
+        },
+        {
+          "w": "of",
+          "s": 162,
+          "e": 167
+        },
+        {
+          "w": "letters,",
+          "s": 167,
+          "e": 175
+        },
+        {
+          "w": "counting",
+          "s": 175,
+          "e": 185
+        },
+        {
+          "w": "the",
+          "s": 185,
+          "e": 192
+        },
+        {
+          "w": "letter",
+          "s": 192,
+          "e": 196
+        },
+        {
+          "w": "r",
+          "s": 196,
+          "e": 204
+        },
+        {
+          "w": "becomes",
+          "s": 204,
+          "e": 214
+        },
+        {
+          "w": "guesswork.",
+          "s": 214,
+          "e": 231
+        },
+        {
+          "w": "Numbers",
+          "s": 239,
+          "e": 257
+        },
+        {
+          "w": "can",
+          "s": 257,
+          "e": 263
+        },
+        {
+          "w": "split",
+          "s": 263,
+          "e": 271
+        },
+        {
+          "w": "into",
+          "s": 271,
+          "e": 275
+        },
+        {
+          "w": "digit",
+          "s": 275,
+          "e": 282
+        },
+        {
+          "w": "groups,",
+          "s": 282,
+          "e": 289
+        },
+        {
+          "w": "making",
+          "s": 295,
+          "e": 300
+        },
+        {
+          "w": "arithmetic",
+          "s": 300,
+          "e": 312
+        },
+        {
+          "w": "harder.",
+          "s": 312,
+          "e": 323
+        },
+        {
+          "w": "Tokenization",
+          "s": 343,
+          "e": 361
+        },
+        {
+          "w": "creates",
+          "s": 361,
+          "e": 376
+        },
+        {
+          "w": "a",
+          "s": 376,
+          "e": 383
+        },
+        {
+          "w": "multilingual",
+          "s": 383,
+          "e": 397
+        },
+        {
+          "w": "tax.",
+          "s": 397,
+          "e": 406
+        },
+        {
+          "w": "A",
+          "s": 421,
+          "e": 434
+        },
+        {
+          "w": "2023",
+          "s": 434,
+          "e": 443
+        },
+        {
+          "w": "study",
+          "s": 443,
+          "e": 462
+        },
+        {
+          "w": "tested",
+          "s": 462,
+          "e": 474
+        },
+        {
+          "w": "seventeen",
+          "s": 474,
+          "e": 482
+        },
+        {
+          "w": "tokenizers",
+          "s": 482,
+          "e": 506
+        },
+        {
+          "w": "and",
+          "s": 506,
+          "e": 519
+        },
+        {
+          "w": "found",
+          "s": 519,
+          "e": 527
+        },
+        {
+          "w": "the",
+          "s": 527,
+          "e": 530
+        },
+        {
+          "w": "same",
+          "s": 530,
+          "e": 537
+        },
+        {
+          "w": "sentence",
+          "s": 537,
+          "e": 548
+        },
+        {
+          "w": "translated",
+          "s": 548,
+          "e": 563
+        },
+        {
+          "w": "into",
+          "s": 563,
+          "e": 572
+        },
+        {
+          "w": "other",
+          "s": 572,
+          "e": 578
+        },
+        {
+          "w": "languages",
+          "s": 578,
+          "e": 588
+        },
+        {
+          "w": "can",
+          "s": 588,
+          "e": 599
+        },
+        {
+          "w": "need",
+          "s": 599,
+          "e": 604
+        },
+        {
+          "w": "up",
+          "s": 604,
+          "e": 608
+        },
+        {
+          "w": "to",
+          "s": 608,
+          "e": 611
+        },
+        {
+          "w": "fifteen",
+          "s": 611,
+          "e": 620
+        },
+        {
+          "w": "times",
+          "s": 620,
+          "e": 630
+        },
+        {
+          "w": "more",
+          "s": 630,
+          "e": 640
+        },
+        {
+          "w": "tokens,",
+          "s": 640,
+          "e": 650
+        },
+        {
+          "w": "meaning",
+          "s": 658,
+          "e": 667
+        },
+        {
+          "w": "higher",
+          "s": 667,
+          "e": 675
+        },
+        {
+          "w": "cost,",
+          "s": 675,
+          "e": 688
+        },
+        {
+          "w": "slower",
+          "s": 692,
+          "e": 700
+        },
+        {
+          "w": "responses,",
+          "s": 700,
+          "e": 716
+        },
+        {
+          "w": "and",
+          "s": 723,
+          "e": 731
+        },
+        {
+          "w": "less",
+          "s": 731,
+          "e": 736
+        },
+        {
+          "w": "room",
+          "s": 736,
+          "e": 742
+        },
+        {
+          "w": "in",
+          "s": 742,
+          "e": 746
+        },
+        {
+          "w": "the",
+          "s": 746,
+          "e": 748
+        },
+        {
+          "w": "window.",
+          "s": 746,
+          "e": 754
+        },
+        {
+          "w": "Tokenizers",
+          "s": 772,
+          "e": 790
+        },
+        {
+          "w": "change.",
+          "s": 790,
+          "e": 799
+        },
+        {
+          "w": "Anthropic",
+          "s": 818,
+          "e": 836
+        },
+        {
+          "w": "says",
+          "s": 836,
+          "e": 845
+        },
+        {
+          "w": "Claude",
+          "s": 845,
+          "e": 856
+        },
+        {
+          "w": "models",
+          "s": 856,
+          "e": 862
+        },
+        {
+          "w": "from",
+          "s": 862,
+          "e": 870
+        },
+        {
+          "w": "four",
+          "s": 870,
+          "e": 875
+        },
+        {
+          "w": "point",
+          "s": 875,
+          "e": 877
+        },
+        {
+          "w": "seven",
+          "s": 875,
+          "e": 889
+        },
+        {
+          "w": "onward",
+          "s": 889,
+          "e": 904
+        },
+        {
+          "w": "use",
+          "s": 904,
+          "e": 908
+        },
+        {
+          "w": "a",
+          "s": 908,
+          "e": 913
+        },
+        {
+          "w": "newer",
+          "s": 913,
+          "e": 917
+        },
+        {
+          "w": "tokenizer",
+          "s": 917,
+          "e": 934
+        },
+        {
+          "w": "with",
+          "s": 934,
+          "e": 942
+        },
+        {
+          "w": "roughly",
+          "s": 942,
+          "e": 951
+        },
+        {
+          "w": "thirty",
+          "s": 951,
+          "e": 960
+        },
+        {
+          "w": "percent",
+          "s": 960,
+          "e": 968
+        },
+        {
+          "w": "more",
+          "s": 968,
+          "e": 977
+        },
+        {
+          "w": "tokens",
+          "s": 977,
+          "e": 988
+        },
+        {
+          "w": "than",
+          "s": 988,
+          "e": 995
+        },
+        {
+          "w": "earlier",
+          "s": 995,
+          "e": 1003
+        },
+        {
+          "w": "models.",
+          "s": 1003,
+          "e": 1013
+        },
+        {
+          "w": "So",
+          "s": 1021,
+          "e": 1034
+        },
+        {
+          "w": "count",
+          "s": 1034,
+          "e": 1040
+        },
+        {
+          "w": "with",
+          "s": 1040,
+          "e": 1045
+        },
+        {
+          "w": "the",
+          "s": 1045,
+          "e": 1048
+        },
+        {
+          "w": "right",
+          "s": 1048,
+          "e": 1052
+        },
+        {
+          "w": "tokenizer,",
+          "s": 1052,
+          "e": 1069
+        },
+        {
+          "w": "leave",
+          "s": 1072,
+          "e": 1079
+        },
+        {
+          "w": "room",
+          "s": 1079,
+          "e": 1084
+        },
+        {
+          "w": "for",
+          "s": 1084,
+          "e": 1090
+        },
+        {
+          "w": "reasoning",
+          "s": 1090,
+          "e": 1099
+        },
+        {
+          "w": "and",
+          "s": 1099,
+          "e": 1105
+        },
+        {
+          "w": "output,",
+          "s": 1105,
+          "e": 1112
+        },
+        {
+          "w": "and",
+          "s": 1118,
+          "e": 1126
+        },
+        {
+          "w": "treat",
+          "s": 1126,
+          "e": 1130
+        },
+        {
+          "w": "tokens",
+          "s": 1130,
+          "e": 1142
+        },
+        {
+          "w": "as",
+          "s": 1142,
+          "e": 1147
+        },
+        {
+          "w": "chunks,",
+          "s": 1147,
+          "e": 1157
+        },
+        {
+          "w": "not",
+          "s": 1159,
+          "e": 1165
+        },
+        {
+          "w": "words.",
+          "s": 1165,
+          "e": 1173
+        }
+      ]
+    },
+    {
+      "paragraph": 7,
+      "chapterId": "05-recap",
+      "startFrame": 6490,
+      "durationInFrames": 791,
+      "leadFrames": 15,
+      "voiceFrames": 767,
+      "audioFile": "voiceover/007.let-s-recap-tokens.mp3",
+      "timingSource": "whisper",
+      "text": "Let's recap. Tokens are the subword chunks that tokenizers build with byte pair encoding. Each token becomes an integer ID and then a vector the transformer can attend over. Tokens set the context window, drive the bill, and explain quirks like letter counting, digit arithmetic, and the multilingual gap. Tokens are not words, and their counts vary across models. Count with the exact tokenizer you plan to use, and treat tokens as the real unit of every prompt.",
+      "words": [
+        {
+          "w": "Let's",
+          "s": 15,
+          "e": 26
+        },
+        {
+          "w": "recap.",
+          "s": 26,
+          "e": 32
+        },
+        {
+          "w": "Tokens",
+          "s": 52,
+          "e": 67
+        },
+        {
+          "w": "are",
+          "s": 67,
+          "e": 71
+        },
+        {
+          "w": "the",
+          "s": 71,
+          "e": 74
+        },
+        {
+          "w": "subword",
+          "s": 74,
+          "e": 85
+        },
+        {
+          "w": "chunks",
+          "s": 85,
+          "e": 91
+        },
+        {
+          "w": "that",
+          "s": 91,
+          "e": 99
+        },
+        {
+          "w": "tokenizers",
+          "s": 99,
+          "e": 112
+        },
+        {
+          "w": "build",
+          "s": 112,
+          "e": 123
+        },
+        {
+          "w": "with",
+          "s": 123,
+          "e": 131
+        },
+        {
+          "w": "byte",
+          "s": 131,
+          "e": 138
+        },
+        {
+          "w": "pair",
+          "s": 138,
+          "e": 146
+        },
+        {
+          "w": "encoding.",
+          "s": 146,
+          "e": 149
+        },
+        {
+          "w": "Each",
+          "s": 164,
+          "e": 180
+        },
+        {
+          "w": "token",
+          "s": 180,
+          "e": 189
+        },
+        {
+          "w": "becomes",
+          "s": 189,
+          "e": 197
+        },
+        {
+          "w": "an",
+          "s": 197,
+          "e": 206
+        },
+        {
+          "w": "integer",
+          "s": 206,
+          "e": 212
+        },
+        {
+          "w": "ID",
+          "s": 212,
+          "e": 221
+        },
+        {
+          "w": "and",
+          "s": 221,
+          "e": 234
+        },
+        {
+          "w": "then",
+          "s": 234,
+          "e": 237
+        },
+        {
+          "w": "a",
+          "s": 237,
+          "e": 240
+        },
+        {
+          "w": "vector",
+          "s": 240,
+          "e": 248
+        },
+        {
+          "w": "the",
+          "s": 248,
+          "e": 257
+        },
+        {
+          "w": "transformer",
+          "s": 257,
+          "e": 268
+        },
+        {
+          "w": "can",
+          "s": 268,
+          "e": 276
+        },
+        {
+          "w": "attend",
+          "s": 276,
+          "e": 281
+        },
+        {
+          "w": "over.",
+          "s": 281,
+          "e": 289
+        },
+        {
+          "w": "Tokens",
+          "s": 308,
+          "e": 323
+        },
+        {
+          "w": "set",
+          "s": 323,
+          "e": 327
+        },
+        {
+          "w": "the",
+          "s": 327,
+          "e": 331
+        },
+        {
+          "w": "context",
+          "s": 331,
+          "e": 341
+        },
+        {
+          "w": "window,",
+          "s": 341,
+          "e": 349
+        },
+        {
+          "w": "drive",
+          "s": 359,
+          "e": 367
+        },
+        {
+          "w": "the",
+          "s": 367,
+          "e": 373
+        },
+        {
+          "w": "bill,",
+          "s": 373,
+          "e": 378
+        },
+        {
+          "w": "and",
+          "s": 383,
+          "e": 391
+        },
+        {
+          "w": "explain",
+          "s": 391,
+          "e": 401
+        },
+        {
+          "w": "quirks",
+          "s": 401,
+          "e": 415
+        },
+        {
+          "w": "like",
+          "s": 415,
+          "e": 419
+        },
+        {
+          "w": "letter",
+          "s": 419,
+          "e": 425
+        },
+        {
+          "w": "counting,",
+          "s": 425,
+          "e": 433
+        },
+        {
+          "w": "digit",
+          "s": 442,
+          "e": 448
+        },
+        {
+          "w": "arithmetic,",
+          "s": 448,
+          "e": 458
+        },
+        {
+          "w": "and",
+          "s": 470,
+          "e": 473
+        },
+        {
+          "w": "the",
+          "s": 473,
+          "e": 476
+        },
+        {
+          "w": "multilingual",
+          "s": 476,
+          "e": 489
+        },
+        {
+          "w": "gap.",
+          "s": 489,
+          "e": 497
+        },
+        {
+          "w": "Tokens",
+          "s": 522,
+          "e": 538
+        },
+        {
+          "w": "are",
+          "s": 538,
+          "e": 540
+        },
+        {
+          "w": "not",
+          "s": 540,
+          "e": 544
+        },
+        {
+          "w": "words,",
+          "s": 544,
+          "e": 555
+        },
+        {
+          "w": "and",
+          "s": 559,
+          "e": 565
+        },
+        {
+          "w": "their",
+          "s": 565,
+          "e": 567
+        },
+        {
+          "w": "counts",
+          "s": 567,
+          "e": 576
+        },
+        {
+          "w": "vary",
+          "s": 576,
+          "e": 581
+        },
+        {
+          "w": "across",
+          "s": 581,
+          "e": 591
+        },
+        {
+          "w": "models.",
+          "s": 591,
+          "e": 602
+        },
+        {
+          "w": "Count",
+          "s": 614,
+          "e": 630
+        },
+        {
+          "w": "with",
+          "s": 630,
+          "e": 636
+        },
+        {
+          "w": "the",
+          "s": 636,
+          "e": 639
+        },
+        {
+          "w": "exact",
+          "s": 639,
+          "e": 646
+        },
+        {
+          "w": "tokenizer",
+          "s": 646,
+          "e": 663
+        },
+        {
+          "w": "you",
+          "s": 663,
+          "e": 669
+        },
+        {
+          "w": "plan",
+          "s": 669,
+          "e": 673
+        },
+        {
+          "w": "to",
+          "s": 673,
+          "e": 679
+        },
+        {
+          "w": "use,",
+          "s": 679,
+          "e": 688
+        },
+        {
+          "w": "and",
+          "s": 692,
+          "e": 701
+        },
+        {
+          "w": "treat",
+          "s": 701,
+          "e": 707
+        },
+        {
+          "w": "tokens",
+          "s": 707,
+          "e": 718
+        },
+        {
+          "w": "as",
+          "s": 718,
+          "e": 724
+        },
+        {
+          "w": "the",
+          "s": 724,
+          "e": 727
+        },
+        {
+          "w": "real",
+          "s": 727,
+          "e": 734
+        },
+        {
+          "w": "unit",
+          "s": 734,
+          "e": 743
+        },
+        {
+          "w": "of",
+          "s": 743,
+          "e": 748
+        },
+        {
+          "w": "every",
+          "s": 748,
+          "e": 754
+        },
+        {
+          "w": "prompt.",
+          "s": 754,
+          "e": 762
+        }
+      ]
+    },
+    {
+      "paragraph": 8,
+      "chapterId": "06-outro",
+      "startFrame": 7299,
+      "durationInFrames": 300,
       "leadFrames": 15,
       "voiceFrames": 201,
-      "audioFile": "voiceover/003.if-this-helped.mp3",
+      "audioFile": "voiceover/008.if-this-helped.mp3",
       "timingSource": "whisper",
       "text": "If this helped, hit like, subscribe to Spokio Studio, and drop a comment below. Thanks for watching, and see you in the next one.",
       "words": [
@@ -408,11 +4031,11 @@
   ],
   "brandSting": {
     "afterChapterId": "01-hook",
-    "beforeChapterId": "02-main-point",
-    "startFrame": 162,
+    "beforeChapterId": "02-not-words",
+    "startFrame": 881,
     "durationInFrames": 60,
     "exitOverlapFrames": 12,
-    "startSeconds": 5.4,
+    "startSeconds": 29.367,
     "durationSeconds": 2.0,
     "sound": "bass",
     "volume": 0.32

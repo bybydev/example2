@@ -1,0 +1,1265 @@
+{
+  "audio": "006.tokens-explain-model.mp3",
+  "paragraph": 6,
+  "text": "Tokens explain model quirks. When strawberry arrives as one unit, not a stream of letters, counting the letter r becomes guesswork. Numbers can split into digit groups, making arithmetic harder. Tokenization creates a multilingual tax. A 2023 study tested seventeen tokenizers and found the same sentence translated into other languages can need up to fifteen times more tokens, meaning higher cost, slower responses, and less room in the window. Tokenizers change. Anthropic says Claude models from four point seven onward use a newer tokenizer with roughly thirty percent more tokens than earlier models. So count with the right tokenizer, leave room for reasoning and output, and treat tokens as chunks, not words.",
+  "transcript": "Tokens explain model quirks. When Strawberry arrives as one unit, not a stream of letters counting the letter R becomes guesswork. Numbers can split into digit groups, making arithmetic harder. Tokenization creates a multilingual tax. A 2023 study tested 17 tokenizers and found the same sentence translated into other languages can need up to 15 times more tokens, meaning higher cost, slower responses, and less room in the window. Tokenizers change. Anthropic says clod models from 4.7 onward use a newer tokenizer with roughly 30% more tokens than earlier models. So count with the right tokenizer, leave room for reasoning and output, and treat tokens as chunks, not words.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 2
+    }
+  ],
+  "duration": 39.32,
+  "failed_words": 2,
+  "failures": [
+    {
+      "index": 73,
+      "word": "Claude",
+      "match": "approx",
+      "heard": "clod",
+      "start": 27.66
+    },
+    {
+      "index": 77,
+      "word": "point",
+      "match": "interpolated",
+      "heard": "",
+      "start": 28.68
+    }
+  ],
+  "extra_heard": [],
+  "words": [
+    {
+      "word": "Tokens",
+      "start": 0.0,
+      "end": 0.56,
+      "match": "exact"
+    },
+    {
+      "word": "explain",
+      "start": 0.56,
+      "end": 0.88,
+      "match": "exact"
+    },
+    {
+      "word": "model",
+      "start": 0.88,
+      "end": 1.44,
+      "match": "exact"
+    },
+    {
+      "word": "quirks.",
+      "start": 1.44,
+      "end": 2.04,
+      "match": "exact"
+    },
+    {
+      "word": "When",
+      "start": 2.16,
+      "end": 2.58,
+      "match": "exact"
+    },
+    {
+      "word": "strawberry",
+      "start": 2.58,
+      "end": 2.94,
+      "match": "exact"
+    },
+    {
+      "word": "arrives",
+      "start": 2.94,
+      "end": 3.4,
+      "match": "exact"
+    },
+    {
+      "word": "as",
+      "start": 3.4,
+      "end": 3.68,
+      "match": "exact"
+    },
+    {
+      "word": "one",
+      "start": 3.68,
+      "end": 3.8,
+      "match": "exact"
+    },
+    {
+      "word": "unit,",
+      "start": 3.8,
+      "end": 4.14,
+      "match": "exact"
+    },
+    {
+      "word": "not",
+      "start": 4.3,
+      "end": 4.58,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 4.58,
+      "end": 4.7,
+      "match": "exact"
+    },
+    {
+      "word": "stream",
+      "start": 4.7,
+      "end": 4.9,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 4.9,
+      "end": 5.06,
+      "match": "exact"
+    },
+    {
+      "word": "letters,",
+      "start": 5.06,
+      "end": 5.34,
+      "match": "exact"
+    },
+    {
+      "word": "counting",
+      "start": 5.34,
+      "end": 5.66,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 5.66,
+      "end": 5.9,
+      "match": "exact"
+    },
+    {
+      "word": "letter",
+      "start": 5.9,
+      "end": 6.04,
+      "match": "exact"
+    },
+    {
+      "word": "r",
+      "start": 6.04,
+      "end": 6.3,
+      "match": "exact"
+    },
+    {
+      "word": "becomes",
+      "start": 6.3,
+      "end": 6.62,
+      "match": "exact"
+    },
+    {
+      "word": "guesswork.",
+      "start": 6.62,
+      "end": 7.2,
+      "match": "exact"
+    },
+    {
+      "word": "Numbers",
+      "start": 7.48,
+      "end": 8.08,
+      "match": "exact"
+    },
+    {
+      "word": "can",
+      "start": 8.08,
+      "end": 8.28,
+      "match": "exact"
+    },
+    {
+      "word": "split",
+      "start": 8.28,
+      "end": 8.52,
+      "match": "exact"
+    },
+    {
+      "word": "into",
+      "start": 8.52,
+      "end": 8.66,
+      "match": "exact"
+    },
+    {
+      "word": "digit",
+      "start": 8.66,
+      "end": 8.9,
+      "match": "exact"
+    },
+    {
+      "word": "groups,",
+      "start": 8.9,
+      "end": 9.14,
+      "match": "exact"
+    },
+    {
+      "word": "making",
+      "start": 9.32,
+      "end": 9.5,
+      "match": "exact"
+    },
+    {
+      "word": "arithmetic",
+      "start": 9.5,
+      "end": 9.9,
+      "match": "exact"
+    },
+    {
+      "word": "harder.",
+      "start": 9.9,
+      "end": 10.28,
+      "match": "exact"
+    },
+    {
+      "word": "Tokenization",
+      "start": 10.94,
+      "end": 11.54,
+      "match": "exact"
+    },
+    {
+      "word": "creates",
+      "start": 11.54,
+      "end": 12.02,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 12.02,
+      "end": 12.26,
+      "match": "exact"
+    },
+    {
+      "word": "multilingual",
+      "start": 12.26,
+      "end": 12.74,
+      "match": "exact"
+    },
+    {
+      "word": "tax.",
+      "start": 12.74,
+      "end": 13.04,
+      "match": "exact"
+    },
+    {
+      "word": "A",
+      "start": 13.52,
+      "end": 13.96,
+      "match": "exact"
+    },
+    {
+      "word": "2023",
+      "start": 13.96,
+      "end": 14.28,
+      "match": "exact"
+    },
+    {
+      "word": "study",
+      "start": 14.28,
+      "end": 14.9,
+      "match": "exact"
+    },
+    {
+      "word": "tested",
+      "start": 14.9,
+      "end": 15.3,
+      "match": "exact"
+    },
+    {
+      "word": "seventeen",
+      "start": 15.3,
+      "end": 15.58,
+      "match": "exact"
+    },
+    {
+      "word": "tokenizers",
+      "start": 15.58,
+      "end": 16.38,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 16.38,
+      "end": 16.8,
+      "match": "exact"
+    },
+    {
+      "word": "found",
+      "start": 16.8,
+      "end": 17.08,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 17.08,
+      "end": 17.18,
+      "match": "exact"
+    },
+    {
+      "word": "same",
+      "start": 17.18,
+      "end": 17.4,
+      "match": "exact"
+    },
+    {
+      "word": "sentence",
+      "start": 17.4,
+      "end": 17.78,
+      "match": "exact"
+    },
+    {
+      "word": "translated",
+      "start": 17.78,
+      "end": 18.26,
+      "match": "exact"
+    },
+    {
+      "word": "into",
+      "start": 18.26,
+      "end": 18.56,
+      "match": "exact"
+    },
+    {
+      "word": "other",
+      "start": 18.56,
+      "end": 18.76,
+      "match": "exact"
+    },
+    {
+      "word": "languages",
+      "start": 18.76,
+      "end": 19.1,
+      "match": "exact"
+    },
+    {
+      "word": "can",
+      "start": 19.1,
+      "end": 19.46,
+      "match": "exact"
+    },
+    {
+      "word": "need",
+      "start": 19.46,
+      "end": 19.62,
+      "match": "exact"
+    },
+    {
+      "word": "up",
+      "start": 19.62,
+      "end": 19.76,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 19.76,
+      "end": 19.86,
+      "match": "exact"
+    },
+    {
+      "word": "fifteen",
+      "start": 19.86,
+      "end": 20.16,
+      "match": "exact"
+    },
+    {
+      "word": "times",
+      "start": 20.16,
+      "end": 20.5,
+      "match": "exact"
+    },
+    {
+      "word": "more",
+      "start": 20.5,
+      "end": 20.84,
+      "match": "exact"
+    },
+    {
+      "word": "tokens,",
+      "start": 20.84,
+      "end": 21.18,
+      "match": "exact"
+    },
+    {
+      "word": "meaning",
+      "start": 21.42,
+      "end": 21.74,
+      "match": "exact"
+    },
+    {
+      "word": "higher",
+      "start": 21.74,
+      "end": 22.0,
+      "match": "exact"
+    },
+    {
+      "word": "cost,",
+      "start": 22.0,
+      "end": 22.42,
+      "match": "exact"
+    },
+    {
+      "word": "slower",
+      "start": 22.58,
+      "end": 22.84,
+      "match": "exact"
+    },
+    {
+      "word": "responses,",
+      "start": 22.84,
+      "end": 23.38,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 23.6,
+      "end": 23.86,
+      "match": "exact"
+    },
+    {
+      "word": "less",
+      "start": 23.86,
+      "end": 24.02,
+      "match": "exact"
+    },
+    {
+      "word": "room",
+      "start": 24.02,
+      "end": 24.22,
+      "match": "exact"
+    },
+    {
+      "word": "in",
+      "start": 24.22,
+      "end": 24.36,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 24.36,
+      "end": 24.38,
+      "match": "exact"
+    },
+    {
+      "word": "window.",
+      "start": 24.38,
+      "end": 24.64,
+      "match": "exact"
+    },
+    {
+      "word": "Tokenizers",
+      "start": 25.24,
+      "end": 25.84,
+      "match": "exact"
+    },
+    {
+      "word": "change.",
+      "start": 25.84,
+      "end": 26.14,
+      "match": "exact"
+    },
+    {
+      "word": "Anthropic",
+      "start": 26.78,
+      "end": 27.38,
+      "match": "exact"
+    },
+    {
+      "word": "says",
+      "start": 27.38,
+      "end": 27.66,
+      "match": "exact"
+    },
+    {
+      "word": "Claude",
+      "start": 27.66,
+      "end": 28.02,
+      "match": "approx",
+      "heard": "clod"
+    },
+    {
+      "word": "models",
+      "start": 28.02,
+      "end": 28.24,
+      "match": "exact"
+    },
+    {
+      "word": "from",
+      "start": 28.24,
+      "end": 28.5,
+      "match": "exact"
+    },
+    {
+      "word": "four",
+      "start": 28.5,
+      "end": 28.68,
+      "match": "exact"
+    },
+    {
+      "word": "point",
+      "start": 28.68,
+      "end": 28.68,
+      "match": "interpolated",
+      "heard": ""
+    },
+    {
+      "word": "seven",
+      "start": 28.68,
+      "end": 29.12,
+      "match": "exact"
+    },
+    {
+      "word": "onward",
+      "start": 29.12,
+      "end": 29.62,
+      "match": "exact"
+    },
+    {
+      "word": "use",
+      "start": 29.62,
+      "end": 29.78,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 29.78,
+      "end": 29.92,
+      "match": "exact"
+    },
+    {
+      "word": "newer",
+      "start": 29.92,
+      "end": 30.06,
+      "match": "exact"
+    },
+    {
+      "word": "tokenizer",
+      "start": 30.06,
+      "end": 30.62,
+      "match": "exact"
+    },
+    {
+      "word": "with",
+      "start": 30.62,
+      "end": 30.9,
+      "match": "exact"
+    },
+    {
+      "word": "roughly",
+      "start": 30.9,
+      "end": 31.2,
+      "match": "exact"
+    },
+    {
+      "word": "thirty",
+      "start": 31.2,
+      "end": 31.5,
+      "match": "exact"
+    },
+    {
+      "word": "percent",
+      "start": 31.5,
+      "end": 31.78,
+      "match": "exact"
+    },
+    {
+      "word": "more",
+      "start": 31.78,
+      "end": 32.06,
+      "match": "exact"
+    },
+    {
+      "word": "tokens",
+      "start": 32.06,
+      "end": 32.42,
+      "match": "exact"
+    },
+    {
+      "word": "than",
+      "start": 32.42,
+      "end": 32.66,
+      "match": "exact"
+    },
+    {
+      "word": "earlier",
+      "start": 32.66,
+      "end": 32.92,
+      "match": "exact"
+    },
+    {
+      "word": "models.",
+      "start": 32.92,
+      "end": 33.26,
+      "match": "exact"
+    },
+    {
+      "word": "So",
+      "start": 33.52,
+      "end": 33.98,
+      "match": "exact"
+    },
+    {
+      "word": "count",
+      "start": 33.98,
+      "end": 34.18,
+      "match": "exact"
+    },
+    {
+      "word": "with",
+      "start": 34.18,
+      "end": 34.32,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 34.32,
+      "end": 34.42,
+      "match": "exact"
+    },
+    {
+      "word": "right",
+      "start": 34.42,
+      "end": 34.56,
+      "match": "exact"
+    },
+    {
+      "word": "tokenizer,",
+      "start": 34.56,
+      "end": 35.12,
+      "match": "exact"
+    },
+    {
+      "word": "leave",
+      "start": 35.24,
+      "end": 35.46,
+      "match": "exact"
+    },
+    {
+      "word": "room",
+      "start": 35.46,
+      "end": 35.64,
+      "match": "exact"
+    },
+    {
+      "word": "for",
+      "start": 35.64,
+      "end": 35.82,
+      "match": "exact"
+    },
+    {
+      "word": "reasoning",
+      "start": 35.82,
+      "end": 36.14,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 36.14,
+      "end": 36.32,
+      "match": "exact"
+    },
+    {
+      "word": "output,",
+      "start": 36.32,
+      "end": 36.58,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 36.78,
+      "end": 37.04,
+      "match": "exact"
+    },
+    {
+      "word": "treat",
+      "start": 37.04,
+      "end": 37.18,
+      "match": "exact"
+    },
+    {
+      "word": "tokens",
+      "start": 37.18,
+      "end": 37.58,
+      "match": "exact"
+    },
+    {
+      "word": "as",
+      "start": 37.58,
+      "end": 37.74,
+      "match": "exact"
+    },
+    {
+      "word": "chunks,",
+      "start": 37.74,
+      "end": 38.06,
+      "match": "exact"
+    },
+    {
+      "word": "not",
+      "start": 38.14,
+      "end": 38.32,
+      "match": "exact"
+    },
+    {
+      "word": "words.",
+      "start": 38.32,
+      "end": 38.6,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "Tokens",
+      "start": 0.0,
+      "end": 0.56
+    },
+    {
+      "word": "explain",
+      "start": 0.56,
+      "end": 0.88
+    },
+    {
+      "word": "model",
+      "start": 0.88,
+      "end": 1.44
+    },
+    {
+      "word": "quirks.",
+      "start": 1.44,
+      "end": 2.04
+    },
+    {
+      "word": "When",
+      "start": 2.16,
+      "end": 2.58
+    },
+    {
+      "word": "Strawberry",
+      "start": 2.58,
+      "end": 2.94
+    },
+    {
+      "word": "arrives",
+      "start": 2.94,
+      "end": 3.4
+    },
+    {
+      "word": "as",
+      "start": 3.4,
+      "end": 3.68
+    },
+    {
+      "word": "one",
+      "start": 3.68,
+      "end": 3.8
+    },
+    {
+      "word": "unit,",
+      "start": 3.8,
+      "end": 4.14
+    },
+    {
+      "word": "not",
+      "start": 4.3,
+      "end": 4.58
+    },
+    {
+      "word": "a",
+      "start": 4.58,
+      "end": 4.7
+    },
+    {
+      "word": "stream",
+      "start": 4.7,
+      "end": 4.9
+    },
+    {
+      "word": "of",
+      "start": 4.9,
+      "end": 5.06
+    },
+    {
+      "word": "letters",
+      "start": 5.06,
+      "end": 5.34
+    },
+    {
+      "word": "counting",
+      "start": 5.34,
+      "end": 5.66
+    },
+    {
+      "word": "the",
+      "start": 5.66,
+      "end": 5.9
+    },
+    {
+      "word": "letter",
+      "start": 5.9,
+      "end": 6.04
+    },
+    {
+      "word": "R",
+      "start": 6.04,
+      "end": 6.3
+    },
+    {
+      "word": "becomes",
+      "start": 6.3,
+      "end": 6.62
+    },
+    {
+      "word": "guesswork.",
+      "start": 6.62,
+      "end": 7.2
+    },
+    {
+      "word": "Numbers",
+      "start": 7.48,
+      "end": 8.08
+    },
+    {
+      "word": "can",
+      "start": 8.08,
+      "end": 8.28
+    },
+    {
+      "word": "split",
+      "start": 8.28,
+      "end": 8.52
+    },
+    {
+      "word": "into",
+      "start": 8.52,
+      "end": 8.66
+    },
+    {
+      "word": "digit",
+      "start": 8.66,
+      "end": 8.9
+    },
+    {
+      "word": "groups,",
+      "start": 8.9,
+      "end": 9.14
+    },
+    {
+      "word": "making",
+      "start": 9.32,
+      "end": 9.5
+    },
+    {
+      "word": "arithmetic",
+      "start": 9.5,
+      "end": 9.9
+    },
+    {
+      "word": "harder.",
+      "start": 9.9,
+      "end": 10.28
+    },
+    {
+      "word": "Tokenization",
+      "start": 10.94,
+      "end": 11.54
+    },
+    {
+      "word": "creates",
+      "start": 11.54,
+      "end": 12.02
+    },
+    {
+      "word": "a",
+      "start": 12.02,
+      "end": 12.26
+    },
+    {
+      "word": "multilingual",
+      "start": 12.26,
+      "end": 12.74
+    },
+    {
+      "word": "tax.",
+      "start": 12.74,
+      "end": 13.04
+    },
+    {
+      "word": "A",
+      "start": 13.52,
+      "end": 13.96
+    },
+    {
+      "word": "2023",
+      "start": 13.96,
+      "end": 14.28
+    },
+    {
+      "word": "study",
+      "start": 14.28,
+      "end": 14.9
+    },
+    {
+      "word": "tested",
+      "start": 14.9,
+      "end": 15.3
+    },
+    {
+      "word": "17",
+      "start": 15.3,
+      "end": 15.58
+    },
+    {
+      "word": "tokenizers",
+      "start": 15.58,
+      "end": 16.38
+    },
+    {
+      "word": "and",
+      "start": 16.38,
+      "end": 16.8
+    },
+    {
+      "word": "found",
+      "start": 16.8,
+      "end": 17.08
+    },
+    {
+      "word": "the",
+      "start": 17.08,
+      "end": 17.18
+    },
+    {
+      "word": "same",
+      "start": 17.18,
+      "end": 17.4
+    },
+    {
+      "word": "sentence",
+      "start": 17.4,
+      "end": 17.78
+    },
+    {
+      "word": "translated",
+      "start": 17.78,
+      "end": 18.26
+    },
+    {
+      "word": "into",
+      "start": 18.26,
+      "end": 18.56
+    },
+    {
+      "word": "other",
+      "start": 18.56,
+      "end": 18.76
+    },
+    {
+      "word": "languages",
+      "start": 18.76,
+      "end": 19.1
+    },
+    {
+      "word": "can",
+      "start": 19.1,
+      "end": 19.46
+    },
+    {
+      "word": "need",
+      "start": 19.46,
+      "end": 19.62
+    },
+    {
+      "word": "up",
+      "start": 19.62,
+      "end": 19.76
+    },
+    {
+      "word": "to",
+      "start": 19.76,
+      "end": 19.86
+    },
+    {
+      "word": "15",
+      "start": 19.86,
+      "end": 20.16
+    },
+    {
+      "word": "times",
+      "start": 20.16,
+      "end": 20.5
+    },
+    {
+      "word": "more",
+      "start": 20.5,
+      "end": 20.84
+    },
+    {
+      "word": "tokens,",
+      "start": 20.84,
+      "end": 21.18
+    },
+    {
+      "word": "meaning",
+      "start": 21.42,
+      "end": 21.74
+    },
+    {
+      "word": "higher",
+      "start": 21.74,
+      "end": 22.0
+    },
+    {
+      "word": "cost,",
+      "start": 22.0,
+      "end": 22.42
+    },
+    {
+      "word": "slower",
+      "start": 22.58,
+      "end": 22.84
+    },
+    {
+      "word": "responses,",
+      "start": 22.84,
+      "end": 23.38
+    },
+    {
+      "word": "and",
+      "start": 23.6,
+      "end": 23.86
+    },
+    {
+      "word": "less",
+      "start": 23.86,
+      "end": 24.02
+    },
+    {
+      "word": "room",
+      "start": 24.02,
+      "end": 24.22
+    },
+    {
+      "word": "in",
+      "start": 24.22,
+      "end": 24.36
+    },
+    {
+      "word": "the",
+      "start": 24.36,
+      "end": 24.38
+    },
+    {
+      "word": "window.",
+      "start": 24.38,
+      "end": 24.64
+    },
+    {
+      "word": "Tokenizers",
+      "start": 25.24,
+      "end": 25.84
+    },
+    {
+      "word": "change.",
+      "start": 25.84,
+      "end": 26.14
+    },
+    {
+      "word": "Anthropic",
+      "start": 26.78,
+      "end": 27.38
+    },
+    {
+      "word": "says",
+      "start": 27.38,
+      "end": 27.66
+    },
+    {
+      "word": "clod",
+      "start": 27.66,
+      "end": 28.02
+    },
+    {
+      "word": "models",
+      "start": 28.02,
+      "end": 28.24
+    },
+    {
+      "word": "from",
+      "start": 28.24,
+      "end": 28.5
+    },
+    {
+      "word": "4",
+      "start": 28.5,
+      "end": 28.68
+    },
+    {
+      "word": ".7",
+      "start": 28.68,
+      "end": 29.12
+    },
+    {
+      "word": "onward",
+      "start": 29.12,
+      "end": 29.62
+    },
+    {
+      "word": "use",
+      "start": 29.62,
+      "end": 29.78
+    },
+    {
+      "word": "a",
+      "start": 29.78,
+      "end": 29.92
+    },
+    {
+      "word": "newer",
+      "start": 29.92,
+      "end": 30.06
+    },
+    {
+      "word": "tokenizer",
+      "start": 30.06,
+      "end": 30.62
+    },
+    {
+      "word": "with",
+      "start": 30.62,
+      "end": 30.9
+    },
+    {
+      "word": "roughly",
+      "start": 30.9,
+      "end": 31.2
+    },
+    {
+      "word": "30",
+      "start": 31.2,
+      "end": 31.5
+    },
+    {
+      "word": "%",
+      "start": 31.5,
+      "end": 31.78
+    },
+    {
+      "word": "more",
+      "start": 31.78,
+      "end": 32.06
+    },
+    {
+      "word": "tokens",
+      "start": 32.06,
+      "end": 32.42
+    },
+    {
+      "word": "than",
+      "start": 32.42,
+      "end": 32.66
+    },
+    {
+      "word": "earlier",
+      "start": 32.66,
+      "end": 32.92
+    },
+    {
+      "word": "models.",
+      "start": 32.92,
+      "end": 33.26
+    },
+    {
+      "word": "So",
+      "start": 33.52,
+      "end": 33.98
+    },
+    {
+      "word": "count",
+      "start": 33.98,
+      "end": 34.18
+    },
+    {
+      "word": "with",
+      "start": 34.18,
+      "end": 34.32
+    },
+    {
+      "word": "the",
+      "start": 34.32,
+      "end": 34.42
+    },
+    {
+      "word": "right",
+      "start": 34.42,
+      "end": 34.56
+    },
+    {
+      "word": "tokenizer,",
+      "start": 34.56,
+      "end": 35.12
+    },
+    {
+      "word": "leave",
+      "start": 35.24,
+      "end": 35.46
+    },
+    {
+      "word": "room",
+      "start": 35.46,
+      "end": 35.64
+    },
+    {
+      "word": "for",
+      "start": 35.64,
+      "end": 35.82
+    },
+    {
+      "word": "reasoning",
+      "start": 35.82,
+      "end": 36.14
+    },
+    {
+      "word": "and",
+      "start": 36.14,
+      "end": 36.32
+    },
+    {
+      "word": "output,",
+      "start": 36.32,
+      "end": 36.58
+    },
+    {
+      "word": "and",
+      "start": 36.78,
+      "end": 37.04
+    },
+    {
+      "word": "treat",
+      "start": 37.04,
+      "end": 37.18
+    },
+    {
+      "word": "tokens",
+      "start": 37.18,
+      "end": 37.58
+    },
+    {
+      "word": "as",
+      "start": 37.58,
+      "end": 37.74
+    },
+    {
+      "word": "chunks,",
+      "start": 37.74,
+      "end": 38.06
+    },
+    {
+      "word": "not",
+      "start": 38.14,
+      "end": 38.32
+    },
+    {
+      "word": "words.",
+      "start": 38.32,
+      "end": 38.6
+    }
+  ]
+}

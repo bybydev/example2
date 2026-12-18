@@ -1,0 +1,1402 @@
+{
+  "audio": "005.that-matters-because.mp3",
+  "paragraph": 5,
+  "text": "That matters because tokens measure both limits and money. A model's context window caps the tokens it can handle in one request, including input, output, and for reasoning models, hidden reasoning tokens billed as output. Every provider charges per million tokens, with different rates for input, cached input, and output. As of December 2026, Claude Sonnet five point five lists two dollars per million input tokens and ten for output, with cached input at ten cents. GPT six point one Terra lists one dollar input, five dollars output, and five cents cached. Because rates and tokenizers differ, the cheapest sticker price does not always win. More tokens can erase a price advantage, and output usually costs several times more than input.",
+  "transcript": "That matters because tokens measure both limits and money. A model's context window caps the tokens it can handle in one request, including input, output, and for reasoning models, hidden reasoning tokens billed as output. Every provider charges per million tokens, with different rates for input, cached input, and output. As of December 2026, Claude Sonnet 5.5 lists $2 per million input tokens, and 10 for output, with cached input at $0.10. GPT 6.1 Terra lists $1 input, $5 output, and $0.05 cashed. Because rates and tokenizers differ, the cheapest sticker price does not always win. More tokens can erase a price advantage, and output usually costs several times more than input.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 9
+    }
+  ],
+  "duration": 40.0,
+  "failed_words": 9,
+  "failures": [
+    {
+      "index": 57,
+      "word": "point",
+      "match": "interpolated",
+      "heard": "",
+      "start": 19.0
+    },
+    {
+      "index": 61,
+      "word": "dollars",
+      "match": "interpolated",
+      "heard": "",
+      "start": 20.12
+    },
+    {
+      "index": 75,
+      "word": "cents.",
+      "match": "interpolated",
+      "heard": "",
+      "start": 24.08
+    },
+    {
+      "index": 78,
+      "word": "point",
+      "match": "interpolated",
+      "heard": "",
+      "start": 26.4
+    },
+    {
+      "index": 83,
+      "word": "dollar",
+      "match": "interpolated",
+      "heard": "",
+      "start": 27.9
+    },
+    {
+      "index": 86,
+      "word": "dollars",
+      "match": "interpolated",
+      "heard": "",
+      "start": 28.98
+    },
+    {
+      "index": 89,
+      "word": "five",
+      "match": "approx",
+      "heard": "$0 .05 cashed.",
+      "start": 29.6
+    },
+    {
+      "index": 90,
+      "word": "cents",
+      "match": "approx",
+      "heard": "$0 .05 cashed.",
+      "start": 29.683
+    },
+    {
+      "index": 91,
+      "word": "cached.",
+      "match": "approx",
+      "heard": "$0 .05 cashed.",
+      "start": 30.1
+    }
+  ],
+  "extra_heard": [
+    "$0"
+  ],
+  "words": [
+    {
+      "word": "That",
+      "start": 0.0,
+      "end": 0.3,
+      "match": "exact"
+    },
+    {
+      "word": "matters",
+      "start": 0.3,
+      "end": 0.56,
+      "match": "exact"
+    },
+    {
+      "word": "because",
+      "start": 0.56,
+      "end": 0.76,
+      "match": "exact"
+    },
+    {
+      "word": "tokens",
+      "start": 0.76,
+      "end": 1.1,
+      "match": "exact"
+    },
+    {
+      "word": "measure",
+      "start": 1.1,
+      "end": 1.46,
+      "match": "exact"
+    },
+    {
+      "word": "both",
+      "start": 1.46,
+      "end": 1.7,
+      "match": "exact"
+    },
+    {
+      "word": "limits",
+      "start": 1.7,
+      "end": 2.06,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 2.06,
+      "end": 2.22,
+      "match": "exact"
+    },
+    {
+      "word": "money.",
+      "start": 2.22,
+      "end": 2.5,
+      "match": "exact"
+    },
+    {
+      "word": "A",
+      "start": 3.0,
+      "end": 3.3,
+      "match": "exact"
+    },
+    {
+      "word": "model's",
+      "start": 3.3,
+      "end": 3.62,
+      "match": "exact"
+    },
+    {
+      "word": "context",
+      "start": 3.62,
+      "end": 3.92,
+      "match": "exact"
+    },
+    {
+      "word": "window",
+      "start": 3.92,
+      "end": 4.26,
+      "match": "exact"
+    },
+    {
+      "word": "caps",
+      "start": 4.26,
+      "end": 4.56,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 4.56,
+      "end": 4.8,
+      "match": "exact"
+    },
+    {
+      "word": "tokens",
+      "start": 4.8,
+      "end": 5.1,
+      "match": "exact"
+    },
+    {
+      "word": "it",
+      "start": 5.1,
+      "end": 5.26,
+      "match": "exact"
+    },
+    {
+      "word": "can",
+      "start": 5.26,
+      "end": 5.34,
+      "match": "exact"
+    },
+    {
+      "word": "handle",
+      "start": 5.34,
+      "end": 5.66,
+      "match": "exact"
+    },
+    {
+      "word": "in",
+      "start": 5.66,
+      "end": 5.82,
+      "match": "exact"
+    },
+    {
+      "word": "one",
+      "start": 5.82,
+      "end": 5.96,
+      "match": "exact"
+    },
+    {
+      "word": "request,",
+      "start": 5.96,
+      "end": 6.26,
+      "match": "exact"
+    },
+    {
+      "word": "including",
+      "start": 6.48,
+      "end": 6.74,
+      "match": "exact"
+    },
+    {
+      "word": "input,",
+      "start": 6.74,
+      "end": 7.14,
+      "match": "exact"
+    },
+    {
+      "word": "output,",
+      "start": 7.32,
+      "end": 7.6,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 7.7,
+      "end": 7.96,
+      "match": "exact"
+    },
+    {
+      "word": "for",
+      "start": 7.96,
+      "end": 8.06,
+      "match": "exact"
+    },
+    {
+      "word": "reasoning",
+      "start": 8.06,
+      "end": 8.34,
+      "match": "exact"
+    },
+    {
+      "word": "models,",
+      "start": 8.34,
+      "end": 8.62,
+      "match": "exact"
+    },
+    {
+      "word": "hidden",
+      "start": 8.84,
+      "end": 9.02,
+      "match": "exact"
+    },
+    {
+      "word": "reasoning",
+      "start": 9.02,
+      "end": 9.3,
+      "match": "exact"
+    },
+    {
+      "word": "tokens",
+      "start": 9.3,
+      "end": 9.64,
+      "match": "exact"
+    },
+    {
+      "word": "billed",
+      "start": 9.64,
+      "end": 9.98,
+      "match": "exact"
+    },
+    {
+      "word": "as",
+      "start": 9.98,
+      "end": 10.08,
+      "match": "exact"
+    },
+    {
+      "word": "output.",
+      "start": 10.08,
+      "end": 10.3,
+      "match": "exact"
+    },
+    {
+      "word": "Every",
+      "start": 10.66,
+      "end": 11.22,
+      "match": "exact"
+    },
+    {
+      "word": "provider",
+      "start": 11.22,
+      "end": 11.56,
+      "match": "exact"
+    },
+    {
+      "word": "charges",
+      "start": 11.56,
+      "end": 11.98,
+      "match": "exact"
+    },
+    {
+      "word": "per",
+      "start": 11.98,
+      "end": 12.18,
+      "match": "exact"
+    },
+    {
+      "word": "million",
+      "start": 12.18,
+      "end": 12.4,
+      "match": "exact"
+    },
+    {
+      "word": "tokens,",
+      "start": 12.4,
+      "end": 12.76,
+      "match": "exact"
+    },
+    {
+      "word": "with",
+      "start": 12.94,
+      "end": 13.38,
+      "match": "exact"
+    },
+    {
+      "word": "different",
+      "start": 13.38,
+      "end": 13.6,
+      "match": "exact"
+    },
+    {
+      "word": "rates",
+      "start": 13.6,
+      "end": 13.9,
+      "match": "exact"
+    },
+    {
+      "word": "for",
+      "start": 13.9,
+      "end": 14.04,
+      "match": "exact"
+    },
+    {
+      "word": "input,",
+      "start": 14.04,
+      "end": 14.32,
+      "match": "exact"
+    },
+    {
+      "word": "cached",
+      "start": 14.52,
+      "end": 14.88,
+      "match": "exact"
+    },
+    {
+      "word": "input,",
+      "start": 14.88,
+      "end": 15.18,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 15.38,
+      "end": 15.5,
+      "match": "exact"
+    },
+    {
+      "word": "output.",
+      "start": 15.5,
+      "end": 15.72,
+      "match": "exact"
+    },
+    {
+      "word": "As",
+      "start": 16.16,
+      "end": 16.72,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 16.72,
+      "end": 16.84,
+      "match": "exact"
+    },
+    {
+      "word": "December",
+      "start": 16.84,
+      "end": 17.06,
+      "match": "exact"
+    },
+    {
+      "word": "2026,",
+      "start": 17.06,
+      "end": 17.7,
+      "match": "exact"
+    },
+    {
+      "word": "Claude",
+      "start": 18.08,
+      "end": 18.44,
+      "match": "exact"
+    },
+    {
+      "word": "Sonnet",
+      "start": 18.44,
+      "end": 18.8,
+      "match": "exact"
+    },
+    {
+      "word": "five",
+      "start": 18.8,
+      "end": 19.0,
+      "match": "exact"
+    },
+    {
+      "word": "point",
+      "start": 19.0,
+      "end": 19.0,
+      "match": "interpolated",
+      "heard": ""
+    },
+    {
+      "word": "five",
+      "start": 19.0,
+      "end": 19.54,
+      "match": "exact"
+    },
+    {
+      "word": "lists",
+      "start": 19.54,
+      "end": 19.86,
+      "match": "exact"
+    },
+    {
+      "word": "two",
+      "start": 19.86,
+      "end": 20.12,
+      "match": "exact"
+    },
+    {
+      "word": "dollars",
+      "start": 20.12,
+      "end": 20.12,
+      "match": "interpolated",
+      "heard": ""
+    },
+    {
+      "word": "per",
+      "start": 20.12,
+      "end": 20.64,
+      "match": "exact"
+    },
+    {
+      "word": "million",
+      "start": 20.64,
+      "end": 20.86,
+      "match": "exact"
+    },
+    {
+      "word": "input",
+      "start": 20.86,
+      "end": 21.18,
+      "match": "exact"
+    },
+    {
+      "word": "tokens",
+      "start": 21.18,
+      "end": 21.58,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 21.72,
+      "end": 21.9,
+      "match": "exact"
+    },
+    {
+      "word": "ten",
+      "start": 21.9,
+      "end": 22.06,
+      "match": "exact"
+    },
+    {
+      "word": "for",
+      "start": 22.06,
+      "end": 22.24,
+      "match": "exact"
+    },
+    {
+      "word": "output,",
+      "start": 22.24,
+      "end": 22.5,
+      "match": "exact"
+    },
+    {
+      "word": "with",
+      "start": 22.72,
+      "end": 23.02,
+      "match": "exact"
+    },
+    {
+      "word": "cached",
+      "start": 23.02,
+      "end": 23.32,
+      "match": "exact"
+    },
+    {
+      "word": "input",
+      "start": 23.32,
+      "end": 23.56,
+      "match": "exact"
+    },
+    {
+      "word": "at",
+      "start": 23.56,
+      "end": 23.8,
+      "match": "exact"
+    },
+    {
+      "word": "ten",
+      "start": 24.08,
+      "end": 24.08,
+      "match": "exact"
+    },
+    {
+      "word": "cents.",
+      "start": 24.08,
+      "end": 25.64,
+      "match": "interpolated",
+      "heard": ""
+    },
+    {
+      "word": "GPT",
+      "start": 25.64,
+      "end": 26.18,
+      "match": "exact"
+    },
+    {
+      "word": "six",
+      "start": 26.18,
+      "end": 26.4,
+      "match": "exact"
+    },
+    {
+      "word": "point",
+      "start": 26.4,
+      "end": 26.4,
+      "match": "interpolated",
+      "heard": ""
+    },
+    {
+      "word": "one",
+      "start": 26.4,
+      "end": 26.88,
+      "match": "exact"
+    },
+    {
+      "word": "Terra",
+      "start": 26.88,
+      "end": 27.08,
+      "match": "exact"
+    },
+    {
+      "word": "lists",
+      "start": 27.08,
+      "end": 27.36,
+      "match": "exact"
+    },
+    {
+      "word": "one",
+      "start": 27.36,
+      "end": 27.9,
+      "match": "exact"
+    },
+    {
+      "word": "dollar",
+      "start": 27.9,
+      "end": 27.9,
+      "match": "interpolated",
+      "heard": ""
+    },
+    {
+      "word": "input,",
+      "start": 27.9,
+      "end": 28.18,
+      "match": "exact"
+    },
+    {
+      "word": "five",
+      "start": 28.48,
+      "end": 28.98,
+      "match": "exact"
+    },
+    {
+      "word": "dollars",
+      "start": 28.98,
+      "end": 28.98,
+      "match": "interpolated",
+      "heard": ""
+    },
+    {
+      "word": "output,",
+      "start": 28.98,
+      "end": 29.28,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 29.48,
+      "end": 29.6,
+      "match": "exact"
+    },
+    {
+      "word": "five",
+      "start": 29.6,
+      "end": 29.683,
+      "match": "approx",
+      "heard": "$0 .05 cashed."
+    },
+    {
+      "word": "cents",
+      "start": 29.683,
+      "end": 30.1,
+      "match": "approx",
+      "heard": "$0 .05 cashed."
+    },
+    {
+      "word": "cached.",
+      "start": 30.1,
+      "end": 30.6,
+      "match": "approx",
+      "heard": "$0 .05 cashed."
+    },
+    {
+      "word": "Because",
+      "start": 31.02,
+      "end": 31.56,
+      "match": "exact"
+    },
+    {
+      "word": "rates",
+      "start": 31.56,
+      "end": 31.9,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 31.9,
+      "end": 32.02,
+      "match": "exact"
+    },
+    {
+      "word": "tokenizers",
+      "start": 32.02,
+      "end": 32.4,
+      "match": "exact"
+    },
+    {
+      "word": "differ,",
+      "start": 32.4,
+      "end": 32.72,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 32.94,
+      "end": 33.2,
+      "match": "exact"
+    },
+    {
+      "word": "cheapest",
+      "start": 33.2,
+      "end": 33.52,
+      "match": "exact"
+    },
+    {
+      "word": "sticker",
+      "start": 33.52,
+      "end": 33.74,
+      "match": "exact"
+    },
+    {
+      "word": "price",
+      "start": 33.74,
+      "end": 34.02,
+      "match": "exact"
+    },
+    {
+      "word": "does",
+      "start": 34.02,
+      "end": 34.26,
+      "match": "exact"
+    },
+    {
+      "word": "not",
+      "start": 34.26,
+      "end": 34.42,
+      "match": "exact"
+    },
+    {
+      "word": "always",
+      "start": 34.42,
+      "end": 34.66,
+      "match": "exact"
+    },
+    {
+      "word": "win.",
+      "start": 34.66,
+      "end": 34.92,
+      "match": "exact"
+    },
+    {
+      "word": "More",
+      "start": 35.42,
+      "end": 35.96,
+      "match": "exact"
+    },
+    {
+      "word": "tokens",
+      "start": 35.96,
+      "end": 36.28,
+      "match": "exact"
+    },
+    {
+      "word": "can",
+      "start": 36.28,
+      "end": 36.5,
+      "match": "exact"
+    },
+    {
+      "word": "erase",
+      "start": 36.5,
+      "end": 36.7,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 36.7,
+      "end": 36.82,
+      "match": "exact"
+    },
+    {
+      "word": "price",
+      "start": 36.82,
+      "end": 37.02,
+      "match": "exact"
+    },
+    {
+      "word": "advantage,",
+      "start": 37.02,
+      "end": 37.26,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 37.58,
+      "end": 37.82,
+      "match": "exact"
+    },
+    {
+      "word": "output",
+      "start": 37.82,
+      "end": 38.1,
+      "match": "exact"
+    },
+    {
+      "word": "usually",
+      "start": 38.1,
+      "end": 38.34,
+      "match": "exact"
+    },
+    {
+      "word": "costs",
+      "start": 38.34,
+      "end": 38.72,
+      "match": "exact"
+    },
+    {
+      "word": "several",
+      "start": 38.72,
+      "end": 39.02,
+      "match": "exact"
+    },
+    {
+      "word": "times",
+      "start": 39.02,
+      "end": 39.18,
+      "match": "exact"
+    },
+    {
+      "word": "more",
+      "start": 39.18,
+      "end": 39.48,
+      "match": "exact"
+    },
+    {
+      "word": "than",
+      "start": 39.48,
+      "end": 39.62,
+      "match": "exact"
+    },
+    {
+      "word": "input.",
+      "start": 39.62,
+      "end": 39.84,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "That",
+      "start": 0.0,
+      "end": 0.3
+    },
+    {
+      "word": "matters",
+      "start": 0.3,
+      "end": 0.56
+    },
+    {
+      "word": "because",
+      "start": 0.56,
+      "end": 0.76
+    },
+    {
+      "word": "tokens",
+      "start": 0.76,
+      "end": 1.1
+    },
+    {
+      "word": "measure",
+      "start": 1.1,
+      "end": 1.46
+    },
+    {
+      "word": "both",
+      "start": 1.46,
+      "end": 1.7
+    },
+    {
+      "word": "limits",
+      "start": 1.7,
+      "end": 2.06
+    },
+    {
+      "word": "and",
+      "start": 2.06,
+      "end": 2.22
+    },
+    {
+      "word": "money.",
+      "start": 2.22,
+      "end": 2.5
+    },
+    {
+      "word": "A",
+      "start": 3.0,
+      "end": 3.3
+    },
+    {
+      "word": "model's",
+      "start": 3.3,
+      "end": 3.62
+    },
+    {
+      "word": "context",
+      "start": 3.62,
+      "end": 3.92
+    },
+    {
+      "word": "window",
+      "start": 3.92,
+      "end": 4.26
+    },
+    {
+      "word": "caps",
+      "start": 4.26,
+      "end": 4.56
+    },
+    {
+      "word": "the",
+      "start": 4.56,
+      "end": 4.8
+    },
+    {
+      "word": "tokens",
+      "start": 4.8,
+      "end": 5.1
+    },
+    {
+      "word": "it",
+      "start": 5.1,
+      "end": 5.26
+    },
+    {
+      "word": "can",
+      "start": 5.26,
+      "end": 5.34
+    },
+    {
+      "word": "handle",
+      "start": 5.34,
+      "end": 5.66
+    },
+    {
+      "word": "in",
+      "start": 5.66,
+      "end": 5.82
+    },
+    {
+      "word": "one",
+      "start": 5.82,
+      "end": 5.96
+    },
+    {
+      "word": "request,",
+      "start": 5.96,
+      "end": 6.26
+    },
+    {
+      "word": "including",
+      "start": 6.48,
+      "end": 6.74
+    },
+    {
+      "word": "input,",
+      "start": 6.74,
+      "end": 7.14
+    },
+    {
+      "word": "output,",
+      "start": 7.32,
+      "end": 7.6
+    },
+    {
+      "word": "and",
+      "start": 7.7,
+      "end": 7.96
+    },
+    {
+      "word": "for",
+      "start": 7.96,
+      "end": 8.06
+    },
+    {
+      "word": "reasoning",
+      "start": 8.06,
+      "end": 8.34
+    },
+    {
+      "word": "models,",
+      "start": 8.34,
+      "end": 8.62
+    },
+    {
+      "word": "hidden",
+      "start": 8.84,
+      "end": 9.02
+    },
+    {
+      "word": "reasoning",
+      "start": 9.02,
+      "end": 9.3
+    },
+    {
+      "word": "tokens",
+      "start": 9.3,
+      "end": 9.64
+    },
+    {
+      "word": "billed",
+      "start": 9.64,
+      "end": 9.98
+    },
+    {
+      "word": "as",
+      "start": 9.98,
+      "end": 10.08
+    },
+    {
+      "word": "output.",
+      "start": 10.08,
+      "end": 10.3
+    },
+    {
+      "word": "Every",
+      "start": 10.66,
+      "end": 11.22
+    },
+    {
+      "word": "provider",
+      "start": 11.22,
+      "end": 11.56
+    },
+    {
+      "word": "charges",
+      "start": 11.56,
+      "end": 11.98
+    },
+    {
+      "word": "per",
+      "start": 11.98,
+      "end": 12.18
+    },
+    {
+      "word": "million",
+      "start": 12.18,
+      "end": 12.4
+    },
+    {
+      "word": "tokens,",
+      "start": 12.4,
+      "end": 12.76
+    },
+    {
+      "word": "with",
+      "start": 12.94,
+      "end": 13.38
+    },
+    {
+      "word": "different",
+      "start": 13.38,
+      "end": 13.6
+    },
+    {
+      "word": "rates",
+      "start": 13.6,
+      "end": 13.9
+    },
+    {
+      "word": "for",
+      "start": 13.9,
+      "end": 14.04
+    },
+    {
+      "word": "input,",
+      "start": 14.04,
+      "end": 14.32
+    },
+    {
+      "word": "cached",
+      "start": 14.52,
+      "end": 14.88
+    },
+    {
+      "word": "input,",
+      "start": 14.88,
+      "end": 15.18
+    },
+    {
+      "word": "and",
+      "start": 15.38,
+      "end": 15.5
+    },
+    {
+      "word": "output.",
+      "start": 15.5,
+      "end": 15.72
+    },
+    {
+      "word": "As",
+      "start": 16.16,
+      "end": 16.72
+    },
+    {
+      "word": "of",
+      "start": 16.72,
+      "end": 16.84
+    },
+    {
+      "word": "December",
+      "start": 16.84,
+      "end": 17.06
+    },
+    {
+      "word": "2026,",
+      "start": 17.06,
+      "end": 17.7
+    },
+    {
+      "word": "Claude",
+      "start": 18.08,
+      "end": 18.44
+    },
+    {
+      "word": "Sonnet",
+      "start": 18.44,
+      "end": 18.8
+    },
+    {
+      "word": "5",
+      "start": 18.8,
+      "end": 19.0
+    },
+    {
+      "word": ".5",
+      "start": 19.0,
+      "end": 19.54
+    },
+    {
+      "word": "lists",
+      "start": 19.54,
+      "end": 19.86
+    },
+    {
+      "word": "$2",
+      "start": 19.86,
+      "end": 20.12
+    },
+    {
+      "word": "per",
+      "start": 20.12,
+      "end": 20.64
+    },
+    {
+      "word": "million",
+      "start": 20.64,
+      "end": 20.86
+    },
+    {
+      "word": "input",
+      "start": 20.86,
+      "end": 21.18
+    },
+    {
+      "word": "tokens,",
+      "start": 21.18,
+      "end": 21.58
+    },
+    {
+      "word": "and",
+      "start": 21.72,
+      "end": 21.9
+    },
+    {
+      "word": "10",
+      "start": 21.9,
+      "end": 22.06
+    },
+    {
+      "word": "for",
+      "start": 22.06,
+      "end": 22.24
+    },
+    {
+      "word": "output,",
+      "start": 22.24,
+      "end": 22.5
+    },
+    {
+      "word": "with",
+      "start": 22.72,
+      "end": 23.02
+    },
+    {
+      "word": "cached",
+      "start": 23.02,
+      "end": 23.32
+    },
+    {
+      "word": "input",
+      "start": 23.32,
+      "end": 23.56
+    },
+    {
+      "word": "at",
+      "start": 23.56,
+      "end": 23.8
+    },
+    {
+      "word": "$0",
+      "start": 23.8,
+      "end": 24.08
+    },
+    {
+      "word": ".10.",
+      "start": 24.08,
+      "end": 24.08
+    },
+    {
+      "word": "GPT",
+      "start": 25.64,
+      "end": 26.18
+    },
+    {
+      "word": "6",
+      "start": 26.18,
+      "end": 26.4
+    },
+    {
+      "word": ".1",
+      "start": 26.4,
+      "end": 26.88
+    },
+    {
+      "word": "Terra",
+      "start": 26.88,
+      "end": 27.08
+    },
+    {
+      "word": "lists",
+      "start": 27.08,
+      "end": 27.36
+    },
+    {
+      "word": "$1",
+      "start": 27.36,
+      "end": 27.9
+    },
+    {
+      "word": "input,",
+      "start": 27.9,
+      "end": 28.18
+    },
+    {
+      "word": "$5",
+      "start": 28.48,
+      "end": 28.98
+    },
+    {
+      "word": "output,",
+      "start": 28.98,
+      "end": 29.28
+    },
+    {
+      "word": "and",
+      "start": 29.48,
+      "end": 29.6
+    },
+    {
+      "word": "$0",
+      "start": 29.6,
+      "end": 29.88
+    },
+    {
+      "word": ".05",
+      "start": 29.88,
+      "end": 29.96
+    },
+    {
+      "word": "cashed.",
+      "start": 29.96,
+      "end": 30.6
+    },
+    {
+      "word": "Because",
+      "start": 31.02,
+      "end": 31.56
+    },
+    {
+      "word": "rates",
+      "start": 31.56,
+      "end": 31.9
+    },
+    {
+      "word": "and",
+      "start": 31.9,
+      "end": 32.02
+    },
+    {
+      "word": "tokenizers",
+      "start": 32.02,
+      "end": 32.4
+    },
+    {
+      "word": "differ,",
+      "start": 32.4,
+      "end": 32.72
+    },
+    {
+      "word": "the",
+      "start": 32.94,
+      "end": 33.2
+    },
+    {
+      "word": "cheapest",
+      "start": 33.2,
+      "end": 33.52
+    },
+    {
+      "word": "sticker",
+      "start": 33.52,
+      "end": 33.74
+    },
+    {
+      "word": "price",
+      "start": 33.74,
+      "end": 34.02
+    },
+    {
+      "word": "does",
+      "start": 34.02,
+      "end": 34.26
+    },
+    {
+      "word": "not",
+      "start": 34.26,
+      "end": 34.42
+    },
+    {
+      "word": "always",
+      "start": 34.42,
+      "end": 34.66
+    },
+    {
+      "word": "win.",
+      "start": 34.66,
+      "end": 34.92
+    },
+    {
+      "word": "More",
+      "start": 35.42,
+      "end": 35.96
+    },
+    {
+      "word": "tokens",
+      "start": 35.96,
+      "end": 36.28
+    },
+    {
+      "word": "can",
+      "start": 36.28,
+      "end": 36.5
+    },
+    {
+      "word": "erase",
+      "start": 36.5,
+      "end": 36.7
+    },
+    {
+      "word": "a",
+      "start": 36.7,
+      "end": 36.82
+    },
+    {
+      "word": "price",
+      "start": 36.82,
+      "end": 37.02
+    },
+    {
+      "word": "advantage,",
+      "start": 37.02,
+      "end": 37.26
+    },
+    {
+      "word": "and",
+      "start": 37.58,
+      "end": 37.82
+    },
+    {
+      "word": "output",
+      "start": 37.82,
+      "end": 38.1
+    },
+    {
+      "word": "usually",
+      "start": 38.1,
+      "end": 38.34
+    },
+    {
+      "word": "costs",
+      "start": 38.34,
+      "end": 38.72
+    },
+    {
+      "word": "several",
+      "start": 38.72,
+      "end": 39.02
+    },
+    {
+      "word": "times",
+      "start": 39.02,
+      "end": 39.18
+    },
+    {
+      "word": "more",
+      "start": 39.18,
+      "end": 39.48
+    },
+    {
+      "word": "than",
+      "start": 39.48,
+      "end": 39.62
+    },
+    {
+      "word": "input.",
+      "start": 39.62,
+      "end": 39.84
+    }
+  ]
+}

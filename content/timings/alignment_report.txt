@@ -1,7 +1,24 @@
 RESULT: PASS
-Words: 64   Failed: 1 (1.56%)   Limit: 40 total, 25% per file
+Words: 768   Failed: 14 (1.82%)   Limit: 40 total, 25% per file
 
-001.welcome-to-this.mp3: 0/13 failed   [large-v3 (0 failed)]
-002.here-is-the.mp3: 0/27 failed   [large-v3 (0 failed)]
-003.if-this-helped.mp3: 1/24 failed   [large-v3 (1 failed)]
+001.ask-a-language.mp3: 0/97 failed   [large-v3 (0 failed)]
+002.here-is-the.mp3: 1/115 failed   [large-v3 (1 failed)]
+    word #32 "red" @ 10.04s: heard "read"
+003.how-does-a.mp3: 1/116 failed   [large-v3 (1 failed)]
+    word #93 "thousand" @ 30.40s: heard ",000"
+004.this-is-what.mp3: 0/105 failed   [large-v3 (0 failed)]
+005.that-matters-because.mp3: 9/121 failed   [large-v3 (9 failed)]
+    word #57 "point" @ 19.00s: not heard (timing estimated)
+    word #61 "dollars" @ 20.12s: not heard (timing estimated)
+    word #75 "cents." @ 24.08s: not heard (timing estimated)
+    word #78 "point" @ 26.40s: not heard (timing estimated)
+    word #83 "dollar" @ 27.90s: not heard (timing estimated)
+    word #86 "dollars" @ 28.98s: not heard (timing estimated)
+    words #89-91 (3) "five cents cached." @ 29.60s: heard "$0 .05 cashed."
+    extra words heard, not in script: $0
+006.tokens-explain-model.mp3: 2/112 failed   [large-v3 (2 failed)]
+    word #73 "Claude" @ 27.66s: heard "clod"
+    word #77 "point" @ 28.68s: not heard (timing estimated)
+007.let-s-recap-tokens.mp3: 0/78 failed   [large-v3 (0 failed)]
+008.if-this-helped.mp3: 1/24 failed   [large-v3 (1 failed)]
     word #7 "Spokio" @ 2.32s: heard "Spokeo"

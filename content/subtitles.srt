@@ -1,39 +1,433 @@
 1
-00:00:00,500 --> 00:00:01,367
-Welcome to this video.
+00:00:00,500 --> 00:00:04,033
+Ask a language model how many times
+the letter r appears in strawberry,
 
 2
-00:00:01,967 --> 00:00:04,533
-Replace this hook paragraph with
-your real opening narration.
+00:00:04,300 --> 00:00:05,200
+and it may stumble.
 
 3
-00:00:07,500 --> 00:00:08,467
-Here is the main point.
+00:00:05,833 --> 00:00:07,867
+Translate the same question
+into another language,
 
 4
-00:00:08,733 --> 00:00:13,033
-Split your script into one paragraph
-per blank line so each paragraph maps to
+00:00:08,033 --> 00:00:08,933
+and the price can multiply.
 
 5
-00:00:13,033 --> 00:00:15,767
-one voiceover clip and one
-Whisper timing sidecar.
+00:00:09,367 --> 00:00:13,000
+Even a model upgrade can change how many
+tokens the exact same sentence becomes.
 
 6
-00:00:17,467 --> 00:00:19,033
-If this helped, hit like,
+00:00:13,333 --> 00:00:14,733
+None of that is a reasoning bug.
 
 7
-00:00:19,200 --> 00:00:20,300
-subscribe to Spokio Studio,
+00:00:15,133 --> 00:00:17,967
+Language models never read
+letters or words the way we do.
 
 8
-00:00:20,600 --> 00:00:21,600
-and drop a comment below.
+00:00:18,133 --> 00:00:21,867
+They read tokens, the small chunks that
+text is chopped into before the model sees
 
 9
-00:00:22,000 --> 00:00:23,833
+00:00:21,867 --> 00:00:22,200
+anything.
+
+10
+00:00:22,567 --> 00:00:23,800
+Once you understand tokens,
+
+11
+00:00:24,133 --> 00:00:25,700
+context limits, usage bills,
+
+12
+00:00:25,933 --> 00:00:28,433
+and a lot of strange model
+behavior all start to make sense.
+
+13
+00:00:31,467 --> 00:00:32,500
+Here is the core idea.
+
+14
+00:00:32,733 --> 00:00:34,400
+A token can be a single character,
+
+15
+00:00:34,700 --> 00:00:36,600
+part of a word, a whole common word,
+
+16
+00:00:36,733 --> 00:00:37,800
+or a piece of punctuation.
+
+17
+00:00:38,467 --> 00:00:40,433
+Spaces and capitalization matter too.
+
+18
+00:00:40,833 --> 00:00:44,900
+The word red on its own and the same word
+with a leading space can become different
+
+19
+00:00:44,900 --> 00:00:45,267
+tokens.
+
+20
+00:00:45,733 --> 00:00:48,933
+The tokenizer turns text into
+a sequence of integer IDs,
+
+21
+00:00:49,233 --> 00:00:50,800
+and each ID points to a vector,
+
+22
+00:00:50,933 --> 00:00:53,100
+a list of numbers the model
+actually computes with.
+
+23
+00:00:53,500 --> 00:00:56,133
+From that point on, the transformer
+never sees your letters again.
+
+24
+00:00:56,433 --> 00:00:59,367
+It attends across token vectors
+and predicts the next token,
+
+25
+00:00:59,500 --> 00:01:00,400
+one step at a time.
+
+26
+00:01:01,467 --> 00:01:05,333
+That is why tokenization is the bridge
+between human text and everything the model
+
+27
+00:01:05,333 --> 00:01:05,567
+does.
+
+28
+00:01:07,567 --> 00:01:09,600
+How does a model decide
+what counts as a token?
+
+29
+00:01:09,933 --> 00:01:12,233
+Most modern models use byte pair encoding,
+
+30
+00:01:12,600 --> 00:01:16,200
+a technique from data compression
+popularized for translation in 2016.
+
+31
+00:01:16,900 --> 00:01:19,100
+Byte level tokenizers
+start from raw bytes.
+
+32
+00:01:19,367 --> 00:01:21,733
+The algorithm scans huge piles of text,
+
+33
+00:01:21,967 --> 00:01:24,433
+finds neighboring pieces that
+appear most often together,
+
+34
+00:01:24,700 --> 00:01:26,600
+and combines them into one new token.
+
+35
+00:01:26,933 --> 00:01:29,700
+Then it repeats that step
+tens of thousands of times.
+
+36
+00:01:30,100 --> 00:01:33,133
+Common words and word pieces get
+their own slots in the vocabulary,
+
+37
+00:01:33,467 --> 00:01:35,500
+while rare words stay
+split into smaller pieces.
+
+38
+00:01:35,500 --> 00:01:37,333
+That gives a fixed table,
+
+39
+00:01:37,333 --> 00:01:41,667
+from fifty thousand tokens in GPT two
+models to over a hundred thousand with GPT
+
+40
+00:01:41,667 --> 00:01:44,767
+four and roughly two hundred
+thousand for newer OpenAI encodings.
+
+41
+00:01:45,967 --> 00:01:47,400
+This is what that looks like on real text.
+
+42
+00:01:47,633 --> 00:01:50,167
+A common word like token
+might be a single token,
+
+43
+00:01:50,300 --> 00:01:53,567
+while a longer word such as encoding
+can split into two smaller pieces.
+
+44
+00:01:54,133 --> 00:01:56,133
+Each piece already
+exists in the vocabulary,
+
+45
+00:01:56,467 --> 00:02:00,167
+so even words the model never saw during
+training can still be turned into a short
+
+46
+00:02:00,167 --> 00:02:01,233
+sequence of known tokens.
+
+47
+00:02:01,667 --> 00:02:04,500
+That is also why a leading space
+often belongs to the token,
+
+48
+00:02:04,600 --> 00:02:06,800
+and why token rules differ
+between model families.
+
+49
+00:02:07,200 --> 00:02:10,167
+The same sentence can even change its
+token count across model versions,
+
+50
+00:02:10,367 --> 00:02:13,533
+so check the count with the target tokenizer
+instead of reusing an old estimate.
+
+51
+00:02:15,300 --> 00:02:17,800
+That matters because tokens
+measure both limits and money.
+
+52
+00:02:18,300 --> 00:02:21,567
+A model's context window caps the
+tokens it can handle in one request,
+
+53
+00:02:21,767 --> 00:02:23,933
+including input, output,
+and for reasoning models,
+
+54
+00:02:24,133 --> 00:02:25,600
+hidden reasoning tokens billed as output.
+
+55
+00:02:25,967 --> 00:02:28,067
+Every provider charges per million tokens,
+
+56
+00:02:28,233 --> 00:02:29,633
+with different rates for input,
+
+57
+00:02:29,833 --> 00:02:31,033
+cached input, and output.
+
+58
+00:02:31,467 --> 00:02:35,933
+As of December 2026, Claude Sonnet
+five point five lists two dollars per
+
+59
+00:02:35,933 --> 00:02:37,800
+million input tokens and ten for output,
+
+60
+00:02:38,033 --> 00:02:40,933
+with cached input at ten cents.
+
+61
+00:02:40,933 --> 00:02:43,467
+GPT six point one Terra
+lists one dollar input,
+
+62
+00:02:43,767 --> 00:02:45,900
+five dollars output,
+and five cents cached.
+
+63
+00:02:46,333 --> 00:02:48,033
+Because rates and tokenizers differ,
+
+64
+00:02:48,233 --> 00:02:50,233
+the cheapest sticker
+price does not always win.
+
+65
+00:02:50,733 --> 00:02:52,567
+More tokens can erase a price advantage,
+
+66
+00:02:52,867 --> 00:02:55,133
+and output usually costs
+several times more than input.
+
+67
+00:02:56,100 --> 00:02:58,133
+Tokens explain model quirks.
+
+68
+00:02:58,267 --> 00:03:00,233
+When strawberry arrives as one unit,
+
+69
+00:03:00,400 --> 00:03:03,300
+not a stream of letters, counting
+the letter r becomes guesswork.
+
+70
+00:03:03,567 --> 00:03:05,233
+Numbers can split into digit groups,
+
+71
+00:03:05,433 --> 00:03:06,367
+making arithmetic harder.
+
+72
+00:03:07,033 --> 00:03:09,133
+Tokenization creates a multilingual tax.
+
+73
+00:03:09,633 --> 00:03:13,867
+A 2023 study tested seventeen
+tokenizers and found the same sentence
+
+74
+00:03:13,867 --> 00:03:17,267
+translated into other languages can
+need up to fifteen times more tokens,
+
+75
+00:03:17,533 --> 00:03:19,467
+meaning higher cost, slower responses,
+
+76
+00:03:19,700 --> 00:03:20,733
+and less room in the window.
+
+77
+00:03:21,333 --> 00:03:22,233
+Tokenizers change.
+
+78
+00:03:22,867 --> 00:03:27,000
+Anthropic says Claude models from four point
+seven onward use a newer tokenizer with
+
+79
+00:03:27,000 --> 00:03:29,367
+roughly thirty percent more
+tokens than earlier models.
+
+80
+00:03:29,633 --> 00:03:31,233
+So count with the right tokenizer,
+
+81
+00:03:31,333 --> 00:03:32,667
+leave room for reasoning and output,
+
+82
+00:03:32,867 --> 00:03:34,167
+and treat tokens as chunks,
+
+83
+00:03:34,233 --> 00:03:34,700
+not words.
+
+84
+00:03:36,833 --> 00:03:37,400
+Let's recap.
+
+85
+00:03:38,067 --> 00:03:41,300
+Tokens are the subword chunks that
+tokenizers build with byte pair encoding.
+
+86
+00:03:41,800 --> 00:03:45,967
+Each token becomes an integer ID and then
+a vector the transformer can attend over.
+
+87
+00:03:46,600 --> 00:03:47,967
+Tokens set the context window,
+
+88
+00:03:48,300 --> 00:03:50,767
+drive the bill, and explain
+quirks like letter counting,
+
+89
+00:03:51,067 --> 00:03:52,900
+digit arithmetic, and
+the multilingual gap.
+
+90
+00:03:53,733 --> 00:03:56,400
+Tokens are not words, and their
+counts vary across models.
+
+91
+00:03:56,800 --> 00:03:59,267
+Count with the exact
+tokenizer you plan to use,
+
+92
+00:03:59,400 --> 00:04:01,733
+and treat tokens as the
+real unit of every prompt.
+
+93
+00:04:03,800 --> 00:04:05,367
+If this helped, hit like,
+
+94
+00:04:05,533 --> 00:04:06,633
+subscribe to Spokio Studio,
+
+95
+00:04:06,933 --> 00:04:07,933
+and drop a comment below.
+
+96
+00:04:08,333 --> 00:04:10,167
 Thanks for watching, and
 see you in the next one.

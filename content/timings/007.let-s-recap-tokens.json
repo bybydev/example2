@@ -1,0 +1,879 @@
+{
+  "audio": "007.let-s-recap-tokens.mp3",
+  "paragraph": 7,
+  "text": "Let's recap. Tokens are the subword chunks that tokenizers build with byte pair encoding. Each token becomes an integer ID and then a vector the transformer can attend over. Tokens set the context window, drive the bill, and explain quirks like letter counting, digit arithmetic, and the multilingual gap. Tokens are not words, and their counts vary across models. Count with the exact tokenizer you plan to use, and treat tokens as the real unit of every prompt.",
+  "transcript": "Let's recap. Tokens are the subword chunks that tokenizers build with byte-pair encoding. Each token becomes an integer ID and then a vector the transformer can attend over. Tokens set the context window, drive the bill, and explain quirks like letter counting, digit arithmetic, and the multilingual gap. Tokens are not words, and their counts vary across models. Count with the exact tokenizer you plan to use, and treat tokens as the real unit of every prompt.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 0
+    }
+  ],
+  "duration": 25.56,
+  "failed_words": 0,
+  "failures": [],
+  "extra_heard": [],
+  "words": [
+    {
+      "word": "Let's",
+      "start": 0.0,
+      "end": 0.36,
+      "match": "exact"
+    },
+    {
+      "word": "recap.",
+      "start": 0.36,
+      "end": 0.58,
+      "match": "exact"
+    },
+    {
+      "word": "Tokens",
+      "start": 1.22,
+      "end": 1.74,
+      "match": "exact"
+    },
+    {
+      "word": "are",
+      "start": 1.74,
+      "end": 1.88,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 1.88,
+      "end": 1.96,
+      "match": "exact"
+    },
+    {
+      "word": "subword",
+      "start": 1.96,
+      "end": 2.34,
+      "match": "exact"
+    },
+    {
+      "word": "chunks",
+      "start": 2.34,
+      "end": 2.54,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 2.54,
+      "end": 2.8,
+      "match": "exact"
+    },
+    {
+      "word": "tokenizers",
+      "start": 2.8,
+      "end": 3.24,
+      "match": "exact"
+    },
+    {
+      "word": "build",
+      "start": 3.24,
+      "end": 3.6,
+      "match": "exact"
+    },
+    {
+      "word": "with",
+      "start": 3.6,
+      "end": 3.88,
+      "match": "exact"
+    },
+    {
+      "word": "byte",
+      "start": 3.88,
+      "end": 4.1,
+      "match": "exact"
+    },
+    {
+      "word": "pair",
+      "start": 4.1,
+      "end": 4.38,
+      "match": "exact"
+    },
+    {
+      "word": "encoding.",
+      "start": 4.38,
+      "end": 4.46,
+      "match": "exact"
+    },
+    {
+      "word": "Each",
+      "start": 4.98,
+      "end": 5.5,
+      "match": "exact"
+    },
+    {
+      "word": "token",
+      "start": 5.5,
+      "end": 5.8,
+      "match": "exact"
+    },
+    {
+      "word": "becomes",
+      "start": 5.8,
+      "end": 6.06,
+      "match": "exact"
+    },
+    {
+      "word": "an",
+      "start": 6.06,
+      "end": 6.36,
+      "match": "exact"
+    },
+    {
+      "word": "integer",
+      "start": 6.36,
+      "end": 6.56,
+      "match": "exact"
+    },
+    {
+      "word": "ID",
+      "start": 6.56,
+      "end": 6.88,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 6.88,
+      "end": 7.3,
+      "match": "exact"
+    },
+    {
+      "word": "then",
+      "start": 7.3,
+      "end": 7.4,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 7.4,
+      "end": 7.5,
+      "match": "exact"
+    },
+    {
+      "word": "vector",
+      "start": 7.5,
+      "end": 7.78,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 7.78,
+      "end": 8.06,
+      "match": "exact"
+    },
+    {
+      "word": "transformer",
+      "start": 8.06,
+      "end": 8.42,
+      "match": "exact"
+    },
+    {
+      "word": "can",
+      "start": 8.42,
+      "end": 8.7,
+      "match": "exact"
+    },
+    {
+      "word": "attend",
+      "start": 8.7,
+      "end": 8.86,
+      "match": "exact"
+    },
+    {
+      "word": "over.",
+      "start": 8.86,
+      "end": 9.14,
+      "match": "exact"
+    },
+    {
+      "word": "Tokens",
+      "start": 9.76,
+      "end": 10.28,
+      "match": "exact"
+    },
+    {
+      "word": "set",
+      "start": 10.28,
+      "end": 10.4,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 10.4,
+      "end": 10.52,
+      "match": "exact"
+    },
+    {
+      "word": "context",
+      "start": 10.52,
+      "end": 10.88,
+      "match": "exact"
+    },
+    {
+      "word": "window,",
+      "start": 10.88,
+      "end": 11.14,
+      "match": "exact"
+    },
+    {
+      "word": "drive",
+      "start": 11.46,
+      "end": 11.72,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 11.72,
+      "end": 11.92,
+      "match": "exact"
+    },
+    {
+      "word": "bill,",
+      "start": 11.92,
+      "end": 12.1,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 12.26,
+      "end": 12.54,
+      "match": "exact"
+    },
+    {
+      "word": "explain",
+      "start": 12.54,
+      "end": 12.86,
+      "match": "exact"
+    },
+    {
+      "word": "quirks",
+      "start": 12.86,
+      "end": 13.34,
+      "match": "exact"
+    },
+    {
+      "word": "like",
+      "start": 13.34,
+      "end": 13.46,
+      "match": "exact"
+    },
+    {
+      "word": "letter",
+      "start": 13.46,
+      "end": 13.68,
+      "match": "exact"
+    },
+    {
+      "word": "counting,",
+      "start": 13.68,
+      "end": 13.94,
+      "match": "exact"
+    },
+    {
+      "word": "digit",
+      "start": 14.22,
+      "end": 14.44,
+      "match": "exact"
+    },
+    {
+      "word": "arithmetic,",
+      "start": 14.44,
+      "end": 14.76,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 15.16,
+      "end": 15.28,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 15.28,
+      "end": 15.36,
+      "match": "exact"
+    },
+    {
+      "word": "multilingual",
+      "start": 15.36,
+      "end": 15.8,
+      "match": "exact"
+    },
+    {
+      "word": "gap.",
+      "start": 15.8,
+      "end": 16.06,
+      "match": "exact"
+    },
+    {
+      "word": "Tokens",
+      "start": 16.9,
+      "end": 17.42,
+      "match": "exact"
+    },
+    {
+      "word": "are",
+      "start": 17.42,
+      "end": 17.5,
+      "match": "exact"
+    },
+    {
+      "word": "not",
+      "start": 17.5,
+      "end": 17.64,
+      "match": "exact"
+    },
+    {
+      "word": "words,",
+      "start": 17.64,
+      "end": 18.0,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 18.14,
+      "end": 18.34,
+      "match": "exact"
+    },
+    {
+      "word": "their",
+      "start": 18.34,
+      "end": 18.4,
+      "match": "exact"
+    },
+    {
+      "word": "counts",
+      "start": 18.4,
+      "end": 18.7,
+      "match": "exact"
+    },
+    {
+      "word": "vary",
+      "start": 18.7,
+      "end": 18.86,
+      "match": "exact"
+    },
+    {
+      "word": "across",
+      "start": 18.86,
+      "end": 19.2,
+      "match": "exact"
+    },
+    {
+      "word": "models.",
+      "start": 19.2,
+      "end": 19.56,
+      "match": "exact"
+    },
+    {
+      "word": "Count",
+      "start": 19.98,
+      "end": 20.5,
+      "match": "exact"
+    },
+    {
+      "word": "with",
+      "start": 20.5,
+      "end": 20.7,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 20.7,
+      "end": 20.8,
+      "match": "exact"
+    },
+    {
+      "word": "exact",
+      "start": 20.8,
+      "end": 21.04,
+      "match": "exact"
+    },
+    {
+      "word": "tokenizer",
+      "start": 21.04,
+      "end": 21.6,
+      "match": "exact"
+    },
+    {
+      "word": "you",
+      "start": 21.6,
+      "end": 21.8,
+      "match": "exact"
+    },
+    {
+      "word": "plan",
+      "start": 21.8,
+      "end": 21.94,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 21.94,
+      "end": 22.12,
+      "match": "exact"
+    },
+    {
+      "word": "use,",
+      "start": 22.12,
+      "end": 22.42,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 22.56,
+      "end": 22.86,
+      "match": "exact"
+    },
+    {
+      "word": "treat",
+      "start": 22.86,
+      "end": 23.06,
+      "match": "exact"
+    },
+    {
+      "word": "tokens",
+      "start": 23.06,
+      "end": 23.44,
+      "match": "exact"
+    },
+    {
+      "word": "as",
+      "start": 23.44,
+      "end": 23.64,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 23.64,
+      "end": 23.74,
+      "match": "exact"
+    },
+    {
+      "word": "real",
+      "start": 23.74,
+      "end": 23.96,
+      "match": "exact"
+    },
+    {
+      "word": "unit",
+      "start": 23.96,
+      "end": 24.26,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 24.26,
+      "end": 24.44,
+      "match": "exact"
+    },
+    {
+      "word": "every",
+      "start": 24.44,
+      "end": 24.62,
+      "match": "exact"
+    },
+    {
+      "word": "prompt.",
+      "start": 24.62,
+      "end": 24.9,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "Let's",
+      "start": 0.0,
+      "end": 0.36
+    },
+    {
+      "word": "recap.",
+      "start": 0.36,
+      "end": 0.58
+    },
+    {
+      "word": "Tokens",
+      "start": 1.22,
+      "end": 1.74
+    },
+    {
+      "word": "are",
+      "start": 1.74,
+      "end": 1.88
+    },
+    {
+      "word": "the",
+      "start": 1.88,
+      "end": 1.96
+    },
+    {
+      "word": "subword",
+      "start": 1.96,
+      "end": 2.34
+    },
+    {
+      "word": "chunks",
+      "start": 2.34,
+      "end": 2.54
+    },
+    {
+      "word": "that",
+      "start": 2.54,
+      "end": 2.8
+    },
+    {
+      "word": "tokenizers",
+      "start": 2.8,
+      "end": 3.24
+    },
+    {
+      "word": "build",
+      "start": 3.24,
+      "end": 3.6
+    },
+    {
+      "word": "with",
+      "start": 3.6,
+      "end": 3.88
+    },
+    {
+      "word": "byte",
+      "start": 3.88,
+      "end": 4.1
+    },
+    {
+      "word": "-pair",
+      "start": 4.1,
+      "end": 4.38
+    },
+    {
+      "word": "encoding.",
+      "start": 4.38,
+      "end": 4.46
+    },
+    {
+      "word": "Each",
+      "start": 4.98,
+      "end": 5.5
+    },
+    {
+      "word": "token",
+      "start": 5.5,
+      "end": 5.8
+    },
+    {
+      "word": "becomes",
+      "start": 5.8,
+      "end": 6.06
+    },
+    {
+      "word": "an",
+      "start": 6.06,
+      "end": 6.36
+    },
+    {
+      "word": "integer",
+      "start": 6.36,
+      "end": 6.56
+    },
+    {
+      "word": "ID",
+      "start": 6.56,
+      "end": 6.88
+    },
+    {
+      "word": "and",
+      "start": 6.88,
+      "end": 7.3
+    },
+    {
+      "word": "then",
+      "start": 7.3,
+      "end": 7.4
+    },
+    {
+      "word": "a",
+      "start": 7.4,
+      "end": 7.5
+    },
+    {
+      "word": "vector",
+      "start": 7.5,
+      "end": 7.78
+    },
+    {
+      "word": "the",
+      "start": 7.78,
+      "end": 8.06
+    },
+    {
+      "word": "transformer",
+      "start": 8.06,
+      "end": 8.42
+    },
+    {
+      "word": "can",
+      "start": 8.42,
+      "end": 8.7
+    },
+    {
+      "word": "attend",
+      "start": 8.7,
+      "end": 8.86
+    },
+    {
+      "word": "over.",
+      "start": 8.86,
+      "end": 9.14
+    },
+    {
+      "word": "Tokens",
+      "start": 9.76,
+      "end": 10.28
+    },
+    {
+      "word": "set",
+      "start": 10.28,
+      "end": 10.4
+    },
+    {
+      "word": "the",
+      "start": 10.4,
+      "end": 10.52
+    },
+    {
+      "word": "context",
+      "start": 10.52,
+      "end": 10.88
+    },
+    {
+      "word": "window,",
+      "start": 10.88,
+      "end": 11.14
+    },
+    {
+      "word": "drive",
+      "start": 11.46,
+      "end": 11.72
+    },
+    {
+      "word": "the",
+      "start": 11.72,
+      "end": 11.92
+    },
+    {
+      "word": "bill,",
+      "start": 11.92,
+      "end": 12.1
+    },
+    {
+      "word": "and",
+      "start": 12.26,
+      "end": 12.54
+    },
+    {
+      "word": "explain",
+      "start": 12.54,
+      "end": 12.86
+    },
+    {
+      "word": "quirks",
+      "start": 12.86,
+      "end": 13.34
+    },
+    {
+      "word": "like",
+      "start": 13.34,
+      "end": 13.46
+    },
+    {
+      "word": "letter",
+      "start": 13.46,
+      "end": 13.68
+    },
+    {
+      "word": "counting,",
+      "start": 13.68,
+      "end": 13.94
+    },
+    {
+      "word": "digit",
+      "start": 14.22,
+      "end": 14.44
+    },
+    {
+      "word": "arithmetic,",
+      "start": 14.44,
+      "end": 14.76
+    },
+    {
+      "word": "and",
+      "start": 15.16,
+      "end": 15.28
+    },
+    {
+      "word": "the",
+      "start": 15.28,
+      "end": 15.36
+    },
+    {
+      "word": "multilingual",
+      "start": 15.36,
+      "end": 15.8
+    },
+    {
+      "word": "gap.",
+      "start": 15.8,
+      "end": 16.06
+    },
+    {
+      "word": "Tokens",
+      "start": 16.9,
+      "end": 17.42
+    },
+    {
+      "word": "are",
+      "start": 17.42,
+      "end": 17.5
+    },
+    {
+      "word": "not",
+      "start": 17.5,
+      "end": 17.64
+    },
+    {
+      "word": "words,",
+      "start": 17.64,
+      "end": 18.0
+    },
+    {
+      "word": "and",
+      "start": 18.14,
+      "end": 18.34
+    },
+    {
+      "word": "their",
+      "start": 18.34,
+      "end": 18.4
+    },
+    {
+      "word": "counts",
+      "start": 18.4,
+      "end": 18.7
+    },
+    {
+      "word": "vary",
+      "start": 18.7,
+      "end": 18.86
+    },
+    {
+      "word": "across",
+      "start": 18.86,
+      "end": 19.2
+    },
+    {
+      "word": "models.",
+      "start": 19.2,
+      "end": 19.56
+    },
+    {
+      "word": "Count",
+      "start": 19.98,
+      "end": 20.5
+    },
+    {
+      "word": "with",
+      "start": 20.5,
+      "end": 20.7
+    },
+    {
+      "word": "the",
+      "start": 20.7,
+      "end": 20.8
+    },
+    {
+      "word": "exact",
+      "start": 20.8,
+      "end": 21.04
+    },
+    {
+      "word": "tokenizer",
+      "start": 21.04,
+      "end": 21.6
+    },
+    {
+      "word": "you",
+      "start": 21.6,
+      "end": 21.8
+    },
+    {
+      "word": "plan",
+      "start": 21.8,
+      "end": 21.94
+    },
+    {
+      "word": "to",
+      "start": 21.94,
+      "end": 22.12
+    },
+    {
+      "word": "use,",
+      "start": 22.12,
+      "end": 22.42
+    },
+    {
+      "word": "and",
+      "start": 22.56,
+      "end": 22.86
+    },
+    {
+      "word": "treat",
+      "start": 22.86,
+      "end": 23.06
+    },
+    {
+      "word": "tokens",
+      "start": 23.06,
+      "end": 23.44
+    },
+    {
+      "word": "as",
+      "start": 23.44,
+      "end": 23.64
+    },
+    {
+      "word": "the",
+      "start": 23.64,
+      "end": 23.74
+    },
+    {
+      "word": "real",
+      "start": 23.74,
+      "end": 23.96
+    },
+    {
+      "word": "unit",
+      "start": 23.96,
+      "end": 24.26
+    },
+    {
+      "word": "of",
+      "start": 24.26,
+      "end": 24.44
+    },
+    {
+      "word": "every",
+      "start": 24.44,
+      "end": 24.62
+    },
+    {
+      "word": "prompt.",
+      "start": 24.62,
+      "end": 24.9
+    }
+  ]
+}
