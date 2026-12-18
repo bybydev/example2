@@ -1680,7 +1680,7 @@ export const PretrainingChapter: React.FC<ChapterComponentProps> = ({
                 cx={650}
                 cy={144}
                 r={7}
-                fill={C.emerald}
+                fill={C.accentEmerald}
                 opacity={curveProgress > 0.96 ? 1 : 0}
               />
               <text
