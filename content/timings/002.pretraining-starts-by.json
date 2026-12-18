@@ -1,0 +1,1199 @@
+{
+  "audio": "002.pretraining-starts-by.mp3",
+  "paragraph": 2,
+  "text": "Pretraining starts by turning raw text into tokens. A tokenizer breaks words into common subword pieces, so unusual words still fit inside a fixed vocabulary. Each token becomes a vector, and a transformer passes those vectors through layers of attention, where every position weighs the tokens before it. The final layer scores every possible next token. Think of it as a massive autocomplete engine that deals in probabilities. At first, its guesses are close to random. During training, the answer is never hidden, because the target is simply the actual next token from the text. The same simple setup scales from tiny experiments to frontier systems.",
+  "transcript": "Pre-training starts by turning raw text into tokens. A tokenizer breaks words into common subword pieces, so unusual words still fit inside a fixed vocabulary. Each token becomes a vector, and a transformer passes those vectors through layers of attention, where every position weighs the tokens before it. The final layer scores every possible next token. Think of it as a massive autocomplete engine that deals in probabilities. At first, its guesses are close to random. During During training, the answer is never hidden, because the target is simply the actual next token from the text. The same simple setup scales from tiny experiments to frontier systems.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 0
+    }
+  ],
+  "duration": 35.96,
+  "failed_words": 0,
+  "failures": [],
+  "extra_heard": [
+    "During"
+  ],
+  "words": [
+    {
+      "word": "Pretraining",
+      "start": 0.0,
+      "end": 0.52,
+      "match": "exact"
+    },
+    {
+      "word": "starts",
+      "start": 0.52,
+      "end": 0.76,
+      "match": "exact"
+    },
+    {
+      "word": "by",
+      "start": 0.76,
+      "end": 1.04,
+      "match": "exact"
+    },
+    {
+      "word": "turning",
+      "start": 1.04,
+      "end": 1.28,
+      "match": "exact"
+    },
+    {
+      "word": "raw",
+      "start": 1.28,
+      "end": 1.52,
+      "match": "exact"
+    },
+    {
+      "word": "text",
+      "start": 1.52,
+      "end": 1.78,
+      "match": "exact"
+    },
+    {
+      "word": "into",
+      "start": 1.78,
+      "end": 2.18,
+      "match": "exact"
+    },
+    {
+      "word": "tokens.",
+      "start": 2.18,
+      "end": 2.5,
+      "match": "exact"
+    },
+    {
+      "word": "A",
+      "start": 2.78,
+      "end": 3.22,
+      "match": "exact"
+    },
+    {
+      "word": "tokenizer",
+      "start": 3.22,
+      "end": 3.66,
+      "match": "exact"
+    },
+    {
+      "word": "breaks",
+      "start": 3.66,
+      "end": 3.98,
+      "match": "exact"
+    },
+    {
+      "word": "words",
+      "start": 3.98,
+      "end": 4.32,
+      "match": "exact"
+    },
+    {
+      "word": "into",
+      "start": 4.32,
+      "end": 4.56,
+      "match": "exact"
+    },
+    {
+      "word": "common",
+      "start": 4.56,
+      "end": 4.88,
+      "match": "exact"
+    },
+    {
+      "word": "subword",
+      "start": 4.88,
+      "end": 5.3,
+      "match": "exact"
+    },
+    {
+      "word": "pieces,",
+      "start": 5.3,
+      "end": 5.54,
+      "match": "exact"
+    },
+    {
+      "word": "so",
+      "start": 5.84,
+      "end": 6.28,
+      "match": "exact"
+    },
+    {
+      "word": "unusual",
+      "start": 6.28,
+      "end": 6.52,
+      "match": "exact"
+    },
+    {
+      "word": "words",
+      "start": 6.52,
+      "end": 7.0,
+      "match": "exact"
+    },
+    {
+      "word": "still",
+      "start": 7.0,
+      "end": 7.22,
+      "match": "exact"
+    },
+    {
+      "word": "fit",
+      "start": 7.22,
+      "end": 7.48,
+      "match": "exact"
+    },
+    {
+      "word": "inside",
+      "start": 7.48,
+      "end": 7.76,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 7.76,
+      "end": 7.98,
+      "match": "exact"
+    },
+    {
+      "word": "fixed",
+      "start": 7.98,
+      "end": 8.18,
+      "match": "exact"
+    },
+    {
+      "word": "vocabulary.",
+      "start": 8.18,
+      "end": 8.6,
+      "match": "exact"
+    },
+    {
+      "word": "Each",
+      "start": 9.42,
+      "end": 9.74,
+      "match": "exact"
+    },
+    {
+      "word": "token",
+      "start": 9.74,
+      "end": 10.04,
+      "match": "exact"
+    },
+    {
+      "word": "becomes",
+      "start": 10.04,
+      "end": 10.32,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 10.32,
+      "end": 10.56,
+      "match": "exact"
+    },
+    {
+      "word": "vector,",
+      "start": 10.56,
+      "end": 10.86,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 10.98,
+      "end": 11.3,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 11.3,
+      "end": 11.36,
+      "match": "exact"
+    },
+    {
+      "word": "transformer",
+      "start": 11.36,
+      "end": 11.72,
+      "match": "exact"
+    },
+    {
+      "word": "passes",
+      "start": 11.72,
+      "end": 12.14,
+      "match": "exact"
+    },
+    {
+      "word": "those",
+      "start": 12.14,
+      "end": 12.4,
+      "match": "exact"
+    },
+    {
+      "word": "vectors",
+      "start": 12.4,
+      "end": 12.74,
+      "match": "exact"
+    },
+    {
+      "word": "through",
+      "start": 12.74,
+      "end": 12.98,
+      "match": "exact"
+    },
+    {
+      "word": "layers",
+      "start": 12.98,
+      "end": 13.2,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 13.2,
+      "end": 13.4,
+      "match": "exact"
+    },
+    {
+      "word": "attention,",
+      "start": 13.4,
+      "end": 13.62,
+      "match": "exact"
+    },
+    {
+      "word": "where",
+      "start": 13.92,
+      "end": 14.22,
+      "match": "exact"
+    },
+    {
+      "word": "every",
+      "start": 14.22,
+      "end": 14.44,
+      "match": "exact"
+    },
+    {
+      "word": "position",
+      "start": 14.44,
+      "end": 14.82,
+      "match": "exact"
+    },
+    {
+      "word": "weighs",
+      "start": 14.82,
+      "end": 15.1,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 15.1,
+      "end": 15.26,
+      "match": "exact"
+    },
+    {
+      "word": "tokens",
+      "start": 15.26,
+      "end": 15.56,
+      "match": "exact"
+    },
+    {
+      "word": "before",
+      "start": 15.56,
+      "end": 15.78,
+      "match": "exact"
+    },
+    {
+      "word": "it.",
+      "start": 15.78,
+      "end": 16.04,
+      "match": "exact"
+    },
+    {
+      "word": "The",
+      "start": 16.48,
+      "end": 16.94,
+      "match": "exact"
+    },
+    {
+      "word": "final",
+      "start": 16.94,
+      "end": 17.16,
+      "match": "exact"
+    },
+    {
+      "word": "layer",
+      "start": 17.16,
+      "end": 17.38,
+      "match": "exact"
+    },
+    {
+      "word": "scores",
+      "start": 17.38,
+      "end": 17.66,
+      "match": "exact"
+    },
+    {
+      "word": "every",
+      "start": 17.66,
+      "end": 18.16,
+      "match": "exact"
+    },
+    {
+      "word": "possible",
+      "start": 18.16,
+      "end": 18.58,
+      "match": "exact"
+    },
+    {
+      "word": "next",
+      "start": 18.58,
+      "end": 18.96,
+      "match": "exact"
+    },
+    {
+      "word": "token.",
+      "start": 18.96,
+      "end": 19.3,
+      "match": "exact"
+    },
+    {
+      "word": "Think",
+      "start": 19.66,
+      "end": 20.22,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 20.22,
+      "end": 20.34,
+      "match": "exact"
+    },
+    {
+      "word": "it",
+      "start": 20.34,
+      "end": 20.42,
+      "match": "exact"
+    },
+    {
+      "word": "as",
+      "start": 20.42,
+      "end": 20.52,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 20.52,
+      "end": 20.64,
+      "match": "exact"
+    },
+    {
+      "word": "massive",
+      "start": 20.64,
+      "end": 21.02,
+      "match": "exact"
+    },
+    {
+      "word": "autocomplete",
+      "start": 21.02,
+      "end": 21.6,
+      "match": "exact"
+    },
+    {
+      "word": "engine",
+      "start": 21.6,
+      "end": 21.84,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 21.84,
+      "end": 22.1,
+      "match": "exact"
+    },
+    {
+      "word": "deals",
+      "start": 22.1,
+      "end": 22.32,
+      "match": "exact"
+    },
+    {
+      "word": "in",
+      "start": 22.32,
+      "end": 22.48,
+      "match": "exact"
+    },
+    {
+      "word": "probabilities.",
+      "start": 22.48,
+      "end": 22.82,
+      "match": "exact"
+    },
+    {
+      "word": "At",
+      "start": 23.34,
+      "end": 23.74,
+      "match": "exact"
+    },
+    {
+      "word": "first,",
+      "start": 23.74,
+      "end": 24.08,
+      "match": "exact"
+    },
+    {
+      "word": "its",
+      "start": 24.16,
+      "end": 24.28,
+      "match": "exact"
+    },
+    {
+      "word": "guesses",
+      "start": 24.28,
+      "end": 24.56,
+      "match": "exact"
+    },
+    {
+      "word": "are",
+      "start": 24.56,
+      "end": 24.7,
+      "match": "exact"
+    },
+    {
+      "word": "close",
+      "start": 24.7,
+      "end": 24.86,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 24.86,
+      "end": 25.06,
+      "match": "exact"
+    },
+    {
+      "word": "random.",
+      "start": 25.06,
+      "end": 25.34,
+      "match": "exact"
+    },
+    {
+      "word": "During",
+      "start": 25.54,
+      "end": 26.06,
+      "match": "exact"
+    },
+    {
+      "word": "training,",
+      "start": 26.16,
+      "end": 26.42,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 26.58,
+      "end": 26.72,
+      "match": "exact"
+    },
+    {
+      "word": "answer",
+      "start": 26.72,
+      "end": 27.0,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 27.0,
+      "end": 27.14,
+      "match": "exact"
+    },
+    {
+      "word": "never",
+      "start": 27.14,
+      "end": 27.3,
+      "match": "exact"
+    },
+    {
+      "word": "hidden,",
+      "start": 27.3,
+      "end": 27.58,
+      "match": "exact"
+    },
+    {
+      "word": "because",
+      "start": 27.7,
+      "end": 28.02,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 28.02,
+      "end": 28.14,
+      "match": "exact"
+    },
+    {
+      "word": "target",
+      "start": 28.14,
+      "end": 28.4,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 28.4,
+      "end": 28.6,
+      "match": "exact"
+    },
+    {
+      "word": "simply",
+      "start": 28.6,
+      "end": 28.8,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 28.8,
+      "end": 28.98,
+      "match": "exact"
+    },
+    {
+      "word": "actual",
+      "start": 28.98,
+      "end": 29.26,
+      "match": "exact"
+    },
+    {
+      "word": "next",
+      "start": 29.26,
+      "end": 29.58,
+      "match": "exact"
+    },
+    {
+      "word": "token",
+      "start": 29.58,
+      "end": 29.88,
+      "match": "exact"
+    },
+    {
+      "word": "from",
+      "start": 29.88,
+      "end": 30.1,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 30.1,
+      "end": 30.22,
+      "match": "exact"
+    },
+    {
+      "word": "text.",
+      "start": 30.22,
+      "end": 30.52,
+      "match": "exact"
+    },
+    {
+      "word": "The",
+      "start": 31.38,
+      "end": 31.92,
+      "match": "exact"
+    },
+    {
+      "word": "same",
+      "start": 31.92,
+      "end": 32.12,
+      "match": "exact"
+    },
+    {
+      "word": "simple",
+      "start": 32.12,
+      "end": 32.48,
+      "match": "exact"
+    },
+    {
+      "word": "setup",
+      "start": 32.48,
+      "end": 32.76,
+      "match": "exact"
+    },
+    {
+      "word": "scales",
+      "start": 32.76,
+      "end": 33.08,
+      "match": "exact"
+    },
+    {
+      "word": "from",
+      "start": 33.08,
+      "end": 33.36,
+      "match": "exact"
+    },
+    {
+      "word": "tiny",
+      "start": 33.36,
+      "end": 33.62,
+      "match": "exact"
+    },
+    {
+      "word": "experiments",
+      "start": 33.62,
+      "end": 34.14,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 34.14,
+      "end": 34.44,
+      "match": "exact"
+    },
+    {
+      "word": "frontier",
+      "start": 34.44,
+      "end": 34.72,
+      "match": "exact"
+    },
+    {
+      "word": "systems.",
+      "start": 34.72,
+      "end": 35.16,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "Pre",
+      "start": 0.0,
+      "end": 0.3
+    },
+    {
+      "word": "-training",
+      "start": 0.3,
+      "end": 0.52
+    },
+    {
+      "word": "starts",
+      "start": 0.52,
+      "end": 0.76
+    },
+    {
+      "word": "by",
+      "start": 0.76,
+      "end": 1.04
+    },
+    {
+      "word": "turning",
+      "start": 1.04,
+      "end": 1.28
+    },
+    {
+      "word": "raw",
+      "start": 1.28,
+      "end": 1.52
+    },
+    {
+      "word": "text",
+      "start": 1.52,
+      "end": 1.78
+    },
+    {
+      "word": "into",
+      "start": 1.78,
+      "end": 2.18
+    },
+    {
+      "word": "tokens.",
+      "start": 2.18,
+      "end": 2.5
+    },
+    {
+      "word": "A",
+      "start": 2.78,
+      "end": 3.22
+    },
+    {
+      "word": "tokenizer",
+      "start": 3.22,
+      "end": 3.66
+    },
+    {
+      "word": "breaks",
+      "start": 3.66,
+      "end": 3.98
+    },
+    {
+      "word": "words",
+      "start": 3.98,
+      "end": 4.32
+    },
+    {
+      "word": "into",
+      "start": 4.32,
+      "end": 4.56
+    },
+    {
+      "word": "common",
+      "start": 4.56,
+      "end": 4.88
+    },
+    {
+      "word": "subword",
+      "start": 4.88,
+      "end": 5.3
+    },
+    {
+      "word": "pieces,",
+      "start": 5.3,
+      "end": 5.54
+    },
+    {
+      "word": "so",
+      "start": 5.84,
+      "end": 6.28
+    },
+    {
+      "word": "unusual",
+      "start": 6.28,
+      "end": 6.52
+    },
+    {
+      "word": "words",
+      "start": 6.52,
+      "end": 7.0
+    },
+    {
+      "word": "still",
+      "start": 7.0,
+      "end": 7.22
+    },
+    {
+      "word": "fit",
+      "start": 7.22,
+      "end": 7.48
+    },
+    {
+      "word": "inside",
+      "start": 7.48,
+      "end": 7.76
+    },
+    {
+      "word": "a",
+      "start": 7.76,
+      "end": 7.98
+    },
+    {
+      "word": "fixed",
+      "start": 7.98,
+      "end": 8.18
+    },
+    {
+      "word": "vocabulary.",
+      "start": 8.18,
+      "end": 8.6
+    },
+    {
+      "word": "Each",
+      "start": 9.42,
+      "end": 9.74
+    },
+    {
+      "word": "token",
+      "start": 9.74,
+      "end": 10.04
+    },
+    {
+      "word": "becomes",
+      "start": 10.04,
+      "end": 10.32
+    },
+    {
+      "word": "a",
+      "start": 10.32,
+      "end": 10.56
+    },
+    {
+      "word": "vector,",
+      "start": 10.56,
+      "end": 10.86
+    },
+    {
+      "word": "and",
+      "start": 10.98,
+      "end": 11.3
+    },
+    {
+      "word": "a",
+      "start": 11.3,
+      "end": 11.36
+    },
+    {
+      "word": "transformer",
+      "start": 11.36,
+      "end": 11.72
+    },
+    {
+      "word": "passes",
+      "start": 11.72,
+      "end": 12.14
+    },
+    {
+      "word": "those",
+      "start": 12.14,
+      "end": 12.4
+    },
+    {
+      "word": "vectors",
+      "start": 12.4,
+      "end": 12.74
+    },
+    {
+      "word": "through",
+      "start": 12.74,
+      "end": 12.98
+    },
+    {
+      "word": "layers",
+      "start": 12.98,
+      "end": 13.2
+    },
+    {
+      "word": "of",
+      "start": 13.2,
+      "end": 13.4
+    },
+    {
+      "word": "attention,",
+      "start": 13.4,
+      "end": 13.62
+    },
+    {
+      "word": "where",
+      "start": 13.92,
+      "end": 14.22
+    },
+    {
+      "word": "every",
+      "start": 14.22,
+      "end": 14.44
+    },
+    {
+      "word": "position",
+      "start": 14.44,
+      "end": 14.82
+    },
+    {
+      "word": "weighs",
+      "start": 14.82,
+      "end": 15.1
+    },
+    {
+      "word": "the",
+      "start": 15.1,
+      "end": 15.26
+    },
+    {
+      "word": "tokens",
+      "start": 15.26,
+      "end": 15.56
+    },
+    {
+      "word": "before",
+      "start": 15.56,
+      "end": 15.78
+    },
+    {
+      "word": "it.",
+      "start": 15.78,
+      "end": 16.04
+    },
+    {
+      "word": "The",
+      "start": 16.48,
+      "end": 16.94
+    },
+    {
+      "word": "final",
+      "start": 16.94,
+      "end": 17.16
+    },
+    {
+      "word": "layer",
+      "start": 17.16,
+      "end": 17.38
+    },
+    {
+      "word": "scores",
+      "start": 17.38,
+      "end": 17.66
+    },
+    {
+      "word": "every",
+      "start": 17.66,
+      "end": 18.16
+    },
+    {
+      "word": "possible",
+      "start": 18.16,
+      "end": 18.58
+    },
+    {
+      "word": "next",
+      "start": 18.58,
+      "end": 18.96
+    },
+    {
+      "word": "token.",
+      "start": 18.96,
+      "end": 19.3
+    },
+    {
+      "word": "Think",
+      "start": 19.66,
+      "end": 20.22
+    },
+    {
+      "word": "of",
+      "start": 20.22,
+      "end": 20.34
+    },
+    {
+      "word": "it",
+      "start": 20.34,
+      "end": 20.42
+    },
+    {
+      "word": "as",
+      "start": 20.42,
+      "end": 20.52
+    },
+    {
+      "word": "a",
+      "start": 20.52,
+      "end": 20.64
+    },
+    {
+      "word": "massive",
+      "start": 20.64,
+      "end": 21.02
+    },
+    {
+      "word": "autocomplete",
+      "start": 21.02,
+      "end": 21.6
+    },
+    {
+      "word": "engine",
+      "start": 21.6,
+      "end": 21.84
+    },
+    {
+      "word": "that",
+      "start": 21.84,
+      "end": 22.1
+    },
+    {
+      "word": "deals",
+      "start": 22.1,
+      "end": 22.32
+    },
+    {
+      "word": "in",
+      "start": 22.32,
+      "end": 22.48
+    },
+    {
+      "word": "probabilities.",
+      "start": 22.48,
+      "end": 22.82
+    },
+    {
+      "word": "At",
+      "start": 23.34,
+      "end": 23.74
+    },
+    {
+      "word": "first,",
+      "start": 23.74,
+      "end": 24.08
+    },
+    {
+      "word": "its",
+      "start": 24.16,
+      "end": 24.28
+    },
+    {
+      "word": "guesses",
+      "start": 24.28,
+      "end": 24.56
+    },
+    {
+      "word": "are",
+      "start": 24.56,
+      "end": 24.7
+    },
+    {
+      "word": "close",
+      "start": 24.7,
+      "end": 24.86
+    },
+    {
+      "word": "to",
+      "start": 24.86,
+      "end": 25.06
+    },
+    {
+      "word": "random.",
+      "start": 25.06,
+      "end": 25.34
+    },
+    {
+      "word": "During",
+      "start": 25.54,
+      "end": 26.06
+    },
+    {
+      "word": "During",
+      "start": 26.06,
+      "end": 26.16
+    },
+    {
+      "word": "training,",
+      "start": 26.16,
+      "end": 26.42
+    },
+    {
+      "word": "the",
+      "start": 26.58,
+      "end": 26.72
+    },
+    {
+      "word": "answer",
+      "start": 26.72,
+      "end": 27.0
+    },
+    {
+      "word": "is",
+      "start": 27.0,
+      "end": 27.14
+    },
+    {
+      "word": "never",
+      "start": 27.14,
+      "end": 27.3
+    },
+    {
+      "word": "hidden,",
+      "start": 27.3,
+      "end": 27.58
+    },
+    {
+      "word": "because",
+      "start": 27.7,
+      "end": 28.02
+    },
+    {
+      "word": "the",
+      "start": 28.02,
+      "end": 28.14
+    },
+    {
+      "word": "target",
+      "start": 28.14,
+      "end": 28.4
+    },
+    {
+      "word": "is",
+      "start": 28.4,
+      "end": 28.6
+    },
+    {
+      "word": "simply",
+      "start": 28.6,
+      "end": 28.8
+    },
+    {
+      "word": "the",
+      "start": 28.8,
+      "end": 28.98
+    },
+    {
+      "word": "actual",
+      "start": 28.98,
+      "end": 29.26
+    },
+    {
+      "word": "next",
+      "start": 29.26,
+      "end": 29.58
+    },
+    {
+      "word": "token",
+      "start": 29.58,
+      "end": 29.88
+    },
+    {
+      "word": "from",
+      "start": 29.88,
+      "end": 30.1
+    },
+    {
+      "word": "the",
+      "start": 30.1,
+      "end": 30.22
+    },
+    {
+      "word": "text.",
+      "start": 30.22,
+      "end": 30.52
+    },
+    {
+      "word": "The",
+      "start": 31.38,
+      "end": 31.92
+    },
+    {
+      "word": "same",
+      "start": 31.92,
+      "end": 32.12
+    },
+    {
+      "word": "simple",
+      "start": 32.12,
+      "end": 32.48
+    },
+    {
+      "word": "setup",
+      "start": 32.48,
+      "end": 32.76
+    },
+    {
+      "word": "scales",
+      "start": 32.76,
+      "end": 33.08
+    },
+    {
+      "word": "from",
+      "start": 33.08,
+      "end": 33.36
+    },
+    {
+      "word": "tiny",
+      "start": 33.36,
+      "end": 33.62
+    },
+    {
+      "word": "experiments",
+      "start": 33.62,
+      "end": 34.14
+    },
+    {
+      "word": "to",
+      "start": 34.14,
+      "end": 34.44
+    },
+    {
+      "word": "frontier",
+      "start": 34.44,
+      "end": 34.72
+    },
+    {
+      "word": "systems.",
+      "start": 34.72,
+      "end": 35.16
+    }
+  ]
+}

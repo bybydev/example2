@@ -1,0 +1,1202 @@
+{
+  "audio": "011.so-here-is.mp3",
+  "paragraph": 11,
+  "text": "So here is the full picture. Pretraining turns trillions of tokens into a base model through next-token prediction. Data curation and scaling laws decide what that model learns and how large it grows. Post-training shapes behavior with demonstrations, preferences, and direct preference optimization. Reasoning reinforcement learning rewards solutions that can be verified. Safety tuning and rigorous evaluations decide what is ready to ship. The architecture stays the same, while the objective changes at each stage. No single stage is enough on its own. The magic is not a single trick. It is a careful stack of objectives that turns a text predictor into a useful assistant.",
+  "transcript": "So here is the full picture. Pre-training turns trillions of tokens into a base model through next token prediction. Data curation and scaling laws decide what that model learns and how large it grows. Post-training shapes behavior with demonstrations, preferences, and direct preference optimization. Reasoning reinforcement learning rewards solutions that can be verified. Safety tuning and rigorous evaluations decide what is ready to ship. The architecture stays the same, while the objective changes at each stage. No single stage is enough on its own. The magic is not a single trick. It is a careful stack of objectives that turns a text predictor into a useful assistant.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 0
+    }
+  ],
+  "duration": 33.6,
+  "failed_words": 0,
+  "failures": [],
+  "extra_heard": [],
+  "words": [
+    {
+      "word": "So",
+      "start": 0.0,
+      "end": 0.28,
+      "match": "exact"
+    },
+    {
+      "word": "here",
+      "start": 0.28,
+      "end": 0.46,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 0.46,
+      "end": 0.58,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 0.58,
+      "end": 0.68,
+      "match": "exact"
+    },
+    {
+      "word": "full",
+      "start": 0.68,
+      "end": 0.84,
+      "match": "exact"
+    },
+    {
+      "word": "picture.",
+      "start": 0.84,
+      "end": 1.14,
+      "match": "exact"
+    },
+    {
+      "word": "Pretraining",
+      "start": 1.66,
+      "end": 2.3,
+      "match": "exact"
+    },
+    {
+      "word": "turns",
+      "start": 2.3,
+      "end": 2.52,
+      "match": "exact"
+    },
+    {
+      "word": "trillions",
+      "start": 2.52,
+      "end": 2.98,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 2.98,
+      "end": 3.14,
+      "match": "exact"
+    },
+    {
+      "word": "tokens",
+      "start": 3.14,
+      "end": 3.42,
+      "match": "exact"
+    },
+    {
+      "word": "into",
+      "start": 3.42,
+      "end": 3.76,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 3.76,
+      "end": 3.9,
+      "match": "exact"
+    },
+    {
+      "word": "base",
+      "start": 3.9,
+      "end": 4.1,
+      "match": "exact"
+    },
+    {
+      "word": "model",
+      "start": 4.1,
+      "end": 4.36,
+      "match": "exact"
+    },
+    {
+      "word": "through",
+      "start": 4.36,
+      "end": 4.58,
+      "match": "exact"
+    },
+    {
+      "word": "next-token",
+      "start": 4.58,
+      "end": 5.08,
+      "match": "exact"
+    },
+    {
+      "word": "prediction.",
+      "start": 5.08,
+      "end": 5.42,
+      "match": "exact"
+    },
+    {
+      "word": "Data",
+      "start": 5.76,
+      "end": 6.28,
+      "match": "exact"
+    },
+    {
+      "word": "curation",
+      "start": 6.28,
+      "end": 6.76,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 6.76,
+      "end": 7.0,
+      "match": "exact"
+    },
+    {
+      "word": "scaling",
+      "start": 7.0,
+      "end": 7.32,
+      "match": "exact"
+    },
+    {
+      "word": "laws",
+      "start": 7.32,
+      "end": 7.56,
+      "match": "exact"
+    },
+    {
+      "word": "decide",
+      "start": 7.56,
+      "end": 7.88,
+      "match": "exact"
+    },
+    {
+      "word": "what",
+      "start": 7.88,
+      "end": 8.16,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 8.16,
+      "end": 8.32,
+      "match": "exact"
+    },
+    {
+      "word": "model",
+      "start": 8.32,
+      "end": 8.56,
+      "match": "exact"
+    },
+    {
+      "word": "learns",
+      "start": 8.56,
+      "end": 8.92,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 8.92,
+      "end": 9.1,
+      "match": "exact"
+    },
+    {
+      "word": "how",
+      "start": 9.1,
+      "end": 9.26,
+      "match": "exact"
+    },
+    {
+      "word": "large",
+      "start": 9.26,
+      "end": 9.52,
+      "match": "exact"
+    },
+    {
+      "word": "it",
+      "start": 9.52,
+      "end": 9.66,
+      "match": "exact"
+    },
+    {
+      "word": "grows.",
+      "start": 9.66,
+      "end": 9.88,
+      "match": "exact"
+    },
+    {
+      "word": "Post-training",
+      "start": 10.28,
+      "end": 11.06,
+      "match": "exact"
+    },
+    {
+      "word": "shapes",
+      "start": 11.06,
+      "end": 11.32,
+      "match": "exact"
+    },
+    {
+      "word": "behavior",
+      "start": 11.32,
+      "end": 11.7,
+      "match": "exact"
+    },
+    {
+      "word": "with",
+      "start": 11.7,
+      "end": 12.06,
+      "match": "exact"
+    },
+    {
+      "word": "demonstrations,",
+      "start": 12.06,
+      "end": 12.46,
+      "match": "exact"
+    },
+    {
+      "word": "preferences,",
+      "start": 12.84,
+      "end": 13.16,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 13.48,
+      "end": 13.62,
+      "match": "exact"
+    },
+    {
+      "word": "direct",
+      "start": 13.62,
+      "end": 13.82,
+      "match": "exact"
+    },
+    {
+      "word": "preference",
+      "start": 13.82,
+      "end": 14.18,
+      "match": "exact"
+    },
+    {
+      "word": "optimization.",
+      "start": 14.18,
+      "end": 14.6,
+      "match": "exact"
+    },
+    {
+      "word": "Reasoning",
+      "start": 15.48,
+      "end": 16.04,
+      "match": "exact"
+    },
+    {
+      "word": "reinforcement",
+      "start": 16.04,
+      "end": 16.26,
+      "match": "exact"
+    },
+    {
+      "word": "learning",
+      "start": 16.26,
+      "end": 16.78,
+      "match": "exact"
+    },
+    {
+      "word": "rewards",
+      "start": 16.78,
+      "end": 17.06,
+      "match": "exact"
+    },
+    {
+      "word": "solutions",
+      "start": 17.06,
+      "end": 17.5,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 17.5,
+      "end": 17.76,
+      "match": "exact"
+    },
+    {
+      "word": "can",
+      "start": 17.76,
+      "end": 17.86,
+      "match": "exact"
+    },
+    {
+      "word": "be",
+      "start": 17.86,
+      "end": 17.96,
+      "match": "exact"
+    },
+    {
+      "word": "verified.",
+      "start": 17.96,
+      "end": 18.28,
+      "match": "exact"
+    },
+    {
+      "word": "Safety",
+      "start": 18.62,
+      "end": 19.18,
+      "match": "exact"
+    },
+    {
+      "word": "tuning",
+      "start": 19.18,
+      "end": 19.48,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 19.48,
+      "end": 19.8,
+      "match": "exact"
+    },
+    {
+      "word": "rigorous",
+      "start": 19.8,
+      "end": 20.08,
+      "match": "exact"
+    },
+    {
+      "word": "evaluations",
+      "start": 20.08,
+      "end": 20.62,
+      "match": "exact"
+    },
+    {
+      "word": "decide",
+      "start": 20.62,
+      "end": 21.2,
+      "match": "exact"
+    },
+    {
+      "word": "what",
+      "start": 21.2,
+      "end": 21.48,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 21.48,
+      "end": 21.58,
+      "match": "exact"
+    },
+    {
+      "word": "ready",
+      "start": 21.58,
+      "end": 21.78,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 21.78,
+      "end": 21.88,
+      "match": "exact"
+    },
+    {
+      "word": "ship.",
+      "start": 21.88,
+      "end": 22.12,
+      "match": "exact"
+    },
+    {
+      "word": "The",
+      "start": 22.3,
+      "end": 22.8,
+      "match": "exact"
+    },
+    {
+      "word": "architecture",
+      "start": 22.8,
+      "end": 23.16,
+      "match": "exact"
+    },
+    {
+      "word": "stays",
+      "start": 23.16,
+      "end": 23.5,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 23.5,
+      "end": 23.7,
+      "match": "exact"
+    },
+    {
+      "word": "same,",
+      "start": 23.7,
+      "end": 24.02,
+      "match": "exact"
+    },
+    {
+      "word": "while",
+      "start": 24.08,
+      "end": 24.34,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 24.34,
+      "end": 24.46,
+      "match": "exact"
+    },
+    {
+      "word": "objective",
+      "start": 24.46,
+      "end": 24.74,
+      "match": "exact"
+    },
+    {
+      "word": "changes",
+      "start": 24.74,
+      "end": 25.14,
+      "match": "exact"
+    },
+    {
+      "word": "at",
+      "start": 25.14,
+      "end": 25.32,
+      "match": "exact"
+    },
+    {
+      "word": "each",
+      "start": 25.32,
+      "end": 25.42,
+      "match": "exact"
+    },
+    {
+      "word": "stage.",
+      "start": 25.42,
+      "end": 25.7,
+      "match": "exact"
+    },
+    {
+      "word": "No",
+      "start": 26.0,
+      "end": 26.46,
+      "match": "exact"
+    },
+    {
+      "word": "single",
+      "start": 26.46,
+      "end": 26.74,
+      "match": "exact"
+    },
+    {
+      "word": "stage",
+      "start": 26.74,
+      "end": 27.0,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 27.0,
+      "end": 27.22,
+      "match": "exact"
+    },
+    {
+      "word": "enough",
+      "start": 27.22,
+      "end": 27.4,
+      "match": "exact"
+    },
+    {
+      "word": "on",
+      "start": 27.4,
+      "end": 27.56,
+      "match": "exact"
+    },
+    {
+      "word": "its",
+      "start": 27.56,
+      "end": 27.68,
+      "match": "exact"
+    },
+    {
+      "word": "own.",
+      "start": 27.68,
+      "end": 27.92,
+      "match": "exact"
+    },
+    {
+      "word": "The",
+      "start": 28.06,
+      "end": 28.32,
+      "match": "exact"
+    },
+    {
+      "word": "magic",
+      "start": 28.32,
+      "end": 28.6,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 28.6,
+      "end": 28.82,
+      "match": "exact"
+    },
+    {
+      "word": "not",
+      "start": 28.82,
+      "end": 28.94,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 28.94,
+      "end": 29.04,
+      "match": "exact"
+    },
+    {
+      "word": "single",
+      "start": 29.04,
+      "end": 29.24,
+      "match": "exact"
+    },
+    {
+      "word": "trick.",
+      "start": 29.24,
+      "end": 29.52,
+      "match": "exact"
+    },
+    {
+      "word": "It",
+      "start": 29.52,
+      "end": 29.86,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 29.86,
+      "end": 29.98,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 29.98,
+      "end": 30.02,
+      "match": "exact"
+    },
+    {
+      "word": "careful",
+      "start": 30.02,
+      "end": 30.3,
+      "match": "exact"
+    },
+    {
+      "word": "stack",
+      "start": 30.3,
+      "end": 30.54,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 30.54,
+      "end": 30.66,
+      "match": "exact"
+    },
+    {
+      "word": "objectives",
+      "start": 30.66,
+      "end": 30.88,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 30.88,
+      "end": 31.3,
+      "match": "exact"
+    },
+    {
+      "word": "turns",
+      "start": 31.3,
+      "end": 31.52,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 31.52,
+      "end": 31.64,
+      "match": "exact"
+    },
+    {
+      "word": "text",
+      "start": 31.64,
+      "end": 31.84,
+      "match": "exact"
+    },
+    {
+      "word": "predictor",
+      "start": 31.84,
+      "end": 32.26,
+      "match": "exact"
+    },
+    {
+      "word": "into",
+      "start": 32.26,
+      "end": 32.4,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 32.4,
+      "end": 32.5,
+      "match": "exact"
+    },
+    {
+      "word": "useful",
+      "start": 32.5,
+      "end": 32.7,
+      "match": "exact"
+    },
+    {
+      "word": "assistant.",
+      "start": 32.7,
+      "end": 32.98,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "So",
+      "start": 0.0,
+      "end": 0.28
+    },
+    {
+      "word": "here",
+      "start": 0.28,
+      "end": 0.46
+    },
+    {
+      "word": "is",
+      "start": 0.46,
+      "end": 0.58
+    },
+    {
+      "word": "the",
+      "start": 0.58,
+      "end": 0.68
+    },
+    {
+      "word": "full",
+      "start": 0.68,
+      "end": 0.84
+    },
+    {
+      "word": "picture.",
+      "start": 0.84,
+      "end": 1.14
+    },
+    {
+      "word": "Pre",
+      "start": 1.66,
+      "end": 1.94
+    },
+    {
+      "word": "-training",
+      "start": 1.94,
+      "end": 2.3
+    },
+    {
+      "word": "turns",
+      "start": 2.3,
+      "end": 2.52
+    },
+    {
+      "word": "trillions",
+      "start": 2.52,
+      "end": 2.98
+    },
+    {
+      "word": "of",
+      "start": 2.98,
+      "end": 3.14
+    },
+    {
+      "word": "tokens",
+      "start": 3.14,
+      "end": 3.42
+    },
+    {
+      "word": "into",
+      "start": 3.42,
+      "end": 3.76
+    },
+    {
+      "word": "a",
+      "start": 3.76,
+      "end": 3.9
+    },
+    {
+      "word": "base",
+      "start": 3.9,
+      "end": 4.1
+    },
+    {
+      "word": "model",
+      "start": 4.1,
+      "end": 4.36
+    },
+    {
+      "word": "through",
+      "start": 4.36,
+      "end": 4.58
+    },
+    {
+      "word": "next",
+      "start": 4.58,
+      "end": 4.8
+    },
+    {
+      "word": "token",
+      "start": 4.8,
+      "end": 5.08
+    },
+    {
+      "word": "prediction.",
+      "start": 5.08,
+      "end": 5.42
+    },
+    {
+      "word": "Data",
+      "start": 5.76,
+      "end": 6.28
+    },
+    {
+      "word": "curation",
+      "start": 6.28,
+      "end": 6.76
+    },
+    {
+      "word": "and",
+      "start": 6.76,
+      "end": 7.0
+    },
+    {
+      "word": "scaling",
+      "start": 7.0,
+      "end": 7.32
+    },
+    {
+      "word": "laws",
+      "start": 7.32,
+      "end": 7.56
+    },
+    {
+      "word": "decide",
+      "start": 7.56,
+      "end": 7.88
+    },
+    {
+      "word": "what",
+      "start": 7.88,
+      "end": 8.16
+    },
+    {
+      "word": "that",
+      "start": 8.16,
+      "end": 8.32
+    },
+    {
+      "word": "model",
+      "start": 8.32,
+      "end": 8.56
+    },
+    {
+      "word": "learns",
+      "start": 8.56,
+      "end": 8.92
+    },
+    {
+      "word": "and",
+      "start": 8.92,
+      "end": 9.1
+    },
+    {
+      "word": "how",
+      "start": 9.1,
+      "end": 9.26
+    },
+    {
+      "word": "large",
+      "start": 9.26,
+      "end": 9.52
+    },
+    {
+      "word": "it",
+      "start": 9.52,
+      "end": 9.66
+    },
+    {
+      "word": "grows.",
+      "start": 9.66,
+      "end": 9.88
+    },
+    {
+      "word": "Post",
+      "start": 10.28,
+      "end": 10.78
+    },
+    {
+      "word": "-training",
+      "start": 10.78,
+      "end": 11.06
+    },
+    {
+      "word": "shapes",
+      "start": 11.06,
+      "end": 11.32
+    },
+    {
+      "word": "behavior",
+      "start": 11.32,
+      "end": 11.7
+    },
+    {
+      "word": "with",
+      "start": 11.7,
+      "end": 12.06
+    },
+    {
+      "word": "demonstrations,",
+      "start": 12.06,
+      "end": 12.46
+    },
+    {
+      "word": "preferences,",
+      "start": 12.84,
+      "end": 13.16
+    },
+    {
+      "word": "and",
+      "start": 13.48,
+      "end": 13.62
+    },
+    {
+      "word": "direct",
+      "start": 13.62,
+      "end": 13.82
+    },
+    {
+      "word": "preference",
+      "start": 13.82,
+      "end": 14.18
+    },
+    {
+      "word": "optimization.",
+      "start": 14.18,
+      "end": 14.6
+    },
+    {
+      "word": "Reasoning",
+      "start": 15.48,
+      "end": 16.04
+    },
+    {
+      "word": "reinforcement",
+      "start": 16.04,
+      "end": 16.26
+    },
+    {
+      "word": "learning",
+      "start": 16.26,
+      "end": 16.78
+    },
+    {
+      "word": "rewards",
+      "start": 16.78,
+      "end": 17.06
+    },
+    {
+      "word": "solutions",
+      "start": 17.06,
+      "end": 17.5
+    },
+    {
+      "word": "that",
+      "start": 17.5,
+      "end": 17.76
+    },
+    {
+      "word": "can",
+      "start": 17.76,
+      "end": 17.86
+    },
+    {
+      "word": "be",
+      "start": 17.86,
+      "end": 17.96
+    },
+    {
+      "word": "verified.",
+      "start": 17.96,
+      "end": 18.28
+    },
+    {
+      "word": "Safety",
+      "start": 18.62,
+      "end": 19.18
+    },
+    {
+      "word": "tuning",
+      "start": 19.18,
+      "end": 19.48
+    },
+    {
+      "word": "and",
+      "start": 19.48,
+      "end": 19.8
+    },
+    {
+      "word": "rigorous",
+      "start": 19.8,
+      "end": 20.08
+    },
+    {
+      "word": "evaluations",
+      "start": 20.08,
+      "end": 20.62
+    },
+    {
+      "word": "decide",
+      "start": 20.62,
+      "end": 21.2
+    },
+    {
+      "word": "what",
+      "start": 21.2,
+      "end": 21.48
+    },
+    {
+      "word": "is",
+      "start": 21.48,
+      "end": 21.58
+    },
+    {
+      "word": "ready",
+      "start": 21.58,
+      "end": 21.78
+    },
+    {
+      "word": "to",
+      "start": 21.78,
+      "end": 21.88
+    },
+    {
+      "word": "ship.",
+      "start": 21.88,
+      "end": 22.12
+    },
+    {
+      "word": "The",
+      "start": 22.3,
+      "end": 22.8
+    },
+    {
+      "word": "architecture",
+      "start": 22.8,
+      "end": 23.16
+    },
+    {
+      "word": "stays",
+      "start": 23.16,
+      "end": 23.5
+    },
+    {
+      "word": "the",
+      "start": 23.5,
+      "end": 23.7
+    },
+    {
+      "word": "same,",
+      "start": 23.7,
+      "end": 24.02
+    },
+    {
+      "word": "while",
+      "start": 24.08,
+      "end": 24.34
+    },
+    {
+      "word": "the",
+      "start": 24.34,
+      "end": 24.46
+    },
+    {
+      "word": "objective",
+      "start": 24.46,
+      "end": 24.74
+    },
+    {
+      "word": "changes",
+      "start": 24.74,
+      "end": 25.14
+    },
+    {
+      "word": "at",
+      "start": 25.14,
+      "end": 25.32
+    },
+    {
+      "word": "each",
+      "start": 25.32,
+      "end": 25.42
+    },
+    {
+      "word": "stage.",
+      "start": 25.42,
+      "end": 25.7
+    },
+    {
+      "word": "No",
+      "start": 26.0,
+      "end": 26.46
+    },
+    {
+      "word": "single",
+      "start": 26.46,
+      "end": 26.74
+    },
+    {
+      "word": "stage",
+      "start": 26.74,
+      "end": 27.0
+    },
+    {
+      "word": "is",
+      "start": 27.0,
+      "end": 27.22
+    },
+    {
+      "word": "enough",
+      "start": 27.22,
+      "end": 27.4
+    },
+    {
+      "word": "on",
+      "start": 27.4,
+      "end": 27.56
+    },
+    {
+      "word": "its",
+      "start": 27.56,
+      "end": 27.68
+    },
+    {
+      "word": "own.",
+      "start": 27.68,
+      "end": 27.92
+    },
+    {
+      "word": "The",
+      "start": 28.06,
+      "end": 28.32
+    },
+    {
+      "word": "magic",
+      "start": 28.32,
+      "end": 28.6
+    },
+    {
+      "word": "is",
+      "start": 28.6,
+      "end": 28.82
+    },
+    {
+      "word": "not",
+      "start": 28.82,
+      "end": 28.94
+    },
+    {
+      "word": "a",
+      "start": 28.94,
+      "end": 29.04
+    },
+    {
+      "word": "single",
+      "start": 29.04,
+      "end": 29.24
+    },
+    {
+      "word": "trick.",
+      "start": 29.24,
+      "end": 29.52
+    },
+    {
+      "word": "It",
+      "start": 29.52,
+      "end": 29.86
+    },
+    {
+      "word": "is",
+      "start": 29.86,
+      "end": 29.98
+    },
+    {
+      "word": "a",
+      "start": 29.98,
+      "end": 30.02
+    },
+    {
+      "word": "careful",
+      "start": 30.02,
+      "end": 30.3
+    },
+    {
+      "word": "stack",
+      "start": 30.3,
+      "end": 30.54
+    },
+    {
+      "word": "of",
+      "start": 30.54,
+      "end": 30.66
+    },
+    {
+      "word": "objectives",
+      "start": 30.66,
+      "end": 30.88
+    },
+    {
+      "word": "that",
+      "start": 30.88,
+      "end": 31.3
+    },
+    {
+      "word": "turns",
+      "start": 31.3,
+      "end": 31.52
+    },
+    {
+      "word": "a",
+      "start": 31.52,
+      "end": 31.64
+    },
+    {
+      "word": "text",
+      "start": 31.64,
+      "end": 31.84
+    },
+    {
+      "word": "predictor",
+      "start": 31.84,
+      "end": 32.26
+    },
+    {
+      "word": "into",
+      "start": 32.26,
+      "end": 32.4
+    },
+    {
+      "word": "a",
+      "start": 32.4,
+      "end": 32.5
+    },
+    {
+      "word": "useful",
+      "start": 32.5,
+      "end": 32.7
+    },
+    {
+      "word": "assistant.",
+      "start": 32.7,
+      "end": 32.98
+    }
+  ]
+}

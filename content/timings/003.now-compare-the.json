@@ -1,0 +1,1214 @@
+{
+  "audio": "003.now-compare-the.mp3",
+  "paragraph": 3,
+  "text": "Now compare the model's probability for the correct token with the truth. Cross entropy turns that gap into a single loss score. A high loss means the model was confident about the wrong answer. Backpropagation then walks backward through every layer and computes how each weight contributed to the error. Each weight gets a gradient, a signal for how much to adjust it. An optimizer nudges millions or billions of weights in the direction that lowers the loss. Then a fresh batch of text arrives, and the cycle repeats. Training a frontier model runs this loop across trillions of tokens, which is why the compute bill is enormous.",
+  "transcript": "Now, compare the model's probability for the correct token with the truth. Cross entropy turns that gap into a single loss score. A high loss means the model was confident about the wrong answer. Back propagation then walks backward through every layer and computes how each weight contributed to the error. Each weight gets a gradient, a signal for how much to adjust it. An optimizer nudges millions or billions of weights in the direction that lowers the loss. Then, a fresh batch of text arrives, and the cycle repeats. training a frontier model runs this loop across trillions of tokens, which is why the compute bill is enormous.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 0
+    }
+  ],
+  "duration": 32.16,
+  "failed_words": 0,
+  "failures": [],
+  "extra_heard": [],
+  "words": [
+    {
+      "word": "Now",
+      "start": 0.0,
+      "end": 0.36,
+      "match": "exact"
+    },
+    {
+      "word": "compare",
+      "start": 0.38,
+      "end": 0.6,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 0.6,
+      "end": 0.78,
+      "match": "exact"
+    },
+    {
+      "word": "model's",
+      "start": 0.78,
+      "end": 1.1,
+      "match": "exact"
+    },
+    {
+      "word": "probability",
+      "start": 1.1,
+      "end": 1.38,
+      "match": "exact"
+    },
+    {
+      "word": "for",
+      "start": 1.38,
+      "end": 1.82,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 1.82,
+      "end": 1.88,
+      "match": "exact"
+    },
+    {
+      "word": "correct",
+      "start": 1.88,
+      "end": 2.12,
+      "match": "exact"
+    },
+    {
+      "word": "token",
+      "start": 2.12,
+      "end": 2.4,
+      "match": "exact"
+    },
+    {
+      "word": "with",
+      "start": 2.4,
+      "end": 2.64,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 2.64,
+      "end": 2.76,
+      "match": "exact"
+    },
+    {
+      "word": "truth.",
+      "start": 2.76,
+      "end": 3.04,
+      "match": "exact"
+    },
+    {
+      "word": "Cross",
+      "start": 3.44,
+      "end": 3.92,
+      "match": "exact"
+    },
+    {
+      "word": "entropy",
+      "start": 3.92,
+      "end": 4.2,
+      "match": "exact"
+    },
+    {
+      "word": "turns",
+      "start": 4.2,
+      "end": 4.56,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 4.56,
+      "end": 4.8,
+      "match": "exact"
+    },
+    {
+      "word": "gap",
+      "start": 4.8,
+      "end": 5.08,
+      "match": "exact"
+    },
+    {
+      "word": "into",
+      "start": 5.08,
+      "end": 5.32,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 5.32,
+      "end": 5.46,
+      "match": "exact"
+    },
+    {
+      "word": "single",
+      "start": 5.46,
+      "end": 5.8,
+      "match": "exact"
+    },
+    {
+      "word": "loss",
+      "start": 5.8,
+      "end": 6.14,
+      "match": "exact"
+    },
+    {
+      "word": "score.",
+      "start": 6.14,
+      "end": 6.44,
+      "match": "exact"
+    },
+    {
+      "word": "A",
+      "start": 6.72,
+      "end": 7.18,
+      "match": "exact"
+    },
+    {
+      "word": "high",
+      "start": 7.18,
+      "end": 7.34,
+      "match": "exact"
+    },
+    {
+      "word": "loss",
+      "start": 7.34,
+      "end": 7.56,
+      "match": "exact"
+    },
+    {
+      "word": "means",
+      "start": 7.56,
+      "end": 7.82,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 7.82,
+      "end": 8.0,
+      "match": "exact"
+    },
+    {
+      "word": "model",
+      "start": 8.0,
+      "end": 8.24,
+      "match": "exact"
+    },
+    {
+      "word": "was",
+      "start": 8.24,
+      "end": 8.36,
+      "match": "exact"
+    },
+    {
+      "word": "confident",
+      "start": 8.36,
+      "end": 8.74,
+      "match": "exact"
+    },
+    {
+      "word": "about",
+      "start": 8.74,
+      "end": 9.02,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 9.02,
+      "end": 9.16,
+      "match": "exact"
+    },
+    {
+      "word": "wrong",
+      "start": 9.16,
+      "end": 9.32,
+      "match": "exact"
+    },
+    {
+      "word": "answer.",
+      "start": 9.32,
+      "end": 9.64,
+      "match": "exact"
+    },
+    {
+      "word": "Backpropagation",
+      "start": 10.14,
+      "end": 10.7,
+      "match": "exact"
+    },
+    {
+      "word": "then",
+      "start": 10.7,
+      "end": 11.14,
+      "match": "exact"
+    },
+    {
+      "word": "walks",
+      "start": 11.14,
+      "end": 11.36,
+      "match": "exact"
+    },
+    {
+      "word": "backward",
+      "start": 11.36,
+      "end": 11.8,
+      "match": "exact"
+    },
+    {
+      "word": "through",
+      "start": 11.8,
+      "end": 12.04,
+      "match": "exact"
+    },
+    {
+      "word": "every",
+      "start": 12.04,
+      "end": 12.28,
+      "match": "exact"
+    },
+    {
+      "word": "layer",
+      "start": 12.28,
+      "end": 12.62,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 12.62,
+      "end": 12.84,
+      "match": "exact"
+    },
+    {
+      "word": "computes",
+      "start": 12.84,
+      "end": 13.26,
+      "match": "exact"
+    },
+    {
+      "word": "how",
+      "start": 13.26,
+      "end": 13.36,
+      "match": "exact"
+    },
+    {
+      "word": "each",
+      "start": 13.36,
+      "end": 13.6,
+      "match": "exact"
+    },
+    {
+      "word": "weight",
+      "start": 13.6,
+      "end": 13.86,
+      "match": "exact"
+    },
+    {
+      "word": "contributed",
+      "start": 13.86,
+      "end": 14.18,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 14.18,
+      "end": 14.56,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 14.56,
+      "end": 14.64,
+      "match": "exact"
+    },
+    {
+      "word": "error.",
+      "start": 14.64,
+      "end": 14.9,
+      "match": "exact"
+    },
+    {
+      "word": "Each",
+      "start": 15.22,
+      "end": 15.7,
+      "match": "exact"
+    },
+    {
+      "word": "weight",
+      "start": 15.7,
+      "end": 15.92,
+      "match": "exact"
+    },
+    {
+      "word": "gets",
+      "start": 15.92,
+      "end": 16.12,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 16.12,
+      "end": 16.24,
+      "match": "exact"
+    },
+    {
+      "word": "gradient,",
+      "start": 16.24,
+      "end": 16.54,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 16.78,
+      "end": 17.02,
+      "match": "exact"
+    },
+    {
+      "word": "signal",
+      "start": 17.02,
+      "end": 17.28,
+      "match": "exact"
+    },
+    {
+      "word": "for",
+      "start": 17.28,
+      "end": 17.48,
+      "match": "exact"
+    },
+    {
+      "word": "how",
+      "start": 17.48,
+      "end": 17.6,
+      "match": "exact"
+    },
+    {
+      "word": "much",
+      "start": 17.6,
+      "end": 17.78,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 17.78,
+      "end": 17.9,
+      "match": "exact"
+    },
+    {
+      "word": "adjust",
+      "start": 17.9,
+      "end": 18.12,
+      "match": "exact"
+    },
+    {
+      "word": "it.",
+      "start": 18.12,
+      "end": 18.32,
+      "match": "exact"
+    },
+    {
+      "word": "An",
+      "start": 18.52,
+      "end": 19.0,
+      "match": "exact"
+    },
+    {
+      "word": "optimizer",
+      "start": 19.0,
+      "end": 19.5,
+      "match": "exact"
+    },
+    {
+      "word": "nudges",
+      "start": 19.5,
+      "end": 19.88,
+      "match": "exact"
+    },
+    {
+      "word": "millions",
+      "start": 19.88,
+      "end": 20.18,
+      "match": "exact"
+    },
+    {
+      "word": "or",
+      "start": 20.18,
+      "end": 20.52,
+      "match": "exact"
+    },
+    {
+      "word": "billions",
+      "start": 20.52,
+      "end": 20.82,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 20.82,
+      "end": 21.08,
+      "match": "exact"
+    },
+    {
+      "word": "weights",
+      "start": 21.08,
+      "end": 21.28,
+      "match": "exact"
+    },
+    {
+      "word": "in",
+      "start": 21.28,
+      "end": 21.48,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 21.48,
+      "end": 21.6,
+      "match": "exact"
+    },
+    {
+      "word": "direction",
+      "start": 21.6,
+      "end": 21.86,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 21.86,
+      "end": 22.12,
+      "match": "exact"
+    },
+    {
+      "word": "lowers",
+      "start": 22.12,
+      "end": 22.34,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 22.34,
+      "end": 22.52,
+      "match": "exact"
+    },
+    {
+      "word": "loss.",
+      "start": 22.52,
+      "end": 22.8,
+      "match": "exact"
+    },
+    {
+      "word": "Then",
+      "start": 23.04,
+      "end": 23.52,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 23.64,
+      "end": 23.76,
+      "match": "exact"
+    },
+    {
+      "word": "fresh",
+      "start": 23.76,
+      "end": 23.96,
+      "match": "exact"
+    },
+    {
+      "word": "batch",
+      "start": 23.96,
+      "end": 24.24,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 24.24,
+      "end": 24.4,
+      "match": "exact"
+    },
+    {
+      "word": "text",
+      "start": 24.4,
+      "end": 24.62,
+      "match": "exact"
+    },
+    {
+      "word": "arrives,",
+      "start": 24.62,
+      "end": 24.96,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 25.2,
+      "end": 25.38,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 25.38,
+      "end": 25.44,
+      "match": "exact"
+    },
+    {
+      "word": "cycle",
+      "start": 25.44,
+      "end": 25.66,
+      "match": "exact"
+    },
+    {
+      "word": "repeats.",
+      "start": 25.66,
+      "end": 25.96,
+      "match": "exact"
+    },
+    {
+      "word": "Training",
+      "start": 25.96,
+      "end": 26.92,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 26.92,
+      "end": 27.22,
+      "match": "exact"
+    },
+    {
+      "word": "frontier",
+      "start": 27.22,
+      "end": 27.46,
+      "match": "exact"
+    },
+    {
+      "word": "model",
+      "start": 27.46,
+      "end": 27.72,
+      "match": "exact"
+    },
+    {
+      "word": "runs",
+      "start": 27.72,
+      "end": 28.04,
+      "match": "exact"
+    },
+    {
+      "word": "this",
+      "start": 28.04,
+      "end": 28.3,
+      "match": "exact"
+    },
+    {
+      "word": "loop",
+      "start": 28.3,
+      "end": 28.56,
+      "match": "exact"
+    },
+    {
+      "word": "across",
+      "start": 28.56,
+      "end": 28.8,
+      "match": "exact"
+    },
+    {
+      "word": "trillions",
+      "start": 28.8,
+      "end": 29.42,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 29.42,
+      "end": 29.58,
+      "match": "exact"
+    },
+    {
+      "word": "tokens,",
+      "start": 29.58,
+      "end": 29.88,
+      "match": "exact"
+    },
+    {
+      "word": "which",
+      "start": 30.1,
+      "end": 30.3,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 30.3,
+      "end": 30.4,
+      "match": "exact"
+    },
+    {
+      "word": "why",
+      "start": 30.4,
+      "end": 30.54,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 30.54,
+      "end": 30.68,
+      "match": "exact"
+    },
+    {
+      "word": "compute",
+      "start": 30.68,
+      "end": 30.92,
+      "match": "exact"
+    },
+    {
+      "word": "bill",
+      "start": 30.92,
+      "end": 31.16,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 31.16,
+      "end": 31.42,
+      "match": "exact"
+    },
+    {
+      "word": "enormous.",
+      "start": 31.42,
+      "end": 31.64,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "Now,",
+      "start": 0.0,
+      "end": 0.36
+    },
+    {
+      "word": "compare",
+      "start": 0.38,
+      "end": 0.6
+    },
+    {
+      "word": "the",
+      "start": 0.6,
+      "end": 0.78
+    },
+    {
+      "word": "model's",
+      "start": 0.78,
+      "end": 1.1
+    },
+    {
+      "word": "probability",
+      "start": 1.1,
+      "end": 1.38
+    },
+    {
+      "word": "for",
+      "start": 1.38,
+      "end": 1.82
+    },
+    {
+      "word": "the",
+      "start": 1.82,
+      "end": 1.88
+    },
+    {
+      "word": "correct",
+      "start": 1.88,
+      "end": 2.12
+    },
+    {
+      "word": "token",
+      "start": 2.12,
+      "end": 2.4
+    },
+    {
+      "word": "with",
+      "start": 2.4,
+      "end": 2.64
+    },
+    {
+      "word": "the",
+      "start": 2.64,
+      "end": 2.76
+    },
+    {
+      "word": "truth.",
+      "start": 2.76,
+      "end": 3.04
+    },
+    {
+      "word": "Cross",
+      "start": 3.44,
+      "end": 3.92
+    },
+    {
+      "word": "entropy",
+      "start": 3.92,
+      "end": 4.2
+    },
+    {
+      "word": "turns",
+      "start": 4.2,
+      "end": 4.56
+    },
+    {
+      "word": "that",
+      "start": 4.56,
+      "end": 4.8
+    },
+    {
+      "word": "gap",
+      "start": 4.8,
+      "end": 5.08
+    },
+    {
+      "word": "into",
+      "start": 5.08,
+      "end": 5.32
+    },
+    {
+      "word": "a",
+      "start": 5.32,
+      "end": 5.46
+    },
+    {
+      "word": "single",
+      "start": 5.46,
+      "end": 5.8
+    },
+    {
+      "word": "loss",
+      "start": 5.8,
+      "end": 6.14
+    },
+    {
+      "word": "score.",
+      "start": 6.14,
+      "end": 6.44
+    },
+    {
+      "word": "A",
+      "start": 6.72,
+      "end": 7.18
+    },
+    {
+      "word": "high",
+      "start": 7.18,
+      "end": 7.34
+    },
+    {
+      "word": "loss",
+      "start": 7.34,
+      "end": 7.56
+    },
+    {
+      "word": "means",
+      "start": 7.56,
+      "end": 7.82
+    },
+    {
+      "word": "the",
+      "start": 7.82,
+      "end": 8.0
+    },
+    {
+      "word": "model",
+      "start": 8.0,
+      "end": 8.24
+    },
+    {
+      "word": "was",
+      "start": 8.24,
+      "end": 8.36
+    },
+    {
+      "word": "confident",
+      "start": 8.36,
+      "end": 8.74
+    },
+    {
+      "word": "about",
+      "start": 8.74,
+      "end": 9.02
+    },
+    {
+      "word": "the",
+      "start": 9.02,
+      "end": 9.16
+    },
+    {
+      "word": "wrong",
+      "start": 9.16,
+      "end": 9.32
+    },
+    {
+      "word": "answer.",
+      "start": 9.32,
+      "end": 9.64
+    },
+    {
+      "word": "Back",
+      "start": 10.14,
+      "end": 10.34
+    },
+    {
+      "word": "propagation",
+      "start": 10.34,
+      "end": 10.7
+    },
+    {
+      "word": "then",
+      "start": 10.7,
+      "end": 11.14
+    },
+    {
+      "word": "walks",
+      "start": 11.14,
+      "end": 11.36
+    },
+    {
+      "word": "backward",
+      "start": 11.36,
+      "end": 11.8
+    },
+    {
+      "word": "through",
+      "start": 11.8,
+      "end": 12.04
+    },
+    {
+      "word": "every",
+      "start": 12.04,
+      "end": 12.28
+    },
+    {
+      "word": "layer",
+      "start": 12.28,
+      "end": 12.62
+    },
+    {
+      "word": "and",
+      "start": 12.62,
+      "end": 12.84
+    },
+    {
+      "word": "computes",
+      "start": 12.84,
+      "end": 13.26
+    },
+    {
+      "word": "how",
+      "start": 13.26,
+      "end": 13.36
+    },
+    {
+      "word": "each",
+      "start": 13.36,
+      "end": 13.6
+    },
+    {
+      "word": "weight",
+      "start": 13.6,
+      "end": 13.86
+    },
+    {
+      "word": "contributed",
+      "start": 13.86,
+      "end": 14.18
+    },
+    {
+      "word": "to",
+      "start": 14.18,
+      "end": 14.56
+    },
+    {
+      "word": "the",
+      "start": 14.56,
+      "end": 14.64
+    },
+    {
+      "word": "error.",
+      "start": 14.64,
+      "end": 14.9
+    },
+    {
+      "word": "Each",
+      "start": 15.22,
+      "end": 15.7
+    },
+    {
+      "word": "weight",
+      "start": 15.7,
+      "end": 15.92
+    },
+    {
+      "word": "gets",
+      "start": 15.92,
+      "end": 16.12
+    },
+    {
+      "word": "a",
+      "start": 16.12,
+      "end": 16.24
+    },
+    {
+      "word": "gradient,",
+      "start": 16.24,
+      "end": 16.54
+    },
+    {
+      "word": "a",
+      "start": 16.78,
+      "end": 17.02
+    },
+    {
+      "word": "signal",
+      "start": 17.02,
+      "end": 17.28
+    },
+    {
+      "word": "for",
+      "start": 17.28,
+      "end": 17.48
+    },
+    {
+      "word": "how",
+      "start": 17.48,
+      "end": 17.6
+    },
+    {
+      "word": "much",
+      "start": 17.6,
+      "end": 17.78
+    },
+    {
+      "word": "to",
+      "start": 17.78,
+      "end": 17.9
+    },
+    {
+      "word": "adjust",
+      "start": 17.9,
+      "end": 18.12
+    },
+    {
+      "word": "it.",
+      "start": 18.12,
+      "end": 18.32
+    },
+    {
+      "word": "An",
+      "start": 18.52,
+      "end": 19.0
+    },
+    {
+      "word": "optimizer",
+      "start": 19.0,
+      "end": 19.5
+    },
+    {
+      "word": "nudges",
+      "start": 19.5,
+      "end": 19.88
+    },
+    {
+      "word": "millions",
+      "start": 19.88,
+      "end": 20.18
+    },
+    {
+      "word": "or",
+      "start": 20.18,
+      "end": 20.52
+    },
+    {
+      "word": "billions",
+      "start": 20.52,
+      "end": 20.82
+    },
+    {
+      "word": "of",
+      "start": 20.82,
+      "end": 21.08
+    },
+    {
+      "word": "weights",
+      "start": 21.08,
+      "end": 21.28
+    },
+    {
+      "word": "in",
+      "start": 21.28,
+      "end": 21.48
+    },
+    {
+      "word": "the",
+      "start": 21.48,
+      "end": 21.6
+    },
+    {
+      "word": "direction",
+      "start": 21.6,
+      "end": 21.86
+    },
+    {
+      "word": "that",
+      "start": 21.86,
+      "end": 22.12
+    },
+    {
+      "word": "lowers",
+      "start": 22.12,
+      "end": 22.34
+    },
+    {
+      "word": "the",
+      "start": 22.34,
+      "end": 22.52
+    },
+    {
+      "word": "loss.",
+      "start": 22.52,
+      "end": 22.8
+    },
+    {
+      "word": "Then,",
+      "start": 23.04,
+      "end": 23.52
+    },
+    {
+      "word": "a",
+      "start": 23.64,
+      "end": 23.76
+    },
+    {
+      "word": "fresh",
+      "start": 23.76,
+      "end": 23.96
+    },
+    {
+      "word": "batch",
+      "start": 23.96,
+      "end": 24.24
+    },
+    {
+      "word": "of",
+      "start": 24.24,
+      "end": 24.4
+    },
+    {
+      "word": "text",
+      "start": 24.4,
+      "end": 24.62
+    },
+    {
+      "word": "arrives,",
+      "start": 24.62,
+      "end": 24.96
+    },
+    {
+      "word": "and",
+      "start": 25.2,
+      "end": 25.38
+    },
+    {
+      "word": "the",
+      "start": 25.38,
+      "end": 25.44
+    },
+    {
+      "word": "cycle",
+      "start": 25.44,
+      "end": 25.66
+    },
+    {
+      "word": "repeats.",
+      "start": 25.66,
+      "end": 25.96
+    },
+    {
+      "word": "training",
+      "start": 25.96,
+      "end": 26.92
+    },
+    {
+      "word": "a",
+      "start": 26.92,
+      "end": 27.22
+    },
+    {
+      "word": "frontier",
+      "start": 27.22,
+      "end": 27.46
+    },
+    {
+      "word": "model",
+      "start": 27.46,
+      "end": 27.72
+    },
+    {
+      "word": "runs",
+      "start": 27.72,
+      "end": 28.04
+    },
+    {
+      "word": "this",
+      "start": 28.04,
+      "end": 28.3
+    },
+    {
+      "word": "loop",
+      "start": 28.3,
+      "end": 28.56
+    },
+    {
+      "word": "across",
+      "start": 28.56,
+      "end": 28.8
+    },
+    {
+      "word": "trillions",
+      "start": 28.8,
+      "end": 29.42
+    },
+    {
+      "word": "of",
+      "start": 29.42,
+      "end": 29.58
+    },
+    {
+      "word": "tokens,",
+      "start": 29.58,
+      "end": 29.88
+    },
+    {
+      "word": "which",
+      "start": 30.1,
+      "end": 30.3
+    },
+    {
+      "word": "is",
+      "start": 30.3,
+      "end": 30.4
+    },
+    {
+      "word": "why",
+      "start": 30.4,
+      "end": 30.54
+    },
+    {
+      "word": "the",
+      "start": 30.54,
+      "end": 30.68
+    },
+    {
+      "word": "compute",
+      "start": 30.68,
+      "end": 30.92
+    },
+    {
+      "word": "bill",
+      "start": 30.92,
+      "end": 31.16
+    },
+    {
+      "word": "is",
+      "start": 31.16,
+      "end": 31.42
+    },
+    {
+      "word": "enormous.",
+      "start": 31.42,
+      "end": 31.64
+    }
+  ]
+}

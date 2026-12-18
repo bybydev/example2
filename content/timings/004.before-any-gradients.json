@@ -1,0 +1,1190 @@
+{
+  "audio": "004.before-any-gradients.mp3",
+  "paragraph": 4,
+  "text": "Before any gradients flow, someone has to build the dataset. Teams gather web pages, books, code, and licensed text. Then they extract clean prose, filter unsafe material, remove duplicates, and score documents for quality. The mix matters too. Too much low-quality text teaches bad habits, and repeated examples can lead to verbatim memorization. Data pipelines even use small language models as quality judges, scoring each document for usefulness, and the final blend balances quality with diversity. The largest Llama 3 model was pretrained on about 15.6 trillion tokens, using a vocabulary of roughly 128,000 tokens built for multilingual text and code.",
+  "transcript": "Before any gradients flow, someone has to build the dataset. Teams gather web pages, books, code, and licensed text. Then they extract clean prose, filter unsafe material, remove duplicates, and score documents for quality. The mix matters too. Too much low-quality text teaches bad habits, and repeated examples can lead to verbatim memorization. Data pipelines even use small language models as quality judges, scoring each document for usefulness, and the final blend in balance is quality with diversity. The largest Lama3 model was pre-trained on about 15.6 trillion tokens using a vocabulary of roughly 128,000 tokens built from multilingual text and code.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 4
+    }
+  ],
+  "duration": 38.52,
+  "failed_words": 4,
+  "failures": [
+    {
+      "index": 72,
+      "word": "balances",
+      "match": "approx",
+      "heard": "in balance is",
+      "start": 26.8
+    },
+    {
+      "index": 78,
+      "word": "Llama",
+      "match": "approx",
+      "heard": "Lama3",
+      "start": 29.64
+    },
+    {
+      "index": 79,
+      "word": "3",
+      "match": "approx",
+      "heard": "Lama3",
+      "start": 30.023
+    },
+    {
+      "index": 96,
+      "word": "for",
+      "match": "approx",
+      "heard": "from",
+      "start": 36.84
+    }
+  ],
+  "extra_heard": [],
+  "words": [
+    {
+      "word": "Before",
+      "start": 0.0,
+      "end": 0.28,
+      "match": "exact"
+    },
+    {
+      "word": "any",
+      "start": 0.28,
+      "end": 0.52,
+      "match": "exact"
+    },
+    {
+      "word": "gradients",
+      "start": 0.52,
+      "end": 0.92,
+      "match": "exact"
+    },
+    {
+      "word": "flow,",
+      "start": 0.92,
+      "end": 1.12,
+      "match": "exact"
+    },
+    {
+      "word": "someone",
+      "start": 1.38,
+      "end": 1.78,
+      "match": "exact"
+    },
+    {
+      "word": "has",
+      "start": 1.78,
+      "end": 1.92,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 1.92,
+      "end": 2.04,
+      "match": "exact"
+    },
+    {
+      "word": "build",
+      "start": 2.04,
+      "end": 2.26,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 2.26,
+      "end": 2.38,
+      "match": "exact"
+    },
+    {
+      "word": "dataset.",
+      "start": 2.38,
+      "end": 2.62,
+      "match": "exact"
+    },
+    {
+      "word": "Teams",
+      "start": 2.9,
+      "end": 3.4,
+      "match": "exact"
+    },
+    {
+      "word": "gather",
+      "start": 3.4,
+      "end": 3.66,
+      "match": "exact"
+    },
+    {
+      "word": "web",
+      "start": 3.66,
+      "end": 3.92,
+      "match": "exact"
+    },
+    {
+      "word": "pages,",
+      "start": 3.92,
+      "end": 4.26,
+      "match": "exact"
+    },
+    {
+      "word": "books,",
+      "start": 4.54,
+      "end": 4.96,
+      "match": "exact"
+    },
+    {
+      "word": "code,",
+      "start": 5.2,
+      "end": 5.54,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 5.76,
+      "end": 6.06,
+      "match": "exact"
+    },
+    {
+      "word": "licensed",
+      "start": 6.06,
+      "end": 6.36,
+      "match": "exact"
+    },
+    {
+      "word": "text.",
+      "start": 6.36,
+      "end": 6.72,
+      "match": "exact"
+    },
+    {
+      "word": "Then",
+      "start": 6.96,
+      "end": 7.46,
+      "match": "exact"
+    },
+    {
+      "word": "they",
+      "start": 7.46,
+      "end": 7.6,
+      "match": "exact"
+    },
+    {
+      "word": "extract",
+      "start": 7.6,
+      "end": 7.86,
+      "match": "exact"
+    },
+    {
+      "word": "clean",
+      "start": 7.86,
+      "end": 8.18,
+      "match": "exact"
+    },
+    {
+      "word": "prose,",
+      "start": 8.18,
+      "end": 8.54,
+      "match": "exact"
+    },
+    {
+      "word": "filter",
+      "start": 8.86,
+      "end": 9.28,
+      "match": "exact"
+    },
+    {
+      "word": "unsafe",
+      "start": 9.28,
+      "end": 9.64,
+      "match": "exact"
+    },
+    {
+      "word": "material,",
+      "start": 9.64,
+      "end": 9.98,
+      "match": "exact"
+    },
+    {
+      "word": "remove",
+      "start": 10.44,
+      "end": 10.76,
+      "match": "exact"
+    },
+    {
+      "word": "duplicates,",
+      "start": 10.76,
+      "end": 11.42,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 11.5,
+      "end": 11.76,
+      "match": "exact"
+    },
+    {
+      "word": "score",
+      "start": 11.76,
+      "end": 11.96,
+      "match": "exact"
+    },
+    {
+      "word": "documents",
+      "start": 11.96,
+      "end": 12.26,
+      "match": "exact"
+    },
+    {
+      "word": "for",
+      "start": 12.26,
+      "end": 12.6,
+      "match": "exact"
+    },
+    {
+      "word": "quality.",
+      "start": 12.6,
+      "end": 12.88,
+      "match": "exact"
+    },
+    {
+      "word": "The",
+      "start": 13.24,
+      "end": 13.8,
+      "match": "exact"
+    },
+    {
+      "word": "mix",
+      "start": 13.8,
+      "end": 14.0,
+      "match": "exact"
+    },
+    {
+      "word": "matters",
+      "start": 14.0,
+      "end": 14.24,
+      "match": "exact"
+    },
+    {
+      "word": "too.",
+      "start": 14.24,
+      "end": 14.58,
+      "match": "exact"
+    },
+    {
+      "word": "Too",
+      "start": 15.02,
+      "end": 15.58,
+      "match": "exact"
+    },
+    {
+      "word": "much",
+      "start": 15.58,
+      "end": 15.72,
+      "match": "exact"
+    },
+    {
+      "word": "low-quality",
+      "start": 15.72,
+      "end": 16.24,
+      "match": "exact"
+    },
+    {
+      "word": "text",
+      "start": 16.24,
+      "end": 16.62,
+      "match": "exact"
+    },
+    {
+      "word": "teaches",
+      "start": 16.62,
+      "end": 16.92,
+      "match": "exact"
+    },
+    {
+      "word": "bad",
+      "start": 16.92,
+      "end": 17.18,
+      "match": "exact"
+    },
+    {
+      "word": "habits,",
+      "start": 17.18,
+      "end": 17.6,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 17.78,
+      "end": 18.14,
+      "match": "exact"
+    },
+    {
+      "word": "repeated",
+      "start": 18.14,
+      "end": 18.36,
+      "match": "exact"
+    },
+    {
+      "word": "examples",
+      "start": 18.36,
+      "end": 18.76,
+      "match": "exact"
+    },
+    {
+      "word": "can",
+      "start": 18.76,
+      "end": 19.08,
+      "match": "exact"
+    },
+    {
+      "word": "lead",
+      "start": 19.08,
+      "end": 19.26,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 19.26,
+      "end": 19.38,
+      "match": "exact"
+    },
+    {
+      "word": "verbatim",
+      "start": 19.38,
+      "end": 19.84,
+      "match": "exact"
+    },
+    {
+      "word": "memorization.",
+      "start": 19.84,
+      "end": 20.32,
+      "match": "exact"
+    },
+    {
+      "word": "Data",
+      "start": 20.96,
+      "end": 21.34,
+      "match": "exact"
+    },
+    {
+      "word": "pipelines",
+      "start": 21.34,
+      "end": 21.64,
+      "match": "exact"
+    },
+    {
+      "word": "even",
+      "start": 21.64,
+      "end": 22.0,
+      "match": "exact"
+    },
+    {
+      "word": "use",
+      "start": 22.0,
+      "end": 22.2,
+      "match": "exact"
+    },
+    {
+      "word": "small",
+      "start": 22.2,
+      "end": 22.42,
+      "match": "exact"
+    },
+    {
+      "word": "language",
+      "start": 22.42,
+      "end": 22.76,
+      "match": "exact"
+    },
+    {
+      "word": "models",
+      "start": 22.76,
+      "end": 23.02,
+      "match": "exact"
+    },
+    {
+      "word": "as",
+      "start": 23.02,
+      "end": 23.32,
+      "match": "exact"
+    },
+    {
+      "word": "quality",
+      "start": 23.32,
+      "end": 23.54,
+      "match": "exact"
+    },
+    {
+      "word": "judges,",
+      "start": 23.54,
+      "end": 23.88,
+      "match": "exact"
+    },
+    {
+      "word": "scoring",
+      "start": 24.16,
+      "end": 24.46,
+      "match": "exact"
+    },
+    {
+      "word": "each",
+      "start": 24.46,
+      "end": 24.72,
+      "match": "exact"
+    },
+    {
+      "word": "document",
+      "start": 24.72,
+      "end": 25.14,
+      "match": "exact"
+    },
+    {
+      "word": "for",
+      "start": 25.14,
+      "end": 25.36,
+      "match": "exact"
+    },
+    {
+      "word": "usefulness,",
+      "start": 25.36,
+      "end": 25.84,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 25.96,
+      "end": 26.24,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 26.24,
+      "end": 26.34,
+      "match": "exact"
+    },
+    {
+      "word": "final",
+      "start": 26.34,
+      "end": 26.6,
+      "match": "exact"
+    },
+    {
+      "word": "blend",
+      "start": 26.6,
+      "end": 26.8,
+      "match": "exact"
+    },
+    {
+      "word": "balances",
+      "start": 26.8,
+      "end": 27.34,
+      "match": "approx",
+      "heard": "in balance is"
+    },
+    {
+      "word": "quality",
+      "start": 27.34,
+      "end": 27.6,
+      "match": "exact"
+    },
+    {
+      "word": "with",
+      "start": 27.6,
+      "end": 27.88,
+      "match": "exact"
+    },
+    {
+      "word": "diversity.",
+      "start": 27.88,
+      "end": 28.22,
+      "match": "exact"
+    },
+    {
+      "word": "The",
+      "start": 28.72,
+      "end": 29.32,
+      "match": "exact"
+    },
+    {
+      "word": "largest",
+      "start": 29.32,
+      "end": 29.64,
+      "match": "exact"
+    },
+    {
+      "word": "Llama",
+      "start": 29.64,
+      "end": 30.023,
+      "match": "approx",
+      "heard": "Lama3"
+    },
+    {
+      "word": "3",
+      "start": 30.023,
+      "end": 30.1,
+      "match": "approx",
+      "heard": "Lama3"
+    },
+    {
+      "word": "model",
+      "start": 30.1,
+      "end": 30.4,
+      "match": "exact"
+    },
+    {
+      "word": "was",
+      "start": 30.4,
+      "end": 30.7,
+      "match": "exact"
+    },
+    {
+      "word": "pretrained",
+      "start": 30.7,
+      "end": 31.24,
+      "match": "exact"
+    },
+    {
+      "word": "on",
+      "start": 31.24,
+      "end": 31.34,
+      "match": "exact"
+    },
+    {
+      "word": "about",
+      "start": 31.34,
+      "end": 31.5,
+      "match": "exact"
+    },
+    {
+      "word": "15.6",
+      "start": 31.5,
+      "end": 32.44,
+      "match": "exact"
+    },
+    {
+      "word": "trillion",
+      "start": 32.44,
+      "end": 32.72,
+      "match": "exact"
+    },
+    {
+      "word": "tokens,",
+      "start": 32.72,
+      "end": 33.14,
+      "match": "exact"
+    },
+    {
+      "word": "using",
+      "start": 33.14,
+      "end": 33.72,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 33.72,
+      "end": 33.9,
+      "match": "exact"
+    },
+    {
+      "word": "vocabulary",
+      "start": 33.9,
+      "end": 34.26,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 34.26,
+      "end": 34.72,
+      "match": "exact"
+    },
+    {
+      "word": "roughly",
+      "start": 34.72,
+      "end": 34.9,
+      "match": "exact"
+    },
+    {
+      "word": "128,000",
+      "start": 34.9,
+      "end": 36.22,
+      "match": "exact"
+    },
+    {
+      "word": "tokens",
+      "start": 36.22,
+      "end": 36.52,
+      "match": "exact"
+    },
+    {
+      "word": "built",
+      "start": 36.52,
+      "end": 36.84,
+      "match": "exact"
+    },
+    {
+      "word": "for",
+      "start": 36.84,
+      "end": 37.0,
+      "match": "approx",
+      "heard": "from"
+    },
+    {
+      "word": "multilingual",
+      "start": 37.0,
+      "end": 37.48,
+      "match": "exact"
+    },
+    {
+      "word": "text",
+      "start": 37.48,
+      "end": 37.76,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 37.76,
+      "end": 38.0,
+      "match": "exact"
+    },
+    {
+      "word": "code.",
+      "start": 38.0,
+      "end": 38.14,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "Before",
+      "start": 0.0,
+      "end": 0.28
+    },
+    {
+      "word": "any",
+      "start": 0.28,
+      "end": 0.52
+    },
+    {
+      "word": "gradients",
+      "start": 0.52,
+      "end": 0.92
+    },
+    {
+      "word": "flow,",
+      "start": 0.92,
+      "end": 1.12
+    },
+    {
+      "word": "someone",
+      "start": 1.38,
+      "end": 1.78
+    },
+    {
+      "word": "has",
+      "start": 1.78,
+      "end": 1.92
+    },
+    {
+      "word": "to",
+      "start": 1.92,
+      "end": 2.04
+    },
+    {
+      "word": "build",
+      "start": 2.04,
+      "end": 2.26
+    },
+    {
+      "word": "the",
+      "start": 2.26,
+      "end": 2.38
+    },
+    {
+      "word": "dataset.",
+      "start": 2.38,
+      "end": 2.62
+    },
+    {
+      "word": "Teams",
+      "start": 2.9,
+      "end": 3.4
+    },
+    {
+      "word": "gather",
+      "start": 3.4,
+      "end": 3.66
+    },
+    {
+      "word": "web",
+      "start": 3.66,
+      "end": 3.92
+    },
+    {
+      "word": "pages,",
+      "start": 3.92,
+      "end": 4.26
+    },
+    {
+      "word": "books,",
+      "start": 4.54,
+      "end": 4.96
+    },
+    {
+      "word": "code,",
+      "start": 5.2,
+      "end": 5.54
+    },
+    {
+      "word": "and",
+      "start": 5.76,
+      "end": 6.06
+    },
+    {
+      "word": "licensed",
+      "start": 6.06,
+      "end": 6.36
+    },
+    {
+      "word": "text.",
+      "start": 6.36,
+      "end": 6.72
+    },
+    {
+      "word": "Then",
+      "start": 6.96,
+      "end": 7.46
+    },
+    {
+      "word": "they",
+      "start": 7.46,
+      "end": 7.6
+    },
+    {
+      "word": "extract",
+      "start": 7.6,
+      "end": 7.86
+    },
+    {
+      "word": "clean",
+      "start": 7.86,
+      "end": 8.18
+    },
+    {
+      "word": "prose,",
+      "start": 8.18,
+      "end": 8.54
+    },
+    {
+      "word": "filter",
+      "start": 8.86,
+      "end": 9.28
+    },
+    {
+      "word": "unsafe",
+      "start": 9.28,
+      "end": 9.64
+    },
+    {
+      "word": "material,",
+      "start": 9.64,
+      "end": 9.98
+    },
+    {
+      "word": "remove",
+      "start": 10.44,
+      "end": 10.76
+    },
+    {
+      "word": "duplicates,",
+      "start": 10.76,
+      "end": 11.42
+    },
+    {
+      "word": "and",
+      "start": 11.5,
+      "end": 11.76
+    },
+    {
+      "word": "score",
+      "start": 11.76,
+      "end": 11.96
+    },
+    {
+      "word": "documents",
+      "start": 11.96,
+      "end": 12.26
+    },
+    {
+      "word": "for",
+      "start": 12.26,
+      "end": 12.6
+    },
+    {
+      "word": "quality.",
+      "start": 12.6,
+      "end": 12.88
+    },
+    {
+      "word": "The",
+      "start": 13.24,
+      "end": 13.8
+    },
+    {
+      "word": "mix",
+      "start": 13.8,
+      "end": 14.0
+    },
+    {
+      "word": "matters",
+      "start": 14.0,
+      "end": 14.24
+    },
+    {
+      "word": "too.",
+      "start": 14.24,
+      "end": 14.58
+    },
+    {
+      "word": "Too",
+      "start": 15.02,
+      "end": 15.58
+    },
+    {
+      "word": "much",
+      "start": 15.58,
+      "end": 15.72
+    },
+    {
+      "word": "low",
+      "start": 15.72,
+      "end": 15.96
+    },
+    {
+      "word": "-quality",
+      "start": 15.96,
+      "end": 16.24
+    },
+    {
+      "word": "text",
+      "start": 16.24,
+      "end": 16.62
+    },
+    {
+      "word": "teaches",
+      "start": 16.62,
+      "end": 16.92
+    },
+    {
+      "word": "bad",
+      "start": 16.92,
+      "end": 17.18
+    },
+    {
+      "word": "habits,",
+      "start": 17.18,
+      "end": 17.6
+    },
+    {
+      "word": "and",
+      "start": 17.78,
+      "end": 18.14
+    },
+    {
+      "word": "repeated",
+      "start": 18.14,
+      "end": 18.36
+    },
+    {
+      "word": "examples",
+      "start": 18.36,
+      "end": 18.76
+    },
+    {
+      "word": "can",
+      "start": 18.76,
+      "end": 19.08
+    },
+    {
+      "word": "lead",
+      "start": 19.08,
+      "end": 19.26
+    },
+    {
+      "word": "to",
+      "start": 19.26,
+      "end": 19.38
+    },
+    {
+      "word": "verbatim",
+      "start": 19.38,
+      "end": 19.84
+    },
+    {
+      "word": "memorization.",
+      "start": 19.84,
+      "end": 20.32
+    },
+    {
+      "word": "Data",
+      "start": 20.96,
+      "end": 21.34
+    },
+    {
+      "word": "pipelines",
+      "start": 21.34,
+      "end": 21.64
+    },
+    {
+      "word": "even",
+      "start": 21.64,
+      "end": 22.0
+    },
+    {
+      "word": "use",
+      "start": 22.0,
+      "end": 22.2
+    },
+    {
+      "word": "small",
+      "start": 22.2,
+      "end": 22.42
+    },
+    {
+      "word": "language",
+      "start": 22.42,
+      "end": 22.76
+    },
+    {
+      "word": "models",
+      "start": 22.76,
+      "end": 23.02
+    },
+    {
+      "word": "as",
+      "start": 23.02,
+      "end": 23.32
+    },
+    {
+      "word": "quality",
+      "start": 23.32,
+      "end": 23.54
+    },
+    {
+      "word": "judges,",
+      "start": 23.54,
+      "end": 23.88
+    },
+    {
+      "word": "scoring",
+      "start": 24.16,
+      "end": 24.46
+    },
+    {
+      "word": "each",
+      "start": 24.46,
+      "end": 24.72
+    },
+    {
+      "word": "document",
+      "start": 24.72,
+      "end": 25.14
+    },
+    {
+      "word": "for",
+      "start": 25.14,
+      "end": 25.36
+    },
+    {
+      "word": "usefulness,",
+      "start": 25.36,
+      "end": 25.84
+    },
+    {
+      "word": "and",
+      "start": 25.96,
+      "end": 26.24
+    },
+    {
+      "word": "the",
+      "start": 26.24,
+      "end": 26.34
+    },
+    {
+      "word": "final",
+      "start": 26.34,
+      "end": 26.6
+    },
+    {
+      "word": "blend",
+      "start": 26.6,
+      "end": 26.8
+    },
+    {
+      "word": "in",
+      "start": 26.8,
+      "end": 26.92
+    },
+    {
+      "word": "balance",
+      "start": 26.92,
+      "end": 27.14
+    },
+    {
+      "word": "is",
+      "start": 27.14,
+      "end": 27.34
+    },
+    {
+      "word": "quality",
+      "start": 27.34,
+      "end": 27.6
+    },
+    {
+      "word": "with",
+      "start": 27.6,
+      "end": 27.88
+    },
+    {
+      "word": "diversity.",
+      "start": 27.88,
+      "end": 28.22
+    },
+    {
+      "word": "The",
+      "start": 28.72,
+      "end": 29.32
+    },
+    {
+      "word": "largest",
+      "start": 29.32,
+      "end": 29.64
+    },
+    {
+      "word": "Lama3",
+      "start": 29.64,
+      "end": 30.1
+    },
+    {
+      "word": "model",
+      "start": 30.1,
+      "end": 30.4
+    },
+    {
+      "word": "was",
+      "start": 30.4,
+      "end": 30.7
+    },
+    {
+      "word": "pre",
+      "start": 30.7,
+      "end": 30.88
+    },
+    {
+      "word": "-trained",
+      "start": 30.88,
+      "end": 31.24
+    },
+    {
+      "word": "on",
+      "start": 31.24,
+      "end": 31.34
+    },
+    {
+      "word": "about",
+      "start": 31.34,
+      "end": 31.5
+    },
+    {
+      "word": "15",
+      "start": 31.5,
+      "end": 31.86
+    },
+    {
+      "word": ".6",
+      "start": 31.86,
+      "end": 32.44
+    },
+    {
+      "word": "trillion",
+      "start": 32.44,
+      "end": 32.72
+    },
+    {
+      "word": "tokens",
+      "start": 32.72,
+      "end": 33.14
+    },
+    {
+      "word": "using",
+      "start": 33.14,
+      "end": 33.72
+    },
+    {
+      "word": "a",
+      "start": 33.72,
+      "end": 33.9
+    },
+    {
+      "word": "vocabulary",
+      "start": 33.9,
+      "end": 34.26
+    },
+    {
+      "word": "of",
+      "start": 34.26,
+      "end": 34.72
+    },
+    {
+      "word": "roughly",
+      "start": 34.72,
+      "end": 34.9
+    },
+    {
+      "word": "128",
+      "start": 34.9,
+      "end": 35.66
+    },
+    {
+      "word": ",000",
+      "start": 35.66,
+      "end": 36.22
+    },
+    {
+      "word": "tokens",
+      "start": 36.22,
+      "end": 36.52
+    },
+    {
+      "word": "built",
+      "start": 36.52,
+      "end": 36.84
+    },
+    {
+      "word": "from",
+      "start": 36.84,
+      "end": 37.0
+    },
+    {
+      "word": "multilingual",
+      "start": 37.0,
+      "end": 37.48
+    },
+    {
+      "word": "text",
+      "start": 37.48,
+      "end": 37.76
+    },
+    {
+      "word": "and",
+      "start": 37.76,
+      "end": 38.0
+    },
+    {
+      "word": "code.",
+      "start": 38.0,
+      "end": 38.14
+    }
+  ]
+}
