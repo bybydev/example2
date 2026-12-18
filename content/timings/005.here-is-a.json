@@ -1,0 +1,1089 @@
+{
+  "audio": "005.here-is-a.mp3",
+  "paragraph": 5,
+  "text": "Here is a concrete example. Suppose you ship a support assistant that answers questions about refunds. Your dataset is two hundred real tickets, including the messy ones: angry customers, missing order numbers, and policy edge cases. Your task is to answer with a correct refund decision and a citation to policy. Your grader checks the decision against a label, and checks that a source is attached. Your threshold might be ninety five percent correct, with zero wrong approvals. Now the eval is specific. It can fail for a reason you understand, and pass for evidence you can defend.",
+  "transcript": "Here is a concrete example. Suppose you ship a support assistant that answers questions about refunds. Your dataset is 200 real tickets, including the messy ones, angry customers, missing order numbers, and policy edge cases. Your task is to answer with a correct refund decision and a citation to policy. Your grader checks the decision against a label and checks that a source is attached. Your threshold might be 95% correct with zero wrong approvals. Now, the eval is specific. It can fail for a reason you understand and pass for evidence you can defend.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 0
+    }
+  ],
+  "duration": 30.48,
+  "failed_words": 0,
+  "failures": [],
+  "extra_heard": [],
+  "words": [
+    {
+      "word": "Here",
+      "start": 0.0,
+      "end": 0.32,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 0.32,
+      "end": 0.54,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 0.54,
+      "end": 0.64,
+      "match": "exact"
+    },
+    {
+      "word": "concrete",
+      "start": 0.64,
+      "end": 0.88,
+      "match": "exact"
+    },
+    {
+      "word": "example.",
+      "start": 0.88,
+      "end": 1.2,
+      "match": "exact"
+    },
+    {
+      "word": "Suppose",
+      "start": 1.72,
+      "end": 2.28,
+      "match": "exact"
+    },
+    {
+      "word": "you",
+      "start": 2.28,
+      "end": 2.56,
+      "match": "exact"
+    },
+    {
+      "word": "ship",
+      "start": 2.56,
+      "end": 2.74,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 2.74,
+      "end": 2.86,
+      "match": "exact"
+    },
+    {
+      "word": "support",
+      "start": 2.86,
+      "end": 3.06,
+      "match": "exact"
+    },
+    {
+      "word": "assistant",
+      "start": 3.06,
+      "end": 3.38,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 3.38,
+      "end": 3.74,
+      "match": "exact"
+    },
+    {
+      "word": "answers",
+      "start": 3.74,
+      "end": 4.02,
+      "match": "exact"
+    },
+    {
+      "word": "questions",
+      "start": 4.02,
+      "end": 4.22,
+      "match": "exact"
+    },
+    {
+      "word": "about",
+      "start": 4.22,
+      "end": 4.64,
+      "match": "exact"
+    },
+    {
+      "word": "refunds.",
+      "start": 4.64,
+      "end": 5.24,
+      "match": "exact"
+    },
+    {
+      "word": "Your",
+      "start": 5.24,
+      "end": 5.64,
+      "match": "exact"
+    },
+    {
+      "word": "dataset",
+      "start": 5.64,
+      "end": 5.9,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 5.9,
+      "end": 6.28,
+      "match": "exact"
+    },
+    {
+      "word": "two",
+      "start": 6.28,
+      "end": 6.315,
+      "match": "exact"
+    },
+    {
+      "word": "hundred",
+      "start": 6.315,
+      "end": 6.56,
+      "match": "exact"
+    },
+    {
+      "word": "real",
+      "start": 6.56,
+      "end": 7.0,
+      "match": "exact"
+    },
+    {
+      "word": "tickets,",
+      "start": 7.0,
+      "end": 7.34,
+      "match": "exact"
+    },
+    {
+      "word": "including",
+      "start": 7.56,
+      "end": 8.0,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 8.0,
+      "end": 8.26,
+      "match": "exact"
+    },
+    {
+      "word": "messy",
+      "start": 8.26,
+      "end": 8.46,
+      "match": "exact"
+    },
+    {
+      "word": "ones:",
+      "start": 8.46,
+      "end": 8.72,
+      "match": "exact"
+    },
+    {
+      "word": "angry",
+      "start": 8.98,
+      "end": 9.38,
+      "match": "exact"
+    },
+    {
+      "word": "customers,",
+      "start": 9.38,
+      "end": 9.82,
+      "match": "exact"
+    },
+    {
+      "word": "missing",
+      "start": 10.12,
+      "end": 10.44,
+      "match": "exact"
+    },
+    {
+      "word": "order",
+      "start": 10.44,
+      "end": 10.68,
+      "match": "exact"
+    },
+    {
+      "word": "numbers,",
+      "start": 10.68,
+      "end": 11.04,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 11.22,
+      "end": 11.4,
+      "match": "exact"
+    },
+    {
+      "word": "policy",
+      "start": 11.4,
+      "end": 11.68,
+      "match": "exact"
+    },
+    {
+      "word": "edge",
+      "start": 11.68,
+      "end": 11.92,
+      "match": "exact"
+    },
+    {
+      "word": "cases.",
+      "start": 11.92,
+      "end": 12.24,
+      "match": "exact"
+    },
+    {
+      "word": "Your",
+      "start": 12.56,
+      "end": 12.94,
+      "match": "exact"
+    },
+    {
+      "word": "task",
+      "start": 12.94,
+      "end": 13.2,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 13.2,
+      "end": 13.46,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 13.46,
+      "end": 13.54,
+      "match": "exact"
+    },
+    {
+      "word": "answer",
+      "start": 13.54,
+      "end": 13.84,
+      "match": "exact"
+    },
+    {
+      "word": "with",
+      "start": 13.84,
+      "end": 14.0,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 14.0,
+      "end": 14.06,
+      "match": "exact"
+    },
+    {
+      "word": "correct",
+      "start": 14.06,
+      "end": 14.3,
+      "match": "exact"
+    },
+    {
+      "word": "refund",
+      "start": 14.3,
+      "end": 14.62,
+      "match": "exact"
+    },
+    {
+      "word": "decision",
+      "start": 14.62,
+      "end": 14.9,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 14.9,
+      "end": 15.3,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 15.3,
+      "end": 15.42,
+      "match": "exact"
+    },
+    {
+      "word": "citation",
+      "start": 15.42,
+      "end": 15.7,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 15.7,
+      "end": 15.96,
+      "match": "exact"
+    },
+    {
+      "word": "policy.",
+      "start": 15.96,
+      "end": 16.18,
+      "match": "exact"
+    },
+    {
+      "word": "Your",
+      "start": 16.5,
+      "end": 17.0,
+      "match": "exact"
+    },
+    {
+      "word": "grader",
+      "start": 17.0,
+      "end": 17.36,
+      "match": "exact"
+    },
+    {
+      "word": "checks",
+      "start": 17.36,
+      "end": 17.58,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 17.58,
+      "end": 17.78,
+      "match": "exact"
+    },
+    {
+      "word": "decision",
+      "start": 17.78,
+      "end": 18.02,
+      "match": "exact"
+    },
+    {
+      "word": "against",
+      "start": 18.02,
+      "end": 18.34,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 18.34,
+      "end": 18.54,
+      "match": "exact"
+    },
+    {
+      "word": "label,",
+      "start": 18.54,
+      "end": 18.78,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 18.78,
+      "end": 19.16,
+      "match": "exact"
+    },
+    {
+      "word": "checks",
+      "start": 19.16,
+      "end": 19.4,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 19.4,
+      "end": 19.6,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 19.6,
+      "end": 19.64,
+      "match": "exact"
+    },
+    {
+      "word": "source",
+      "start": 19.64,
+      "end": 19.8,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 19.8,
+      "end": 19.96,
+      "match": "exact"
+    },
+    {
+      "word": "attached.",
+      "start": 19.96,
+      "end": 20.18,
+      "match": "exact"
+    },
+    {
+      "word": "Your",
+      "start": 20.52,
+      "end": 20.96,
+      "match": "exact"
+    },
+    {
+      "word": "threshold",
+      "start": 20.96,
+      "end": 21.28,
+      "match": "exact"
+    },
+    {
+      "word": "might",
+      "start": 21.28,
+      "end": 21.52,
+      "match": "exact"
+    },
+    {
+      "word": "be",
+      "start": 21.52,
+      "end": 21.72,
+      "match": "exact"
+    },
+    {
+      "word": "ninety",
+      "start": 21.72,
+      "end": 21.907,
+      "match": "exact"
+    },
+    {
+      "word": "five",
+      "start": 21.907,
+      "end": 22.0,
+      "match": "exact"
+    },
+    {
+      "word": "percent",
+      "start": 22.0,
+      "end": 22.34,
+      "match": "exact"
+    },
+    {
+      "word": "correct,",
+      "start": 22.34,
+      "end": 22.68,
+      "match": "exact"
+    },
+    {
+      "word": "with",
+      "start": 22.68,
+      "end": 23.14,
+      "match": "exact"
+    },
+    {
+      "word": "zero",
+      "start": 23.14,
+      "end": 23.4,
+      "match": "exact"
+    },
+    {
+      "word": "wrong",
+      "start": 23.4,
+      "end": 23.72,
+      "match": "exact"
+    },
+    {
+      "word": "approvals.",
+      "start": 23.72,
+      "end": 24.18,
+      "match": "exact"
+    },
+    {
+      "word": "Now",
+      "start": 24.48,
+      "end": 25.04,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 25.12,
+      "end": 25.28,
+      "match": "exact"
+    },
+    {
+      "word": "eval",
+      "start": 25.28,
+      "end": 25.6,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 25.6,
+      "end": 25.76,
+      "match": "exact"
+    },
+    {
+      "word": "specific.",
+      "start": 25.76,
+      "end": 26.08,
+      "match": "exact"
+    },
+    {
+      "word": "It",
+      "start": 26.08,
+      "end": 26.8,
+      "match": "exact"
+    },
+    {
+      "word": "can",
+      "start": 26.8,
+      "end": 26.96,
+      "match": "exact"
+    },
+    {
+      "word": "fail",
+      "start": 26.96,
+      "end": 27.24,
+      "match": "exact"
+    },
+    {
+      "word": "for",
+      "start": 27.24,
+      "end": 27.42,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 27.42,
+      "end": 27.54,
+      "match": "exact"
+    },
+    {
+      "word": "reason",
+      "start": 27.54,
+      "end": 27.78,
+      "match": "exact"
+    },
+    {
+      "word": "you",
+      "start": 27.78,
+      "end": 27.92,
+      "match": "exact"
+    },
+    {
+      "word": "understand,",
+      "start": 27.92,
+      "end": 28.26,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 28.26,
+      "end": 28.8,
+      "match": "exact"
+    },
+    {
+      "word": "pass",
+      "start": 28.8,
+      "end": 29.02,
+      "match": "exact"
+    },
+    {
+      "word": "for",
+      "start": 29.02,
+      "end": 29.24,
+      "match": "exact"
+    },
+    {
+      "word": "evidence",
+      "start": 29.24,
+      "end": 29.48,
+      "match": "exact"
+    },
+    {
+      "word": "you",
+      "start": 29.48,
+      "end": 29.72,
+      "match": "exact"
+    },
+    {
+      "word": "can",
+      "start": 29.72,
+      "end": 29.8,
+      "match": "exact"
+    },
+    {
+      "word": "defend.",
+      "start": 29.8,
+      "end": 30.02,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "Here",
+      "start": 0.0,
+      "end": 0.32
+    },
+    {
+      "word": "is",
+      "start": 0.32,
+      "end": 0.54
+    },
+    {
+      "word": "a",
+      "start": 0.54,
+      "end": 0.64
+    },
+    {
+      "word": "concrete",
+      "start": 0.64,
+      "end": 0.88
+    },
+    {
+      "word": "example.",
+      "start": 0.88,
+      "end": 1.2
+    },
+    {
+      "word": "Suppose",
+      "start": 1.72,
+      "end": 2.28
+    },
+    {
+      "word": "you",
+      "start": 2.28,
+      "end": 2.56
+    },
+    {
+      "word": "ship",
+      "start": 2.56,
+      "end": 2.74
+    },
+    {
+      "word": "a",
+      "start": 2.74,
+      "end": 2.86
+    },
+    {
+      "word": "support",
+      "start": 2.86,
+      "end": 3.06
+    },
+    {
+      "word": "assistant",
+      "start": 3.06,
+      "end": 3.38
+    },
+    {
+      "word": "that",
+      "start": 3.38,
+      "end": 3.74
+    },
+    {
+      "word": "answers",
+      "start": 3.74,
+      "end": 4.02
+    },
+    {
+      "word": "questions",
+      "start": 4.02,
+      "end": 4.22
+    },
+    {
+      "word": "about",
+      "start": 4.22,
+      "end": 4.64
+    },
+    {
+      "word": "refunds.",
+      "start": 4.64,
+      "end": 5.24
+    },
+    {
+      "word": "Your",
+      "start": 5.24,
+      "end": 5.64
+    },
+    {
+      "word": "dataset",
+      "start": 5.64,
+      "end": 5.9
+    },
+    {
+      "word": "is",
+      "start": 5.9,
+      "end": 6.28
+    },
+    {
+      "word": "200",
+      "start": 6.28,
+      "end": 6.56
+    },
+    {
+      "word": "real",
+      "start": 6.56,
+      "end": 7.0
+    },
+    {
+      "word": "tickets,",
+      "start": 7.0,
+      "end": 7.34
+    },
+    {
+      "word": "including",
+      "start": 7.56,
+      "end": 8.0
+    },
+    {
+      "word": "the",
+      "start": 8.0,
+      "end": 8.26
+    },
+    {
+      "word": "messy",
+      "start": 8.26,
+      "end": 8.46
+    },
+    {
+      "word": "ones,",
+      "start": 8.46,
+      "end": 8.72
+    },
+    {
+      "word": "angry",
+      "start": 8.98,
+      "end": 9.38
+    },
+    {
+      "word": "customers,",
+      "start": 9.38,
+      "end": 9.82
+    },
+    {
+      "word": "missing",
+      "start": 10.12,
+      "end": 10.44
+    },
+    {
+      "word": "order",
+      "start": 10.44,
+      "end": 10.68
+    },
+    {
+      "word": "numbers,",
+      "start": 10.68,
+      "end": 11.04
+    },
+    {
+      "word": "and",
+      "start": 11.22,
+      "end": 11.4
+    },
+    {
+      "word": "policy",
+      "start": 11.4,
+      "end": 11.68
+    },
+    {
+      "word": "edge",
+      "start": 11.68,
+      "end": 11.92
+    },
+    {
+      "word": "cases.",
+      "start": 11.92,
+      "end": 12.24
+    },
+    {
+      "word": "Your",
+      "start": 12.56,
+      "end": 12.94
+    },
+    {
+      "word": "task",
+      "start": 12.94,
+      "end": 13.2
+    },
+    {
+      "word": "is",
+      "start": 13.2,
+      "end": 13.46
+    },
+    {
+      "word": "to",
+      "start": 13.46,
+      "end": 13.54
+    },
+    {
+      "word": "answer",
+      "start": 13.54,
+      "end": 13.84
+    },
+    {
+      "word": "with",
+      "start": 13.84,
+      "end": 14.0
+    },
+    {
+      "word": "a",
+      "start": 14.0,
+      "end": 14.06
+    },
+    {
+      "word": "correct",
+      "start": 14.06,
+      "end": 14.3
+    },
+    {
+      "word": "refund",
+      "start": 14.3,
+      "end": 14.62
+    },
+    {
+      "word": "decision",
+      "start": 14.62,
+      "end": 14.9
+    },
+    {
+      "word": "and",
+      "start": 14.9,
+      "end": 15.3
+    },
+    {
+      "word": "a",
+      "start": 15.3,
+      "end": 15.42
+    },
+    {
+      "word": "citation",
+      "start": 15.42,
+      "end": 15.7
+    },
+    {
+      "word": "to",
+      "start": 15.7,
+      "end": 15.96
+    },
+    {
+      "word": "policy.",
+      "start": 15.96,
+      "end": 16.18
+    },
+    {
+      "word": "Your",
+      "start": 16.5,
+      "end": 17.0
+    },
+    {
+      "word": "grader",
+      "start": 17.0,
+      "end": 17.36
+    },
+    {
+      "word": "checks",
+      "start": 17.36,
+      "end": 17.58
+    },
+    {
+      "word": "the",
+      "start": 17.58,
+      "end": 17.78
+    },
+    {
+      "word": "decision",
+      "start": 17.78,
+      "end": 18.02
+    },
+    {
+      "word": "against",
+      "start": 18.02,
+      "end": 18.34
+    },
+    {
+      "word": "a",
+      "start": 18.34,
+      "end": 18.54
+    },
+    {
+      "word": "label",
+      "start": 18.54,
+      "end": 18.78
+    },
+    {
+      "word": "and",
+      "start": 18.78,
+      "end": 19.16
+    },
+    {
+      "word": "checks",
+      "start": 19.16,
+      "end": 19.4
+    },
+    {
+      "word": "that",
+      "start": 19.4,
+      "end": 19.6
+    },
+    {
+      "word": "a",
+      "start": 19.6,
+      "end": 19.64
+    },
+    {
+      "word": "source",
+      "start": 19.64,
+      "end": 19.8
+    },
+    {
+      "word": "is",
+      "start": 19.8,
+      "end": 19.96
+    },
+    {
+      "word": "attached.",
+      "start": 19.96,
+      "end": 20.18
+    },
+    {
+      "word": "Your",
+      "start": 20.52,
+      "end": 20.96
+    },
+    {
+      "word": "threshold",
+      "start": 20.96,
+      "end": 21.28
+    },
+    {
+      "word": "might",
+      "start": 21.28,
+      "end": 21.52
+    },
+    {
+      "word": "be",
+      "start": 21.52,
+      "end": 21.72
+    },
+    {
+      "word": "95",
+      "start": 21.72,
+      "end": 22.0
+    },
+    {
+      "word": "%",
+      "start": 22.0,
+      "end": 22.34
+    },
+    {
+      "word": "correct",
+      "start": 22.34,
+      "end": 22.68
+    },
+    {
+      "word": "with",
+      "start": 22.68,
+      "end": 23.14
+    },
+    {
+      "word": "zero",
+      "start": 23.14,
+      "end": 23.4
+    },
+    {
+      "word": "wrong",
+      "start": 23.4,
+      "end": 23.72
+    },
+    {
+      "word": "approvals.",
+      "start": 23.72,
+      "end": 24.18
+    },
+    {
+      "word": "Now,",
+      "start": 24.48,
+      "end": 25.04
+    },
+    {
+      "word": "the",
+      "start": 25.12,
+      "end": 25.28
+    },
+    {
+      "word": "eval",
+      "start": 25.28,
+      "end": 25.6
+    },
+    {
+      "word": "is",
+      "start": 25.6,
+      "end": 25.76
+    },
+    {
+      "word": "specific.",
+      "start": 25.76,
+      "end": 26.08
+    },
+    {
+      "word": "It",
+      "start": 26.08,
+      "end": 26.8
+    },
+    {
+      "word": "can",
+      "start": 26.8,
+      "end": 26.96
+    },
+    {
+      "word": "fail",
+      "start": 26.96,
+      "end": 27.24
+    },
+    {
+      "word": "for",
+      "start": 27.24,
+      "end": 27.42
+    },
+    {
+      "word": "a",
+      "start": 27.42,
+      "end": 27.54
+    },
+    {
+      "word": "reason",
+      "start": 27.54,
+      "end": 27.78
+    },
+    {
+      "word": "you",
+      "start": 27.78,
+      "end": 27.92
+    },
+    {
+      "word": "understand",
+      "start": 27.92,
+      "end": 28.26
+    },
+    {
+      "word": "and",
+      "start": 28.26,
+      "end": 28.8
+    },
+    {
+      "word": "pass",
+      "start": 28.8,
+      "end": 29.02
+    },
+    {
+      "word": "for",
+      "start": 29.02,
+      "end": 29.24
+    },
+    {
+      "word": "evidence",
+      "start": 29.24,
+      "end": 29.48
+    },
+    {
+      "word": "you",
+      "start": 29.48,
+      "end": 29.72
+    },
+    {
+      "word": "can",
+      "start": 29.72,
+      "end": 29.8
+    },
+    {
+      "word": "defend.",
+      "start": 29.8,
+      "end": 30.02
+    }
+  ]
+}

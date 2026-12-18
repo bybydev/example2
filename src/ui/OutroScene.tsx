@@ -5,7 +5,7 @@ import { Sfx } from "../lib/audio";
 import type { ClipInfo } from "../lib/timeline";
 import { TOKENS } from "../theme/tokens";
 import { SPOKIO_BRAND } from "./BrandSting";
-import { clipRange, cueFrame, fadeIn, sceneWindow, slideUpStyle, springAt } from "./motion";
+import { clipRange, cueFrame, sceneWindow, slideUpStyle, springAt } from "./motion";
 import { SceneBeat } from "./primitives";
 
 export type OutroSceneProps = {
@@ -60,7 +60,7 @@ export const OutroScene: React.FC<OutroSceneProps> = ({
   likeWord = "like",
   subscribeWord = "subscribe",
   commentWord = "comment",
-  signoffWord = "next",
+  signoffWord = "thanks",
   headline = "Thanks for watching!",
   signoff = "See you in the next one!",
   showEndScreenGuides = false,
@@ -96,7 +96,7 @@ export const OutroScene: React.FC<OutroSceneProps> = ({
   const c3 = Math.max(c2 + 14, commentCue);
 
   const window = sceneWindow(frame, enterFrame, beat.end, { keepAtEnd: true });
-  const signoffOpacity = fadeIn(frame, signoffCue, 12);
+  const signoffStyle = slideUpStyle(frame, fps, signoffCue, 14);
 
   // Button states
   const liked = frame >= c1;
@@ -272,7 +272,7 @@ export const OutroScene: React.FC<OutroSceneProps> = ({
                   fontSize: 42,
                   fontWeight: 700,
                   color: SPOKIO_BRAND.mustard,
-                  opacity: 0.35 + signoffOpacity * 0.65,
+                  ...signoffStyle,
                 }}
               >
                 {signoff}

@@ -5,43 +5,95 @@
   "fps": 30,
   "width": 1920,
   "height": 1080,
-  "totalFrames": 734,
-  "totalSeconds": 24.467,
+  "totalFrames": 8984,
+  "totalSeconds": 299.467,
   "chapters": [
     {
       "id": "01-hook",
       "compositionId": "Chapter01Hook",
       "title": "Hook",
       "startFrame": 0,
-      "durationInFrames": 210,
+      "durationInFrames": 914,
       "startSeconds": 0.0,
-      "durationSeconds": 7.0,
+      "durationSeconds": 30.467,
       "paragraphs": [
         1
       ]
     },
     {
-      "id": "02-main-point",
-      "compositionId": "Chapter02MainPoint",
-      "title": "Main Point",
-      "startFrame": 210,
-      "durationInFrames": 299,
-      "startSeconds": 7.0,
-      "durationSeconds": 9.967,
+      "id": "02-benchmarks",
+      "compositionId": "Chapter02Benchmarks",
+      "title": "Benchmarks vs Evals",
+      "startFrame": 914,
+      "durationInFrames": 1784,
+      "startSeconds": 30.467,
+      "durationSeconds": 59.467,
       "paragraphs": [
-        2
+        2,
+        3
       ]
     },
     {
-      "id": "03-outro",
-      "compositionId": "Chapter03Outro",
-      "title": "Outro",
-      "startFrame": 509,
-      "durationInFrames": 225,
-      "startSeconds": 16.967,
-      "durationSeconds": 7.5,
+      "id": "03-anatomy",
+      "compositionId": "Chapter03Anatomy",
+      "title": "Anatomy of an Eval",
+      "startFrame": 2698,
+      "durationInFrames": 1843,
+      "startSeconds": 89.933,
+      "durationSeconds": 61.433,
       "paragraphs": [
-        3
+        4,
+        5
+      ]
+    },
+    {
+      "id": "04-graders",
+      "compositionId": "Chapter04Graders",
+      "title": "Graders & Judges",
+      "startFrame": 4541,
+      "durationInFrames": 1753,
+      "startSeconds": 151.367,
+      "durationSeconds": 58.433,
+      "paragraphs": [
+        6,
+        7
+      ]
+    },
+    {
+      "id": "05-production",
+      "compositionId": "Chapter05Production",
+      "title": "Evals in Production",
+      "startFrame": 6294,
+      "durationInFrames": 1655,
+      "startSeconds": 209.8,
+      "durationSeconds": 55.167,
+      "paragraphs": [
+        8,
+        9
+      ]
+    },
+    {
+      "id": "06-recap",
+      "compositionId": "Chapter06Recap",
+      "title": "Recap",
+      "startFrame": 7949,
+      "durationInFrames": 750,
+      "startSeconds": 264.967,
+      "durationSeconds": 25.0,
+      "paragraphs": [
+        10
+      ]
+    },
+    {
+      "id": "07-outro",
+      "compositionId": "Chapter07Outro",
+      "title": "Outro",
+      "startFrame": 8699,
+      "durationInFrames": 285,
+      "startSeconds": 289.967,
+      "durationSeconds": 9.5,
+      "paragraphs": [
+        11
       ]
     }
   ],
@@ -50,90 +102,1909 @@
       "paragraph": 1,
       "chapterId": "01-hook",
       "startFrame": 0,
-      "durationInFrames": 162,
+      "durationInFrames": 866,
       "leadFrames": 15,
-      "voiceFrames": 138,
-      "audioFile": "voiceover/001.welcome-to-this.mp3",
+      "voiceFrames": 842,
+      "audioFile": "voiceover/001.on-november-30.mp3",
       "timingSource": "whisper",
-      "text": "Welcome to this video. Replace this hook paragraph with your real opening narration.",
+      "text": "On November 30, 2026, OpenAI shut down its Evals platform. The company that helped popularize evals told developers to move them into code. That is not the end of evals. It is the moment evals stop being a dashboard, and become part of your release process. Here is the distinction that matters. A benchmark tells you how a model scores on someone else's test. An eval tells you whether your product works. In this video, we build the second one: a small, honest eval suite you can trust.",
       "words": [
         {
-          "w": "Welcome",
+          "w": "On",
           "s": 15,
-          "e": 26
+          "e": 22
         },
         {
-          "w": "to",
-          "s": 26,
-          "e": 31
+          "w": "November",
+          "s": 22,
+          "e": 29
         },
         {
-          "w": "this",
-          "s": 31,
-          "e": 34
+          "w": "30,",
+          "s": 29,
+          "e": 49
         },
         {
-          "w": "video.",
-          "s": 34,
-          "e": 41
+          "w": "2026,",
+          "s": 49,
+          "e": 71
         },
         {
-          "w": "Replace",
-          "s": 59,
-          "e": 73
-        },
-        {
-          "w": "this",
-          "s": 73,
-          "e": 77
-        },
-        {
-          "w": "hook",
-          "s": 77,
-          "e": 82
-        },
-        {
-          "w": "paragraph",
-          "s": 82,
-          "e": 92
-        },
-        {
-          "w": "with",
-          "s": 92,
+          "w": "OpenAI",
+          "s": 83,
           "e": 104
         },
         {
-          "w": "your",
+          "w": "shut",
           "s": 104,
-          "e": 109
-        },
-        {
-          "w": "real",
-          "s": 109,
           "e": 116
         },
         {
-          "w": "opening",
+          "w": "down",
           "s": 116,
-          "e": 126
+          "e": 125
         },
         {
-          "w": "narration.",
-          "s": 126,
-          "e": 136
+          "w": "its",
+          "s": 125,
+          "e": 131
+        },
+        {
+          "w": "Evals",
+          "s": 131,
+          "e": 142
+        },
+        {
+          "w": "platform.",
+          "s": 142,
+          "e": 150
+        },
+        {
+          "w": "The",
+          "s": 162,
+          "e": 178
+        },
+        {
+          "w": "company",
+          "s": 178,
+          "e": 188
+        },
+        {
+          "w": "that",
+          "s": 188,
+          "e": 193
+        },
+        {
+          "w": "helped",
+          "s": 193,
+          "e": 198
+        },
+        {
+          "w": "popularize",
+          "s": 198,
+          "e": 218
+        },
+        {
+          "w": "evals",
+          "s": 218,
+          "e": 230
+        },
+        {
+          "w": "told",
+          "s": 230,
+          "e": 238
+        },
+        {
+          "w": "developers",
+          "s": 238,
+          "e": 252
+        },
+        {
+          "w": "to",
+          "s": 252,
+          "e": 262
+        },
+        {
+          "w": "move",
+          "s": 262,
+          "e": 268
+        },
+        {
+          "w": "them",
+          "s": 268,
+          "e": 272
+        },
+        {
+          "w": "into",
+          "s": 272,
+          "e": 277
+        },
+        {
+          "w": "code.",
+          "s": 277,
+          "e": 286
+        },
+        {
+          "w": "That",
+          "s": 298,
+          "e": 313
+        },
+        {
+          "w": "is",
+          "s": 313,
+          "e": 317
+        },
+        {
+          "w": "not",
+          "s": 317,
+          "e": 322
+        },
+        {
+          "w": "the",
+          "s": 322,
+          "e": 326
+        },
+        {
+          "w": "end",
+          "s": 326,
+          "e": 331
+        },
+        {
+          "w": "of",
+          "s": 331,
+          "e": 335
+        },
+        {
+          "w": "evals.",
+          "s": 335,
+          "e": 347
+        },
+        {
+          "w": "It",
+          "s": 350,
+          "e": 362
+        },
+        {
+          "w": "is",
+          "s": 362,
+          "e": 365
+        },
+        {
+          "w": "the",
+          "s": 365,
+          "e": 368
+        },
+        {
+          "w": "moment",
+          "s": 368,
+          "e": 375
+        },
+        {
+          "w": "evals",
+          "s": 375,
+          "e": 388
+        },
+        {
+          "w": "stop",
+          "s": 388,
+          "e": 394
+        },
+        {
+          "w": "being",
+          "s": 394,
+          "e": 402
+        },
+        {
+          "w": "a",
+          "s": 402,
+          "e": 407
+        },
+        {
+          "w": "dashboard,",
+          "s": 407,
+          "e": 417
+        },
+        {
+          "w": "and",
+          "s": 417,
+          "e": 431
+        },
+        {
+          "w": "become",
+          "s": 431,
+          "e": 437
+        },
+        {
+          "w": "part",
+          "s": 437,
+          "e": 446
+        },
+        {
+          "w": "of",
+          "s": 446,
+          "e": 452
+        },
+        {
+          "w": "your",
+          "s": 452,
+          "e": 456
+        },
+        {
+          "w": "release",
+          "s": 456,
+          "e": 463
+        },
+        {
+          "w": "process.",
+          "s": 463,
+          "e": 473
+        },
+        {
+          "w": "Here",
+          "s": 487,
+          "e": 497
+        },
+        {
+          "w": "is",
+          "s": 497,
+          "e": 504
+        },
+        {
+          "w": "the",
+          "s": 504,
+          "e": 508
+        },
+        {
+          "w": "distinction",
+          "s": 508,
+          "e": 517
+        },
+        {
+          "w": "that",
+          "s": 517,
+          "e": 526
+        },
+        {
+          "w": "matters.",
+          "s": 526,
+          "e": 535
+        },
+        {
+          "w": "A",
+          "s": 544,
+          "e": 555
+        },
+        {
+          "w": "benchmark",
+          "s": 555,
+          "e": 563
+        },
+        {
+          "w": "tells",
+          "s": 563,
+          "e": 572
+        },
+        {
+          "w": "you",
+          "s": 572,
+          "e": 579
+        },
+        {
+          "w": "how",
+          "s": 579,
+          "e": 583
+        },
+        {
+          "w": "a",
+          "s": 583,
+          "e": 587
+        },
+        {
+          "w": "model",
+          "s": 587,
+          "e": 593
+        },
+        {
+          "w": "scores",
+          "s": 593,
+          "e": 599
+        },
+        {
+          "w": "on",
+          "s": 599,
+          "e": 609
+        },
+        {
+          "w": "someone",
+          "s": 609,
+          "e": 616
+        },
+        {
+          "w": "else's",
+          "s": 616,
+          "e": 625
+        },
+        {
+          "w": "test.",
+          "s": 625,
+          "e": 634
+        },
+        {
+          "w": "An",
+          "s": 641,
+          "e": 655
+        },
+        {
+          "w": "eval",
+          "s": 655,
+          "e": 664
+        },
+        {
+          "w": "tells",
+          "s": 664,
+          "e": 668
+        },
+        {
+          "w": "you",
+          "s": 668,
+          "e": 676
+        },
+        {
+          "w": "whether",
+          "s": 676,
+          "e": 680
+        },
+        {
+          "w": "your",
+          "s": 680,
+          "e": 686
+        },
+        {
+          "w": "product",
+          "s": 686,
+          "e": 693
+        },
+        {
+          "w": "works.",
+          "s": 693,
+          "e": 703
+        },
+        {
+          "w": "In",
+          "s": 710,
+          "e": 724
+        },
+        {
+          "w": "this",
+          "s": 724,
+          "e": 729
+        },
+        {
+          "w": "video,",
+          "s": 729,
+          "e": 738
+        },
+        {
+          "w": "we",
+          "s": 742,
+          "e": 749
+        },
+        {
+          "w": "build",
+          "s": 749,
+          "e": 755
+        },
+        {
+          "w": "the",
+          "s": 755,
+          "e": 759
+        },
+        {
+          "w": "second",
+          "s": 759,
+          "e": 766
+        },
+        {
+          "w": "one:",
+          "s": 766,
+          "e": 772
+        },
+        {
+          "w": "a",
+          "s": 776,
+          "e": 782
+        },
+        {
+          "w": "small,",
+          "s": 782,
+          "e": 795
+        },
+        {
+          "w": "honest",
+          "s": 795,
+          "e": 808
+        },
+        {
+          "w": "eval",
+          "s": 808,
+          "e": 819
+        },
+        {
+          "w": "suite",
+          "s": 819,
+          "e": 824
+        },
+        {
+          "w": "you",
+          "s": 824,
+          "e": 833
+        },
+        {
+          "w": "can",
+          "s": 833,
+          "e": 836
+        },
+        {
+          "w": "trust.",
+          "s": 836,
+          "e": 843
         }
       ]
     },
     {
       "paragraph": 2,
-      "chapterId": "02-main-point",
-      "startFrame": 210,
-      "durationInFrames": 281,
+      "chapterId": "02-benchmarks",
+      "startFrame": 914,
+      "durationInFrames": 868,
       "leadFrames": 15,
-      "voiceFrames": 257,
-      "audioFile": "voiceover/002.here-is-the.mp3",
+      "voiceFrames": 844,
+      "audioFile": "voiceover/002.public-benchmarks-are.mp3",
       "timingSource": "whisper",
-      "text": "Here is the main point. Split your script into one paragraph per blank line so each paragraph maps to one voiceover clip and one Whisper timing sidecar.",
+      "text": "Public benchmarks are useful, but they answer a narrow question: how does this model compare on a fixed test? The famous ones have been squeezed hard. A multitask knowledge test covers fifty-seven subjects. A graduate level science test is designed to be hard to search. A coding benchmark uses five hundred human-filtered tasks. These are model-selection tools. They are not your release criteria. Worse, a high score can hide the failure your users actually hit, because the benchmark was written before your product existed.",
+      "words": [
+        {
+          "w": "Public",
+          "s": 15,
+          "e": 25
+        },
+        {
+          "w": "benchmarks",
+          "s": 25,
+          "e": 35
+        },
+        {
+          "w": "are",
+          "s": 35,
+          "e": 46
+        },
+        {
+          "w": "useful,",
+          "s": 46,
+          "e": 54
+        },
+        {
+          "w": "but",
+          "s": 59,
+          "e": 67
+        },
+        {
+          "w": "they",
+          "s": 67,
+          "e": 70
+        },
+        {
+          "w": "answer",
+          "s": 70,
+          "e": 79
+        },
+        {
+          "w": "a",
+          "s": 79,
+          "e": 82
+        },
+        {
+          "w": "narrow",
+          "s": 82,
+          "e": 88
+        },
+        {
+          "w": "question:",
+          "s": 88,
+          "e": 99
+        },
+        {
+          "w": "how",
+          "s": 106,
+          "e": 111
+        },
+        {
+          "w": "does",
+          "s": 111,
+          "e": 116
+        },
+        {
+          "w": "this",
+          "s": 116,
+          "e": 121
+        },
+        {
+          "w": "model",
+          "s": 121,
+          "e": 128
+        },
+        {
+          "w": "compare",
+          "s": 128,
+          "e": 138
+        },
+        {
+          "w": "on",
+          "s": 138,
+          "e": 147
+        },
+        {
+          "w": "a",
+          "s": 147,
+          "e": 150
+        },
+        {
+          "w": "fixed",
+          "s": 150,
+          "e": 157
+        },
+        {
+          "w": "test?",
+          "s": 157,
+          "e": 164
+        },
+        {
+          "w": "The",
+          "s": 176,
+          "e": 191
+        },
+        {
+          "w": "famous",
+          "s": 191,
+          "e": 199
+        },
+        {
+          "w": "ones",
+          "s": 199,
+          "e": 206
+        },
+        {
+          "w": "have",
+          "s": 206,
+          "e": 212
+        },
+        {
+          "w": "been",
+          "s": 212,
+          "e": 217
+        },
+        {
+          "w": "squeezed",
+          "s": 217,
+          "e": 224
+        },
+        {
+          "w": "hard.",
+          "s": 224,
+          "e": 234
+        },
+        {
+          "w": "A",
+          "s": 241,
+          "e": 255
+        },
+        {
+          "w": "multitask",
+          "s": 255,
+          "e": 271
+        },
+        {
+          "w": "knowledge",
+          "s": 271,
+          "e": 279
+        },
+        {
+          "w": "test",
+          "s": 279,
+          "e": 287
+        },
+        {
+          "w": "covers",
+          "s": 287,
+          "e": 299
+        },
+        {
+          "w": "fifty-seven",
+          "s": 299,
+          "e": 311
+        },
+        {
+          "w": "subjects.",
+          "s": 311,
+          "e": 328
+        },
+        {
+          "w": "A",
+          "s": 337,
+          "e": 350
+        },
+        {
+          "w": "graduate",
+          "s": 350,
+          "e": 360
+        },
+        {
+          "w": "level",
+          "s": 360,
+          "e": 367
+        },
+        {
+          "w": "science",
+          "s": 367,
+          "e": 374
+        },
+        {
+          "w": "test",
+          "s": 374,
+          "e": 384
+        },
+        {
+          "w": "is",
+          "s": 384,
+          "e": 393
+        },
+        {
+          "w": "designed",
+          "s": 393,
+          "e": 403
+        },
+        {
+          "w": "to",
+          "s": 403,
+          "e": 409
+        },
+        {
+          "w": "be",
+          "s": 409,
+          "e": 411
+        },
+        {
+          "w": "hard",
+          "s": 410,
+          "e": 416
+        },
+        {
+          "w": "to",
+          "s": 416,
+          "e": 419
+        },
+        {
+          "w": "search.",
+          "s": 419,
+          "e": 429
+        },
+        {
+          "w": "A",
+          "s": 434,
+          "e": 444
+        },
+        {
+          "w": "coding",
+          "s": 444,
+          "e": 452
+        },
+        {
+          "w": "benchmark",
+          "s": 452,
+          "e": 460
+        },
+        {
+          "w": "uses",
+          "s": 460,
+          "e": 475
+        },
+        {
+          "w": "five",
+          "s": 475,
+          "e": 477
+        },
+        {
+          "w": "hundred",
+          "s": 477,
+          "e": 492
+        },
+        {
+          "w": "human-filtered",
+          "s": 492,
+          "e": 520
+        },
+        {
+          "w": "tasks.",
+          "s": 520,
+          "e": 529
+        },
+        {
+          "w": "These",
+          "s": 545,
+          "e": 560
+        },
+        {
+          "w": "are",
+          "s": 560,
+          "e": 566
+        },
+        {
+          "w": "model-selection",
+          "s": 566,
+          "e": 583
+        },
+        {
+          "w": "tools.",
+          "s": 583,
+          "e": 597
+        },
+        {
+          "w": "They",
+          "s": 603,
+          "e": 614
+        },
+        {
+          "w": "are",
+          "s": 614,
+          "e": 616
+        },
+        {
+          "w": "not",
+          "s": 616,
+          "e": 621
+        },
+        {
+          "w": "your",
+          "s": 621,
+          "e": 626
+        },
+        {
+          "w": "release",
+          "s": 626,
+          "e": 631
+        },
+        {
+          "w": "criteria.",
+          "s": 631,
+          "e": 640
+        },
+        {
+          "w": "Worse,",
+          "s": 660,
+          "e": 676
+        },
+        {
+          "w": "a",
+          "s": 679,
+          "e": 686
+        },
+        {
+          "w": "high",
+          "s": 686,
+          "e": 691
+        },
+        {
+          "w": "score",
+          "s": 691,
+          "e": 699
+        },
+        {
+          "w": "can",
+          "s": 699,
+          "e": 706
+        },
+        {
+          "w": "hide",
+          "s": 706,
+          "e": 713
+        },
+        {
+          "w": "the",
+          "s": 713,
+          "e": 717
+        },
+        {
+          "w": "failure",
+          "s": 717,
+          "e": 726
+        },
+        {
+          "w": "your",
+          "s": 726,
+          "e": 733
+        },
+        {
+          "w": "users",
+          "s": 733,
+          "e": 742
+        },
+        {
+          "w": "actually",
+          "s": 742,
+          "e": 754
+        },
+        {
+          "w": "hit,",
+          "s": 754,
+          "e": 764
+        },
+        {
+          "w": "because",
+          "s": 766,
+          "e": 777
+        },
+        {
+          "w": "the",
+          "s": 777,
+          "e": 782
+        },
+        {
+          "w": "benchmark",
+          "s": 782,
+          "e": 791
+        },
+        {
+          "w": "was",
+          "s": 791,
+          "e": 799
+        },
+        {
+          "w": "written",
+          "s": 799,
+          "e": 806
+        },
+        {
+          "w": "before",
+          "s": 806,
+          "e": 815
+        },
+        {
+          "w": "your",
+          "s": 815,
+          "e": 823
+        },
+        {
+          "w": "product",
+          "s": 823,
+          "e": 830
+        },
+        {
+          "w": "existed.",
+          "s": 830,
+          "e": 841
+        }
+      ]
+    },
+    {
+      "paragraph": 3,
+      "chapterId": "02-benchmarks",
+      "startFrame": 1782,
+      "durationInFrames": 898,
+      "leadFrames": 15,
+      "voiceFrames": 874,
+      "audioFile": "voiceover/003.and-the-target.mp3",
+      "timingSource": "whisper",
+      "text": "And the target keeps moving. One research group measures how long a task an agent can complete, and that time horizon has doubled roughly every seven months for six years. The tasks that matter are getting longer, more agentic, and more specific to your workflow. No static leaderboard can follow that. Anthropic learned the same lesson the hard way. In a September 2025 postmortem, it admitted its standard evaluations and spot checks did not catch a real quality degradation, because those tests were not sensitive to what users were reporting. The benchmark was green. The product was not.",
+      "words": [
+        {
+          "w": "And",
+          "s": 15,
+          "e": 23
+        },
+        {
+          "w": "the",
+          "s": 23,
+          "e": 26
+        },
+        {
+          "w": "target",
+          "s": 26,
+          "e": 33
+        },
+        {
+          "w": "keeps",
+          "s": 33,
+          "e": 40
+        },
+        {
+          "w": "moving.",
+          "s": 40,
+          "e": 50
+        },
+        {
+          "w": "One",
+          "s": 61,
+          "e": 75
+        },
+        {
+          "w": "research",
+          "s": 75,
+          "e": 83
+        },
+        {
+          "w": "group",
+          "s": 83,
+          "e": 92
+        },
+        {
+          "w": "measures",
+          "s": 92,
+          "e": 100
+        },
+        {
+          "w": "how",
+          "s": 100,
+          "e": 106
+        },
+        {
+          "w": "long",
+          "s": 106,
+          "e": 113
+        },
+        {
+          "w": "a",
+          "s": 113,
+          "e": 117
+        },
+        {
+          "w": "task",
+          "s": 117,
+          "e": 123
+        },
+        {
+          "w": "an",
+          "s": 123,
+          "e": 129
+        },
+        {
+          "w": "agent",
+          "s": 129,
+          "e": 135
+        },
+        {
+          "w": "can",
+          "s": 135,
+          "e": 139
+        },
+        {
+          "w": "complete,",
+          "s": 139,
+          "e": 149
+        },
+        {
+          "w": "and",
+          "s": 155,
+          "e": 165
+        },
+        {
+          "w": "that",
+          "s": 165,
+          "e": 168
+        },
+        {
+          "w": "time",
+          "s": 168,
+          "e": 175
+        },
+        {
+          "w": "horizon",
+          "s": 175,
+          "e": 185
+        },
+        {
+          "w": "has",
+          "s": 185,
+          "e": 190
+        },
+        {
+          "w": "doubled",
+          "s": 190,
+          "e": 197
+        },
+        {
+          "w": "roughly",
+          "s": 197,
+          "e": 205
+        },
+        {
+          "w": "every",
+          "s": 205,
+          "e": 213
+        },
+        {
+          "w": "seven",
+          "s": 213,
+          "e": 221
+        },
+        {
+          "w": "months",
+          "s": 221,
+          "e": 230
+        },
+        {
+          "w": "for",
+          "s": 230,
+          "e": 235
+        },
+        {
+          "w": "six",
+          "s": 235,
+          "e": 241
+        },
+        {
+          "w": "years.",
+          "s": 241,
+          "e": 251
+        },
+        {
+          "w": "The",
+          "s": 258,
+          "e": 271
+        },
+        {
+          "w": "tasks",
+          "s": 271,
+          "e": 281
+        },
+        {
+          "w": "that",
+          "s": 281,
+          "e": 288
+        },
+        {
+          "w": "matter",
+          "s": 288,
+          "e": 297
+        },
+        {
+          "w": "are",
+          "s": 297,
+          "e": 302
+        },
+        {
+          "w": "getting",
+          "s": 302,
+          "e": 306
+        },
+        {
+          "w": "longer,",
+          "s": 306,
+          "e": 318
+        },
+        {
+          "w": "more",
+          "s": 321,
+          "e": 327
+        },
+        {
+          "w": "agentic,",
+          "s": 327,
+          "e": 343
+        },
+        {
+          "w": "and",
+          "s": 343,
+          "e": 347
+        },
+        {
+          "w": "more",
+          "s": 347,
+          "e": 351
+        },
+        {
+          "w": "specific",
+          "s": 351,
+          "e": 362
+        },
+        {
+          "w": "to",
+          "s": 362,
+          "e": 369
+        },
+        {
+          "w": "your",
+          "s": 369,
+          "e": 373
+        },
+        {
+          "w": "workflow.",
+          "s": 373,
+          "e": 380
+        },
+        {
+          "w": "No",
+          "s": 388,
+          "e": 400
+        },
+        {
+          "w": "static",
+          "s": 400,
+          "e": 408
+        },
+        {
+          "w": "leaderboard",
+          "s": 408,
+          "e": 421
+        },
+        {
+          "w": "can",
+          "s": 421,
+          "e": 427
+        },
+        {
+          "w": "follow",
+          "s": 427,
+          "e": 434
+        },
+        {
+          "w": "that.",
+          "s": 434,
+          "e": 440
+        },
+        {
+          "w": "Anthropic",
+          "s": 452,
+          "e": 467
+        },
+        {
+          "w": "learned",
+          "s": 467,
+          "e": 476
+        },
+        {
+          "w": "the",
+          "s": 476,
+          "e": 481
+        },
+        {
+          "w": "same",
+          "s": 481,
+          "e": 485
+        },
+        {
+          "w": "lesson",
+          "s": 485,
+          "e": 493
+        },
+        {
+          "w": "the",
+          "s": 493,
+          "e": 497
+        },
+        {
+          "w": "hard",
+          "s": 497,
+          "e": 502
+        },
+        {
+          "w": "way.",
+          "s": 502,
+          "e": 507
+        },
+        {
+          "w": "In",
+          "s": 524,
+          "e": 534
+        },
+        {
+          "w": "a",
+          "s": 534,
+          "e": 536
+        },
+        {
+          "w": "September",
+          "s": 536,
+          "e": 544
+        },
+        {
+          "w": "2025",
+          "s": 544,
+          "e": 556
+        },
+        {
+          "w": "postmortem,",
+          "s": 556,
+          "e": 586
+        },
+        {
+          "w": "it",
+          "s": 587,
+          "e": 592
+        },
+        {
+          "w": "admitted",
+          "s": 592,
+          "e": 600
+        },
+        {
+          "w": "its",
+          "s": 600,
+          "e": 607
+        },
+        {
+          "w": "standard",
+          "s": 607,
+          "e": 614
+        },
+        {
+          "w": "evaluations",
+          "s": 614,
+          "e": 626
+        },
+        {
+          "w": "and",
+          "s": 626,
+          "e": 643
+        },
+        {
+          "w": "spot",
+          "s": 643,
+          "e": 647
+        },
+        {
+          "w": "checks",
+          "s": 647,
+          "e": 656
+        },
+        {
+          "w": "did",
+          "s": 656,
+          "e": 663
+        },
+        {
+          "w": "not",
+          "s": 663,
+          "e": 668
+        },
+        {
+          "w": "catch",
+          "s": 668,
+          "e": 676
+        },
+        {
+          "w": "a",
+          "s": 676,
+          "e": 679
+        },
+        {
+          "w": "real",
+          "s": 679,
+          "e": 683
+        },
+        {
+          "w": "quality",
+          "s": 683,
+          "e": 692
+        },
+        {
+          "w": "degradation,",
+          "s": 692,
+          "e": 703
+        },
+        {
+          "w": "because",
+          "s": 703,
+          "e": 728
+        },
+        {
+          "w": "those",
+          "s": 728,
+          "e": 736
+        },
+        {
+          "w": "tests",
+          "s": 736,
+          "e": 746
+        },
+        {
+          "w": "were",
+          "s": 746,
+          "e": 752
+        },
+        {
+          "w": "not",
+          "s": 752,
+          "e": 757
+        },
+        {
+          "w": "sensitive",
+          "s": 757,
+          "e": 766
+        },
+        {
+          "w": "to",
+          "s": 766,
+          "e": 773
+        },
+        {
+          "w": "what",
+          "s": 773,
+          "e": 777
+        },
+        {
+          "w": "users",
+          "s": 777,
+          "e": 784
+        },
+        {
+          "w": "were",
+          "s": 784,
+          "e": 791
+        },
+        {
+          "w": "reporting.",
+          "s": 791,
+          "e": 799
+        },
+        {
+          "w": "The",
+          "s": 808,
+          "e": 822
+        },
+        {
+          "w": "benchmark",
+          "s": 822,
+          "e": 829
+        },
+        {
+          "w": "was",
+          "s": 829,
+          "e": 836
+        },
+        {
+          "w": "green.",
+          "s": 836,
+          "e": 843
+        },
+        {
+          "w": "The",
+          "s": 848,
+          "e": 862
+        },
+        {
+          "w": "product",
+          "s": 862,
+          "e": 871
+        },
+        {
+          "w": "was",
+          "s": 871,
+          "e": 877
+        },
+        {
+          "w": "not.",
+          "s": 877,
+          "e": 881
+        }
+      ]
+    },
+    {
+      "paragraph": 4,
+      "chapterId": "03-anatomy",
+      "startFrame": 2698,
+      "durationInFrames": 886,
+      "leadFrames": 15,
+      "voiceFrames": 862,
+      "audioFile": "voiceover/004.so-what-is.mp3",
+      "timingSource": "whisper",
+      "text": "So what is an eval? Think of it as a tiny experiment with four parts. First, a dataset: real inputs, drawn from the traffic you actually serve. Second, a task: the exact thing your system must do with each input. Third, a grader: the rule that decides whether the output passed. Fourth, a threshold: the score that separates ship from stop. That is it. You do not need a platform. A folder of cases, a script, and a number can be an eval. Plumbing is not the hard part. Choosing cases that represent the failures you care about is.",
+      "words": [
+        {
+          "w": "So",
+          "s": 15,
+          "e": 25
+        },
+        {
+          "w": "what",
+          "s": 26,
+          "e": 34
+        },
+        {
+          "w": "is",
+          "s": 34,
+          "e": 38
+        },
+        {
+          "w": "an",
+          "s": 38,
+          "e": 43
+        },
+        {
+          "w": "eval?",
+          "s": 43,
+          "e": 50
+        },
+        {
+          "w": "Think",
+          "s": 58,
+          "e": 71
+        },
+        {
+          "w": "of",
+          "s": 71,
+          "e": 74
+        },
+        {
+          "w": "it",
+          "s": 74,
+          "e": 77
+        },
+        {
+          "w": "as",
+          "s": 77,
+          "e": 82
+        },
+        {
+          "w": "a",
+          "s": 82,
+          "e": 85
+        },
+        {
+          "w": "tiny",
+          "s": 85,
+          "e": 91
+        },
+        {
+          "w": "experiment",
+          "s": 91,
+          "e": 104
+        },
+        {
+          "w": "with",
+          "s": 104,
+          "e": 115
+        },
+        {
+          "w": "four",
+          "s": 115,
+          "e": 119
+        },
+        {
+          "w": "parts.",
+          "s": 119,
+          "e": 130
+        },
+        {
+          "w": "First,",
+          "s": 142,
+          "e": 155
+        },
+        {
+          "w": "a",
+          "s": 160,
+          "e": 164
+        },
+        {
+          "w": "dataset:",
+          "s": 164,
+          "e": 172
+        },
+        {
+          "w": "real",
+          "s": 181,
+          "e": 187
+        },
+        {
+          "w": "inputs,",
+          "s": 187,
+          "e": 197
+        },
+        {
+          "w": "drawn",
+          "s": 204,
+          "e": 210
+        },
+        {
+          "w": "from",
+          "s": 210,
+          "e": 216
+        },
+        {
+          "w": "the",
+          "s": 216,
+          "e": 219
+        },
+        {
+          "w": "traffic",
+          "s": 219,
+          "e": 228
+        },
+        {
+          "w": "you",
+          "s": 228,
+          "e": 233
+        },
+        {
+          "w": "actually",
+          "s": 233,
+          "e": 241
+        },
+        {
+          "w": "serve.",
+          "s": 241,
+          "e": 252
+        },
+        {
+          "w": "Second,",
+          "s": 265,
+          "e": 278
+        },
+        {
+          "w": "a",
+          "s": 283,
+          "e": 286
+        },
+        {
+          "w": "task:",
+          "s": 286,
+          "e": 295
+        },
+        {
+          "w": "the",
+          "s": 302,
+          "e": 311
+        },
+        {
+          "w": "exact",
+          "s": 311,
+          "e": 317
+        },
+        {
+          "w": "thing",
+          "s": 317,
+          "e": 324
+        },
+        {
+          "w": "your",
+          "s": 324,
+          "e": 328
+        },
+        {
+          "w": "system",
+          "s": 328,
+          "e": 335
+        },
+        {
+          "w": "must",
+          "s": 335,
+          "e": 341
+        },
+        {
+          "w": "do",
+          "s": 341,
+          "e": 348
+        },
+        {
+          "w": "with",
+          "s": 348,
+          "e": 353
+        },
+        {
+          "w": "each",
+          "s": 353,
+          "e": 357
+        },
+        {
+          "w": "input.",
+          "s": 357,
+          "e": 366
+        },
+        {
+          "w": "Third,",
+          "s": 378,
+          "e": 391
+        },
+        {
+          "w": "a",
+          "s": 397,
+          "e": 401
+        },
+        {
+          "w": "grader:",
+          "s": 401,
+          "e": 413
+        },
+        {
+          "w": "the",
+          "s": 415,
+          "e": 420
+        },
+        {
+          "w": "rule",
+          "s": 420,
+          "e": 426
+        },
+        {
+          "w": "that",
+          "s": 426,
+          "e": 430
+        },
+        {
+          "w": "decides",
+          "s": 430,
+          "e": 439
+        },
+        {
+          "w": "whether",
+          "s": 439,
+          "e": 446
+        },
+        {
+          "w": "the",
+          "s": 446,
+          "e": 451
+        },
+        {
+          "w": "output",
+          "s": 451,
+          "e": 458
+        },
+        {
+          "w": "passed.",
+          "s": 458,
+          "e": 467
+        },
+        {
+          "w": "Fourth,",
+          "s": 485,
+          "e": 498
+        },
+        {
+          "w": "a",
+          "s": 503,
+          "e": 508
+        },
+        {
+          "w": "threshold:",
+          "s": 508,
+          "e": 517
+        },
+        {
+          "w": "the",
+          "s": 525,
+          "e": 529
+        },
+        {
+          "w": "score",
+          "s": 529,
+          "e": 535
+        },
+        {
+          "w": "that",
+          "s": 535,
+          "e": 539
+        },
+        {
+          "w": "separates",
+          "s": 539,
+          "e": 549
+        },
+        {
+          "w": "ship",
+          "s": 549,
+          "e": 557
+        },
+        {
+          "w": "from",
+          "s": 557,
+          "e": 563
+        },
+        {
+          "w": "stop.",
+          "s": 563,
+          "e": 571
+        },
+        {
+          "w": "That",
+          "s": 583,
+          "e": 596
+        },
+        {
+          "w": "is",
+          "s": 596,
+          "e": 599
+        },
+        {
+          "w": "it.",
+          "s": 599,
+          "e": 604
+        },
+        {
+          "w": "You",
+          "s": 606,
+          "e": 612
+        },
+        {
+          "w": "do",
+          "s": 612,
+          "e": 614
+        },
+        {
+          "w": "not",
+          "s": 614,
+          "e": 619
+        },
+        {
+          "w": "need",
+          "s": 619,
+          "e": 622
+        },
+        {
+          "w": "a",
+          "s": 622,
+          "e": 626
+        },
+        {
+          "w": "platform.",
+          "s": 626,
+          "e": 634
+        },
+        {
+          "w": "A",
+          "s": 642,
+          "e": 652
+        },
+        {
+          "w": "folder",
+          "s": 652,
+          "e": 660
+        },
+        {
+          "w": "of",
+          "s": 660,
+          "e": 663
+        },
+        {
+          "w": "cases,",
+          "s": 663,
+          "e": 671
+        },
+        {
+          "w": "a",
+          "s": 679,
+          "e": 683
+        },
+        {
+          "w": "script,",
+          "s": 683,
+          "e": 691
+        },
+        {
+          "w": "and",
+          "s": 695,
+          "e": 698
+        },
+        {
+          "w": "a",
+          "s": 698,
+          "e": 700
+        },
+        {
+          "w": "number",
+          "s": 700,
+          "e": 707
+        },
+        {
+          "w": "can",
+          "s": 707,
+          "e": 712
+        },
+        {
+          "w": "be",
+          "s": 712,
+          "e": 716
+        },
+        {
+          "w": "an",
+          "s": 716,
+          "e": 719
+        },
+        {
+          "w": "eval.",
+          "s": 719,
+          "e": 728
+        },
+        {
+          "w": "Plumbing",
+          "s": 748,
+          "e": 761
+        },
+        {
+          "w": "is",
+          "s": 761,
+          "e": 766
+        },
+        {
+          "w": "not",
+          "s": 766,
+          "e": 770
+        },
+        {
+          "w": "the",
+          "s": 770,
+          "e": 773
+        },
+        {
+          "w": "hard",
+          "s": 773,
+          "e": 779
+        },
+        {
+          "w": "part.",
+          "s": 779,
+          "e": 785
+        },
+        {
+          "w": "Choosing",
+          "s": 793,
+          "e": 806
+        },
+        {
+          "w": "cases",
+          "s": 806,
+          "e": 814
+        },
+        {
+          "w": "that",
+          "s": 814,
+          "e": 819
+        },
+        {
+          "w": "represent",
+          "s": 819,
+          "e": 826
+        },
+        {
+          "w": "the",
+          "s": 826,
+          "e": 833
+        },
+        {
+          "w": "failures",
+          "s": 833,
+          "e": 841
+        },
+        {
+          "w": "you",
+          "s": 841,
+          "e": 846
+        },
+        {
+          "w": "care",
+          "s": 846,
+          "e": 851
+        },
+        {
+          "w": "about",
+          "s": 851,
+          "e": 857
+        },
+        {
+          "w": "is.",
+          "s": 857,
+          "e": 872
+        }
+      ]
+    },
+    {
+      "paragraph": 5,
+      "chapterId": "03-anatomy",
+      "startFrame": 3584,
+      "durationInFrames": 939,
+      "leadFrames": 15,
+      "voiceFrames": 915,
+      "audioFile": "voiceover/005.here-is-a.mp3",
+      "timingSource": "whisper",
+      "text": "Here is a concrete example. Suppose you ship a support assistant that answers questions about refunds. Your dataset is two hundred real tickets, including the messy ones: angry customers, missing order numbers, and policy edge cases. Your task is to answer with a correct refund decision and a citation to policy. Your grader checks the decision against a label, and checks that a source is attached. Your threshold might be ninety five percent correct, with zero wrong approvals. Now the eval is specific. It can fail for a reason you understand, and pass for evidence you can defend.",
       "words": [
         {
           "w": "Here",
@@ -143,276 +2014,3066 @@
         {
           "w": "is",
           "s": 25,
-          "e": 29
+          "e": 31
+        },
+        {
+          "w": "a",
+          "s": 31,
+          "e": 34
+        },
+        {
+          "w": "concrete",
+          "s": 34,
+          "e": 41
+        },
+        {
+          "w": "example.",
+          "s": 41,
+          "e": 51
+        },
+        {
+          "w": "Suppose",
+          "s": 67,
+          "e": 83
+        },
+        {
+          "w": "you",
+          "s": 83,
+          "e": 92
+        },
+        {
+          "w": "ship",
+          "s": 92,
+          "e": 97
+        },
+        {
+          "w": "a",
+          "s": 97,
+          "e": 101
+        },
+        {
+          "w": "support",
+          "s": 101,
+          "e": 107
+        },
+        {
+          "w": "assistant",
+          "s": 107,
+          "e": 116
+        },
+        {
+          "w": "that",
+          "s": 116,
+          "e": 127
+        },
+        {
+          "w": "answers",
+          "s": 127,
+          "e": 136
+        },
+        {
+          "w": "questions",
+          "s": 136,
+          "e": 142
+        },
+        {
+          "w": "about",
+          "s": 142,
+          "e": 154
+        },
+        {
+          "w": "refunds.",
+          "s": 154,
+          "e": 172
+        },
+        {
+          "w": "Your",
+          "s": 172,
+          "e": 184
+        },
+        {
+          "w": "dataset",
+          "s": 184,
+          "e": 192
+        },
+        {
+          "w": "is",
+          "s": 192,
+          "e": 203
+        },
+        {
+          "w": "two",
+          "s": 203,
+          "e": 205
+        },
+        {
+          "w": "hundred",
+          "s": 204,
+          "e": 212
+        },
+        {
+          "w": "real",
+          "s": 212,
+          "e": 225
+        },
+        {
+          "w": "tickets,",
+          "s": 225,
+          "e": 235
+        },
+        {
+          "w": "including",
+          "s": 242,
+          "e": 255
         },
         {
           "w": "the",
-          "s": 29,
-          "e": 32
+          "s": 255,
+          "e": 263
         },
         {
-          "w": "main",
-          "s": 32,
-          "e": 37
+          "w": "messy",
+          "s": 263,
+          "e": 269
         },
         {
-          "w": "point.",
-          "s": 37,
-          "e": 44
+          "w": "ones:",
+          "s": 269,
+          "e": 277
         },
         {
-          "w": "Split",
-          "s": 52,
-          "e": 66
+          "w": "angry",
+          "s": 284,
+          "e": 296
         },
         {
-          "w": "your",
-          "s": 66,
-          "e": 72
+          "w": "customers,",
+          "s": 296,
+          "e": 310
         },
         {
-          "w": "script",
-          "s": 72,
-          "e": 82
+          "w": "missing",
+          "s": 319,
+          "e": 328
         },
         {
-          "w": "into",
-          "s": 82,
-          "e": 88
+          "w": "order",
+          "s": 328,
+          "e": 335
         },
         {
-          "w": "one",
-          "s": 88,
-          "e": 95
-        },
-        {
-          "w": "paragraph",
-          "s": 95,
-          "e": 109
-        },
-        {
-          "w": "per",
-          "s": 109,
-          "e": 118
-        },
-        {
-          "w": "blank",
-          "s": 118,
-          "e": 125
-        },
-        {
-          "w": "line",
-          "s": 125,
-          "e": 134
-        },
-        {
-          "w": "so",
-          "s": 138,
-          "e": 143
-        },
-        {
-          "w": "each",
-          "s": 143,
-          "e": 149
-        },
-        {
-          "w": "paragraph",
-          "s": 149,
-          "e": 162
-        },
-        {
-          "w": "maps",
-          "s": 162,
-          "e": 173
-        },
-        {
-          "w": "to",
-          "s": 173,
-          "e": 181
-        },
-        {
-          "w": "one",
-          "s": 181,
-          "e": 188
-        },
-        {
-          "w": "voiceover",
-          "s": 188,
-          "e": 202
-        },
-        {
-          "w": "clip",
-          "s": 202,
-          "e": 209
+          "w": "numbers,",
+          "s": 335,
+          "e": 346
         },
         {
           "w": "and",
-          "s": 209,
-          "e": 222
+          "s": 352,
+          "e": 357
         },
         {
-          "w": "one",
-          "s": 222,
-          "e": 229
+          "w": "policy",
+          "s": 357,
+          "e": 365
         },
         {
-          "w": "Whisper",
-          "s": 229,
-          "e": 238
+          "w": "edge",
+          "s": 365,
+          "e": 373
         },
         {
-          "w": "timing",
-          "s": 238,
-          "e": 248
+          "w": "cases.",
+          "s": 373,
+          "e": 382
         },
         {
-          "w": "sidecar.",
-          "s": 248,
-          "e": 263
+          "w": "Your",
+          "s": 392,
+          "e": 403
+        },
+        {
+          "w": "task",
+          "s": 403,
+          "e": 411
+        },
+        {
+          "w": "is",
+          "s": 411,
+          "e": 419
+        },
+        {
+          "w": "to",
+          "s": 419,
+          "e": 421
+        },
+        {
+          "w": "answer",
+          "s": 421,
+          "e": 430
+        },
+        {
+          "w": "with",
+          "s": 430,
+          "e": 435
+        },
+        {
+          "w": "a",
+          "s": 435,
+          "e": 437
+        },
+        {
+          "w": "correct",
+          "s": 437,
+          "e": 444
+        },
+        {
+          "w": "refund",
+          "s": 444,
+          "e": 454
+        },
+        {
+          "w": "decision",
+          "s": 454,
+          "e": 462
+        },
+        {
+          "w": "and",
+          "s": 462,
+          "e": 474
+        },
+        {
+          "w": "a",
+          "s": 474,
+          "e": 478
+        },
+        {
+          "w": "citation",
+          "s": 478,
+          "e": 486
+        },
+        {
+          "w": "to",
+          "s": 486,
+          "e": 494
+        },
+        {
+          "w": "policy.",
+          "s": 494,
+          "e": 500
+        },
+        {
+          "w": "Your",
+          "s": 510,
+          "e": 525
+        },
+        {
+          "w": "grader",
+          "s": 525,
+          "e": 536
+        },
+        {
+          "w": "checks",
+          "s": 536,
+          "e": 542
+        },
+        {
+          "w": "the",
+          "s": 542,
+          "e": 548
+        },
+        {
+          "w": "decision",
+          "s": 548,
+          "e": 556
+        },
+        {
+          "w": "against",
+          "s": 556,
+          "e": 565
+        },
+        {
+          "w": "a",
+          "s": 565,
+          "e": 571
+        },
+        {
+          "w": "label,",
+          "s": 571,
+          "e": 578
+        },
+        {
+          "w": "and",
+          "s": 578,
+          "e": 590
+        },
+        {
+          "w": "checks",
+          "s": 590,
+          "e": 597
+        },
+        {
+          "w": "that",
+          "s": 597,
+          "e": 603
+        },
+        {
+          "w": "a",
+          "s": 603,
+          "e": 605
+        },
+        {
+          "w": "source",
+          "s": 604,
+          "e": 609
+        },
+        {
+          "w": "is",
+          "s": 609,
+          "e": 614
+        },
+        {
+          "w": "attached.",
+          "s": 614,
+          "e": 620
+        },
+        {
+          "w": "Your",
+          "s": 631,
+          "e": 644
+        },
+        {
+          "w": "threshold",
+          "s": 644,
+          "e": 653
+        },
+        {
+          "w": "might",
+          "s": 653,
+          "e": 661
+        },
+        {
+          "w": "be",
+          "s": 661,
+          "e": 667
+        },
+        {
+          "w": "ninety",
+          "s": 667,
+          "e": 672
+        },
+        {
+          "w": "five",
+          "s": 672,
+          "e": 675
+        },
+        {
+          "w": "percent",
+          "s": 675,
+          "e": 685
+        },
+        {
+          "w": "correct,",
+          "s": 685,
+          "e": 695
+        },
+        {
+          "w": "with",
+          "s": 695,
+          "e": 709
+        },
+        {
+          "w": "zero",
+          "s": 709,
+          "e": 717
+        },
+        {
+          "w": "wrong",
+          "s": 717,
+          "e": 727
+        },
+        {
+          "w": "approvals.",
+          "s": 727,
+          "e": 740
+        },
+        {
+          "w": "Now",
+          "s": 749,
+          "e": 766
+        },
+        {
+          "w": "the",
+          "s": 769,
+          "e": 773
+        },
+        {
+          "w": "eval",
+          "s": 773,
+          "e": 783
+        },
+        {
+          "w": "is",
+          "s": 783,
+          "e": 788
+        },
+        {
+          "w": "specific.",
+          "s": 788,
+          "e": 797
+        },
+        {
+          "w": "It",
+          "s": 797,
+          "e": 819
+        },
+        {
+          "w": "can",
+          "s": 819,
+          "e": 824
+        },
+        {
+          "w": "fail",
+          "s": 824,
+          "e": 832
+        },
+        {
+          "w": "for",
+          "s": 832,
+          "e": 838
+        },
+        {
+          "w": "a",
+          "s": 838,
+          "e": 841
+        },
+        {
+          "w": "reason",
+          "s": 841,
+          "e": 848
+        },
+        {
+          "w": "you",
+          "s": 848,
+          "e": 853
+        },
+        {
+          "w": "understand,",
+          "s": 853,
+          "e": 863
+        },
+        {
+          "w": "and",
+          "s": 863,
+          "e": 879
+        },
+        {
+          "w": "pass",
+          "s": 879,
+          "e": 886
+        },
+        {
+          "w": "for",
+          "s": 886,
+          "e": 892
+        },
+        {
+          "w": "evidence",
+          "s": 892,
+          "e": 899
+        },
+        {
+          "w": "you",
+          "s": 899,
+          "e": 907
+        },
+        {
+          "w": "can",
+          "s": 907,
+          "e": 909
+        },
+        {
+          "w": "defend.",
+          "s": 909,
+          "e": 916
         }
       ]
     },
     {
-      "paragraph": 3,
-      "chapterId": "03-outro",
-      "startFrame": 509,
-      "durationInFrames": 225,
+      "paragraph": 6,
+      "chapterId": "04-graders",
+      "startFrame": 4541,
+      "durationInFrames": 879,
       "leadFrames": 15,
-      "voiceFrames": 201,
-      "audioFile": "voiceover/003.if-this-helped.mp3",
+      "voiceFrames": 855,
+      "audioFile": "voiceover/006.graders-sit-on.mp3",
       "timingSource": "whisper",
-      "text": "If this helped, hit like, subscribe to Spokio Studio, and drop a comment below. Thanks for watching, and see you in the next one.",
+      "text": "Graders sit on a ladder. At the bottom, code: exact match, a unit test, a schema check, a regex. Code is cheap, fast, and boring, which is exactly what you want. In the middle, a model acting as a judge. This scales, but it has known biases. Judges favor the first answer they see, and they reward longer answers. OpenAI's own guidance says to use pairwise comparisons, control for length, and validate the model against expert labels before you trust it. At the top, human review, for the rare cases where correctness is a judgment call.",
       "words": [
         {
-          "w": "If",
+          "w": "Graders",
+          "s": 15,
+          "e": 28
+        },
+        {
+          "w": "sit",
+          "s": 28,
+          "e": 34
+        },
+        {
+          "w": "on",
+          "s": 34,
+          "e": 38
+        },
+        {
+          "w": "a",
+          "s": 38,
+          "e": 41
+        },
+        {
+          "w": "ladder.",
+          "s": 41,
+          "e": 47
+        },
+        {
+          "w": "At",
+          "s": 52,
+          "e": 64
+        },
+        {
+          "w": "the",
+          "s": 64,
+          "e": 68
+        },
+        {
+          "w": "bottom,",
+          "s": 68,
+          "e": 78
+        },
+        {
+          "w": "code:",
+          "s": 80,
+          "e": 90
+        },
+        {
+          "w": "exact",
+          "s": 96,
+          "e": 103
+        },
+        {
+          "w": "match,",
+          "s": 103,
+          "e": 112
+        },
+        {
+          "w": "a",
+          "s": 118,
+          "e": 121
+        },
+        {
+          "w": "unit",
+          "s": 121,
+          "e": 127
+        },
+        {
+          "w": "test,",
+          "s": 127,
+          "e": 136
+        },
+        {
+          "w": "a",
+          "s": 140,
+          "e": 142
+        },
+        {
+          "w": "schema",
+          "s": 142,
+          "e": 149
+        },
+        {
+          "w": "check,",
+          "s": 149,
+          "e": 156
+        },
+        {
+          "w": "a",
+          "s": 162,
+          "e": 164
+        },
+        {
+          "w": "regex.",
+          "s": 164,
+          "e": 178
+        },
+        {
+          "w": "Code",
+          "s": 181,
+          "e": 193
+        },
+        {
+          "w": "is",
+          "s": 193,
+          "e": 199
+        },
+        {
+          "w": "cheap,",
+          "s": 199,
+          "e": 209
+        },
+        {
+          "w": "fast,",
+          "s": 212,
+          "e": 222
+        },
+        {
+          "w": "and",
+          "s": 227,
+          "e": 232
+        },
+        {
+          "w": "boring,",
+          "s": 232,
+          "e": 241
+        },
+        {
+          "w": "which",
+          "s": 244,
+          "e": 247
+        },
+        {
+          "w": "is",
+          "s": 247,
+          "e": 250
+        },
+        {
+          "w": "exactly",
+          "s": 250,
+          "e": 259
+        },
+        {
+          "w": "what",
+          "s": 259,
+          "e": 267
+        },
+        {
+          "w": "you",
+          "s": 267,
+          "e": 270
+        },
+        {
+          "w": "want.",
+          "s": 270,
+          "e": 278
+        },
+        {
+          "w": "In",
+          "s": 282,
+          "e": 291
+        },
+        {
+          "w": "the",
+          "s": 291,
+          "e": 294
+        },
+        {
+          "w": "middle,",
+          "s": 294,
+          "e": 302
+        },
+        {
+          "w": "a",
+          "s": 304,
+          "e": 307
+        },
+        {
+          "w": "model",
+          "s": 307,
+          "e": 313
+        },
+        {
+          "w": "acting",
+          "s": 313,
+          "e": 321
+        },
+        {
+          "w": "as",
+          "s": 321,
+          "e": 328
+        },
+        {
+          "w": "a",
+          "s": 328,
+          "e": 331
+        },
+        {
+          "w": "judge.",
+          "s": 331,
+          "e": 337
+        },
+        {
+          "w": "This",
+          "s": 344,
+          "e": 354
+        },
+        {
+          "w": "scales,",
+          "s": 354,
+          "e": 364
+        },
+        {
+          "w": "but",
+          "s": 367,
+          "e": 372
+        },
+        {
+          "w": "it",
+          "s": 372,
+          "e": 376
+        },
+        {
+          "w": "has",
+          "s": 376,
+          "e": 378
+        },
+        {
+          "w": "known",
+          "s": 377,
+          "e": 382
+        },
+        {
+          "w": "biases.",
+          "s": 382,
+          "e": 393
+        },
+        {
+          "w": "Judges",
+          "s": 409,
+          "e": 422
+        },
+        {
+          "w": "favor",
+          "s": 422,
+          "e": 430
+        },
+        {
+          "w": "the",
+          "s": 430,
+          "e": 435
+        },
+        {
+          "w": "first",
+          "s": 435,
+          "e": 440
+        },
+        {
+          "w": "answer",
+          "s": 440,
+          "e": 449
+        },
+        {
+          "w": "they",
+          "s": 449,
+          "e": 455
+        },
+        {
+          "w": "see,",
+          "s": 455,
+          "e": 462
+        },
+        {
+          "w": "and",
+          "s": 466,
+          "e": 471
+        },
+        {
+          "w": "they",
+          "s": 471,
+          "e": 473
+        },
+        {
+          "w": "reward",
+          "s": 473,
+          "e": 481
+        },
+        {
+          "w": "longer",
+          "s": 481,
+          "e": 491
+        },
+        {
+          "w": "answers.",
+          "s": 491,
+          "e": 503
+        },
+        {
+          "w": "OpenAI's",
+          "s": 538,
+          "e": 551
+        },
+        {
+          "w": "own",
+          "s": 551,
+          "e": 556
+        },
+        {
+          "w": "guidance",
+          "s": 556,
+          "e": 569
+        },
+        {
+          "w": "says",
+          "s": 569,
+          "e": 577
+        },
+        {
+          "w": "to",
+          "s": 577,
+          "e": 581
+        },
+        {
+          "w": "use",
+          "s": 581,
+          "e": 587
+        },
+        {
+          "w": "pairwise",
+          "s": 587,
+          "e": 599
+        },
+        {
+          "w": "comparisons,",
+          "s": 599,
+          "e": 613
+        },
+        {
+          "w": "control",
+          "s": 624,
+          "e": 631
+        },
+        {
+          "w": "for",
+          "s": 631,
+          "e": 638
+        },
+        {
+          "w": "length,",
+          "s": 638,
+          "e": 646
+        },
+        {
+          "w": "and",
+          "s": 650,
+          "e": 655
+        },
+        {
+          "w": "validate",
+          "s": 655,
+          "e": 664
+        },
+        {
+          "w": "the",
+          "s": 664,
+          "e": 670
+        },
+        {
+          "w": "model",
+          "s": 670,
+          "e": 677
+        },
+        {
+          "w": "against",
+          "s": 677,
+          "e": 685
+        },
+        {
+          "w": "expert",
+          "s": 685,
+          "e": 697
+        },
+        {
+          "w": "labels",
+          "s": 697,
+          "e": 707
+        },
+        {
+          "w": "before",
+          "s": 707,
+          "e": 716
+        },
+        {
+          "w": "you",
+          "s": 716,
+          "e": 723
+        },
+        {
+          "w": "trust",
+          "s": 723,
+          "e": 729
+        },
+        {
+          "w": "it.",
+          "s": 729,
+          "e": 734
+        },
+        {
+          "w": "At",
+          "s": 741,
+          "e": 754
+        },
+        {
+          "w": "the",
+          "s": 754,
+          "e": 758
+        },
+        {
+          "w": "top,",
+          "s": 758,
+          "e": 767
+        },
+        {
+          "w": "human",
+          "s": 770,
+          "e": 776
+        },
+        {
+          "w": "review,",
+          "s": 776,
+          "e": 785
+        },
+        {
+          "w": "for",
+          "s": 785,
+          "e": 797
+        },
+        {
+          "w": "the",
+          "s": 797,
+          "e": 801
+        },
+        {
+          "w": "rare",
+          "s": 801,
+          "e": 806
+        },
+        {
+          "w": "cases",
+          "s": 806,
+          "e": 818
+        },
+        {
+          "w": "where",
+          "s": 818,
+          "e": 823
+        },
+        {
+          "w": "correctness",
+          "s": 823,
+          "e": 836
+        },
+        {
+          "w": "is",
+          "s": 836,
+          "e": 840
+        },
+        {
+          "w": "a",
+          "s": 840,
+          "e": 842
+        },
+        {
+          "w": "judgment",
+          "s": 842,
+          "e": 848
+        },
+        {
+          "w": "call.",
+          "s": 848,
+          "e": 858
+        }
+      ]
+    },
+    {
+      "paragraph": 7,
+      "chapterId": "04-graders",
+      "startFrame": 5420,
+      "durationInFrames": 856,
+      "leadFrames": 15,
+      "voiceFrames": 832,
+      "audioFile": "voiceover/007.the-mistake-teams.mp3",
+      "timingSource": "whisper",
+      "text": "The mistake teams make is skipping the calibration step. They wire up a judge, run a hundred cases, and treat the score as truth. But a judge is a measurement instrument, and instruments drift. So measure the measurement. Label a small sample by hand. Compare it to those labels. If agreement is low, fix the rubric, not the prompt. And keep a few deterministic checks even when you use one, because a model cannot reliably catch a broken data field or a missing source. Trust the grader only as far as you have tested the grader.",
+      "words": [
+        {
+          "w": "The",
           "s": 15,
           "e": 23
         },
         {
-          "w": "this",
+          "w": "mistake",
           "s": 23,
+          "e": 30
+        },
+        {
+          "w": "teams",
+          "s": 30,
+          "e": 40
+        },
+        {
+          "w": "make",
+          "s": 40,
+          "e": 48
+        },
+        {
+          "w": "is",
+          "s": 48,
+          "e": 53
+        },
+        {
+          "w": "skipping",
+          "s": 53,
+          "e": 61
+        },
+        {
+          "w": "the",
+          "s": 61,
+          "e": 66
+        },
+        {
+          "w": "calibration",
+          "s": 66,
+          "e": 74
+        },
+        {
+          "w": "step.",
+          "s": 74,
+          "e": 89
+        },
+        {
+          "w": "They",
+          "s": 98,
+          "e": 112
+        },
+        {
+          "w": "wire",
+          "s": 112,
+          "e": 118
+        },
+        {
+          "w": "up",
+          "s": 118,
+          "e": 122
+        },
+        {
+          "w": "a",
+          "s": 122,
+          "e": 125
+        },
+        {
+          "w": "judge,",
+          "s": 125,
+          "e": 133
+        },
+        {
+          "w": "run",
+          "s": 139,
+          "e": 148
+        },
+        {
+          "w": "a",
+          "s": 148,
+          "e": 150
+        },
+        {
+          "w": "hundred",
+          "s": 149,
+          "e": 155
+        },
+        {
+          "w": "cases,",
+          "s": 155,
+          "e": 169
+        },
+        {
+          "w": "and",
+          "s": 175,
+          "e": 184
+        },
+        {
+          "w": "treat",
+          "s": 184,
+          "e": 188
+        },
+        {
+          "w": "the",
+          "s": 188,
+          "e": 193
+        },
+        {
+          "w": "score",
+          "s": 193,
+          "e": 200
+        },
+        {
+          "w": "as",
+          "s": 200,
+          "e": 205
+        },
+        {
+          "w": "truth.",
+          "s": 205,
+          "e": 213
+        },
+        {
+          "w": "But",
+          "s": 225,
+          "e": 239
+        },
+        {
+          "w": "a",
+          "s": 239,
+          "e": 241
+        },
+        {
+          "w": "judge",
+          "s": 241,
+          "e": 249
+        },
+        {
+          "w": "is",
+          "s": 249,
+          "e": 255
+        },
+        {
+          "w": "a",
+          "s": 255,
+          "e": 258
+        },
+        {
+          "w": "measurement",
+          "s": 258,
+          "e": 268
+        },
+        {
+          "w": "instrument,",
+          "s": 268,
+          "e": 281
+        },
+        {
+          "w": "and",
+          "s": 287,
+          "e": 295
+        },
+        {
+          "w": "instruments",
+          "s": 295,
+          "e": 304
+        },
+        {
+          "w": "drift.",
+          "s": 304,
+          "e": 315
+        },
+        {
+          "w": "So",
+          "s": 323,
+          "e": 337
+        },
+        {
+          "w": "measure",
+          "s": 337,
+          "e": 344
+        },
+        {
+          "w": "the",
+          "s": 344,
+          "e": 348
+        },
+        {
+          "w": "measurement.",
+          "s": 348,
+          "e": 356
+        },
+        {
+          "w": "Label",
+          "s": 369,
+          "e": 383
+        },
+        {
+          "w": "a",
+          "s": 383,
+          "e": 385
+        },
+        {
+          "w": "small",
+          "s": 385,
+          "e": 390
+        },
+        {
+          "w": "sample",
+          "s": 390,
+          "e": 401
+        },
+        {
+          "w": "by",
+          "s": 401,
+          "e": 407
+        },
+        {
+          "w": "hand.",
+          "s": 407,
+          "e": 416
+        },
+        {
+          "w": "Compare",
+          "s": 424,
+          "e": 435
+        },
+        {
+          "w": "it",
+          "s": 435,
+          "e": 440
+        },
+        {
+          "w": "to",
+          "s": 440,
+          "e": 443
+        },
+        {
+          "w": "those",
+          "s": 443,
+          "e": 448
+        },
+        {
+          "w": "labels.",
+          "s": 448,
+          "e": 458
+        },
+        {
+          "w": "If",
+          "s": 466,
+          "e": 478
+        },
+        {
+          "w": "agreement",
+          "s": 478,
+          "e": 486
+        },
+        {
+          "w": "is",
+          "s": 486,
+          "e": 493
+        },
+        {
+          "w": "low,",
+          "s": 493,
+          "e": 499
+        },
+        {
+          "w": "fix",
+          "s": 503,
+          "e": 509
+        },
+        {
+          "w": "the",
+          "s": 509,
+          "e": 515
+        },
+        {
+          "w": "rubric,",
+          "s": 515,
+          "e": 527
+        },
+        {
+          "w": "not",
+          "s": 528,
+          "e": 533
+        },
+        {
+          "w": "the",
+          "s": 533,
+          "e": 538
+        },
+        {
+          "w": "prompt.",
+          "s": 538,
+          "e": 545
+        },
+        {
+          "w": "And",
+          "s": 556,
+          "e": 568
+        },
+        {
+          "w": "keep",
+          "s": 568,
+          "e": 572
+        },
+        {
+          "w": "a",
+          "s": 572,
+          "e": 576
+        },
+        {
+          "w": "few",
+          "s": 576,
+          "e": 581
+        },
+        {
+          "w": "deterministic",
+          "s": 581,
+          "e": 599
+        },
+        {
+          "w": "checks",
+          "s": 599,
+          "e": 609
+        },
+        {
+          "w": "even",
+          "s": 609,
+          "e": 619
+        },
+        {
+          "w": "when",
+          "s": 619,
+          "e": 625
+        },
+        {
+          "w": "you",
+          "s": 625,
+          "e": 628
+        },
+        {
+          "w": "use",
+          "s": 628,
+          "e": 635
+        },
+        {
+          "w": "one,",
+          "s": 635,
+          "e": 641
+        },
+        {
+          "w": "because",
+          "s": 646,
+          "e": 657
+        },
+        {
+          "w": "a",
+          "s": 657,
+          "e": 661
+        },
+        {
+          "w": "model",
+          "s": 661,
+          "e": 668
+        },
+        {
+          "w": "cannot",
+          "s": 668,
+          "e": 674
+        },
+        {
+          "w": "reliably",
+          "s": 674,
+          "e": 685
+        },
+        {
+          "w": "catch",
+          "s": 685,
+          "e": 697
+        },
+        {
+          "w": "a",
+          "s": 697,
+          "e": 702
+        },
+        {
+          "w": "broken",
+          "s": 702,
+          "e": 709
+        },
+        {
+          "w": "data",
+          "s": 709,
+          "e": 716
+        },
+        {
+          "w": "field",
+          "s": 716,
+          "e": 724
+        },
+        {
+          "w": "or",
+          "s": 724,
+          "e": 734
+        },
+        {
+          "w": "a",
+          "s": 734,
+          "e": 737
+        },
+        {
+          "w": "missing",
+          "s": 737,
+          "e": 742
+        },
+        {
+          "w": "source.",
+          "s": 742,
+          "e": 753
+        },
+        {
+          "w": "Trust",
+          "s": 765,
+          "e": 778
+        },
+        {
+          "w": "the",
+          "s": 778,
+          "e": 782
+        },
+        {
+          "w": "grader",
+          "s": 782,
+          "e": 791
+        },
+        {
+          "w": "only",
+          "s": 791,
+          "e": 796
+        },
+        {
+          "w": "as",
+          "s": 796,
+          "e": 802
+        },
+        {
+          "w": "far",
+          "s": 802,
+          "e": 808
+        },
+        {
+          "w": "as",
+          "s": 808,
+          "e": 812
+        },
+        {
+          "w": "you",
+          "s": 812,
+          "e": 815
+        },
+        {
+          "w": "have",
+          "s": 815,
+          "e": 817
+        },
+        {
+          "w": "tested",
+          "s": 817,
+          "e": 826
+        },
+        {
+          "w": "the",
+          "s": 826,
+          "e": 830
+        },
+        {
+          "w": "grader.",
+          "s": 830,
+          "e": 840
+        }
+      ]
+    },
+    {
+      "paragraph": 8,
+      "chapterId": "05-production",
+      "startFrame": 6294,
+      "durationInFrames": 831,
+      "leadFrames": 15,
+      "voiceFrames": 807,
+      "audioFile": "voiceover/008.now-close-the.mp3",
+      "timingSource": "whisper",
+      "text": "Now close the loop. Your eval suite should live in the same repository as your product, and run on every change, just like your other tests. Start with a small set: twenty to fifty cases that cover the failures you have actually seen. When production breaks, do not just patch it. Add the failing input to the dataset. That is how the set grows in the direction of reality. Track the score over time, and treat a drop as a release blocker, not a curiosity. Do not chase a perfect number. The point is to notice regressions before your customers do.",
+      "words": [
+        {
+          "w": "Now",
+          "s": 15,
+          "e": 25
+        },
+        {
+          "w": "close",
+          "s": 25,
+          "e": 30
+        },
+        {
+          "w": "the",
+          "s": 30,
+          "e": 36
+        },
+        {
+          "w": "loop.",
+          "s": 36,
+          "e": 43
+        },
+        {
+          "w": "Your",
+          "s": 47,
+          "e": 57
+        },
+        {
+          "w": "eval",
+          "s": 57,
+          "e": 66
+        },
+        {
+          "w": "suite",
+          "s": 66,
+          "e": 71
+        },
+        {
+          "w": "should",
+          "s": 71,
+          "e": 77
+        },
+        {
+          "w": "live",
+          "s": 77,
+          "e": 83
+        },
+        {
+          "w": "in",
+          "s": 83,
+          "e": 87
+        },
+        {
+          "w": "the",
+          "s": 87,
+          "e": 89
+        },
+        {
+          "w": "same",
+          "s": 88,
+          "e": 94
+        },
+        {
+          "w": "repository",
+          "s": 94,
+          "e": 107
+        },
+        {
+          "w": "as",
+          "s": 107,
+          "e": 119
+        },
+        {
+          "w": "your",
+          "s": 119,
+          "e": 121
+        },
+        {
+          "w": "product,",
+          "s": 121,
+          "e": 131
+        },
+        {
+          "w": "and",
+          "s": 131,
+          "e": 140
+        },
+        {
+          "w": "run",
+          "s": 140,
+          "e": 145
+        },
+        {
+          "w": "on",
+          "s": 145,
+          "e": 149
+        },
+        {
+          "w": "every",
+          "s": 149,
+          "e": 156
+        },
+        {
+          "w": "change,",
+          "s": 156,
+          "e": 169
+        },
+        {
+          "w": "just",
+          "s": 172,
+          "e": 176
+        },
+        {
+          "w": "like",
+          "s": 176,
+          "e": 181
+        },
+        {
+          "w": "your",
+          "s": 181,
+          "e": 185
+        },
+        {
+          "w": "other",
+          "s": 185,
+          "e": 190
+        },
+        {
+          "w": "tests.",
+          "s": 190,
+          "e": 200
+        },
+        {
+          "w": "Start",
+          "s": 218,
+          "e": 230
+        },
+        {
+          "w": "with",
+          "s": 230,
+          "e": 235
+        },
+        {
+          "w": "a",
+          "s": 235,
+          "e": 238
+        },
+        {
+          "w": "small",
+          "s": 238,
+          "e": 243
+        },
+        {
+          "w": "set:",
+          "s": 243,
+          "e": 251
+        },
+        {
+          "w": "twenty",
+          "s": 256,
+          "e": 264
+        },
+        {
+          "w": "to",
+          "s": 264,
+          "e": 269
+        },
+        {
+          "w": "fifty",
+          "s": 269,
+          "e": 274
+        },
+        {
+          "w": "cases",
+          "s": 274,
+          "e": 286
+        },
+        {
+          "w": "that",
+          "s": 286,
+          "e": 291
+        },
+        {
+          "w": "cover",
+          "s": 291,
+          "e": 298
+        },
+        {
+          "w": "the",
+          "s": 298,
+          "e": 301
+        },
+        {
+          "w": "failures",
+          "s": 301,
+          "e": 310
+        },
+        {
+          "w": "you",
+          "s": 310,
+          "e": 317
+        },
+        {
+          "w": "have",
+          "s": 317,
+          "e": 319
+        },
+        {
+          "w": "actually",
+          "s": 319,
+          "e": 328
+        },
+        {
+          "w": "seen.",
+          "s": 328,
+          "e": 338
+        },
+        {
+          "w": "When",
+          "s": 349,
+          "e": 361
+        },
+        {
+          "w": "production",
+          "s": 361,
+          "e": 370
+        },
+        {
+          "w": "breaks,",
+          "s": 370,
+          "e": 379
+        },
+        {
+          "w": "do",
+          "s": 384,
+          "e": 386
+        },
+        {
+          "w": "not",
+          "s": 386,
+          "e": 391
+        },
+        {
+          "w": "just",
+          "s": 391,
+          "e": 395
+        },
+        {
+          "w": "patch",
+          "s": 395,
+          "e": 404
+        },
+        {
+          "w": "it.",
+          "s": 404,
+          "e": 409
+        },
+        {
+          "w": "Add",
+          "s": 413,
+          "e": 425
+        },
+        {
+          "w": "the",
+          "s": 425,
+          "e": 429
+        },
+        {
+          "w": "failing",
+          "s": 429,
+          "e": 436
+        },
+        {
+          "w": "input",
+          "s": 436,
+          "e": 444
+        },
+        {
+          "w": "to",
+          "s": 444,
+          "e": 450
+        },
+        {
+          "w": "the",
+          "s": 450,
+          "e": 452
+        },
+        {
+          "w": "dataset.",
+          "s": 452,
+          "e": 459
+        },
+        {
+          "w": "That",
+          "s": 485,
+          "e": 497
+        },
+        {
+          "w": "is",
+          "s": 497,
+          "e": 501
+        },
+        {
+          "w": "how",
+          "s": 501,
+          "e": 504
+        },
+        {
+          "w": "the",
+          "s": 504,
+          "e": 507
+        },
+        {
+          "w": "set",
+          "s": 507,
+          "e": 511
+        },
+        {
+          "w": "grows",
+          "s": 511,
+          "e": 518
+        },
+        {
+          "w": "in",
+          "s": 518,
+          "e": 525
+        },
+        {
+          "w": "the",
+          "s": 525,
+          "e": 527
+        },
+        {
+          "w": "direction",
+          "s": 526,
+          "e": 532
+        },
+        {
+          "w": "of",
+          "s": 532,
+          "e": 539
+        },
+        {
+          "w": "reality.",
+          "s": 539,
+          "e": 546
+        },
+        {
+          "w": "Track",
+          "s": 560,
+          "e": 572
+        },
+        {
+          "w": "the",
+          "s": 572,
+          "e": 577
+        },
+        {
+          "w": "score",
+          "s": 577,
+          "e": 583
+        },
+        {
+          "w": "over",
+          "s": 583,
+          "e": 590
+        },
+        {
+          "w": "time,",
+          "s": 590,
+          "e": 598
+        },
+        {
+          "w": "and",
+          "s": 598,
+          "e": 611
+        },
+        {
+          "w": "treat",
+          "s": 611,
+          "e": 617
+        },
+        {
+          "w": "a",
+          "s": 617,
+          "e": 621
+        },
+        {
+          "w": "drop",
+          "s": 621,
+          "e": 626
+        },
+        {
+          "w": "as",
+          "s": 626,
+          "e": 631
+        },
+        {
+          "w": "a",
+          "s": 631,
+          "e": 633
+        },
+        {
+          "w": "release",
+          "s": 633,
+          "e": 639
+        },
+        {
+          "w": "blocker,",
+          "s": 639,
+          "e": 653
+        },
+        {
+          "w": "not",
+          "s": 654,
+          "e": 659
+        },
+        {
+          "w": "a",
+          "s": 659,
+          "e": 663
+        },
+        {
+          "w": "curiosity.",
+          "s": 663,
+          "e": 674
+        },
+        {
+          "w": "Do",
+          "s": 683,
+          "e": 692
+        },
+        {
+          "w": "not",
+          "s": 692,
+          "e": 697
+        },
+        {
+          "w": "chase",
+          "s": 697,
+          "e": 704
+        },
+        {
+          "w": "a",
+          "s": 704,
+          "e": 707
+        },
+        {
+          "w": "perfect",
+          "s": 707,
+          "e": 714
+        },
+        {
+          "w": "number.",
+          "s": 714,
+          "e": 722
+        },
+        {
+          "w": "The",
+          "s": 728,
+          "e": 740
+        },
+        {
+          "w": "point",
+          "s": 740,
+          "e": 745
+        },
+        {
+          "w": "is",
+          "s": 745,
+          "e": 749
+        },
+        {
+          "w": "to",
+          "s": 749,
+          "e": 752
+        },
+        {
+          "w": "notice",
+          "s": 752,
+          "e": 758
+        },
+        {
+          "w": "regressions",
+          "s": 758,
+          "e": 773
+        },
+        {
+          "w": "before",
+          "s": 773,
+          "e": 778
+        },
+        {
+          "w": "your",
+          "s": 778,
+          "e": 785
+        },
+        {
+          "w": "customers",
+          "s": 785,
+          "e": 794
+        },
+        {
+          "w": "do.",
+          "s": 794,
+          "e": 802
+        }
+      ]
+    },
+    {
+      "paragraph": 9,
+      "chapterId": "05-production",
+      "startFrame": 7125,
+      "durationInFrames": 806,
+      "leadFrames": 15,
+      "voiceFrames": 782,
+      "audioFile": "voiceover/009.two-more-habits.mp3",
+      "timingSource": "whisper",
+      "text": "Two more habits make this durable. First, version everything: the dataset, the prompt, the model, and the grader. When a score changes, you need to know which variable moved. Second, reset your baseline when you switch models. A new model is a new measurement, not a free upgrade. Run the old suite, compare the deltas, and look at the cases that flipped. A few will improve. Others will quietly get worse. And keep a human in the loop for the failures that matter most. Evals do not replace judgment. They show you where it is needed.",
+      "words": [
+        {
+          "w": "Two",
+          "s": 15,
+          "e": 24
+        },
+        {
+          "w": "more",
+          "s": 24,
+          "e": 28
+        },
+        {
+          "w": "habits",
+          "s": 28,
+          "e": 37
+        },
+        {
+          "w": "make",
+          "s": 37,
+          "e": 44
+        },
+        {
+          "w": "this",
+          "s": 44,
+          "e": 50
+        },
+        {
+          "w": "durable.",
+          "s": 50,
+          "e": 58
+        },
+        {
+          "w": "First,",
+          "s": 70,
+          "e": 82
+        },
+        {
+          "w": "version",
+          "s": 87,
+          "e": 95
+        },
+        {
+          "w": "everything:",
+          "s": 95,
+          "e": 104
+        },
+        {
+          "w": "the",
+          "s": 112,
+          "e": 119
+        },
+        {
+          "w": "dataset,",
+          "s": 119,
+          "e": 130
+        },
+        {
+          "w": "the",
+          "s": 134,
+          "e": 140
+        },
+        {
+          "w": "prompt,",
+          "s": 140,
+          "e": 148
+        },
+        {
+          "w": "the",
+          "s": 154,
+          "e": 157
+        },
+        {
+          "w": "model,",
+          "s": 157,
+          "e": 166
+        },
+        {
+          "w": "and",
+          "s": 169,
+          "e": 173
+        },
+        {
+          "w": "the",
+          "s": 173,
+          "e": 176
+        },
+        {
+          "w": "grader.",
+          "s": 176,
+          "e": 184
+        },
+        {
+          "w": "When",
+          "s": 193,
+          "e": 205
+        },
+        {
+          "w": "a",
+          "s": 205,
+          "e": 207
+        },
+        {
+          "w": "score",
+          "s": 207,
+          "e": 212
+        },
+        {
+          "w": "changes,",
+          "s": 212,
+          "e": 223
+        },
+        {
+          "w": "you",
+          "s": 227,
+          "e": 231
+        },
+        {
+          "w": "need",
+          "s": 231,
+          "e": 235
+        },
+        {
+          "w": "to",
+          "s": 235,
+          "e": 237
+        },
+        {
+          "w": "know",
+          "s": 237,
+          "e": 241
+        },
+        {
+          "w": "which",
+          "s": 241,
+          "e": 247
+        },
+        {
+          "w": "variable",
+          "s": 247,
+          "e": 255
+        },
+        {
+          "w": "moved.",
+          "s": 255,
+          "e": 263
+        },
+        {
+          "w": "Second,",
+          "s": 272,
+          "e": 284
+        },
+        {
+          "w": "reset",
+          "s": 290,
+          "e": 299
+        },
+        {
+          "w": "your",
+          "s": 299,
+          "e": 306
+        },
+        {
+          "w": "baseline",
+          "s": 306,
+          "e": 314
+        },
+        {
+          "w": "when",
+          "s": 314,
+          "e": 321
+        },
+        {
+          "w": "you",
+          "s": 321,
+          "e": 324
+        },
+        {
+          "w": "switch",
+          "s": 324,
+          "e": 329
+        },
+        {
+          "w": "models.",
+          "s": 329,
+          "e": 337
+        },
+        {
+          "w": "A",
+          "s": 355,
+          "e": 367
+        },
+        {
+          "w": "new",
+          "s": 367,
+          "e": 371
+        },
+        {
+          "w": "model",
+          "s": 371,
+          "e": 379
+        },
+        {
+          "w": "is",
+          "s": 379,
+          "e": 384
+        },
+        {
+          "w": "a",
+          "s": 384,
+          "e": 386
+        },
+        {
+          "w": "new",
+          "s": 386,
+          "e": 391
+        },
+        {
+          "w": "measurement,",
+          "s": 391,
+          "e": 401
+        },
+        {
+          "w": "not",
+          "s": 404,
+          "e": 410
+        },
+        {
+          "w": "a",
+          "s": 410,
+          "e": 413
+        },
+        {
+          "w": "free",
+          "s": 413,
+          "e": 418
+        },
+        {
+          "w": "upgrade.",
+          "s": 418,
+          "e": 425
+        },
+        {
+          "w": "Run",
+          "s": 437,
+          "e": 449
+        },
+        {
+          "w": "the",
+          "s": 449,
+          "e": 452
+        },
+        {
+          "w": "old",
+          "s": 452,
+          "e": 457
+        },
+        {
+          "w": "suite,",
+          "s": 457,
+          "e": 463
+        },
+        {
+          "w": "compare",
+          "s": 469,
+          "e": 476
+        },
+        {
+          "w": "the",
+          "s": 476,
+          "e": 482
+        },
+        {
+          "w": "deltas,",
+          "s": 482,
+          "e": 494
+        },
+        {
+          "w": "and",
+          "s": 496,
+          "e": 500
+        },
+        {
+          "w": "look",
+          "s": 500,
+          "e": 503
+        },
+        {
+          "w": "at",
+          "s": 503,
+          "e": 507
+        },
+        {
+          "w": "the",
+          "s": 507,
+          "e": 509
+        },
+        {
+          "w": "cases",
+          "s": 508,
+          "e": 516
+        },
+        {
+          "w": "that",
+          "s": 516,
+          "e": 521
+        },
+        {
+          "w": "flipped.",
+          "s": 521,
+          "e": 527
+        },
+        {
+          "w": "A",
+          "s": 533,
+          "e": 543
+        },
+        {
+          "w": "few",
+          "s": 543,
+          "e": 548
+        },
+        {
+          "w": "will",
+          "s": 548,
+          "e": 553
+        },
+        {
+          "w": "improve.",
+          "s": 553,
+          "e": 562
+        },
+        {
+          "w": "Others",
+          "s": 579,
+          "e": 591
+        },
+        {
+          "w": "will",
+          "s": 591,
+          "e": 596
+        },
+        {
+          "w": "quietly",
+          "s": 596,
+          "e": 604
+        },
+        {
+          "w": "get",
+          "s": 604,
+          "e": 610
+        },
+        {
+          "w": "worse.",
+          "s": 610,
+          "e": 617
+        },
+        {
+          "w": "And",
+          "s": 621,
+          "e": 627
+        },
+        {
+          "w": "keep",
+          "s": 627,
+          "e": 632
+        },
+        {
+          "w": "a",
+          "s": 632,
+          "e": 635
+        },
+        {
+          "w": "human",
+          "s": 635,
+          "e": 641
+        },
+        {
+          "w": "in",
+          "s": 641,
+          "e": 646
+        },
+        {
+          "w": "the",
+          "s": 646,
+          "e": 648
+        },
+        {
+          "w": "loop",
+          "s": 648,
+          "e": 653
+        },
+        {
+          "w": "for",
+          "s": 653,
+          "e": 658
+        },
+        {
+          "w": "the",
+          "s": 658,
+          "e": 660
+        },
+        {
+          "w": "failures",
+          "s": 660,
+          "e": 670
+        },
+        {
+          "w": "that",
+          "s": 670,
+          "e": 675
+        },
+        {
+          "w": "matter",
+          "s": 675,
+          "e": 680
+        },
+        {
+          "w": "most.",
+          "s": 680,
+          "e": 689
+        },
+        {
+          "w": "Evals",
+          "s": 701,
+          "e": 713
+        },
+        {
+          "w": "do",
+          "s": 713,
+          "e": 716
+        },
+        {
+          "w": "not",
+          "s": 716,
+          "e": 721
+        },
+        {
+          "w": "replace",
+          "s": 721,
+          "e": 728
+        },
+        {
+          "w": "judgment.",
+          "s": 728,
+          "e": 739
+        },
+        {
+          "w": "They",
+          "s": 745,
+          "e": 754
+        },
+        {
+          "w": "show",
+          "s": 754,
+          "e": 759
+        },
+        {
+          "w": "you",
+          "s": 759,
+          "e": 763
+        },
+        {
+          "w": "where",
+          "s": 763,
+          "e": 767
+        },
+        {
+          "w": "it",
+          "s": 767,
+          "e": 770
+        },
+        {
+          "w": "is",
+          "s": 770,
+          "e": 772
+        },
+        {
+          "w": "needed.",
+          "s": 772,
+          "e": 778
+        }
+      ]
+    },
+    {
+      "paragraph": 10,
+      "chapterId": "06-recap",
+      "startFrame": 7949,
+      "durationInFrames": 732,
+      "leadFrames": 15,
+      "voiceFrames": 708,
+      "audioFile": "voiceover/010.so-three-steps.mp3",
+      "timingSource": "whisper",
+      "text": "So, three steps. One: stop treating a leaderboard as a release gate. Pick a handful of real cases from your own traffic. Two: define the task, the grader, and the threshold before you argue about prompts. Three: run the suite on every change, and feed every production failure back into it. That is the whole loop. It is small, it is unglamorous, and it is the difference between hoping your AI feature works and knowing it does.",
+      "words": [
+        {
+          "w": "So,",
+          "s": 15,
+          "e": 26
+        },
+        {
+          "w": "three",
+          "s": 30,
+          "e": 41
+        },
+        {
+          "w": "steps.",
+          "s": 41,
+          "e": 51
+        },
+        {
+          "w": "One:",
+          "s": 60,
+          "e": 74
+        },
+        {
+          "w": "stop",
+          "s": 80,
+          "e": 90
+        },
+        {
+          "w": "treating",
+          "s": 90,
+          "e": 98
+        },
+        {
+          "w": "a",
+          "s": 98,
+          "e": 104
+        },
+        {
+          "w": "leaderboard",
+          "s": 104,
+          "e": 114
+        },
+        {
+          "w": "as",
+          "s": 114,
+          "e": 119
+        },
+        {
+          "w": "a",
+          "s": 119,
+          "e": 121
+        },
+        {
+          "w": "release",
+          "s": 121,
+          "e": 127
+        },
+        {
+          "w": "gate.",
+          "s": 127,
+          "e": 135
+        },
+        {
+          "w": "Pick",
+          "s": 143,
+          "e": 158
+        },
+        {
+          "w": "a",
+          "s": 158,
+          "e": 162
+        },
+        {
+          "w": "handful",
+          "s": 162,
+          "e": 170
+        },
+        {
+          "w": "of",
+          "s": 170,
+          "e": 177
+        },
+        {
+          "w": "real",
+          "s": 177,
+          "e": 181
+        },
+        {
+          "w": "cases",
+          "s": 181,
+          "e": 191
+        },
+        {
+          "w": "from",
+          "s": 191,
+          "e": 198
+        },
+        {
+          "w": "your",
+          "s": 198,
+          "e": 202
+        },
+        {
+          "w": "own",
+          "s": 202,
+          "e": 206
+        },
+        {
+          "w": "traffic.",
+          "s": 206,
+          "e": 215
+        },
+        {
+          "w": "Two:",
+          "s": 228,
+          "e": 243
+        },
+        {
+          "w": "define",
+          "s": 251,
+          "e": 259
+        },
+        {
+          "w": "the",
+          "s": 259,
+          "e": 266
+        },
+        {
+          "w": "task,",
+          "s": 266,
+          "e": 276
+        },
+        {
+          "w": "the",
+          "s": 282,
+          "e": 286
+        },
+        {
+          "w": "grader,",
+          "s": 286,
+          "e": 299
+        },
+        {
+          "w": "and",
+          "s": 300,
+          "e": 307
+        },
+        {
+          "w": "the",
+          "s": 307,
+          "e": 309
+        },
+        {
+          "w": "threshold",
+          "s": 309,
+          "e": 320
+        },
+        {
+          "w": "before",
+          "s": 320,
+          "e": 331
+        },
+        {
+          "w": "you",
+          "s": 331,
+          "e": 336
+        },
+        {
+          "w": "argue",
+          "s": 336,
+          "e": 343
+        },
+        {
+          "w": "about",
+          "s": 343,
+          "e": 350
+        },
+        {
+          "w": "prompts.",
+          "s": 350,
+          "e": 360
+        },
+        {
+          "w": "Three:",
+          "s": 372,
+          "e": 387
+        },
+        {
+          "w": "run",
+          "s": 393,
+          "e": 408
+        },
+        {
+          "w": "the",
+          "s": 408,
+          "e": 412
+        },
+        {
+          "w": "suite",
+          "s": 412,
+          "e": 417
+        },
+        {
+          "w": "on",
+          "s": 417,
+          "e": 422
+        },
+        {
+          "w": "every",
+          "s": 422,
+          "e": 428
+        },
+        {
+          "w": "change,",
+          "s": 428,
+          "e": 439
+        },
+        {
+          "w": "and",
+          "s": 439,
+          "e": 448
+        },
+        {
+          "w": "feed",
+          "s": 448,
+          "e": 453
+        },
+        {
+          "w": "every",
+          "s": 453,
+          "e": 461
+        },
+        {
+          "w": "production",
+          "s": 461,
+          "e": 471
+        },
+        {
+          "w": "failure",
+          "s": 471,
+          "e": 481
+        },
+        {
+          "w": "back",
+          "s": 481,
+          "e": 489
+        },
+        {
+          "w": "into",
+          "s": 489,
+          "e": 497
+        },
+        {
+          "w": "it.",
+          "s": 497,
+          "e": 505
+        },
+        {
+          "w": "That",
+          "s": 508,
+          "e": 523
+        },
+        {
+          "w": "is",
+          "s": 523,
+          "e": 526
+        },
+        {
+          "w": "the",
+          "s": 526,
+          "e": 529
+        },
+        {
+          "w": "whole",
+          "s": 529,
+          "e": 535
+        },
+        {
+          "w": "loop.",
+          "s": 535,
+          "e": 544
+        },
+        {
+          "w": "It",
+          "s": 548,
+          "e": 557
+        },
+        {
+          "w": "is",
+          "s": 557,
+          "e": 559
+        },
+        {
+          "w": "small,",
+          "s": 559,
+          "e": 569
+        },
+        {
+          "w": "it",
+          "s": 574,
+          "e": 578
+        },
+        {
+          "w": "is",
+          "s": 578,
+          "e": 583
+        },
+        {
+          "w": "unglamorous,",
+          "s": 583,
+          "e": 600
+        },
+        {
+          "w": "and",
+          "s": 604,
+          "e": 614
+        },
+        {
+          "w": "it",
+          "s": 614,
+          "e": 617
+        },
+        {
+          "w": "is",
+          "s": 617,
+          "e": 620
+        },
+        {
+          "w": "the",
+          "s": 620,
+          "e": 623
+        },
+        {
+          "w": "difference",
+          "s": 623,
+          "e": 632
+        },
+        {
+          "w": "between",
+          "s": 632,
+          "e": 640
+        },
+        {
+          "w": "hoping",
+          "s": 640,
+          "e": 649
+        },
+        {
+          "w": "your",
+          "s": 649,
+          "e": 656
+        },
+        {
+          "w": "AI",
+          "s": 656,
+          "e": 661
+        },
+        {
+          "w": "feature",
+          "s": 661,
+          "e": 669
+        },
+        {
+          "w": "works",
+          "s": 669,
+          "e": 680
+        },
+        {
+          "w": "and",
+          "s": 680,
+          "e": 689
+        },
+        {
+          "w": "knowing",
+          "s": 689,
+          "e": 696
+        },
+        {
+          "w": "it",
+          "s": 696,
+          "e": 700
+        },
+        {
+          "w": "does.",
+          "s": 700,
+          "e": 706
+        }
+      ]
+    },
+    {
+      "paragraph": 11,
+      "chapterId": "07-outro",
+      "startFrame": 8699,
+      "durationInFrames": 285,
+      "leadFrames": 15,
+      "voiceFrames": 261,
+      "audioFile": "voiceover/011.if-this-helped.mp3",
+      "timingSource": "whisper",
+      "text": "If this helped, hit like, subscribe to Spokio Studio, and drop a comment below. Tell me, which eval are you building first? Thanks for watching, and see you in the next one.",
+      "words": [
+        {
+          "w": "If",
+          "s": 15,
+          "e": 24
+        },
+        {
+          "w": "this",
+          "s": 24,
           "e": 28
         },
         {
           "w": "helped,",
           "s": 28,
-          "e": 37
+          "e": 39
         },
         {
           "w": "hit",
-          "s": 41,
-          "e": 55
+          "s": 42,
+          "e": 46
         },
         {
           "w": "like,",
-          "s": 55,
-          "e": 62
+          "s": 46,
+          "e": 54
         },
         {
           "w": "subscribe",
-          "s": 67,
-          "e": 78
+          "s": 59,
+          "e": 70
         },
         {
           "w": "to",
-          "s": 78,
-          "e": 85
+          "s": 70,
+          "e": 79
         },
         {
           "w": "Spokio",
-          "s": 85,
-          "e": 95
+          "s": 79,
+          "e": 92
         },
         {
           "w": "Studio,",
-          "s": 95,
-          "e": 100
+          "s": 92,
+          "e": 96
         },
         {
           "w": "and",
-          "s": 109,
-          "e": 118
+          "s": 108,
+          "e": 113
         },
         {
           "w": "drop",
-          "s": 118,
-          "e": 123
+          "s": 113,
+          "e": 119
         },
         {
           "w": "a",
-          "s": 123,
-          "e": 126
+          "s": 119,
+          "e": 122
         },
         {
           "w": "comment",
-          "s": 126,
-          "e": 132
+          "s": 122,
+          "e": 130
         },
         {
           "w": "below.",
-          "s": 132,
-          "e": 139
+          "s": 130,
+          "e": 137
         },
         {
-          "w": "Thanks",
-          "s": 151,
-          "e": 161
+          "w": "Tell",
+          "s": 143,
+          "e": 153
         },
         {
-          "w": "for",
-          "s": 161,
-          "e": 164
+          "w": "me,",
+          "s": 153,
+          "e": 158
         },
         {
-          "w": "watching,",
-          "s": 164,
-          "e": 173
+          "w": "which",
+          "s": 160,
+          "e": 167
         },
         {
-          "w": "and",
-          "s": 177,
-          "e": 186
+          "w": "eval",
+          "s": 167,
+          "e": 178
         },
         {
-          "w": "see",
-          "s": 186,
-          "e": 189
+          "w": "are",
+          "s": 178,
+          "e": 181
         },
         {
           "w": "you",
-          "s": 189,
-          "e": 193
+          "s": 181,
+          "e": 184
+        },
+        {
+          "w": "building",
+          "s": 184,
+          "e": 190
+        },
+        {
+          "w": "first?",
+          "s": 190,
+          "e": 199
+        },
+        {
+          "w": "Thanks",
+          "s": 210,
+          "e": 221
+        },
+        {
+          "w": "for",
+          "s": 221,
+          "e": 224
+        },
+        {
+          "w": "watching,",
+          "s": 224,
+          "e": 235
+        },
+        {
+          "w": "and",
+          "s": 238,
+          "e": 243
+        },
+        {
+          "w": "see",
+          "s": 243,
+          "e": 247
+        },
+        {
+          "w": "you",
+          "s": 247,
+          "e": 251
         },
         {
           "w": "in",
-          "s": 193,
-          "e": 196
+          "s": 251,
+          "e": 254
         },
         {
           "w": "the",
-          "s": 196,
-          "e": 198
+          "s": 254,
+          "e": 257
         },
         {
           "w": "next",
-          "s": 197,
-          "e": 201
+          "s": 257,
+          "e": 262
         },
         {
           "w": "one.",
-          "s": 201,
-          "e": 206
+          "s": 262,
+          "e": 267
         }
       ]
     }
   ],
   "brandSting": {
     "afterChapterId": "01-hook",
-    "beforeChapterId": "02-main-point",
-    "startFrame": 162,
+    "beforeChapterId": "02-benchmarks",
+    "startFrame": 866,
     "durationInFrames": 60,
     "exitOverlapFrames": 12,
-    "startSeconds": 5.4,
+    "startSeconds": 28.867,
     "durationSeconds": 2.0,
     "sound": "bass",
     "volume": 0.32

@@ -1,39 +1,572 @@
 1
-00:00:00,500 --> 00:00:01,367
-Welcome to this video.
+00:00:00,500 --> 00:00:05,000
+On November 30, 2026, OpenAI
+shut down its Evals platform.
 
 2
-00:00:01,967 --> 00:00:04,533
-Replace this hook paragraph with
-your real opening narration.
+00:00:05,400 --> 00:00:09,533
+The company that helped popularize evals
+told developers to move them into code.
 
 3
-00:00:07,500 --> 00:00:08,467
-Here is the main point.
+00:00:09,933 --> 00:00:11,567
+That is not the end of evals.
 
 4
-00:00:08,733 --> 00:00:13,033
-Split your script into one paragraph
-per blank line so each paragraph maps to
+00:00:11,667 --> 00:00:13,900
+It is the moment evals
+stop being a dashboard,
 
 5
-00:00:13,033 --> 00:00:15,767
-one voiceover clip and one
-Whisper timing sidecar.
+00:00:13,900 --> 00:00:15,767
+and become part of your release process.
 
 6
-00:00:17,467 --> 00:00:19,033
-If this helped, hit like,
+00:00:16,233 --> 00:00:17,833
+Here is the distinction that matters.
 
 7
-00:00:19,200 --> 00:00:20,300
-subscribe to Spokio Studio,
+00:00:18,133 --> 00:00:21,133
+A benchmark tells you how a model
+scores on someone else's test.
 
 8
-00:00:20,600 --> 00:00:21,600
-and drop a comment below.
+00:00:21,367 --> 00:00:23,433
+An eval tells you whether
+your product works.
 
 9
-00:00:22,000 --> 00:00:23,833
+00:00:23,667 --> 00:00:25,733
+In this video, we build the second one:
+
+10
+00:00:25,867 --> 00:00:28,100
+a small, honest eval suite you can trust.
+
+11
+00:00:30,967 --> 00:00:32,267
+Public benchmarks are useful,
+
+12
+00:00:32,433 --> 00:00:33,767
+but they answer a narrow question:
+
+13
+00:00:34,000 --> 00:00:35,933
+how does this model
+compare on a fixed test?
+
+14
+00:00:36,333 --> 00:00:38,267
+The famous ones have been squeezed hard.
+
+15
+00:00:38,500 --> 00:00:41,400
+A multitask knowledge test
+covers fifty-seven subjects.
+
+16
+00:00:41,700 --> 00:00:44,767
+A graduate level science test is
+designed to be hard to search.
+
+17
+00:00:44,933 --> 00:00:48,100
+A coding benchmark uses five
+hundred human-filtered tasks.
+
+18
+00:00:48,633 --> 00:00:50,367
+These are model-selection tools.
+
+19
+00:00:50,567 --> 00:00:51,800
+They are not your release criteria.
+
+20
+00:00:52,467 --> 00:00:55,933
+Worse, a high score can hide the
+failure your users actually hit,
+
+21
+00:00:56,000 --> 00:00:58,500
+because the benchmark was written
+before your product existed.
+
+22
+00:00:59,900 --> 00:01:01,067
+And the target keeps moving.
+
+23
+00:01:01,433 --> 00:01:04,367
+One research group measures how
+long a task an agent can complete,
+
+24
+00:01:04,567 --> 00:01:07,767
+and that time horizon has doubled
+roughly every seven months for six years.
+
+25
+00:01:08,000 --> 00:01:10,000
+The tasks that matter are getting longer,
+
+26
+00:01:10,100 --> 00:01:12,067
+more agentic, and more
+specific to your workflow.
+
+27
+00:01:12,333 --> 00:01:14,067
+No static leaderboard can follow that.
+
+28
+00:01:14,467 --> 00:01:16,300
+Anthropic learned the
+same lesson the hard way.
+
+29
+00:01:16,867 --> 00:01:18,933
+In a September 2025 postmortem,
+
+30
+00:01:18,967 --> 00:01:22,467
+it admitted its standard evaluations and
+spot checks did not catch a real quality
+
+31
+00:01:22,467 --> 00:01:26,033
+degradation, because those tests were not
+sensitive to what users were reporting.
+
+32
+00:01:26,333 --> 00:01:27,500
+The benchmark was green.
+
+33
+00:01:27,667 --> 00:01:28,767
+The product was not.
+
+34
+00:01:30,433 --> 00:01:31,600
+So what is an eval?
+
+35
+00:01:31,867 --> 00:01:34,267
+Think of it as a tiny
+experiment with four parts.
+
+36
+00:01:34,667 --> 00:01:36,500
+First, a dataset: real inputs,
+
+37
+00:01:36,733 --> 00:01:38,333
+drawn from the traffic you actually serve.
+
+38
+00:01:38,767 --> 00:01:42,133
+Second, a task: the exact thing
+your system must do with each input.
+
+39
+00:01:42,533 --> 00:01:45,500
+Third, a grader: the rule that
+decides whether the output passed.
+
+40
+00:01:46,100 --> 00:01:48,967
+Fourth, a threshold: the score
+that separates ship from stop.
+
+41
+00:01:49,367 --> 00:01:50,067
+That is it.
+
+42
+00:01:50,133 --> 00:01:51,067
+You do not need a platform.
+
+43
+00:01:51,333 --> 00:01:52,967
+A folder of cases, a script,
+
+44
+00:01:53,100 --> 00:01:54,200
+and a number can be an eval.
+
+45
+00:01:54,867 --> 00:01:56,100
+Plumbing is not the hard part.
+
+46
+00:01:56,367 --> 00:01:59,000
+Choosing cases that represent
+the failures you care about is.
+
+47
+00:01:59,967 --> 00:02:01,167
+Here is a concrete example.
+
+48
+00:02:01,700 --> 00:02:05,200
+Suppose you ship a support assistant
+that answers questions about refunds.
+
+49
+00:02:05,200 --> 00:02:07,300
+Your dataset is two hundred real tickets,
+
+50
+00:02:07,533 --> 00:02:08,700
+including the messy ones:
+
+51
+00:02:08,933 --> 00:02:11,000
+angry customers, missing order numbers,
+
+52
+00:02:11,200 --> 00:02:12,200
+and policy edge cases.
+
+53
+00:02:12,533 --> 00:02:16,133
+Your task is to answer with a correct
+refund decision and a citation to policy.
+
+54
+00:02:16,467 --> 00:02:18,733
+Your grader checks the
+decision against a label,
+
+55
+00:02:18,733 --> 00:02:20,133
+and checks that a source is attached.
+
+56
+00:02:20,500 --> 00:02:22,633
+Your threshold might be
+ninety five percent correct,
+
+57
+00:02:22,633 --> 00:02:24,133
+with zero wrong approvals.
+
+58
+00:02:24,433 --> 00:02:26,033
+Now the eval is specific.
+
+59
+00:02:26,033 --> 00:02:28,233
+It can fail for a reason you understand,
+
+60
+00:02:28,233 --> 00:02:30,000
+and pass for evidence you can defend.
+
+61
+00:02:31,867 --> 00:02:32,933
+Graders sit on a ladder.
+
+62
+00:02:33,100 --> 00:02:35,100
+At the bottom, code: exact match,
+
+63
+00:02:35,300 --> 00:02:36,567
+a unit test, a schema check,
+
+64
+00:02:36,767 --> 00:02:37,300
+a regex.
+
+65
+00:02:37,400 --> 00:02:39,400
+Code is cheap, fast, and boring,
+
+66
+00:02:39,500 --> 00:02:40,633
+which is exactly what you want.
+
+67
+00:02:40,767 --> 00:02:42,600
+In the middle, a model acting as a judge.
+
+68
+00:02:42,833 --> 00:02:44,467
+This scales, but it has known biases.
+
+69
+00:02:45,000 --> 00:02:46,767
+Judges favor the first answer they see,
+
+70
+00:02:46,900 --> 00:02:48,133
+and they reward longer answers.
+
+71
+00:02:49,300 --> 00:02:51,800
+OpenAI's own guidance says
+to use pairwise comparisons,
+
+72
+00:02:52,167 --> 00:02:55,667
+control for length, and validate the model
+against expert labels before you trust
+
+73
+00:02:55,667 --> 00:02:55,833
+it.
+
+74
+00:02:56,067 --> 00:02:57,533
+At the top, human review,
+
+75
+00:02:57,533 --> 00:02:59,967
+for the rare cases where
+correctness is a judgment call.
+
+76
+00:03:01,167 --> 00:03:03,633
+The mistake teams make is
+skipping the calibration step.
+
+77
+00:03:03,933 --> 00:03:06,300
+They wire up a judge, run a hundred cases,
+
+78
+00:03:06,500 --> 00:03:07,767
+and treat the score as truth.
+
+79
+00:03:08,167 --> 00:03:10,033
+But a judge is a measurement instrument,
+
+80
+00:03:10,233 --> 00:03:11,167
+and instruments drift.
+
+81
+00:03:11,433 --> 00:03:12,533
+So measure the measurement.
+
+82
+00:03:12,967 --> 00:03:14,533
+Label a small sample by hand.
+
+83
+00:03:14,800 --> 00:03:15,933
+Compare it to those labels.
+
+84
+00:03:16,200 --> 00:03:18,233
+If agreement is low, fix the rubric,
+
+85
+00:03:18,267 --> 00:03:18,833
+not the prompt.
+
+86
+00:03:19,200 --> 00:03:22,033
+And keep a few deterministic
+checks even when you use one,
+
+87
+00:03:22,200 --> 00:03:25,767
+because a model cannot reliably catch a
+broken data field or a missing source.
+
+88
+00:03:26,167 --> 00:03:28,667
+Trust the grader only as far
+as you have tested the grader.
+
+89
+00:03:30,300 --> 00:03:31,233
+Now close the loop.
+
+90
+00:03:31,367 --> 00:03:34,167
+Your eval suite should live in the
+same repository as your product,
+
+91
+00:03:34,167 --> 00:03:36,467
+and run on every change,
+just like your other tests.
+
+92
+00:03:37,067 --> 00:03:40,433
+Start with a small set: twenty to fifty
+cases that cover the failures you have
+
+93
+00:03:40,433 --> 00:03:41,067
+actually seen.
+
+94
+00:03:41,433 --> 00:03:43,433
+When production breaks,
+do not just patch it.
+
+95
+00:03:43,567 --> 00:03:45,100
+Add the failing input to the dataset.
+
+96
+00:03:45,967 --> 00:03:48,000
+That is how the set grows
+in the direction of reality.
+
+97
+00:03:48,467 --> 00:03:49,733
+Track the score over time,
+
+98
+00:03:49,733 --> 00:03:51,567
+and treat a drop as a release blocker,
+
+99
+00:03:51,600 --> 00:03:52,267
+not a curiosity.
+
+100
+00:03:52,567 --> 00:03:53,867
+Do not chase a perfect number.
+
+101
+00:03:54,067 --> 00:03:56,533
+The point is to notice regressions
+before your customers do.
+
+102
+00:03:58,000 --> 00:03:59,433
+Two more habits make this durable.
+
+103
+00:03:59,833 --> 00:04:00,967
+First, version everything:
+
+104
+00:04:01,233 --> 00:04:03,033
+the dataset, the prompt, the model,
+
+105
+00:04:03,133 --> 00:04:03,633
+and the grader.
+
+106
+00:04:03,933 --> 00:04:06,267
+When a score changes, you need
+to know which variable moved.
+
+107
+00:04:06,567 --> 00:04:08,733
+Second, reset your baseline
+when you switch models.
+
+108
+00:04:09,333 --> 00:04:10,867
+A new model is a new measurement,
+
+109
+00:04:10,967 --> 00:04:11,667
+not a free upgrade.
+
+110
+00:04:12,067 --> 00:04:13,967
+Run the old suite, compare the deltas,
+
+111
+00:04:14,033 --> 00:04:15,067
+and look at the cases that flipped.
+
+112
+00:04:15,267 --> 00:04:16,233
+A few will improve.
+
+113
+00:04:16,800 --> 00:04:18,067
+Others will quietly get worse.
+
+114
+00:04:18,200 --> 00:04:20,467
+And keep a human in the loop for
+the failures that matter most.
+
+115
+00:04:20,867 --> 00:04:22,133
+Evals do not replace judgment.
+
+116
+00:04:22,333 --> 00:04:23,433
+They show you where it is needed.
+
+117
+00:04:25,467 --> 00:04:26,667
+So, three steps.
+
+118
+00:04:26,967 --> 00:04:29,467
+One: stop treating a
+leaderboard as a release gate.
+
+119
+00:04:29,733 --> 00:04:32,133
+Pick a handful of real
+cases from your own traffic.
+
+120
+00:04:32,567 --> 00:04:34,933
+Two: define the task, the grader,
+
+121
+00:04:34,967 --> 00:04:36,967
+and the threshold before
+you argue about prompts.
+
+122
+00:04:37,367 --> 00:04:39,600
+Three: run the suite on every change,
+
+123
+00:04:39,600 --> 00:04:41,800
+and feed every production
+failure back into it.
+
+124
+00:04:41,900 --> 00:04:43,100
+That is the whole loop.
+
+125
+00:04:43,233 --> 00:04:44,967
+It is small, it is unglamorous,
+
+126
+00:04:45,100 --> 00:04:48,500
+and it is the difference between hoping
+your AI feature works and knowing it does.
+
+127
+00:04:50,467 --> 00:04:51,767
+If this helped, hit like,
+
+128
+00:04:51,933 --> 00:04:53,167
+subscribe to Spokio Studio,
+
+129
+00:04:53,567 --> 00:04:54,533
+and drop a comment below.
+
+130
+00:04:54,733 --> 00:04:56,600
+Tell me, which eval
+are you building first?
+
+131
+00:04:56,967 --> 00:04:58,867
 Thanks for watching, and
 see you in the next one.

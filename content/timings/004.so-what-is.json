@@ -1,0 +1,1110 @@
+{
+  "audio": "004.so-what-is.mp3",
+  "paragraph": 4,
+  "text": "So what is an eval? Think of it as a tiny experiment with four parts. First, a dataset: real inputs, drawn from the traffic you actually serve. Second, a task: the exact thing your system must do with each input. Third, a grader: the rule that decides whether the output passed. Fourth, a threshold: the score that separates ship from stop. That is it. You do not need a platform. A folder of cases, a script, and a number can be an eval. Plumbing is not the hard part. Choosing cases that represent the failures you care about is.",
+  "transcript": "So, what is an eval? Think of it as a tiny experiment with four parts. First, a dataset, real inputs, drawn from the traffic you actually serve. Second, a task, the exact thing your system must do with each input. Third, a grader, the rule that decides whether the output passed. Fourth, a threshold, the score that separates ship from stop. That is it. You do not need a platform. A folder of cases, a script, and a number can be an eval. Plumbing is not the hard part. Choosing cases that represent the failures you care about is...",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 0
+    }
+  ],
+  "duration": 28.72,
+  "failed_words": 0,
+  "failures": [],
+  "extra_heard": [],
+  "words": [
+    {
+      "word": "So",
+      "start": 0.0,
+      "end": 0.32,
+      "match": "exact"
+    },
+    {
+      "word": "what",
+      "start": 0.38,
+      "end": 0.64,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 0.64,
+      "end": 0.78,
+      "match": "exact"
+    },
+    {
+      "word": "an",
+      "start": 0.78,
+      "end": 0.92,
+      "match": "exact"
+    },
+    {
+      "word": "eval?",
+      "start": 0.92,
+      "end": 1.18,
+      "match": "exact"
+    },
+    {
+      "word": "Think",
+      "start": 1.42,
+      "end": 1.86,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 1.86,
+      "end": 1.96,
+      "match": "exact"
+    },
+    {
+      "word": "it",
+      "start": 1.96,
+      "end": 2.08,
+      "match": "exact"
+    },
+    {
+      "word": "as",
+      "start": 2.08,
+      "end": 2.22,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 2.22,
+      "end": 2.32,
+      "match": "exact"
+    },
+    {
+      "word": "tiny",
+      "start": 2.32,
+      "end": 2.54,
+      "match": "exact"
+    },
+    {
+      "word": "experiment",
+      "start": 2.54,
+      "end": 2.96,
+      "match": "exact"
+    },
+    {
+      "word": "with",
+      "start": 2.96,
+      "end": 3.32,
+      "match": "exact"
+    },
+    {
+      "word": "four",
+      "start": 3.32,
+      "end": 3.48,
+      "match": "exact"
+    },
+    {
+      "word": "parts.",
+      "start": 3.48,
+      "end": 3.82,
+      "match": "exact"
+    },
+    {
+      "word": "First,",
+      "start": 4.22,
+      "end": 4.66,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 4.84,
+      "end": 4.98,
+      "match": "exact"
+    },
+    {
+      "word": "dataset:",
+      "start": 4.98,
+      "end": 5.24,
+      "match": "exact"
+    },
+    {
+      "word": "real",
+      "start": 5.54,
+      "end": 5.74,
+      "match": "exact"
+    },
+    {
+      "word": "inputs,",
+      "start": 5.74,
+      "end": 6.08,
+      "match": "exact"
+    },
+    {
+      "word": "drawn",
+      "start": 6.3,
+      "end": 6.5,
+      "match": "exact"
+    },
+    {
+      "word": "from",
+      "start": 6.5,
+      "end": 6.7,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 6.7,
+      "end": 6.8,
+      "match": "exact"
+    },
+    {
+      "word": "traffic",
+      "start": 6.8,
+      "end": 7.1,
+      "match": "exact"
+    },
+    {
+      "word": "you",
+      "start": 7.1,
+      "end": 7.26,
+      "match": "exact"
+    },
+    {
+      "word": "actually",
+      "start": 7.26,
+      "end": 7.54,
+      "match": "exact"
+    },
+    {
+      "word": "serve.",
+      "start": 7.54,
+      "end": 7.9,
+      "match": "exact"
+    },
+    {
+      "word": "Second,",
+      "start": 8.34,
+      "end": 8.78,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 8.92,
+      "end": 9.04,
+      "match": "exact"
+    },
+    {
+      "word": "task:",
+      "start": 9.04,
+      "end": 9.32,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 9.58,
+      "end": 9.86,
+      "match": "exact"
+    },
+    {
+      "word": "exact",
+      "start": 9.86,
+      "end": 10.08,
+      "match": "exact"
+    },
+    {
+      "word": "thing",
+      "start": 10.08,
+      "end": 10.3,
+      "match": "exact"
+    },
+    {
+      "word": "your",
+      "start": 10.3,
+      "end": 10.44,
+      "match": "exact"
+    },
+    {
+      "word": "system",
+      "start": 10.44,
+      "end": 10.68,
+      "match": "exact"
+    },
+    {
+      "word": "must",
+      "start": 10.68,
+      "end": 10.86,
+      "match": "exact"
+    },
+    {
+      "word": "do",
+      "start": 10.86,
+      "end": 11.1,
+      "match": "exact"
+    },
+    {
+      "word": "with",
+      "start": 11.1,
+      "end": 11.26,
+      "match": "exact"
+    },
+    {
+      "word": "each",
+      "start": 11.26,
+      "end": 11.4,
+      "match": "exact"
+    },
+    {
+      "word": "input.",
+      "start": 11.4,
+      "end": 11.7,
+      "match": "exact"
+    },
+    {
+      "word": "Third,",
+      "start": 12.1,
+      "end": 12.54,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 12.74,
+      "end": 12.88,
+      "match": "exact"
+    },
+    {
+      "word": "grader:",
+      "start": 12.88,
+      "end": 13.28,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 13.32,
+      "end": 13.5,
+      "match": "exact"
+    },
+    {
+      "word": "rule",
+      "start": 13.5,
+      "end": 13.7,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 13.7,
+      "end": 13.84,
+      "match": "exact"
+    },
+    {
+      "word": "decides",
+      "start": 13.84,
+      "end": 14.12,
+      "match": "exact"
+    },
+    {
+      "word": "whether",
+      "start": 14.12,
+      "end": 14.38,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 14.38,
+      "end": 14.52,
+      "match": "exact"
+    },
+    {
+      "word": "output",
+      "start": 14.52,
+      "end": 14.78,
+      "match": "exact"
+    },
+    {
+      "word": "passed.",
+      "start": 14.78,
+      "end": 15.08,
+      "match": "exact"
+    },
+    {
+      "word": "Fourth,",
+      "start": 15.66,
+      "end": 16.1,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 16.28,
+      "end": 16.42,
+      "match": "exact"
+    },
+    {
+      "word": "threshold:",
+      "start": 16.42,
+      "end": 16.72,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 17.0,
+      "end": 17.14,
+      "match": "exact"
+    },
+    {
+      "word": "score",
+      "start": 17.14,
+      "end": 17.32,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 17.32,
+      "end": 17.48,
+      "match": "exact"
+    },
+    {
+      "word": "separates",
+      "start": 17.48,
+      "end": 17.8,
+      "match": "exact"
+    },
+    {
+      "word": "ship",
+      "start": 17.8,
+      "end": 18.06,
+      "match": "exact"
+    },
+    {
+      "word": "from",
+      "start": 18.06,
+      "end": 18.26,
+      "match": "exact"
+    },
+    {
+      "word": "stop.",
+      "start": 18.26,
+      "end": 18.54,
+      "match": "exact"
+    },
+    {
+      "word": "That",
+      "start": 18.94,
+      "end": 19.38,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 19.38,
+      "end": 19.48,
+      "match": "exact"
+    },
+    {
+      "word": "it.",
+      "start": 19.48,
+      "end": 19.62,
+      "match": "exact"
+    },
+    {
+      "word": "You",
+      "start": 19.7,
+      "end": 19.9,
+      "match": "exact"
+    },
+    {
+      "word": "do",
+      "start": 19.9,
+      "end": 19.96,
+      "match": "exact"
+    },
+    {
+      "word": "not",
+      "start": 19.96,
+      "end": 20.12,
+      "match": "exact"
+    },
+    {
+      "word": "need",
+      "start": 20.12,
+      "end": 20.24,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 20.24,
+      "end": 20.36,
+      "match": "exact"
+    },
+    {
+      "word": "platform.",
+      "start": 20.36,
+      "end": 20.64,
+      "match": "exact"
+    },
+    {
+      "word": "A",
+      "start": 20.9,
+      "end": 21.24,
+      "match": "exact"
+    },
+    {
+      "word": "folder",
+      "start": 21.24,
+      "end": 21.5,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 21.5,
+      "end": 21.6,
+      "match": "exact"
+    },
+    {
+      "word": "cases,",
+      "start": 21.6,
+      "end": 21.86,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 22.12,
+      "end": 22.26,
+      "match": "exact"
+    },
+    {
+      "word": "script,",
+      "start": 22.26,
+      "end": 22.52,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 22.66,
+      "end": 22.78,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 22.78,
+      "end": 22.84,
+      "match": "exact"
+    },
+    {
+      "word": "number",
+      "start": 22.84,
+      "end": 23.06,
+      "match": "exact"
+    },
+    {
+      "word": "can",
+      "start": 23.06,
+      "end": 23.24,
+      "match": "exact"
+    },
+    {
+      "word": "be",
+      "start": 23.24,
+      "end": 23.38,
+      "match": "exact"
+    },
+    {
+      "word": "an",
+      "start": 23.38,
+      "end": 23.48,
+      "match": "exact"
+    },
+    {
+      "word": "eval.",
+      "start": 23.48,
+      "end": 23.78,
+      "match": "exact"
+    },
+    {
+      "word": "Plumbing",
+      "start": 24.42,
+      "end": 24.86,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 24.86,
+      "end": 25.02,
+      "match": "exact"
+    },
+    {
+      "word": "not",
+      "start": 25.02,
+      "end": 25.18,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 25.18,
+      "end": 25.28,
+      "match": "exact"
+    },
+    {
+      "word": "hard",
+      "start": 25.28,
+      "end": 25.46,
+      "match": "exact"
+    },
+    {
+      "word": "part.",
+      "start": 25.46,
+      "end": 25.66,
+      "match": "exact"
+    },
+    {
+      "word": "Choosing",
+      "start": 25.94,
+      "end": 26.38,
+      "match": "exact"
+    },
+    {
+      "word": "cases",
+      "start": 26.38,
+      "end": 26.64,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 26.64,
+      "end": 26.8,
+      "match": "exact"
+    },
+    {
+      "word": "represent",
+      "start": 26.8,
+      "end": 27.02,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 27.02,
+      "end": 27.28,
+      "match": "exact"
+    },
+    {
+      "word": "failures",
+      "start": 27.28,
+      "end": 27.52,
+      "match": "exact"
+    },
+    {
+      "word": "you",
+      "start": 27.52,
+      "end": 27.7,
+      "match": "exact"
+    },
+    {
+      "word": "care",
+      "start": 27.7,
+      "end": 27.86,
+      "match": "exact"
+    },
+    {
+      "word": "about",
+      "start": 27.86,
+      "end": 28.08,
+      "match": "exact"
+    },
+    {
+      "word": "is.",
+      "start": 28.08,
+      "end": 28.56,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "So,",
+      "start": 0.0,
+      "end": 0.32
+    },
+    {
+      "word": "what",
+      "start": 0.38,
+      "end": 0.64
+    },
+    {
+      "word": "is",
+      "start": 0.64,
+      "end": 0.78
+    },
+    {
+      "word": "an",
+      "start": 0.78,
+      "end": 0.92
+    },
+    {
+      "word": "eval?",
+      "start": 0.92,
+      "end": 1.18
+    },
+    {
+      "word": "Think",
+      "start": 1.42,
+      "end": 1.86
+    },
+    {
+      "word": "of",
+      "start": 1.86,
+      "end": 1.96
+    },
+    {
+      "word": "it",
+      "start": 1.96,
+      "end": 2.08
+    },
+    {
+      "word": "as",
+      "start": 2.08,
+      "end": 2.22
+    },
+    {
+      "word": "a",
+      "start": 2.22,
+      "end": 2.32
+    },
+    {
+      "word": "tiny",
+      "start": 2.32,
+      "end": 2.54
+    },
+    {
+      "word": "experiment",
+      "start": 2.54,
+      "end": 2.96
+    },
+    {
+      "word": "with",
+      "start": 2.96,
+      "end": 3.32
+    },
+    {
+      "word": "four",
+      "start": 3.32,
+      "end": 3.48
+    },
+    {
+      "word": "parts.",
+      "start": 3.48,
+      "end": 3.82
+    },
+    {
+      "word": "First,",
+      "start": 4.22,
+      "end": 4.66
+    },
+    {
+      "word": "a",
+      "start": 4.84,
+      "end": 4.98
+    },
+    {
+      "word": "dataset,",
+      "start": 4.98,
+      "end": 5.24
+    },
+    {
+      "word": "real",
+      "start": 5.54,
+      "end": 5.74
+    },
+    {
+      "word": "inputs,",
+      "start": 5.74,
+      "end": 6.08
+    },
+    {
+      "word": "drawn",
+      "start": 6.3,
+      "end": 6.5
+    },
+    {
+      "word": "from",
+      "start": 6.5,
+      "end": 6.7
+    },
+    {
+      "word": "the",
+      "start": 6.7,
+      "end": 6.8
+    },
+    {
+      "word": "traffic",
+      "start": 6.8,
+      "end": 7.1
+    },
+    {
+      "word": "you",
+      "start": 7.1,
+      "end": 7.26
+    },
+    {
+      "word": "actually",
+      "start": 7.26,
+      "end": 7.54
+    },
+    {
+      "word": "serve.",
+      "start": 7.54,
+      "end": 7.9
+    },
+    {
+      "word": "Second,",
+      "start": 8.34,
+      "end": 8.78
+    },
+    {
+      "word": "a",
+      "start": 8.92,
+      "end": 9.04
+    },
+    {
+      "word": "task,",
+      "start": 9.04,
+      "end": 9.32
+    },
+    {
+      "word": "the",
+      "start": 9.58,
+      "end": 9.86
+    },
+    {
+      "word": "exact",
+      "start": 9.86,
+      "end": 10.08
+    },
+    {
+      "word": "thing",
+      "start": 10.08,
+      "end": 10.3
+    },
+    {
+      "word": "your",
+      "start": 10.3,
+      "end": 10.44
+    },
+    {
+      "word": "system",
+      "start": 10.44,
+      "end": 10.68
+    },
+    {
+      "word": "must",
+      "start": 10.68,
+      "end": 10.86
+    },
+    {
+      "word": "do",
+      "start": 10.86,
+      "end": 11.1
+    },
+    {
+      "word": "with",
+      "start": 11.1,
+      "end": 11.26
+    },
+    {
+      "word": "each",
+      "start": 11.26,
+      "end": 11.4
+    },
+    {
+      "word": "input.",
+      "start": 11.4,
+      "end": 11.7
+    },
+    {
+      "word": "Third,",
+      "start": 12.1,
+      "end": 12.54
+    },
+    {
+      "word": "a",
+      "start": 12.74,
+      "end": 12.88
+    },
+    {
+      "word": "grader,",
+      "start": 12.88,
+      "end": 13.28
+    },
+    {
+      "word": "the",
+      "start": 13.32,
+      "end": 13.5
+    },
+    {
+      "word": "rule",
+      "start": 13.5,
+      "end": 13.7
+    },
+    {
+      "word": "that",
+      "start": 13.7,
+      "end": 13.84
+    },
+    {
+      "word": "decides",
+      "start": 13.84,
+      "end": 14.12
+    },
+    {
+      "word": "whether",
+      "start": 14.12,
+      "end": 14.38
+    },
+    {
+      "word": "the",
+      "start": 14.38,
+      "end": 14.52
+    },
+    {
+      "word": "output",
+      "start": 14.52,
+      "end": 14.78
+    },
+    {
+      "word": "passed.",
+      "start": 14.78,
+      "end": 15.08
+    },
+    {
+      "word": "Fourth,",
+      "start": 15.66,
+      "end": 16.1
+    },
+    {
+      "word": "a",
+      "start": 16.28,
+      "end": 16.42
+    },
+    {
+      "word": "threshold,",
+      "start": 16.42,
+      "end": 16.72
+    },
+    {
+      "word": "the",
+      "start": 17.0,
+      "end": 17.14
+    },
+    {
+      "word": "score",
+      "start": 17.14,
+      "end": 17.32
+    },
+    {
+      "word": "that",
+      "start": 17.32,
+      "end": 17.48
+    },
+    {
+      "word": "separates",
+      "start": 17.48,
+      "end": 17.8
+    },
+    {
+      "word": "ship",
+      "start": 17.8,
+      "end": 18.06
+    },
+    {
+      "word": "from",
+      "start": 18.06,
+      "end": 18.26
+    },
+    {
+      "word": "stop.",
+      "start": 18.26,
+      "end": 18.54
+    },
+    {
+      "word": "That",
+      "start": 18.94,
+      "end": 19.38
+    },
+    {
+      "word": "is",
+      "start": 19.38,
+      "end": 19.48
+    },
+    {
+      "word": "it.",
+      "start": 19.48,
+      "end": 19.62
+    },
+    {
+      "word": "You",
+      "start": 19.7,
+      "end": 19.9
+    },
+    {
+      "word": "do",
+      "start": 19.9,
+      "end": 19.96
+    },
+    {
+      "word": "not",
+      "start": 19.96,
+      "end": 20.12
+    },
+    {
+      "word": "need",
+      "start": 20.12,
+      "end": 20.24
+    },
+    {
+      "word": "a",
+      "start": 20.24,
+      "end": 20.36
+    },
+    {
+      "word": "platform.",
+      "start": 20.36,
+      "end": 20.64
+    },
+    {
+      "word": "A",
+      "start": 20.9,
+      "end": 21.24
+    },
+    {
+      "word": "folder",
+      "start": 21.24,
+      "end": 21.5
+    },
+    {
+      "word": "of",
+      "start": 21.5,
+      "end": 21.6
+    },
+    {
+      "word": "cases,",
+      "start": 21.6,
+      "end": 21.86
+    },
+    {
+      "word": "a",
+      "start": 22.12,
+      "end": 22.26
+    },
+    {
+      "word": "script,",
+      "start": 22.26,
+      "end": 22.52
+    },
+    {
+      "word": "and",
+      "start": 22.66,
+      "end": 22.78
+    },
+    {
+      "word": "a",
+      "start": 22.78,
+      "end": 22.84
+    },
+    {
+      "word": "number",
+      "start": 22.84,
+      "end": 23.06
+    },
+    {
+      "word": "can",
+      "start": 23.06,
+      "end": 23.24
+    },
+    {
+      "word": "be",
+      "start": 23.24,
+      "end": 23.38
+    },
+    {
+      "word": "an",
+      "start": 23.38,
+      "end": 23.48
+    },
+    {
+      "word": "eval.",
+      "start": 23.48,
+      "end": 23.78
+    },
+    {
+      "word": "Plumbing",
+      "start": 24.42,
+      "end": 24.86
+    },
+    {
+      "word": "is",
+      "start": 24.86,
+      "end": 25.02
+    },
+    {
+      "word": "not",
+      "start": 25.02,
+      "end": 25.18
+    },
+    {
+      "word": "the",
+      "start": 25.18,
+      "end": 25.28
+    },
+    {
+      "word": "hard",
+      "start": 25.28,
+      "end": 25.46
+    },
+    {
+      "word": "part.",
+      "start": 25.46,
+      "end": 25.66
+    },
+    {
+      "word": "Choosing",
+      "start": 25.94,
+      "end": 26.38
+    },
+    {
+      "word": "cases",
+      "start": 26.38,
+      "end": 26.64
+    },
+    {
+      "word": "that",
+      "start": 26.64,
+      "end": 26.8
+    },
+    {
+      "word": "represent",
+      "start": 26.8,
+      "end": 27.02
+    },
+    {
+      "word": "the",
+      "start": 27.02,
+      "end": 27.28
+    },
+    {
+      "word": "failures",
+      "start": 27.28,
+      "end": 27.52
+    },
+    {
+      "word": "you",
+      "start": 27.52,
+      "end": 27.7
+    },
+    {
+      "word": "care",
+      "start": 27.7,
+      "end": 27.86
+    },
+    {
+      "word": "about",
+      "start": 27.86,
+      "end": 28.08
+    },
+    {
+      "word": "is...",
+      "start": 28.08,
+      "end": 28.56
+    }
+  ]
+}

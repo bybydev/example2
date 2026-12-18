@@ -1,0 +1,998 @@
+{
+  "audio": "001.on-november-30.mp3",
+  "paragraph": 1,
+  "text": "On November 30, 2026, OpenAI shut down its Evals platform. The company that helped popularize evals told developers to move them into code. That is not the end of evals. It is the moment evals stop being a dashboard, and become part of your release process. Here is the distinction that matters. A benchmark tells you how a model scores on someone else's test. An eval tells you whether your product works. In this video, we build the second one: a small, honest eval suite you can trust.",
+  "transcript": "On November 30th, 2026, OpenAI shut down its evals platform. The company that helped popularize evals told developers to move them into code. That is not the end of evals. It is the moment evals stop being a dashboard and become part of your release process. Here is the distinction that matters. A benchmark tells you how a model scores on someone else's test. An eval tells you whether your product works. In this video, we build the second one, a small, honest eval suite you can trust.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 1
+    }
+  ],
+  "duration": 28.04,
+  "failed_words": 1,
+  "failures": [
+    {
+      "index": 2,
+      "word": "30,",
+      "match": "approx",
+      "heard": "30th,",
+      "start": 0.46
+    }
+  ],
+  "extra_heard": [],
+  "words": [
+    {
+      "word": "On",
+      "start": 0.0,
+      "end": 0.24,
+      "match": "exact"
+    },
+    {
+      "word": "November",
+      "start": 0.24,
+      "end": 0.46,
+      "match": "exact"
+    },
+    {
+      "word": "30,",
+      "start": 0.46,
+      "end": 1.14,
+      "match": "approx",
+      "heard": "30th,"
+    },
+    {
+      "word": "2026,",
+      "start": 1.14,
+      "end": 1.88,
+      "match": "exact"
+    },
+    {
+      "word": "OpenAI",
+      "start": 2.28,
+      "end": 2.98,
+      "match": "exact"
+    },
+    {
+      "word": "shut",
+      "start": 2.98,
+      "end": 3.38,
+      "match": "exact"
+    },
+    {
+      "word": "down",
+      "start": 3.38,
+      "end": 3.66,
+      "match": "exact"
+    },
+    {
+      "word": "its",
+      "start": 3.66,
+      "end": 3.88,
+      "match": "exact"
+    },
+    {
+      "word": "Evals",
+      "start": 3.88,
+      "end": 4.24,
+      "match": "exact"
+    },
+    {
+      "word": "platform.",
+      "start": 4.24,
+      "end": 4.5,
+      "match": "exact"
+    },
+    {
+      "word": "The",
+      "start": 4.9,
+      "end": 5.42,
+      "match": "exact"
+    },
+    {
+      "word": "company",
+      "start": 5.42,
+      "end": 5.78,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 5.78,
+      "end": 5.92,
+      "match": "exact"
+    },
+    {
+      "word": "helped",
+      "start": 5.92,
+      "end": 6.1,
+      "match": "exact"
+    },
+    {
+      "word": "popularize",
+      "start": 6.1,
+      "end": 6.76,
+      "match": "exact"
+    },
+    {
+      "word": "evals",
+      "start": 6.76,
+      "end": 7.16,
+      "match": "exact"
+    },
+    {
+      "word": "told",
+      "start": 7.16,
+      "end": 7.44,
+      "match": "exact"
+    },
+    {
+      "word": "developers",
+      "start": 7.44,
+      "end": 7.9,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 7.9,
+      "end": 8.22,
+      "match": "exact"
+    },
+    {
+      "word": "move",
+      "start": 8.22,
+      "end": 8.42,
+      "match": "exact"
+    },
+    {
+      "word": "them",
+      "start": 8.42,
+      "end": 8.56,
+      "match": "exact"
+    },
+    {
+      "word": "into",
+      "start": 8.56,
+      "end": 8.72,
+      "match": "exact"
+    },
+    {
+      "word": "code.",
+      "start": 8.72,
+      "end": 9.04,
+      "match": "exact"
+    },
+    {
+      "word": "That",
+      "start": 9.42,
+      "end": 9.94,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 9.94,
+      "end": 10.06,
+      "match": "exact"
+    },
+    {
+      "word": "not",
+      "start": 10.06,
+      "end": 10.22,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 10.22,
+      "end": 10.38,
+      "match": "exact"
+    },
+    {
+      "word": "end",
+      "start": 10.38,
+      "end": 10.54,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 10.54,
+      "end": 10.66,
+      "match": "exact"
+    },
+    {
+      "word": "evals.",
+      "start": 10.66,
+      "end": 11.06,
+      "match": "exact"
+    },
+    {
+      "word": "It",
+      "start": 11.18,
+      "end": 11.56,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 11.56,
+      "end": 11.68,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 11.68,
+      "end": 11.76,
+      "match": "exact"
+    },
+    {
+      "word": "moment",
+      "start": 11.76,
+      "end": 12.0,
+      "match": "exact"
+    },
+    {
+      "word": "evals",
+      "start": 12.0,
+      "end": 12.44,
+      "match": "exact"
+    },
+    {
+      "word": "stop",
+      "start": 12.44,
+      "end": 12.64,
+      "match": "exact"
+    },
+    {
+      "word": "being",
+      "start": 12.64,
+      "end": 12.9,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 12.9,
+      "end": 13.06,
+      "match": "exact"
+    },
+    {
+      "word": "dashboard,",
+      "start": 13.06,
+      "end": 13.4,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 13.4,
+      "end": 13.88,
+      "match": "exact"
+    },
+    {
+      "word": "become",
+      "start": 13.88,
+      "end": 14.08,
+      "match": "exact"
+    },
+    {
+      "word": "part",
+      "start": 14.08,
+      "end": 14.38,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 14.38,
+      "end": 14.58,
+      "match": "exact"
+    },
+    {
+      "word": "your",
+      "start": 14.58,
+      "end": 14.7,
+      "match": "exact"
+    },
+    {
+      "word": "release",
+      "start": 14.7,
+      "end": 14.92,
+      "match": "exact"
+    },
+    {
+      "word": "process.",
+      "start": 14.92,
+      "end": 15.26,
+      "match": "exact"
+    },
+    {
+      "word": "Here",
+      "start": 15.72,
+      "end": 16.08,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 16.08,
+      "end": 16.3,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 16.3,
+      "end": 16.42,
+      "match": "exact"
+    },
+    {
+      "word": "distinction",
+      "start": 16.42,
+      "end": 16.74,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 16.74,
+      "end": 17.04,
+      "match": "exact"
+    },
+    {
+      "word": "matters.",
+      "start": 17.04,
+      "end": 17.34,
+      "match": "exact"
+    },
+    {
+      "word": "A",
+      "start": 17.64,
+      "end": 18.0,
+      "match": "exact"
+    },
+    {
+      "word": "benchmark",
+      "start": 18.0,
+      "end": 18.28,
+      "match": "exact"
+    },
+    {
+      "word": "tells",
+      "start": 18.28,
+      "end": 18.58,
+      "match": "exact"
+    },
+    {
+      "word": "you",
+      "start": 18.58,
+      "end": 18.8,
+      "match": "exact"
+    },
+    {
+      "word": "how",
+      "start": 18.8,
+      "end": 18.94,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 18.94,
+      "end": 19.06,
+      "match": "exact"
+    },
+    {
+      "word": "model",
+      "start": 19.06,
+      "end": 19.28,
+      "match": "exact"
+    },
+    {
+      "word": "scores",
+      "start": 19.28,
+      "end": 19.46,
+      "match": "exact"
+    },
+    {
+      "word": "on",
+      "start": 19.46,
+      "end": 19.8,
+      "match": "exact"
+    },
+    {
+      "word": "someone",
+      "start": 19.8,
+      "end": 20.04,
+      "match": "exact"
+    },
+    {
+      "word": "else's",
+      "start": 20.04,
+      "end": 20.32,
+      "match": "exact"
+    },
+    {
+      "word": "test.",
+      "start": 20.32,
+      "end": 20.62,
+      "match": "exact"
+    },
+    {
+      "word": "An",
+      "start": 20.86,
+      "end": 21.34,
+      "match": "exact"
+    },
+    {
+      "word": "eval",
+      "start": 21.34,
+      "end": 21.62,
+      "match": "exact"
+    },
+    {
+      "word": "tells",
+      "start": 21.62,
+      "end": 21.76,
+      "match": "exact"
+    },
+    {
+      "word": "you",
+      "start": 21.76,
+      "end": 22.04,
+      "match": "exact"
+    },
+    {
+      "word": "whether",
+      "start": 22.04,
+      "end": 22.18,
+      "match": "exact"
+    },
+    {
+      "word": "your",
+      "start": 22.18,
+      "end": 22.36,
+      "match": "exact"
+    },
+    {
+      "word": "product",
+      "start": 22.36,
+      "end": 22.6,
+      "match": "exact"
+    },
+    {
+      "word": "works.",
+      "start": 22.6,
+      "end": 22.92,
+      "match": "exact"
+    },
+    {
+      "word": "In",
+      "start": 23.18,
+      "end": 23.64,
+      "match": "exact"
+    },
+    {
+      "word": "this",
+      "start": 23.64,
+      "end": 23.8,
+      "match": "exact"
+    },
+    {
+      "word": "video,",
+      "start": 23.8,
+      "end": 24.1,
+      "match": "exact"
+    },
+    {
+      "word": "we",
+      "start": 24.24,
+      "end": 24.46,
+      "match": "exact"
+    },
+    {
+      "word": "build",
+      "start": 24.46,
+      "end": 24.66,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 24.66,
+      "end": 24.8,
+      "match": "exact"
+    },
+    {
+      "word": "second",
+      "start": 24.8,
+      "end": 25.02,
+      "match": "exact"
+    },
+    {
+      "word": "one:",
+      "start": 25.02,
+      "end": 25.24,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 25.36,
+      "end": 25.58,
+      "match": "exact"
+    },
+    {
+      "word": "small,",
+      "start": 25.58,
+      "end": 26.0,
+      "match": "exact"
+    },
+    {
+      "word": "honest",
+      "start": 26.0,
+      "end": 26.42,
+      "match": "exact"
+    },
+    {
+      "word": "eval",
+      "start": 26.42,
+      "end": 26.8,
+      "match": "exact"
+    },
+    {
+      "word": "suite",
+      "start": 26.8,
+      "end": 26.96,
+      "match": "exact"
+    },
+    {
+      "word": "you",
+      "start": 26.96,
+      "end": 27.26,
+      "match": "exact"
+    },
+    {
+      "word": "can",
+      "start": 27.26,
+      "end": 27.38,
+      "match": "exact"
+    },
+    {
+      "word": "trust.",
+      "start": 27.38,
+      "end": 27.6,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "On",
+      "start": 0.0,
+      "end": 0.24
+    },
+    {
+      "word": "November",
+      "start": 0.24,
+      "end": 0.46
+    },
+    {
+      "word": "30th,",
+      "start": 0.46,
+      "end": 1.14
+    },
+    {
+      "word": "2026,",
+      "start": 1.14,
+      "end": 1.88
+    },
+    {
+      "word": "OpenAI",
+      "start": 2.28,
+      "end": 2.98
+    },
+    {
+      "word": "shut",
+      "start": 2.98,
+      "end": 3.38
+    },
+    {
+      "word": "down",
+      "start": 3.38,
+      "end": 3.66
+    },
+    {
+      "word": "its",
+      "start": 3.66,
+      "end": 3.88
+    },
+    {
+      "word": "evals",
+      "start": 3.88,
+      "end": 4.24
+    },
+    {
+      "word": "platform.",
+      "start": 4.24,
+      "end": 4.5
+    },
+    {
+      "word": "The",
+      "start": 4.9,
+      "end": 5.42
+    },
+    {
+      "word": "company",
+      "start": 5.42,
+      "end": 5.78
+    },
+    {
+      "word": "that",
+      "start": 5.78,
+      "end": 5.92
+    },
+    {
+      "word": "helped",
+      "start": 5.92,
+      "end": 6.1
+    },
+    {
+      "word": "popularize",
+      "start": 6.1,
+      "end": 6.76
+    },
+    {
+      "word": "evals",
+      "start": 6.76,
+      "end": 7.16
+    },
+    {
+      "word": "told",
+      "start": 7.16,
+      "end": 7.44
+    },
+    {
+      "word": "developers",
+      "start": 7.44,
+      "end": 7.9
+    },
+    {
+      "word": "to",
+      "start": 7.9,
+      "end": 8.22
+    },
+    {
+      "word": "move",
+      "start": 8.22,
+      "end": 8.42
+    },
+    {
+      "word": "them",
+      "start": 8.42,
+      "end": 8.56
+    },
+    {
+      "word": "into",
+      "start": 8.56,
+      "end": 8.72
+    },
+    {
+      "word": "code.",
+      "start": 8.72,
+      "end": 9.04
+    },
+    {
+      "word": "That",
+      "start": 9.42,
+      "end": 9.94
+    },
+    {
+      "word": "is",
+      "start": 9.94,
+      "end": 10.06
+    },
+    {
+      "word": "not",
+      "start": 10.06,
+      "end": 10.22
+    },
+    {
+      "word": "the",
+      "start": 10.22,
+      "end": 10.38
+    },
+    {
+      "word": "end",
+      "start": 10.38,
+      "end": 10.54
+    },
+    {
+      "word": "of",
+      "start": 10.54,
+      "end": 10.66
+    },
+    {
+      "word": "evals.",
+      "start": 10.66,
+      "end": 11.06
+    },
+    {
+      "word": "It",
+      "start": 11.18,
+      "end": 11.56
+    },
+    {
+      "word": "is",
+      "start": 11.56,
+      "end": 11.68
+    },
+    {
+      "word": "the",
+      "start": 11.68,
+      "end": 11.76
+    },
+    {
+      "word": "moment",
+      "start": 11.76,
+      "end": 12.0
+    },
+    {
+      "word": "evals",
+      "start": 12.0,
+      "end": 12.44
+    },
+    {
+      "word": "stop",
+      "start": 12.44,
+      "end": 12.64
+    },
+    {
+      "word": "being",
+      "start": 12.64,
+      "end": 12.9
+    },
+    {
+      "word": "a",
+      "start": 12.9,
+      "end": 13.06
+    },
+    {
+      "word": "dashboard",
+      "start": 13.06,
+      "end": 13.4
+    },
+    {
+      "word": "and",
+      "start": 13.4,
+      "end": 13.88
+    },
+    {
+      "word": "become",
+      "start": 13.88,
+      "end": 14.08
+    },
+    {
+      "word": "part",
+      "start": 14.08,
+      "end": 14.38
+    },
+    {
+      "word": "of",
+      "start": 14.38,
+      "end": 14.58
+    },
+    {
+      "word": "your",
+      "start": 14.58,
+      "end": 14.7
+    },
+    {
+      "word": "release",
+      "start": 14.7,
+      "end": 14.92
+    },
+    {
+      "word": "process.",
+      "start": 14.92,
+      "end": 15.26
+    },
+    {
+      "word": "Here",
+      "start": 15.72,
+      "end": 16.08
+    },
+    {
+      "word": "is",
+      "start": 16.08,
+      "end": 16.3
+    },
+    {
+      "word": "the",
+      "start": 16.3,
+      "end": 16.42
+    },
+    {
+      "word": "distinction",
+      "start": 16.42,
+      "end": 16.74
+    },
+    {
+      "word": "that",
+      "start": 16.74,
+      "end": 17.04
+    },
+    {
+      "word": "matters.",
+      "start": 17.04,
+      "end": 17.34
+    },
+    {
+      "word": "A",
+      "start": 17.64,
+      "end": 18.0
+    },
+    {
+      "word": "benchmark",
+      "start": 18.0,
+      "end": 18.28
+    },
+    {
+      "word": "tells",
+      "start": 18.28,
+      "end": 18.58
+    },
+    {
+      "word": "you",
+      "start": 18.58,
+      "end": 18.8
+    },
+    {
+      "word": "how",
+      "start": 18.8,
+      "end": 18.94
+    },
+    {
+      "word": "a",
+      "start": 18.94,
+      "end": 19.06
+    },
+    {
+      "word": "model",
+      "start": 19.06,
+      "end": 19.28
+    },
+    {
+      "word": "scores",
+      "start": 19.28,
+      "end": 19.46
+    },
+    {
+      "word": "on",
+      "start": 19.46,
+      "end": 19.8
+    },
+    {
+      "word": "someone",
+      "start": 19.8,
+      "end": 20.04
+    },
+    {
+      "word": "else's",
+      "start": 20.04,
+      "end": 20.32
+    },
+    {
+      "word": "test.",
+      "start": 20.32,
+      "end": 20.62
+    },
+    {
+      "word": "An",
+      "start": 20.86,
+      "end": 21.34
+    },
+    {
+      "word": "eval",
+      "start": 21.34,
+      "end": 21.62
+    },
+    {
+      "word": "tells",
+      "start": 21.62,
+      "end": 21.76
+    },
+    {
+      "word": "you",
+      "start": 21.76,
+      "end": 22.04
+    },
+    {
+      "word": "whether",
+      "start": 22.04,
+      "end": 22.18
+    },
+    {
+      "word": "your",
+      "start": 22.18,
+      "end": 22.36
+    },
+    {
+      "word": "product",
+      "start": 22.36,
+      "end": 22.6
+    },
+    {
+      "word": "works.",
+      "start": 22.6,
+      "end": 22.92
+    },
+    {
+      "word": "In",
+      "start": 23.18,
+      "end": 23.64
+    },
+    {
+      "word": "this",
+      "start": 23.64,
+      "end": 23.8
+    },
+    {
+      "word": "video,",
+      "start": 23.8,
+      "end": 24.1
+    },
+    {
+      "word": "we",
+      "start": 24.24,
+      "end": 24.46
+    },
+    {
+      "word": "build",
+      "start": 24.46,
+      "end": 24.66
+    },
+    {
+      "word": "the",
+      "start": 24.66,
+      "end": 24.8
+    },
+    {
+      "word": "second",
+      "start": 24.8,
+      "end": 25.02
+    },
+    {
+      "word": "one,",
+      "start": 25.02,
+      "end": 25.24
+    },
+    {
+      "word": "a",
+      "start": 25.36,
+      "end": 25.58
+    },
+    {
+      "word": "small,",
+      "start": 25.58,
+      "end": 26.0
+    },
+    {
+      "word": "honest",
+      "start": 26.0,
+      "end": 26.42
+    },
+    {
+      "word": "eval",
+      "start": 26.42,
+      "end": 26.8
+    },
+    {
+      "word": "suite",
+      "start": 26.8,
+      "end": 26.96
+    },
+    {
+      "word": "you",
+      "start": 26.96,
+      "end": 27.26
+    },
+    {
+      "word": "can",
+      "start": 27.26,
+      "end": 27.38
+    },
+    {
+      "word": "trust.",
+      "start": 27.38,
+      "end": 27.6
+    }
+  ]
+}

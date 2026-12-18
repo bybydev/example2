@@ -1,0 +1,1077 @@
+{
+  "audio": "006.graders-sit-on.mp3",
+  "paragraph": 6,
+  "text": "Graders sit on a ladder. At the bottom, code: exact match, a unit test, a schema check, a regex. Code is cheap, fast, and boring, which is exactly what you want. In the middle, a model acting as a judge. This scales, but it has known biases. Judges favor the first answer they see, and they reward longer answers. OpenAI's own guidance says to use pairwise comparisons, control for length, and validate the model against expert labels before you trust it. At the top, human review, for the rare cases where correctness is a judgment call.",
+  "transcript": "Graders sit on a ladder. At the bottom, code, exact match, a unit test, a schema check, a regex. Code is cheap, fast, and boring, which is exactly what you want. In the middle, a model acting as a judge. This scales, but it has known biases. Judges favor the first answer they see, and they reward longer answers. OpenAI's own guidance says to use pairwise comparisons, control for length, and validate the model against expert labels before you trust it. At the top, human review for the rare cases where correctness is a judgment call.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 0
+    }
+  ],
+  "duration": 28.48,
+  "failed_words": 0,
+  "failures": [],
+  "extra_heard": [],
+  "words": [
+    {
+      "word": "Graders",
+      "start": 0.0,
+      "end": 0.44,
+      "match": "exact"
+    },
+    {
+      "word": "sit",
+      "start": 0.44,
+      "end": 0.64,
+      "match": "exact"
+    },
+    {
+      "word": "on",
+      "start": 0.64,
+      "end": 0.78,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 0.78,
+      "end": 0.86,
+      "match": "exact"
+    },
+    {
+      "word": "ladder.",
+      "start": 0.86,
+      "end": 1.06,
+      "match": "exact"
+    },
+    {
+      "word": "At",
+      "start": 1.22,
+      "end": 1.64,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 1.64,
+      "end": 1.76,
+      "match": "exact"
+    },
+    {
+      "word": "bottom,",
+      "start": 1.76,
+      "end": 2.1,
+      "match": "exact"
+    },
+    {
+      "word": "code:",
+      "start": 2.16,
+      "end": 2.5,
+      "match": "exact"
+    },
+    {
+      "word": "exact",
+      "start": 2.7,
+      "end": 2.92,
+      "match": "exact"
+    },
+    {
+      "word": "match,",
+      "start": 2.92,
+      "end": 3.22,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 3.44,
+      "end": 3.54,
+      "match": "exact"
+    },
+    {
+      "word": "unit",
+      "start": 3.54,
+      "end": 3.74,
+      "match": "exact"
+    },
+    {
+      "word": "test,",
+      "start": 3.74,
+      "end": 4.02,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 4.18,
+      "end": 4.22,
+      "match": "exact"
+    },
+    {
+      "word": "schema",
+      "start": 4.22,
+      "end": 4.48,
+      "match": "exact"
+    },
+    {
+      "word": "check,",
+      "start": 4.48,
+      "end": 4.7,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 4.9,
+      "end": 4.98,
+      "match": "exact"
+    },
+    {
+      "word": "regex.",
+      "start": 4.98,
+      "end": 5.42,
+      "match": "exact"
+    },
+    {
+      "word": "Code",
+      "start": 5.52,
+      "end": 5.94,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 5.94,
+      "end": 6.14,
+      "match": "exact"
+    },
+    {
+      "word": "cheap,",
+      "start": 6.14,
+      "end": 6.46,
+      "match": "exact"
+    },
+    {
+      "word": "fast,",
+      "start": 6.56,
+      "end": 6.9,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 7.06,
+      "end": 7.22,
+      "match": "exact"
+    },
+    {
+      "word": "boring,",
+      "start": 7.22,
+      "end": 7.52,
+      "match": "exact"
+    },
+    {
+      "word": "which",
+      "start": 7.62,
+      "end": 7.74,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 7.74,
+      "end": 7.82,
+      "match": "exact"
+    },
+    {
+      "word": "exactly",
+      "start": 7.82,
+      "end": 8.12,
+      "match": "exact"
+    },
+    {
+      "word": "what",
+      "start": 8.12,
+      "end": 8.4,
+      "match": "exact"
+    },
+    {
+      "word": "you",
+      "start": 8.4,
+      "end": 8.5,
+      "match": "exact"
+    },
+    {
+      "word": "want.",
+      "start": 8.5,
+      "end": 8.76,
+      "match": "exact"
+    },
+    {
+      "word": "In",
+      "start": 8.9,
+      "end": 9.2,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 9.2,
+      "end": 9.3,
+      "match": "exact"
+    },
+    {
+      "word": "middle,",
+      "start": 9.3,
+      "end": 9.58,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 9.62,
+      "end": 9.72,
+      "match": "exact"
+    },
+    {
+      "word": "model",
+      "start": 9.72,
+      "end": 9.92,
+      "match": "exact"
+    },
+    {
+      "word": "acting",
+      "start": 9.92,
+      "end": 10.2,
+      "match": "exact"
+    },
+    {
+      "word": "as",
+      "start": 10.2,
+      "end": 10.44,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 10.44,
+      "end": 10.54,
+      "match": "exact"
+    },
+    {
+      "word": "judge.",
+      "start": 10.54,
+      "end": 10.74,
+      "match": "exact"
+    },
+    {
+      "word": "This",
+      "start": 10.96,
+      "end": 11.3,
+      "match": "exact"
+    },
+    {
+      "word": "scales,",
+      "start": 11.3,
+      "end": 11.64,
+      "match": "exact"
+    },
+    {
+      "word": "but",
+      "start": 11.74,
+      "end": 11.9,
+      "match": "exact"
+    },
+    {
+      "word": "it",
+      "start": 11.9,
+      "end": 12.02,
+      "match": "exact"
+    },
+    {
+      "word": "has",
+      "start": 12.02,
+      "end": 12.06,
+      "match": "exact"
+    },
+    {
+      "word": "known",
+      "start": 12.06,
+      "end": 12.24,
+      "match": "exact"
+    },
+    {
+      "word": "biases.",
+      "start": 12.24,
+      "end": 12.6,
+      "match": "exact"
+    },
+    {
+      "word": "Judges",
+      "start": 13.14,
+      "end": 13.58,
+      "match": "exact"
+    },
+    {
+      "word": "favor",
+      "start": 13.58,
+      "end": 13.82,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 13.82,
+      "end": 14.0,
+      "match": "exact"
+    },
+    {
+      "word": "first",
+      "start": 14.0,
+      "end": 14.18,
+      "match": "exact"
+    },
+    {
+      "word": "answer",
+      "start": 14.18,
+      "end": 14.48,
+      "match": "exact"
+    },
+    {
+      "word": "they",
+      "start": 14.48,
+      "end": 14.66,
+      "match": "exact"
+    },
+    {
+      "word": "see,",
+      "start": 14.66,
+      "end": 14.9,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 15.02,
+      "end": 15.2,
+      "match": "exact"
+    },
+    {
+      "word": "they",
+      "start": 15.2,
+      "end": 15.28,
+      "match": "exact"
+    },
+    {
+      "word": "reward",
+      "start": 15.28,
+      "end": 15.52,
+      "match": "exact"
+    },
+    {
+      "word": "longer",
+      "start": 15.52,
+      "end": 15.86,
+      "match": "exact"
+    },
+    {
+      "word": "answers.",
+      "start": 15.86,
+      "end": 16.26,
+      "match": "exact"
+    },
+    {
+      "word": "OpenAI's",
+      "start": 17.44,
+      "end": 17.88,
+      "match": "exact"
+    },
+    {
+      "word": "own",
+      "start": 17.88,
+      "end": 18.04,
+      "match": "exact"
+    },
+    {
+      "word": "guidance",
+      "start": 18.04,
+      "end": 18.46,
+      "match": "exact"
+    },
+    {
+      "word": "says",
+      "start": 18.46,
+      "end": 18.74,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 18.74,
+      "end": 18.86,
+      "match": "exact"
+    },
+    {
+      "word": "use",
+      "start": 18.86,
+      "end": 19.06,
+      "match": "exact"
+    },
+    {
+      "word": "pairwise",
+      "start": 19.06,
+      "end": 19.48,
+      "match": "exact"
+    },
+    {
+      "word": "comparisons,",
+      "start": 19.48,
+      "end": 19.92,
+      "match": "exact"
+    },
+    {
+      "word": "control",
+      "start": 20.3,
+      "end": 20.54,
+      "match": "exact"
+    },
+    {
+      "word": "for",
+      "start": 20.54,
+      "end": 20.78,
+      "match": "exact"
+    },
+    {
+      "word": "length,",
+      "start": 20.78,
+      "end": 21.04,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 21.18,
+      "end": 21.32,
+      "match": "exact"
+    },
+    {
+      "word": "validate",
+      "start": 21.32,
+      "end": 21.62,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 21.62,
+      "end": 21.84,
+      "match": "exact"
+    },
+    {
+      "word": "model",
+      "start": 21.84,
+      "end": 22.06,
+      "match": "exact"
+    },
+    {
+      "word": "against",
+      "start": 22.06,
+      "end": 22.34,
+      "match": "exact"
+    },
+    {
+      "word": "expert",
+      "start": 22.34,
+      "end": 22.74,
+      "match": "exact"
+    },
+    {
+      "word": "labels",
+      "start": 22.74,
+      "end": 23.06,
+      "match": "exact"
+    },
+    {
+      "word": "before",
+      "start": 23.06,
+      "end": 23.38,
+      "match": "exact"
+    },
+    {
+      "word": "you",
+      "start": 23.38,
+      "end": 23.6,
+      "match": "exact"
+    },
+    {
+      "word": "trust",
+      "start": 23.6,
+      "end": 23.8,
+      "match": "exact"
+    },
+    {
+      "word": "it.",
+      "start": 23.8,
+      "end": 23.98,
+      "match": "exact"
+    },
+    {
+      "word": "At",
+      "start": 24.2,
+      "end": 24.64,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 24.64,
+      "end": 24.76,
+      "match": "exact"
+    },
+    {
+      "word": "top,",
+      "start": 24.76,
+      "end": 25.06,
+      "match": "exact"
+    },
+    {
+      "word": "human",
+      "start": 25.16,
+      "end": 25.38,
+      "match": "exact"
+    },
+    {
+      "word": "review,",
+      "start": 25.38,
+      "end": 25.68,
+      "match": "exact"
+    },
+    {
+      "word": "for",
+      "start": 25.68,
+      "end": 26.08,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 26.08,
+      "end": 26.2,
+      "match": "exact"
+    },
+    {
+      "word": "rare",
+      "start": 26.2,
+      "end": 26.36,
+      "match": "exact"
+    },
+    {
+      "word": "cases",
+      "start": 26.36,
+      "end": 26.76,
+      "match": "exact"
+    },
+    {
+      "word": "where",
+      "start": 26.76,
+      "end": 26.92,
+      "match": "exact"
+    },
+    {
+      "word": "correctness",
+      "start": 26.92,
+      "end": 27.36,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 27.36,
+      "end": 27.5,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 27.5,
+      "end": 27.58,
+      "match": "exact"
+    },
+    {
+      "word": "judgment",
+      "start": 27.58,
+      "end": 27.78,
+      "match": "exact"
+    },
+    {
+      "word": "call.",
+      "start": 27.78,
+      "end": 28.1,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "Graders",
+      "start": 0.0,
+      "end": 0.44
+    },
+    {
+      "word": "sit",
+      "start": 0.44,
+      "end": 0.64
+    },
+    {
+      "word": "on",
+      "start": 0.64,
+      "end": 0.78
+    },
+    {
+      "word": "a",
+      "start": 0.78,
+      "end": 0.86
+    },
+    {
+      "word": "ladder.",
+      "start": 0.86,
+      "end": 1.06
+    },
+    {
+      "word": "At",
+      "start": 1.22,
+      "end": 1.64
+    },
+    {
+      "word": "the",
+      "start": 1.64,
+      "end": 1.76
+    },
+    {
+      "word": "bottom,",
+      "start": 1.76,
+      "end": 2.1
+    },
+    {
+      "word": "code,",
+      "start": 2.16,
+      "end": 2.5
+    },
+    {
+      "word": "exact",
+      "start": 2.7,
+      "end": 2.92
+    },
+    {
+      "word": "match,",
+      "start": 2.92,
+      "end": 3.22
+    },
+    {
+      "word": "a",
+      "start": 3.44,
+      "end": 3.54
+    },
+    {
+      "word": "unit",
+      "start": 3.54,
+      "end": 3.74
+    },
+    {
+      "word": "test,",
+      "start": 3.74,
+      "end": 4.02
+    },
+    {
+      "word": "a",
+      "start": 4.18,
+      "end": 4.22
+    },
+    {
+      "word": "schema",
+      "start": 4.22,
+      "end": 4.48
+    },
+    {
+      "word": "check,",
+      "start": 4.48,
+      "end": 4.7
+    },
+    {
+      "word": "a",
+      "start": 4.9,
+      "end": 4.98
+    },
+    {
+      "word": "regex.",
+      "start": 4.98,
+      "end": 5.42
+    },
+    {
+      "word": "Code",
+      "start": 5.52,
+      "end": 5.94
+    },
+    {
+      "word": "is",
+      "start": 5.94,
+      "end": 6.14
+    },
+    {
+      "word": "cheap,",
+      "start": 6.14,
+      "end": 6.46
+    },
+    {
+      "word": "fast,",
+      "start": 6.56,
+      "end": 6.9
+    },
+    {
+      "word": "and",
+      "start": 7.06,
+      "end": 7.22
+    },
+    {
+      "word": "boring,",
+      "start": 7.22,
+      "end": 7.52
+    },
+    {
+      "word": "which",
+      "start": 7.62,
+      "end": 7.74
+    },
+    {
+      "word": "is",
+      "start": 7.74,
+      "end": 7.82
+    },
+    {
+      "word": "exactly",
+      "start": 7.82,
+      "end": 8.12
+    },
+    {
+      "word": "what",
+      "start": 8.12,
+      "end": 8.4
+    },
+    {
+      "word": "you",
+      "start": 8.4,
+      "end": 8.5
+    },
+    {
+      "word": "want.",
+      "start": 8.5,
+      "end": 8.76
+    },
+    {
+      "word": "In",
+      "start": 8.9,
+      "end": 9.2
+    },
+    {
+      "word": "the",
+      "start": 9.2,
+      "end": 9.3
+    },
+    {
+      "word": "middle,",
+      "start": 9.3,
+      "end": 9.58
+    },
+    {
+      "word": "a",
+      "start": 9.62,
+      "end": 9.72
+    },
+    {
+      "word": "model",
+      "start": 9.72,
+      "end": 9.92
+    },
+    {
+      "word": "acting",
+      "start": 9.92,
+      "end": 10.2
+    },
+    {
+      "word": "as",
+      "start": 10.2,
+      "end": 10.44
+    },
+    {
+      "word": "a",
+      "start": 10.44,
+      "end": 10.54
+    },
+    {
+      "word": "judge.",
+      "start": 10.54,
+      "end": 10.74
+    },
+    {
+      "word": "This",
+      "start": 10.96,
+      "end": 11.3
+    },
+    {
+      "word": "scales,",
+      "start": 11.3,
+      "end": 11.64
+    },
+    {
+      "word": "but",
+      "start": 11.74,
+      "end": 11.9
+    },
+    {
+      "word": "it",
+      "start": 11.9,
+      "end": 12.02
+    },
+    {
+      "word": "has",
+      "start": 12.02,
+      "end": 12.06
+    },
+    {
+      "word": "known",
+      "start": 12.06,
+      "end": 12.24
+    },
+    {
+      "word": "biases.",
+      "start": 12.24,
+      "end": 12.6
+    },
+    {
+      "word": "Judges",
+      "start": 13.14,
+      "end": 13.58
+    },
+    {
+      "word": "favor",
+      "start": 13.58,
+      "end": 13.82
+    },
+    {
+      "word": "the",
+      "start": 13.82,
+      "end": 14.0
+    },
+    {
+      "word": "first",
+      "start": 14.0,
+      "end": 14.18
+    },
+    {
+      "word": "answer",
+      "start": 14.18,
+      "end": 14.48
+    },
+    {
+      "word": "they",
+      "start": 14.48,
+      "end": 14.66
+    },
+    {
+      "word": "see,",
+      "start": 14.66,
+      "end": 14.9
+    },
+    {
+      "word": "and",
+      "start": 15.02,
+      "end": 15.2
+    },
+    {
+      "word": "they",
+      "start": 15.2,
+      "end": 15.28
+    },
+    {
+      "word": "reward",
+      "start": 15.28,
+      "end": 15.52
+    },
+    {
+      "word": "longer",
+      "start": 15.52,
+      "end": 15.86
+    },
+    {
+      "word": "answers.",
+      "start": 15.86,
+      "end": 16.26
+    },
+    {
+      "word": "OpenAI's",
+      "start": 17.44,
+      "end": 17.88
+    },
+    {
+      "word": "own",
+      "start": 17.88,
+      "end": 18.04
+    },
+    {
+      "word": "guidance",
+      "start": 18.04,
+      "end": 18.46
+    },
+    {
+      "word": "says",
+      "start": 18.46,
+      "end": 18.74
+    },
+    {
+      "word": "to",
+      "start": 18.74,
+      "end": 18.86
+    },
+    {
+      "word": "use",
+      "start": 18.86,
+      "end": 19.06
+    },
+    {
+      "word": "pairwise",
+      "start": 19.06,
+      "end": 19.48
+    },
+    {
+      "word": "comparisons,",
+      "start": 19.48,
+      "end": 19.92
+    },
+    {
+      "word": "control",
+      "start": 20.3,
+      "end": 20.54
+    },
+    {
+      "word": "for",
+      "start": 20.54,
+      "end": 20.78
+    },
+    {
+      "word": "length,",
+      "start": 20.78,
+      "end": 21.04
+    },
+    {
+      "word": "and",
+      "start": 21.18,
+      "end": 21.32
+    },
+    {
+      "word": "validate",
+      "start": 21.32,
+      "end": 21.62
+    },
+    {
+      "word": "the",
+      "start": 21.62,
+      "end": 21.84
+    },
+    {
+      "word": "model",
+      "start": 21.84,
+      "end": 22.06
+    },
+    {
+      "word": "against",
+      "start": 22.06,
+      "end": 22.34
+    },
+    {
+      "word": "expert",
+      "start": 22.34,
+      "end": 22.74
+    },
+    {
+      "word": "labels",
+      "start": 22.74,
+      "end": 23.06
+    },
+    {
+      "word": "before",
+      "start": 23.06,
+      "end": 23.38
+    },
+    {
+      "word": "you",
+      "start": 23.38,
+      "end": 23.6
+    },
+    {
+      "word": "trust",
+      "start": 23.6,
+      "end": 23.8
+    },
+    {
+      "word": "it.",
+      "start": 23.8,
+      "end": 23.98
+    },
+    {
+      "word": "At",
+      "start": 24.2,
+      "end": 24.64
+    },
+    {
+      "word": "the",
+      "start": 24.64,
+      "end": 24.76
+    },
+    {
+      "word": "top,",
+      "start": 24.76,
+      "end": 25.06
+    },
+    {
+      "word": "human",
+      "start": 25.16,
+      "end": 25.38
+    },
+    {
+      "word": "review",
+      "start": 25.38,
+      "end": 25.68
+    },
+    {
+      "word": "for",
+      "start": 25.68,
+      "end": 26.08
+    },
+    {
+      "word": "the",
+      "start": 26.08,
+      "end": 26.2
+    },
+    {
+      "word": "rare",
+      "start": 26.2,
+      "end": 26.36
+    },
+    {
+      "word": "cases",
+      "start": 26.36,
+      "end": 26.76
+    },
+    {
+      "word": "where",
+      "start": 26.76,
+      "end": 26.92
+    },
+    {
+      "word": "correctness",
+      "start": 26.92,
+      "end": 27.36
+    },
+    {
+      "word": "is",
+      "start": 27.36,
+      "end": 27.5
+    },
+    {
+      "word": "a",
+      "start": 27.5,
+      "end": 27.58
+    },
+    {
+      "word": "judgment",
+      "start": 27.58,
+      "end": 27.78
+    },
+    {
+      "word": "call.",
+      "start": 27.78,
+      "end": 28.1
+    }
+  ]
+}

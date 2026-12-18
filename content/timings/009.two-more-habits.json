@@ -1,0 +1,1091 @@
+{
+  "audio": "009.two-more-habits.mp3",
+  "paragraph": 9,
+  "text": "Two more habits make this durable. First, version everything: the dataset, the prompt, the model, and the grader. When a score changes, you need to know which variable moved. Second, reset your baseline when you switch models. A new model is a new measurement, not a free upgrade. Run the old suite, compare the deltas, and look at the cases that flipped. A few will improve. Others will quietly get worse. And keep a human in the loop for the failures that matter most. Evals do not replace judgment. They show you where it is needed.",
+  "transcript": "Two more habits make this durable. First, version everything. The data set, the prompt, the model, and the grader. When a score changes, you need to know which variable moved. Second, reset your baseline when you switch models. A new model is a new measurement, not a free upgrade. Run the old suite, compare the deltas, and look at the cases that flipped. A few will improve. Others will quietly get worse, and keep a human in the loop for the failures that matter most. Evils do not replace judgment. They show you where it is needed.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 1
+    }
+  ],
+  "duration": 26.04,
+  "failed_words": 1,
+  "failures": [
+    {
+      "index": 84,
+      "word": "Evals",
+      "match": "approx",
+      "heard": "Evils",
+      "start": 22.88
+    }
+  ],
+  "extra_heard": [],
+  "words": [
+    {
+      "word": "Two",
+      "start": 0.0,
+      "end": 0.3,
+      "match": "exact"
+    },
+    {
+      "word": "more",
+      "start": 0.3,
+      "end": 0.44,
+      "match": "exact"
+    },
+    {
+      "word": "habits",
+      "start": 0.44,
+      "end": 0.74,
+      "match": "exact"
+    },
+    {
+      "word": "make",
+      "start": 0.74,
+      "end": 0.96,
+      "match": "exact"
+    },
+    {
+      "word": "this",
+      "start": 0.96,
+      "end": 1.16,
+      "match": "exact"
+    },
+    {
+      "word": "durable.",
+      "start": 1.16,
+      "end": 1.44,
+      "match": "exact"
+    },
+    {
+      "word": "First,",
+      "start": 1.82,
+      "end": 2.22,
+      "match": "exact"
+    },
+    {
+      "word": "version",
+      "start": 2.4,
+      "end": 2.68,
+      "match": "exact"
+    },
+    {
+      "word": "everything:",
+      "start": 2.68,
+      "end": 2.96,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 3.22,
+      "end": 3.46,
+      "match": "exact"
+    },
+    {
+      "word": "dataset,",
+      "start": 3.46,
+      "end": 3.84,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 3.98,
+      "end": 4.16,
+      "match": "exact"
+    },
+    {
+      "word": "prompt,",
+      "start": 4.16,
+      "end": 4.44,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 4.62,
+      "end": 4.74,
+      "match": "exact"
+    },
+    {
+      "word": "model,",
+      "start": 4.74,
+      "end": 5.04,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 5.12,
+      "end": 5.28,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 5.28,
+      "end": 5.36,
+      "match": "exact"
+    },
+    {
+      "word": "grader.",
+      "start": 5.36,
+      "end": 5.64,
+      "match": "exact"
+    },
+    {
+      "word": "When",
+      "start": 5.92,
+      "end": 6.32,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 6.32,
+      "end": 6.4,
+      "match": "exact"
+    },
+    {
+      "word": "score",
+      "start": 6.4,
+      "end": 6.56,
+      "match": "exact"
+    },
+    {
+      "word": "changes,",
+      "start": 6.56,
+      "end": 6.92,
+      "match": "exact"
+    },
+    {
+      "word": "you",
+      "start": 7.06,
+      "end": 7.2,
+      "match": "exact"
+    },
+    {
+      "word": "need",
+      "start": 7.2,
+      "end": 7.32,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 7.32,
+      "end": 7.4,
+      "match": "exact"
+    },
+    {
+      "word": "know",
+      "start": 7.4,
+      "end": 7.54,
+      "match": "exact"
+    },
+    {
+      "word": "which",
+      "start": 7.54,
+      "end": 7.72,
+      "match": "exact"
+    },
+    {
+      "word": "variable",
+      "start": 7.72,
+      "end": 8.0,
+      "match": "exact"
+    },
+    {
+      "word": "moved.",
+      "start": 8.0,
+      "end": 8.28,
+      "match": "exact"
+    },
+    {
+      "word": "Second,",
+      "start": 8.56,
+      "end": 8.96,
+      "match": "exact"
+    },
+    {
+      "word": "reset",
+      "start": 9.16,
+      "end": 9.46,
+      "match": "exact"
+    },
+    {
+      "word": "your",
+      "start": 9.46,
+      "end": 9.7,
+      "match": "exact"
+    },
+    {
+      "word": "baseline",
+      "start": 9.7,
+      "end": 9.98,
+      "match": "exact"
+    },
+    {
+      "word": "when",
+      "start": 9.98,
+      "end": 10.2,
+      "match": "exact"
+    },
+    {
+      "word": "you",
+      "start": 10.2,
+      "end": 10.3,
+      "match": "exact"
+    },
+    {
+      "word": "switch",
+      "start": 10.3,
+      "end": 10.46,
+      "match": "exact"
+    },
+    {
+      "word": "models.",
+      "start": 10.46,
+      "end": 10.74,
+      "match": "exact"
+    },
+    {
+      "word": "A",
+      "start": 11.34,
+      "end": 11.74,
+      "match": "exact"
+    },
+    {
+      "word": "new",
+      "start": 11.74,
+      "end": 11.88,
+      "match": "exact"
+    },
+    {
+      "word": "model",
+      "start": 11.88,
+      "end": 12.14,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 12.14,
+      "end": 12.3,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 12.3,
+      "end": 12.38,
+      "match": "exact"
+    },
+    {
+      "word": "new",
+      "start": 12.38,
+      "end": 12.52,
+      "match": "exact"
+    },
+    {
+      "word": "measurement,",
+      "start": 12.52,
+      "end": 12.86,
+      "match": "exact"
+    },
+    {
+      "word": "not",
+      "start": 12.98,
+      "end": 13.16,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 13.16,
+      "end": 13.28,
+      "match": "exact"
+    },
+    {
+      "word": "free",
+      "start": 13.28,
+      "end": 13.42,
+      "match": "exact"
+    },
+    {
+      "word": "upgrade.",
+      "start": 13.42,
+      "end": 13.68,
+      "match": "exact"
+    },
+    {
+      "word": "Run",
+      "start": 14.06,
+      "end": 14.46,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 14.46,
+      "end": 14.58,
+      "match": "exact"
+    },
+    {
+      "word": "old",
+      "start": 14.58,
+      "end": 14.72,
+      "match": "exact"
+    },
+    {
+      "word": "suite,",
+      "start": 14.72,
+      "end": 14.94,
+      "match": "exact"
+    },
+    {
+      "word": "compare",
+      "start": 15.12,
+      "end": 15.36,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 15.36,
+      "end": 15.56,
+      "match": "exact"
+    },
+    {
+      "word": "deltas,",
+      "start": 15.56,
+      "end": 15.96,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 16.02,
+      "end": 16.16,
+      "match": "exact"
+    },
+    {
+      "word": "look",
+      "start": 16.16,
+      "end": 16.28,
+      "match": "exact"
+    },
+    {
+      "word": "at",
+      "start": 16.28,
+      "end": 16.4,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 16.4,
+      "end": 16.44,
+      "match": "exact"
+    },
+    {
+      "word": "cases",
+      "start": 16.44,
+      "end": 16.7,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 16.7,
+      "end": 16.86,
+      "match": "exact"
+    },
+    {
+      "word": "flipped.",
+      "start": 16.86,
+      "end": 17.06,
+      "match": "exact"
+    },
+    {
+      "word": "A",
+      "start": 17.28,
+      "end": 17.6,
+      "match": "exact"
+    },
+    {
+      "word": "few",
+      "start": 17.6,
+      "end": 17.76,
+      "match": "exact"
+    },
+    {
+      "word": "will",
+      "start": 17.76,
+      "end": 17.94,
+      "match": "exact"
+    },
+    {
+      "word": "improve.",
+      "start": 17.94,
+      "end": 18.22,
+      "match": "exact"
+    },
+    {
+      "word": "Others",
+      "start": 18.8,
+      "end": 19.2,
+      "match": "exact"
+    },
+    {
+      "word": "will",
+      "start": 19.2,
+      "end": 19.36,
+      "match": "exact"
+    },
+    {
+      "word": "quietly",
+      "start": 19.36,
+      "end": 19.62,
+      "match": "exact"
+    },
+    {
+      "word": "get",
+      "start": 19.62,
+      "end": 19.82,
+      "match": "exact"
+    },
+    {
+      "word": "worse.",
+      "start": 19.82,
+      "end": 20.06,
+      "match": "exact"
+    },
+    {
+      "word": "And",
+      "start": 20.2,
+      "end": 20.4,
+      "match": "exact"
+    },
+    {
+      "word": "keep",
+      "start": 20.4,
+      "end": 20.56,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 20.56,
+      "end": 20.66,
+      "match": "exact"
+    },
+    {
+      "word": "human",
+      "start": 20.66,
+      "end": 20.86,
+      "match": "exact"
+    },
+    {
+      "word": "in",
+      "start": 20.86,
+      "end": 21.04,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 21.04,
+      "end": 21.1,
+      "match": "exact"
+    },
+    {
+      "word": "loop",
+      "start": 21.1,
+      "end": 21.28,
+      "match": "exact"
+    },
+    {
+      "word": "for",
+      "start": 21.28,
+      "end": 21.42,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 21.42,
+      "end": 21.5,
+      "match": "exact"
+    },
+    {
+      "word": "failures",
+      "start": 21.5,
+      "end": 21.84,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 21.84,
+      "end": 22.0,
+      "match": "exact"
+    },
+    {
+      "word": "matter",
+      "start": 22.0,
+      "end": 22.18,
+      "match": "exact"
+    },
+    {
+      "word": "most.",
+      "start": 22.18,
+      "end": 22.46,
+      "match": "exact"
+    },
+    {
+      "word": "Evals",
+      "start": 22.88,
+      "end": 23.28,
+      "match": "approx",
+      "heard": "Evils"
+    },
+    {
+      "word": "do",
+      "start": 23.28,
+      "end": 23.36,
+      "match": "exact"
+    },
+    {
+      "word": "not",
+      "start": 23.36,
+      "end": 23.52,
+      "match": "exact"
+    },
+    {
+      "word": "replace",
+      "start": 23.52,
+      "end": 23.78,
+      "match": "exact"
+    },
+    {
+      "word": "judgment.",
+      "start": 23.78,
+      "end": 24.12,
+      "match": "exact"
+    },
+    {
+      "word": "They",
+      "start": 24.32,
+      "end": 24.62,
+      "match": "exact"
+    },
+    {
+      "word": "show",
+      "start": 24.62,
+      "end": 24.8,
+      "match": "exact"
+    },
+    {
+      "word": "you",
+      "start": 24.8,
+      "end": 24.92,
+      "match": "exact"
+    },
+    {
+      "word": "where",
+      "start": 24.92,
+      "end": 25.06,
+      "match": "exact"
+    },
+    {
+      "word": "it",
+      "start": 25.06,
+      "end": 25.18,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 25.18,
+      "end": 25.22,
+      "match": "exact"
+    },
+    {
+      "word": "needed.",
+      "start": 25.22,
+      "end": 25.42,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "Two",
+      "start": 0.0,
+      "end": 0.3
+    },
+    {
+      "word": "more",
+      "start": 0.3,
+      "end": 0.44
+    },
+    {
+      "word": "habits",
+      "start": 0.44,
+      "end": 0.74
+    },
+    {
+      "word": "make",
+      "start": 0.74,
+      "end": 0.96
+    },
+    {
+      "word": "this",
+      "start": 0.96,
+      "end": 1.16
+    },
+    {
+      "word": "durable.",
+      "start": 1.16,
+      "end": 1.44
+    },
+    {
+      "word": "First,",
+      "start": 1.82,
+      "end": 2.22
+    },
+    {
+      "word": "version",
+      "start": 2.4,
+      "end": 2.68
+    },
+    {
+      "word": "everything.",
+      "start": 2.68,
+      "end": 2.96
+    },
+    {
+      "word": "The",
+      "start": 3.22,
+      "end": 3.46
+    },
+    {
+      "word": "data",
+      "start": 3.46,
+      "end": 3.62
+    },
+    {
+      "word": "set,",
+      "start": 3.62,
+      "end": 3.84
+    },
+    {
+      "word": "the",
+      "start": 3.98,
+      "end": 4.16
+    },
+    {
+      "word": "prompt,",
+      "start": 4.16,
+      "end": 4.44
+    },
+    {
+      "word": "the",
+      "start": 4.62,
+      "end": 4.74
+    },
+    {
+      "word": "model,",
+      "start": 4.74,
+      "end": 5.04
+    },
+    {
+      "word": "and",
+      "start": 5.12,
+      "end": 5.28
+    },
+    {
+      "word": "the",
+      "start": 5.28,
+      "end": 5.36
+    },
+    {
+      "word": "grader.",
+      "start": 5.36,
+      "end": 5.64
+    },
+    {
+      "word": "When",
+      "start": 5.92,
+      "end": 6.32
+    },
+    {
+      "word": "a",
+      "start": 6.32,
+      "end": 6.4
+    },
+    {
+      "word": "score",
+      "start": 6.4,
+      "end": 6.56
+    },
+    {
+      "word": "changes,",
+      "start": 6.56,
+      "end": 6.92
+    },
+    {
+      "word": "you",
+      "start": 7.06,
+      "end": 7.2
+    },
+    {
+      "word": "need",
+      "start": 7.2,
+      "end": 7.32
+    },
+    {
+      "word": "to",
+      "start": 7.32,
+      "end": 7.4
+    },
+    {
+      "word": "know",
+      "start": 7.4,
+      "end": 7.54
+    },
+    {
+      "word": "which",
+      "start": 7.54,
+      "end": 7.72
+    },
+    {
+      "word": "variable",
+      "start": 7.72,
+      "end": 8.0
+    },
+    {
+      "word": "moved.",
+      "start": 8.0,
+      "end": 8.28
+    },
+    {
+      "word": "Second,",
+      "start": 8.56,
+      "end": 8.96
+    },
+    {
+      "word": "reset",
+      "start": 9.16,
+      "end": 9.46
+    },
+    {
+      "word": "your",
+      "start": 9.46,
+      "end": 9.7
+    },
+    {
+      "word": "baseline",
+      "start": 9.7,
+      "end": 9.98
+    },
+    {
+      "word": "when",
+      "start": 9.98,
+      "end": 10.2
+    },
+    {
+      "word": "you",
+      "start": 10.2,
+      "end": 10.3
+    },
+    {
+      "word": "switch",
+      "start": 10.3,
+      "end": 10.46
+    },
+    {
+      "word": "models.",
+      "start": 10.46,
+      "end": 10.74
+    },
+    {
+      "word": "A",
+      "start": 11.34,
+      "end": 11.74
+    },
+    {
+      "word": "new",
+      "start": 11.74,
+      "end": 11.88
+    },
+    {
+      "word": "model",
+      "start": 11.88,
+      "end": 12.14
+    },
+    {
+      "word": "is",
+      "start": 12.14,
+      "end": 12.3
+    },
+    {
+      "word": "a",
+      "start": 12.3,
+      "end": 12.38
+    },
+    {
+      "word": "new",
+      "start": 12.38,
+      "end": 12.52
+    },
+    {
+      "word": "measurement,",
+      "start": 12.52,
+      "end": 12.86
+    },
+    {
+      "word": "not",
+      "start": 12.98,
+      "end": 13.16
+    },
+    {
+      "word": "a",
+      "start": 13.16,
+      "end": 13.28
+    },
+    {
+      "word": "free",
+      "start": 13.28,
+      "end": 13.42
+    },
+    {
+      "word": "upgrade.",
+      "start": 13.42,
+      "end": 13.68
+    },
+    {
+      "word": "Run",
+      "start": 14.06,
+      "end": 14.46
+    },
+    {
+      "word": "the",
+      "start": 14.46,
+      "end": 14.58
+    },
+    {
+      "word": "old",
+      "start": 14.58,
+      "end": 14.72
+    },
+    {
+      "word": "suite,",
+      "start": 14.72,
+      "end": 14.94
+    },
+    {
+      "word": "compare",
+      "start": 15.12,
+      "end": 15.36
+    },
+    {
+      "word": "the",
+      "start": 15.36,
+      "end": 15.56
+    },
+    {
+      "word": "deltas,",
+      "start": 15.56,
+      "end": 15.96
+    },
+    {
+      "word": "and",
+      "start": 16.02,
+      "end": 16.16
+    },
+    {
+      "word": "look",
+      "start": 16.16,
+      "end": 16.28
+    },
+    {
+      "word": "at",
+      "start": 16.28,
+      "end": 16.4
+    },
+    {
+      "word": "the",
+      "start": 16.4,
+      "end": 16.44
+    },
+    {
+      "word": "cases",
+      "start": 16.44,
+      "end": 16.7
+    },
+    {
+      "word": "that",
+      "start": 16.7,
+      "end": 16.86
+    },
+    {
+      "word": "flipped.",
+      "start": 16.86,
+      "end": 17.06
+    },
+    {
+      "word": "A",
+      "start": 17.28,
+      "end": 17.6
+    },
+    {
+      "word": "few",
+      "start": 17.6,
+      "end": 17.76
+    },
+    {
+      "word": "will",
+      "start": 17.76,
+      "end": 17.94
+    },
+    {
+      "word": "improve.",
+      "start": 17.94,
+      "end": 18.22
+    },
+    {
+      "word": "Others",
+      "start": 18.8,
+      "end": 19.2
+    },
+    {
+      "word": "will",
+      "start": 19.2,
+      "end": 19.36
+    },
+    {
+      "word": "quietly",
+      "start": 19.36,
+      "end": 19.62
+    },
+    {
+      "word": "get",
+      "start": 19.62,
+      "end": 19.82
+    },
+    {
+      "word": "worse,",
+      "start": 19.82,
+      "end": 20.06
+    },
+    {
+      "word": "and",
+      "start": 20.2,
+      "end": 20.4
+    },
+    {
+      "word": "keep",
+      "start": 20.4,
+      "end": 20.56
+    },
+    {
+      "word": "a",
+      "start": 20.56,
+      "end": 20.66
+    },
+    {
+      "word": "human",
+      "start": 20.66,
+      "end": 20.86
+    },
+    {
+      "word": "in",
+      "start": 20.86,
+      "end": 21.04
+    },
+    {
+      "word": "the",
+      "start": 21.04,
+      "end": 21.1
+    },
+    {
+      "word": "loop",
+      "start": 21.1,
+      "end": 21.28
+    },
+    {
+      "word": "for",
+      "start": 21.28,
+      "end": 21.42
+    },
+    {
+      "word": "the",
+      "start": 21.42,
+      "end": 21.5
+    },
+    {
+      "word": "failures",
+      "start": 21.5,
+      "end": 21.84
+    },
+    {
+      "word": "that",
+      "start": 21.84,
+      "end": 22.0
+    },
+    {
+      "word": "matter",
+      "start": 22.0,
+      "end": 22.18
+    },
+    {
+      "word": "most.",
+      "start": 22.18,
+      "end": 22.46
+    },
+    {
+      "word": "Evils",
+      "start": 22.88,
+      "end": 23.28
+    },
+    {
+      "word": "do",
+      "start": 23.28,
+      "end": 23.36
+    },
+    {
+      "word": "not",
+      "start": 23.36,
+      "end": 23.52
+    },
+    {
+      "word": "replace",
+      "start": 23.52,
+      "end": 23.78
+    },
+    {
+      "word": "judgment.",
+      "start": 23.78,
+      "end": 24.12
+    },
+    {
+      "word": "They",
+      "start": 24.32,
+      "end": 24.62
+    },
+    {
+      "word": "show",
+      "start": 24.62,
+      "end": 24.8
+    },
+    {
+      "word": "you",
+      "start": 24.8,
+      "end": 24.92
+    },
+    {
+      "word": "where",
+      "start": 24.92,
+      "end": 25.06
+    },
+    {
+      "word": "it",
+      "start": 25.06,
+      "end": 25.18
+    },
+    {
+      "word": "is",
+      "start": 25.18,
+      "end": 25.22
+    },
+    {
+      "word": "needed.",
+      "start": 25.22,
+      "end": 25.42
+    }
+  ]
+}

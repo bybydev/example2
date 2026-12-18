@@ -1,0 +1,1132 @@
+{
+  "audio": "008.now-close-the.mp3",
+  "paragraph": 8,
+  "text": "Now close the loop. Your eval suite should live in the same repository as your product, and run on every change, just like your other tests. Start with a small set: twenty to fifty cases that cover the failures you have actually seen. When production breaks, do not just patch it. Add the failing input to the dataset. That is how the set grows in the direction of reality. Track the score over time, and treat a drop as a release blocker, not a curiosity. Do not chase a perfect number. The point is to notice regressions before your customers do.",
+  "transcript": "Now close the loop. Your eval suite should live in the same repository as your product and run on every change, just like your other tests. Start with a small set, 20 to 50 cases that cover the failures you have actually seen. When production breaks, do not just patch it. Add the failing input to the dataset. That is how the set grows in the direction of reality. Track the score over time and treat a drop as a release blocker, not a curiosity. Do not chase a perfect number. The point is to notice regressions before your customers do.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 0
+    }
+  ],
+  "duration": 26.88,
+  "failed_words": 0,
+  "failures": [],
+  "extra_heard": [],
+  "words": [
+    {
+      "word": "Now",
+      "start": 0.0,
+      "end": 0.32,
+      "match": "exact"
+    },
+    {
+      "word": "close",
+      "start": 0.32,
+      "end": 0.5,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 0.5,
+      "end": 0.7,
+      "match": "exact"
+    },
+    {
+      "word": "loop.",
+      "start": 0.7,
+      "end": 0.92,
+      "match": "exact"
+    },
+    {
+      "word": "Your",
+      "start": 1.08,
+      "end": 1.4,
+      "match": "exact"
+    },
+    {
+      "word": "eval",
+      "start": 1.4,
+      "end": 1.7,
+      "match": "exact"
+    },
+    {
+      "word": "suite",
+      "start": 1.7,
+      "end": 1.86,
+      "match": "exact"
+    },
+    {
+      "word": "should",
+      "start": 1.86,
+      "end": 2.08,
+      "match": "exact"
+    },
+    {
+      "word": "live",
+      "start": 2.08,
+      "end": 2.26,
+      "match": "exact"
+    },
+    {
+      "word": "in",
+      "start": 2.26,
+      "end": 2.4,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 2.4,
+      "end": 2.42,
+      "match": "exact"
+    },
+    {
+      "word": "same",
+      "start": 2.42,
+      "end": 2.62,
+      "match": "exact"
+    },
+    {
+      "word": "repository",
+      "start": 2.62,
+      "end": 3.08,
+      "match": "exact"
+    },
+    {
+      "word": "as",
+      "start": 3.08,
+      "end": 3.46,
+      "match": "exact"
+    },
+    {
+      "word": "your",
+      "start": 3.46,
+      "end": 3.54,
+      "match": "exact"
+    },
+    {
+      "word": "product,",
+      "start": 3.54,
+      "end": 3.88,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 3.88,
+      "end": 4.16,
+      "match": "exact"
+    },
+    {
+      "word": "run",
+      "start": 4.16,
+      "end": 4.32,
+      "match": "exact"
+    },
+    {
+      "word": "on",
+      "start": 4.32,
+      "end": 4.48,
+      "match": "exact"
+    },
+    {
+      "word": "every",
+      "start": 4.48,
+      "end": 4.7,
+      "match": "exact"
+    },
+    {
+      "word": "change,",
+      "start": 4.7,
+      "end": 5.12,
+      "match": "exact"
+    },
+    {
+      "word": "just",
+      "start": 5.22,
+      "end": 5.36,
+      "match": "exact"
+    },
+    {
+      "word": "like",
+      "start": 5.36,
+      "end": 5.52,
+      "match": "exact"
+    },
+    {
+      "word": "your",
+      "start": 5.52,
+      "end": 5.66,
+      "match": "exact"
+    },
+    {
+      "word": "other",
+      "start": 5.66,
+      "end": 5.84,
+      "match": "exact"
+    },
+    {
+      "word": "tests.",
+      "start": 5.84,
+      "end": 6.18,
+      "match": "exact"
+    },
+    {
+      "word": "Start",
+      "start": 6.78,
+      "end": 7.18,
+      "match": "exact"
+    },
+    {
+      "word": "with",
+      "start": 7.18,
+      "end": 7.34,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 7.34,
+      "end": 7.42,
+      "match": "exact"
+    },
+    {
+      "word": "small",
+      "start": 7.42,
+      "end": 7.6,
+      "match": "exact"
+    },
+    {
+      "word": "set:",
+      "start": 7.6,
+      "end": 7.88,
+      "match": "exact"
+    },
+    {
+      "word": "twenty",
+      "start": 8.02,
+      "end": 8.3,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 8.3,
+      "end": 8.48,
+      "match": "exact"
+    },
+    {
+      "word": "fifty",
+      "start": 8.48,
+      "end": 8.64,
+      "match": "exact"
+    },
+    {
+      "word": "cases",
+      "start": 8.64,
+      "end": 9.02,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 9.02,
+      "end": 9.2,
+      "match": "exact"
+    },
+    {
+      "word": "cover",
+      "start": 9.2,
+      "end": 9.42,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 9.42,
+      "end": 9.54,
+      "match": "exact"
+    },
+    {
+      "word": "failures",
+      "start": 9.54,
+      "end": 9.82,
+      "match": "exact"
+    },
+    {
+      "word": "you",
+      "start": 9.82,
+      "end": 10.06,
+      "match": "exact"
+    },
+    {
+      "word": "have",
+      "start": 10.06,
+      "end": 10.14,
+      "match": "exact"
+    },
+    {
+      "word": "actually",
+      "start": 10.14,
+      "end": 10.42,
+      "match": "exact"
+    },
+    {
+      "word": "seen.",
+      "start": 10.42,
+      "end": 10.76,
+      "match": "exact"
+    },
+    {
+      "word": "When",
+      "start": 11.14,
+      "end": 11.54,
+      "match": "exact"
+    },
+    {
+      "word": "production",
+      "start": 11.54,
+      "end": 11.82,
+      "match": "exact"
+    },
+    {
+      "word": "breaks,",
+      "start": 11.82,
+      "end": 12.12,
+      "match": "exact"
+    },
+    {
+      "word": "do",
+      "start": 12.3,
+      "end": 12.38,
+      "match": "exact"
+    },
+    {
+      "word": "not",
+      "start": 12.38,
+      "end": 12.54,
+      "match": "exact"
+    },
+    {
+      "word": "just",
+      "start": 12.54,
+      "end": 12.68,
+      "match": "exact"
+    },
+    {
+      "word": "patch",
+      "start": 12.68,
+      "end": 12.96,
+      "match": "exact"
+    },
+    {
+      "word": "it.",
+      "start": 12.96,
+      "end": 13.12,
+      "match": "exact"
+    },
+    {
+      "word": "Add",
+      "start": 13.26,
+      "end": 13.66,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 13.66,
+      "end": 13.8,
+      "match": "exact"
+    },
+    {
+      "word": "failing",
+      "start": 13.8,
+      "end": 14.02,
+      "match": "exact"
+    },
+    {
+      "word": "input",
+      "start": 14.02,
+      "end": 14.3,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 14.3,
+      "end": 14.5,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 14.5,
+      "end": 14.58,
+      "match": "exact"
+    },
+    {
+      "word": "dataset.",
+      "start": 14.58,
+      "end": 14.8,
+      "match": "exact"
+    },
+    {
+      "word": "That",
+      "start": 15.68,
+      "end": 16.08,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 16.08,
+      "end": 16.2,
+      "match": "exact"
+    },
+    {
+      "word": "how",
+      "start": 16.2,
+      "end": 16.3,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 16.3,
+      "end": 16.4,
+      "match": "exact"
+    },
+    {
+      "word": "set",
+      "start": 16.4,
+      "end": 16.54,
+      "match": "exact"
+    },
+    {
+      "word": "grows",
+      "start": 16.54,
+      "end": 16.78,
+      "match": "exact"
+    },
+    {
+      "word": "in",
+      "start": 16.78,
+      "end": 17.0,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 17.0,
+      "end": 17.04,
+      "match": "exact"
+    },
+    {
+      "word": "direction",
+      "start": 17.04,
+      "end": 17.24,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 17.24,
+      "end": 17.46,
+      "match": "exact"
+    },
+    {
+      "word": "reality.",
+      "start": 17.46,
+      "end": 17.7,
+      "match": "exact"
+    },
+    {
+      "word": "Track",
+      "start": 18.18,
+      "end": 18.58,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 18.58,
+      "end": 18.74,
+      "match": "exact"
+    },
+    {
+      "word": "score",
+      "start": 18.74,
+      "end": 18.94,
+      "match": "exact"
+    },
+    {
+      "word": "over",
+      "start": 18.94,
+      "end": 19.18,
+      "match": "exact"
+    },
+    {
+      "word": "time,",
+      "start": 19.18,
+      "end": 19.44,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 19.44,
+      "end": 19.86,
+      "match": "exact"
+    },
+    {
+      "word": "treat",
+      "start": 19.86,
+      "end": 20.06,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 20.06,
+      "end": 20.2,
+      "match": "exact"
+    },
+    {
+      "word": "drop",
+      "start": 20.2,
+      "end": 20.38,
+      "match": "exact"
+    },
+    {
+      "word": "as",
+      "start": 20.38,
+      "end": 20.54,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 20.54,
+      "end": 20.6,
+      "match": "exact"
+    },
+    {
+      "word": "release",
+      "start": 20.6,
+      "end": 20.8,
+      "match": "exact"
+    },
+    {
+      "word": "blocker,",
+      "start": 20.8,
+      "end": 21.26,
+      "match": "exact"
+    },
+    {
+      "word": "not",
+      "start": 21.3,
+      "end": 21.46,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 21.46,
+      "end": 21.6,
+      "match": "exact"
+    },
+    {
+      "word": "curiosity.",
+      "start": 21.6,
+      "end": 21.96,
+      "match": "exact"
+    },
+    {
+      "word": "Do",
+      "start": 22.26,
+      "end": 22.56,
+      "match": "exact"
+    },
+    {
+      "word": "not",
+      "start": 22.56,
+      "end": 22.72,
+      "match": "exact"
+    },
+    {
+      "word": "chase",
+      "start": 22.72,
+      "end": 22.96,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 22.96,
+      "end": 23.08,
+      "match": "exact"
+    },
+    {
+      "word": "perfect",
+      "start": 23.08,
+      "end": 23.3,
+      "match": "exact"
+    },
+    {
+      "word": "number.",
+      "start": 23.3,
+      "end": 23.58,
+      "match": "exact"
+    },
+    {
+      "word": "The",
+      "start": 23.76,
+      "end": 24.16,
+      "match": "exact"
+    },
+    {
+      "word": "point",
+      "start": 24.16,
+      "end": 24.34,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 24.34,
+      "end": 24.46,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 24.46,
+      "end": 24.56,
+      "match": "exact"
+    },
+    {
+      "word": "notice",
+      "start": 24.56,
+      "end": 24.78,
+      "match": "exact"
+    },
+    {
+      "word": "regressions",
+      "start": 24.78,
+      "end": 25.28,
+      "match": "exact"
+    },
+    {
+      "word": "before",
+      "start": 25.28,
+      "end": 25.44,
+      "match": "exact"
+    },
+    {
+      "word": "your",
+      "start": 25.44,
+      "end": 25.66,
+      "match": "exact"
+    },
+    {
+      "word": "customers",
+      "start": 25.66,
+      "end": 25.98,
+      "match": "exact"
+    },
+    {
+      "word": "do.",
+      "start": 25.98,
+      "end": 26.22,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "Now",
+      "start": 0.0,
+      "end": 0.32
+    },
+    {
+      "word": "close",
+      "start": 0.32,
+      "end": 0.5
+    },
+    {
+      "word": "the",
+      "start": 0.5,
+      "end": 0.7
+    },
+    {
+      "word": "loop.",
+      "start": 0.7,
+      "end": 0.92
+    },
+    {
+      "word": "Your",
+      "start": 1.08,
+      "end": 1.4
+    },
+    {
+      "word": "eval",
+      "start": 1.4,
+      "end": 1.7
+    },
+    {
+      "word": "suite",
+      "start": 1.7,
+      "end": 1.86
+    },
+    {
+      "word": "should",
+      "start": 1.86,
+      "end": 2.08
+    },
+    {
+      "word": "live",
+      "start": 2.08,
+      "end": 2.26
+    },
+    {
+      "word": "in",
+      "start": 2.26,
+      "end": 2.4
+    },
+    {
+      "word": "the",
+      "start": 2.4,
+      "end": 2.42
+    },
+    {
+      "word": "same",
+      "start": 2.42,
+      "end": 2.62
+    },
+    {
+      "word": "repository",
+      "start": 2.62,
+      "end": 3.08
+    },
+    {
+      "word": "as",
+      "start": 3.08,
+      "end": 3.46
+    },
+    {
+      "word": "your",
+      "start": 3.46,
+      "end": 3.54
+    },
+    {
+      "word": "product",
+      "start": 3.54,
+      "end": 3.88
+    },
+    {
+      "word": "and",
+      "start": 3.88,
+      "end": 4.16
+    },
+    {
+      "word": "run",
+      "start": 4.16,
+      "end": 4.32
+    },
+    {
+      "word": "on",
+      "start": 4.32,
+      "end": 4.48
+    },
+    {
+      "word": "every",
+      "start": 4.48,
+      "end": 4.7
+    },
+    {
+      "word": "change,",
+      "start": 4.7,
+      "end": 5.12
+    },
+    {
+      "word": "just",
+      "start": 5.22,
+      "end": 5.36
+    },
+    {
+      "word": "like",
+      "start": 5.36,
+      "end": 5.52
+    },
+    {
+      "word": "your",
+      "start": 5.52,
+      "end": 5.66
+    },
+    {
+      "word": "other",
+      "start": 5.66,
+      "end": 5.84
+    },
+    {
+      "word": "tests.",
+      "start": 5.84,
+      "end": 6.18
+    },
+    {
+      "word": "Start",
+      "start": 6.78,
+      "end": 7.18
+    },
+    {
+      "word": "with",
+      "start": 7.18,
+      "end": 7.34
+    },
+    {
+      "word": "a",
+      "start": 7.34,
+      "end": 7.42
+    },
+    {
+      "word": "small",
+      "start": 7.42,
+      "end": 7.6
+    },
+    {
+      "word": "set,",
+      "start": 7.6,
+      "end": 7.88
+    },
+    {
+      "word": "20",
+      "start": 8.02,
+      "end": 8.3
+    },
+    {
+      "word": "to",
+      "start": 8.3,
+      "end": 8.48
+    },
+    {
+      "word": "50",
+      "start": 8.48,
+      "end": 8.64
+    },
+    {
+      "word": "cases",
+      "start": 8.64,
+      "end": 9.02
+    },
+    {
+      "word": "that",
+      "start": 9.02,
+      "end": 9.2
+    },
+    {
+      "word": "cover",
+      "start": 9.2,
+      "end": 9.42
+    },
+    {
+      "word": "the",
+      "start": 9.42,
+      "end": 9.54
+    },
+    {
+      "word": "failures",
+      "start": 9.54,
+      "end": 9.82
+    },
+    {
+      "word": "you",
+      "start": 9.82,
+      "end": 10.06
+    },
+    {
+      "word": "have",
+      "start": 10.06,
+      "end": 10.14
+    },
+    {
+      "word": "actually",
+      "start": 10.14,
+      "end": 10.42
+    },
+    {
+      "word": "seen.",
+      "start": 10.42,
+      "end": 10.76
+    },
+    {
+      "word": "When",
+      "start": 11.14,
+      "end": 11.54
+    },
+    {
+      "word": "production",
+      "start": 11.54,
+      "end": 11.82
+    },
+    {
+      "word": "breaks,",
+      "start": 11.82,
+      "end": 12.12
+    },
+    {
+      "word": "do",
+      "start": 12.3,
+      "end": 12.38
+    },
+    {
+      "word": "not",
+      "start": 12.38,
+      "end": 12.54
+    },
+    {
+      "word": "just",
+      "start": 12.54,
+      "end": 12.68
+    },
+    {
+      "word": "patch",
+      "start": 12.68,
+      "end": 12.96
+    },
+    {
+      "word": "it.",
+      "start": 12.96,
+      "end": 13.12
+    },
+    {
+      "word": "Add",
+      "start": 13.26,
+      "end": 13.66
+    },
+    {
+      "word": "the",
+      "start": 13.66,
+      "end": 13.8
+    },
+    {
+      "word": "failing",
+      "start": 13.8,
+      "end": 14.02
+    },
+    {
+      "word": "input",
+      "start": 14.02,
+      "end": 14.3
+    },
+    {
+      "word": "to",
+      "start": 14.3,
+      "end": 14.5
+    },
+    {
+      "word": "the",
+      "start": 14.5,
+      "end": 14.58
+    },
+    {
+      "word": "dataset.",
+      "start": 14.58,
+      "end": 14.8
+    },
+    {
+      "word": "That",
+      "start": 15.68,
+      "end": 16.08
+    },
+    {
+      "word": "is",
+      "start": 16.08,
+      "end": 16.2
+    },
+    {
+      "word": "how",
+      "start": 16.2,
+      "end": 16.3
+    },
+    {
+      "word": "the",
+      "start": 16.3,
+      "end": 16.4
+    },
+    {
+      "word": "set",
+      "start": 16.4,
+      "end": 16.54
+    },
+    {
+      "word": "grows",
+      "start": 16.54,
+      "end": 16.78
+    },
+    {
+      "word": "in",
+      "start": 16.78,
+      "end": 17.0
+    },
+    {
+      "word": "the",
+      "start": 17.0,
+      "end": 17.04
+    },
+    {
+      "word": "direction",
+      "start": 17.04,
+      "end": 17.24
+    },
+    {
+      "word": "of",
+      "start": 17.24,
+      "end": 17.46
+    },
+    {
+      "word": "reality.",
+      "start": 17.46,
+      "end": 17.7
+    },
+    {
+      "word": "Track",
+      "start": 18.18,
+      "end": 18.58
+    },
+    {
+      "word": "the",
+      "start": 18.58,
+      "end": 18.74
+    },
+    {
+      "word": "score",
+      "start": 18.74,
+      "end": 18.94
+    },
+    {
+      "word": "over",
+      "start": 18.94,
+      "end": 19.18
+    },
+    {
+      "word": "time",
+      "start": 19.18,
+      "end": 19.44
+    },
+    {
+      "word": "and",
+      "start": 19.44,
+      "end": 19.86
+    },
+    {
+      "word": "treat",
+      "start": 19.86,
+      "end": 20.06
+    },
+    {
+      "word": "a",
+      "start": 20.06,
+      "end": 20.2
+    },
+    {
+      "word": "drop",
+      "start": 20.2,
+      "end": 20.38
+    },
+    {
+      "word": "as",
+      "start": 20.38,
+      "end": 20.54
+    },
+    {
+      "word": "a",
+      "start": 20.54,
+      "end": 20.6
+    },
+    {
+      "word": "release",
+      "start": 20.6,
+      "end": 20.8
+    },
+    {
+      "word": "blocker,",
+      "start": 20.8,
+      "end": 21.26
+    },
+    {
+      "word": "not",
+      "start": 21.3,
+      "end": 21.46
+    },
+    {
+      "word": "a",
+      "start": 21.46,
+      "end": 21.6
+    },
+    {
+      "word": "curiosity.",
+      "start": 21.6,
+      "end": 21.96
+    },
+    {
+      "word": "Do",
+      "start": 22.26,
+      "end": 22.56
+    },
+    {
+      "word": "not",
+      "start": 22.56,
+      "end": 22.72
+    },
+    {
+      "word": "chase",
+      "start": 22.72,
+      "end": 22.96
+    },
+    {
+      "word": "a",
+      "start": 22.96,
+      "end": 23.08
+    },
+    {
+      "word": "perfect",
+      "start": 23.08,
+      "end": 23.3
+    },
+    {
+      "word": "number.",
+      "start": 23.3,
+      "end": 23.58
+    },
+    {
+      "word": "The",
+      "start": 23.76,
+      "end": 24.16
+    },
+    {
+      "word": "point",
+      "start": 24.16,
+      "end": 24.34
+    },
+    {
+      "word": "is",
+      "start": 24.34,
+      "end": 24.46
+    },
+    {
+      "word": "to",
+      "start": 24.46,
+      "end": 24.56
+    },
+    {
+      "word": "notice",
+      "start": 24.56,
+      "end": 24.78
+    },
+    {
+      "word": "regressions",
+      "start": 24.78,
+      "end": 25.28
+    },
+    {
+      "word": "before",
+      "start": 25.28,
+      "end": 25.44
+    },
+    {
+      "word": "your",
+      "start": 25.44,
+      "end": 25.66
+    },
+    {
+      "word": "customers",
+      "start": 25.66,
+      "end": 25.98
+    },
+    {
+      "word": "do.",
+      "start": 25.98,
+      "end": 26.22
+    }
+  ]
+}
