@@ -320,7 +320,7 @@ const FrontierCadenceBeat: React.FC<{
           style={{ left: 300, top: 40 }}
           scaleFrom={0.92}
         >
-          <Panel tone="cyan" glow padding={0} style={{ width: 330, height: 148 }}>
+          <Panel tone="cyan" glow style={{ width: 330, height: 148, padding: 0 }}>
             <div style={{ padding: "20px 24px" }}>
               <div
                 style={{
