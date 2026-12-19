@@ -31,9 +31,9 @@ Chapters:
 00:32 Pretraining
 01:42 Data and Scale
 03:01 Post-Training
-04:16 Reasoning RL
-05:35 Safety and Evals
-06:15 Recap and Outro
+04:12 Reasoning RL
+05:31 Safety and Evals
+06:11 Recap and Outro
 
 Key Takeaways:
 • Pretraining compresses trillions of tokens via next-token prediction into a base model; cross-entropy loss + backprop update billions of weights.

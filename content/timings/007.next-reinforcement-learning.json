@@ -1,73 +1,31 @@
 {
   "audio": "007.next-reinforcement-learning.mp3",
   "paragraph": 7,
-  "text": "Next, reinforcement learning improves the policy against that reward model. The policy is the model being trained, and the reward model acts like a learned judge that stays frozen during this loop. A popular method called proximal policy optimization generates an answer, scores it, and updates the model to earn higher rewards over time. Direct preference optimization takes a simpler route. Instead of training a separate reward model and running a full loop, it optimizes the model directly on pairs of preferred and rejected answers. The Llama 3 recipe mixed supervised fine-tuning, rejection sampling, and preference optimization. The payoff can be striking. In the InstructGPT work, a model with 1.3 billion parameters was preferred by human raters over the 175 billion parameter GPT-3.",
-  "transcript": "Next, reinforcement learning improves the policy against that reward model. The policy is the model being trained, and the reward model acts like a learned judge that stays frozen during this loop. A popular method called proximal policy optimization generates an answer, scores it, and updates the model to earn higher rewards over time. Direct preference optimization takes a simpler route. Instead of training a separate reward model and running a full loop, it optimizes the model directly on pairs of preferred and rejected answers. The LLAMA3 recipe makes supervised fine-tuning, rejection sampling, and preference optimization. The payoff can be striking. In the InstructGPT work, a model with 1.3 billion parameters was preferred by human human raiders",
+  "text": "Next, reinforcement learning improves the policy against that reward model. The policy is the model being trained; the reward model stays frozen like a learned judge. Proximal policy optimization generates an answer, scores it, and updates the model to earn higher rewards. Direct preference optimization takes a simpler route. Instead of training a separate reward model, it optimizes the model directly on pairs of preferred and rejected answers. The Llama 3 recipe mixed supervised fine-tuning, rejection sampling, and preference optimization. The payoff can be striking. In the InstructGPT work, a 1.3 billion parameter model beat the one hundred seventy-five billion parameter GPT-3 in human preference.",
+  "transcript": "Next, reinforcement learning improves the policy against that reward model. The policy is the model being trained. The reward model stays frozen like a learned judge. Proximal policy optimization generates an answer, scores it, and updates the model to earn higher rewards. Direct preference optimization takes a simpler route. Instead of training a separate reward model, it optimizes the model directly on pairs of preferred and rejected answers. The LAMA3 recipe mixed supervised fine-tuning, rejection sampling, and preference optimization. The payoff can be striking. In the InstructGPT work, a 1.3 billion parameter model beat the 175 billion parameter GPT-3 in human preference.",
   "model": "large-v3",
   "attempts": [
     {
       "model": "large-v3",
-      "failed": 8
+      "failed": 2
     }
   ],
-  "duration": 40.0,
-  "failed_words": 8,
+  "duration": 36.36,
+  "failed_words": 2,
   "failures": [
     {
-      "index": 89,
-      "word": "mixed",
+      "index": 69,
+      "word": "Llama",
       "match": "approx",
-      "heard": "makes",
-      "start": 28.68
+      "heard": "LAMA3",
+      "start": 22.26
     },
     {
-      "index": 116,
-      "word": "raters",
+      "index": 70,
+      "word": "3",
       "match": "approx",
-      "heard": "human raiders",
-      "start": 39.4
-    },
-    {
-      "index": 117,
-      "word": "over",
-      "match": "approx",
-      "heard": "human raiders",
-      "start": 39.47
-    },
-    {
-      "index": 118,
-      "word": "the",
-      "match": "approx",
-      "heard": "human raiders",
-      "start": 39.517
-    },
-    {
-      "index": 119,
-      "word": "175",
-      "match": "approx",
-      "heard": "human raiders",
-      "start": 39.552
-    },
-    {
-      "index": 120,
-      "word": "billion",
-      "match": "approx",
-      "heard": "human raiders",
-      "start": 39.587
-    },
-    {
-      "index": 121,
-      "word": "parameter",
-      "match": "approx",
-      "heard": "human raiders",
-      "start": 39.668
-    },
-    {
-      "index": 122,
-      "word": "GPT-3.",
-      "match": "approx",
-      "heard": "human raiders",
-      "start": 39.773
+      "heard": "LAMA3",
+      "start": 22.543
     }
   ],
   "extra_heard": [],
@@ -75,1345 +33,1161 @@
     {
       "word": "Next,",
       "start": 0.0,
-      "end": 0.46,
+      "end": 0.36,
       "match": "exact"
     },
     {
       "word": "reinforcement",
-      "start": 0.68,
-      "end": 1.04,
+      "start": 0.56,
+      "end": 0.9,
       "match": "exact"
     },
     {
       "word": "learning",
-      "start": 1.04,
-      "end": 1.54,
+      "start": 0.9,
+      "end": 1.42,
       "match": "exact"
     },
     {
       "word": "improves",
-      "start": 1.54,
-      "end": 1.88,
+      "start": 1.42,
+      "end": 1.7,
       "match": "exact"
     },
     {
       "word": "the",
-      "start": 1.88,
-      "end": 2.2,
+      "start": 1.7,
+      "end": 1.94,
       "match": "exact"
     },
     {
       "word": "policy",
-      "start": 2.2,
-      "end": 2.5,
+      "start": 1.94,
+      "end": 2.24,
       "match": "exact"
     },
     {
       "word": "against",
-      "start": 2.5,
-      "end": 2.84,
+      "start": 2.24,
+      "end": 2.5,
       "match": "exact"
     },
     {
       "word": "that",
-      "start": 2.84,
-      "end": 3.08,
+      "start": 2.5,
+      "end": 2.74,
       "match": "exact"
     },
     {
       "word": "reward",
-      "start": 3.08,
-      "end": 3.28,
+      "start": 2.74,
+      "end": 2.94,
       "match": "exact"
     },
     {
       "word": "model.",
-      "start": 3.28,
-      "end": 3.54,
+      "start": 2.94,
+      "end": 3.24,
       "match": "exact"
     },
     {
       "word": "The",
-      "start": 3.78,
-      "end": 4.22,
+      "start": 3.54,
+      "end": 3.94,
       "match": "exact"
     },
     {
       "word": "policy",
-      "start": 4.22,
-      "end": 4.6,
+      "start": 3.94,
+      "end": 4.28,
       "match": "exact"
     },
     {
       "word": "is",
-      "start": 4.6,
-      "end": 4.88,
+      "start": 4.28,
+      "end": 4.62,
       "match": "exact"
     },
     {
       "word": "the",
-      "start": 4.88,
-      "end": 5.0,
+      "start": 4.62,
+      "end": 4.74,
       "match": "exact"
     },
     {
       "word": "model",
-      "start": 5.0,
-      "end": 5.26,
+      "start": 4.74,
+      "end": 4.98,
       "match": "exact"
     },
     {
       "word": "being",
-      "start": 5.26,
-      "end": 5.48,
+      "start": 4.98,
+      "end": 5.16,
       "match": "exact"
     },
     {
-      "word": "trained,",
-      "start": 5.48,
-      "end": 5.88,
-      "match": "exact"
-    },
-    {
-      "word": "and",
-      "start": 6.0,
-      "end": 6.14,
+      "word": "trained;",
+      "start": 5.16,
+      "end": 5.52,
       "match": "exact"
     },
     {
       "word": "the",
-      "start": 6.14,
-      "end": 6.2,
+      "start": 5.66,
+      "end": 5.92,
       "match": "exact"
     },
     {
       "word": "reward",
-      "start": 6.2,
-      "end": 6.4,
+      "start": 5.92,
+      "end": 6.14,
       "match": "exact"
     },
     {
       "word": "model",
-      "start": 6.4,
-      "end": 6.72,
-      "match": "exact"
-    },
-    {
-      "word": "acts",
-      "start": 6.72,
-      "end": 7.06,
-      "match": "exact"
-    },
-    {
-      "word": "like",
-      "start": 7.06,
-      "end": 7.26,
-      "match": "exact"
-    },
-    {
-      "word": "a",
-      "start": 7.26,
-      "end": 7.4,
-      "match": "exact"
-    },
-    {
-      "word": "learned",
-      "start": 7.4,
-      "end": 7.58,
-      "match": "exact"
-    },
-    {
-      "word": "judge",
-      "start": 7.58,
-      "end": 7.84,
-      "match": "exact"
-    },
-    {
-      "word": "that",
-      "start": 7.84,
-      "end": 8.12,
+      "start": 6.14,
+      "end": 6.42,
       "match": "exact"
     },
     {
       "word": "stays",
-      "start": 8.12,
-      "end": 8.32,
+      "start": 6.42,
+      "end": 6.76,
       "match": "exact"
     },
     {
       "word": "frozen",
-      "start": 8.32,
-      "end": 8.7,
+      "start": 6.76,
+      "end": 7.16,
       "match": "exact"
     },
     {
-      "word": "during",
-      "start": 8.7,
-      "end": 8.98,
-      "match": "exact"
-    },
-    {
-      "word": "this",
-      "start": 8.98,
-      "end": 9.2,
-      "match": "exact"
-    },
-    {
-      "word": "loop.",
-      "start": 9.2,
-      "end": 9.42,
-      "match": "exact"
-    },
-    {
-      "word": "A",
-      "start": 9.74,
-      "end": 10.26,
-      "match": "exact"
-    },
-    {
-      "word": "popular",
-      "start": 10.26,
-      "end": 10.52,
-      "match": "exact"
-    },
-    {
-      "word": "method",
-      "start": 10.52,
-      "end": 10.86,
-      "match": "exact"
-    },
-    {
-      "word": "called",
-      "start": 10.86,
-      "end": 11.18,
-      "match": "exact"
-    },
-    {
-      "word": "proximal",
-      "start": 11.18,
-      "end": 11.7,
-      "match": "exact"
-    },
-    {
-      "word": "policy",
-      "start": 11.7,
-      "end": 11.98,
-      "match": "exact"
-    },
-    {
-      "word": "optimization",
-      "start": 11.98,
-      "end": 12.42,
-      "match": "exact"
-    },
-    {
-      "word": "generates",
-      "start": 12.42,
-      "end": 13.14,
-      "match": "exact"
-    },
-    {
-      "word": "an",
-      "start": 13.14,
-      "end": 13.4,
-      "match": "exact"
-    },
-    {
-      "word": "answer,",
-      "start": 13.4,
-      "end": 13.68,
-      "match": "exact"
-    },
-    {
-      "word": "scores",
-      "start": 13.82,
-      "end": 14.12,
-      "match": "exact"
-    },
-    {
-      "word": "it,",
-      "start": 14.12,
-      "end": 14.36,
-      "match": "exact"
-    },
-    {
-      "word": "and",
-      "start": 14.46,
-      "end": 14.76,
-      "match": "exact"
-    },
-    {
-      "word": "updates",
-      "start": 14.76,
-      "end": 15.08,
-      "match": "exact"
-    },
-    {
-      "word": "the",
-      "start": 15.08,
-      "end": 15.26,
-      "match": "exact"
-    },
-    {
-      "word": "model",
-      "start": 15.26,
-      "end": 15.54,
-      "match": "exact"
-    },
-    {
-      "word": "to",
-      "start": 15.54,
-      "end": 15.7,
-      "match": "exact"
-    },
-    {
-      "word": "earn",
-      "start": 15.7,
-      "end": 15.86,
-      "match": "exact"
-    },
-    {
-      "word": "higher",
-      "start": 15.86,
-      "end": 16.12,
-      "match": "exact"
-    },
-    {
-      "word": "rewards",
-      "start": 16.12,
-      "end": 16.6,
-      "match": "exact"
-    },
-    {
-      "word": "over",
-      "start": 16.6,
-      "end": 16.76,
-      "match": "exact"
-    },
-    {
-      "word": "time.",
-      "start": 16.76,
-      "end": 17.0,
-      "match": "exact"
-    },
-    {
-      "word": "Direct",
-      "start": 17.66,
-      "end": 18.08,
-      "match": "exact"
-    },
-    {
-      "word": "preference",
-      "start": 18.08,
-      "end": 18.36,
-      "match": "exact"
-    },
-    {
-      "word": "optimization",
-      "start": 18.36,
-      "end": 18.84,
-      "match": "exact"
-    },
-    {
-      "word": "takes",
-      "start": 18.84,
-      "end": 19.38,
+      "word": "like",
+      "start": 7.16,
+      "end": 7.5,
       "match": "exact"
     },
     {
       "word": "a",
-      "start": 19.38,
-      "end": 19.58,
+      "start": 7.5,
+      "end": 7.62,
+      "match": "exact"
+    },
+    {
+      "word": "learned",
+      "start": 7.62,
+      "end": 7.78,
+      "match": "exact"
+    },
+    {
+      "word": "judge.",
+      "start": 7.78,
+      "end": 8.0,
+      "match": "exact"
+    },
+    {
+      "word": "Proximal",
+      "start": 8.6,
+      "end": 9.12,
+      "match": "exact"
+    },
+    {
+      "word": "policy",
+      "start": 9.12,
+      "end": 9.4,
+      "match": "exact"
+    },
+    {
+      "word": "optimization",
+      "start": 9.4,
+      "end": 9.82,
+      "match": "exact"
+    },
+    {
+      "word": "generates",
+      "start": 9.82,
+      "end": 10.46,
+      "match": "exact"
+    },
+    {
+      "word": "an",
+      "start": 10.46,
+      "end": 10.72,
+      "match": "exact"
+    },
+    {
+      "word": "answer,",
+      "start": 10.72,
+      "end": 10.98,
+      "match": "exact"
+    },
+    {
+      "word": "scores",
+      "start": 11.1,
+      "end": 11.46,
+      "match": "exact"
+    },
+    {
+      "word": "it,",
+      "start": 11.46,
+      "end": 11.68,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 11.76,
+      "end": 11.86,
+      "match": "exact"
+    },
+    {
+      "word": "updates",
+      "start": 11.86,
+      "end": 12.16,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 12.16,
+      "end": 12.36,
+      "match": "exact"
+    },
+    {
+      "word": "model",
+      "start": 12.36,
+      "end": 12.58,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 12.58,
+      "end": 12.72,
+      "match": "exact"
+    },
+    {
+      "word": "earn",
+      "start": 12.72,
+      "end": 12.88,
+      "match": "exact"
+    },
+    {
+      "word": "higher",
+      "start": 12.88,
+      "end": 13.1,
+      "match": "exact"
+    },
+    {
+      "word": "rewards.",
+      "start": 13.1,
+      "end": 13.5,
+      "match": "exact"
+    },
+    {
+      "word": "Direct",
+      "start": 13.8,
+      "end": 14.26,
+      "match": "exact"
+    },
+    {
+      "word": "preference",
+      "start": 14.26,
+      "end": 14.5,
+      "match": "exact"
+    },
+    {
+      "word": "optimization",
+      "start": 14.5,
+      "end": 14.98,
+      "match": "exact"
+    },
+    {
+      "word": "takes",
+      "start": 14.98,
+      "end": 15.48,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 15.48,
+      "end": 15.64,
       "match": "exact"
     },
     {
       "word": "simpler",
-      "start": 19.58,
-      "end": 19.8,
+      "start": 15.64,
+      "end": 15.9,
       "match": "exact"
     },
     {
       "word": "route.",
-      "start": 19.8,
-      "end": 20.04,
+      "start": 15.9,
+      "end": 16.14,
       "match": "exact"
     },
     {
       "word": "Instead",
-      "start": 20.32,
-      "end": 20.82,
+      "start": 16.4,
+      "end": 16.74,
       "match": "exact"
     },
     {
       "word": "of",
+      "start": 16.74,
+      "end": 16.92,
+      "match": "exact"
+    },
+    {
+      "word": "training",
+      "start": 16.92,
+      "end": 17.12,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 17.12,
+      "end": 17.28,
+      "match": "exact"
+    },
+    {
+      "word": "separate",
+      "start": 17.28,
+      "end": 17.52,
+      "match": "exact"
+    },
+    {
+      "word": "reward",
+      "start": 17.52,
+      "end": 17.78,
+      "match": "exact"
+    },
+    {
+      "word": "model,",
+      "start": 17.78,
+      "end": 18.08,
+      "match": "exact"
+    },
+    {
+      "word": "it",
+      "start": 18.32,
+      "end": 18.46,
+      "match": "exact"
+    },
+    {
+      "word": "optimizes",
+      "start": 18.46,
+      "end": 18.98,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 18.98,
+      "end": 19.12,
+      "match": "exact"
+    },
+    {
+      "word": "model",
+      "start": 19.12,
+      "end": 19.32,
+      "match": "exact"
+    },
+    {
+      "word": "directly",
+      "start": 19.32,
+      "end": 19.62,
+      "match": "exact"
+    },
+    {
+      "word": "on",
+      "start": 19.62,
+      "end": 19.92,
+      "match": "exact"
+    },
+    {
+      "word": "pairs",
+      "start": 19.92,
+      "end": 20.14,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 20.14,
+      "end": 20.32,
+      "match": "exact"
+    },
+    {
+      "word": "preferred",
+      "start": 20.32,
+      "end": 20.58,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 20.58,
+      "end": 20.82,
+      "match": "exact"
+    },
+    {
+      "word": "rejected",
       "start": 20.82,
       "end": 21.04,
       "match": "exact"
     },
     {
-      "word": "training",
-      "start": 21.04,
-      "end": 21.24,
-      "match": "exact"
-    },
-    {
-      "word": "a",
-      "start": 21.24,
-      "end": 21.42,
-      "match": "exact"
-    },
-    {
-      "word": "separate",
-      "start": 21.42,
-      "end": 21.66,
-      "match": "exact"
-    },
-    {
-      "word": "reward",
-      "start": 21.66,
-      "end": 21.9,
-      "match": "exact"
-    },
-    {
-      "word": "model",
-      "start": 21.9,
-      "end": 22.3,
-      "match": "exact"
-    },
-    {
-      "word": "and",
-      "start": 22.3,
-      "end": 22.58,
-      "match": "exact"
-    },
-    {
-      "word": "running",
-      "start": 22.58,
-      "end": 22.8,
-      "match": "exact"
-    },
-    {
-      "word": "a",
-      "start": 22.8,
-      "end": 22.92,
-      "match": "exact"
-    },
-    {
-      "word": "full",
-      "start": 22.92,
-      "end": 23.1,
-      "match": "exact"
-    },
-    {
-      "word": "loop,",
-      "start": 23.1,
-      "end": 23.34,
-      "match": "exact"
-    },
-    {
-      "word": "it",
-      "start": 23.52,
-      "end": 23.78,
-      "match": "exact"
-    },
-    {
-      "word": "optimizes",
-      "start": 23.78,
-      "end": 24.32,
-      "match": "exact"
-    },
-    {
-      "word": "the",
-      "start": 24.32,
-      "end": 24.46,
-      "match": "exact"
-    },
-    {
-      "word": "model",
-      "start": 24.46,
-      "end": 24.7,
-      "match": "exact"
-    },
-    {
-      "word": "directly",
-      "start": 24.7,
-      "end": 25.0,
-      "match": "exact"
-    },
-    {
-      "word": "on",
-      "start": 25.0,
-      "end": 25.4,
-      "match": "exact"
-    },
-    {
-      "word": "pairs",
-      "start": 25.4,
-      "end": 25.62,
-      "match": "exact"
-    },
-    {
-      "word": "of",
-      "start": 25.62,
-      "end": 25.88,
-      "match": "exact"
-    },
-    {
-      "word": "preferred",
-      "start": 25.88,
-      "end": 26.2,
-      "match": "exact"
-    },
-    {
-      "word": "and",
-      "start": 26.2,
-      "end": 26.42,
-      "match": "exact"
-    },
-    {
-      "word": "rejected",
-      "start": 26.42,
-      "end": 26.68,
-      "match": "exact"
-    },
-    {
       "word": "answers.",
-      "start": 26.68,
-      "end": 27.1,
+      "start": 21.04,
+      "end": 21.44,
       "match": "exact"
     },
     {
       "word": "The",
-      "start": 27.1,
-      "end": 27.88,
+      "start": 21.8,
+      "end": 22.26,
       "match": "exact"
     },
     {
       "word": "Llama",
-      "start": 27.88,
-      "end": 28.23,
-      "match": "exact"
+      "start": 22.26,
+      "end": 22.543,
+      "match": "approx",
+      "heard": "LAMA3"
     },
     {
       "word": "3",
-      "start": 28.23,
-      "end": 28.3,
-      "match": "exact"
+      "start": 22.543,
+      "end": 22.6,
+      "match": "approx",
+      "heard": "LAMA3"
     },
     {
       "word": "recipe",
-      "start": 28.3,
-      "end": 28.68,
+      "start": 22.6,
+      "end": 22.94,
       "match": "exact"
     },
     {
       "word": "mixed",
-      "start": 28.68,
-      "end": 29.12,
-      "match": "approx",
-      "heard": "makes"
+      "start": 22.94,
+      "end": 23.36,
+      "match": "exact"
     },
     {
       "word": "supervised",
-      "start": 29.12,
-      "end": 29.52,
+      "start": 23.36,
+      "end": 23.78,
       "match": "exact"
     },
     {
       "word": "fine-tuning,",
-      "start": 29.52,
-      "end": 30.32,
+      "start": 23.78,
+      "end": 24.6,
       "match": "exact"
     },
     {
       "word": "rejection",
-      "start": 30.44,
-      "end": 30.76,
+      "start": 24.76,
+      "end": 25.0,
       "match": "exact"
     },
     {
       "word": "sampling,",
-      "start": 30.76,
-      "end": 31.24,
+      "start": 25.0,
+      "end": 25.54,
       "match": "exact"
     },
     {
       "word": "and",
-      "start": 31.46,
-      "end": 31.68,
+      "start": 25.7,
+      "end": 25.86,
       "match": "exact"
     },
     {
       "word": "preference",
-      "start": 31.68,
-      "end": 31.94,
+      "start": 25.86,
+      "end": 26.1,
       "match": "exact"
     },
     {
       "word": "optimization.",
-      "start": 31.94,
-      "end": 32.4,
+      "start": 26.1,
+      "end": 26.48,
       "match": "exact"
     },
     {
       "word": "The",
-      "start": 32.8,
-      "end": 33.32,
+      "start": 26.98,
+      "end": 27.4,
       "match": "exact"
     },
     {
       "word": "payoff",
-      "start": 33.32,
-      "end": 33.58,
+      "start": 27.4,
+      "end": 27.64,
       "match": "exact"
     },
     {
       "word": "can",
-      "start": 33.58,
-      "end": 33.8,
+      "start": 27.64,
+      "end": 27.8,
       "match": "exact"
     },
     {
       "word": "be",
-      "start": 33.8,
-      "end": 33.9,
+      "start": 27.8,
+      "end": 27.92,
       "match": "exact"
     },
     {
       "word": "striking.",
-      "start": 33.9,
-      "end": 34.2,
+      "start": 27.92,
+      "end": 28.24,
       "match": "exact"
     },
     {
       "word": "In",
-      "start": 34.5,
-      "end": 35.1,
+      "start": 28.24,
+      "end": 29.0,
       "match": "exact"
     },
     {
       "word": "the",
-      "start": 35.1,
-      "end": 35.22,
+      "start": 29.0,
+      "end": 29.16,
       "match": "exact"
     },
     {
       "word": "InstructGPT",
-      "start": 35.22,
-      "end": 35.86,
+      "start": 29.16,
+      "end": 29.94,
       "match": "exact"
     },
     {
       "word": "work,",
-      "start": 35.86,
-      "end": 36.1,
+      "start": 29.94,
+      "end": 30.12,
       "match": "exact"
     },
     {
       "word": "a",
-      "start": 36.32,
-      "end": 36.44,
-      "match": "exact"
-    },
-    {
-      "word": "model",
-      "start": 36.44,
-      "end": 36.74,
-      "match": "exact"
-    },
-    {
-      "word": "with",
-      "start": 36.74,
-      "end": 36.9,
+      "start": 30.32,
+      "end": 30.42,
       "match": "exact"
     },
     {
       "word": "1.3",
-      "start": 36.9,
-      "end": 37.54,
+      "start": 30.42,
+      "end": 31.04,
       "match": "exact"
     },
     {
       "word": "billion",
-      "start": 37.54,
-      "end": 37.74,
+      "start": 31.04,
+      "end": 31.3,
       "match": "exact"
     },
     {
-      "word": "parameters",
-      "start": 37.74,
-      "end": 38.18,
+      "word": "parameter",
+      "start": 31.3,
+      "end": 31.62,
       "match": "exact"
     },
     {
-      "word": "was",
-      "start": 38.18,
-      "end": 38.6,
+      "word": "model",
+      "start": 31.62,
+      "end": 32.06,
       "match": "exact"
     },
     {
-      "word": "preferred",
-      "start": 38.6,
-      "end": 38.96,
+      "word": "beat",
+      "start": 32.06,
+      "end": 32.38,
       "match": "exact"
     },
     {
-      "word": "by",
-      "start": 38.96,
-      "end": 39.16,
+      "word": "the",
+      "start": 32.38,
+      "end": 32.52,
+      "match": "exact"
+    },
+    {
+      "word": "one",
+      "start": 32.52,
+      "end": 32.566,
+      "match": "exact"
+    },
+    {
+      "word": "hundred",
+      "start": 32.566,
+      "end": 32.888,
+      "match": "exact"
+    },
+    {
+      "word": "seventy-five",
+      "start": 32.888,
+      "end": 32.98,
+      "match": "exact"
+    },
+    {
+      "word": "billion",
+      "start": 32.98,
+      "end": 33.5,
+      "match": "exact"
+    },
+    {
+      "word": "parameter",
+      "start": 33.5,
+      "end": 33.84,
+      "match": "exact"
+    },
+    {
+      "word": "GPT-3",
+      "start": 33.84,
+      "end": 34.82,
+      "match": "exact"
+    },
+    {
+      "word": "in",
+      "start": 34.82,
+      "end": 35.14,
       "match": "exact"
     },
     {
       "word": "human",
-      "start": 39.16,
-      "end": 39.4,
+      "start": 35.14,
+      "end": 35.32,
       "match": "exact"
     },
     {
-      "word": "raters",
-      "start": 39.4,
-      "end": 39.47,
-      "match": "approx",
-      "heard": "human raiders"
-    },
-    {
-      "word": "over",
-      "start": 39.47,
-      "end": 39.517,
-      "match": "approx",
-      "heard": "human raiders"
-    },
-    {
-      "word": "the",
-      "start": 39.517,
-      "end": 39.552,
-      "match": "approx",
-      "heard": "human raiders"
-    },
-    {
-      "word": "175",
-      "start": 39.552,
-      "end": 39.587,
-      "match": "approx",
-      "heard": "human raiders"
-    },
-    {
-      "word": "billion",
-      "start": 39.587,
-      "end": 39.668,
-      "match": "approx",
-      "heard": "human raiders"
-    },
-    {
-      "word": "parameter",
-      "start": 39.668,
-      "end": 39.773,
-      "match": "approx",
-      "heard": "human raiders"
-    },
-    {
-      "word": "GPT-3.",
-      "start": 39.773,
-      "end": 39.82,
-      "match": "approx",
-      "heard": "human raiders"
+      "word": "preference.",
+      "start": 35.32,
+      "end": 35.7,
+      "match": "exact"
     }
   ],
   "whisper_words": [
     {
       "word": "Next,",
       "start": 0.0,
-      "end": 0.46
+      "end": 0.36
     },
     {
       "word": "reinforcement",
-      "start": 0.68,
-      "end": 1.04
+      "start": 0.56,
+      "end": 0.9
     },
     {
       "word": "learning",
-      "start": 1.04,
-      "end": 1.54
+      "start": 0.9,
+      "end": 1.42
     },
     {
       "word": "improves",
-      "start": 1.54,
-      "end": 1.88
+      "start": 1.42,
+      "end": 1.7
     },
     {
       "word": "the",
-      "start": 1.88,
-      "end": 2.2
+      "start": 1.7,
+      "end": 1.94
     },
     {
       "word": "policy",
-      "start": 2.2,
-      "end": 2.5
+      "start": 1.94,
+      "end": 2.24
     },
     {
       "word": "against",
-      "start": 2.5,
-      "end": 2.84
+      "start": 2.24,
+      "end": 2.5
     },
     {
       "word": "that",
-      "start": 2.84,
-      "end": 3.08
+      "start": 2.5,
+      "end": 2.74
     },
     {
       "word": "reward",
-      "start": 3.08,
-      "end": 3.28
+      "start": 2.74,
+      "end": 2.94
     },
     {
       "word": "model.",
-      "start": 3.28,
-      "end": 3.54
+      "start": 2.94,
+      "end": 3.24
     },
     {
       "word": "The",
-      "start": 3.78,
-      "end": 4.22
+      "start": 3.54,
+      "end": 3.94
     },
     {
       "word": "policy",
-      "start": 4.22,
-      "end": 4.6
+      "start": 3.94,
+      "end": 4.28
     },
     {
       "word": "is",
-      "start": 4.6,
-      "end": 4.88
+      "start": 4.28,
+      "end": 4.62
     },
     {
       "word": "the",
-      "start": 4.88,
-      "end": 5.0
+      "start": 4.62,
+      "end": 4.74
     },
     {
       "word": "model",
-      "start": 5.0,
-      "end": 5.26
+      "start": 4.74,
+      "end": 4.98
     },
     {
       "word": "being",
-      "start": 5.26,
-      "end": 5.48
+      "start": 4.98,
+      "end": 5.16
     },
     {
-      "word": "trained,",
-      "start": 5.48,
-      "end": 5.88
+      "word": "trained.",
+      "start": 5.16,
+      "end": 5.52
     },
     {
-      "word": "and",
-      "start": 6.0,
-      "end": 6.14
-    },
-    {
-      "word": "the",
-      "start": 6.14,
-      "end": 6.2
+      "word": "The",
+      "start": 5.66,
+      "end": 5.92
     },
     {
       "word": "reward",
-      "start": 6.2,
-      "end": 6.4
+      "start": 5.92,
+      "end": 6.14
     },
     {
       "word": "model",
-      "start": 6.4,
-      "end": 6.72
-    },
-    {
-      "word": "acts",
-      "start": 6.72,
-      "end": 7.06
-    },
-    {
-      "word": "like",
-      "start": 7.06,
-      "end": 7.26
-    },
-    {
-      "word": "a",
-      "start": 7.26,
-      "end": 7.4
-    },
-    {
-      "word": "learned",
-      "start": 7.4,
-      "end": 7.58
-    },
-    {
-      "word": "judge",
-      "start": 7.58,
-      "end": 7.84
-    },
-    {
-      "word": "that",
-      "start": 7.84,
-      "end": 8.12
+      "start": 6.14,
+      "end": 6.42
     },
     {
       "word": "stays",
-      "start": 8.12,
-      "end": 8.32
+      "start": 6.42,
+      "end": 6.76
     },
     {
       "word": "frozen",
-      "start": 8.32,
-      "end": 8.7
+      "start": 6.76,
+      "end": 7.16
     },
     {
-      "word": "during",
-      "start": 8.7,
-      "end": 8.98
-    },
-    {
-      "word": "this",
-      "start": 8.98,
-      "end": 9.2
-    },
-    {
-      "word": "loop.",
-      "start": 9.2,
-      "end": 9.42
-    },
-    {
-      "word": "A",
-      "start": 9.74,
-      "end": 10.26
-    },
-    {
-      "word": "popular",
-      "start": 10.26,
-      "end": 10.52
-    },
-    {
-      "word": "method",
-      "start": 10.52,
-      "end": 10.86
-    },
-    {
-      "word": "called",
-      "start": 10.86,
-      "end": 11.18
-    },
-    {
-      "word": "proximal",
-      "start": 11.18,
-      "end": 11.7
-    },
-    {
-      "word": "policy",
-      "start": 11.7,
-      "end": 11.98
-    },
-    {
-      "word": "optimization",
-      "start": 11.98,
-      "end": 12.42
-    },
-    {
-      "word": "generates",
-      "start": 12.42,
-      "end": 13.14
-    },
-    {
-      "word": "an",
-      "start": 13.14,
-      "end": 13.4
-    },
-    {
-      "word": "answer,",
-      "start": 13.4,
-      "end": 13.68
-    },
-    {
-      "word": "scores",
-      "start": 13.82,
-      "end": 14.12
-    },
-    {
-      "word": "it,",
-      "start": 14.12,
-      "end": 14.36
-    },
-    {
-      "word": "and",
-      "start": 14.46,
-      "end": 14.76
-    },
-    {
-      "word": "updates",
-      "start": 14.76,
-      "end": 15.08
-    },
-    {
-      "word": "the",
-      "start": 15.08,
-      "end": 15.26
-    },
-    {
-      "word": "model",
-      "start": 15.26,
-      "end": 15.54
-    },
-    {
-      "word": "to",
-      "start": 15.54,
-      "end": 15.7
-    },
-    {
-      "word": "earn",
-      "start": 15.7,
-      "end": 15.86
-    },
-    {
-      "word": "higher",
-      "start": 15.86,
-      "end": 16.12
-    },
-    {
-      "word": "rewards",
-      "start": 16.12,
-      "end": 16.6
-    },
-    {
-      "word": "over",
-      "start": 16.6,
-      "end": 16.76
-    },
-    {
-      "word": "time.",
-      "start": 16.76,
-      "end": 17.0
-    },
-    {
-      "word": "Direct",
-      "start": 17.66,
-      "end": 18.08
-    },
-    {
-      "word": "preference",
-      "start": 18.08,
-      "end": 18.36
-    },
-    {
-      "word": "optimization",
-      "start": 18.36,
-      "end": 18.84
-    },
-    {
-      "word": "takes",
-      "start": 18.84,
-      "end": 19.38
+      "word": "like",
+      "start": 7.16,
+      "end": 7.5
     },
     {
       "word": "a",
-      "start": 19.38,
-      "end": 19.58
+      "start": 7.5,
+      "end": 7.62
+    },
+    {
+      "word": "learned",
+      "start": 7.62,
+      "end": 7.78
+    },
+    {
+      "word": "judge.",
+      "start": 7.78,
+      "end": 8.0
+    },
+    {
+      "word": "Proximal",
+      "start": 8.6,
+      "end": 9.12
+    },
+    {
+      "word": "policy",
+      "start": 9.12,
+      "end": 9.4
+    },
+    {
+      "word": "optimization",
+      "start": 9.4,
+      "end": 9.82
+    },
+    {
+      "word": "generates",
+      "start": 9.82,
+      "end": 10.46
+    },
+    {
+      "word": "an",
+      "start": 10.46,
+      "end": 10.72
+    },
+    {
+      "word": "answer,",
+      "start": 10.72,
+      "end": 10.98
+    },
+    {
+      "word": "scores",
+      "start": 11.1,
+      "end": 11.46
+    },
+    {
+      "word": "it,",
+      "start": 11.46,
+      "end": 11.68
+    },
+    {
+      "word": "and",
+      "start": 11.76,
+      "end": 11.86
+    },
+    {
+      "word": "updates",
+      "start": 11.86,
+      "end": 12.16
+    },
+    {
+      "word": "the",
+      "start": 12.16,
+      "end": 12.36
+    },
+    {
+      "word": "model",
+      "start": 12.36,
+      "end": 12.58
+    },
+    {
+      "word": "to",
+      "start": 12.58,
+      "end": 12.72
+    },
+    {
+      "word": "earn",
+      "start": 12.72,
+      "end": 12.88
+    },
+    {
+      "word": "higher",
+      "start": 12.88,
+      "end": 13.1
+    },
+    {
+      "word": "rewards.",
+      "start": 13.1,
+      "end": 13.5
+    },
+    {
+      "word": "Direct",
+      "start": 13.8,
+      "end": 14.26
+    },
+    {
+      "word": "preference",
+      "start": 14.26,
+      "end": 14.5
+    },
+    {
+      "word": "optimization",
+      "start": 14.5,
+      "end": 14.98
+    },
+    {
+      "word": "takes",
+      "start": 14.98,
+      "end": 15.48
+    },
+    {
+      "word": "a",
+      "start": 15.48,
+      "end": 15.64
     },
     {
       "word": "simpler",
-      "start": 19.58,
-      "end": 19.8
+      "start": 15.64,
+      "end": 15.9
     },
     {
       "word": "route.",
-      "start": 19.8,
-      "end": 20.04
+      "start": 15.9,
+      "end": 16.14
     },
     {
       "word": "Instead",
-      "start": 20.32,
-      "end": 20.82
+      "start": 16.4,
+      "end": 16.74
     },
     {
       "word": "of",
+      "start": 16.74,
+      "end": 16.92
+    },
+    {
+      "word": "training",
+      "start": 16.92,
+      "end": 17.12
+    },
+    {
+      "word": "a",
+      "start": 17.12,
+      "end": 17.28
+    },
+    {
+      "word": "separate",
+      "start": 17.28,
+      "end": 17.52
+    },
+    {
+      "word": "reward",
+      "start": 17.52,
+      "end": 17.78
+    },
+    {
+      "word": "model,",
+      "start": 17.78,
+      "end": 18.08
+    },
+    {
+      "word": "it",
+      "start": 18.32,
+      "end": 18.46
+    },
+    {
+      "word": "optimizes",
+      "start": 18.46,
+      "end": 18.98
+    },
+    {
+      "word": "the",
+      "start": 18.98,
+      "end": 19.12
+    },
+    {
+      "word": "model",
+      "start": 19.12,
+      "end": 19.32
+    },
+    {
+      "word": "directly",
+      "start": 19.32,
+      "end": 19.62
+    },
+    {
+      "word": "on",
+      "start": 19.62,
+      "end": 19.92
+    },
+    {
+      "word": "pairs",
+      "start": 19.92,
+      "end": 20.14
+    },
+    {
+      "word": "of",
+      "start": 20.14,
+      "end": 20.32
+    },
+    {
+      "word": "preferred",
+      "start": 20.32,
+      "end": 20.58
+    },
+    {
+      "word": "and",
+      "start": 20.58,
+      "end": 20.82
+    },
+    {
+      "word": "rejected",
       "start": 20.82,
       "end": 21.04
     },
     {
-      "word": "training",
-      "start": 21.04,
-      "end": 21.24
-    },
-    {
-      "word": "a",
-      "start": 21.24,
-      "end": 21.42
-    },
-    {
-      "word": "separate",
-      "start": 21.42,
-      "end": 21.66
-    },
-    {
-      "word": "reward",
-      "start": 21.66,
-      "end": 21.9
-    },
-    {
-      "word": "model",
-      "start": 21.9,
-      "end": 22.3
-    },
-    {
-      "word": "and",
-      "start": 22.3,
-      "end": 22.58
-    },
-    {
-      "word": "running",
-      "start": 22.58,
-      "end": 22.8
-    },
-    {
-      "word": "a",
-      "start": 22.8,
-      "end": 22.92
-    },
-    {
-      "word": "full",
-      "start": 22.92,
-      "end": 23.1
-    },
-    {
-      "word": "loop,",
-      "start": 23.1,
-      "end": 23.34
-    },
-    {
-      "word": "it",
-      "start": 23.52,
-      "end": 23.78
-    },
-    {
-      "word": "optimizes",
-      "start": 23.78,
-      "end": 24.32
-    },
-    {
-      "word": "the",
-      "start": 24.32,
-      "end": 24.46
-    },
-    {
-      "word": "model",
-      "start": 24.46,
-      "end": 24.7
-    },
-    {
-      "word": "directly",
-      "start": 24.7,
-      "end": 25.0
-    },
-    {
-      "word": "on",
-      "start": 25.0,
-      "end": 25.4
-    },
-    {
-      "word": "pairs",
-      "start": 25.4,
-      "end": 25.62
-    },
-    {
-      "word": "of",
-      "start": 25.62,
-      "end": 25.88
-    },
-    {
-      "word": "preferred",
-      "start": 25.88,
-      "end": 26.2
-    },
-    {
-      "word": "and",
-      "start": 26.2,
-      "end": 26.42
-    },
-    {
-      "word": "rejected",
-      "start": 26.42,
-      "end": 26.68
-    },
-    {
       "word": "answers.",
-      "start": 26.68,
-      "end": 27.1
+      "start": 21.04,
+      "end": 21.44
     },
     {
       "word": "The",
-      "start": 27.1,
-      "end": 27.88
+      "start": 21.8,
+      "end": 22.26
     },
     {
-      "word": "LLAMA3",
-      "start": 27.88,
-      "end": 28.3
+      "word": "LAMA3",
+      "start": 22.26,
+      "end": 22.6
     },
     {
       "word": "recipe",
-      "start": 28.3,
-      "end": 28.68
+      "start": 22.6,
+      "end": 22.94
     },
     {
-      "word": "makes",
-      "start": 28.68,
-      "end": 29.12
+      "word": "mixed",
+      "start": 22.94,
+      "end": 23.36
     },
     {
       "word": "supervised",
-      "start": 29.12,
-      "end": 29.52
+      "start": 23.36,
+      "end": 23.78
     },
     {
       "word": "fine",
-      "start": 29.52,
-      "end": 29.92
+      "start": 23.78,
+      "end": 24.28
     },
     {
       "word": "-tuning,",
-      "start": 29.92,
-      "end": 30.32
+      "start": 24.28,
+      "end": 24.6
     },
     {
       "word": "rejection",
-      "start": 30.44,
-      "end": 30.76
+      "start": 24.76,
+      "end": 25.0
     },
     {
       "word": "sampling,",
-      "start": 30.76,
-      "end": 31.24
+      "start": 25.0,
+      "end": 25.54
     },
     {
       "word": "and",
-      "start": 31.46,
-      "end": 31.68
+      "start": 25.7,
+      "end": 25.86
     },
     {
       "word": "preference",
-      "start": 31.68,
-      "end": 31.94
+      "start": 25.86,
+      "end": 26.1
     },
     {
       "word": "optimization.",
-      "start": 31.94,
-      "end": 32.4
+      "start": 26.1,
+      "end": 26.48
     },
     {
       "word": "The",
-      "start": 32.8,
-      "end": 33.32
+      "start": 26.98,
+      "end": 27.4
     },
     {
       "word": "payoff",
-      "start": 33.32,
-      "end": 33.58
+      "start": 27.4,
+      "end": 27.64
     },
     {
       "word": "can",
-      "start": 33.58,
-      "end": 33.8
+      "start": 27.64,
+      "end": 27.8
     },
     {
       "word": "be",
-      "start": 33.8,
-      "end": 33.9
+      "start": 27.8,
+      "end": 27.92
     },
     {
       "word": "striking.",
-      "start": 33.9,
-      "end": 34.2
+      "start": 27.92,
+      "end": 28.24
     },
     {
       "word": "In",
-      "start": 34.5,
-      "end": 35.1
+      "start": 28.24,
+      "end": 29.0
     },
     {
       "word": "the",
-      "start": 35.1,
-      "end": 35.22
+      "start": 29.0,
+      "end": 29.16
     },
     {
       "word": "InstructGPT",
-      "start": 35.22,
-      "end": 35.86
+      "start": 29.16,
+      "end": 29.94
     },
     {
       "word": "work,",
-      "start": 35.86,
-      "end": 36.1
+      "start": 29.94,
+      "end": 30.12
     },
     {
       "word": "a",
-      "start": 36.32,
-      "end": 36.44
-    },
-    {
-      "word": "model",
-      "start": 36.44,
-      "end": 36.74
-    },
-    {
-      "word": "with",
-      "start": 36.74,
-      "end": 36.9
+      "start": 30.32,
+      "end": 30.42
     },
     {
       "word": "1",
-      "start": 36.9,
-      "end": 37.04
+      "start": 30.42,
+      "end": 30.54
     },
     {
       "word": ".3",
-      "start": 37.04,
-      "end": 37.54
+      "start": 30.54,
+      "end": 31.04
     },
     {
       "word": "billion",
-      "start": 37.54,
-      "end": 37.74
+      "start": 31.04,
+      "end": 31.3
     },
     {
-      "word": "parameters",
-      "start": 37.74,
-      "end": 38.18
+      "word": "parameter",
+      "start": 31.3,
+      "end": 31.62
     },
     {
-      "word": "was",
-      "start": 38.18,
-      "end": 38.6
+      "word": "model",
+      "start": 31.62,
+      "end": 32.06
     },
     {
-      "word": "preferred",
-      "start": 38.6,
-      "end": 38.96
+      "word": "beat",
+      "start": 32.06,
+      "end": 32.38
     },
     {
-      "word": "by",
-      "start": 38.96,
-      "end": 39.16
+      "word": "the",
+      "start": 32.38,
+      "end": 32.52
+    },
+    {
+      "word": "175",
+      "start": 32.52,
+      "end": 32.98
+    },
+    {
+      "word": "billion",
+      "start": 32.98,
+      "end": 33.5
+    },
+    {
+      "word": "parameter",
+      "start": 33.5,
+      "end": 33.84
+    },
+    {
+      "word": "GPT",
+      "start": 33.84,
+      "end": 34.6
+    },
+    {
+      "word": "-3",
+      "start": 34.6,
+      "end": 34.82
+    },
+    {
+      "word": "in",
+      "start": 34.82,
+      "end": 35.14
     },
     {
       "word": "human",
-      "start": 39.16,
-      "end": 39.4
+      "start": 35.14,
+      "end": 35.32
     },
     {
-      "word": "human",
-      "start": 39.4,
-      "end": 39.54
-    },
-    {
-      "word": "raiders",
-      "start": 39.54,
-      "end": 39.82
+      "word": "preference.",
+      "start": 35.32,
+      "end": 35.7
     }
   ]
 }

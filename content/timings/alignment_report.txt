@@ -1,5 +1,5 @@
 RESULT: PASS
-Words: 1263   Failed: 26 (2.06%)   Limit: 40 total, 25% per file
+Words: 1212   Failed: 10 (0.83%)   Limit: 40 total, 25% per file
 
 001.a-large-language.mp3: 0/90 failed   [large-v3 (0 failed)]
 002.pretraining-starts-by.mp3: 0/106 failed   [large-v3 (0 failed)]
@@ -13,19 +13,12 @@ Words: 1263   Failed: 26 (2.06%)   Limit: 40 total, 25% per file
     word #89 "thousand" @ 30.26s: heard ",000"
     extra words heard, not in script: hardware.
 006.after-pretraining-the.mp3: 0/106 failed   [large-v3 (0 failed)]
-007.next-reinforcement-learning.mp3: 8/123 failed   [large-v3 (8 failed)]
-    word #89 "mixed" @ 28.68s: heard "makes"
-    words #116-122 (7) "raters over the 175 billion parameter GPT-3." @ 39.40s: heard "human raiders"
+007.next-reinforcement-learning.mp3: 2/105 failed   [large-v3 (2 failed)]
+    words #69-70 (2) "Llama 3" @ 22.26s: heard "LAMA3"
 008.hard-problems-need.mp3: 1/121 failed   [large-v3 (1 failed)]
     word #118 "toward" @ 35.40s: heard "towards"
-009.the-deepseek-team.mp3: 11/135 failed   [large-v3 (11 failed)]
-    word #1 "DeepSeek" @ 0.24s: heard "DeepSeq"
-    word #20 "It" @ 6.44s: heard "They"
-    word #22 "pure" @ 7.04s: heard "peer"
-    word #62 "DeepSeek" @ 19.78s: heard "DeepSeq"
-    word #104 "game." @ 32.60s: heard "gain."
-    words #129-134 (6) "preferences, safety checks, and careful evaluation." @ 39.52s: heard "preference."
-    extra words heard, not in script: automatically.
+009.deepseek-pushed-this.mp3: 1/102 failed   [large-v3 (1 failed)]
+    word #0 "DeepSeek" @ 0.00s: heard "DeepSeq"
 010.training-does-not.mp3: 0/114 failed   [large-v3 (0 failed)]
 011.so-here-is.mp3: 0/106 failed   [large-v3 (0 failed)]
 012.if-this-breakdown.mp3: 1/41 failed   [large-v3 (1 failed)]

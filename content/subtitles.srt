@@ -367,360 +367,354 @@ that predicts which response a person would
 prefer.
 
 83
-00:03:35,033 --> 00:03:38,567
+00:03:35,033 --> 00:03:38,267
 Next, reinforcement learning improves
 the policy against that reward model.
 
 84
-00:03:38,800 --> 00:03:40,900
-The policy is the model being trained,
+00:03:38,567 --> 00:03:40,567
+The policy is the model being trained;
 
 85
-00:03:41,033 --> 00:03:44,467
-and the reward model acts like a learned
-judge that stays frozen during this loop.
+00:03:40,700 --> 00:03:43,033
+the reward model stays
+frozen like a learned judge.
 
 86
-00:03:44,767 --> 00:03:48,700
-A popular method called proximal policy
-optimization generates an answer,
+00:03:43,633 --> 00:03:46,000
+Proximal policy optimization
+generates an answer,
 
 87
-00:03:48,867 --> 00:03:52,033
-scores it, and updates the model
-to earn higher rewards over time.
+00:03:46,133 --> 00:03:48,533
+scores it, and updates the
+model to earn higher rewards.
 
 88
-00:03:52,700 --> 00:03:55,067
+00:03:48,833 --> 00:03:51,167
 Direct preference optimization
 takes a simpler route.
 
 89
-00:03:55,367 --> 00:03:58,367
-Instead of training a separate
-reward model and running a full loop,
+00:03:51,433 --> 00:03:53,100
+Instead of training a
+separate reward model,
 
 90
-00:03:58,567 --> 00:04:02,133
+00:03:53,367 --> 00:03:56,467
 it optimizes the model directly on
 pairs of preferred and rejected answers.
 
 91
-00:04:02,133 --> 00:04:05,367
+00:03:56,833 --> 00:03:59,633
 The Llama 3 recipe mixed
 supervised fine-tuning,
 
 92
-00:04:05,467 --> 00:04:07,433
+00:03:59,800 --> 00:04:01,500
 rejection sampling, and
 preference optimization.
 
 93
-00:04:07,833 --> 00:04:09,233
+00:04:02,000 --> 00:04:03,267
 The payoff can be striking.
 
 94
-00:04:09,533 --> 00:04:14,000
-In the InstructGPT work, a model with
-1.3 billion parameters was preferred
+00:04:03,267 --> 00:04:07,633
+In the InstructGPT work, a 1.3
+billion parameter model beat the one
 
 95
-00:04:14,000 --> 00:04:14,867
-by human raters over the
-175 billion parameter GPT-3.
+00:04:07,633 --> 00:04:10,733
+hundred seventy-five billion
+parameter GPT-3 in human preference.
 
 96
-00:04:16,433 --> 00:04:18,200
+00:04:12,800 --> 00:04:14,567
 Hard problems need more
 than a single guess.
 
 97
-00:04:18,567 --> 00:04:20,367
+00:04:14,933 --> 00:04:16,733
 Models can write out
 intermediate reasoning,
 
 98
-00:04:20,567 --> 00:04:21,733
+00:04:16,933 --> 00:04:18,100
 often called a chain of thought,
 
 99
-00:04:21,867 --> 00:04:23,300
+00:04:18,233 --> 00:04:19,667
 before committing to a final answer.
 
 100
-00:04:23,567 --> 00:04:26,500
+00:04:19,933 --> 00:04:22,867
 That helps, but imitating
 human explanations has a limit.
 
 101
-00:04:26,900 --> 00:04:28,900
+00:04:23,267 --> 00:04:25,267
 High-quality traces are
 expensive to collect,
 
 102
-00:04:29,067 --> 00:04:31,600
+00:04:25,433 --> 00:04:27,967
 and a convincing explanation can
 still reach the wrong conclusion.
 
 103
-00:04:32,433 --> 00:04:35,300
+00:04:28,800 --> 00:04:31,667
 Reinforcement learning with verifiable
 rewards offers another path.
 
 104
-00:04:35,600 --> 00:04:37,100
+00:04:31,967 --> 00:04:33,467
 When a task has a checkable result,
 
 105
-00:04:37,267 --> 00:04:38,933
+00:04:33,633 --> 00:04:35,300
 such as a math problem or a coding test,
 
 106
-00:04:39,200 --> 00:04:40,600
+00:04:35,567 --> 00:04:36,967
 the model can try many solutions,
 
 107
-00:04:40,900 --> 00:04:42,000
+00:04:37,267 --> 00:04:38,367
 earn a reward for each one,
 
 108
-00:04:42,133 --> 00:04:44,167
+00:04:38,500 --> 00:04:40,533
 and learn which reasoning
 routes actually succeed.
 
 109
-00:04:44,500 --> 00:04:47,400
+00:04:40,867 --> 00:04:43,767
 Group relative policy optimization
 is one popular method.
 
 110
-00:04:47,567 --> 00:04:49,600
+00:04:43,933 --> 00:04:45,967
 It samples a group of
 answers for each question,
 
 111
-00:04:49,733 --> 00:04:52,667
+00:04:46,100 --> 00:04:49,033
 compares their rewards, and updates
 the model toward stronger solutions.
 
 112
-00:04:54,200 --> 00:04:55,967
-The DeepSeek team pushed this idea hard.
+00:04:50,567 --> 00:04:52,167
+DeepSeek pushed this idea further.
 
 113
-00:04:56,233 --> 00:04:59,867
-Their R1-Zero model started from a base
-model and skipped supervised fine-tuning
+00:04:52,767 --> 00:04:55,167
+Their R1-Zero model
+started from a base model,
 
 114
-00:04:59,867 --> 00:05:00,133
-entirely.
+00:04:55,400 --> 00:04:56,833
+skipped supervised fine-tuning,
 
 115
-00:05:00,633 --> 00:05:03,667
-It used pure reinforcement learning
+00:04:56,967 --> 00:05:00,300
+and used pure reinforcement learning
 with group relative policy optimization.
 
 116
-00:05:04,433 --> 00:05:06,067
-On a major 2024 math competition,
+00:05:00,867 --> 00:05:02,633
+On a 2024 math competition,
 
 117
-00:05:06,467 --> 00:05:10,067
-its pass rate climbed from about 16 percent
-to nearly 78 percent during training.
+00:05:03,000 --> 00:05:06,167
+its pass rate climbed from
+about 16 to nearly 78 percent.
 
 118
-00:05:10,333 --> 00:05:13,333
-The final R1 model reached about
-80 percent on the same contest.
+00:05:06,167 --> 00:05:08,733
+The final R1 reached about 80 percent.
 
 119
-00:05:13,967 --> 00:05:17,733
-DeepSeek later added a small cold-start
-fine-tuning stage to make the R1 outputs
+00:05:08,733 --> 00:05:12,033
+A small cold-start fine-tuning
+stage later cleaned its outputs.
 
 120
-00:05:17,733 --> 00:05:18,900
-cleaner and easier to read.
+00:05:12,933 --> 00:05:16,067
+But verifiable rewards only work
+when answers can be checked.
 
 121
-00:05:19,067 --> 00:05:22,267
-But verifiable rewards only work where
-answers can be checked automatically.
+00:05:16,333 --> 00:05:19,567
+For open-ended writing, grading
+is unreliable and gameable.
 
 122
-00:05:22,567 --> 00:05:24,533
-For open-ended writing
-or policy questions,
-
-123
-00:05:24,867 --> 00:05:26,967
-automatic grading is
-unreliable and easy to game.
-
-124
-00:05:27,467 --> 00:05:29,533
+00:05:19,567 --> 00:05:22,200
 Models can learn to exploit
 shortcuts in the reward,
 
-125
-00:05:29,700 --> 00:05:30,933
+123
+00:05:22,433 --> 00:05:23,933
 a failure called reward hacking.
 
+124
+00:05:24,567 --> 00:05:26,367
+Practical systems blend
+reasoning training,
+
+125
+00:05:26,700 --> 00:05:28,367
+human preferences, safety checks,
+
 126
-00:05:31,167 --> 00:05:33,800
-That is why practical systems blend
-reasoning training with human preferences,
+00:05:28,567 --> 00:05:29,300
+and careful evaluation.
 
 127
-00:05:33,800 --> 00:05:33,967
-safety checks, and careful evaluation.
-
-128
-00:05:35,600 --> 00:05:37,533
+00:05:31,367 --> 00:05:33,300
 Training does not end
 when the loss looks good.
 
-129
-00:05:37,700 --> 00:05:40,767
+128
+00:05:33,467 --> 00:05:36,533
 Before release, teams run
 evaluations across reasoning,
 
-130
-00:05:40,967 --> 00:05:42,600
+129
+00:05:36,733 --> 00:05:38,367
 coding, factuality, and safety.
 
-131
-00:05:43,033 --> 00:05:45,600
+130
+00:05:38,800 --> 00:05:41,367
 Red teaming tries to break the
 model with adversarial prompts,
 
-132
-00:05:45,833 --> 00:05:49,133
+131
+00:05:41,600 --> 00:05:44,900
 including attempts to elicit harmful
 instructions or leak private data.
 
-133
-00:05:49,467 --> 00:05:52,300
+132
+00:05:45,233 --> 00:05:48,067
 Safety fine-tuning then teaches
 refusal and safer alternatives,
 
-134
-00:05:52,567 --> 00:05:53,733
+133
+00:05:48,333 --> 00:05:49,500
 but there is a trade-off.
 
-135
-00:05:53,867 --> 00:05:56,733
+134
+00:05:49,633 --> 00:05:52,500
 A model that refuses too often
 becomes annoying and unhelpful,
 
-136
-00:05:56,867 --> 00:05:59,667
+135
+00:05:52,633 --> 00:05:55,433
 so teams measure both violation
 rates and false refusal rates.
 
-137
-00:05:59,967 --> 00:06:01,633
+136
+00:05:55,733 --> 00:05:57,400
 One more trap is benchmark contamination.
 
-138
-00:06:02,233 --> 00:06:04,333
+137
+00:05:58,000 --> 00:06:00,100
 If test questions leak
 into the training data,
 
-139
-00:06:04,467 --> 00:06:05,967
+138
+00:06:00,233 --> 00:06:01,733
 scores inflate without real capability.
 
-140
-00:06:06,333 --> 00:06:09,967
+139
+00:06:02,100 --> 00:06:05,733
 Good evaluation suites also check whether
 scores hold up on unseen problems.
 
-141
-00:06:10,233 --> 00:06:13,133
+140
+00:06:06,000 --> 00:06:08,900
 Careful teams therefore search for
 overlap and build fresh evaluations.
 
-142
-00:06:15,267 --> 00:06:16,400
+141
+00:06:11,033 --> 00:06:12,167
 So here is the full picture.
 
-143
-00:06:16,933 --> 00:06:20,333
+142
+00:06:12,700 --> 00:06:16,100
 Pretraining turns trillions of tokens
 into a base model through next-token
 
-144
-00:06:20,333 --> 00:06:20,700
+143
+00:06:16,100 --> 00:06:16,467
 prediction.
 
-145
-00:06:21,033 --> 00:06:25,133
+144
+00:06:16,800 --> 00:06:20,900
 Data curation and scaling laws decide what
 that model learns and how large it grows.
 
-146
-00:06:25,533 --> 00:06:27,733
+145
+00:06:21,300 --> 00:06:23,500
 Post-training shapes
 behavior with demonstrations,
 
-147
-00:06:28,100 --> 00:06:29,867
+146
+00:06:23,867 --> 00:06:25,633
 preferences, and direct
 preference optimization.
 
-148
-00:06:30,733 --> 00:06:33,533
+147
+00:06:26,500 --> 00:06:29,300
 Reasoning reinforcement learning
 rewards solutions that can be verified.
 
-149
-00:06:33,900 --> 00:06:37,400
+148
+00:06:29,667 --> 00:06:33,167
 Safety tuning and rigorous evaluations
 decide what is ready to ship.
 
-150
-00:06:37,567 --> 00:06:39,300
+149
+00:06:33,333 --> 00:06:35,067
 The architecture stays the same,
 
-151
-00:06:39,333 --> 00:06:40,967
+150
+00:06:35,100 --> 00:06:36,733
 while the objective changes at each stage.
 
-152
-00:06:41,267 --> 00:06:43,200
+151
+00:06:37,033 --> 00:06:38,967
 No single stage is enough on its own.
 
-153
-00:06:43,333 --> 00:06:44,800
+152
+00:06:39,100 --> 00:06:40,567
 The magic is not a single trick.
 
-154
-00:06:44,800 --> 00:06:47,967
+153
+00:06:40,567 --> 00:06:43,733
 It is a careful stack of objectives that
 turns a text predictor into a useful
 
-155
-00:06:47,967 --> 00:06:48,233
+154
+00:06:43,733 --> 00:06:44,000
 assistant.
 
-156
-00:06:49,667 --> 00:06:52,133
+155
+00:06:45,433 --> 00:06:47,900
 If this breakdown helped you
 understand how these models are built,
 
-157
-00:06:52,267 --> 00:06:53,933
+156
+00:06:48,033 --> 00:06:49,700
 hit like, subscribe to Spokio Studio,
 
-158
-00:06:54,233 --> 00:06:57,000
+157
+00:06:50,000 --> 00:06:52,767
 and leave a comment about the training
 stage you want to see explored later.
 
-159
-00:06:57,400 --> 00:06:59,267
+158
+00:06:53,167 --> 00:06:55,033
 Thanks for watching, and
 see you in the next one.

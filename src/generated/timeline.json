@@ -5,8 +5,8 @@
   "fps": 30,
   "width": 1920,
   "height": 1080,
-  "totalFrames": 12601,
-  "totalSeconds": 420.033,
+  "totalFrames": 12474,
+  "totalSeconds": 415.8,
   "chapters": [
     {
       "id": "01-hook",
@@ -51,9 +51,9 @@
       "compositionId": "Chapter04PostTraining",
       "title": "Post-Training",
       "startFrame": 5441,
-      "durationInFrames": 2237,
+      "durationInFrames": 2128,
       "startSeconds": 181.367,
-      "durationSeconds": 74.567,
+      "durationSeconds": 70.933,
       "paragraphs": [
         6,
         7
@@ -63,10 +63,10 @@
       "id": "05-reasoning-rl",
       "compositionId": "Chapter05ReasoningRl",
       "title": "Reasoning RL",
-      "startFrame": 7678,
-      "durationInFrames": 2375,
-      "startSeconds": 255.933,
-      "durationSeconds": 79.167,
+      "startFrame": 7569,
+      "durationInFrames": 2357,
+      "startSeconds": 252.3,
+      "durationSeconds": 78.567,
       "paragraphs": [
         8,
         9
@@ -76,9 +76,9 @@
       "id": "06-safety-evals",
       "compositionId": "Chapter06SafetyEvals",
       "title": "Safety and Evals",
-      "startFrame": 10053,
+      "startFrame": 9926,
       "durationInFrames": 1190,
-      "startSeconds": 335.1,
+      "startSeconds": 330.867,
       "durationSeconds": 39.667,
       "paragraphs": [
         10
@@ -88,9 +88,9 @@
       "id": "07-outro",
       "compositionId": "Chapter07Outro",
       "title": "Recap and Outro",
-      "startFrame": 11243,
+      "startFrame": 11116,
       "durationInFrames": 1358,
-      "startSeconds": 374.767,
+      "startSeconds": 370.533,
       "durationSeconds": 45.267,
       "paragraphs": [
         11,
@@ -3296,634 +3296,544 @@
       "paragraph": 7,
       "chapterId": "04-post-training",
       "startFrame": 6436,
-      "durationInFrames": 1224,
+      "durationInFrames": 1115,
       "leadFrames": 15,
-      "voiceFrames": 1200,
+      "voiceFrames": 1091,
       "audioFile": "voiceover/007.next-reinforcement-learning.mp3",
       "timingSource": "whisper",
-      "text": "Next, reinforcement learning improves the policy against that reward model. The policy is the model being trained, and the reward model acts like a learned judge that stays frozen during this loop. A popular method called proximal policy optimization generates an answer, scores it, and updates the model to earn higher rewards over time. Direct preference optimization takes a simpler route. Instead of training a separate reward model and running a full loop, it optimizes the model directly on pairs of preferred and rejected answers. The Llama 3 recipe mixed supervised fine-tuning, rejection sampling, and preference optimization. The payoff can be striking. In the InstructGPT work, a model with 1.3 billion parameters was preferred by human raters over the 175 billion parameter GPT-3.",
+      "text": "Next, reinforcement learning improves the policy against that reward model. The policy is the model being trained; the reward model stays frozen like a learned judge. Proximal policy optimization generates an answer, scores it, and updates the model to earn higher rewards. Direct preference optimization takes a simpler route. Instead of training a separate reward model, it optimizes the model directly on pairs of preferred and rejected answers. The Llama 3 recipe mixed supervised fine-tuning, rejection sampling, and preference optimization. The payoff can be striking. In the InstructGPT work, a 1.3 billion parameter model beat the one hundred seventy-five billion parameter GPT-3 in human preference.",
       "words": [
         {
           "w": "Next,",
           "s": 15,
-          "e": 29
+          "e": 26
         },
         {
           "w": "reinforcement",
-          "s": 35,
-          "e": 46
+          "s": 32,
+          "e": 42
         },
         {
           "w": "learning",
-          "s": 46,
-          "e": 61
+          "s": 42,
+          "e": 58
         },
         {
           "w": "improves",
-          "s": 61,
-          "e": 71
+          "s": 58,
+          "e": 66
         },
         {
           "w": "the",
-          "s": 71,
-          "e": 81
+          "s": 66,
+          "e": 73
         },
         {
           "w": "policy",
-          "s": 81,
-          "e": 90
+          "s": 73,
+          "e": 82
         },
         {
           "w": "against",
-          "s": 90,
-          "e": 100
+          "s": 82,
+          "e": 90
         },
         {
           "w": "that",
-          "s": 100,
-          "e": 107
+          "s": 90,
+          "e": 97
         },
         {
           "w": "reward",
-          "s": 107,
-          "e": 113
+          "s": 97,
+          "e": 103
         },
         {
           "w": "model.",
-          "s": 113,
-          "e": 121
+          "s": 103,
+          "e": 112
         },
         {
           "w": "The",
-          "s": 128,
-          "e": 142
+          "s": 121,
+          "e": 133
         },
         {
           "w": "policy",
-          "s": 142,
-          "e": 153
+          "s": 133,
+          "e": 143
         },
         {
           "w": "is",
-          "s": 153,
-          "e": 161
+          "s": 143,
+          "e": 154
         },
         {
           "w": "the",
-          "s": 161,
-          "e": 165
+          "s": 154,
+          "e": 157
         },
         {
           "w": "model",
-          "s": 165,
-          "e": 173
+          "s": 157,
+          "e": 164
         },
         {
           "w": "being",
-          "s": 173,
-          "e": 179
+          "s": 164,
+          "e": 170
         },
         {
-          "w": "trained,",
-          "s": 179,
-          "e": 191
-        },
-        {
-          "w": "and",
-          "s": 195,
-          "e": 199
+          "w": "trained;",
+          "s": 170,
+          "e": 181
         },
         {
           "w": "the",
-          "s": 199,
-          "e": 201
+          "s": 185,
+          "e": 193
         },
         {
           "w": "reward",
-          "s": 201,
-          "e": 207
+          "s": 193,
+          "e": 199
         },
         {
           "w": "model",
-          "s": 207,
-          "e": 217
-        },
-        {
-          "w": "acts",
-          "s": 217,
-          "e": 227
-        },
-        {
-          "w": "like",
-          "s": 227,
-          "e": 233
-        },
-        {
-          "w": "a",
-          "s": 233,
-          "e": 237
-        },
-        {
-          "w": "learned",
-          "s": 237,
-          "e": 242
-        },
-        {
-          "w": "judge",
-          "s": 242,
-          "e": 250
-        },
-        {
-          "w": "that",
-          "s": 250,
-          "e": 259
+          "s": 199,
+          "e": 208
         },
         {
           "w": "stays",
-          "s": 259,
-          "e": 265
+          "s": 208,
+          "e": 218
         },
         {
           "w": "frozen",
-          "s": 265,
-          "e": 276
+          "s": 218,
+          "e": 230
         },
         {
-          "w": "during",
-          "s": 276,
-          "e": 284
-        },
-        {
-          "w": "this",
-          "s": 284,
-          "e": 291
-        },
-        {
-          "w": "loop.",
-          "s": 291,
-          "e": 298
-        },
-        {
-          "w": "A",
-          "s": 307,
-          "e": 323
-        },
-        {
-          "w": "popular",
-          "s": 323,
-          "e": 331
-        },
-        {
-          "w": "method",
-          "s": 331,
-          "e": 341
-        },
-        {
-          "w": "called",
-          "s": 341,
-          "e": 350
-        },
-        {
-          "w": "proximal",
-          "s": 350,
-          "e": 366
-        },
-        {
-          "w": "policy",
-          "s": 366,
-          "e": 374
-        },
-        {
-          "w": "optimization",
-          "s": 374,
-          "e": 388
-        },
-        {
-          "w": "generates",
-          "s": 388,
-          "e": 409
-        },
-        {
-          "w": "an",
-          "s": 409,
-          "e": 417
-        },
-        {
-          "w": "answer,",
-          "s": 417,
-          "e": 425
-        },
-        {
-          "w": "scores",
-          "s": 430,
-          "e": 439
-        },
-        {
-          "w": "it,",
-          "s": 439,
-          "e": 446
-        },
-        {
-          "w": "and",
-          "s": 449,
-          "e": 458
-        },
-        {
-          "w": "updates",
-          "s": 458,
-          "e": 467
-        },
-        {
-          "w": "the",
-          "s": 467,
-          "e": 473
-        },
-        {
-          "w": "model",
-          "s": 473,
-          "e": 481
-        },
-        {
-          "w": "to",
-          "s": 481,
-          "e": 486
-        },
-        {
-          "w": "earn",
-          "s": 486,
-          "e": 491
-        },
-        {
-          "w": "higher",
-          "s": 491,
-          "e": 499
-        },
-        {
-          "w": "rewards",
-          "s": 499,
-          "e": 513
-        },
-        {
-          "w": "over",
-          "s": 513,
-          "e": 518
-        },
-        {
-          "w": "time.",
-          "s": 518,
-          "e": 525
-        },
-        {
-          "w": "Direct",
-          "s": 545,
-          "e": 557
-        },
-        {
-          "w": "preference",
-          "s": 557,
-          "e": 566
-        },
-        {
-          "w": "optimization",
-          "s": 566,
-          "e": 580
-        },
-        {
-          "w": "takes",
-          "s": 580,
-          "e": 596
+          "w": "like",
+          "s": 230,
+          "e": 240
         },
         {
           "w": "a",
-          "s": 596,
-          "e": 602
+          "s": 240,
+          "e": 244
+        },
+        {
+          "w": "learned",
+          "s": 244,
+          "e": 248
+        },
+        {
+          "w": "judge.",
+          "s": 248,
+          "e": 255
+        },
+        {
+          "w": "Proximal",
+          "s": 273,
+          "e": 289
+        },
+        {
+          "w": "policy",
+          "s": 289,
+          "e": 297
+        },
+        {
+          "w": "optimization",
+          "s": 297,
+          "e": 310
+        },
+        {
+          "w": "generates",
+          "s": 310,
+          "e": 329
+        },
+        {
+          "w": "an",
+          "s": 329,
+          "e": 337
+        },
+        {
+          "w": "answer,",
+          "s": 337,
+          "e": 344
+        },
+        {
+          "w": "scores",
+          "s": 348,
+          "e": 359
+        },
+        {
+          "w": "it,",
+          "s": 359,
+          "e": 365
+        },
+        {
+          "w": "and",
+          "s": 368,
+          "e": 371
+        },
+        {
+          "w": "updates",
+          "s": 371,
+          "e": 380
+        },
+        {
+          "w": "the",
+          "s": 380,
+          "e": 386
+        },
+        {
+          "w": "model",
+          "s": 386,
+          "e": 392
+        },
+        {
+          "w": "to",
+          "s": 392,
+          "e": 397
+        },
+        {
+          "w": "earn",
+          "s": 397,
+          "e": 401
+        },
+        {
+          "w": "higher",
+          "s": 401,
+          "e": 408
+        },
+        {
+          "w": "rewards.",
+          "s": 408,
+          "e": 420
+        },
+        {
+          "w": "Direct",
+          "s": 429,
+          "e": 443
+        },
+        {
+          "w": "preference",
+          "s": 443,
+          "e": 450
+        },
+        {
+          "w": "optimization",
+          "s": 450,
+          "e": 464
+        },
+        {
+          "w": "takes",
+          "s": 464,
+          "e": 479
+        },
+        {
+          "w": "a",
+          "s": 479,
+          "e": 484
         },
         {
           "w": "simpler",
-          "s": 602,
-          "e": 609
+          "s": 484,
+          "e": 492
         },
         {
           "w": "route.",
-          "s": 609,
-          "e": 616
+          "s": 492,
+          "e": 499
         },
         {
           "w": "Instead",
-          "s": 625,
-          "e": 640
+          "s": 507,
+          "e": 517
         },
         {
           "w": "of",
+          "s": 517,
+          "e": 523
+        },
+        {
+          "w": "training",
+          "s": 523,
+          "e": 529
+        },
+        {
+          "w": "a",
+          "s": 529,
+          "e": 533
+        },
+        {
+          "w": "separate",
+          "s": 533,
+          "e": 541
+        },
+        {
+          "w": "reward",
+          "s": 541,
+          "e": 548
+        },
+        {
+          "w": "model,",
+          "s": 548,
+          "e": 557
+        },
+        {
+          "w": "it",
+          "s": 565,
+          "e": 569
+        },
+        {
+          "w": "optimizes",
+          "s": 569,
+          "e": 584
+        },
+        {
+          "w": "the",
+          "s": 584,
+          "e": 589
+        },
+        {
+          "w": "model",
+          "s": 589,
+          "e": 595
+        },
+        {
+          "w": "directly",
+          "s": 595,
+          "e": 604
+        },
+        {
+          "w": "on",
+          "s": 604,
+          "e": 613
+        },
+        {
+          "w": "pairs",
+          "s": 613,
+          "e": 619
+        },
+        {
+          "w": "of",
+          "s": 619,
+          "e": 625
+        },
+        {
+          "w": "preferred",
+          "s": 625,
+          "e": 632
+        },
+        {
+          "w": "and",
+          "s": 632,
+          "e": 640
+        },
+        {
+          "w": "rejected",
           "s": 640,
           "e": 646
         },
         {
-          "w": "training",
+          "w": "answers.",
           "s": 646,
-          "e": 652
-        },
-        {
-          "w": "a",
-          "s": 652,
           "e": 658
         },
         {
-          "w": "separate",
-          "s": 658,
-          "e": 665
-        },
-        {
-          "w": "reward",
-          "s": 665,
-          "e": 672
-        },
-        {
-          "w": "model",
-          "s": 672,
-          "e": 684
-        },
-        {
-          "w": "and",
-          "s": 684,
-          "e": 692
-        },
-        {
-          "w": "running",
-          "s": 692,
-          "e": 699
-        },
-        {
-          "w": "a",
-          "s": 699,
-          "e": 703
-        },
-        {
-          "w": "full",
-          "s": 703,
-          "e": 708
-        },
-        {
-          "w": "loop,",
-          "s": 708,
-          "e": 715
-        },
-        {
-          "w": "it",
-          "s": 721,
-          "e": 728
-        },
-        {
-          "w": "optimizes",
-          "s": 728,
-          "e": 745
-        },
-        {
-          "w": "the",
-          "s": 745,
-          "e": 749
-        },
-        {
-          "w": "model",
-          "s": 749,
-          "e": 756
-        },
-        {
-          "w": "directly",
-          "s": 756,
-          "e": 765
-        },
-        {
-          "w": "on",
-          "s": 765,
-          "e": 777
-        },
-        {
-          "w": "pairs",
-          "s": 777,
-          "e": 784
-        },
-        {
-          "w": "of",
-          "s": 784,
-          "e": 791
-        },
-        {
-          "w": "preferred",
-          "s": 791,
-          "e": 801
-        },
-        {
-          "w": "and",
-          "s": 801,
-          "e": 808
-        },
-        {
-          "w": "rejected",
-          "s": 808,
-          "e": 815
-        },
-        {
-          "w": "answers.",
-          "s": 815,
-          "e": 828
-        },
-        {
           "w": "The",
-          "s": 828,
-          "e": 851
+          "s": 669,
+          "e": 683
         },
         {
           "w": "Llama",
-          "s": 851,
-          "e": 862
+          "s": 683,
+          "e": 691
         },
         {
           "w": "3",
-          "s": 862,
-          "e": 864
+          "s": 691,
+          "e": 693
         },
         {
           "w": "recipe",
-          "s": 864,
-          "e": 875
+          "s": 693,
+          "e": 703
         },
         {
           "w": "mixed",
-          "s": 875,
-          "e": 889
+          "s": 703,
+          "e": 716
         },
         {
           "w": "supervised",
-          "s": 889,
-          "e": 901
+          "s": 716,
+          "e": 728
         },
         {
           "w": "fine-tuning,",
-          "s": 901,
-          "e": 925
+          "s": 728,
+          "e": 753
         },
         {
           "w": "rejection",
-          "s": 928,
-          "e": 938
+          "s": 758,
+          "e": 765
         },
         {
           "w": "sampling,",
-          "s": 938,
-          "e": 952
+          "s": 765,
+          "e": 781
         },
         {
           "w": "and",
-          "s": 959,
-          "e": 965
+          "s": 786,
+          "e": 791
         },
         {
           "w": "preference",
-          "s": 965,
-          "e": 973
+          "s": 791,
+          "e": 798
         },
         {
           "w": "optimization.",
-          "s": 973,
-          "e": 987
+          "s": 798,
+          "e": 809
         },
         {
           "w": "The",
-          "s": 999,
-          "e": 1015
+          "s": 824,
+          "e": 837
         },
         {
           "w": "payoff",
-          "s": 1015,
-          "e": 1022
+          "s": 837,
+          "e": 844
         },
         {
           "w": "can",
-          "s": 1022,
-          "e": 1029
+          "s": 844,
+          "e": 849
         },
         {
           "w": "be",
-          "s": 1029,
-          "e": 1032
+          "s": 849,
+          "e": 853
         },
         {
           "w": "striking.",
-          "s": 1032,
-          "e": 1041
+          "s": 853,
+          "e": 862
         },
         {
           "w": "In",
-          "s": 1050,
-          "e": 1068
+          "s": 862,
+          "e": 885
         },
         {
           "w": "the",
-          "s": 1068,
-          "e": 1072
+          "s": 885,
+          "e": 890
         },
         {
           "w": "InstructGPT",
-          "s": 1072,
-          "e": 1091
+          "s": 890,
+          "e": 913
         },
         {
           "w": "work,",
-          "s": 1091,
-          "e": 1098
+          "s": 913,
+          "e": 919
         },
         {
           "w": "a",
-          "s": 1105,
-          "e": 1108
-        },
-        {
-          "w": "model",
-          "s": 1108,
-          "e": 1117
-        },
-        {
-          "w": "with",
-          "s": 1117,
-          "e": 1122
+          "s": 925,
+          "e": 928
         },
         {
           "w": "1.3",
-          "s": 1122,
-          "e": 1141
+          "s": 928,
+          "e": 946
         },
         {
           "w": "billion",
-          "s": 1141,
-          "e": 1147
-        },
-        {
-          "w": "parameters",
-          "s": 1147,
-          "e": 1160
-        },
-        {
-          "w": "was",
-          "s": 1160,
-          "e": 1173
-        },
-        {
-          "w": "preferred",
-          "s": 1173,
-          "e": 1184
-        },
-        {
-          "w": "by",
-          "s": 1184,
-          "e": 1190
-        },
-        {
-          "w": "human",
-          "s": 1190,
-          "e": 1197
-        },
-        {
-          "w": "raters",
-          "s": 1197,
-          "e": 1199
-        },
-        {
-          "w": "over",
-          "s": 1199,
-          "e": 1201
-        },
-        {
-          "w": "the",
-          "s": 1201,
-          "e": 1203
-        },
-        {
-          "w": "175",
-          "s": 1202,
-          "e": 1204
-        },
-        {
-          "w": "billion",
-          "s": 1203,
-          "e": 1205
+          "s": 946,
+          "e": 954
         },
         {
           "w": "parameter",
-          "s": 1205,
-          "e": 1208
+          "s": 954,
+          "e": 964
         },
         {
-          "w": "GPT-3.",
-          "s": 1208,
-          "e": 1210
+          "w": "model",
+          "s": 964,
+          "e": 977
+        },
+        {
+          "w": "beat",
+          "s": 977,
+          "e": 986
+        },
+        {
+          "w": "the",
+          "s": 986,
+          "e": 991
+        },
+        {
+          "w": "one",
+          "s": 991,
+          "e": 993
+        },
+        {
+          "w": "hundred",
+          "s": 992,
+          "e": 1002
+        },
+        {
+          "w": "seventy-five",
+          "s": 1002,
+          "e": 1004
+        },
+        {
+          "w": "billion",
+          "s": 1004,
+          "e": 1020
+        },
+        {
+          "w": "parameter",
+          "s": 1020,
+          "e": 1030
+        },
+        {
+          "w": "GPT-3",
+          "s": 1030,
+          "e": 1060
+        },
+        {
+          "w": "in",
+          "s": 1060,
+          "e": 1069
+        },
+        {
+          "w": "human",
+          "s": 1069,
+          "e": 1075
+        },
+        {
+          "w": "preference.",
+          "s": 1075,
+          "e": 1086
         }
       ]
     },
     {
       "paragraph": 8,
       "chapterId": "05-reasoning-rl",
-      "startFrame": 7678,
+      "startFrame": 7569,
       "durationInFrames": 1133,
       "leadFrames": 15,
       "voiceFrames": 1109,
@@ -4541,695 +4451,530 @@
     {
       "paragraph": 9,
       "chapterId": "05-reasoning-rl",
-      "startFrame": 8811,
-      "durationInFrames": 1224,
+      "startFrame": 8702,
+      "durationInFrames": 1206,
       "leadFrames": 15,
-      "voiceFrames": 1200,
-      "audioFile": "voiceover/009.the-deepseek-team.mp3",
+      "voiceFrames": 1182,
+      "audioFile": "voiceover/009.deepseek-pushed-this.mp3",
       "timingSource": "whisper",
-      "text": "The DeepSeek team pushed this idea hard. Their R1-Zero model started from a base model and skipped supervised fine-tuning entirely. It used pure reinforcement learning with group relative policy optimization. On a major 2024 math competition, its pass rate climbed from about 16 percent to nearly 78 percent during training. The final R1 model reached about 80 percent on the same contest. DeepSeek later added a small cold-start fine-tuning stage to make the R1 outputs cleaner and easier to read. But verifiable rewards only work where answers can be checked automatically. For open-ended writing or policy questions, automatic grading is unreliable and easy to game. Models can learn to exploit shortcuts in the reward, a failure called reward hacking. That is why practical systems blend reasoning training with human preferences, safety checks, and careful evaluation.",
+      "text": "DeepSeek pushed this idea further. Their R1-Zero model started from a base model, skipped supervised fine-tuning, and used pure reinforcement learning with group relative policy optimization. On a 2024 math competition, its pass rate climbed from about 16 to nearly 78 percent. The final R1 reached about 80 percent. A small cold-start fine-tuning stage later cleaned its outputs. But verifiable rewards only work when answers can be checked. For open-ended writing, grading is unreliable and gameable. Models can learn to exploit shortcuts in the reward, a failure called reward hacking. Practical systems blend reasoning training, human preferences, safety checks, and careful evaluation.",
       "words": [
         {
-          "w": "The",
-          "s": 15,
-          "e": 22
-        },
-        {
           "w": "DeepSeek",
-          "s": 22,
+          "s": 15,
           "e": 32
         },
         {
-          "w": "team",
-          "s": 32,
-          "e": 38
-        },
-        {
           "w": "pushed",
-          "s": 38,
-          "e": 46
+          "s": 32,
+          "e": 37
         },
         {
           "w": "this",
-          "s": 46,
-          "e": 50
+          "s": 37,
+          "e": 46
         },
         {
           "w": "idea",
-          "s": 50,
-          "e": 58
+          "s": 46,
+          "e": 53
         },
         {
-          "w": "hard.",
-          "s": 58,
-          "e": 68
+          "w": "further.",
+          "s": 53,
+          "e": 63
         },
         {
           "w": "Their",
-          "s": 76,
-          "e": 87
+          "s": 81,
+          "e": 89
         },
         {
           "w": "R1-Zero",
-          "s": 87,
-          "e": 101
-        },
-        {
-          "w": "model",
-          "s": 101,
+          "s": 89,
           "e": 109
         },
         {
-          "w": "started",
+          "w": "model",
           "s": 109,
           "e": 118
         },
         {
-          "w": "from",
+          "w": "started",
           "s": 118,
-          "e": 124
+          "e": 130
+        },
+        {
+          "w": "from",
+          "s": 130,
+          "e": 136
         },
         {
           "w": "a",
-          "s": 124,
-          "e": 127
-        },
-        {
-          "w": "base",
-          "s": 127,
-          "e": 133
-        },
-        {
-          "w": "model",
-          "s": 133,
+          "s": 136,
           "e": 139
         },
         {
-          "w": "and",
+          "w": "base",
           "s": 139,
-          "e": 146
+          "e": 145
+        },
+        {
+          "w": "model,",
+          "s": 145,
+          "e": 153
         },
         {
           "w": "skipped",
-          "s": 146,
-          "e": 155
+          "s": 160,
+          "e": 168
         },
         {
           "w": "supervised",
-          "s": 155,
-          "e": 166
+          "s": 168,
+          "e": 181
         },
         {
-          "w": "fine-tuning",
-          "s": 166,
-          "e": 185
+          "w": "fine-tuning,",
+          "s": 181,
+          "e": 203
         },
         {
-          "w": "entirely.",
-          "s": 185,
-          "e": 193
-        },
-        {
-          "w": "It",
-          "s": 208,
-          "e": 220
+          "w": "and",
+          "s": 207,
+          "e": 217
         },
         {
           "w": "used",
-          "s": 220,
-          "e": 226
+          "s": 217,
+          "e": 223
         },
         {
           "w": "pure",
-          "s": 226,
-          "e": 233
+          "s": 223,
+          "e": 231
         },
         {
           "w": "reinforcement",
-          "s": 233,
+          "s": 231,
           "e": 242
         },
         {
           "w": "learning",
           "s": 242,
-          "e": 254
+          "e": 256
         },
         {
           "w": "with",
-          "s": 254,
-          "e": 262
+          "s": 256,
+          "e": 265
         },
         {
           "w": "group",
-          "s": 262,
-          "e": 266
+          "s": 265,
+          "e": 271
         },
         {
           "w": "relative",
-          "s": 266,
-          "e": 274
-        },
-        {
-          "w": "policy",
-          "s": 274,
+          "s": 271,
           "e": 283
         },
         {
-          "w": "optimization.",
+          "w": "policy",
           "s": 283,
-          "e": 299
+          "e": 289
+        },
+        {
+          "w": "optimization.",
+          "s": 289,
+          "e": 307
         },
         {
           "w": "On",
-          "s": 322,
-          "e": 328
+          "s": 324,
+          "e": 340
         },
         {
           "w": "a",
-          "s": 328,
-          "e": 331
-        },
-        {
-          "w": "major",
-          "s": 331,
-          "e": 337
+          "s": 340,
+          "e": 343
         },
         {
           "w": "2024",
-          "s": 337,
-          "e": 347
+          "s": 343,
+          "e": 352
         },
         {
           "w": "math",
-          "s": 347,
-          "e": 361
+          "s": 352,
+          "e": 365
         },
         {
           "w": "competition,",
-          "s": 361,
-          "e": 371
+          "s": 365,
+          "e": 377
         },
         {
           "w": "its",
-          "s": 383,
-          "e": 389
+          "s": 388,
+          "e": 392
         },
         {
           "w": "pass",
-          "s": 389,
-          "e": 395
+          "s": 392,
+          "e": 399
         },
         {
           "w": "rate",
-          "s": 395,
-          "e": 401
+          "s": 399,
+          "e": 406
         },
         {
           "w": "climbed",
-          "s": 401,
-          "e": 410
-        },
-        {
-          "w": "from",
-          "s": 410,
+          "s": 406,
           "e": 415
         },
         {
-          "w": "about",
+          "w": "from",
           "s": 415,
           "e": 421
         },
         {
-          "w": "16",
+          "w": "about",
           "s": 421,
-          "e": 431
+          "e": 427
         },
         {
-          "w": "percent",
-          "s": 431,
-          "e": 439
+          "w": "16",
+          "s": 427,
+          "e": 437
         },
         {
           "w": "to",
-          "s": 439,
-          "e": 446
+          "s": 437,
+          "e": 448
         },
         {
           "w": "nearly",
-          "s": 446,
-          "e": 451
+          "s": 448,
+          "e": 455
         },
         {
           "w": "78",
-          "s": 451,
-          "e": 464
+          "s": 455,
+          "e": 466
         },
         {
-          "w": "percent",
-          "s": 464,
-          "e": 472
-        },
-        {
-          "w": "during",
-          "s": 472,
-          "e": 480
-        },
-        {
-          "w": "training.",
-          "s": 480,
-          "e": 491
+          "w": "percent.",
+          "s": 466,
+          "e": 483
         },
         {
           "w": "The",
-          "s": 499,
-          "e": 512
+          "s": 483,
+          "e": 510
         },
         {
           "w": "final",
-          "s": 512,
-          "e": 519
+          "s": 510,
+          "e": 518
         },
         {
           "w": "R1",
-          "s": 519,
+          "s": 518,
           "e": 527
         },
         {
-          "w": "model",
-          "s": 527,
-          "e": 534
-        },
-        {
           "w": "reached",
-          "s": 534,
-          "e": 542
+          "s": 527,
+          "e": 535
         },
         {
           "w": "about",
+          "s": 535,
+          "e": 542
+        },
+        {
+          "w": "80",
           "s": 542,
           "e": 549
         },
         {
-          "w": "80",
+          "w": "percent.",
           "s": 549,
-          "e": 557
+          "e": 560
         },
         {
-          "w": "percent",
-          "s": 557,
-          "e": 564
-        },
-        {
-          "w": "on",
-          "s": 564,
-          "e": 570
-        },
-        {
-          "w": "the",
-          "s": 570,
-          "e": 572
-        },
-        {
-          "w": "same",
-          "s": 572,
-          "e": 578
-        },
-        {
-          "w": "contest.",
-          "s": 578,
-          "e": 589
-        },
-        {
-          "w": "DeepSeek",
-          "s": 608,
-          "e": 624
-        },
-        {
-          "w": "later",
-          "s": 624,
-          "e": 629
-        },
-        {
-          "w": "added",
-          "s": 629,
-          "e": 638
-        },
-        {
-          "w": "a",
-          "s": 638,
-          "e": 642
+          "w": "A",
+          "s": 560,
+          "e": 580
         },
         {
           "w": "small",
-          "s": 642,
-          "e": 649
+          "s": 580,
+          "e": 589
         },
         {
           "w": "cold-start",
-          "s": 652,
-          "e": 666
+          "s": 590,
+          "e": 605
         },
         {
           "w": "fine-tuning",
-          "s": 666,
-          "e": 681
+          "s": 605,
+          "e": 620
         },
         {
           "w": "stage",
-          "s": 681,
-          "e": 688
+          "s": 620,
+          "e": 627
         },
         {
-          "w": "to",
-          "s": 688,
-          "e": 697
+          "w": "later",
+          "s": 627,
+          "e": 638
         },
         {
-          "w": "make",
-          "s": 697,
-          "e": 700
+          "w": "cleaned",
+          "s": 638,
+          "e": 646
         },
         {
-          "w": "the",
-          "s": 700,
-          "e": 704
+          "w": "its",
+          "s": 646,
+          "e": 651
         },
         {
-          "w": "R1",
-          "s": 704,
-          "e": 713
-        },
-        {
-          "w": "outputs",
-          "s": 713,
-          "e": 721
-        },
-        {
-          "w": "cleaner",
-          "s": 721,
-          "e": 732
-        },
-        {
-          "w": "and",
-          "s": 732,
-          "e": 738
-        },
-        {
-          "w": "easier",
-          "s": 738,
-          "e": 745
-        },
-        {
-          "w": "to",
-          "s": 745,
-          "e": 750
-        },
-        {
-          "w": "read.",
-          "s": 750,
-          "e": 756
+          "w": "outputs.",
+          "s": 651,
+          "e": 659
         },
         {
           "w": "But",
-          "s": 761,
-          "e": 775
+          "s": 686,
+          "e": 703
         },
         {
           "w": "verifiable",
-          "s": 775,
-          "e": 787
+          "s": 703,
+          "e": 717
         },
         {
           "w": "rewards",
-          "s": 787,
-          "e": 799
+          "s": 717,
+          "e": 728
         },
         {
           "w": "only",
-          "s": 799,
-          "e": 810
+          "s": 728,
+          "e": 742
         },
         {
           "w": "work",
-          "s": 810,
-          "e": 818
+          "s": 742,
+          "e": 750
         },
         {
-          "w": "where",
-          "s": 818,
-          "e": 822
+          "w": "when",
+          "s": 750,
+          "e": 755
         },
         {
           "w": "answers",
-          "s": 822,
-          "e": 830
+          "s": 755,
+          "e": 763
         },
         {
           "w": "can",
-          "s": 830,
-          "e": 835
+          "s": 763,
+          "e": 768
         },
         {
           "w": "be",
-          "s": 835,
-          "e": 839
+          "s": 768,
+          "e": 772
         },
         {
-          "w": "checked",
-          "s": 839,
-          "e": 845
-        },
-        {
-          "w": "automatically.",
-          "s": 845,
-          "e": 857
+          "w": "checked.",
+          "s": 772,
+          "e": 780
         },
         {
           "w": "For",
-          "s": 866,
-          "e": 881
+          "s": 788,
+          "e": 804
         },
         {
           "w": "open-ended",
-          "s": 881,
-          "e": 895
+          "s": 804,
+          "e": 818
         },
         {
-          "w": "writing",
-          "s": 895,
-          "e": 902
-        },
-        {
-          "w": "or",
-          "s": 902,
-          "e": 908
-        },
-        {
-          "w": "policy",
-          "s": 908,
-          "e": 916
-        },
-        {
-          "w": "questions,",
-          "s": 916,
-          "e": 925
-        },
-        {
-          "w": "automatic",
-          "s": 935,
-          "e": 944
+          "w": "writing,",
+          "s": 818,
+          "e": 826
         },
         {
           "w": "grading",
-          "s": 944,
-          "e": 955
+          "s": 833,
+          "e": 841
         },
         {
           "w": "is",
-          "s": 955,
-          "e": 961
+          "s": 841,
+          "e": 849
         },
         {
           "w": "unreliable",
-          "s": 961,
-          "e": 978
+          "s": 849,
+          "e": 868
         },
         {
           "w": "and",
-          "s": 978,
-          "e": 983
+          "s": 868,
+          "e": 874
         },
         {
-          "w": "easy",
-          "s": 983,
-          "e": 988
-        },
-        {
-          "w": "to",
-          "s": 988,
-          "e": 993
-        },
-        {
-          "w": "game.",
-          "s": 993,
-          "e": 998
+          "w": "gameable.",
+          "s": 874,
+          "e": 885
         },
         {
           "w": "Models",
-          "s": 1013,
-          "e": 1027
+          "s": 885,
+          "e": 912
         },
         {
           "w": "can",
-          "s": 1027,
-          "e": 1030
+          "s": 912,
+          "e": 914
         },
         {
           "w": "learn",
-          "s": 1030,
-          "e": 1036
+          "s": 914,
+          "e": 920
         },
         {
           "w": "to",
-          "s": 1036,
-          "e": 1039
+          "s": 920,
+          "e": 925
         },
         {
           "w": "exploit",
-          "s": 1039,
-          "e": 1047
+          "s": 925,
+          "e": 933
         },
         {
           "w": "shortcuts",
-          "s": 1047,
-          "e": 1058
+          "s": 933,
+          "e": 946
         },
         {
           "w": "in",
-          "s": 1058,
-          "e": 1064
+          "s": 946,
+          "e": 954
         },
         {
           "w": "the",
-          "s": 1064,
-          "e": 1066
+          "s": 954,
+          "e": 956
         },
         {
           "w": "reward,",
-          "s": 1066,
-          "e": 1075
+          "s": 956,
+          "e": 964
         },
         {
           "w": "a",
-          "s": 1080,
-          "e": 1085
+          "s": 971,
+          "e": 977
         },
         {
           "w": "failure",
-          "s": 1085,
-          "e": 1094
+          "s": 977,
+          "e": 988
         },
         {
           "w": "called",
-          "s": 1094,
-          "e": 1100
+          "s": 988,
+          "e": 995
         },
         {
           "w": "reward",
-          "s": 1100,
-          "e": 1108
+          "s": 995,
+          "e": 1005
         },
         {
           "w": "hacking.",
-          "s": 1108,
-          "e": 1117
+          "s": 1005,
+          "e": 1016
         },
         {
-          "w": "That",
-          "s": 1124,
-          "e": 1133
-        },
-        {
-          "w": "is",
-          "s": 1133,
-          "e": 1136
-        },
-        {
-          "w": "why",
-          "s": 1136,
-          "e": 1139
-        },
-        {
-          "w": "practical",
-          "s": 1139,
-          "e": 1150
+          "w": "Practical",
+          "s": 1035,
+          "e": 1052
         },
         {
           "w": "systems",
-          "s": 1150,
-          "e": 1160
+          "s": 1052,
+          "e": 1060
         },
         {
           "w": "blend",
-          "s": 1160,
-          "e": 1169
+          "s": 1060,
+          "e": 1070
         },
         {
           "w": "reasoning",
-          "s": 1169,
-          "e": 1179
+          "s": 1070,
+          "e": 1081
         },
         {
-          "w": "training",
-          "s": 1179,
-          "e": 1186
-        },
-        {
-          "w": "with",
-          "s": 1186,
-          "e": 1195
+          "w": "training,",
+          "s": 1081,
+          "e": 1089
         },
         {
           "w": "human",
-          "s": 1195,
-          "e": 1201
+          "s": 1099,
+          "e": 1106
         },
         {
           "w": "preferences,",
-          "s": 1201,
-          "e": 1203
+          "s": 1106,
+          "e": 1120
         },
         {
           "w": "safety",
-          "s": 1202,
-          "e": 1204
+          "s": 1129,
+          "e": 1139
         },
         {
           "w": "checks,",
-          "s": 1203,
-          "e": 1205
+          "s": 1139,
+          "e": 1149
         },
         {
           "w": "and",
-          "s": 1204,
-          "e": 1206
+          "s": 1155,
+          "e": 1159
         },
         {
           "w": "careful",
-          "s": 1205,
-          "e": 1207
+          "s": 1159,
+          "e": 1168
         },
         {
           "w": "evaluation.",
-          "s": 1206,
-          "e": 1208
+          "s": 1168,
+          "e": 1177
         }
       ]
     },
     {
       "paragraph": 10,
       "chapterId": "06-safety-evals",
-      "startFrame": 10053,
+      "startFrame": 9926,
       "durationInFrames": 1172,
       "leadFrames": 15,
       "voiceFrames": 1148,
@@ -5812,7 +5557,7 @@
     {
       "paragraph": 11,
       "chapterId": "07-outro",
-      "startFrame": 11243,
+      "startFrame": 11116,
       "durationInFrames": 1032,
       "leadFrames": 15,
       "voiceFrames": 1008,
@@ -6355,7 +6100,7 @@
     {
       "paragraph": 12,
       "chapterId": "07-outro",
-      "startFrame": 12275,
+      "startFrame": 12148,
       "durationInFrames": 326,
       "leadFrames": 15,
       "voiceFrames": 302,

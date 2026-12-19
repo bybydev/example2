@@ -15,19 +15,19 @@
 - **Unpacked From Scratch:** Tokens and tokenizers (subword / BPE), transformer as next-token probability machine, cross-entropy loss and gradient descent, data curation + scaling laws, supervised fine-tuning, reward models, RLHF (PPO) vs. DPO, chain-of-thought, RL with verifiable rewards (RLVR), GRPO, reward hacking, safety tuning and evals.
 
 ## 3. Recommended Length, Pacing & Chapter Arc
-- **Target Runtime:** ~7.5 min (~7:27 estimated at ~175 spoken words/min including clip/chapter padding).
-- **Total Word Budget:** ~1,263 words (12 paragraphs, ~90–135 words each, 2-beat chapters except Safety and Evals).
+- **Target Runtime:** ~7 min (415.8s / 6:56 actual including clip/chapter padding).
+- **Total Word Budget:** ~1,212 words (12 paragraphs, ~90–121 words each, 2-beat chapters except Safety and Evals).
 
 | # | Chapter ID | Focus | Target Words | Est. Time |
 | --- | --- | --- | ---: | ---: |
 | 1 | `01-hook` | Opening paradox: next-token prediction is the engine; preview the three training stages (25–45s, `<60s` before brand sting) | 90 | ~0:32 |
 | 2 | `02-pretraining` | Tokens → transformer → probability distribution → cross-entropy loss → backprop → scale (2 beats) | 214 | ~1:15 |
 | 3 | `03-data-and-scale` | Data curation/filtering, scaling laws (Chinchilla), GPU clusters (Llama 3 405B) (2 beats) | 213 | ~1:15 |
-| 4 | `04-post-training` | SFT demonstrations + RLHF (reward model + PPO) vs. DPO; InstructGPT result (2 beats) | 229 | ~1:20 |
-| 5 | `05-reasoning-rl` | Chain-of-thought, RLVR + GRPO, DeepSeek-R1 AIME jump, reward-hacking limits (2 beats) | 256 | ~1:29 |
+| 4 | `04-post-training` | SFT demonstrations + RLHF (reward model + PPO) vs. DPO; InstructGPT result (2 beats) | 211 | ~1:15 |
+| 5 | `05-reasoning-rl` | Chain-of-thought, RLVR + GRPO, DeepSeek-R1 AIME jump, reward-hacking limits (2 beats) | 223 | ~1:18 |
 | 6 | `06-safety-evals` | Evals, red teaming, safety fine-tuning trade-offs, contamination/limits (1 beat) | 114 | ~0:40 |
 | 7 | `07-outro` | Recap paragraph + separate Spokio Studio CTA paragraph (2 beats) | 147 | ~0:52 |
-| **Total** | **7 chapters** | **12 paragraphs** | **1,263** | **~7:27** |
+| **Total** | **7 chapters** | **12 paragraphs** | **1,212** | **~6:56** |
 
 ## 4. Opening Hook Angle (`01-hook`)
 - **Hook Type:** Paradox / reveal — "the model is only trained to predict the next token."

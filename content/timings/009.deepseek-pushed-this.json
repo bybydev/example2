@@ -1,0 +1,1167 @@
+{
+  "audio": "009.deepseek-pushed-this.mp3",
+  "paragraph": 9,
+  "text": "DeepSeek pushed this idea further. Their R1-Zero model started from a base model, skipped supervised fine-tuning, and used pure reinforcement learning with group relative policy optimization. On a 2024 math competition, its pass rate climbed from about 16 to nearly 78 percent. The final R1 reached about 80 percent. A small cold-start fine-tuning stage later cleaned its outputs. But verifiable rewards only work when answers can be checked. For open-ended writing, grading is unreliable and gameable. Models can learn to exploit shortcuts in the reward, a failure called reward hacking. Practical systems blend reasoning training, human preferences, safety checks, and careful evaluation.",
+  "transcript": "DeepSeq pushed this idea further. Their R1-0 model started from a base model, skipped supervised fine-tuning, and used pure reinforcement learning with group-relative policy optimization. On a 2024 math competition, its pass rate climbed from about 16 to nearly 78%. The final R1 reached about 80%. A small, cold-start fine-tuning stage later cleaned its outputs. But verifiable rewards only work when answers can be checked. For open-ended writing, grading is unreliable and gameable. Models can learn to exploit shortcuts in the reward, a failure called reward hacking. Practical systems blend reasoning training, human preferences, safety checks, and careful evaluation.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 1
+    }
+  ],
+  "duration": 39.4,
+  "failed_words": 1,
+  "failures": [
+    {
+      "index": 0,
+      "word": "DeepSeek",
+      "match": "approx",
+      "heard": "DeepSeq",
+      "start": 0.0
+    }
+  ],
+  "extra_heard": [],
+  "words": [
+    {
+      "word": "DeepSeek",
+      "start": 0.0,
+      "end": 0.56,
+      "match": "approx",
+      "heard": "DeepSeq"
+    },
+    {
+      "word": "pushed",
+      "start": 0.56,
+      "end": 0.74,
+      "match": "exact"
+    },
+    {
+      "word": "this",
+      "start": 0.74,
+      "end": 1.02,
+      "match": "exact"
+    },
+    {
+      "word": "idea",
+      "start": 1.02,
+      "end": 1.28,
+      "match": "exact"
+    },
+    {
+      "word": "further.",
+      "start": 1.28,
+      "end": 1.6,
+      "match": "exact"
+    },
+    {
+      "word": "Their",
+      "start": 2.2,
+      "end": 2.48,
+      "match": "exact"
+    },
+    {
+      "word": "R1-Zero",
+      "start": 2.48,
+      "end": 3.12,
+      "match": "exact"
+    },
+    {
+      "word": "model",
+      "start": 3.12,
+      "end": 3.44,
+      "match": "exact"
+    },
+    {
+      "word": "started",
+      "start": 3.44,
+      "end": 3.82,
+      "match": "exact"
+    },
+    {
+      "word": "from",
+      "start": 3.82,
+      "end": 4.04,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 4.04,
+      "end": 4.14,
+      "match": "exact"
+    },
+    {
+      "word": "base",
+      "start": 4.14,
+      "end": 4.34,
+      "match": "exact"
+    },
+    {
+      "word": "model,",
+      "start": 4.34,
+      "end": 4.6,
+      "match": "exact"
+    },
+    {
+      "word": "skipped",
+      "start": 4.82,
+      "end": 5.1,
+      "match": "exact"
+    },
+    {
+      "word": "supervised",
+      "start": 5.1,
+      "end": 5.54,
+      "match": "exact"
+    },
+    {
+      "word": "fine-tuning,",
+      "start": 5.54,
+      "end": 6.26,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 6.4,
+      "end": 6.72,
+      "match": "exact"
+    },
+    {
+      "word": "used",
+      "start": 6.72,
+      "end": 6.92,
+      "match": "exact"
+    },
+    {
+      "word": "pure",
+      "start": 6.92,
+      "end": 7.2,
+      "match": "exact"
+    },
+    {
+      "word": "reinforcement",
+      "start": 7.2,
+      "end": 7.58,
+      "match": "exact"
+    },
+    {
+      "word": "learning",
+      "start": 7.58,
+      "end": 8.04,
+      "match": "exact"
+    },
+    {
+      "word": "with",
+      "start": 8.04,
+      "end": 8.32,
+      "match": "exact"
+    },
+    {
+      "word": "group",
+      "start": 8.32,
+      "end": 8.54,
+      "match": "exact"
+    },
+    {
+      "word": "relative",
+      "start": 8.54,
+      "end": 8.92,
+      "match": "exact"
+    },
+    {
+      "word": "policy",
+      "start": 8.92,
+      "end": 9.14,
+      "match": "exact"
+    },
+    {
+      "word": "optimization.",
+      "start": 9.14,
+      "end": 9.74,
+      "match": "exact"
+    },
+    {
+      "word": "On",
+      "start": 10.3,
+      "end": 10.82,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 10.82,
+      "end": 10.94,
+      "match": "exact"
+    },
+    {
+      "word": "2024",
+      "start": 10.94,
+      "end": 11.24,
+      "match": "exact"
+    },
+    {
+      "word": "math",
+      "start": 11.24,
+      "end": 11.68,
+      "match": "exact"
+    },
+    {
+      "word": "competition,",
+      "start": 11.68,
+      "end": 12.06,
+      "match": "exact"
+    },
+    {
+      "word": "its",
+      "start": 12.42,
+      "end": 12.58,
+      "match": "exact"
+    },
+    {
+      "word": "pass",
+      "start": 12.58,
+      "end": 12.8,
+      "match": "exact"
+    },
+    {
+      "word": "rate",
+      "start": 12.8,
+      "end": 13.02,
+      "match": "exact"
+    },
+    {
+      "word": "climbed",
+      "start": 13.02,
+      "end": 13.34,
+      "match": "exact"
+    },
+    {
+      "word": "from",
+      "start": 13.34,
+      "end": 13.52,
+      "match": "exact"
+    },
+    {
+      "word": "about",
+      "start": 13.52,
+      "end": 13.72,
+      "match": "exact"
+    },
+    {
+      "word": "16",
+      "start": 13.72,
+      "end": 14.08,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 14.08,
+      "end": 14.44,
+      "match": "exact"
+    },
+    {
+      "word": "nearly",
+      "start": 14.44,
+      "end": 14.68,
+      "match": "exact"
+    },
+    {
+      "word": "78",
+      "start": 14.68,
+      "end": 15.048,
+      "match": "exact"
+    },
+    {
+      "word": "percent.",
+      "start": 15.048,
+      "end": 15.6,
+      "match": "exact"
+    },
+    {
+      "word": "The",
+      "start": 15.6,
+      "end": 16.5,
+      "match": "exact"
+    },
+    {
+      "word": "final",
+      "start": 16.5,
+      "end": 16.76,
+      "match": "exact"
+    },
+    {
+      "word": "R1",
+      "start": 16.76,
+      "end": 17.08,
+      "match": "exact"
+    },
+    {
+      "word": "reached",
+      "start": 17.08,
+      "end": 17.34,
+      "match": "exact"
+    },
+    {
+      "word": "about",
+      "start": 17.34,
+      "end": 17.58,
+      "match": "exact"
+    },
+    {
+      "word": "80",
+      "start": 17.58,
+      "end": 17.812,
+      "match": "exact"
+    },
+    {
+      "word": "percent.",
+      "start": 17.812,
+      "end": 18.16,
+      "match": "exact"
+    },
+    {
+      "word": "A",
+      "start": 18.16,
+      "end": 18.84,
+      "match": "exact"
+    },
+    {
+      "word": "small",
+      "start": 18.84,
+      "end": 19.14,
+      "match": "exact"
+    },
+    {
+      "word": "cold-start",
+      "start": 19.18,
+      "end": 19.654,
+      "match": "exact"
+    },
+    {
+      "word": "fine-tuning",
+      "start": 19.654,
+      "end": 20.18,
+      "match": "exact"
+    },
+    {
+      "word": "stage",
+      "start": 20.18,
+      "end": 20.4,
+      "match": "exact"
+    },
+    {
+      "word": "later",
+      "start": 20.4,
+      "end": 20.76,
+      "match": "exact"
+    },
+    {
+      "word": "cleaned",
+      "start": 20.76,
+      "end": 21.04,
+      "match": "exact"
+    },
+    {
+      "word": "its",
+      "start": 21.04,
+      "end": 21.2,
+      "match": "exact"
+    },
+    {
+      "word": "outputs.",
+      "start": 21.2,
+      "end": 21.48,
+      "match": "exact"
+    },
+    {
+      "word": "But",
+      "start": 22.38,
+      "end": 22.94,
+      "match": "exact"
+    },
+    {
+      "word": "verifiable",
+      "start": 22.94,
+      "end": 23.4,
+      "match": "exact"
+    },
+    {
+      "word": "rewards",
+      "start": 23.4,
+      "end": 23.76,
+      "match": "exact"
+    },
+    {
+      "word": "only",
+      "start": 23.76,
+      "end": 24.22,
+      "match": "exact"
+    },
+    {
+      "word": "work",
+      "start": 24.22,
+      "end": 24.5,
+      "match": "exact"
+    },
+    {
+      "word": "when",
+      "start": 24.5,
+      "end": 24.66,
+      "match": "exact"
+    },
+    {
+      "word": "answers",
+      "start": 24.66,
+      "end": 24.94,
+      "match": "exact"
+    },
+    {
+      "word": "can",
+      "start": 24.94,
+      "end": 25.1,
+      "match": "exact"
+    },
+    {
+      "word": "be",
+      "start": 25.1,
+      "end": 25.24,
+      "match": "exact"
+    },
+    {
+      "word": "checked.",
+      "start": 25.24,
+      "end": 25.5,
+      "match": "exact"
+    },
+    {
+      "word": "For",
+      "start": 25.76,
+      "end": 26.3,
+      "match": "exact"
+    },
+    {
+      "word": "open-ended",
+      "start": 26.3,
+      "end": 26.78,
+      "match": "exact"
+    },
+    {
+      "word": "writing,",
+      "start": 26.78,
+      "end": 27.02,
+      "match": "exact"
+    },
+    {
+      "word": "grading",
+      "start": 27.26,
+      "end": 27.54,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 27.54,
+      "end": 27.8,
+      "match": "exact"
+    },
+    {
+      "word": "unreliable",
+      "start": 27.8,
+      "end": 28.42,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 28.42,
+      "end": 28.62,
+      "match": "exact"
+    },
+    {
+      "word": "gameable.",
+      "start": 28.62,
+      "end": 29.0,
+      "match": "exact"
+    },
+    {
+      "word": "Models",
+      "start": 29.0,
+      "end": 29.9,
+      "match": "exact"
+    },
+    {
+      "word": "can",
+      "start": 29.9,
+      "end": 29.98,
+      "match": "exact"
+    },
+    {
+      "word": "learn",
+      "start": 29.98,
+      "end": 30.18,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 30.18,
+      "end": 30.32,
+      "match": "exact"
+    },
+    {
+      "word": "exploit",
+      "start": 30.32,
+      "end": 30.6,
+      "match": "exact"
+    },
+    {
+      "word": "shortcuts",
+      "start": 30.6,
+      "end": 31.02,
+      "match": "exact"
+    },
+    {
+      "word": "in",
+      "start": 31.02,
+      "end": 31.3,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 31.3,
+      "end": 31.38,
+      "match": "exact"
+    },
+    {
+      "word": "reward,",
+      "start": 31.38,
+      "end": 31.64,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 31.86,
+      "end": 32.06,
+      "match": "exact"
+    },
+    {
+      "word": "failure",
+      "start": 32.06,
+      "end": 32.42,
+      "match": "exact"
+    },
+    {
+      "word": "called",
+      "start": 32.42,
+      "end": 32.66,
+      "match": "exact"
+    },
+    {
+      "word": "reward",
+      "start": 32.66,
+      "end": 33.0,
+      "match": "exact"
+    },
+    {
+      "word": "hacking.",
+      "start": 33.0,
+      "end": 33.36,
+      "match": "exact"
+    },
+    {
+      "word": "Practical",
+      "start": 34.0,
+      "end": 34.56,
+      "match": "exact"
+    },
+    {
+      "word": "systems",
+      "start": 34.56,
+      "end": 34.84,
+      "match": "exact"
+    },
+    {
+      "word": "blend",
+      "start": 34.84,
+      "end": 35.16,
+      "match": "exact"
+    },
+    {
+      "word": "reasoning",
+      "start": 35.16,
+      "end": 35.54,
+      "match": "exact"
+    },
+    {
+      "word": "training,",
+      "start": 35.54,
+      "end": 35.8,
+      "match": "exact"
+    },
+    {
+      "word": "human",
+      "start": 36.12,
+      "end": 36.38,
+      "match": "exact"
+    },
+    {
+      "word": "preferences,",
+      "start": 36.38,
+      "end": 36.82,
+      "match": "exact"
+    },
+    {
+      "word": "safety",
+      "start": 37.12,
+      "end": 37.48,
+      "match": "exact"
+    },
+    {
+      "word": "checks,",
+      "start": 37.48,
+      "end": 37.8,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 38.0,
+      "end": 38.14,
+      "match": "exact"
+    },
+    {
+      "word": "careful",
+      "start": 38.14,
+      "end": 38.42,
+      "match": "exact"
+    },
+    {
+      "word": "evaluation.",
+      "start": 38.42,
+      "end": 38.74,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "DeepSeq",
+      "start": 0.0,
+      "end": 0.56
+    },
+    {
+      "word": "pushed",
+      "start": 0.56,
+      "end": 0.74
+    },
+    {
+      "word": "this",
+      "start": 0.74,
+      "end": 1.02
+    },
+    {
+      "word": "idea",
+      "start": 1.02,
+      "end": 1.28
+    },
+    {
+      "word": "further.",
+      "start": 1.28,
+      "end": 1.6
+    },
+    {
+      "word": "Their",
+      "start": 2.2,
+      "end": 2.48
+    },
+    {
+      "word": "R1",
+      "start": 2.48,
+      "end": 2.88
+    },
+    {
+      "word": "-0",
+      "start": 2.88,
+      "end": 3.12
+    },
+    {
+      "word": "model",
+      "start": 3.12,
+      "end": 3.44
+    },
+    {
+      "word": "started",
+      "start": 3.44,
+      "end": 3.82
+    },
+    {
+      "word": "from",
+      "start": 3.82,
+      "end": 4.04
+    },
+    {
+      "word": "a",
+      "start": 4.04,
+      "end": 4.14
+    },
+    {
+      "word": "base",
+      "start": 4.14,
+      "end": 4.34
+    },
+    {
+      "word": "model,",
+      "start": 4.34,
+      "end": 4.6
+    },
+    {
+      "word": "skipped",
+      "start": 4.82,
+      "end": 5.1
+    },
+    {
+      "word": "supervised",
+      "start": 5.1,
+      "end": 5.54
+    },
+    {
+      "word": "fine",
+      "start": 5.54,
+      "end": 5.94
+    },
+    {
+      "word": "-tuning,",
+      "start": 5.94,
+      "end": 6.26
+    },
+    {
+      "word": "and",
+      "start": 6.4,
+      "end": 6.72
+    },
+    {
+      "word": "used",
+      "start": 6.72,
+      "end": 6.92
+    },
+    {
+      "word": "pure",
+      "start": 6.92,
+      "end": 7.2
+    },
+    {
+      "word": "reinforcement",
+      "start": 7.2,
+      "end": 7.58
+    },
+    {
+      "word": "learning",
+      "start": 7.58,
+      "end": 8.04
+    },
+    {
+      "word": "with",
+      "start": 8.04,
+      "end": 8.32
+    },
+    {
+      "word": "group",
+      "start": 8.32,
+      "end": 8.54
+    },
+    {
+      "word": "-relative",
+      "start": 8.54,
+      "end": 8.92
+    },
+    {
+      "word": "policy",
+      "start": 8.92,
+      "end": 9.14
+    },
+    {
+      "word": "optimization.",
+      "start": 9.14,
+      "end": 9.74
+    },
+    {
+      "word": "On",
+      "start": 10.3,
+      "end": 10.82
+    },
+    {
+      "word": "a",
+      "start": 10.82,
+      "end": 10.94
+    },
+    {
+      "word": "2024",
+      "start": 10.94,
+      "end": 11.24
+    },
+    {
+      "word": "math",
+      "start": 11.24,
+      "end": 11.68
+    },
+    {
+      "word": "competition,",
+      "start": 11.68,
+      "end": 12.06
+    },
+    {
+      "word": "its",
+      "start": 12.42,
+      "end": 12.58
+    },
+    {
+      "word": "pass",
+      "start": 12.58,
+      "end": 12.8
+    },
+    {
+      "word": "rate",
+      "start": 12.8,
+      "end": 13.02
+    },
+    {
+      "word": "climbed",
+      "start": 13.02,
+      "end": 13.34
+    },
+    {
+      "word": "from",
+      "start": 13.34,
+      "end": 13.52
+    },
+    {
+      "word": "about",
+      "start": 13.52,
+      "end": 13.72
+    },
+    {
+      "word": "16",
+      "start": 13.72,
+      "end": 14.08
+    },
+    {
+      "word": "to",
+      "start": 14.08,
+      "end": 14.44
+    },
+    {
+      "word": "nearly",
+      "start": 14.44,
+      "end": 14.68
+    },
+    {
+      "word": "78%.",
+      "start": 14.68,
+      "end": 15.6
+    },
+    {
+      "word": "The",
+      "start": 15.6,
+      "end": 16.5
+    },
+    {
+      "word": "final",
+      "start": 16.5,
+      "end": 16.76
+    },
+    {
+      "word": "R1",
+      "start": 16.76,
+      "end": 17.08
+    },
+    {
+      "word": "reached",
+      "start": 17.08,
+      "end": 17.34
+    },
+    {
+      "word": "about",
+      "start": 17.34,
+      "end": 17.58
+    },
+    {
+      "word": "80%.",
+      "start": 17.58,
+      "end": 18.16
+    },
+    {
+      "word": "A",
+      "start": 18.16,
+      "end": 18.84
+    },
+    {
+      "word": "small,",
+      "start": 18.84,
+      "end": 19.14
+    },
+    {
+      "word": "cold",
+      "start": 19.18,
+      "end": 19.44
+    },
+    {
+      "word": "-start",
+      "start": 19.44,
+      "end": 19.62
+    },
+    {
+      "word": "fine",
+      "start": 19.62,
+      "end": 19.92
+    },
+    {
+      "word": "-tuning",
+      "start": 19.92,
+      "end": 20.18
+    },
+    {
+      "word": "stage",
+      "start": 20.18,
+      "end": 20.4
+    },
+    {
+      "word": "later",
+      "start": 20.4,
+      "end": 20.76
+    },
+    {
+      "word": "cleaned",
+      "start": 20.76,
+      "end": 21.04
+    },
+    {
+      "word": "its",
+      "start": 21.04,
+      "end": 21.2
+    },
+    {
+      "word": "outputs.",
+      "start": 21.2,
+      "end": 21.48
+    },
+    {
+      "word": "But",
+      "start": 22.38,
+      "end": 22.94
+    },
+    {
+      "word": "verifiable",
+      "start": 22.94,
+      "end": 23.4
+    },
+    {
+      "word": "rewards",
+      "start": 23.4,
+      "end": 23.76
+    },
+    {
+      "word": "only",
+      "start": 23.76,
+      "end": 24.22
+    },
+    {
+      "word": "work",
+      "start": 24.22,
+      "end": 24.5
+    },
+    {
+      "word": "when",
+      "start": 24.5,
+      "end": 24.66
+    },
+    {
+      "word": "answers",
+      "start": 24.66,
+      "end": 24.94
+    },
+    {
+      "word": "can",
+      "start": 24.94,
+      "end": 25.1
+    },
+    {
+      "word": "be",
+      "start": 25.1,
+      "end": 25.24
+    },
+    {
+      "word": "checked.",
+      "start": 25.24,
+      "end": 25.5
+    },
+    {
+      "word": "For",
+      "start": 25.76,
+      "end": 26.3
+    },
+    {
+      "word": "open",
+      "start": 26.3,
+      "end": 26.56
+    },
+    {
+      "word": "-ended",
+      "start": 26.56,
+      "end": 26.78
+    },
+    {
+      "word": "writing,",
+      "start": 26.78,
+      "end": 27.02
+    },
+    {
+      "word": "grading",
+      "start": 27.26,
+      "end": 27.54
+    },
+    {
+      "word": "is",
+      "start": 27.54,
+      "end": 27.8
+    },
+    {
+      "word": "unreliable",
+      "start": 27.8,
+      "end": 28.42
+    },
+    {
+      "word": "and",
+      "start": 28.42,
+      "end": 28.62
+    },
+    {
+      "word": "gameable.",
+      "start": 28.62,
+      "end": 29.0
+    },
+    {
+      "word": "Models",
+      "start": 29.0,
+      "end": 29.9
+    },
+    {
+      "word": "can",
+      "start": 29.9,
+      "end": 29.98
+    },
+    {
+      "word": "learn",
+      "start": 29.98,
+      "end": 30.18
+    },
+    {
+      "word": "to",
+      "start": 30.18,
+      "end": 30.32
+    },
+    {
+      "word": "exploit",
+      "start": 30.32,
+      "end": 30.6
+    },
+    {
+      "word": "shortcuts",
+      "start": 30.6,
+      "end": 31.02
+    },
+    {
+      "word": "in",
+      "start": 31.02,
+      "end": 31.3
+    },
+    {
+      "word": "the",
+      "start": 31.3,
+      "end": 31.38
+    },
+    {
+      "word": "reward,",
+      "start": 31.38,
+      "end": 31.64
+    },
+    {
+      "word": "a",
+      "start": 31.86,
+      "end": 32.06
+    },
+    {
+      "word": "failure",
+      "start": 32.06,
+      "end": 32.42
+    },
+    {
+      "word": "called",
+      "start": 32.42,
+      "end": 32.66
+    },
+    {
+      "word": "reward",
+      "start": 32.66,
+      "end": 33.0
+    },
+    {
+      "word": "hacking.",
+      "start": 33.0,
+      "end": 33.36
+    },
+    {
+      "word": "Practical",
+      "start": 34.0,
+      "end": 34.56
+    },
+    {
+      "word": "systems",
+      "start": 34.56,
+      "end": 34.84
+    },
+    {
+      "word": "blend",
+      "start": 34.84,
+      "end": 35.16
+    },
+    {
+      "word": "reasoning",
+      "start": 35.16,
+      "end": 35.54
+    },
+    {
+      "word": "training,",
+      "start": 35.54,
+      "end": 35.8
+    },
+    {
+      "word": "human",
+      "start": 36.12,
+      "end": 36.38
+    },
+    {
+      "word": "preferences,",
+      "start": 36.38,
+      "end": 36.82
+    },
+    {
+      "word": "safety",
+      "start": 37.12,
+      "end": 37.48
+    },
+    {
+      "word": "checks,",
+      "start": 37.48,
+      "end": 37.8
+    },
+    {
+      "word": "and",
+      "start": 38.0,
+      "end": 38.14
+    },
+    {
+      "word": "careful",
+      "start": 38.14,
+      "end": 38.42
+    },
+    {
+      "word": "evaluation.",
+      "start": 38.42,
+      "end": 38.74
+    }
+  ]
+}
