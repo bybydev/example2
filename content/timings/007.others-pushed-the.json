@@ -1,0 +1,994 @@
+{
+  "audio": "007.others-pushed-the.mp3",
+  "paragraph": 7,
+  "text": "Others pushed the idea further. DeepSeek R one showed that you can skip human written reasoning examples entirely. Starting from a base model, pure reinforcement learning with simple reward checks, right answer or wrong answer, let the model discover its own long reasoning strategies. Average accuracy on the high school math competition climbed from 15.6 percent to 77.9 percent, and majority voting pushed it to 86.7. Along the way, the model even learned to pause, reconsider, and say wait, let me double check that step.",
+  "transcript": "Others pushed the idea further. DeepSeq R1 showed that you can skip human written reasoning examples entirely. Starting from a base model, pure reinforcement learning with simple reward checks, right answer or wrong answer, let the model discover its own long reasoning strategies. Average accuracy on the high school math competition climbed from 15.6% to 77.9%, and majority voting pushed it to 86.7%. Along the way, the model even learned to pause, reconsider, and say, wait. Let me double check that step.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 4
+    }
+  ],
+  "duration": 28.8,
+  "failed_words": 4,
+  "failures": [
+    {
+      "index": 5,
+      "word": "DeepSeek",
+      "match": "approx",
+      "heard": "DeepSeq R1",
+      "start": 2.08
+    },
+    {
+      "index": 6,
+      "word": "R",
+      "match": "approx",
+      "heard": "DeepSeq R1",
+      "start": 2.736
+    },
+    {
+      "index": 7,
+      "word": "one",
+      "match": "approx",
+      "heard": "DeepSeq R1",
+      "start": 2.818
+    },
+    {
+      "index": 65,
+      "word": "86.7.",
+      "match": "approx",
+      "heard": "86 .7%.",
+      "start": 21.98
+    }
+  ],
+  "extra_heard": [],
+  "words": [
+    {
+      "word": "Others",
+      "start": 0.0,
+      "end": 0.4,
+      "match": "exact"
+    },
+    {
+      "word": "pushed",
+      "start": 0.4,
+      "end": 0.64,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 0.64,
+      "end": 0.82,
+      "match": "exact"
+    },
+    {
+      "word": "idea",
+      "start": 0.82,
+      "end": 1.04,
+      "match": "exact"
+    },
+    {
+      "word": "further.",
+      "start": 1.04,
+      "end": 1.36,
+      "match": "exact"
+    },
+    {
+      "word": "DeepSeek",
+      "start": 2.08,
+      "end": 2.736,
+      "match": "approx",
+      "heard": "DeepSeq R1"
+    },
+    {
+      "word": "R",
+      "start": 2.736,
+      "end": 2.818,
+      "match": "approx",
+      "heard": "DeepSeq R1"
+    },
+    {
+      "word": "one",
+      "start": 2.818,
+      "end": 2.9,
+      "match": "approx",
+      "heard": "DeepSeq R1"
+    },
+    {
+      "word": "showed",
+      "start": 2.9,
+      "end": 3.26,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 3.26,
+      "end": 3.4,
+      "match": "exact"
+    },
+    {
+      "word": "you",
+      "start": 3.4,
+      "end": 3.5,
+      "match": "exact"
+    },
+    {
+      "word": "can",
+      "start": 3.5,
+      "end": 3.6,
+      "match": "exact"
+    },
+    {
+      "word": "skip",
+      "start": 3.6,
+      "end": 3.94,
+      "match": "exact"
+    },
+    {
+      "word": "human",
+      "start": 3.94,
+      "end": 4.2,
+      "match": "exact"
+    },
+    {
+      "word": "written",
+      "start": 4.2,
+      "end": 4.42,
+      "match": "exact"
+    },
+    {
+      "word": "reasoning",
+      "start": 4.42,
+      "end": 4.7,
+      "match": "exact"
+    },
+    {
+      "word": "examples",
+      "start": 4.7,
+      "end": 5.04,
+      "match": "exact"
+    },
+    {
+      "word": "entirely.",
+      "start": 5.04,
+      "end": 5.54,
+      "match": "exact"
+    },
+    {
+      "word": "Starting",
+      "start": 6.1,
+      "end": 6.62,
+      "match": "exact"
+    },
+    {
+      "word": "from",
+      "start": 6.62,
+      "end": 6.8,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 6.8,
+      "end": 6.94,
+      "match": "exact"
+    },
+    {
+      "word": "base",
+      "start": 6.94,
+      "end": 7.14,
+      "match": "exact"
+    },
+    {
+      "word": "model,",
+      "start": 7.14,
+      "end": 7.4,
+      "match": "exact"
+    },
+    {
+      "word": "pure",
+      "start": 7.68,
+      "end": 7.9,
+      "match": "exact"
+    },
+    {
+      "word": "reinforcement",
+      "start": 7.9,
+      "end": 8.26,
+      "match": "exact"
+    },
+    {
+      "word": "learning",
+      "start": 8.26,
+      "end": 8.72,
+      "match": "exact"
+    },
+    {
+      "word": "with",
+      "start": 8.72,
+      "end": 8.96,
+      "match": "exact"
+    },
+    {
+      "word": "simple",
+      "start": 8.96,
+      "end": 9.22,
+      "match": "exact"
+    },
+    {
+      "word": "reward",
+      "start": 9.22,
+      "end": 9.46,
+      "match": "exact"
+    },
+    {
+      "word": "checks,",
+      "start": 9.46,
+      "end": 9.8,
+      "match": "exact"
+    },
+    {
+      "word": "right",
+      "start": 10.04,
+      "end": 10.26,
+      "match": "exact"
+    },
+    {
+      "word": "answer",
+      "start": 10.26,
+      "end": 10.6,
+      "match": "exact"
+    },
+    {
+      "word": "or",
+      "start": 10.6,
+      "end": 10.84,
+      "match": "exact"
+    },
+    {
+      "word": "wrong",
+      "start": 10.84,
+      "end": 11.04,
+      "match": "exact"
+    },
+    {
+      "word": "answer,",
+      "start": 11.04,
+      "end": 11.36,
+      "match": "exact"
+    },
+    {
+      "word": "let",
+      "start": 11.5,
+      "end": 11.84,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 11.84,
+      "end": 11.96,
+      "match": "exact"
+    },
+    {
+      "word": "model",
+      "start": 11.96,
+      "end": 12.18,
+      "match": "exact"
+    },
+    {
+      "word": "discover",
+      "start": 12.18,
+      "end": 12.48,
+      "match": "exact"
+    },
+    {
+      "word": "its",
+      "start": 12.48,
+      "end": 12.76,
+      "match": "exact"
+    },
+    {
+      "word": "own",
+      "start": 12.76,
+      "end": 12.96,
+      "match": "exact"
+    },
+    {
+      "word": "long",
+      "start": 12.96,
+      "end": 13.22,
+      "match": "exact"
+    },
+    {
+      "word": "reasoning",
+      "start": 13.22,
+      "end": 13.52,
+      "match": "exact"
+    },
+    {
+      "word": "strategies.",
+      "start": 13.52,
+      "end": 14.0,
+      "match": "exact"
+    },
+    {
+      "word": "Average",
+      "start": 14.52,
+      "end": 15.04,
+      "match": "exact"
+    },
+    {
+      "word": "accuracy",
+      "start": 15.04,
+      "end": 15.36,
+      "match": "exact"
+    },
+    {
+      "word": "on",
+      "start": 15.36,
+      "end": 15.74,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 15.74,
+      "end": 15.82,
+      "match": "exact"
+    },
+    {
+      "word": "high",
+      "start": 15.82,
+      "end": 15.94,
+      "match": "exact"
+    },
+    {
+      "word": "school",
+      "start": 15.94,
+      "end": 16.12,
+      "match": "exact"
+    },
+    {
+      "word": "math",
+      "start": 16.12,
+      "end": 16.32,
+      "match": "exact"
+    },
+    {
+      "word": "competition",
+      "start": 16.32,
+      "end": 16.7,
+      "match": "exact"
+    },
+    {
+      "word": "climbed",
+      "start": 16.7,
+      "end": 17.2,
+      "match": "exact"
+    },
+    {
+      "word": "from",
+      "start": 17.2,
+      "end": 17.46,
+      "match": "exact"
+    },
+    {
+      "word": "15.6",
+      "start": 17.46,
+      "end": 18.36,
+      "match": "exact"
+    },
+    {
+      "word": "percent",
+      "start": 18.36,
+      "end": 18.52,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 18.52,
+      "end": 18.94,
+      "match": "exact"
+    },
+    {
+      "word": "77.9",
+      "start": 18.94,
+      "end": 19.56,
+      "match": "exact"
+    },
+    {
+      "word": "percent,",
+      "start": 19.56,
+      "end": 20.18,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 20.18,
+      "end": 20.76,
+      "match": "exact"
+    },
+    {
+      "word": "majority",
+      "start": 20.76,
+      "end": 21.0,
+      "match": "exact"
+    },
+    {
+      "word": "voting",
+      "start": 21.0,
+      "end": 21.28,
+      "match": "exact"
+    },
+    {
+      "word": "pushed",
+      "start": 21.28,
+      "end": 21.66,
+      "match": "exact"
+    },
+    {
+      "word": "it",
+      "start": 21.66,
+      "end": 21.86,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 21.86,
+      "end": 21.98,
+      "match": "exact"
+    },
+    {
+      "word": "86.7.",
+      "start": 21.98,
+      "end": 23.14,
+      "match": "approx",
+      "heard": "86 .7%."
+    },
+    {
+      "word": "Along",
+      "start": 23.14,
+      "end": 23.9,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 23.9,
+      "end": 24.06,
+      "match": "exact"
+    },
+    {
+      "word": "way,",
+      "start": 24.06,
+      "end": 24.26,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 24.32,
+      "end": 24.5,
+      "match": "exact"
+    },
+    {
+      "word": "model",
+      "start": 24.5,
+      "end": 24.76,
+      "match": "exact"
+    },
+    {
+      "word": "even",
+      "start": 24.76,
+      "end": 24.94,
+      "match": "exact"
+    },
+    {
+      "word": "learned",
+      "start": 24.94,
+      "end": 25.2,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 25.2,
+      "end": 25.32,
+      "match": "exact"
+    },
+    {
+      "word": "pause,",
+      "start": 25.32,
+      "end": 25.58,
+      "match": "exact"
+    },
+    {
+      "word": "reconsider,",
+      "start": 25.82,
+      "end": 26.1,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 26.46,
+      "end": 26.62,
+      "match": "exact"
+    },
+    {
+      "word": "say",
+      "start": 26.62,
+      "end": 26.76,
+      "match": "exact"
+    },
+    {
+      "word": "wait,",
+      "start": 26.76,
+      "end": 26.9,
+      "match": "exact"
+    },
+    {
+      "word": "let",
+      "start": 27.1,
+      "end": 27.48,
+      "match": "exact"
+    },
+    {
+      "word": "me",
+      "start": 27.48,
+      "end": 27.58,
+      "match": "exact"
+    },
+    {
+      "word": "double",
+      "start": 27.58,
+      "end": 27.76,
+      "match": "exact"
+    },
+    {
+      "word": "check",
+      "start": 27.76,
+      "end": 27.96,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 27.96,
+      "end": 28.16,
+      "match": "exact"
+    },
+    {
+      "word": "step.",
+      "start": 28.16,
+      "end": 28.36,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "Others",
+      "start": 0.0,
+      "end": 0.4
+    },
+    {
+      "word": "pushed",
+      "start": 0.4,
+      "end": 0.64
+    },
+    {
+      "word": "the",
+      "start": 0.64,
+      "end": 0.82
+    },
+    {
+      "word": "idea",
+      "start": 0.82,
+      "end": 1.04
+    },
+    {
+      "word": "further.",
+      "start": 1.04,
+      "end": 1.36
+    },
+    {
+      "word": "DeepSeq",
+      "start": 2.08,
+      "end": 2.58
+    },
+    {
+      "word": "R1",
+      "start": 2.58,
+      "end": 2.9
+    },
+    {
+      "word": "showed",
+      "start": 2.9,
+      "end": 3.26
+    },
+    {
+      "word": "that",
+      "start": 3.26,
+      "end": 3.4
+    },
+    {
+      "word": "you",
+      "start": 3.4,
+      "end": 3.5
+    },
+    {
+      "word": "can",
+      "start": 3.5,
+      "end": 3.6
+    },
+    {
+      "word": "skip",
+      "start": 3.6,
+      "end": 3.94
+    },
+    {
+      "word": "human",
+      "start": 3.94,
+      "end": 4.2
+    },
+    {
+      "word": "written",
+      "start": 4.2,
+      "end": 4.42
+    },
+    {
+      "word": "reasoning",
+      "start": 4.42,
+      "end": 4.7
+    },
+    {
+      "word": "examples",
+      "start": 4.7,
+      "end": 5.04
+    },
+    {
+      "word": "entirely.",
+      "start": 5.04,
+      "end": 5.54
+    },
+    {
+      "word": "Starting",
+      "start": 6.1,
+      "end": 6.62
+    },
+    {
+      "word": "from",
+      "start": 6.62,
+      "end": 6.8
+    },
+    {
+      "word": "a",
+      "start": 6.8,
+      "end": 6.94
+    },
+    {
+      "word": "base",
+      "start": 6.94,
+      "end": 7.14
+    },
+    {
+      "word": "model,",
+      "start": 7.14,
+      "end": 7.4
+    },
+    {
+      "word": "pure",
+      "start": 7.68,
+      "end": 7.9
+    },
+    {
+      "word": "reinforcement",
+      "start": 7.9,
+      "end": 8.26
+    },
+    {
+      "word": "learning",
+      "start": 8.26,
+      "end": 8.72
+    },
+    {
+      "word": "with",
+      "start": 8.72,
+      "end": 8.96
+    },
+    {
+      "word": "simple",
+      "start": 8.96,
+      "end": 9.22
+    },
+    {
+      "word": "reward",
+      "start": 9.22,
+      "end": 9.46
+    },
+    {
+      "word": "checks,",
+      "start": 9.46,
+      "end": 9.8
+    },
+    {
+      "word": "right",
+      "start": 10.04,
+      "end": 10.26
+    },
+    {
+      "word": "answer",
+      "start": 10.26,
+      "end": 10.6
+    },
+    {
+      "word": "or",
+      "start": 10.6,
+      "end": 10.84
+    },
+    {
+      "word": "wrong",
+      "start": 10.84,
+      "end": 11.04
+    },
+    {
+      "word": "answer,",
+      "start": 11.04,
+      "end": 11.36
+    },
+    {
+      "word": "let",
+      "start": 11.5,
+      "end": 11.84
+    },
+    {
+      "word": "the",
+      "start": 11.84,
+      "end": 11.96
+    },
+    {
+      "word": "model",
+      "start": 11.96,
+      "end": 12.18
+    },
+    {
+      "word": "discover",
+      "start": 12.18,
+      "end": 12.48
+    },
+    {
+      "word": "its",
+      "start": 12.48,
+      "end": 12.76
+    },
+    {
+      "word": "own",
+      "start": 12.76,
+      "end": 12.96
+    },
+    {
+      "word": "long",
+      "start": 12.96,
+      "end": 13.22
+    },
+    {
+      "word": "reasoning",
+      "start": 13.22,
+      "end": 13.52
+    },
+    {
+      "word": "strategies.",
+      "start": 13.52,
+      "end": 14.0
+    },
+    {
+      "word": "Average",
+      "start": 14.52,
+      "end": 15.04
+    },
+    {
+      "word": "accuracy",
+      "start": 15.04,
+      "end": 15.36
+    },
+    {
+      "word": "on",
+      "start": 15.36,
+      "end": 15.74
+    },
+    {
+      "word": "the",
+      "start": 15.74,
+      "end": 15.82
+    },
+    {
+      "word": "high",
+      "start": 15.82,
+      "end": 15.94
+    },
+    {
+      "word": "school",
+      "start": 15.94,
+      "end": 16.12
+    },
+    {
+      "word": "math",
+      "start": 16.12,
+      "end": 16.32
+    },
+    {
+      "word": "competition",
+      "start": 16.32,
+      "end": 16.7
+    },
+    {
+      "word": "climbed",
+      "start": 16.7,
+      "end": 17.2
+    },
+    {
+      "word": "from",
+      "start": 17.2,
+      "end": 17.46
+    },
+    {
+      "word": "15",
+      "start": 17.46,
+      "end": 17.8
+    },
+    {
+      "word": ".6",
+      "start": 17.8,
+      "end": 18.36
+    },
+    {
+      "word": "%",
+      "start": 18.36,
+      "end": 18.52
+    },
+    {
+      "word": "to",
+      "start": 18.52,
+      "end": 18.94
+    },
+    {
+      "word": "77",
+      "start": 18.94,
+      "end": 19.32
+    },
+    {
+      "word": ".9%,",
+      "start": 19.32,
+      "end": 20.18
+    },
+    {
+      "word": "and",
+      "start": 20.18,
+      "end": 20.76
+    },
+    {
+      "word": "majority",
+      "start": 20.76,
+      "end": 21.0
+    },
+    {
+      "word": "voting",
+      "start": 21.0,
+      "end": 21.28
+    },
+    {
+      "word": "pushed",
+      "start": 21.28,
+      "end": 21.66
+    },
+    {
+      "word": "it",
+      "start": 21.66,
+      "end": 21.86
+    },
+    {
+      "word": "to",
+      "start": 21.86,
+      "end": 21.98
+    },
+    {
+      "word": "86",
+      "start": 21.98,
+      "end": 22.24
+    },
+    {
+      "word": ".7%.",
+      "start": 22.24,
+      "end": 23.14
+    },
+    {
+      "word": "Along",
+      "start": 23.14,
+      "end": 23.9
+    },
+    {
+      "word": "the",
+      "start": 23.9,
+      "end": 24.06
+    },
+    {
+      "word": "way,",
+      "start": 24.06,
+      "end": 24.26
+    },
+    {
+      "word": "the",
+      "start": 24.32,
+      "end": 24.5
+    },
+    {
+      "word": "model",
+      "start": 24.5,
+      "end": 24.76
+    },
+    {
+      "word": "even",
+      "start": 24.76,
+      "end": 24.94
+    },
+    {
+      "word": "learned",
+      "start": 24.94,
+      "end": 25.2
+    },
+    {
+      "word": "to",
+      "start": 25.2,
+      "end": 25.32
+    },
+    {
+      "word": "pause,",
+      "start": 25.32,
+      "end": 25.58
+    },
+    {
+      "word": "reconsider,",
+      "start": 25.82,
+      "end": 26.1
+    },
+    {
+      "word": "and",
+      "start": 26.46,
+      "end": 26.62
+    },
+    {
+      "word": "say,",
+      "start": 26.62,
+      "end": 26.76
+    },
+    {
+      "word": "wait.",
+      "start": 26.76,
+      "end": 26.9
+    },
+    {
+      "word": "Let",
+      "start": 27.1,
+      "end": 27.48
+    },
+    {
+      "word": "me",
+      "start": 27.48,
+      "end": 27.58
+    },
+    {
+      "word": "double",
+      "start": 27.58,
+      "end": 27.76
+    },
+    {
+      "word": "check",
+      "start": 27.76,
+      "end": 27.96
+    },
+    {
+      "word": "that",
+      "start": 27.96,
+      "end": 28.16
+    },
+    {
+      "word": "step.",
+      "start": 28.16,
+      "end": 28.36
+    }
+  ]
+}

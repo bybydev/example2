@@ -1,0 +1,895 @@
+{
+  "audio": "002.the-first-version.mp3",
+  "paragraph": 2,
+  "text": "The first version was few shot chain of thought. Give a model a handful of worked examples where each answer walks through intermediate steps, then let it imitate that format. On the grade school math benchmark, a 540 billion parameter model went from 17.9 percent to 56.9 percent, topping the previous best fine tuned system. The catch is scale. Smaller models got no lift, or even got worse. The trick only woke up once the model was large enough.",
+  "transcript": "The first version was few-shot chain of thought. Give a model a handful of worked examples where each answer walks through intermediate steps, then let it imitate that format. On the grade school math benchmark, a 540 billion parameter model went from 17.9% to 56.9%, topping the previous best fine-tuned system. The catch is scale. Smaller models got no lift, or even got worse. The trick only woke up once the model was large enough.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 0
+    }
+  ],
+  "duration": 23.4,
+  "failed_words": 0,
+  "failures": [],
+  "extra_heard": [],
+  "words": [
+    {
+      "word": "The",
+      "start": 0.0,
+      "end": 0.26,
+      "match": "exact"
+    },
+    {
+      "word": "first",
+      "start": 0.26,
+      "end": 0.4,
+      "match": "exact"
+    },
+    {
+      "word": "version",
+      "start": 0.4,
+      "end": 0.72,
+      "match": "exact"
+    },
+    {
+      "word": "was",
+      "start": 0.72,
+      "end": 1.0,
+      "match": "exact"
+    },
+    {
+      "word": "few",
+      "start": 1.0,
+      "end": 1.3,
+      "match": "exact"
+    },
+    {
+      "word": "shot",
+      "start": 1.3,
+      "end": 1.46,
+      "match": "exact"
+    },
+    {
+      "word": "chain",
+      "start": 1.46,
+      "end": 1.66,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 1.66,
+      "end": 1.82,
+      "match": "exact"
+    },
+    {
+      "word": "thought.",
+      "start": 1.82,
+      "end": 2.04,
+      "match": "exact"
+    },
+    {
+      "word": "Give",
+      "start": 2.32,
+      "end": 2.8,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 2.8,
+      "end": 2.9,
+      "match": "exact"
+    },
+    {
+      "word": "model",
+      "start": 2.9,
+      "end": 3.16,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 3.16,
+      "end": 3.24,
+      "match": "exact"
+    },
+    {
+      "word": "handful",
+      "start": 3.24,
+      "end": 3.52,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 3.52,
+      "end": 3.72,
+      "match": "exact"
+    },
+    {
+      "word": "worked",
+      "start": 3.72,
+      "end": 3.88,
+      "match": "exact"
+    },
+    {
+      "word": "examples",
+      "start": 3.88,
+      "end": 4.2,
+      "match": "exact"
+    },
+    {
+      "word": "where",
+      "start": 4.2,
+      "end": 4.58,
+      "match": "exact"
+    },
+    {
+      "word": "each",
+      "start": 4.58,
+      "end": 4.78,
+      "match": "exact"
+    },
+    {
+      "word": "answer",
+      "start": 4.78,
+      "end": 5.1,
+      "match": "exact"
+    },
+    {
+      "word": "walks",
+      "start": 5.1,
+      "end": 5.38,
+      "match": "exact"
+    },
+    {
+      "word": "through",
+      "start": 5.38,
+      "end": 5.66,
+      "match": "exact"
+    },
+    {
+      "word": "intermediate",
+      "start": 5.66,
+      "end": 5.86,
+      "match": "exact"
+    },
+    {
+      "word": "steps,",
+      "start": 5.86,
+      "end": 6.36,
+      "match": "exact"
+    },
+    {
+      "word": "then",
+      "start": 6.54,
+      "end": 6.88,
+      "match": "exact"
+    },
+    {
+      "word": "let",
+      "start": 6.88,
+      "end": 7.06,
+      "match": "exact"
+    },
+    {
+      "word": "it",
+      "start": 7.06,
+      "end": 7.16,
+      "match": "exact"
+    },
+    {
+      "word": "imitate",
+      "start": 7.16,
+      "end": 7.38,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 7.38,
+      "end": 7.64,
+      "match": "exact"
+    },
+    {
+      "word": "format.",
+      "start": 7.64,
+      "end": 7.92,
+      "match": "exact"
+    },
+    {
+      "word": "On",
+      "start": 8.54,
+      "end": 9.02,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 9.02,
+      "end": 9.14,
+      "match": "exact"
+    },
+    {
+      "word": "grade",
+      "start": 9.14,
+      "end": 9.28,
+      "match": "exact"
+    },
+    {
+      "word": "school",
+      "start": 9.28,
+      "end": 9.44,
+      "match": "exact"
+    },
+    {
+      "word": "math",
+      "start": 9.44,
+      "end": 9.68,
+      "match": "exact"
+    },
+    {
+      "word": "benchmark,",
+      "start": 9.68,
+      "end": 10.04,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 10.28,
+      "end": 10.4,
+      "match": "exact"
+    },
+    {
+      "word": "540",
+      "start": 10.4,
+      "end": 10.86,
+      "match": "exact"
+    },
+    {
+      "word": "billion",
+      "start": 10.86,
+      "end": 11.32,
+      "match": "exact"
+    },
+    {
+      "word": "parameter",
+      "start": 11.32,
+      "end": 11.56,
+      "match": "exact"
+    },
+    {
+      "word": "model",
+      "start": 11.56,
+      "end": 11.94,
+      "match": "exact"
+    },
+    {
+      "word": "went",
+      "start": 11.94,
+      "end": 12.22,
+      "match": "exact"
+    },
+    {
+      "word": "from",
+      "start": 12.22,
+      "end": 12.46,
+      "match": "exact"
+    },
+    {
+      "word": "17.9",
+      "start": 12.46,
+      "end": 13.1,
+      "match": "exact"
+    },
+    {
+      "word": "percent",
+      "start": 13.1,
+      "end": 13.28,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 13.28,
+      "end": 13.6,
+      "match": "exact"
+    },
+    {
+      "word": "56.9",
+      "start": 13.6,
+      "end": 14.17,
+      "match": "exact"
+    },
+    {
+      "word": "percent,",
+      "start": 14.17,
+      "end": 14.74,
+      "match": "exact"
+    },
+    {
+      "word": "topping",
+      "start": 14.74,
+      "end": 15.38,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 15.38,
+      "end": 15.5,
+      "match": "exact"
+    },
+    {
+      "word": "previous",
+      "start": 15.5,
+      "end": 15.76,
+      "match": "exact"
+    },
+    {
+      "word": "best",
+      "start": 15.76,
+      "end": 16.1,
+      "match": "exact"
+    },
+    {
+      "word": "fine",
+      "start": 16.1,
+      "end": 16.42,
+      "match": "exact"
+    },
+    {
+      "word": "tuned",
+      "start": 16.42,
+      "end": 16.66,
+      "match": "exact"
+    },
+    {
+      "word": "system.",
+      "start": 16.66,
+      "end": 17.0,
+      "match": "exact"
+    },
+    {
+      "word": "The",
+      "start": 17.28,
+      "end": 17.56,
+      "match": "exact"
+    },
+    {
+      "word": "catch",
+      "start": 17.56,
+      "end": 17.74,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 17.74,
+      "end": 17.88,
+      "match": "exact"
+    },
+    {
+      "word": "scale.",
+      "start": 17.88,
+      "end": 18.12,
+      "match": "exact"
+    },
+    {
+      "word": "Smaller",
+      "start": 18.38,
+      "end": 18.86,
+      "match": "exact"
+    },
+    {
+      "word": "models",
+      "start": 18.86,
+      "end": 19.06,
+      "match": "exact"
+    },
+    {
+      "word": "got",
+      "start": 19.06,
+      "end": 19.22,
+      "match": "exact"
+    },
+    {
+      "word": "no",
+      "start": 19.22,
+      "end": 19.4,
+      "match": "exact"
+    },
+    {
+      "word": "lift,",
+      "start": 19.4,
+      "end": 19.68,
+      "match": "exact"
+    },
+    {
+      "word": "or",
+      "start": 19.78,
+      "end": 19.96,
+      "match": "exact"
+    },
+    {
+      "word": "even",
+      "start": 19.96,
+      "end": 20.18,
+      "match": "exact"
+    },
+    {
+      "word": "got",
+      "start": 20.18,
+      "end": 20.36,
+      "match": "exact"
+    },
+    {
+      "word": "worse.",
+      "start": 20.36,
+      "end": 20.6,
+      "match": "exact"
+    },
+    {
+      "word": "The",
+      "start": 20.82,
+      "end": 21.28,
+      "match": "exact"
+    },
+    {
+      "word": "trick",
+      "start": 21.28,
+      "end": 21.4,
+      "match": "exact"
+    },
+    {
+      "word": "only",
+      "start": 21.4,
+      "end": 21.56,
+      "match": "exact"
+    },
+    {
+      "word": "woke",
+      "start": 21.56,
+      "end": 21.74,
+      "match": "exact"
+    },
+    {
+      "word": "up",
+      "start": 21.74,
+      "end": 21.98,
+      "match": "exact"
+    },
+    {
+      "word": "once",
+      "start": 21.98,
+      "end": 22.16,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 22.16,
+      "end": 22.3,
+      "match": "exact"
+    },
+    {
+      "word": "model",
+      "start": 22.3,
+      "end": 22.48,
+      "match": "exact"
+    },
+    {
+      "word": "was",
+      "start": 22.48,
+      "end": 22.6,
+      "match": "exact"
+    },
+    {
+      "word": "large",
+      "start": 22.6,
+      "end": 22.78,
+      "match": "exact"
+    },
+    {
+      "word": "enough.",
+      "start": 22.78,
+      "end": 22.98,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "The",
+      "start": 0.0,
+      "end": 0.26
+    },
+    {
+      "word": "first",
+      "start": 0.26,
+      "end": 0.4
+    },
+    {
+      "word": "version",
+      "start": 0.4,
+      "end": 0.72
+    },
+    {
+      "word": "was",
+      "start": 0.72,
+      "end": 1.0
+    },
+    {
+      "word": "few",
+      "start": 1.0,
+      "end": 1.3
+    },
+    {
+      "word": "-shot",
+      "start": 1.3,
+      "end": 1.46
+    },
+    {
+      "word": "chain",
+      "start": 1.46,
+      "end": 1.66
+    },
+    {
+      "word": "of",
+      "start": 1.66,
+      "end": 1.82
+    },
+    {
+      "word": "thought.",
+      "start": 1.82,
+      "end": 2.04
+    },
+    {
+      "word": "Give",
+      "start": 2.32,
+      "end": 2.8
+    },
+    {
+      "word": "a",
+      "start": 2.8,
+      "end": 2.9
+    },
+    {
+      "word": "model",
+      "start": 2.9,
+      "end": 3.16
+    },
+    {
+      "word": "a",
+      "start": 3.16,
+      "end": 3.24
+    },
+    {
+      "word": "handful",
+      "start": 3.24,
+      "end": 3.52
+    },
+    {
+      "word": "of",
+      "start": 3.52,
+      "end": 3.72
+    },
+    {
+      "word": "worked",
+      "start": 3.72,
+      "end": 3.88
+    },
+    {
+      "word": "examples",
+      "start": 3.88,
+      "end": 4.2
+    },
+    {
+      "word": "where",
+      "start": 4.2,
+      "end": 4.58
+    },
+    {
+      "word": "each",
+      "start": 4.58,
+      "end": 4.78
+    },
+    {
+      "word": "answer",
+      "start": 4.78,
+      "end": 5.1
+    },
+    {
+      "word": "walks",
+      "start": 5.1,
+      "end": 5.38
+    },
+    {
+      "word": "through",
+      "start": 5.38,
+      "end": 5.66
+    },
+    {
+      "word": "intermediate",
+      "start": 5.66,
+      "end": 5.86
+    },
+    {
+      "word": "steps,",
+      "start": 5.86,
+      "end": 6.36
+    },
+    {
+      "word": "then",
+      "start": 6.54,
+      "end": 6.88
+    },
+    {
+      "word": "let",
+      "start": 6.88,
+      "end": 7.06
+    },
+    {
+      "word": "it",
+      "start": 7.06,
+      "end": 7.16
+    },
+    {
+      "word": "imitate",
+      "start": 7.16,
+      "end": 7.38
+    },
+    {
+      "word": "that",
+      "start": 7.38,
+      "end": 7.64
+    },
+    {
+      "word": "format.",
+      "start": 7.64,
+      "end": 7.92
+    },
+    {
+      "word": "On",
+      "start": 8.54,
+      "end": 9.02
+    },
+    {
+      "word": "the",
+      "start": 9.02,
+      "end": 9.14
+    },
+    {
+      "word": "grade",
+      "start": 9.14,
+      "end": 9.28
+    },
+    {
+      "word": "school",
+      "start": 9.28,
+      "end": 9.44
+    },
+    {
+      "word": "math",
+      "start": 9.44,
+      "end": 9.68
+    },
+    {
+      "word": "benchmark,",
+      "start": 9.68,
+      "end": 10.04
+    },
+    {
+      "word": "a",
+      "start": 10.28,
+      "end": 10.4
+    },
+    {
+      "word": "540",
+      "start": 10.4,
+      "end": 10.86
+    },
+    {
+      "word": "billion",
+      "start": 10.86,
+      "end": 11.32
+    },
+    {
+      "word": "parameter",
+      "start": 11.32,
+      "end": 11.56
+    },
+    {
+      "word": "model",
+      "start": 11.56,
+      "end": 11.94
+    },
+    {
+      "word": "went",
+      "start": 11.94,
+      "end": 12.22
+    },
+    {
+      "word": "from",
+      "start": 12.22,
+      "end": 12.46
+    },
+    {
+      "word": "17",
+      "start": 12.46,
+      "end": 12.76
+    },
+    {
+      "word": ".9",
+      "start": 12.76,
+      "end": 13.1
+    },
+    {
+      "word": "%",
+      "start": 13.1,
+      "end": 13.28
+    },
+    {
+      "word": "to",
+      "start": 13.28,
+      "end": 13.6
+    },
+    {
+      "word": "56",
+      "start": 13.6,
+      "end": 13.84
+    },
+    {
+      "word": ".9%,",
+      "start": 13.84,
+      "end": 14.74
+    },
+    {
+      "word": "topping",
+      "start": 14.74,
+      "end": 15.38
+    },
+    {
+      "word": "the",
+      "start": 15.38,
+      "end": 15.5
+    },
+    {
+      "word": "previous",
+      "start": 15.5,
+      "end": 15.76
+    },
+    {
+      "word": "best",
+      "start": 15.76,
+      "end": 16.1
+    },
+    {
+      "word": "fine",
+      "start": 16.1,
+      "end": 16.42
+    },
+    {
+      "word": "-tuned",
+      "start": 16.42,
+      "end": 16.66
+    },
+    {
+      "word": "system.",
+      "start": 16.66,
+      "end": 17.0
+    },
+    {
+      "word": "The",
+      "start": 17.28,
+      "end": 17.56
+    },
+    {
+      "word": "catch",
+      "start": 17.56,
+      "end": 17.74
+    },
+    {
+      "word": "is",
+      "start": 17.74,
+      "end": 17.88
+    },
+    {
+      "word": "scale.",
+      "start": 17.88,
+      "end": 18.12
+    },
+    {
+      "word": "Smaller",
+      "start": 18.38,
+      "end": 18.86
+    },
+    {
+      "word": "models",
+      "start": 18.86,
+      "end": 19.06
+    },
+    {
+      "word": "got",
+      "start": 19.06,
+      "end": 19.22
+    },
+    {
+      "word": "no",
+      "start": 19.22,
+      "end": 19.4
+    },
+    {
+      "word": "lift,",
+      "start": 19.4,
+      "end": 19.68
+    },
+    {
+      "word": "or",
+      "start": 19.78,
+      "end": 19.96
+    },
+    {
+      "word": "even",
+      "start": 19.96,
+      "end": 20.18
+    },
+    {
+      "word": "got",
+      "start": 20.18,
+      "end": 20.36
+    },
+    {
+      "word": "worse.",
+      "start": 20.36,
+      "end": 20.6
+    },
+    {
+      "word": "The",
+      "start": 20.82,
+      "end": 21.28
+    },
+    {
+      "word": "trick",
+      "start": 21.28,
+      "end": 21.4
+    },
+    {
+      "word": "only",
+      "start": 21.4,
+      "end": 21.56
+    },
+    {
+      "word": "woke",
+      "start": 21.56,
+      "end": 21.74
+    },
+    {
+      "word": "up",
+      "start": 21.74,
+      "end": 21.98
+    },
+    {
+      "word": "once",
+      "start": 21.98,
+      "end": 22.16
+    },
+    {
+      "word": "the",
+      "start": 22.16,
+      "end": 22.3
+    },
+    {
+      "word": "model",
+      "start": 22.3,
+      "end": 22.48
+    },
+    {
+      "word": "was",
+      "start": 22.48,
+      "end": 22.6
+    },
+    {
+      "word": "large",
+      "start": 22.6,
+      "end": 22.78
+    },
+    {
+      "word": "enough.",
+      "start": 22.78,
+      "end": 22.98
+    }
+  ]
+}

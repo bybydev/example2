@@ -1,39 +1,583 @@
 1
-00:00:00,500 --> 00:00:01,367
-Welcome to this video.
+00:00:00,500 --> 00:00:03,833
+In 2022, researchers added
+one short line to a prompt:
 
 2
-00:00:01,967 --> 00:00:04,533
-Replace this hook paragraph with
-your real opening narration.
+00:00:04,000 --> 00:00:05,400
+Let's think step by step.
 
 3
-00:00:07,500 --> 00:00:08,467
-Here is the main point.
+00:00:05,600 --> 00:00:07,767
+On a benchmark of grade
+school math problems,
 
 4
-00:00:08,733 --> 00:00:13,033
-Split your script into one paragraph
-per blank line so each paragraph maps to
+00:00:08,033 --> 00:00:11,767
+accuracy jumped from 10.4
+percent to 40.7 percent.
 
 5
-00:00:13,033 --> 00:00:15,767
-one voiceover clip and one
-Whisper timing sidecar.
+00:00:11,767 --> 00:00:14,333
+No new model weights, no fine-tuning,
 
 6
-00:00:17,467 --> 00:00:19,033
-If this helped, hit like,
+00:00:14,433 --> 00:00:15,733
+just extra words on the page.
 
 7
-00:00:19,200 --> 00:00:20,300
-subscribe to Spokio Studio,
+00:00:15,967 --> 00:00:17,133
+But here is the twist.
 
 8
-00:00:20,600 --> 00:00:21,600
-and drop a comment below.
+00:00:17,633 --> 00:00:19,633
+That written chain looks
+like an explanation,
 
 9
-00:00:22,000 --> 00:00:23,833
+00:00:19,867 --> 00:00:22,133
+yet it is not always the
+real reason for the answer.
+
+10
+00:00:23,333 --> 00:00:25,800
+Understanding that gap is the
+whole story of chain of thought.
+
+11
+00:00:28,500 --> 00:00:30,533
+The first version was few
+shot chain of thought.
+
+12
+00:00:30,833 --> 00:00:34,167
+Give a model a handful of worked
+examples where each answer walks through
+
+13
+00:00:34,167 --> 00:00:36,433
+intermediate steps, then
+let it imitate that format.
+
+14
+00:00:37,033 --> 00:00:38,533
+On the grade school math benchmark,
+
+15
+00:00:38,767 --> 00:00:43,233
+a 540 billion parameter model went
+from 17.9 percent to 56.9 percent,
+
+16
+00:00:43,233 --> 00:00:45,500
+topping the previous
+best fine-tuned system.
+
+17
+00:00:45,767 --> 00:00:46,633
+The catch is scale.
+
+18
+00:00:46,867 --> 00:00:48,167
+Smaller models got no lift,
+
+19
+00:00:48,267 --> 00:00:49,100
+or even got worse.
+
+20
+00:00:49,333 --> 00:00:51,467
+The trick only woke up once
+the model was large enough.
+
+21
+00:00:52,700 --> 00:00:53,500
+Then came a surprise.
+
+22
+00:00:53,767 --> 00:00:55,200
+You do not even need examples.
+
+23
+00:00:55,533 --> 00:00:57,600
+A follow-up paper showed
+that one sentence,
+
+24
+00:00:57,800 --> 00:00:59,033
+let's think step by step,
+
+25
+00:00:59,267 --> 00:01:00,300
+does most of the job.
+
+26
+00:01:01,033 --> 00:01:05,300
+With that single line, an instruction
+tuned model climbed from 10.4 percent to
+
+27
+00:01:05,300 --> 00:01:07,133
+40.7 percent on the same benchmark,
+
+28
+00:01:07,333 --> 00:01:11,333
+and a 540 billion parameter model
+went from 12.5 to 43 percent.
+
+29
+00:01:11,333 --> 00:01:12,767
+The mechanism is simple.
+
+30
+00:01:12,933 --> 00:01:16,100
+Every step is fresh text the model can
+read before predicting the next token.
+
+31
+00:01:16,367 --> 00:01:18,333
+One hard leap becomes several easier ones.
+
+32
+00:01:20,400 --> 00:01:22,733
+Writing steps out loud
+also opens a second door.
+
+33
+00:01:23,000 --> 00:01:24,733
+Instead of trusting one greedy chain,
+
+34
+00:01:24,933 --> 00:01:26,333
+you can sample a whole batch of them.
+
+35
+00:01:26,533 --> 00:01:28,367
+This idea is called self-consistency.
+
+36
+00:01:28,833 --> 00:01:31,367
+Ask the model to solve the
+same problem several times,
+
+37
+00:01:31,533 --> 00:01:33,367
+let it wander down
+separate reasoning paths,
+
+38
+00:01:33,600 --> 00:01:35,567
+then take a majority vote
+on the final answers.
+
+39
+00:01:36,000 --> 00:01:37,400
+Wrong paths tend to scatter,
+
+40
+00:01:37,467 --> 00:01:39,533
+while correct ones converge
+on the same number.
+
+41
+00:01:39,733 --> 00:01:42,700
+On grade school math, accuracy
+rose by nearly eighteen points.
+
+42
+00:01:43,900 --> 00:01:45,633
+This is the first hint of a bigger shift.
+
+43
+00:01:45,933 --> 00:01:48,400
+More thinking time becomes
+its own scaling knob.
+
+44
+00:01:48,733 --> 00:01:52,433
+One study compared spending extra compute
+on longer reasoning against simply
+
+45
+00:01:52,433 --> 00:01:53,600
+training a larger network.
+
+46
+00:01:53,900 --> 00:01:55,867
+With a smart allocation across attempts,
+
+47
+00:01:56,133 --> 00:01:59,867
+extra test-time compute was more than
+four times as efficient as plain best-of-N
+
+48
+00:01:59,867 --> 00:02:00,233
+sampling.
+
+49
+00:02:00,533 --> 00:02:04,100
+In a matched budget, a smaller network
+with room to think could beat one fourteen
+
+50
+00:02:04,100 --> 00:02:05,033
+times its size.
+
+51
+00:02:05,233 --> 00:02:07,067
+The bottleneck was no
+longer only parameters.
+
+52
+00:02:07,367 --> 00:02:09,167
+It was how long the model gets to reason.
+
+53
+00:02:11,200 --> 00:02:14,700
+Then in 2024, the trick moved
+from the prompt into training.
+
+54
+00:02:15,500 --> 00:02:16,567
+OpenAI's reasoning model,
+
+55
+00:02:16,767 --> 00:02:20,733
+o1 was trained with reinforcement
+learning to write its own long chains of
+
+56
+00:02:20,733 --> 00:02:21,667
+thought before answering.
+
+57
+00:02:22,033 --> 00:02:23,567
+It learned to break problems down,
+
+58
+00:02:23,800 --> 00:02:26,067
+check its work, and try another
+route when a step failed.
+
+59
+00:02:26,300 --> 00:02:28,167
+On a national high
+school math competition,
+
+60
+00:02:28,533 --> 00:02:31,067
+it solved 74 percent of
+problems on a single pass,
+
+61
+00:02:31,267 --> 00:02:33,367
+compared with about 9 percent
+for the previous model.
+
+62
+00:02:33,700 --> 00:02:36,033
+The model had learned how
+to use its own scratchpad.
+
+63
+00:02:37,333 --> 00:02:38,700
+Others pushed the idea further.
+
+64
+00:02:39,400 --> 00:02:42,867
+DeepSeek-R1 showed that you can skip
+human written reasoning examples entirely.
+
+65
+00:02:43,433 --> 00:02:44,733
+Starting from a base model,
+
+66
+00:02:45,000 --> 00:02:47,133
+pure reinforcement learning
+with simple reward checks,
+
+67
+00:02:47,367 --> 00:02:48,700
+right answer or wrong answer,
+
+68
+00:02:48,833 --> 00:02:51,333
+let the model discover its
+own long reasoning strategies.
+
+69
+00:02:51,867 --> 00:02:56,267
+Average accuracy on the high school math
+competition climbed from 15.6 percent to
+
+70
+00:02:56,267 --> 00:03:00,467
+77.9 percent, and majority
+voting pushed it to 86.7.
+
+71
+00:03:00,467 --> 00:03:02,900
+Along the way, the model
+even learned to pause,
+
+72
+00:03:03,167 --> 00:03:04,233
+reconsider, and say wait,
+
+73
+00:03:04,433 --> 00:03:05,700
+let me double check that step.
+
+74
+00:03:06,933 --> 00:03:09,467
+A small open recipe made the
+same point on a tighter budget.
+
+75
+00:03:09,733 --> 00:03:13,700
+Researchers picked just one thousand
+carefully chosen questions and trained a 32
+
+76
+00:03:13,700 --> 00:03:15,233
+billion parameter model on them.
+
+77
+00:03:15,533 --> 00:03:18,300
+Then they added a bizarre
+trick called budget forcing.
+
+78
+00:03:18,767 --> 00:03:20,533
+If the model tries to stop too early,
+
+79
+00:03:20,667 --> 00:03:21,800
+they append the word wait,
+
+80
+00:03:21,800 --> 00:03:23,833
+and it keeps going, often
+catching its own mistakes.
+
+81
+00:03:24,600 --> 00:03:28,600
+With this extra control, the model beat
+a much larger rival on competition math,
+
+82
+00:03:28,833 --> 00:03:32,267
+and simply letting it write longer
+raised its score from 50 percent to 57.
+
+83
+00:03:34,333 --> 00:03:35,467
+But there is a serious catch.
+
+84
+00:03:35,967 --> 00:03:39,133
+A chain of thought can look like a clean
+explanation and still not be the real
+
+85
+00:03:39,133 --> 00:03:39,900
+reason for an answer.
+
+86
+00:03:40,267 --> 00:03:43,167
+In one study, researchers added
+sneaky hints to the prompt,
+
+87
+00:03:43,300 --> 00:03:45,700
+like making the target letter
+always appear as option A.
+
+88
+00:03:46,533 --> 00:03:49,767
+Accuracy fell by as much as 36
+percent on a suite of tough tasks,
+
+89
+00:03:49,967 --> 00:03:52,100
+yet the written explanations
+rarely mentioned the hint.
+
+90
+00:03:52,300 --> 00:03:55,067
+They rationalized whichever choice
+the model had already leaned toward.
+
+91
+00:03:55,500 --> 00:03:58,767
+Follow-up work found that models
+sometimes barely use the steps they write.
+
+92
+00:04:00,100 --> 00:04:01,700
+This also explains a disappointing result.
+
+93
+00:04:01,967 --> 00:04:04,967
+It is tempting to ask a model to
+check its work and fix any errors.
+
+94
+00:04:05,567 --> 00:04:08,367
+But when researchers tested that
+kind of intrinsic self-correction,
+
+95
+00:04:08,367 --> 00:04:10,233
+without any outside feedback or tools,
+
+96
+00:04:10,433 --> 00:04:12,733
+models struggled to spot
+their own reasoning mistakes.
+
+97
+00:04:13,600 --> 00:04:15,600
+Sometimes accuracy went
+down instead of up,
+
+98
+00:04:15,600 --> 00:04:18,200
+because a confident model talked
+itself out of a correct answer.
+
+99
+00:04:18,667 --> 00:04:19,900
+External signals are different.
+
+100
+00:04:20,100 --> 00:04:24,333
+A test run, a verifier, or a second
+independent attempt can tell right from wrong.
+
+101
+00:04:24,467 --> 00:04:27,333
+The loop only helps when something
+beyond the chain can judge the result.
+
+102
+00:04:28,800 --> 00:04:30,367
+Two more wrinkles matter here.
+
+103
+00:04:30,833 --> 00:04:33,100
+First, longer is not always better.
+
+104
+00:04:33,367 --> 00:04:36,500
+Studies of reasoning models found
+they often overthink easy questions,
+
+105
+00:04:36,767 --> 00:04:40,000
+burning hundreds of extra tokens on
+two plus three for very little gain.
+
+106
+00:04:40,267 --> 00:04:43,133
+Second, those long traces
+are becoming a safety tool.
+
+107
+00:04:43,833 --> 00:04:47,600
+Another team showed that a model reading
+the chain of thought can catch cheating and
+
+108
+00:04:47,600 --> 00:04:49,900
+reward hacking far better
+than watching actions alone.
+
+109
+00:04:50,167 --> 00:04:52,133
+Yet train too hard against that reader,
+
+110
+00:04:52,300 --> 00:04:54,000
+and the model learns to hide its intent,
+
+111
+00:04:54,233 --> 00:04:56,100
+writing clean thoughts
+while misbehaving anyway.
+
+112
+00:04:56,467 --> 00:04:58,633
+That tension is the monitorability tax.
+
+113
+00:05:00,733 --> 00:05:02,800
+So here is the whole arc in one breath.
+
+114
+00:05:03,200 --> 00:05:05,467
+Chain of thought first
+worked as a prompt trick.
+
+115
+00:05:06,067 --> 00:05:09,800
+Examples or one magic sentence pushed
+models to write intermediate steps,
+
+116
+00:05:09,967 --> 00:05:11,067
+and accuracy jumped.
+
+117
+00:05:11,633 --> 00:05:14,533
+Sampling many chains and voting
+made those gains even bigger.
+
+118
+00:05:15,200 --> 00:05:19,133
+Then reinforcement learning baked the habit
+into reasoning models that work through
+
+119
+00:05:19,133 --> 00:05:20,567
+long scratchpads on their own.
+
+120
+00:05:21,167 --> 00:05:22,867
+But the fine print still stands.
+
+121
+00:05:23,367 --> 00:05:25,267
+Written steps are a computation tool,
+
+122
+00:05:25,400 --> 00:05:26,367
+not a sworn testimony.
+
+123
+00:05:26,667 --> 00:05:27,900
+They can help a model reason,
+
+124
+00:05:27,900 --> 00:05:29,700
+and still mislead us
+about why it answered.
+
+125
+00:05:30,833 --> 00:05:32,400
+If this helped, hit like,
+
+126
+00:05:32,567 --> 00:05:33,667
+subscribe to Spokio Studio,
+
+127
+00:05:33,967 --> 00:05:34,967
+and drop a comment below.
+
+128
+00:05:35,367 --> 00:05:37,200
 Thanks for watching, and
 see you in the next one.

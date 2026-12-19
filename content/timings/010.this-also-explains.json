@@ -1,0 +1,1066 @@
+{
+  "audio": "010.this-also-explains.mp3",
+  "paragraph": 10,
+  "text": "This also explains a disappointing result. It is tempting to ask a model to check its work and fix any errors. But when researchers tested that kind of intrinsic self correction, without any outside feedback or tools, models struggled to spot their own reasoning mistakes. Sometimes accuracy went down instead of up, because a confident model talked itself out of a correct answer. External signals are different. A test run, a verifier, or a second independent attempt can tell right from wrong. The loop only helps when something beyond the chain can judge the result.",
+  "transcript": "This also explains a disappointing result. It is tempting to ask a model to check its work and fix any errors. But when researchers tested that kind of intrinsic self-correction without any outside feedback or tools, models struggled to spot their own reasoning mistakes. Sometimes accuracy went down instead of up because a confident model talked itself out of a correct answer. External signals are different. A test run, a verifier, or a second independent attempt can tell right from wrong. The loop only helps when something beyond the chain can judge the result.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 0
+    }
+  ],
+  "duration": 27.88,
+  "failed_words": 0,
+  "failures": [],
+  "extra_heard": [],
+  "words": [
+    {
+      "word": "This",
+      "start": 0.0,
+      "end": 0.26,
+      "match": "exact"
+    },
+    {
+      "word": "also",
+      "start": 0.26,
+      "end": 0.46,
+      "match": "exact"
+    },
+    {
+      "word": "explains",
+      "start": 0.46,
+      "end": 0.84,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 0.84,
+      "end": 0.98,
+      "match": "exact"
+    },
+    {
+      "word": "disappointing",
+      "start": 0.98,
+      "end": 1.22,
+      "match": "exact"
+    },
+    {
+      "word": "result.",
+      "start": 1.22,
+      "end": 1.6,
+      "match": "exact"
+    },
+    {
+      "word": "It",
+      "start": 1.86,
+      "end": 2.28,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 2.28,
+      "end": 2.36,
+      "match": "exact"
+    },
+    {
+      "word": "tempting",
+      "start": 2.36,
+      "end": 2.6,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 2.6,
+      "end": 2.78,
+      "match": "exact"
+    },
+    {
+      "word": "ask",
+      "start": 2.78,
+      "end": 2.96,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 2.96,
+      "end": 3.1,
+      "match": "exact"
+    },
+    {
+      "word": "model",
+      "start": 3.1,
+      "end": 3.34,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 3.34,
+      "end": 3.46,
+      "match": "exact"
+    },
+    {
+      "word": "check",
+      "start": 3.46,
+      "end": 3.66,
+      "match": "exact"
+    },
+    {
+      "word": "its",
+      "start": 3.66,
+      "end": 3.78,
+      "match": "exact"
+    },
+    {
+      "word": "work",
+      "start": 3.78,
+      "end": 4.0,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 4.0,
+      "end": 4.18,
+      "match": "exact"
+    },
+    {
+      "word": "fix",
+      "start": 4.18,
+      "end": 4.36,
+      "match": "exact"
+    },
+    {
+      "word": "any",
+      "start": 4.36,
+      "end": 4.52,
+      "match": "exact"
+    },
+    {
+      "word": "errors.",
+      "start": 4.52,
+      "end": 4.86,
+      "match": "exact"
+    },
+    {
+      "word": "But",
+      "start": 5.48,
+      "end": 5.92,
+      "match": "exact"
+    },
+    {
+      "word": "when",
+      "start": 5.92,
+      "end": 6.02,
+      "match": "exact"
+    },
+    {
+      "word": "researchers",
+      "start": 6.02,
+      "end": 6.36,
+      "match": "exact"
+    },
+    {
+      "word": "tested",
+      "start": 6.36,
+      "end": 6.78,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 6.78,
+      "end": 6.98,
+      "match": "exact"
+    },
+    {
+      "word": "kind",
+      "start": 6.98,
+      "end": 7.16,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 7.16,
+      "end": 7.3,
+      "match": "exact"
+    },
+    {
+      "word": "intrinsic",
+      "start": 7.3,
+      "end": 7.52,
+      "match": "exact"
+    },
+    {
+      "word": "self",
+      "start": 7.52,
+      "end": 7.9,
+      "match": "exact"
+    },
+    {
+      "word": "correction,",
+      "start": 7.9,
+      "end": 8.26,
+      "match": "exact"
+    },
+    {
+      "word": "without",
+      "start": 8.26,
+      "end": 8.66,
+      "match": "exact"
+    },
+    {
+      "word": "any",
+      "start": 8.66,
+      "end": 8.88,
+      "match": "exact"
+    },
+    {
+      "word": "outside",
+      "start": 8.88,
+      "end": 9.2,
+      "match": "exact"
+    },
+    {
+      "word": "feedback",
+      "start": 9.2,
+      "end": 9.56,
+      "match": "exact"
+    },
+    {
+      "word": "or",
+      "start": 9.56,
+      "end": 9.82,
+      "match": "exact"
+    },
+    {
+      "word": "tools,",
+      "start": 9.82,
+      "end": 10.12,
+      "match": "exact"
+    },
+    {
+      "word": "models",
+      "start": 10.34,
+      "end": 10.92,
+      "match": "exact"
+    },
+    {
+      "word": "struggled",
+      "start": 10.92,
+      "end": 11.28,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 11.28,
+      "end": 11.44,
+      "match": "exact"
+    },
+    {
+      "word": "spot",
+      "start": 11.44,
+      "end": 11.62,
+      "match": "exact"
+    },
+    {
+      "word": "their",
+      "start": 11.62,
+      "end": 11.8,
+      "match": "exact"
+    },
+    {
+      "word": "own",
+      "start": 11.8,
+      "end": 12.0,
+      "match": "exact"
+    },
+    {
+      "word": "reasoning",
+      "start": 12.0,
+      "end": 12.36,
+      "match": "exact"
+    },
+    {
+      "word": "mistakes.",
+      "start": 12.36,
+      "end": 12.62,
+      "match": "exact"
+    },
+    {
+      "word": "Sometimes",
+      "start": 13.5,
+      "end": 13.94,
+      "match": "exact"
+    },
+    {
+      "word": "accuracy",
+      "start": 13.94,
+      "end": 14.32,
+      "match": "exact"
+    },
+    {
+      "word": "went",
+      "start": 14.32,
+      "end": 14.66,
+      "match": "exact"
+    },
+    {
+      "word": "down",
+      "start": 14.66,
+      "end": 14.94,
+      "match": "exact"
+    },
+    {
+      "word": "instead",
+      "start": 14.94,
+      "end": 15.14,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 15.14,
+      "end": 15.32,
+      "match": "exact"
+    },
+    {
+      "word": "up,",
+      "start": 15.32,
+      "end": 15.5,
+      "match": "exact"
+    },
+    {
+      "word": "because",
+      "start": 15.5,
+      "end": 15.86,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 15.86,
+      "end": 16.02,
+      "match": "exact"
+    },
+    {
+      "word": "confident",
+      "start": 16.02,
+      "end": 16.3,
+      "match": "exact"
+    },
+    {
+      "word": "model",
+      "start": 16.3,
+      "end": 16.62,
+      "match": "exact"
+    },
+    {
+      "word": "talked",
+      "start": 16.62,
+      "end": 16.92,
+      "match": "exact"
+    },
+    {
+      "word": "itself",
+      "start": 16.92,
+      "end": 17.14,
+      "match": "exact"
+    },
+    {
+      "word": "out",
+      "start": 17.14,
+      "end": 17.4,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 17.4,
+      "end": 17.5,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 17.5,
+      "end": 17.52,
+      "match": "exact"
+    },
+    {
+      "word": "correct",
+      "start": 17.52,
+      "end": 17.74,
+      "match": "exact"
+    },
+    {
+      "word": "answer.",
+      "start": 17.74,
+      "end": 18.1,
+      "match": "exact"
+    },
+    {
+      "word": "External",
+      "start": 18.56,
+      "end": 19.0,
+      "match": "exact"
+    },
+    {
+      "word": "signals",
+      "start": 19.0,
+      "end": 19.32,
+      "match": "exact"
+    },
+    {
+      "word": "are",
+      "start": 19.32,
+      "end": 19.56,
+      "match": "exact"
+    },
+    {
+      "word": "different.",
+      "start": 19.56,
+      "end": 19.8,
+      "match": "exact"
+    },
+    {
+      "word": "A",
+      "start": 20.0,
+      "end": 20.42,
+      "match": "exact"
+    },
+    {
+      "word": "test",
+      "start": 20.42,
+      "end": 20.58,
+      "match": "exact"
+    },
+    {
+      "word": "run,",
+      "start": 20.58,
+      "end": 20.82,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 20.98,
+      "end": 21.16,
+      "match": "exact"
+    },
+    {
+      "word": "verifier,",
+      "start": 21.16,
+      "end": 21.72,
+      "match": "exact"
+    },
+    {
+      "word": "or",
+      "start": 21.86,
+      "end": 22.04,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 22.04,
+      "end": 22.14,
+      "match": "exact"
+    },
+    {
+      "word": "second",
+      "start": 22.14,
+      "end": 22.4,
+      "match": "exact"
+    },
+    {
+      "word": "independent",
+      "start": 22.4,
+      "end": 22.68,
+      "match": "exact"
+    },
+    {
+      "word": "attempt",
+      "start": 22.68,
+      "end": 23.1,
+      "match": "exact"
+    },
+    {
+      "word": "can",
+      "start": 23.1,
+      "end": 23.44,
+      "match": "exact"
+    },
+    {
+      "word": "tell",
+      "start": 23.44,
+      "end": 23.62,
+      "match": "exact"
+    },
+    {
+      "word": "right",
+      "start": 23.62,
+      "end": 23.82,
+      "match": "exact"
+    },
+    {
+      "word": "from",
+      "start": 23.82,
+      "end": 23.98,
+      "match": "exact"
+    },
+    {
+      "word": "wrong.",
+      "start": 23.98,
+      "end": 24.24,
+      "match": "exact"
+    },
+    {
+      "word": "The",
+      "start": 24.38,
+      "end": 24.78,
+      "match": "exact"
+    },
+    {
+      "word": "loop",
+      "start": 24.78,
+      "end": 24.98,
+      "match": "exact"
+    },
+    {
+      "word": "only",
+      "start": 24.98,
+      "end": 25.18,
+      "match": "exact"
+    },
+    {
+      "word": "helps",
+      "start": 25.18,
+      "end": 25.46,
+      "match": "exact"
+    },
+    {
+      "word": "when",
+      "start": 25.46,
+      "end": 25.62,
+      "match": "exact"
+    },
+    {
+      "word": "something",
+      "start": 25.62,
+      "end": 25.84,
+      "match": "exact"
+    },
+    {
+      "word": "beyond",
+      "start": 25.84,
+      "end": 26.12,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 26.12,
+      "end": 26.28,
+      "match": "exact"
+    },
+    {
+      "word": "chain",
+      "start": 26.28,
+      "end": 26.46,
+      "match": "exact"
+    },
+    {
+      "word": "can",
+      "start": 26.46,
+      "end": 26.66,
+      "match": "exact"
+    },
+    {
+      "word": "judge",
+      "start": 26.66,
+      "end": 26.88,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 26.88,
+      "end": 27.02,
+      "match": "exact"
+    },
+    {
+      "word": "result.",
+      "start": 27.02,
+      "end": 27.22,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "This",
+      "start": 0.0,
+      "end": 0.26
+    },
+    {
+      "word": "also",
+      "start": 0.26,
+      "end": 0.46
+    },
+    {
+      "word": "explains",
+      "start": 0.46,
+      "end": 0.84
+    },
+    {
+      "word": "a",
+      "start": 0.84,
+      "end": 0.98
+    },
+    {
+      "word": "disappointing",
+      "start": 0.98,
+      "end": 1.22
+    },
+    {
+      "word": "result.",
+      "start": 1.22,
+      "end": 1.6
+    },
+    {
+      "word": "It",
+      "start": 1.86,
+      "end": 2.28
+    },
+    {
+      "word": "is",
+      "start": 2.28,
+      "end": 2.36
+    },
+    {
+      "word": "tempting",
+      "start": 2.36,
+      "end": 2.6
+    },
+    {
+      "word": "to",
+      "start": 2.6,
+      "end": 2.78
+    },
+    {
+      "word": "ask",
+      "start": 2.78,
+      "end": 2.96
+    },
+    {
+      "word": "a",
+      "start": 2.96,
+      "end": 3.1
+    },
+    {
+      "word": "model",
+      "start": 3.1,
+      "end": 3.34
+    },
+    {
+      "word": "to",
+      "start": 3.34,
+      "end": 3.46
+    },
+    {
+      "word": "check",
+      "start": 3.46,
+      "end": 3.66
+    },
+    {
+      "word": "its",
+      "start": 3.66,
+      "end": 3.78
+    },
+    {
+      "word": "work",
+      "start": 3.78,
+      "end": 4.0
+    },
+    {
+      "word": "and",
+      "start": 4.0,
+      "end": 4.18
+    },
+    {
+      "word": "fix",
+      "start": 4.18,
+      "end": 4.36
+    },
+    {
+      "word": "any",
+      "start": 4.36,
+      "end": 4.52
+    },
+    {
+      "word": "errors.",
+      "start": 4.52,
+      "end": 4.86
+    },
+    {
+      "word": "But",
+      "start": 5.48,
+      "end": 5.92
+    },
+    {
+      "word": "when",
+      "start": 5.92,
+      "end": 6.02
+    },
+    {
+      "word": "researchers",
+      "start": 6.02,
+      "end": 6.36
+    },
+    {
+      "word": "tested",
+      "start": 6.36,
+      "end": 6.78
+    },
+    {
+      "word": "that",
+      "start": 6.78,
+      "end": 6.98
+    },
+    {
+      "word": "kind",
+      "start": 6.98,
+      "end": 7.16
+    },
+    {
+      "word": "of",
+      "start": 7.16,
+      "end": 7.3
+    },
+    {
+      "word": "intrinsic",
+      "start": 7.3,
+      "end": 7.52
+    },
+    {
+      "word": "self",
+      "start": 7.52,
+      "end": 7.9
+    },
+    {
+      "word": "-correction",
+      "start": 7.9,
+      "end": 8.26
+    },
+    {
+      "word": "without",
+      "start": 8.26,
+      "end": 8.66
+    },
+    {
+      "word": "any",
+      "start": 8.66,
+      "end": 8.88
+    },
+    {
+      "word": "outside",
+      "start": 8.88,
+      "end": 9.2
+    },
+    {
+      "word": "feedback",
+      "start": 9.2,
+      "end": 9.56
+    },
+    {
+      "word": "or",
+      "start": 9.56,
+      "end": 9.82
+    },
+    {
+      "word": "tools,",
+      "start": 9.82,
+      "end": 10.12
+    },
+    {
+      "word": "models",
+      "start": 10.34,
+      "end": 10.92
+    },
+    {
+      "word": "struggled",
+      "start": 10.92,
+      "end": 11.28
+    },
+    {
+      "word": "to",
+      "start": 11.28,
+      "end": 11.44
+    },
+    {
+      "word": "spot",
+      "start": 11.44,
+      "end": 11.62
+    },
+    {
+      "word": "their",
+      "start": 11.62,
+      "end": 11.8
+    },
+    {
+      "word": "own",
+      "start": 11.8,
+      "end": 12.0
+    },
+    {
+      "word": "reasoning",
+      "start": 12.0,
+      "end": 12.36
+    },
+    {
+      "word": "mistakes.",
+      "start": 12.36,
+      "end": 12.62
+    },
+    {
+      "word": "Sometimes",
+      "start": 13.5,
+      "end": 13.94
+    },
+    {
+      "word": "accuracy",
+      "start": 13.94,
+      "end": 14.32
+    },
+    {
+      "word": "went",
+      "start": 14.32,
+      "end": 14.66
+    },
+    {
+      "word": "down",
+      "start": 14.66,
+      "end": 14.94
+    },
+    {
+      "word": "instead",
+      "start": 14.94,
+      "end": 15.14
+    },
+    {
+      "word": "of",
+      "start": 15.14,
+      "end": 15.32
+    },
+    {
+      "word": "up",
+      "start": 15.32,
+      "end": 15.5
+    },
+    {
+      "word": "because",
+      "start": 15.5,
+      "end": 15.86
+    },
+    {
+      "word": "a",
+      "start": 15.86,
+      "end": 16.02
+    },
+    {
+      "word": "confident",
+      "start": 16.02,
+      "end": 16.3
+    },
+    {
+      "word": "model",
+      "start": 16.3,
+      "end": 16.62
+    },
+    {
+      "word": "talked",
+      "start": 16.62,
+      "end": 16.92
+    },
+    {
+      "word": "itself",
+      "start": 16.92,
+      "end": 17.14
+    },
+    {
+      "word": "out",
+      "start": 17.14,
+      "end": 17.4
+    },
+    {
+      "word": "of",
+      "start": 17.4,
+      "end": 17.5
+    },
+    {
+      "word": "a",
+      "start": 17.5,
+      "end": 17.52
+    },
+    {
+      "word": "correct",
+      "start": 17.52,
+      "end": 17.74
+    },
+    {
+      "word": "answer.",
+      "start": 17.74,
+      "end": 18.1
+    },
+    {
+      "word": "External",
+      "start": 18.56,
+      "end": 19.0
+    },
+    {
+      "word": "signals",
+      "start": 19.0,
+      "end": 19.32
+    },
+    {
+      "word": "are",
+      "start": 19.32,
+      "end": 19.56
+    },
+    {
+      "word": "different.",
+      "start": 19.56,
+      "end": 19.8
+    },
+    {
+      "word": "A",
+      "start": 20.0,
+      "end": 20.42
+    },
+    {
+      "word": "test",
+      "start": 20.42,
+      "end": 20.58
+    },
+    {
+      "word": "run,",
+      "start": 20.58,
+      "end": 20.82
+    },
+    {
+      "word": "a",
+      "start": 20.98,
+      "end": 21.16
+    },
+    {
+      "word": "verifier,",
+      "start": 21.16,
+      "end": 21.72
+    },
+    {
+      "word": "or",
+      "start": 21.86,
+      "end": 22.04
+    },
+    {
+      "word": "a",
+      "start": 22.04,
+      "end": 22.14
+    },
+    {
+      "word": "second",
+      "start": 22.14,
+      "end": 22.4
+    },
+    {
+      "word": "independent",
+      "start": 22.4,
+      "end": 22.68
+    },
+    {
+      "word": "attempt",
+      "start": 22.68,
+      "end": 23.1
+    },
+    {
+      "word": "can",
+      "start": 23.1,
+      "end": 23.44
+    },
+    {
+      "word": "tell",
+      "start": 23.44,
+      "end": 23.62
+    },
+    {
+      "word": "right",
+      "start": 23.62,
+      "end": 23.82
+    },
+    {
+      "word": "from",
+      "start": 23.82,
+      "end": 23.98
+    },
+    {
+      "word": "wrong.",
+      "start": 23.98,
+      "end": 24.24
+    },
+    {
+      "word": "The",
+      "start": 24.38,
+      "end": 24.78
+    },
+    {
+      "word": "loop",
+      "start": 24.78,
+      "end": 24.98
+    },
+    {
+      "word": "only",
+      "start": 24.98,
+      "end": 25.18
+    },
+    {
+      "word": "helps",
+      "start": 25.18,
+      "end": 25.46
+    },
+    {
+      "word": "when",
+      "start": 25.46,
+      "end": 25.62
+    },
+    {
+      "word": "something",
+      "start": 25.62,
+      "end": 25.84
+    },
+    {
+      "word": "beyond",
+      "start": 25.84,
+      "end": 26.12
+    },
+    {
+      "word": "the",
+      "start": 26.12,
+      "end": 26.28
+    },
+    {
+      "word": "chain",
+      "start": 26.28,
+      "end": 26.46
+    },
+    {
+      "word": "can",
+      "start": 26.46,
+      "end": 26.66
+    },
+    {
+      "word": "judge",
+      "start": 26.66,
+      "end": 26.88
+    },
+    {
+      "word": "the",
+      "start": 26.88,
+      "end": 27.02
+    },
+    {
+      "word": "result.",
+      "start": 27.02,
+      "end": 27.22
+    }
+  ]
+}
