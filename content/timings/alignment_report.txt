@@ -1,7 +1,20 @@
 RESULT: PASS
-Words: 64   Failed: 1 (1.56%)   Limit: 40 total, 25% per file
+Words: 1063   Failed: 3 (0.28%)   Limit: 40 total, 25% per file
 
-001.welcome-to-this.mp3: 0/13 failed   [large-v3 (0 failed)]
-002.here-is-the.mp3: 0/27 failed   [large-v3 (0 failed)]
-003.if-this-helped.mp3: 1/24 failed   [large-v3 (1 failed)]
+001.ask-a-language.mp3: 0/95 failed   [large-v3 (0 failed)]
+002.start-with-the.mp3: 0/85 failed   [large-v3 (0 failed)]
+003.that-output-is.mp3: 0/84 failed   [large-v3 (0 failed)]
+004.now-open-the.mp3: 0/89 failed   [large-v3 (0 failed)]
+005.when-the-model.mp3: 0/100 failed   [large-v3 (0 failed)]
+    extra words heard, not in script: fails,
+006.now-put-the.mp3: 1/95 failed   [large-v3 (1 failed)]
+    word #65 "Anthropic" @ 21.44s: heard "Anthropix"
+007.a-loop-that.mp3: 0/102 failed   [large-v3 (0 failed)]
+008.good-tools-are.mp3: 0/99 failed   [large-v3 (0 failed)]
+009.two-more-habits.mp3: 0/92 failed   [large-v3 (0 failed)]
+    extra words heard, not in script: command
+010.so-far-every.mp3: 1/110 failed   [large-v3 (1 failed)]
+    word #11 "Context" @ 3.06s: heard "Contacts"
+011.here-is-the.mp3: 0/88 failed   [large-v3 (0 failed)]
+012.if-this-helped.mp3: 1/24 failed   [large-v3 (1 failed)]
     word #7 "Spokio" @ 2.32s: heard "Spokeo"

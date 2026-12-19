@@ -1,0 +1,956 @@
+{
+  "audio": "002.start-with-the.mp3",
+  "paragraph": 2,
+  "text": "Start with the mental model. A language model predicts the next token, one piece at a time. On its own, it cannot reach the internet, query your database, or send an email. A tool is simply a capability you describe in the request, like an item on a menu. You give it a name, a short description, and a schema for the arguments it should produce. When the model decides a tool can help, it stops writing ordinary prose and emits a structured call instead.",
+  "transcript": "Start with the mental model. A language model predicts the next token, one piece at a time. On its own, it cannot reach the internet, query your database, or send an email. A tool is simply a capability you describe in the request, like an item on a menu. You give it a name, a short description, and a schema for the arguments it should produce. When the model decides a tool can help, it stops writing ordinary prose and emits a structured call instead.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 0
+    }
+  ],
+  "duration": 22.92,
+  "failed_words": 0,
+  "failures": [],
+  "extra_heard": [],
+  "words": [
+    {
+      "word": "Start",
+      "start": 0.0,
+      "end": 0.34,
+      "match": "exact"
+    },
+    {
+      "word": "with",
+      "start": 0.34,
+      "end": 0.5,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 0.5,
+      "end": 0.6,
+      "match": "exact"
+    },
+    {
+      "word": "mental",
+      "start": 0.6,
+      "end": 0.76,
+      "match": "exact"
+    },
+    {
+      "word": "model.",
+      "start": 0.76,
+      "end": 1.06,
+      "match": "exact"
+    },
+    {
+      "word": "A",
+      "start": 1.26,
+      "end": 1.7,
+      "match": "exact"
+    },
+    {
+      "word": "language",
+      "start": 1.7,
+      "end": 1.96,
+      "match": "exact"
+    },
+    {
+      "word": "model",
+      "start": 1.96,
+      "end": 2.16,
+      "match": "exact"
+    },
+    {
+      "word": "predicts",
+      "start": 2.16,
+      "end": 2.68,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 2.68,
+      "end": 2.72,
+      "match": "exact"
+    },
+    {
+      "word": "next",
+      "start": 2.72,
+      "end": 2.92,
+      "match": "exact"
+    },
+    {
+      "word": "token,",
+      "start": 2.92,
+      "end": 3.24,
+      "match": "exact"
+    },
+    {
+      "word": "one",
+      "start": 3.42,
+      "end": 3.72,
+      "match": "exact"
+    },
+    {
+      "word": "piece",
+      "start": 3.72,
+      "end": 3.92,
+      "match": "exact"
+    },
+    {
+      "word": "at",
+      "start": 3.92,
+      "end": 4.12,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 4.12,
+      "end": 4.2,
+      "match": "exact"
+    },
+    {
+      "word": "time.",
+      "start": 4.2,
+      "end": 4.46,
+      "match": "exact"
+    },
+    {
+      "word": "On",
+      "start": 4.72,
+      "end": 5.16,
+      "match": "exact"
+    },
+    {
+      "word": "its",
+      "start": 5.16,
+      "end": 5.28,
+      "match": "exact"
+    },
+    {
+      "word": "own,",
+      "start": 5.28,
+      "end": 5.56,
+      "match": "exact"
+    },
+    {
+      "word": "it",
+      "start": 5.62,
+      "end": 5.74,
+      "match": "exact"
+    },
+    {
+      "word": "cannot",
+      "start": 5.74,
+      "end": 5.92,
+      "match": "exact"
+    },
+    {
+      "word": "reach",
+      "start": 5.92,
+      "end": 6.16,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 6.16,
+      "end": 6.34,
+      "match": "exact"
+    },
+    {
+      "word": "internet,",
+      "start": 6.34,
+      "end": 6.58,
+      "match": "exact"
+    },
+    {
+      "word": "query",
+      "start": 6.76,
+      "end": 6.98,
+      "match": "exact"
+    },
+    {
+      "word": "your",
+      "start": 6.98,
+      "end": 7.18,
+      "match": "exact"
+    },
+    {
+      "word": "database,",
+      "start": 7.18,
+      "end": 7.48,
+      "match": "exact"
+    },
+    {
+      "word": "or",
+      "start": 7.72,
+      "end": 7.86,
+      "match": "exact"
+    },
+    {
+      "word": "send",
+      "start": 7.86,
+      "end": 8.08,
+      "match": "exact"
+    },
+    {
+      "word": "an",
+      "start": 8.08,
+      "end": 8.24,
+      "match": "exact"
+    },
+    {
+      "word": "email.",
+      "start": 8.24,
+      "end": 8.46,
+      "match": "exact"
+    },
+    {
+      "word": "A",
+      "start": 8.74,
+      "end": 9.16,
+      "match": "exact"
+    },
+    {
+      "word": "tool",
+      "start": 9.16,
+      "end": 9.34,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 9.34,
+      "end": 9.56,
+      "match": "exact"
+    },
+    {
+      "word": "simply",
+      "start": 9.56,
+      "end": 9.8,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 9.8,
+      "end": 9.92,
+      "match": "exact"
+    },
+    {
+      "word": "capability",
+      "start": 9.92,
+      "end": 10.26,
+      "match": "exact"
+    },
+    {
+      "word": "you",
+      "start": 10.26,
+      "end": 10.62,
+      "match": "exact"
+    },
+    {
+      "word": "describe",
+      "start": 10.62,
+      "end": 10.92,
+      "match": "exact"
+    },
+    {
+      "word": "in",
+      "start": 10.92,
+      "end": 11.2,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 11.2,
+      "end": 11.24,
+      "match": "exact"
+    },
+    {
+      "word": "request,",
+      "start": 11.24,
+      "end": 11.52,
+      "match": "exact"
+    },
+    {
+      "word": "like",
+      "start": 11.8,
+      "end": 12.02,
+      "match": "exact"
+    },
+    {
+      "word": "an",
+      "start": 12.02,
+      "end": 12.12,
+      "match": "exact"
+    },
+    {
+      "word": "item",
+      "start": 12.12,
+      "end": 12.34,
+      "match": "exact"
+    },
+    {
+      "word": "on",
+      "start": 12.34,
+      "end": 12.48,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 12.48,
+      "end": 12.58,
+      "match": "exact"
+    },
+    {
+      "word": "menu.",
+      "start": 12.58,
+      "end": 12.8,
+      "match": "exact"
+    },
+    {
+      "word": "You",
+      "start": 13.02,
+      "end": 13.46,
+      "match": "exact"
+    },
+    {
+      "word": "give",
+      "start": 13.46,
+      "end": 13.62,
+      "match": "exact"
+    },
+    {
+      "word": "it",
+      "start": 13.62,
+      "end": 13.7,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 13.7,
+      "end": 13.78,
+      "match": "exact"
+    },
+    {
+      "word": "name,",
+      "start": 13.78,
+      "end": 14.12,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 14.2,
+      "end": 14.34,
+      "match": "exact"
+    },
+    {
+      "word": "short",
+      "start": 14.34,
+      "end": 14.54,
+      "match": "exact"
+    },
+    {
+      "word": "description,",
+      "start": 14.54,
+      "end": 14.88,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 15.14,
+      "end": 15.32,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 15.32,
+      "end": 15.38,
+      "match": "exact"
+    },
+    {
+      "word": "schema",
+      "start": 15.38,
+      "end": 15.72,
+      "match": "exact"
+    },
+    {
+      "word": "for",
+      "start": 15.72,
+      "end": 15.9,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 15.9,
+      "end": 16.0,
+      "match": "exact"
+    },
+    {
+      "word": "arguments",
+      "start": 16.0,
+      "end": 16.32,
+      "match": "exact"
+    },
+    {
+      "word": "it",
+      "start": 16.32,
+      "end": 16.52,
+      "match": "exact"
+    },
+    {
+      "word": "should",
+      "start": 16.52,
+      "end": 16.64,
+      "match": "exact"
+    },
+    {
+      "word": "produce.",
+      "start": 16.64,
+      "end": 16.94,
+      "match": "exact"
+    },
+    {
+      "word": "When",
+      "start": 17.32,
+      "end": 17.76,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 17.76,
+      "end": 17.86,
+      "match": "exact"
+    },
+    {
+      "word": "model",
+      "start": 17.86,
+      "end": 18.08,
+      "match": "exact"
+    },
+    {
+      "word": "decides",
+      "start": 18.08,
+      "end": 18.32,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 18.32,
+      "end": 18.58,
+      "match": "exact"
+    },
+    {
+      "word": "tool",
+      "start": 18.58,
+      "end": 18.72,
+      "match": "exact"
+    },
+    {
+      "word": "can",
+      "start": 18.72,
+      "end": 18.88,
+      "match": "exact"
+    },
+    {
+      "word": "help,",
+      "start": 18.88,
+      "end": 19.14,
+      "match": "exact"
+    },
+    {
+      "word": "it",
+      "start": 19.28,
+      "end": 19.54,
+      "match": "exact"
+    },
+    {
+      "word": "stops",
+      "start": 19.54,
+      "end": 19.76,
+      "match": "exact"
+    },
+    {
+      "word": "writing",
+      "start": 19.76,
+      "end": 20.06,
+      "match": "exact"
+    },
+    {
+      "word": "ordinary",
+      "start": 20.06,
+      "end": 20.42,
+      "match": "exact"
+    },
+    {
+      "word": "prose",
+      "start": 20.42,
+      "end": 20.88,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 20.88,
+      "end": 21.22,
+      "match": "exact"
+    },
+    {
+      "word": "emits",
+      "start": 21.22,
+      "end": 21.46,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 21.46,
+      "end": 21.54,
+      "match": "exact"
+    },
+    {
+      "word": "structured",
+      "start": 21.54,
+      "end": 21.8,
+      "match": "exact"
+    },
+    {
+      "word": "call",
+      "start": 21.8,
+      "end": 22.12,
+      "match": "exact"
+    },
+    {
+      "word": "instead.",
+      "start": 22.12,
+      "end": 22.42,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "Start",
+      "start": 0.0,
+      "end": 0.34
+    },
+    {
+      "word": "with",
+      "start": 0.34,
+      "end": 0.5
+    },
+    {
+      "word": "the",
+      "start": 0.5,
+      "end": 0.6
+    },
+    {
+      "word": "mental",
+      "start": 0.6,
+      "end": 0.76
+    },
+    {
+      "word": "model.",
+      "start": 0.76,
+      "end": 1.06
+    },
+    {
+      "word": "A",
+      "start": 1.26,
+      "end": 1.7
+    },
+    {
+      "word": "language",
+      "start": 1.7,
+      "end": 1.96
+    },
+    {
+      "word": "model",
+      "start": 1.96,
+      "end": 2.16
+    },
+    {
+      "word": "predicts",
+      "start": 2.16,
+      "end": 2.68
+    },
+    {
+      "word": "the",
+      "start": 2.68,
+      "end": 2.72
+    },
+    {
+      "word": "next",
+      "start": 2.72,
+      "end": 2.92
+    },
+    {
+      "word": "token,",
+      "start": 2.92,
+      "end": 3.24
+    },
+    {
+      "word": "one",
+      "start": 3.42,
+      "end": 3.72
+    },
+    {
+      "word": "piece",
+      "start": 3.72,
+      "end": 3.92
+    },
+    {
+      "word": "at",
+      "start": 3.92,
+      "end": 4.12
+    },
+    {
+      "word": "a",
+      "start": 4.12,
+      "end": 4.2
+    },
+    {
+      "word": "time.",
+      "start": 4.2,
+      "end": 4.46
+    },
+    {
+      "word": "On",
+      "start": 4.72,
+      "end": 5.16
+    },
+    {
+      "word": "its",
+      "start": 5.16,
+      "end": 5.28
+    },
+    {
+      "word": "own,",
+      "start": 5.28,
+      "end": 5.56
+    },
+    {
+      "word": "it",
+      "start": 5.62,
+      "end": 5.74
+    },
+    {
+      "word": "cannot",
+      "start": 5.74,
+      "end": 5.92
+    },
+    {
+      "word": "reach",
+      "start": 5.92,
+      "end": 6.16
+    },
+    {
+      "word": "the",
+      "start": 6.16,
+      "end": 6.34
+    },
+    {
+      "word": "internet,",
+      "start": 6.34,
+      "end": 6.58
+    },
+    {
+      "word": "query",
+      "start": 6.76,
+      "end": 6.98
+    },
+    {
+      "word": "your",
+      "start": 6.98,
+      "end": 7.18
+    },
+    {
+      "word": "database,",
+      "start": 7.18,
+      "end": 7.48
+    },
+    {
+      "word": "or",
+      "start": 7.72,
+      "end": 7.86
+    },
+    {
+      "word": "send",
+      "start": 7.86,
+      "end": 8.08
+    },
+    {
+      "word": "an",
+      "start": 8.08,
+      "end": 8.24
+    },
+    {
+      "word": "email.",
+      "start": 8.24,
+      "end": 8.46
+    },
+    {
+      "word": "A",
+      "start": 8.74,
+      "end": 9.16
+    },
+    {
+      "word": "tool",
+      "start": 9.16,
+      "end": 9.34
+    },
+    {
+      "word": "is",
+      "start": 9.34,
+      "end": 9.56
+    },
+    {
+      "word": "simply",
+      "start": 9.56,
+      "end": 9.8
+    },
+    {
+      "word": "a",
+      "start": 9.8,
+      "end": 9.92
+    },
+    {
+      "word": "capability",
+      "start": 9.92,
+      "end": 10.26
+    },
+    {
+      "word": "you",
+      "start": 10.26,
+      "end": 10.62
+    },
+    {
+      "word": "describe",
+      "start": 10.62,
+      "end": 10.92
+    },
+    {
+      "word": "in",
+      "start": 10.92,
+      "end": 11.2
+    },
+    {
+      "word": "the",
+      "start": 11.2,
+      "end": 11.24
+    },
+    {
+      "word": "request,",
+      "start": 11.24,
+      "end": 11.52
+    },
+    {
+      "word": "like",
+      "start": 11.8,
+      "end": 12.02
+    },
+    {
+      "word": "an",
+      "start": 12.02,
+      "end": 12.12
+    },
+    {
+      "word": "item",
+      "start": 12.12,
+      "end": 12.34
+    },
+    {
+      "word": "on",
+      "start": 12.34,
+      "end": 12.48
+    },
+    {
+      "word": "a",
+      "start": 12.48,
+      "end": 12.58
+    },
+    {
+      "word": "menu.",
+      "start": 12.58,
+      "end": 12.8
+    },
+    {
+      "word": "You",
+      "start": 13.02,
+      "end": 13.46
+    },
+    {
+      "word": "give",
+      "start": 13.46,
+      "end": 13.62
+    },
+    {
+      "word": "it",
+      "start": 13.62,
+      "end": 13.7
+    },
+    {
+      "word": "a",
+      "start": 13.7,
+      "end": 13.78
+    },
+    {
+      "word": "name,",
+      "start": 13.78,
+      "end": 14.12
+    },
+    {
+      "word": "a",
+      "start": 14.2,
+      "end": 14.34
+    },
+    {
+      "word": "short",
+      "start": 14.34,
+      "end": 14.54
+    },
+    {
+      "word": "description,",
+      "start": 14.54,
+      "end": 14.88
+    },
+    {
+      "word": "and",
+      "start": 15.14,
+      "end": 15.32
+    },
+    {
+      "word": "a",
+      "start": 15.32,
+      "end": 15.38
+    },
+    {
+      "word": "schema",
+      "start": 15.38,
+      "end": 15.72
+    },
+    {
+      "word": "for",
+      "start": 15.72,
+      "end": 15.9
+    },
+    {
+      "word": "the",
+      "start": 15.9,
+      "end": 16.0
+    },
+    {
+      "word": "arguments",
+      "start": 16.0,
+      "end": 16.32
+    },
+    {
+      "word": "it",
+      "start": 16.32,
+      "end": 16.52
+    },
+    {
+      "word": "should",
+      "start": 16.52,
+      "end": 16.64
+    },
+    {
+      "word": "produce.",
+      "start": 16.64,
+      "end": 16.94
+    },
+    {
+      "word": "When",
+      "start": 17.32,
+      "end": 17.76
+    },
+    {
+      "word": "the",
+      "start": 17.76,
+      "end": 17.86
+    },
+    {
+      "word": "model",
+      "start": 17.86,
+      "end": 18.08
+    },
+    {
+      "word": "decides",
+      "start": 18.08,
+      "end": 18.32
+    },
+    {
+      "word": "a",
+      "start": 18.32,
+      "end": 18.58
+    },
+    {
+      "word": "tool",
+      "start": 18.58,
+      "end": 18.72
+    },
+    {
+      "word": "can",
+      "start": 18.72,
+      "end": 18.88
+    },
+    {
+      "word": "help,",
+      "start": 18.88,
+      "end": 19.14
+    },
+    {
+      "word": "it",
+      "start": 19.28,
+      "end": 19.54
+    },
+    {
+      "word": "stops",
+      "start": 19.54,
+      "end": 19.76
+    },
+    {
+      "word": "writing",
+      "start": 19.76,
+      "end": 20.06
+    },
+    {
+      "word": "ordinary",
+      "start": 20.06,
+      "end": 20.42
+    },
+    {
+      "word": "prose",
+      "start": 20.42,
+      "end": 20.88
+    },
+    {
+      "word": "and",
+      "start": 20.88,
+      "end": 21.22
+    },
+    {
+      "word": "emits",
+      "start": 21.22,
+      "end": 21.46
+    },
+    {
+      "word": "a",
+      "start": 21.46,
+      "end": 21.54
+    },
+    {
+      "word": "structured",
+      "start": 21.54,
+      "end": 21.8
+    },
+    {
+      "word": "call",
+      "start": 21.8,
+      "end": 22.12
+    },
+    {
+      "word": "instead.",
+      "start": 22.12,
+      "end": 22.42
+    }
+  ]
+}

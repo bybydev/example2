@@ -5,43 +5,107 @@
   "fps": 30,
   "width": 1920,
   "height": 1080,
-  "totalFrames": 734,
-  "totalSeconds": 24.467,
+  "totalFrames": 10275,
+  "totalSeconds": 342.5,
   "chapters": [
     {
       "id": "01-hook",
       "compositionId": "Chapter01Hook",
-      "title": "Hook",
+      "title": "The Model Can't Press Buttons",
       "startFrame": 0,
-      "durationInFrames": 210,
+      "durationInFrames": 848,
       "startSeconds": 0.0,
-      "durationSeconds": 7.0,
+      "durationSeconds": 28.267,
       "paragraphs": [
         1
       ]
     },
     {
-      "id": "02-main-point",
-      "compositionId": "Chapter02MainPoint",
-      "title": "Main Point",
-      "startFrame": 210,
-      "durationInFrames": 299,
-      "startSeconds": 7.0,
-      "durationSeconds": 9.967,
+      "id": "02-mental-model",
+      "compositionId": "Chapter02MentalModel",
+      "title": "The Mental Model",
+      "startFrame": 848,
+      "durationInFrames": 1470,
+      "startSeconds": 28.267,
+      "durationSeconds": 49.0,
       "paragraphs": [
-        2
+        2,
+        3
       ]
     },
     {
-      "id": "03-outro",
-      "compositionId": "Chapter03Outro",
+      "id": "03-anatomy",
+      "compositionId": "Chapter03Anatomy",
+      "title": "Anatomy of a Tool Call",
+      "startFrame": 2318,
+      "durationInFrames": 1918,
+      "startSeconds": 77.267,
+      "durationSeconds": 63.933,
+      "paragraphs": [
+        4,
+        5
+      ]
+    },
+    {
+      "id": "04-agentic-loop",
+      "compositionId": "Chapter04AgenticLoop",
+      "title": "The Agentic Loop",
+      "startFrame": 4236,
+      "durationInFrames": 1947,
+      "startSeconds": 141.2,
+      "durationSeconds": 64.9,
+      "paragraphs": [
+        6,
+        7
+      ]
+    },
+    {
+      "id": "05-tool-design",
+      "compositionId": "Chapter05ToolDesign",
+      "title": "Designing Reliable Tools",
+      "startFrame": 6183,
+      "durationInFrames": 1868,
+      "startSeconds": 206.1,
+      "durationSeconds": 62.267,
+      "paragraphs": [
+        8,
+        9
+      ]
+    },
+    {
+      "id": "06-mcp",
+      "compositionId": "Chapter06Mcp",
+      "title": "MCP and Portable Tools",
+      "startFrame": 8051,
+      "durationInFrames": 1061,
+      "startSeconds": 268.367,
+      "durationSeconds": 35.367,
+      "paragraphs": [
+        10
+      ]
+    },
+    {
+      "id": "07-recap",
+      "compositionId": "Chapter07Recap",
+      "title": "Recap",
+      "startFrame": 9112,
+      "durationInFrames": 938,
+      "startSeconds": 303.733,
+      "durationSeconds": 31.267,
+      "paragraphs": [
+        11
+      ]
+    },
+    {
+      "id": "08-outro",
+      "compositionId": "Chapter08Outro",
       "title": "Outro",
-      "startFrame": 509,
+      "startFrame": 10050,
       "durationInFrames": 225,
-      "startSeconds": 16.967,
+      "startSeconds": 335.0,
       "durationSeconds": 7.5,
       "paragraphs": [
-        3
+        12
       ]
     }
   ],
@@ -50,236 +114,5348 @@
       "paragraph": 1,
       "chapterId": "01-hook",
       "startFrame": 0,
-      "durationInFrames": 162,
+      "durationInFrames": 800,
       "leadFrames": 15,
-      "voiceFrames": 138,
-      "audioFile": "voiceover/001.welcome-to-this.mp3",
+      "voiceFrames": 776,
+      "audioFile": "voiceover/001.ask-a-language.mp3",
       "timingSource": "whisper",
-      "text": "Welcome to this video. Replace this hook paragraph with your real opening narration.",
+      "text": "Ask a language model for the weather in Paris, and it might hand you a confident number that is completely made up. It has no clock, no forecast, and no way to press a button. Tool calling fixes that. Instead of guessing, the model writes a small structured request. Your code runs the real function, and the result flows back into the conversation. The model never executes anything itself. It only learns to ask in a format your program can trust. Once you see that boundary clearly, you can wire a model to almost anything.",
       "words": [
         {
-          "w": "Welcome",
+          "w": "Ask",
           "s": 15,
-          "e": 26
+          "e": 28
         },
         {
-          "w": "to",
-          "s": 26,
-          "e": 31
+          "w": "a",
+          "s": 28,
+          "e": 32
         },
         {
-          "w": "this",
-          "s": 31,
-          "e": 34
+          "w": "language",
+          "s": 32,
+          "e": 40
         },
         {
-          "w": "video.",
-          "s": 34,
-          "e": 41
+          "w": "model",
+          "s": 40,
+          "e": 47
         },
         {
-          "w": "Replace",
-          "s": 59,
-          "e": 73
+          "w": "for",
+          "s": 47,
+          "e": 53
         },
         {
-          "w": "this",
-          "s": 73,
-          "e": 77
+          "w": "the",
+          "s": 53,
+          "e": 56
         },
         {
-          "w": "hook",
-          "s": 77,
-          "e": 82
+          "w": "weather",
+          "s": 56,
+          "e": 62
         },
         {
-          "w": "paragraph",
+          "w": "in",
+          "s": 62,
+          "e": 67
+        },
+        {
+          "w": "Paris,",
+          "s": 67,
+          "e": 76
+        },
+        {
+          "w": "and",
           "s": 82,
-          "e": 92
+          "e": 91
         },
         {
-          "w": "with",
-          "s": 92,
-          "e": 104
+          "w": "it",
+          "s": 91,
+          "e": 93
         },
         {
-          "w": "your",
-          "s": 104,
+          "w": "might",
+          "s": 93,
+          "e": 96
+        },
+        {
+          "w": "hand",
+          "s": 96,
+          "e": 103
+        },
+        {
+          "w": "you",
+          "s": 103,
+          "e": 106
+        },
+        {
+          "w": "a",
+          "s": 106,
           "e": 109
         },
         {
-          "w": "real",
+          "w": "confident",
           "s": 109,
-          "e": 116
+          "e": 117
         },
         {
-          "w": "opening",
-          "s": 116,
-          "e": 126
+          "w": "number",
+          "s": 117,
+          "e": 127
         },
         {
-          "w": "narration.",
-          "s": 126,
+          "w": "that",
+          "s": 127,
+          "e": 133
+        },
+        {
+          "w": "is",
+          "s": 133,
           "e": 136
+        },
+        {
+          "w": "completely",
+          "s": 136,
+          "e": 143
+        },
+        {
+          "w": "made",
+          "s": 143,
+          "e": 153
+        },
+        {
+          "w": "up.",
+          "s": 153,
+          "e": 160
+        },
+        {
+          "w": "It",
+          "s": 164,
+          "e": 174
+        },
+        {
+          "w": "has",
+          "s": 174,
+          "e": 177
+        },
+        {
+          "w": "no",
+          "s": 177,
+          "e": 181
+        },
+        {
+          "w": "clock,",
+          "s": 181,
+          "e": 191
+        },
+        {
+          "w": "no",
+          "s": 196,
+          "e": 199
+        },
+        {
+          "w": "forecast,",
+          "s": 199,
+          "e": 212
+        },
+        {
+          "w": "and",
+          "s": 220,
+          "e": 223
+        },
+        {
+          "w": "no",
+          "s": 223,
+          "e": 227
+        },
+        {
+          "w": "way",
+          "s": 227,
+          "e": 230
+        },
+        {
+          "w": "to",
+          "s": 230,
+          "e": 233
+        },
+        {
+          "w": "press",
+          "s": 233,
+          "e": 239
+        },
+        {
+          "w": "a",
+          "s": 239,
+          "e": 242
+        },
+        {
+          "w": "button.",
+          "s": 242,
+          "e": 249
+        },
+        {
+          "w": "Tool",
+          "s": 262,
+          "e": 271
+        },
+        {
+          "w": "calling",
+          "s": 271,
+          "e": 277
+        },
+        {
+          "w": "fixes",
+          "s": 277,
+          "e": 288
+        },
+        {
+          "w": "that.",
+          "s": 288,
+          "e": 298
+        },
+        {
+          "w": "Instead",
+          "s": 304,
+          "e": 317
+        },
+        {
+          "w": "of",
+          "s": 317,
+          "e": 323
+        },
+        {
+          "w": "guessing,",
+          "s": 323,
+          "e": 331
+        },
+        {
+          "w": "the",
+          "s": 337,
+          "e": 344
+        },
+        {
+          "w": "model",
+          "s": 344,
+          "e": 351
+        },
+        {
+          "w": "writes",
+          "s": 351,
+          "e": 357
+        },
+        {
+          "w": "a",
+          "s": 357,
+          "e": 363
+        },
+        {
+          "w": "small",
+          "s": 363,
+          "e": 369
+        },
+        {
+          "w": "structured",
+          "s": 369,
+          "e": 379
+        },
+        {
+          "w": "request.",
+          "s": 379,
+          "e": 391
+        },
+        {
+          "w": "Your",
+          "s": 401,
+          "e": 412
+        },
+        {
+          "w": "code",
+          "s": 412,
+          "e": 419
+        },
+        {
+          "w": "runs",
+          "s": 419,
+          "e": 426
+        },
+        {
+          "w": "the",
+          "s": 426,
+          "e": 432
+        },
+        {
+          "w": "real",
+          "s": 432,
+          "e": 436
+        },
+        {
+          "w": "function,",
+          "s": 436,
+          "e": 446
+        },
+        {
+          "w": "and",
+          "s": 452,
+          "e": 460
+        },
+        {
+          "w": "the",
+          "s": 460,
+          "e": 463
+        },
+        {
+          "w": "result",
+          "s": 463,
+          "e": 468
+        },
+        {
+          "w": "flows",
+          "s": 468,
+          "e": 475
+        },
+        {
+          "w": "back",
+          "s": 475,
+          "e": 485
+        },
+        {
+          "w": "into",
+          "s": 485,
+          "e": 490
+        },
+        {
+          "w": "the",
+          "s": 490,
+          "e": 493
+        },
+        {
+          "w": "conversation.",
+          "s": 493,
+          "e": 502
+        },
+        {
+          "w": "The",
+          "s": 519,
+          "e": 532
+        },
+        {
+          "w": "model",
+          "s": 532,
+          "e": 539
+        },
+        {
+          "w": "never",
+          "s": 539,
+          "e": 545
+        },
+        {
+          "w": "executes",
+          "s": 545,
+          "e": 563
+        },
+        {
+          "w": "anything",
+          "s": 563,
+          "e": 568
+        },
+        {
+          "w": "itself.",
+          "s": 568,
+          "e": 580
+        },
+        {
+          "w": "It",
+          "s": 589,
+          "e": 599
+        },
+        {
+          "w": "only",
+          "s": 599,
+          "e": 604
+        },
+        {
+          "w": "learns",
+          "s": 604,
+          "e": 611
+        },
+        {
+          "w": "to",
+          "s": 611,
+          "e": 616
+        },
+        {
+          "w": "ask",
+          "s": 616,
+          "e": 623
+        },
+        {
+          "w": "in",
+          "s": 623,
+          "e": 628
+        },
+        {
+          "w": "a",
+          "s": 628,
+          "e": 630
+        },
+        {
+          "w": "format",
+          "s": 629,
+          "e": 638
+        },
+        {
+          "w": "your",
+          "s": 638,
+          "e": 644
+        },
+        {
+          "w": "program",
+          "s": 644,
+          "e": 653
+        },
+        {
+          "w": "can",
+          "s": 653,
+          "e": 658
+        },
+        {
+          "w": "trust.",
+          "s": 658,
+          "e": 667
+        },
+        {
+          "w": "Once",
+          "s": 677,
+          "e": 690
+        },
+        {
+          "w": "you",
+          "s": 690,
+          "e": 694
+        },
+        {
+          "w": "see",
+          "s": 694,
+          "e": 698
+        },
+        {
+          "w": "that",
+          "s": 698,
+          "e": 704
+        },
+        {
+          "w": "boundary",
+          "s": 704,
+          "e": 711
+        },
+        {
+          "w": "clearly,",
+          "s": 711,
+          "e": 721
+        },
+        {
+          "w": "you",
+          "s": 728,
+          "e": 733
+        },
+        {
+          "w": "can",
+          "s": 733,
+          "e": 737
+        },
+        {
+          "w": "wire",
+          "s": 737,
+          "e": 743
+        },
+        {
+          "w": "a",
+          "s": 743,
+          "e": 747
+        },
+        {
+          "w": "model",
+          "s": 747,
+          "e": 754
+        },
+        {
+          "w": "to",
+          "s": 754,
+          "e": 759
+        },
+        {
+          "w": "almost",
+          "s": 759,
+          "e": 765
+        },
+        {
+          "w": "anything.",
+          "s": 765,
+          "e": 773
         }
       ]
     },
     {
       "paragraph": 2,
-      "chapterId": "02-main-point",
-      "startFrame": 210,
-      "durationInFrames": 281,
+      "chapterId": "02-mental-model",
+      "startFrame": 848,
+      "durationInFrames": 712,
       "leadFrames": 15,
-      "voiceFrames": 257,
-      "audioFile": "voiceover/002.here-is-the.mp3",
+      "voiceFrames": 688,
+      "audioFile": "voiceover/002.start-with-the.mp3",
       "timingSource": "whisper",
-      "text": "Here is the main point. Split your script into one paragraph per blank line so each paragraph maps to one voiceover clip and one Whisper timing sidecar.",
+      "text": "Start with the mental model. A language model predicts the next token, one piece at a time. On its own, it cannot reach the internet, query your database, or send an email. A tool is simply a capability you describe in the request, like an item on a menu. You give it a name, a short description, and a schema for the arguments it should produce. When the model decides a tool can help, it stops writing ordinary prose and emits a structured call instead.",
       "words": [
         {
-          "w": "Here",
+          "w": "Start",
           "s": 15,
           "e": 25
         },
         {
-          "w": "is",
+          "w": "with",
           "s": 25,
-          "e": 29
+          "e": 30
         },
         {
           "w": "the",
-          "s": 29,
-          "e": 32
+          "s": 30,
+          "e": 33
         },
         {
-          "w": "main",
-          "s": 32,
-          "e": 37
+          "w": "mental",
+          "s": 33,
+          "e": 38
         },
         {
-          "w": "point.",
-          "s": 37,
-          "e": 44
+          "w": "model.",
+          "s": 38,
+          "e": 47
         },
         {
-          "w": "Split",
-          "s": 52,
+          "w": "A",
+          "s": 53,
           "e": 66
         },
         {
-          "w": "your",
+          "w": "language",
           "s": 66,
-          "e": 72
+          "e": 74
         },
         {
-          "w": "script",
-          "s": 72,
-          "e": 82
+          "w": "model",
+          "s": 74,
+          "e": 80
         },
         {
-          "w": "into",
-          "s": 82,
-          "e": 88
-        },
-        {
-          "w": "one",
-          "s": 88,
+          "w": "predicts",
+          "s": 80,
           "e": 95
         },
         {
-          "w": "paragraph",
+          "w": "the",
           "s": 95,
-          "e": 109
+          "e": 97
         },
         {
-          "w": "per",
-          "s": 109,
-          "e": 118
+          "w": "next",
+          "s": 97,
+          "e": 103
         },
         {
-          "w": "blank",
+          "w": "token,",
+          "s": 103,
+          "e": 112
+        },
+        {
+          "w": "one",
           "s": 118,
-          "e": 125
+          "e": 127
         },
         {
-          "w": "line",
-          "s": 125,
-          "e": 134
+          "w": "piece",
+          "s": 127,
+          "e": 133
         },
         {
-          "w": "so",
-          "s": 138,
-          "e": 143
+          "w": "at",
+          "s": 133,
+          "e": 139
         },
         {
-          "w": "each",
-          "s": 143,
+          "w": "a",
+          "s": 139,
+          "e": 141
+        },
+        {
+          "w": "time.",
+          "s": 141,
           "e": 149
         },
         {
-          "w": "paragraph",
-          "s": 149,
-          "e": 162
+          "w": "On",
+          "s": 157,
+          "e": 170
         },
         {
-          "w": "maps",
-          "s": 162,
+          "w": "its",
+          "s": 170,
           "e": 173
         },
         {
-          "w": "to",
+          "w": "own,",
           "s": 173,
-          "e": 181
+          "e": 182
         },
         {
-          "w": "one",
-          "s": 181,
-          "e": 188
+          "w": "it",
+          "s": 184,
+          "e": 187
         },
         {
-          "w": "voiceover",
-          "s": 188,
-          "e": 202
+          "w": "cannot",
+          "s": 187,
+          "e": 193
         },
         {
-          "w": "clip",
-          "s": 202,
-          "e": 209
+          "w": "reach",
+          "s": 193,
+          "e": 200
+        },
+        {
+          "w": "the",
+          "s": 200,
+          "e": 205
+        },
+        {
+          "w": "internet,",
+          "s": 205,
+          "e": 212
+        },
+        {
+          "w": "query",
+          "s": 218,
+          "e": 224
+        },
+        {
+          "w": "your",
+          "s": 224,
+          "e": 230
+        },
+        {
+          "w": "database,",
+          "s": 230,
+          "e": 239
+        },
+        {
+          "w": "or",
+          "s": 247,
+          "e": 251
+        },
+        {
+          "w": "send",
+          "s": 251,
+          "e": 257
+        },
+        {
+          "w": "an",
+          "s": 257,
+          "e": 262
+        },
+        {
+          "w": "email.",
+          "s": 262,
+          "e": 269
+        },
+        {
+          "w": "A",
+          "s": 277,
+          "e": 290
+        },
+        {
+          "w": "tool",
+          "s": 290,
+          "e": 295
+        },
+        {
+          "w": "is",
+          "s": 295,
+          "e": 302
+        },
+        {
+          "w": "simply",
+          "s": 302,
+          "e": 309
+        },
+        {
+          "w": "a",
+          "s": 309,
+          "e": 313
+        },
+        {
+          "w": "capability",
+          "s": 313,
+          "e": 323
+        },
+        {
+          "w": "you",
+          "s": 323,
+          "e": 334
+        },
+        {
+          "w": "describe",
+          "s": 334,
+          "e": 343
+        },
+        {
+          "w": "in",
+          "s": 343,
+          "e": 351
+        },
+        {
+          "w": "the",
+          "s": 351,
+          "e": 353
+        },
+        {
+          "w": "request,",
+          "s": 352,
+          "e": 361
+        },
+        {
+          "w": "like",
+          "s": 369,
+          "e": 376
+        },
+        {
+          "w": "an",
+          "s": 376,
+          "e": 379
+        },
+        {
+          "w": "item",
+          "s": 379,
+          "e": 385
+        },
+        {
+          "w": "on",
+          "s": 385,
+          "e": 389
+        },
+        {
+          "w": "a",
+          "s": 389,
+          "e": 392
+        },
+        {
+          "w": "menu.",
+          "s": 392,
+          "e": 399
+        },
+        {
+          "w": "You",
+          "s": 406,
+          "e": 419
+        },
+        {
+          "w": "give",
+          "s": 419,
+          "e": 424
+        },
+        {
+          "w": "it",
+          "s": 424,
+          "e": 426
+        },
+        {
+          "w": "a",
+          "s": 426,
+          "e": 428
+        },
+        {
+          "w": "name,",
+          "s": 428,
+          "e": 439
+        },
+        {
+          "w": "a",
+          "s": 441,
+          "e": 445
+        },
+        {
+          "w": "short",
+          "s": 445,
+          "e": 451
+        },
+        {
+          "w": "description,",
+          "s": 451,
+          "e": 461
         },
         {
           "w": "and",
-          "s": 209,
-          "e": 222
+          "s": 469,
+          "e": 475
         },
         {
-          "w": "one",
-          "s": 222,
-          "e": 229
+          "w": "a",
+          "s": 475,
+          "e": 477
         },
         {
-          "w": "Whisper",
-          "s": 229,
-          "e": 238
+          "w": "schema",
+          "s": 476,
+          "e": 487
         },
         {
-          "w": "timing",
-          "s": 238,
-          "e": 248
+          "w": "for",
+          "s": 487,
+          "e": 492
         },
         {
-          "w": "sidecar.",
-          "s": 248,
-          "e": 263
+          "w": "the",
+          "s": 492,
+          "e": 495
+        },
+        {
+          "w": "arguments",
+          "s": 495,
+          "e": 505
+        },
+        {
+          "w": "it",
+          "s": 505,
+          "e": 511
+        },
+        {
+          "w": "should",
+          "s": 511,
+          "e": 514
+        },
+        {
+          "w": "produce.",
+          "s": 514,
+          "e": 523
+        },
+        {
+          "w": "When",
+          "s": 535,
+          "e": 548
+        },
+        {
+          "w": "the",
+          "s": 548,
+          "e": 551
+        },
+        {
+          "w": "model",
+          "s": 551,
+          "e": 557
+        },
+        {
+          "w": "decides",
+          "s": 557,
+          "e": 565
+        },
+        {
+          "w": "a",
+          "s": 565,
+          "e": 572
+        },
+        {
+          "w": "tool",
+          "s": 572,
+          "e": 577
+        },
+        {
+          "w": "can",
+          "s": 577,
+          "e": 581
+        },
+        {
+          "w": "help,",
+          "s": 581,
+          "e": 589
+        },
+        {
+          "w": "it",
+          "s": 593,
+          "e": 601
+        },
+        {
+          "w": "stops",
+          "s": 601,
+          "e": 608
+        },
+        {
+          "w": "writing",
+          "s": 608,
+          "e": 617
+        },
+        {
+          "w": "ordinary",
+          "s": 617,
+          "e": 628
+        },
+        {
+          "w": "prose",
+          "s": 628,
+          "e": 641
+        },
+        {
+          "w": "and",
+          "s": 641,
+          "e": 652
+        },
+        {
+          "w": "emits",
+          "s": 652,
+          "e": 659
+        },
+        {
+          "w": "a",
+          "s": 659,
+          "e": 661
+        },
+        {
+          "w": "structured",
+          "s": 661,
+          "e": 669
+        },
+        {
+          "w": "call",
+          "s": 669,
+          "e": 679
+        },
+        {
+          "w": "instead.",
+          "s": 679,
+          "e": 688
         }
       ]
     },
     {
       "paragraph": 3,
-      "chapterId": "03-outro",
-      "startFrame": 509,
+      "chapterId": "02-mental-model",
+      "startFrame": 1560,
+      "durationInFrames": 740,
+      "leadFrames": 15,
+      "voiceFrames": 716,
+      "audioFile": "voiceover/003.that-output-is.mp3",
+      "timingSource": "whisper",
+      "text": "That output is a suggestion, not an action. Your application receives the call, decides whether to honor it, executes the real code, and returns the result. The model never touches your database, your inbox, or your credit card. It only ever sees the schema you shared and the output you choose to send back. This boundary is the whole point. The model proposes, and your program decides. Once that split is clear, every tool calling feature starts to look like the same small pattern.",
+      "words": [
+        {
+          "w": "That",
+          "s": 15,
+          "e": 23
+        },
+        {
+          "w": "output",
+          "s": 23,
+          "e": 31
+        },
+        {
+          "w": "is",
+          "s": 31,
+          "e": 38
+        },
+        {
+          "w": "a",
+          "s": 38,
+          "e": 42
+        },
+        {
+          "w": "suggestion,",
+          "s": 42,
+          "e": 54
+        },
+        {
+          "w": "not",
+          "s": 59,
+          "e": 67
+        },
+        {
+          "w": "an",
+          "s": 67,
+          "e": 70
+        },
+        {
+          "w": "action.",
+          "s": 70,
+          "e": 79
+        },
+        {
+          "w": "Your",
+          "s": 86,
+          "e": 99
+        },
+        {
+          "w": "application",
+          "s": 99,
+          "e": 109
+        },
+        {
+          "w": "receives",
+          "s": 109,
+          "e": 121
+        },
+        {
+          "w": "the",
+          "s": 121,
+          "e": 129
+        },
+        {
+          "w": "call,",
+          "s": 129,
+          "e": 136
+        },
+        {
+          "w": "decides",
+          "s": 141,
+          "e": 150
+        },
+        {
+          "w": "whether",
+          "s": 150,
+          "e": 158
+        },
+        {
+          "w": "to",
+          "s": 158,
+          "e": 162
+        },
+        {
+          "w": "honor",
+          "s": 162,
+          "e": 169
+        },
+        {
+          "w": "it,",
+          "s": 169,
+          "e": 173
+        },
+        {
+          "w": "executes",
+          "s": 177,
+          "e": 196
+        },
+        {
+          "w": "the",
+          "s": 196,
+          "e": 199
+        },
+        {
+          "w": "real",
+          "s": 199,
+          "e": 204
+        },
+        {
+          "w": "code,",
+          "s": 204,
+          "e": 212
+        },
+        {
+          "w": "and",
+          "s": 218,
+          "e": 225
+        },
+        {
+          "w": "returns",
+          "s": 225,
+          "e": 231
+        },
+        {
+          "w": "the",
+          "s": 231,
+          "e": 238
+        },
+        {
+          "w": "result.",
+          "s": 238,
+          "e": 246
+        },
+        {
+          "w": "The",
+          "s": 263,
+          "e": 277
+        },
+        {
+          "w": "model",
+          "s": 277,
+          "e": 284
+        },
+        {
+          "w": "never",
+          "s": 284,
+          "e": 292
+        },
+        {
+          "w": "touches",
+          "s": 292,
+          "e": 302
+        },
+        {
+          "w": "your",
+          "s": 302,
+          "e": 307
+        },
+        {
+          "w": "database,",
+          "s": 307,
+          "e": 316
+        },
+        {
+          "w": "your",
+          "s": 322,
+          "e": 325
+        },
+        {
+          "w": "inbox,",
+          "s": 325,
+          "e": 333
+        },
+        {
+          "w": "or",
+          "s": 340,
+          "e": 343
+        },
+        {
+          "w": "your",
+          "s": 343,
+          "e": 346
+        },
+        {
+          "w": "credit",
+          "s": 346,
+          "e": 352
+        },
+        {
+          "w": "card.",
+          "s": 352,
+          "e": 359
+        },
+        {
+          "w": "It",
+          "s": 363,
+          "e": 372
+        },
+        {
+          "w": "only",
+          "s": 372,
+          "e": 377
+        },
+        {
+          "w": "ever",
+          "s": 377,
+          "e": 383
+        },
+        {
+          "w": "sees",
+          "s": 383,
+          "e": 392
+        },
+        {
+          "w": "the",
+          "s": 392,
+          "e": 397
+        },
+        {
+          "w": "schema",
+          "s": 397,
+          "e": 405
+        },
+        {
+          "w": "you",
+          "s": 405,
+          "e": 410
+        },
+        {
+          "w": "shared",
+          "s": 410,
+          "e": 420
+        },
+        {
+          "w": "and",
+          "s": 420,
+          "e": 425
+        },
+        {
+          "w": "the",
+          "s": 425,
+          "e": 427
+        },
+        {
+          "w": "output",
+          "s": 427,
+          "e": 434
+        },
+        {
+          "w": "you",
+          "s": 434,
+          "e": 440
+        },
+        {
+          "w": "choose",
+          "s": 440,
+          "e": 446
+        },
+        {
+          "w": "to",
+          "s": 446,
+          "e": 451
+        },
+        {
+          "w": "send",
+          "s": 451,
+          "e": 455
+        },
+        {
+          "w": "back.",
+          "s": 455,
+          "e": 462
+        },
+        {
+          "w": "This",
+          "s": 469,
+          "e": 482
+        },
+        {
+          "w": "boundary",
+          "s": 482,
+          "e": 492
+        },
+        {
+          "w": "is",
+          "s": 492,
+          "e": 498
+        },
+        {
+          "w": "the",
+          "s": 498,
+          "e": 500
+        },
+        {
+          "w": "whole",
+          "s": 500,
+          "e": 505
+        },
+        {
+          "w": "point.",
+          "s": 505,
+          "e": 512
+        },
+        {
+          "w": "The",
+          "s": 517,
+          "e": 523
+        },
+        {
+          "w": "model",
+          "s": 523,
+          "e": 529
+        },
+        {
+          "w": "proposes,",
+          "s": 529,
+          "e": 545
+        },
+        {
+          "w": "and",
+          "s": 548,
+          "e": 556
+        },
+        {
+          "w": "your",
+          "s": 556,
+          "e": 559
+        },
+        {
+          "w": "program",
+          "s": 559,
+          "e": 566
+        },
+        {
+          "w": "decides.",
+          "s": 566,
+          "e": 575
+        },
+        {
+          "w": "Once",
+          "s": 588,
+          "e": 602
+        },
+        {
+          "w": "that",
+          "s": 602,
+          "e": 607
+        },
+        {
+          "w": "split",
+          "s": 607,
+          "e": 614
+        },
+        {
+          "w": "is",
+          "s": 614,
+          "e": 618
+        },
+        {
+          "w": "clear,",
+          "s": 618,
+          "e": 625
+        },
+        {
+          "w": "every",
+          "s": 629,
+          "e": 635
+        },
+        {
+          "w": "tool",
+          "s": 635,
+          "e": 643
+        },
+        {
+          "w": "calling",
+          "s": 643,
+          "e": 650
+        },
+        {
+          "w": "feature",
+          "s": 650,
+          "e": 658
+        },
+        {
+          "w": "starts",
+          "s": 658,
+          "e": 669
+        },
+        {
+          "w": "to",
+          "s": 669,
+          "e": 674
+        },
+        {
+          "w": "look",
+          "s": 674,
+          "e": 680
+        },
+        {
+          "w": "like",
+          "s": 680,
+          "e": 684
+        },
+        {
+          "w": "the",
+          "s": 684,
+          "e": 687
+        },
+        {
+          "w": "same",
+          "s": 687,
+          "e": 692
+        },
+        {
+          "w": "small",
+          "s": 692,
+          "e": 700
+        },
+        {
+          "w": "pattern.",
+          "s": 700,
+          "e": 710
+        }
+      ]
+    },
+    {
+      "paragraph": 4,
+      "chapterId": "03-anatomy",
+      "startFrame": 2318,
+      "durationInFrames": 933,
+      "leadFrames": 15,
+      "voiceFrames": 909,
+      "audioFile": "voiceover/004.now-open-the.mp3",
+      "timingSource": "whisper",
+      "text": "Now open the tool definition itself. Every major provider asks for the same core pieces. First, a clear name, like get weather for a city. Next, a description that tells the model when to use it, and when not to. Then the parameters, written as JSON Schema: an object with typed properties, a list of required fields, and fixed choices called enums. Mark additional properties as not allowed, and turn on strict mode when the provider supports it. That schema is the contract your code will later validate against.",
+      "words": [
+        {
+          "w": "Now",
+          "s": 15,
+          "e": 25
+        },
+        {
+          "w": "open",
+          "s": 25,
+          "e": 35
+        },
+        {
+          "w": "the",
+          "s": 35,
+          "e": 41
+        },
+        {
+          "w": "tool",
+          "s": 41,
+          "e": 47
+        },
+        {
+          "w": "definition",
+          "s": 47,
+          "e": 58
+        },
+        {
+          "w": "itself.",
+          "s": 58,
+          "e": 69
+        },
+        {
+          "w": "Every",
+          "s": 86,
+          "e": 103
+        },
+        {
+          "w": "major",
+          "s": 103,
+          "e": 112
+        },
+        {
+          "w": "provider",
+          "s": 112,
+          "e": 122
+        },
+        {
+          "w": "asks",
+          "s": 122,
+          "e": 137
+        },
+        {
+          "w": "for",
+          "s": 137,
+          "e": 146
+        },
+        {
+          "w": "the",
+          "s": 146,
+          "e": 149
+        },
+        {
+          "w": "same",
+          "s": 149,
+          "e": 155
+        },
+        {
+          "w": "core",
+          "s": 155,
+          "e": 163
+        },
+        {
+          "w": "pieces.",
+          "s": 163,
+          "e": 173
+        },
+        {
+          "w": "First,",
+          "s": 187,
+          "e": 203
+        },
+        {
+          "w": "a",
+          "s": 211,
+          "e": 215
+        },
+        {
+          "w": "clear",
+          "s": 215,
+          "e": 221
+        },
+        {
+          "w": "name,",
+          "s": 221,
+          "e": 230
+        },
+        {
+          "w": "like",
+          "s": 235,
+          "e": 243
+        },
+        {
+          "w": "get",
+          "s": 243,
+          "e": 249
+        },
+        {
+          "w": "weather",
+          "s": 249,
+          "e": 263
+        },
+        {
+          "w": "for",
+          "s": 263,
+          "e": 269
+        },
+        {
+          "w": "a",
+          "s": 269,
+          "e": 271
+        },
+        {
+          "w": "city.",
+          "s": 271,
+          "e": 278
+        },
+        {
+          "w": "Next,",
+          "s": 286,
+          "e": 303
+        },
+        {
+          "w": "a",
+          "s": 311,
+          "e": 315
+        },
+        {
+          "w": "description",
+          "s": 315,
+          "e": 325
+        },
+        {
+          "w": "that",
+          "s": 325,
+          "e": 334
+        },
+        {
+          "w": "tells",
+          "s": 334,
+          "e": 341
+        },
+        {
+          "w": "the",
+          "s": 341,
+          "e": 346
+        },
+        {
+          "w": "model",
+          "s": 346,
+          "e": 353
+        },
+        {
+          "w": "when",
+          "s": 353,
+          "e": 359
+        },
+        {
+          "w": "to",
+          "s": 359,
+          "e": 363
+        },
+        {
+          "w": "use",
+          "s": 363,
+          "e": 370
+        },
+        {
+          "w": "it,",
+          "s": 370,
+          "e": 376
+        },
+        {
+          "w": "and",
+          "s": 376,
+          "e": 381
+        },
+        {
+          "w": "when",
+          "s": 381,
+          "e": 386
+        },
+        {
+          "w": "not",
+          "s": 386,
+          "e": 392
+        },
+        {
+          "w": "to.",
+          "s": 392,
+          "e": 398
+        },
+        {
+          "w": "Then",
+          "s": 407,
+          "e": 424
+        },
+        {
+          "w": "the",
+          "s": 424,
+          "e": 428
+        },
+        {
+          "w": "parameters,",
+          "s": 428,
+          "e": 442
+        },
+        {
+          "w": "written",
+          "s": 447,
+          "e": 454
+        },
+        {
+          "w": "as",
+          "s": 454,
+          "e": 462
+        },
+        {
+          "w": "JSON",
+          "s": 462,
+          "e": 473
+        },
+        {
+          "w": "Schema:",
+          "s": 473,
+          "e": 485
+        },
+        {
+          "w": "an",
+          "s": 493,
+          "e": 503
+        },
+        {
+          "w": "object",
+          "s": 503,
+          "e": 514
+        },
+        {
+          "w": "with",
+          "s": 514,
+          "e": 522
+        },
+        {
+          "w": "typed",
+          "s": 522,
+          "e": 530
+        },
+        {
+          "w": "properties,",
+          "s": 530,
+          "e": 544
+        },
+        {
+          "w": "a",
+          "s": 553,
+          "e": 556
+        },
+        {
+          "w": "list",
+          "s": 556,
+          "e": 565
+        },
+        {
+          "w": "of",
+          "s": 565,
+          "e": 568
+        },
+        {
+          "w": "required",
+          "s": 568,
+          "e": 574
+        },
+        {
+          "w": "fields,",
+          "s": 574,
+          "e": 590
+        },
+        {
+          "w": "and",
+          "s": 595,
+          "e": 605
+        },
+        {
+          "w": "fixed",
+          "s": 605,
+          "e": 612
+        },
+        {
+          "w": "choices",
+          "s": 612,
+          "e": 622
+        },
+        {
+          "w": "called",
+          "s": 622,
+          "e": 633
+        },
+        {
+          "w": "enums.",
+          "s": 633,
+          "e": 646
+        },
+        {
+          "w": "Mark",
+          "s": 658,
+          "e": 675
+        },
+        {
+          "w": "additional",
+          "s": 675,
+          "e": 685
+        },
+        {
+          "w": "properties",
+          "s": 685,
+          "e": 702
+        },
+        {
+          "w": "as",
+          "s": 702,
+          "e": 714
+        },
+        {
+          "w": "not",
+          "s": 714,
+          "e": 718
+        },
+        {
+          "w": "allowed,",
+          "s": 718,
+          "e": 728
+        },
+        {
+          "w": "and",
+          "s": 728,
+          "e": 737
+        },
+        {
+          "w": "turn",
+          "s": 737,
+          "e": 745
+        },
+        {
+          "w": "on",
+          "s": 745,
+          "e": 750
+        },
+        {
+          "w": "strict",
+          "s": 750,
+          "e": 757
+        },
+        {
+          "w": "mode",
+          "s": 757,
+          "e": 766
+        },
+        {
+          "w": "when",
+          "s": 766,
+          "e": 773
+        },
+        {
+          "w": "the",
+          "s": 773,
+          "e": 776
+        },
+        {
+          "w": "provider",
+          "s": 776,
+          "e": 784
+        },
+        {
+          "w": "supports",
+          "s": 784,
+          "e": 794
+        },
+        {
+          "w": "it.",
+          "s": 794,
+          "e": 803
+        },
+        {
+          "w": "That",
+          "s": 803,
+          "e": 830
+        },
+        {
+          "w": "schema",
+          "s": 830,
+          "e": 843
+        },
+        {
+          "w": "is",
+          "s": 843,
+          "e": 850
+        },
+        {
+          "w": "the",
+          "s": 850,
+          "e": 854
+        },
+        {
+          "w": "contract",
+          "s": 854,
+          "e": 865
+        },
+        {
+          "w": "your",
+          "s": 865,
+          "e": 872
+        },
+        {
+          "w": "code",
+          "s": 872,
+          "e": 881
+        },
+        {
+          "w": "will",
+          "s": 881,
+          "e": 885
+        },
+        {
+          "w": "later",
+          "s": 885,
+          "e": 890
+        },
+        {
+          "w": "validate",
+          "s": 890,
+          "e": 901
+        },
+        {
+          "w": "against.",
+          "s": 901,
+          "e": 910
+        }
+      ]
+    },
+    {
+      "paragraph": 5,
+      "chapterId": "03-anatomy",
+      "startFrame": 3251,
+      "durationInFrames": 967,
+      "leadFrames": 15,
+      "voiceFrames": 943,
+      "audioFile": "voiceover/005.when-the-model.mp3",
+      "timingSource": "whisper",
+      "text": "When the model picks this tool, the response contains a structured call, not prose: the tool name, a call identifier, and a JSON object of arguments. Here is the subtle part. Those values are generated tokens. They can be malformed, incomplete, or confidently wrong, so your code validates them before running anything. On the way back, you attach the matching identifier to the tool output, which tells the model exactly which request it belongs to. If validation fails, do not crash. Return a clear error message as the result, so the model can fix the call on the next turn.",
+      "words": [
+        {
+          "w": "When",
+          "s": 15,
+          "e": 23
+        },
+        {
+          "w": "the",
+          "s": 23,
+          "e": 26
+        },
+        {
+          "w": "model",
+          "s": 26,
+          "e": 32
+        },
+        {
+          "w": "picks",
+          "s": 32,
+          "e": 38
+        },
+        {
+          "w": "this",
+          "s": 38,
+          "e": 45
+        },
+        {
+          "w": "tool,",
+          "s": 45,
+          "e": 54
+        },
+        {
+          "w": "the",
+          "s": 59,
+          "e": 69
+        },
+        {
+          "w": "response",
+          "s": 69,
+          "e": 76
+        },
+        {
+          "w": "contains",
+          "s": 76,
+          "e": 86
+        },
+        {
+          "w": "a",
+          "s": 86,
+          "e": 96
+        },
+        {
+          "w": "structured",
+          "s": 96,
+          "e": 103
+        },
+        {
+          "w": "call,",
+          "s": 103,
+          "e": 114
+        },
+        {
+          "w": "not",
+          "s": 118,
+          "e": 125
+        },
+        {
+          "w": "prose:",
+          "s": 125,
+          "e": 136
+        },
+        {
+          "w": "the",
+          "s": 143,
+          "e": 151
+        },
+        {
+          "w": "tool",
+          "s": 151,
+          "e": 157
+        },
+        {
+          "w": "name,",
+          "s": 157,
+          "e": 164
+        },
+        {
+          "w": "a",
+          "s": 169,
+          "e": 175
+        },
+        {
+          "w": "call",
+          "s": 175,
+          "e": 179
+        },
+        {
+          "w": "identifier,",
+          "s": 179,
+          "e": 190
+        },
+        {
+          "w": "and",
+          "s": 200,
+          "e": 211
+        },
+        {
+          "w": "a",
+          "s": 211,
+          "e": 213
+        },
+        {
+          "w": "JSON",
+          "s": 213,
+          "e": 220
+        },
+        {
+          "w": "object",
+          "s": 220,
+          "e": 230
+        },
+        {
+          "w": "of",
+          "s": 230,
+          "e": 235
+        },
+        {
+          "w": "arguments.",
+          "s": 235,
+          "e": 244
+        },
+        {
+          "w": "Here",
+          "s": 256,
+          "e": 270
+        },
+        {
+          "w": "is",
+          "s": 270,
+          "e": 276
+        },
+        {
+          "w": "the",
+          "s": 276,
+          "e": 280
+        },
+        {
+          "w": "subtle",
+          "s": 280,
+          "e": 286
+        },
+        {
+          "w": "part.",
+          "s": 286,
+          "e": 292
+        },
+        {
+          "w": "Those",
+          "s": 305,
+          "e": 317
+        },
+        {
+          "w": "values",
+          "s": 317,
+          "e": 329
+        },
+        {
+          "w": "are",
+          "s": 329,
+          "e": 335
+        },
+        {
+          "w": "generated",
+          "s": 335,
+          "e": 344
+        },
+        {
+          "w": "tokens.",
+          "s": 344,
+          "e": 355
+        },
+        {
+          "w": "They",
+          "s": 365,
+          "e": 374
+        },
+        {
+          "w": "can",
+          "s": 374,
+          "e": 377
+        },
+        {
+          "w": "be",
+          "s": 377,
+          "e": 382
+        },
+        {
+          "w": "malformed,",
+          "s": 382,
+          "e": 396
+        },
+        {
+          "w": "incomplete,",
+          "s": 403,
+          "e": 411
+        },
+        {
+          "w": "or",
+          "s": 422,
+          "e": 427
+        },
+        {
+          "w": "confidently",
+          "s": 427,
+          "e": 436
+        },
+        {
+          "w": "wrong,",
+          "s": 436,
+          "e": 448
+        },
+        {
+          "w": "so",
+          "s": 452,
+          "e": 458
+        },
+        {
+          "w": "your",
+          "s": 458,
+          "e": 462
+        },
+        {
+          "w": "code",
+          "s": 462,
+          "e": 469
+        },
+        {
+          "w": "validates",
+          "s": 469,
+          "e": 485
+        },
+        {
+          "w": "them",
+          "s": 485,
+          "e": 489
+        },
+        {
+          "w": "before",
+          "s": 489,
+          "e": 496
+        },
+        {
+          "w": "running",
+          "s": 496,
+          "e": 503
+        },
+        {
+          "w": "anything.",
+          "s": 503,
+          "e": 513
+        },
+        {
+          "w": "On",
+          "s": 571,
+          "e": 585
+        },
+        {
+          "w": "the",
+          "s": 585,
+          "e": 589
+        },
+        {
+          "w": "way",
+          "s": 589,
+          "e": 592
+        },
+        {
+          "w": "back,",
+          "s": 592,
+          "e": 601
+        },
+        {
+          "w": "you",
+          "s": 604,
+          "e": 607
+        },
+        {
+          "w": "attach",
+          "s": 607,
+          "e": 614
+        },
+        {
+          "w": "the",
+          "s": 614,
+          "e": 620
+        },
+        {
+          "w": "matching",
+          "s": 620,
+          "e": 628
+        },
+        {
+          "w": "identifier",
+          "s": 628,
+          "e": 638
+        },
+        {
+          "w": "to",
+          "s": 638,
+          "e": 647
+        },
+        {
+          "w": "the",
+          "s": 647,
+          "e": 650
+        },
+        {
+          "w": "tool",
+          "s": 650,
+          "e": 655
+        },
+        {
+          "w": "output,",
+          "s": 655,
+          "e": 664
+        },
+        {
+          "w": "which",
+          "s": 670,
+          "e": 680
+        },
+        {
+          "w": "tells",
+          "s": 680,
+          "e": 686
+        },
+        {
+          "w": "the",
+          "s": 686,
+          "e": 691
+        },
+        {
+          "w": "model",
+          "s": 691,
+          "e": 698
+        },
+        {
+          "w": "exactly",
+          "s": 698,
+          "e": 708
+        },
+        {
+          "w": "which",
+          "s": 708,
+          "e": 718
+        },
+        {
+          "w": "request",
+          "s": 718,
+          "e": 726
+        },
+        {
+          "w": "it",
+          "s": 726,
+          "e": 731
+        },
+        {
+          "w": "belongs",
+          "s": 731,
+          "e": 737
+        },
+        {
+          "w": "to.",
+          "s": 737,
+          "e": 744
+        },
+        {
+          "w": "If",
+          "s": 751,
+          "e": 765
+        },
+        {
+          "w": "validation",
+          "s": 765,
+          "e": 773
+        },
+        {
+          "w": "fails,",
+          "s": 773,
+          "e": 787
+        },
+        {
+          "w": "do",
+          "s": 796,
+          "e": 802
+        },
+        {
+          "w": "not",
+          "s": 802,
+          "e": 807
+        },
+        {
+          "w": "crash.",
+          "s": 807,
+          "e": 815
+        },
+        {
+          "w": "Return",
+          "s": 826,
+          "e": 838
+        },
+        {
+          "w": "a",
+          "s": 838,
+          "e": 844
+        },
+        {
+          "w": "clear",
+          "s": 844,
+          "e": 848
+        },
+        {
+          "w": "error",
+          "s": 848,
+          "e": 856
+        },
+        {
+          "w": "message",
+          "s": 856,
+          "e": 865
+        },
+        {
+          "w": "as",
+          "s": 865,
+          "e": 872
+        },
+        {
+          "w": "the",
+          "s": 872,
+          "e": 875
+        },
+        {
+          "w": "result,",
+          "s": 875,
+          "e": 884
+        },
+        {
+          "w": "so",
+          "s": 887,
+          "e": 894
+        },
+        {
+          "w": "the",
+          "s": 894,
+          "e": 898
+        },
+        {
+          "w": "model",
+          "s": 898,
+          "e": 904
+        },
+        {
+          "w": "can",
+          "s": 904,
+          "e": 908
+        },
+        {
+          "w": "fix",
+          "s": 908,
+          "e": 915
+        },
+        {
+          "w": "the",
+          "s": 915,
+          "e": 919
+        },
+        {
+          "w": "call",
+          "s": 919,
+          "e": 925
+        },
+        {
+          "w": "on",
+          "s": 925,
+          "e": 931
+        },
+        {
+          "w": "the",
+          "s": 931,
+          "e": 933
+        },
+        {
+          "w": "next",
+          "s": 932,
+          "e": 938
+        },
+        {
+          "w": "turn.",
+          "s": 938,
+          "e": 944
+        }
+      ]
+    },
+    {
+      "paragraph": 6,
+      "chapterId": "04-agentic-loop",
+      "startFrame": 4236,
+      "durationInFrames": 964,
+      "leadFrames": 15,
+      "voiceFrames": 940,
+      "audioFile": "voiceover/006.now-put-the.mp3",
+      "timingSource": "whisper",
+      "text": "Now put the pieces in motion. The loop has five beats. First, send your prompt together with the tool list. Second, receive a tool call, or several at once. Third, run your code and collect each output. Fourth, send those outputs back, tied to their call identifiers. Fifth, receive either a final answer or another round of tool requests. Every major provider follows this shape. Anthropic stops with a tool use reason and expects tool results on the next turn. OpenAI lays out the identical sequence. Gemini calls it function calling, and the rhythm matches.",
+      "words": [
+        {
+          "w": "Now",
+          "s": 15,
+          "e": 25
+        },
+        {
+          "w": "put",
+          "s": 25,
+          "e": 28
+        },
+        {
+          "w": "the",
+          "s": 28,
+          "e": 32
+        },
+        {
+          "w": "pieces",
+          "s": 32,
+          "e": 38
+        },
+        {
+          "w": "in",
+          "s": 38,
+          "e": 44
+        },
+        {
+          "w": "motion.",
+          "s": 44,
+          "e": 52
+        },
+        {
+          "w": "The",
+          "s": 60,
+          "e": 68
+        },
+        {
+          "w": "loop",
+          "s": 68,
+          "e": 74
+        },
+        {
+          "w": "has",
+          "s": 74,
+          "e": 78
+        },
+        {
+          "w": "five",
+          "s": 78,
+          "e": 87
+        },
+        {
+          "w": "beats.",
+          "s": 87,
+          "e": 96
+        },
+        {
+          "w": "First,",
+          "s": 106,
+          "e": 117
+        },
+        {
+          "w": "send",
+          "s": 123,
+          "e": 131
+        },
+        {
+          "w": "your",
+          "s": 131,
+          "e": 135
+        },
+        {
+          "w": "prompt",
+          "s": 135,
+          "e": 142
+        },
+        {
+          "w": "together",
+          "s": 142,
+          "e": 149
+        },
+        {
+          "w": "with",
+          "s": 149,
+          "e": 157
+        },
+        {
+          "w": "the",
+          "s": 157,
+          "e": 161
+        },
+        {
+          "w": "tool",
+          "s": 161,
+          "e": 166
+        },
+        {
+          "w": "list.",
+          "s": 166,
+          "e": 172
+        },
+        {
+          "w": "Second,",
+          "s": 182,
+          "e": 198
+        },
+        {
+          "w": "receive",
+          "s": 205,
+          "e": 217
+        },
+        {
+          "w": "a",
+          "s": 217,
+          "e": 223
+        },
+        {
+          "w": "tool",
+          "s": 223,
+          "e": 228
+        },
+        {
+          "w": "call,",
+          "s": 228,
+          "e": 236
+        },
+        {
+          "w": "or",
+          "s": 236,
+          "e": 247
+        },
+        {
+          "w": "several",
+          "s": 247,
+          "e": 256
+        },
+        {
+          "w": "at",
+          "s": 256,
+          "e": 260
+        },
+        {
+          "w": "once.",
+          "s": 260,
+          "e": 267
+        },
+        {
+          "w": "Third,",
+          "s": 274,
+          "e": 286
+        },
+        {
+          "w": "run",
+          "s": 293,
+          "e": 302
+        },
+        {
+          "w": "your",
+          "s": 302,
+          "e": 307
+        },
+        {
+          "w": "code",
+          "s": 307,
+          "e": 316
+        },
+        {
+          "w": "and",
+          "s": 316,
+          "e": 320
+        },
+        {
+          "w": "collect",
+          "s": 320,
+          "e": 327
+        },
+        {
+          "w": "each",
+          "s": 327,
+          "e": 333
+        },
+        {
+          "w": "output.",
+          "s": 333,
+          "e": 342
+        },
+        {
+          "w": "Fourth,",
+          "s": 352,
+          "e": 367
+        },
+        {
+          "w": "send",
+          "s": 372,
+          "e": 382
+        },
+        {
+          "w": "those",
+          "s": 382,
+          "e": 388
+        },
+        {
+          "w": "outputs",
+          "s": 388,
+          "e": 397
+        },
+        {
+          "w": "back,",
+          "s": 397,
+          "e": 407
+        },
+        {
+          "w": "tied",
+          "s": 412,
+          "e": 419
+        },
+        {
+          "w": "to",
+          "s": 419,
+          "e": 424
+        },
+        {
+          "w": "their",
+          "s": 424,
+          "e": 427
+        },
+        {
+          "w": "call",
+          "s": 427,
+          "e": 432
+        },
+        {
+          "w": "identifiers.",
+          "s": 432,
+          "e": 448
+        },
+        {
+          "w": "Fifth,",
+          "s": 463,
+          "e": 478
+        },
+        {
+          "w": "receive",
+          "s": 483,
+          "e": 495
+        },
+        {
+          "w": "either",
+          "s": 495,
+          "e": 505
+        },
+        {
+          "w": "a",
+          "s": 505,
+          "e": 509
+        },
+        {
+          "w": "final",
+          "s": 509,
+          "e": 516
+        },
+        {
+          "w": "answer",
+          "s": 516,
+          "e": 526
+        },
+        {
+          "w": "or",
+          "s": 526,
+          "e": 535
+        },
+        {
+          "w": "another",
+          "s": 535,
+          "e": 541
+        },
+        {
+          "w": "round",
+          "s": 541,
+          "e": 550
+        },
+        {
+          "w": "of",
+          "s": 550,
+          "e": 555
+        },
+        {
+          "w": "tool",
+          "s": 555,
+          "e": 559
+        },
+        {
+          "w": "requests.",
+          "s": 559,
+          "e": 569
+        },
+        {
+          "w": "Every",
+          "s": 584,
+          "e": 600
+        },
+        {
+          "w": "major",
+          "s": 600,
+          "e": 607
+        },
+        {
+          "w": "provider",
+          "s": 607,
+          "e": 616
+        },
+        {
+          "w": "follows",
+          "s": 616,
+          "e": 630
+        },
+        {
+          "w": "this",
+          "s": 630,
+          "e": 637
+        },
+        {
+          "w": "shape.",
+          "s": 637,
+          "e": 645
+        },
+        {
+          "w": "Anthropic",
+          "s": 658,
+          "e": 674
+        },
+        {
+          "w": "stops",
+          "s": 674,
+          "e": 680
+        },
+        {
+          "w": "with",
+          "s": 680,
+          "e": 689
+        },
+        {
+          "w": "a",
+          "s": 689,
+          "e": 691
+        },
+        {
+          "w": "tool",
+          "s": 691,
+          "e": 698
+        },
+        {
+          "w": "use",
+          "s": 698,
+          "e": 704
+        },
+        {
+          "w": "reason",
+          "s": 704,
+          "e": 713
+        },
+        {
+          "w": "and",
+          "s": 713,
+          "e": 722
+        },
+        {
+          "w": "expects",
+          "s": 722,
+          "e": 730
+        },
+        {
+          "w": "tool",
+          "s": 730,
+          "e": 738
+        },
+        {
+          "w": "results",
+          "s": 738,
+          "e": 749
+        },
+        {
+          "w": "on",
+          "s": 749,
+          "e": 755
+        },
+        {
+          "w": "the",
+          "s": 755,
+          "e": 757
+        },
+        {
+          "w": "next",
+          "s": 757,
+          "e": 762
+        },
+        {
+          "w": "turn.",
+          "s": 762,
+          "e": 769
+        },
+        {
+          "w": "OpenAI",
+          "s": 782,
+          "e": 798
+        },
+        {
+          "w": "lays",
+          "s": 798,
+          "e": 809
+        },
+        {
+          "w": "out",
+          "s": 809,
+          "e": 817
+        },
+        {
+          "w": "the",
+          "s": 817,
+          "e": 820
+        },
+        {
+          "w": "identical",
+          "s": 820,
+          "e": 829
+        },
+        {
+          "w": "sequence.",
+          "s": 829,
+          "e": 842
+        },
+        {
+          "w": "Gemini",
+          "s": 863,
+          "e": 878
+        },
+        {
+          "w": "calls",
+          "s": 878,
+          "e": 884
+        },
+        {
+          "w": "it",
+          "s": 884,
+          "e": 890
+        },
+        {
+          "w": "function",
+          "s": 890,
+          "e": 898
+        },
+        {
+          "w": "calling,",
+          "s": 898,
+          "e": 908
+        },
+        {
+          "w": "and",
+          "s": 908,
+          "e": 920
+        },
+        {
+          "w": "the",
+          "s": 920,
+          "e": 924
+        },
+        {
+          "w": "rhythm",
+          "s": 924,
+          "e": 930
+        },
+        {
+          "w": "matches.",
+          "s": 930,
+          "e": 938
+        }
+      ]
+    },
+    {
+      "paragraph": 7,
+      "chapterId": "04-agentic-loop",
+      "startFrame": 5200,
+      "durationInFrames": 965,
+      "leadFrames": 15,
+      "voiceFrames": 941,
+      "audioFile": "voiceover/007.a-loop-that.mp3",
+      "timingSource": "whisper",
+      "text": "A loop that can call tools repeatedly can also run away from you. So treat it like any other production dependency. Cap the number of rounds and the total time for a task, and put a timeout on every individual tool call. Validate arguments before execution, and return failures as structured tool results instead of throwing uncaught exceptions. Keep the full conversation, including the assistant tool call and your result, so the model always sees what happened. And notice that one response may request several calls in parallel. You can run them together, as long as each result carries its own identifier.",
+      "words": [
+        {
+          "w": "A",
+          "s": 15,
+          "e": 23
+        },
+        {
+          "w": "loop",
+          "s": 23,
+          "e": 30
+        },
+        {
+          "w": "that",
+          "s": 30,
+          "e": 35
+        },
+        {
+          "w": "can",
+          "s": 35,
+          "e": 38
+        },
+        {
+          "w": "call",
+          "s": 38,
+          "e": 46
+        },
+        {
+          "w": "tools",
+          "s": 46,
+          "e": 52
+        },
+        {
+          "w": "repeatedly",
+          "s": 52,
+          "e": 68
+        },
+        {
+          "w": "can",
+          "s": 68,
+          "e": 79
+        },
+        {
+          "w": "also",
+          "s": 79,
+          "e": 88
+        },
+        {
+          "w": "run",
+          "s": 88,
+          "e": 94
+        },
+        {
+          "w": "away",
+          "s": 94,
+          "e": 100
+        },
+        {
+          "w": "from",
+          "s": 100,
+          "e": 107
+        },
+        {
+          "w": "you.",
+          "s": 107,
+          "e": 112
+        },
+        {
+          "w": "So",
+          "s": 116,
+          "e": 125
+        },
+        {
+          "w": "treat",
+          "s": 125,
+          "e": 134
+        },
+        {
+          "w": "it",
+          "s": 134,
+          "e": 140
+        },
+        {
+          "w": "like",
+          "s": 140,
+          "e": 144
+        },
+        {
+          "w": "any",
+          "s": 144,
+          "e": 150
+        },
+        {
+          "w": "other",
+          "s": 150,
+          "e": 157
+        },
+        {
+          "w": "production",
+          "s": 157,
+          "e": 165
+        },
+        {
+          "w": "dependency.",
+          "s": 165,
+          "e": 178
+        },
+        {
+          "w": "Cap",
+          "s": 193,
+          "e": 202
+        },
+        {
+          "w": "the",
+          "s": 202,
+          "e": 208
+        },
+        {
+          "w": "number",
+          "s": 208,
+          "e": 214
+        },
+        {
+          "w": "of",
+          "s": 214,
+          "e": 220
+        },
+        {
+          "w": "rounds",
+          "s": 220,
+          "e": 230
+        },
+        {
+          "w": "and",
+          "s": 230,
+          "e": 236
+        },
+        {
+          "w": "the",
+          "s": 236,
+          "e": 239
+        },
+        {
+          "w": "total",
+          "s": 239,
+          "e": 245
+        },
+        {
+          "w": "time",
+          "s": 245,
+          "e": 252
+        },
+        {
+          "w": "for",
+          "s": 252,
+          "e": 259
+        },
+        {
+          "w": "a",
+          "s": 259,
+          "e": 262
+        },
+        {
+          "w": "task,",
+          "s": 262,
+          "e": 272
+        },
+        {
+          "w": "and",
+          "s": 277,
+          "e": 284
+        },
+        {
+          "w": "put",
+          "s": 284,
+          "e": 289
+        },
+        {
+          "w": "a",
+          "s": 289,
+          "e": 293
+        },
+        {
+          "w": "timeout",
+          "s": 293,
+          "e": 304
+        },
+        {
+          "w": "on",
+          "s": 304,
+          "e": 309
+        },
+        {
+          "w": "every",
+          "s": 309,
+          "e": 316
+        },
+        {
+          "w": "individual",
+          "s": 316,
+          "e": 329
+        },
+        {
+          "w": "tool",
+          "s": 329,
+          "e": 337
+        },
+        {
+          "w": "call.",
+          "s": 337,
+          "e": 345
+        },
+        {
+          "w": "Validate",
+          "s": 363,
+          "e": 379
+        },
+        {
+          "w": "arguments",
+          "s": 379,
+          "e": 387
+        },
+        {
+          "w": "before",
+          "s": 387,
+          "e": 397
+        },
+        {
+          "w": "execution,",
+          "s": 397,
+          "e": 412
+        },
+        {
+          "w": "and",
+          "s": 422,
+          "e": 431
+        },
+        {
+          "w": "return",
+          "s": 431,
+          "e": 437
+        },
+        {
+          "w": "failures",
+          "s": 437,
+          "e": 454
+        },
+        {
+          "w": "as",
+          "s": 454,
+          "e": 461
+        },
+        {
+          "w": "structured",
+          "s": 461,
+          "e": 471
+        },
+        {
+          "w": "tool",
+          "s": 471,
+          "e": 479
+        },
+        {
+          "w": "results",
+          "s": 479,
+          "e": 492
+        },
+        {
+          "w": "instead",
+          "s": 492,
+          "e": 499
+        },
+        {
+          "w": "of",
+          "s": 499,
+          "e": 508
+        },
+        {
+          "w": "throwing",
+          "s": 508,
+          "e": 515
+        },
+        {
+          "w": "uncaught",
+          "s": 515,
+          "e": 529
+        },
+        {
+          "w": "exceptions.",
+          "s": 529,
+          "e": 538
+        },
+        {
+          "w": "Keep",
+          "s": 559,
+          "e": 570
+        },
+        {
+          "w": "the",
+          "s": 570,
+          "e": 576
+        },
+        {
+          "w": "full",
+          "s": 576,
+          "e": 580
+        },
+        {
+          "w": "conversation,",
+          "s": 580,
+          "e": 595
+        },
+        {
+          "w": "including",
+          "s": 604,
+          "e": 615
+        },
+        {
+          "w": "the",
+          "s": 615,
+          "e": 623
+        },
+        {
+          "w": "assistant",
+          "s": 623,
+          "e": 630
+        },
+        {
+          "w": "tool",
+          "s": 630,
+          "e": 639
+        },
+        {
+          "w": "call",
+          "s": 639,
+          "e": 647
+        },
+        {
+          "w": "and",
+          "s": 647,
+          "e": 655
+        },
+        {
+          "w": "your",
+          "s": 655,
+          "e": 659
+        },
+        {
+          "w": "result,",
+          "s": 659,
+          "e": 668
+        },
+        {
+          "w": "so",
+          "s": 673,
+          "e": 679
+        },
+        {
+          "w": "the",
+          "s": 679,
+          "e": 683
+        },
+        {
+          "w": "model",
+          "s": 683,
+          "e": 691
+        },
+        {
+          "w": "always",
+          "s": 691,
+          "e": 699
+        },
+        {
+          "w": "sees",
+          "s": 699,
+          "e": 707
+        },
+        {
+          "w": "what",
+          "s": 707,
+          "e": 712
+        },
+        {
+          "w": "happened.",
+          "s": 712,
+          "e": 722
+        },
+        {
+          "w": "And",
+          "s": 734,
+          "e": 749
+        },
+        {
+          "w": "notice",
+          "s": 749,
+          "e": 757
+        },
+        {
+          "w": "that",
+          "s": 757,
+          "e": 762
+        },
+        {
+          "w": "one",
+          "s": 762,
+          "e": 767
+        },
+        {
+          "w": "response",
+          "s": 767,
+          "e": 777
+        },
+        {
+          "w": "may",
+          "s": 777,
+          "e": 788
+        },
+        {
+          "w": "request",
+          "s": 788,
+          "e": 797
+        },
+        {
+          "w": "several",
+          "s": 797,
+          "e": 809
+        },
+        {
+          "w": "calls",
+          "s": 809,
+          "e": 818
+        },
+        {
+          "w": "in",
+          "s": 818,
+          "e": 823
+        },
+        {
+          "w": "parallel.",
+          "s": 823,
+          "e": 832
+        },
+        {
+          "w": "You",
+          "s": 832,
+          "e": 849
+        },
+        {
+          "w": "can",
+          "s": 849,
+          "e": 854
+        },
+        {
+          "w": "run",
+          "s": 854,
+          "e": 860
+        },
+        {
+          "w": "them",
+          "s": 860,
+          "e": 863
+        },
+        {
+          "w": "together,",
+          "s": 863,
+          "e": 870
+        },
+        {
+          "w": "as",
+          "s": 870,
+          "e": 884
+        },
+        {
+          "w": "long",
+          "s": 884,
+          "e": 889
+        },
+        {
+          "w": "as",
+          "s": 889,
+          "e": 894
+        },
+        {
+          "w": "each",
+          "s": 894,
+          "e": 899
+        },
+        {
+          "w": "result",
+          "s": 899,
+          "e": 907
+        },
+        {
+          "w": "carries",
+          "s": 907,
+          "e": 917
+        },
+        {
+          "w": "its",
+          "s": 917,
+          "e": 923
+        },
+        {
+          "w": "own",
+          "s": 923,
+          "e": 927
+        },
+        {
+          "w": "identifier.",
+          "s": 927,
+          "e": 935
+        }
+      ]
+    },
+    {
+      "paragraph": 8,
+      "chapterId": "05-tool-design",
+      "startFrame": 6183,
+      "durationInFrames": 914,
+      "leadFrames": 15,
+      "voiceFrames": 890,
+      "audioFile": "voiceover/008.good-tools-are.mp3",
+      "timingSource": "whisper",
+      "text": "Good tools are designed, not just exposed. Start with names and descriptions a smart newcomer could follow without asking questions. Providers call this the intern test. Use strong types and enums so invalid states are hard to express, and keep the active tool list small. OpenAI suggests aiming for fewer than twenty functions at the start of a turn, and Gemini recommends ten to twenty tools maximum. Also, do not make the model fill in values your code already knows, like a user identifier from the session. If two calls always happen together, fold them into a single tool.",
+      "words": [
+        {
+          "w": "Good",
+          "s": 15,
+          "e": 22
+        },
+        {
+          "w": "tools",
+          "s": 22,
+          "e": 31
+        },
+        {
+          "w": "are",
+          "s": 31,
+          "e": 38
+        },
+        {
+          "w": "designed,",
+          "s": 38,
+          "e": 49
+        },
+        {
+          "w": "not",
+          "s": 54,
+          "e": 58
+        },
+        {
+          "w": "just",
+          "s": 58,
+          "e": 65
+        },
+        {
+          "w": "exposed.",
+          "s": 65,
+          "e": 77
+        },
+        {
+          "w": "Start",
+          "s": 88,
+          "e": 101
+        },
+        {
+          "w": "with",
+          "s": 101,
+          "e": 107
+        },
+        {
+          "w": "names",
+          "s": 107,
+          "e": 116
+        },
+        {
+          "w": "and",
+          "s": 116,
+          "e": 121
+        },
+        {
+          "w": "descriptions",
+          "s": 121,
+          "e": 130
+        },
+        {
+          "w": "a",
+          "s": 130,
+          "e": 140
+        },
+        {
+          "w": "smart",
+          "s": 140,
+          "e": 146
+        },
+        {
+          "w": "newcomer",
+          "s": 146,
+          "e": 161
+        },
+        {
+          "w": "could",
+          "s": 161,
+          "e": 164
+        },
+        {
+          "w": "follow",
+          "s": 164,
+          "e": 173
+        },
+        {
+          "w": "without",
+          "s": 173,
+          "e": 182
+        },
+        {
+          "w": "asking",
+          "s": 182,
+          "e": 192
+        },
+        {
+          "w": "questions.",
+          "s": 192,
+          "e": 202
+        },
+        {
+          "w": "Providers",
+          "s": 223,
+          "e": 237
+        },
+        {
+          "w": "call",
+          "s": 237,
+          "e": 241
+        },
+        {
+          "w": "this",
+          "s": 241,
+          "e": 248
+        },
+        {
+          "w": "the",
+          "s": 248,
+          "e": 254
+        },
+        {
+          "w": "intern",
+          "s": 254,
+          "e": 262
+        },
+        {
+          "w": "test.",
+          "s": 262,
+          "e": 272
+        },
+        {
+          "w": "Use",
+          "s": 283,
+          "e": 291
+        },
+        {
+          "w": "strong",
+          "s": 291,
+          "e": 299
+        },
+        {
+          "w": "types",
+          "s": 299,
+          "e": 308
+        },
+        {
+          "w": "and",
+          "s": 308,
+          "e": 315
+        },
+        {
+          "w": "enums",
+          "s": 315,
+          "e": 326
+        },
+        {
+          "w": "so",
+          "s": 326,
+          "e": 331
+        },
+        {
+          "w": "invalid",
+          "s": 331,
+          "e": 341
+        },
+        {
+          "w": "states",
+          "s": 341,
+          "e": 351
+        },
+        {
+          "w": "are",
+          "s": 351,
+          "e": 358
+        },
+        {
+          "w": "hard",
+          "s": 358,
+          "e": 362
+        },
+        {
+          "w": "to",
+          "s": 362,
+          "e": 367
+        },
+        {
+          "w": "express,",
+          "s": 367,
+          "e": 376
+        },
+        {
+          "w": "and",
+          "s": 383,
+          "e": 388
+        },
+        {
+          "w": "keep",
+          "s": 388,
+          "e": 394
+        },
+        {
+          "w": "the",
+          "s": 394,
+          "e": 397
+        },
+        {
+          "w": "active",
+          "s": 397,
+          "e": 405
+        },
+        {
+          "w": "tool",
+          "s": 405,
+          "e": 412
+        },
+        {
+          "w": "list",
+          "s": 412,
+          "e": 418
+        },
+        {
+          "w": "small.",
+          "s": 418,
+          "e": 424
+        },
+        {
+          "w": "OpenAI",
+          "s": 447,
+          "e": 461
+        },
+        {
+          "w": "suggests",
+          "s": 461,
+          "e": 471
+        },
+        {
+          "w": "aiming",
+          "s": 471,
+          "e": 485
+        },
+        {
+          "w": "for",
+          "s": 485,
+          "e": 492
+        },
+        {
+          "w": "fewer",
+          "s": 492,
+          "e": 500
+        },
+        {
+          "w": "than",
+          "s": 500,
+          "e": 506
+        },
+        {
+          "w": "twenty",
+          "s": 506,
+          "e": 513
+        },
+        {
+          "w": "functions",
+          "s": 513,
+          "e": 526
+        },
+        {
+          "w": "at",
+          "s": 526,
+          "e": 532
+        },
+        {
+          "w": "the",
+          "s": 532,
+          "e": 534
+        },
+        {
+          "w": "start",
+          "s": 534,
+          "e": 539
+        },
+        {
+          "w": "of",
+          "s": 539,
+          "e": 544
+        },
+        {
+          "w": "a",
+          "s": 544,
+          "e": 546
+        },
+        {
+          "w": "turn,",
+          "s": 545,
+          "e": 552
+        },
+        {
+          "w": "and",
+          "s": 556,
+          "e": 566
+        },
+        {
+          "w": "Gemini",
+          "s": 566,
+          "e": 575
+        },
+        {
+          "w": "recommends",
+          "s": 575,
+          "e": 585
+        },
+        {
+          "w": "ten",
+          "s": 585,
+          "e": 596
+        },
+        {
+          "w": "to",
+          "s": 596,
+          "e": 601
+        },
+        {
+          "w": "twenty",
+          "s": 601,
+          "e": 607
+        },
+        {
+          "w": "tools",
+          "s": 607,
+          "e": 616
+        },
+        {
+          "w": "maximum.",
+          "s": 616,
+          "e": 628
+        },
+        {
+          "w": "Also,",
+          "s": 641,
+          "e": 656
+        },
+        {
+          "w": "do",
+          "s": 659,
+          "e": 664
+        },
+        {
+          "w": "not",
+          "s": 664,
+          "e": 669
+        },
+        {
+          "w": "make",
+          "s": 669,
+          "e": 674
+        },
+        {
+          "w": "the",
+          "s": 674,
+          "e": 677
+        },
+        {
+          "w": "model",
+          "s": 677,
+          "e": 685
+        },
+        {
+          "w": "fill",
+          "s": 685,
+          "e": 691
+        },
+        {
+          "w": "in",
+          "s": 691,
+          "e": 695
+        },
+        {
+          "w": "values",
+          "s": 695,
+          "e": 704
+        },
+        {
+          "w": "your",
+          "s": 704,
+          "e": 712
+        },
+        {
+          "w": "code",
+          "s": 712,
+          "e": 718
+        },
+        {
+          "w": "already",
+          "s": 718,
+          "e": 726
+        },
+        {
+          "w": "knows,",
+          "s": 726,
+          "e": 736
+        },
+        {
+          "w": "like",
+          "s": 742,
+          "e": 752
+        },
+        {
+          "w": "a",
+          "s": 752,
+          "e": 755
+        },
+        {
+          "w": "user",
+          "s": 755,
+          "e": 761
+        },
+        {
+          "w": "identifier",
+          "s": 761,
+          "e": 773
+        },
+        {
+          "w": "from",
+          "s": 773,
+          "e": 782
+        },
+        {
+          "w": "the",
+          "s": 782,
+          "e": 785
+        },
+        {
+          "w": "session.",
+          "s": 785,
+          "e": 793
+        },
+        {
+          "w": "If",
+          "s": 802,
+          "e": 812
+        },
+        {
+          "w": "two",
+          "s": 812,
+          "e": 815
+        },
+        {
+          "w": "calls",
+          "s": 815,
+          "e": 824
+        },
+        {
+          "w": "always",
+          "s": 824,
+          "e": 831
+        },
+        {
+          "w": "happen",
+          "s": 831,
+          "e": 839
+        },
+        {
+          "w": "together,",
+          "s": 839,
+          "e": 847
+        },
+        {
+          "w": "fold",
+          "s": 853,
+          "e": 860
+        },
+        {
+          "w": "them",
+          "s": 860,
+          "e": 865
+        },
+        {
+          "w": "into",
+          "s": 865,
+          "e": 869
+        },
+        {
+          "w": "a",
+          "s": 869,
+          "e": 874
+        },
+        {
+          "w": "single",
+          "s": 874,
+          "e": 880
+        },
+        {
+          "w": "tool.",
+          "s": 880,
+          "e": 887
+        }
+      ]
+    },
+    {
+      "paragraph": 9,
+      "chapterId": "05-tool-design",
+      "startFrame": 7097,
+      "durationInFrames": 936,
+      "leadFrames": 15,
+      "voiceFrames": 912,
+      "audioFile": "voiceover/009.two-more-habits.mp3",
+      "timingSource": "whisper",
+      "text": "Two more habits keep tool calling reliable at scale. First, never trust a tool call blindly. Validate every argument, grant the smallest permissions that work, and ask for user consent before side effects like payments or deletions. Remember that tool descriptions and tool outputs can carry untrusted text, so treat them as data, not instructions. Second, watch the cost of choice. Every tool definition rides along in the prompt and consumes input tokens. When your catalog grows large, use tool search to load tools on demand instead of exposing hundreds at once.",
+      "words": [
+        {
+          "w": "Two",
+          "s": 15,
+          "e": 23
+        },
+        {
+          "w": "more",
+          "s": 23,
+          "e": 28
+        },
+        {
+          "w": "habits",
+          "s": 28,
+          "e": 37
+        },
+        {
+          "w": "keep",
+          "s": 37,
+          "e": 44
+        },
+        {
+          "w": "tool",
+          "s": 44,
+          "e": 52
+        },
+        {
+          "w": "calling",
+          "s": 52,
+          "e": 58
+        },
+        {
+          "w": "reliable",
+          "s": 58,
+          "e": 67
+        },
+        {
+          "w": "at",
+          "s": 67,
+          "e": 78
+        },
+        {
+          "w": "scale.",
+          "s": 78,
+          "e": 85
+        },
+        {
+          "w": "First,",
+          "s": 93,
+          "e": 109
+        },
+        {
+          "w": "never",
+          "s": 116,
+          "e": 129
+        },
+        {
+          "w": "trust",
+          "s": 129,
+          "e": 138
+        },
+        {
+          "w": "a",
+          "s": 138,
+          "e": 142
+        },
+        {
+          "w": "tool",
+          "s": 142,
+          "e": 146
+        },
+        {
+          "w": "call",
+          "s": 146,
+          "e": 151
+        },
+        {
+          "w": "blindly.",
+          "s": 151,
+          "e": 158
+        },
+        {
+          "w": "Validate",
+          "s": 179,
+          "e": 194
+        },
+        {
+          "w": "every",
+          "s": 194,
+          "e": 199
+        },
+        {
+          "w": "argument,",
+          "s": 199,
+          "e": 211
+        },
+        {
+          "w": "grant",
+          "s": 218,
+          "e": 227
+        },
+        {
+          "w": "the",
+          "s": 227,
+          "e": 232
+        },
+        {
+          "w": "smallest",
+          "s": 232,
+          "e": 240
+        },
+        {
+          "w": "permissions",
+          "s": 240,
+          "e": 253
+        },
+        {
+          "w": "that",
+          "s": 253,
+          "e": 260
+        },
+        {
+          "w": "work,",
+          "s": 260,
+          "e": 266
+        },
+        {
+          "w": "and",
+          "s": 271,
+          "e": 278
+        },
+        {
+          "w": "ask",
+          "s": 278,
+          "e": 285
+        },
+        {
+          "w": "for",
+          "s": 285,
+          "e": 289
+        },
+        {
+          "w": "user",
+          "s": 289,
+          "e": 295
+        },
+        {
+          "w": "consent",
+          "s": 295,
+          "e": 304
+        },
+        {
+          "w": "before",
+          "s": 304,
+          "e": 313
+        },
+        {
+          "w": "side",
+          "s": 313,
+          "e": 322
+        },
+        {
+          "w": "effects",
+          "s": 322,
+          "e": 329
+        },
+        {
+          "w": "like",
+          "s": 329,
+          "e": 336
+        },
+        {
+          "w": "payments",
+          "s": 336,
+          "e": 346
+        },
+        {
+          "w": "or",
+          "s": 346,
+          "e": 352
+        },
+        {
+          "w": "deletions.",
+          "s": 352,
+          "e": 365
+        },
+        {
+          "w": "Remember",
+          "s": 379,
+          "e": 395
+        },
+        {
+          "w": "that",
+          "s": 395,
+          "e": 402
+        },
+        {
+          "w": "tool",
+          "s": 402,
+          "e": 408
+        },
+        {
+          "w": "descriptions",
+          "s": 408,
+          "e": 421
+        },
+        {
+          "w": "and",
+          "s": 421,
+          "e": 431
+        },
+        {
+          "w": "tool",
+          "s": 431,
+          "e": 436
+        },
+        {
+          "w": "outputs",
+          "s": 436,
+          "e": 446
+        },
+        {
+          "w": "can",
+          "s": 446,
+          "e": 455
+        },
+        {
+          "w": "carry",
+          "s": 455,
+          "e": 463
+        },
+        {
+          "w": "untrusted",
+          "s": 463,
+          "e": 479
+        },
+        {
+          "w": "text,",
+          "s": 479,
+          "e": 488
+        },
+        {
+          "w": "so",
+          "s": 494,
+          "e": 502
+        },
+        {
+          "w": "treat",
+          "s": 502,
+          "e": 506
+        },
+        {
+          "w": "them",
+          "s": 506,
+          "e": 511
+        },
+        {
+          "w": "as",
+          "s": 511,
+          "e": 515
+        },
+        {
+          "w": "data,",
+          "s": 515,
+          "e": 523
+        },
+        {
+          "w": "not",
+          "s": 525,
+          "e": 530
+        },
+        {
+          "w": "instructions.",
+          "s": 530,
+          "e": 542
+        },
+        {
+          "w": "Second,",
+          "s": 569,
+          "e": 579
+        },
+        {
+          "w": "watch",
+          "s": 587,
+          "e": 596
+        },
+        {
+          "w": "the",
+          "s": 596,
+          "e": 601
+        },
+        {
+          "w": "cost",
+          "s": 601,
+          "e": 608
+        },
+        {
+          "w": "of",
+          "s": 608,
+          "e": 613
+        },
+        {
+          "w": "choice.",
+          "s": 613,
+          "e": 620
+        },
+        {
+          "w": "Every",
+          "s": 631,
+          "e": 646
+        },
+        {
+          "w": "tool",
+          "s": 646,
+          "e": 653
+        },
+        {
+          "w": "definition",
+          "s": 653,
+          "e": 664
+        },
+        {
+          "w": "rides",
+          "s": 664,
+          "e": 676
+        },
+        {
+          "w": "along",
+          "s": 676,
+          "e": 685
+        },
+        {
+          "w": "in",
+          "s": 685,
+          "e": 691
+        },
+        {
+          "w": "the",
+          "s": 691,
+          "e": 693
+        },
+        {
+          "w": "prompt",
+          "s": 692,
+          "e": 701
+        },
+        {
+          "w": "and",
+          "s": 701,
+          "e": 708
+        },
+        {
+          "w": "consumes",
+          "s": 708,
+          "e": 717
+        },
+        {
+          "w": "input",
+          "s": 717,
+          "e": 728
+        },
+        {
+          "w": "tokens.",
+          "s": 728,
+          "e": 740
+        },
+        {
+          "w": "When",
+          "s": 750,
+          "e": 764
+        },
+        {
+          "w": "your",
+          "s": 764,
+          "e": 768
+        },
+        {
+          "w": "catalog",
+          "s": 768,
+          "e": 776
+        },
+        {
+          "w": "grows",
+          "s": 776,
+          "e": 784
+        },
+        {
+          "w": "large,",
+          "s": 784,
+          "e": 797
+        },
+        {
+          "w": "use",
+          "s": 803,
+          "e": 812
+        },
+        {
+          "w": "tool",
+          "s": 812,
+          "e": 820
+        },
+        {
+          "w": "search",
+          "s": 820,
+          "e": 827
+        },
+        {
+          "w": "to",
+          "s": 827,
+          "e": 834
+        },
+        {
+          "w": "load",
+          "s": 834,
+          "e": 840
+        },
+        {
+          "w": "tools",
+          "s": 840,
+          "e": 849
+        },
+        {
+          "w": "on",
+          "s": 849,
+          "e": 856
+        },
+        {
+          "w": "demand",
+          "s": 856,
+          "e": 864
+        },
+        {
+          "w": "instead",
+          "s": 872,
+          "e": 877
+        },
+        {
+          "w": "of",
+          "s": 877,
+          "e": 883
+        },
+        {
+          "w": "exposing",
+          "s": 883,
+          "e": 890
+        },
+        {
+          "w": "hundreds",
+          "s": 890,
+          "e": 903
+        },
+        {
+          "w": "at",
+          "s": 903,
+          "e": 910
+        },
+        {
+          "w": "once.",
+          "s": 910,
+          "e": 916
+        }
+      ]
+    },
+    {
+      "paragraph": 10,
+      "chapterId": "06-mcp",
+      "startFrame": 8051,
+      "durationInFrames": 1043,
+      "leadFrames": 15,
+      "voiceFrames": 1019,
+      "audioFile": "voiceover/010.so-far-every.mp3",
+      "timingSource": "whisper",
+      "text": "So far, every app wires its own tool list. The Model Context Protocol, or M C P, makes that layer portable. It is an open protocol built on JSON RPC, with three roles: hosts are the AI applications, clients sit inside a host, and servers expose capabilities. A server can offer tools the model may call, resources the host can read, and prompts for reusable workflows. The payoff is simple. Write a tool server once, and any compatible host can discover and use it, much like a language server works across editors. The protocol also puts safety first. Users must consent to actions, and tool descriptions are treated as untrusted.",
+      "words": [
+        {
+          "w": "So",
+          "s": 15,
+          "e": 25
+        },
+        {
+          "w": "far,",
+          "s": 25,
+          "e": 34
+        },
+        {
+          "w": "every",
+          "s": 35,
+          "e": 41
+        },
+        {
+          "w": "app",
+          "s": 41,
+          "e": 48
+        },
+        {
+          "w": "wires",
+          "s": 48,
+          "e": 56
+        },
+        {
+          "w": "its",
+          "s": 56,
+          "e": 62
+        },
+        {
+          "w": "own",
+          "s": 62,
+          "e": 67
+        },
+        {
+          "w": "tool",
+          "s": 67,
+          "e": 74
+        },
+        {
+          "w": "list.",
+          "s": 74,
+          "e": 80
+        },
+        {
+          "w": "The",
+          "s": 90,
+          "e": 100
+        },
+        {
+          "w": "Model",
+          "s": 100,
+          "e": 107
+        },
+        {
+          "w": "Context",
+          "s": 107,
+          "e": 119
+        },
+        {
+          "w": "Protocol,",
+          "s": 119,
+          "e": 125
+        },
+        {
+          "w": "or",
+          "s": 139,
+          "e": 146
+        },
+        {
+          "w": "M",
+          "s": 146,
+          "e": 151
+        },
+        {
+          "w": "C",
+          "s": 151,
+          "e": 157
+        },
+        {
+          "w": "P,",
+          "s": 157,
+          "e": 162
+        },
+        {
+          "w": "makes",
+          "s": 167,
+          "e": 176
+        },
+        {
+          "w": "that",
+          "s": 176,
+          "e": 181
+        },
+        {
+          "w": "layer",
+          "s": 181,
+          "e": 185
+        },
+        {
+          "w": "portable.",
+          "s": 185,
+          "e": 194
+        },
+        {
+          "w": "It",
+          "s": 207,
+          "e": 220
+        },
+        {
+          "w": "is",
+          "s": 220,
+          "e": 224
+        },
+        {
+          "w": "an",
+          "s": 224,
+          "e": 227
+        },
+        {
+          "w": "open",
+          "s": 227,
+          "e": 232
+        },
+        {
+          "w": "protocol",
+          "s": 232,
+          "e": 244
+        },
+        {
+          "w": "built",
+          "s": 244,
+          "e": 253
+        },
+        {
+          "w": "on",
+          "s": 253,
+          "e": 260
+        },
+        {
+          "w": "JSON",
+          "s": 260,
+          "e": 269
+        },
+        {
+          "w": "RPC,",
+          "s": 269,
+          "e": 282
+        },
+        {
+          "w": "with",
+          "s": 282,
+          "e": 296
+        },
+        {
+          "w": "three",
+          "s": 296,
+          "e": 302
+        },
+        {
+          "w": "roles:",
+          "s": 302,
+          "e": 310
+        },
+        {
+          "w": "hosts",
+          "s": 323,
+          "e": 336
+        },
+        {
+          "w": "are",
+          "s": 336,
+          "e": 338
+        },
+        {
+          "w": "the",
+          "s": 337,
+          "e": 340
+        },
+        {
+          "w": "AI",
+          "s": 340,
+          "e": 347
+        },
+        {
+          "w": "applications,",
+          "s": 347,
+          "e": 360
+        },
+        {
+          "w": "clients",
+          "s": 373,
+          "e": 388
+        },
+        {
+          "w": "sit",
+          "s": 388,
+          "e": 394
+        },
+        {
+          "w": "inside",
+          "s": 394,
+          "e": 401
+        },
+        {
+          "w": "a",
+          "s": 401,
+          "e": 406
+        },
+        {
+          "w": "host,",
+          "s": 406,
+          "e": 413
+        },
+        {
+          "w": "and",
+          "s": 416,
+          "e": 422
+        },
+        {
+          "w": "servers",
+          "s": 422,
+          "e": 431
+        },
+        {
+          "w": "expose",
+          "s": 431,
+          "e": 439
+        },
+        {
+          "w": "capabilities.",
+          "s": 439,
+          "e": 453
+        },
+        {
+          "w": "A",
+          "s": 470,
+          "e": 483
+        },
+        {
+          "w": "server",
+          "s": 483,
+          "e": 493
+        },
+        {
+          "w": "can",
+          "s": 493,
+          "e": 496
+        },
+        {
+          "w": "offer",
+          "s": 496,
+          "e": 503
+        },
+        {
+          "w": "tools",
+          "s": 503,
+          "e": 512
+        },
+        {
+          "w": "the",
+          "s": 512,
+          "e": 519
+        },
+        {
+          "w": "model",
+          "s": 519,
+          "e": 525
+        },
+        {
+          "w": "may",
+          "s": 525,
+          "e": 529
+        },
+        {
+          "w": "call,",
+          "s": 529,
+          "e": 536
+        },
+        {
+          "w": "resources",
+          "s": 542,
+          "e": 553
+        },
+        {
+          "w": "the",
+          "s": 553,
+          "e": 561
+        },
+        {
+          "w": "host",
+          "s": 561,
+          "e": 566
+        },
+        {
+          "w": "can",
+          "s": 566,
+          "e": 569
+        },
+        {
+          "w": "read,",
+          "s": 569,
+          "e": 578
+        },
+        {
+          "w": "and",
+          "s": 581,
+          "e": 586
+        },
+        {
+          "w": "prompts",
+          "s": 586,
+          "e": 595
+        },
+        {
+          "w": "for",
+          "s": 595,
+          "e": 600
+        },
+        {
+          "w": "reusable",
+          "s": 600,
+          "e": 606
+        },
+        {
+          "w": "workflows.",
+          "s": 606,
+          "e": 620
+        },
+        {
+          "w": "The",
+          "s": 640,
+          "e": 649
+        },
+        {
+          "w": "payoff",
+          "s": 649,
+          "e": 656
+        },
+        {
+          "w": "is",
+          "s": 656,
+          "e": 662
+        },
+        {
+          "w": "simple.",
+          "s": 662,
+          "e": 670
+        },
+        {
+          "w": "Write",
+          "s": 679,
+          "e": 686
+        },
+        {
+          "w": "a",
+          "s": 686,
+          "e": 691
+        },
+        {
+          "w": "tool",
+          "s": 691,
+          "e": 695
+        },
+        {
+          "w": "server",
+          "s": 695,
+          "e": 701
+        },
+        {
+          "w": "once,",
+          "s": 701,
+          "e": 712
+        },
+        {
+          "w": "and",
+          "s": 717,
+          "e": 722
+        },
+        {
+          "w": "any",
+          "s": 722,
+          "e": 727
+        },
+        {
+          "w": "compatible",
+          "s": 727,
+          "e": 735
+        },
+        {
+          "w": "host",
+          "s": 735,
+          "e": 746
+        },
+        {
+          "w": "can",
+          "s": 746,
+          "e": 750
+        },
+        {
+          "w": "discover",
+          "s": 750,
+          "e": 759
+        },
+        {
+          "w": "and",
+          "s": 759,
+          "e": 764
+        },
+        {
+          "w": "use",
+          "s": 764,
+          "e": 769
+        },
+        {
+          "w": "it,",
+          "s": 769,
+          "e": 775
+        },
+        {
+          "w": "much",
+          "s": 777,
+          "e": 788
+        },
+        {
+          "w": "like",
+          "s": 788,
+          "e": 793
+        },
+        {
+          "w": "a",
+          "s": 793,
+          "e": 796
+        },
+        {
+          "w": "language",
+          "s": 796,
+          "e": 803
+        },
+        {
+          "w": "server",
+          "s": 803,
+          "e": 811
+        },
+        {
+          "w": "works",
+          "s": 811,
+          "e": 818
+        },
+        {
+          "w": "across",
+          "s": 818,
+          "e": 826
+        },
+        {
+          "w": "editors.",
+          "s": 826,
+          "e": 835
+        },
+        {
+          "w": "The",
+          "s": 835,
+          "e": 862
+        },
+        {
+          "w": "protocol",
+          "s": 862,
+          "e": 872
+        },
+        {
+          "w": "also",
+          "s": 872,
+          "e": 883
+        },
+        {
+          "w": "puts",
+          "s": 883,
+          "e": 891
+        },
+        {
+          "w": "safety",
+          "s": 891,
+          "e": 899
+        },
+        {
+          "w": "first.",
+          "s": 899,
+          "e": 908
+        },
+        {
+          "w": "Users",
+          "s": 919,
+          "e": 935
+        },
+        {
+          "w": "must",
+          "s": 935,
+          "e": 941
+        },
+        {
+          "w": "consent",
+          "s": 941,
+          "e": 951
+        },
+        {
+          "w": "to",
+          "s": 951,
+          "e": 955
+        },
+        {
+          "w": "actions,",
+          "s": 955,
+          "e": 965
+        },
+        {
+          "w": "and",
+          "s": 968,
+          "e": 976
+        },
+        {
+          "w": "tool",
+          "s": 976,
+          "e": 981
+        },
+        {
+          "w": "descriptions",
+          "s": 981,
+          "e": 989
+        },
+        {
+          "w": "are",
+          "s": 989,
+          "e": 998
+        },
+        {
+          "w": "treated",
+          "s": 998,
+          "e": 1006
+        },
+        {
+          "w": "as",
+          "s": 1006,
+          "e": 1011
+        },
+        {
+          "w": "untrusted.",
+          "s": 1011,
+          "e": 1024
+        }
+      ]
+    },
+    {
+      "paragraph": 11,
+      "chapterId": "07-recap",
+      "startFrame": 9112,
+      "durationInFrames": 920,
+      "leadFrames": 15,
+      "voiceFrames": 896,
+      "audioFile": "voiceover/011.here-is-the.mp3",
+      "timingSource": "whisper",
+      "text": "Here is the whole picture in three sentences. A tool call is structured output from the model, never an action it performs itself. Your application owns the schema, the validation, the execution, and the guardrails around the loop. And open standards like the Model Context Protocol turn those tools into reusable building blocks. If you remember one line, make it this: the model proposes, and your program decides. Design clear tools, validate every call, and keep the loop bounded. That is tool calling, from first principles to production.",
+      "words": [
+        {
+          "w": "Here",
+          "s": 15,
+          "e": 23
+        },
+        {
+          "w": "is",
+          "s": 23,
+          "e": 29
+        },
+        {
+          "w": "the",
+          "s": 29,
+          "e": 33
+        },
+        {
+          "w": "whole",
+          "s": 33,
+          "e": 38
+        },
+        {
+          "w": "picture",
+          "s": 38,
+          "e": 48
+        },
+        {
+          "w": "in",
+          "s": 48,
+          "e": 55
+        },
+        {
+          "w": "three",
+          "s": 55,
+          "e": 61
+        },
+        {
+          "w": "sentences.",
+          "s": 61,
+          "e": 73
+        },
+        {
+          "w": "A",
+          "s": 85,
+          "e": 98
+        },
+        {
+          "w": "tool",
+          "s": 98,
+          "e": 104
+        },
+        {
+          "w": "call",
+          "s": 104,
+          "e": 110
+        },
+        {
+          "w": "is",
+          "s": 110,
+          "e": 117
+        },
+        {
+          "w": "structured",
+          "s": 117,
+          "e": 125
+        },
+        {
+          "w": "output",
+          "s": 125,
+          "e": 134
+        },
+        {
+          "w": "from",
+          "s": 134,
+          "e": 144
+        },
+        {
+          "w": "the",
+          "s": 144,
+          "e": 148
+        },
+        {
+          "w": "model,",
+          "s": 148,
+          "e": 155
+        },
+        {
+          "w": "never",
+          "s": 158,
+          "e": 169
+        },
+        {
+          "w": "an",
+          "s": 169,
+          "e": 175
+        },
+        {
+          "w": "action",
+          "s": 175,
+          "e": 183
+        },
+        {
+          "w": "it",
+          "s": 183,
+          "e": 187
+        },
+        {
+          "w": "performs",
+          "s": 187,
+          "e": 194
+        },
+        {
+          "w": "itself.",
+          "s": 194,
+          "e": 204
+        },
+        {
+          "w": "Your",
+          "s": 221,
+          "e": 229
+        },
+        {
+          "w": "application",
+          "s": 229,
+          "e": 238
+        },
+        {
+          "w": "owns",
+          "s": 238,
+          "e": 249
+        },
+        {
+          "w": "the",
+          "s": 249,
+          "e": 254
+        },
+        {
+          "w": "schema,",
+          "s": 254,
+          "e": 266
+        },
+        {
+          "w": "the",
+          "s": 269,
+          "e": 274
+        },
+        {
+          "w": "validation,",
+          "s": 274,
+          "e": 285
+        },
+        {
+          "w": "the",
+          "s": 295,
+          "e": 299
+        },
+        {
+          "w": "execution,",
+          "s": 299,
+          "e": 311
+        },
+        {
+          "w": "and",
+          "s": 319,
+          "e": 323
+        },
+        {
+          "w": "the",
+          "s": 323,
+          "e": 326
+        },
+        {
+          "w": "guardrails",
+          "s": 326,
+          "e": 338
+        },
+        {
+          "w": "around",
+          "s": 338,
+          "e": 344
+        },
+        {
+          "w": "the",
+          "s": 344,
+          "e": 350
+        },
+        {
+          "w": "loop.",
+          "s": 350,
+          "e": 356
+        },
+        {
+          "w": "And",
+          "s": 367,
+          "e": 376
+        },
+        {
+          "w": "open",
+          "s": 376,
+          "e": 382
+        },
+        {
+          "w": "standards",
+          "s": 382,
+          "e": 394
+        },
+        {
+          "w": "like",
+          "s": 394,
+          "e": 400
+        },
+        {
+          "w": "the",
+          "s": 400,
+          "e": 404
+        },
+        {
+          "w": "Model",
+          "s": 404,
+          "e": 409
+        },
+        {
+          "w": "Context",
+          "s": 409,
+          "e": 422
+        },
+        {
+          "w": "Protocol",
+          "s": 422,
+          "e": 429
+        },
+        {
+          "w": "turn",
+          "s": 429,
+          "e": 444
+        },
+        {
+          "w": "those",
+          "s": 444,
+          "e": 452
+        },
+        {
+          "w": "tools",
+          "s": 452,
+          "e": 461
+        },
+        {
+          "w": "into",
+          "s": 461,
+          "e": 467
+        },
+        {
+          "w": "reusable",
+          "s": 467,
+          "e": 479
+        },
+        {
+          "w": "building",
+          "s": 479,
+          "e": 489
+        },
+        {
+          "w": "blocks.",
+          "s": 489,
+          "e": 499
+        },
+        {
+          "w": "If",
+          "s": 512,
+          "e": 521
+        },
+        {
+          "w": "you",
+          "s": 521,
+          "e": 524
+        },
+        {
+          "w": "remember",
+          "s": 524,
+          "e": 530
+        },
+        {
+          "w": "one",
+          "s": 530,
+          "e": 538
+        },
+        {
+          "w": "line,",
+          "s": 538,
+          "e": 546
+        },
+        {
+          "w": "make",
+          "s": 551,
+          "e": 556
+        },
+        {
+          "w": "it",
+          "s": 556,
+          "e": 559
+        },
+        {
+          "w": "this:",
+          "s": 559,
+          "e": 565
+        },
+        {
+          "w": "the",
+          "s": 569,
+          "e": 577
+        },
+        {
+          "w": "model",
+          "s": 577,
+          "e": 583
+        },
+        {
+          "w": "proposes,",
+          "s": 583,
+          "e": 598
+        },
+        {
+          "w": "and",
+          "s": 598,
+          "e": 605
+        },
+        {
+          "w": "your",
+          "s": 605,
+          "e": 609
+        },
+        {
+          "w": "program",
+          "s": 609,
+          "e": 618
+        },
+        {
+          "w": "decides.",
+          "s": 618,
+          "e": 626
+        },
+        {
+          "w": "Design",
+          "s": 643,
+          "e": 658
+        },
+        {
+          "w": "clear",
+          "s": 658,
+          "e": 666
+        },
+        {
+          "w": "tools,",
+          "s": 666,
+          "e": 676
+        },
+        {
+          "w": "validate",
+          "s": 683,
+          "e": 691
+        },
+        {
+          "w": "every",
+          "s": 691,
+          "e": 702
+        },
+        {
+          "w": "call,",
+          "s": 702,
+          "e": 710
+        },
+        {
+          "w": "and",
+          "s": 715,
+          "e": 719
+        },
+        {
+          "w": "keep",
+          "s": 719,
+          "e": 725
+        },
+        {
+          "w": "the",
+          "s": 725,
+          "e": 730
+        },
+        {
+          "w": "loop",
+          "s": 730,
+          "e": 734
+        },
+        {
+          "w": "bounded.",
+          "s": 734,
+          "e": 743
+        },
+        {
+          "w": "That",
+          "s": 811,
+          "e": 827
+        },
+        {
+          "w": "is",
+          "s": 827,
+          "e": 833
+        },
+        {
+          "w": "tool",
+          "s": 833,
+          "e": 840
+        },
+        {
+          "w": "calling,",
+          "s": 840,
+          "e": 848
+        },
+        {
+          "w": "from",
+          "s": 853,
+          "e": 860
+        },
+        {
+          "w": "first",
+          "s": 860,
+          "e": 868
+        },
+        {
+          "w": "principles",
+          "s": 868,
+          "e": 878
+        },
+        {
+          "w": "to",
+          "s": 878,
+          "e": 886
+        },
+        {
+          "w": "production.",
+          "s": 886,
+          "e": 895
+        }
+      ]
+    },
+    {
+      "paragraph": 12,
+      "chapterId": "08-outro",
+      "startFrame": 10050,
       "durationInFrames": 225,
       "leadFrames": 15,
       "voiceFrames": 201,
-      "audioFile": "voiceover/003.if-this-helped.mp3",
+      "audioFile": "voiceover/012.if-this-helped.mp3",
       "timingSource": "whisper",
       "text": "If this helped, hit like, subscribe to Spokio Studio, and drop a comment below. Thanks for watching, and see you in the next one.",
       "words": [
@@ -408,11 +5584,11 @@
   ],
   "brandSting": {
     "afterChapterId": "01-hook",
-    "beforeChapterId": "02-main-point",
-    "startFrame": 162,
+    "beforeChapterId": "02-mental-model",
+    "startFrame": 800,
     "durationInFrames": 60,
     "exitOverlapFrames": 12,
-    "startSeconds": 5.4,
+    "startSeconds": 26.667,
     "durationSeconds": 2.0,
     "sound": "bass",
     "volume": 0.32

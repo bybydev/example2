@@ -1,0 +1,1066 @@
+{
+  "audio": "001.ask-a-language.mp3",
+  "paragraph": 1,
+  "text": "Ask a language model for the weather in Paris, and it might hand you a confident number that is completely made up. It has no clock, no forecast, and no way to press a button. Tool calling fixes that. Instead of guessing, the model writes a small structured request. Your code runs the real function, and the result flows back into the conversation. The model never executes anything itself. It only learns to ask in a format your program can trust. Once you see that boundary clearly, you can wire a model to almost anything.",
+  "transcript": "Ask a language model for the weather in Paris, and it might hand you a confident number that is completely made up. It has no clock, no forecast, and no way to press a button. Tool calling fixes that. Instead of guessing, the model writes a small structured request. Your code runs the real function, and the result flows back into the conversation. The model never executes anything itself. It only learns to ask in a format your program can trust. Once you see that boundary clearly, you can wire a model to almost anything.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 0
+    }
+  ],
+  "duration": 25.84,
+  "failed_words": 0,
+  "failures": [],
+  "extra_heard": [],
+  "words": [
+    {
+      "word": "Ask",
+      "start": 0.0,
+      "end": 0.44,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 0.44,
+      "end": 0.56,
+      "match": "exact"
+    },
+    {
+      "word": "language",
+      "start": 0.56,
+      "end": 0.82,
+      "match": "exact"
+    },
+    {
+      "word": "model",
+      "start": 0.82,
+      "end": 1.06,
+      "match": "exact"
+    },
+    {
+      "word": "for",
+      "start": 1.06,
+      "end": 1.28,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 1.28,
+      "end": 1.36,
+      "match": "exact"
+    },
+    {
+      "word": "weather",
+      "start": 1.36,
+      "end": 1.58,
+      "match": "exact"
+    },
+    {
+      "word": "in",
+      "start": 1.58,
+      "end": 1.74,
+      "match": "exact"
+    },
+    {
+      "word": "Paris,",
+      "start": 1.74,
+      "end": 2.04,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 2.24,
+      "end": 2.52,
+      "match": "exact"
+    },
+    {
+      "word": "it",
+      "start": 2.52,
+      "end": 2.6,
+      "match": "exact"
+    },
+    {
+      "word": "might",
+      "start": 2.6,
+      "end": 2.7,
+      "match": "exact"
+    },
+    {
+      "word": "hand",
+      "start": 2.7,
+      "end": 2.92,
+      "match": "exact"
+    },
+    {
+      "word": "you",
+      "start": 2.92,
+      "end": 3.04,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 3.04,
+      "end": 3.12,
+      "match": "exact"
+    },
+    {
+      "word": "confident",
+      "start": 3.12,
+      "end": 3.4,
+      "match": "exact"
+    },
+    {
+      "word": "number",
+      "start": 3.4,
+      "end": 3.72,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 3.72,
+      "end": 3.92,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 3.92,
+      "end": 4.02,
+      "match": "exact"
+    },
+    {
+      "word": "completely",
+      "start": 4.02,
+      "end": 4.28,
+      "match": "exact"
+    },
+    {
+      "word": "made",
+      "start": 4.28,
+      "end": 4.6,
+      "match": "exact"
+    },
+    {
+      "word": "up.",
+      "start": 4.6,
+      "end": 4.82,
+      "match": "exact"
+    },
+    {
+      "word": "It",
+      "start": 4.98,
+      "end": 5.3,
+      "match": "exact"
+    },
+    {
+      "word": "has",
+      "start": 5.3,
+      "end": 5.4,
+      "match": "exact"
+    },
+    {
+      "word": "no",
+      "start": 5.4,
+      "end": 5.54,
+      "match": "exact"
+    },
+    {
+      "word": "clock,",
+      "start": 5.54,
+      "end": 5.88,
+      "match": "exact"
+    },
+    {
+      "word": "no",
+      "start": 6.02,
+      "end": 6.12,
+      "match": "exact"
+    },
+    {
+      "word": "forecast,",
+      "start": 6.12,
+      "end": 6.56,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 6.84,
+      "end": 6.94,
+      "match": "exact"
+    },
+    {
+      "word": "no",
+      "start": 6.94,
+      "end": 7.06,
+      "match": "exact"
+    },
+    {
+      "word": "way",
+      "start": 7.06,
+      "end": 7.18,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 7.18,
+      "end": 7.28,
+      "match": "exact"
+    },
+    {
+      "word": "press",
+      "start": 7.28,
+      "end": 7.46,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 7.46,
+      "end": 7.58,
+      "match": "exact"
+    },
+    {
+      "word": "button.",
+      "start": 7.58,
+      "end": 7.8,
+      "match": "exact"
+    },
+    {
+      "word": "Tool",
+      "start": 8.22,
+      "end": 8.52,
+      "match": "exact"
+    },
+    {
+      "word": "calling",
+      "start": 8.52,
+      "end": 8.74,
+      "match": "exact"
+    },
+    {
+      "word": "fixes",
+      "start": 8.74,
+      "end": 9.1,
+      "match": "exact"
+    },
+    {
+      "word": "that.",
+      "start": 9.1,
+      "end": 9.44,
+      "match": "exact"
+    },
+    {
+      "word": "Instead",
+      "start": 9.64,
+      "end": 10.08,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 10.08,
+      "end": 10.28,
+      "match": "exact"
+    },
+    {
+      "word": "guessing,",
+      "start": 10.28,
+      "end": 10.52,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 10.74,
+      "end": 10.98,
+      "match": "exact"
+    },
+    {
+      "word": "model",
+      "start": 10.98,
+      "end": 11.2,
+      "match": "exact"
+    },
+    {
+      "word": "writes",
+      "start": 11.2,
+      "end": 11.4,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 11.4,
+      "end": 11.6,
+      "match": "exact"
+    },
+    {
+      "word": "small",
+      "start": 11.6,
+      "end": 11.8,
+      "match": "exact"
+    },
+    {
+      "word": "structured",
+      "start": 11.8,
+      "end": 12.14,
+      "match": "exact"
+    },
+    {
+      "word": "request.",
+      "start": 12.14,
+      "end": 12.54,
+      "match": "exact"
+    },
+    {
+      "word": "Your",
+      "start": 12.88,
+      "end": 13.24,
+      "match": "exact"
+    },
+    {
+      "word": "code",
+      "start": 13.24,
+      "end": 13.48,
+      "match": "exact"
+    },
+    {
+      "word": "runs",
+      "start": 13.48,
+      "end": 13.7,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 13.7,
+      "end": 13.9,
+      "match": "exact"
+    },
+    {
+      "word": "real",
+      "start": 13.9,
+      "end": 14.04,
+      "match": "exact"
+    },
+    {
+      "word": "function,",
+      "start": 14.04,
+      "end": 14.38,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 14.58,
+      "end": 14.84,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 14.84,
+      "end": 14.92,
+      "match": "exact"
+    },
+    {
+      "word": "result",
+      "start": 14.92,
+      "end": 15.1,
+      "match": "exact"
+    },
+    {
+      "word": "flows",
+      "start": 15.1,
+      "end": 15.32,
+      "match": "exact"
+    },
+    {
+      "word": "back",
+      "start": 15.32,
+      "end": 15.66,
+      "match": "exact"
+    },
+    {
+      "word": "into",
+      "start": 15.66,
+      "end": 15.82,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 15.82,
+      "end": 15.92,
+      "match": "exact"
+    },
+    {
+      "word": "conversation.",
+      "start": 15.92,
+      "end": 16.24,
+      "match": "exact"
+    },
+    {
+      "word": "The",
+      "start": 16.8,
+      "end": 17.24,
+      "match": "exact"
+    },
+    {
+      "word": "model",
+      "start": 17.24,
+      "end": 17.48,
+      "match": "exact"
+    },
+    {
+      "word": "never",
+      "start": 17.48,
+      "end": 17.66,
+      "match": "exact"
+    },
+    {
+      "word": "executes",
+      "start": 17.66,
+      "end": 18.28,
+      "match": "exact"
+    },
+    {
+      "word": "anything",
+      "start": 18.28,
+      "end": 18.44,
+      "match": "exact"
+    },
+    {
+      "word": "itself.",
+      "start": 18.44,
+      "end": 18.82,
+      "match": "exact"
+    },
+    {
+      "word": "It",
+      "start": 19.12,
+      "end": 19.46,
+      "match": "exact"
+    },
+    {
+      "word": "only",
+      "start": 19.46,
+      "end": 19.62,
+      "match": "exact"
+    },
+    {
+      "word": "learns",
+      "start": 19.62,
+      "end": 19.86,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 19.86,
+      "end": 20.02,
+      "match": "exact"
+    },
+    {
+      "word": "ask",
+      "start": 20.02,
+      "end": 20.28,
+      "match": "exact"
+    },
+    {
+      "word": "in",
+      "start": 20.28,
+      "end": 20.44,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 20.44,
+      "end": 20.48,
+      "match": "exact"
+    },
+    {
+      "word": "format",
+      "start": 20.48,
+      "end": 20.78,
+      "match": "exact"
+    },
+    {
+      "word": "your",
+      "start": 20.78,
+      "end": 20.96,
+      "match": "exact"
+    },
+    {
+      "word": "program",
+      "start": 20.96,
+      "end": 21.28,
+      "match": "exact"
+    },
+    {
+      "word": "can",
+      "start": 21.28,
+      "end": 21.44,
+      "match": "exact"
+    },
+    {
+      "word": "trust.",
+      "start": 21.44,
+      "end": 21.74,
+      "match": "exact"
+    },
+    {
+      "word": "Once",
+      "start": 22.06,
+      "end": 22.5,
+      "match": "exact"
+    },
+    {
+      "word": "you",
+      "start": 22.5,
+      "end": 22.62,
+      "match": "exact"
+    },
+    {
+      "word": "see",
+      "start": 22.62,
+      "end": 22.78,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 22.78,
+      "end": 22.96,
+      "match": "exact"
+    },
+    {
+      "word": "boundary",
+      "start": 22.96,
+      "end": 23.2,
+      "match": "exact"
+    },
+    {
+      "word": "clearly,",
+      "start": 23.2,
+      "end": 23.54,
+      "match": "exact"
+    },
+    {
+      "word": "you",
+      "start": 23.78,
+      "end": 23.92,
+      "match": "exact"
+    },
+    {
+      "word": "can",
+      "start": 23.92,
+      "end": 24.06,
+      "match": "exact"
+    },
+    {
+      "word": "wire",
+      "start": 24.06,
+      "end": 24.26,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 24.26,
+      "end": 24.4,
+      "match": "exact"
+    },
+    {
+      "word": "model",
+      "start": 24.4,
+      "end": 24.64,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 24.64,
+      "end": 24.8,
+      "match": "exact"
+    },
+    {
+      "word": "almost",
+      "start": 24.8,
+      "end": 25.0,
+      "match": "exact"
+    },
+    {
+      "word": "anything.",
+      "start": 25.0,
+      "end": 25.26,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "Ask",
+      "start": 0.0,
+      "end": 0.44
+    },
+    {
+      "word": "a",
+      "start": 0.44,
+      "end": 0.56
+    },
+    {
+      "word": "language",
+      "start": 0.56,
+      "end": 0.82
+    },
+    {
+      "word": "model",
+      "start": 0.82,
+      "end": 1.06
+    },
+    {
+      "word": "for",
+      "start": 1.06,
+      "end": 1.28
+    },
+    {
+      "word": "the",
+      "start": 1.28,
+      "end": 1.36
+    },
+    {
+      "word": "weather",
+      "start": 1.36,
+      "end": 1.58
+    },
+    {
+      "word": "in",
+      "start": 1.58,
+      "end": 1.74
+    },
+    {
+      "word": "Paris,",
+      "start": 1.74,
+      "end": 2.04
+    },
+    {
+      "word": "and",
+      "start": 2.24,
+      "end": 2.52
+    },
+    {
+      "word": "it",
+      "start": 2.52,
+      "end": 2.6
+    },
+    {
+      "word": "might",
+      "start": 2.6,
+      "end": 2.7
+    },
+    {
+      "word": "hand",
+      "start": 2.7,
+      "end": 2.92
+    },
+    {
+      "word": "you",
+      "start": 2.92,
+      "end": 3.04
+    },
+    {
+      "word": "a",
+      "start": 3.04,
+      "end": 3.12
+    },
+    {
+      "word": "confident",
+      "start": 3.12,
+      "end": 3.4
+    },
+    {
+      "word": "number",
+      "start": 3.4,
+      "end": 3.72
+    },
+    {
+      "word": "that",
+      "start": 3.72,
+      "end": 3.92
+    },
+    {
+      "word": "is",
+      "start": 3.92,
+      "end": 4.02
+    },
+    {
+      "word": "completely",
+      "start": 4.02,
+      "end": 4.28
+    },
+    {
+      "word": "made",
+      "start": 4.28,
+      "end": 4.6
+    },
+    {
+      "word": "up.",
+      "start": 4.6,
+      "end": 4.82
+    },
+    {
+      "word": "It",
+      "start": 4.98,
+      "end": 5.3
+    },
+    {
+      "word": "has",
+      "start": 5.3,
+      "end": 5.4
+    },
+    {
+      "word": "no",
+      "start": 5.4,
+      "end": 5.54
+    },
+    {
+      "word": "clock,",
+      "start": 5.54,
+      "end": 5.88
+    },
+    {
+      "word": "no",
+      "start": 6.02,
+      "end": 6.12
+    },
+    {
+      "word": "forecast,",
+      "start": 6.12,
+      "end": 6.56
+    },
+    {
+      "word": "and",
+      "start": 6.84,
+      "end": 6.94
+    },
+    {
+      "word": "no",
+      "start": 6.94,
+      "end": 7.06
+    },
+    {
+      "word": "way",
+      "start": 7.06,
+      "end": 7.18
+    },
+    {
+      "word": "to",
+      "start": 7.18,
+      "end": 7.28
+    },
+    {
+      "word": "press",
+      "start": 7.28,
+      "end": 7.46
+    },
+    {
+      "word": "a",
+      "start": 7.46,
+      "end": 7.58
+    },
+    {
+      "word": "button.",
+      "start": 7.58,
+      "end": 7.8
+    },
+    {
+      "word": "Tool",
+      "start": 8.22,
+      "end": 8.52
+    },
+    {
+      "word": "calling",
+      "start": 8.52,
+      "end": 8.74
+    },
+    {
+      "word": "fixes",
+      "start": 8.74,
+      "end": 9.1
+    },
+    {
+      "word": "that.",
+      "start": 9.1,
+      "end": 9.44
+    },
+    {
+      "word": "Instead",
+      "start": 9.64,
+      "end": 10.08
+    },
+    {
+      "word": "of",
+      "start": 10.08,
+      "end": 10.28
+    },
+    {
+      "word": "guessing,",
+      "start": 10.28,
+      "end": 10.52
+    },
+    {
+      "word": "the",
+      "start": 10.74,
+      "end": 10.98
+    },
+    {
+      "word": "model",
+      "start": 10.98,
+      "end": 11.2
+    },
+    {
+      "word": "writes",
+      "start": 11.2,
+      "end": 11.4
+    },
+    {
+      "word": "a",
+      "start": 11.4,
+      "end": 11.6
+    },
+    {
+      "word": "small",
+      "start": 11.6,
+      "end": 11.8
+    },
+    {
+      "word": "structured",
+      "start": 11.8,
+      "end": 12.14
+    },
+    {
+      "word": "request.",
+      "start": 12.14,
+      "end": 12.54
+    },
+    {
+      "word": "Your",
+      "start": 12.88,
+      "end": 13.24
+    },
+    {
+      "word": "code",
+      "start": 13.24,
+      "end": 13.48
+    },
+    {
+      "word": "runs",
+      "start": 13.48,
+      "end": 13.7
+    },
+    {
+      "word": "the",
+      "start": 13.7,
+      "end": 13.9
+    },
+    {
+      "word": "real",
+      "start": 13.9,
+      "end": 14.04
+    },
+    {
+      "word": "function,",
+      "start": 14.04,
+      "end": 14.38
+    },
+    {
+      "word": "and",
+      "start": 14.58,
+      "end": 14.84
+    },
+    {
+      "word": "the",
+      "start": 14.84,
+      "end": 14.92
+    },
+    {
+      "word": "result",
+      "start": 14.92,
+      "end": 15.1
+    },
+    {
+      "word": "flows",
+      "start": 15.1,
+      "end": 15.32
+    },
+    {
+      "word": "back",
+      "start": 15.32,
+      "end": 15.66
+    },
+    {
+      "word": "into",
+      "start": 15.66,
+      "end": 15.82
+    },
+    {
+      "word": "the",
+      "start": 15.82,
+      "end": 15.92
+    },
+    {
+      "word": "conversation.",
+      "start": 15.92,
+      "end": 16.24
+    },
+    {
+      "word": "The",
+      "start": 16.8,
+      "end": 17.24
+    },
+    {
+      "word": "model",
+      "start": 17.24,
+      "end": 17.48
+    },
+    {
+      "word": "never",
+      "start": 17.48,
+      "end": 17.66
+    },
+    {
+      "word": "executes",
+      "start": 17.66,
+      "end": 18.28
+    },
+    {
+      "word": "anything",
+      "start": 18.28,
+      "end": 18.44
+    },
+    {
+      "word": "itself.",
+      "start": 18.44,
+      "end": 18.82
+    },
+    {
+      "word": "It",
+      "start": 19.12,
+      "end": 19.46
+    },
+    {
+      "word": "only",
+      "start": 19.46,
+      "end": 19.62
+    },
+    {
+      "word": "learns",
+      "start": 19.62,
+      "end": 19.86
+    },
+    {
+      "word": "to",
+      "start": 19.86,
+      "end": 20.02
+    },
+    {
+      "word": "ask",
+      "start": 20.02,
+      "end": 20.28
+    },
+    {
+      "word": "in",
+      "start": 20.28,
+      "end": 20.44
+    },
+    {
+      "word": "a",
+      "start": 20.44,
+      "end": 20.48
+    },
+    {
+      "word": "format",
+      "start": 20.48,
+      "end": 20.78
+    },
+    {
+      "word": "your",
+      "start": 20.78,
+      "end": 20.96
+    },
+    {
+      "word": "program",
+      "start": 20.96,
+      "end": 21.28
+    },
+    {
+      "word": "can",
+      "start": 21.28,
+      "end": 21.44
+    },
+    {
+      "word": "trust.",
+      "start": 21.44,
+      "end": 21.74
+    },
+    {
+      "word": "Once",
+      "start": 22.06,
+      "end": 22.5
+    },
+    {
+      "word": "you",
+      "start": 22.5,
+      "end": 22.62
+    },
+    {
+      "word": "see",
+      "start": 22.62,
+      "end": 22.78
+    },
+    {
+      "word": "that",
+      "start": 22.78,
+      "end": 22.96
+    },
+    {
+      "word": "boundary",
+      "start": 22.96,
+      "end": 23.2
+    },
+    {
+      "word": "clearly,",
+      "start": 23.2,
+      "end": 23.54
+    },
+    {
+      "word": "you",
+      "start": 23.78,
+      "end": 23.92
+    },
+    {
+      "word": "can",
+      "start": 23.92,
+      "end": 24.06
+    },
+    {
+      "word": "wire",
+      "start": 24.06,
+      "end": 24.26
+    },
+    {
+      "word": "a",
+      "start": 24.26,
+      "end": 24.4
+    },
+    {
+      "word": "model",
+      "start": 24.4,
+      "end": 24.64
+    },
+    {
+      "word": "to",
+      "start": 24.64,
+      "end": 24.8
+    },
+    {
+      "word": "almost",
+      "start": 24.8,
+      "end": 25.0
+    },
+    {
+      "word": "anything.",
+      "start": 25.0,
+      "end": 25.26
+    }
+  ]
+}

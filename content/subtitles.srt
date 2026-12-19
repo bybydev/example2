@@ -1,39 +1,632 @@
 1
-00:00:00,500 --> 00:00:01,367
-Welcome to this video.
+00:00:00,500 --> 00:00:02,533
+Ask a language model for
+the weather in Paris,
 
 2
-00:00:01,967 --> 00:00:04,533
-Replace this hook paragraph with
-your real opening narration.
+00:00:02,733 --> 00:00:05,333
+and it might hand you a confident
+number that is completely made up.
 
 3
-00:00:07,500 --> 00:00:08,467
-Here is the main point.
+00:00:05,467 --> 00:00:07,067
+It has no clock, no forecast,
 
 4
-00:00:08,733 --> 00:00:13,033
-Split your script into one paragraph
-per blank line so each paragraph maps to
+00:00:07,333 --> 00:00:08,300
+and no way to press a button.
 
 5
-00:00:13,033 --> 00:00:15,767
-one voiceover clip and one
-Whisper timing sidecar.
+00:00:08,733 --> 00:00:09,933
+Tool calling fixes that.
 
 6
-00:00:17,467 --> 00:00:19,033
-If this helped, hit like,
+00:00:10,133 --> 00:00:13,033
+Instead of guessing, the model
+writes a small structured request.
 
 7
-00:00:19,200 --> 00:00:20,300
-subscribe to Spokio Studio,
+00:00:13,367 --> 00:00:14,867
+Your code runs the real function,
 
 8
-00:00:20,600 --> 00:00:21,600
-and drop a comment below.
+00:00:15,067 --> 00:00:16,733
+and the result flows back
+into the conversation.
 
 9
-00:00:22,000 --> 00:00:23,833
+00:00:17,300 --> 00:00:19,333
+The model never executes anything itself.
+
+10
+00:00:19,633 --> 00:00:22,233
+It only learns to ask in a
+format your program can trust.
+
+11
+00:00:22,567 --> 00:00:24,033
+Once you see that boundary clearly,
+
+12
+00:00:24,267 --> 00:00:25,767
+you can wire a model to almost anything.
+
+13
+00:00:28,767 --> 00:00:29,833
+Start with the mental model.
+
+14
+00:00:30,033 --> 00:00:32,000
+A language model predicts the next token,
+
+15
+00:00:32,200 --> 00:00:33,233
+one piece at a time.
+
+16
+00:00:33,500 --> 00:00:35,333
+On its own, it cannot reach the internet,
+
+17
+00:00:35,533 --> 00:00:37,233
+query your database, or send an email.
+
+18
+00:00:37,500 --> 00:00:40,300
+A tool is simply a capability
+you describe in the request,
+
+19
+00:00:40,567 --> 00:00:41,567
+like an item on a menu.
+
+20
+00:00:41,800 --> 00:00:43,633
+You give it a name, a short description,
+
+21
+00:00:43,900 --> 00:00:45,700
+and a schema for the
+arguments it should produce.
+
+22
+00:00:46,100 --> 00:00:47,900
+When the model decides a tool can help,
+
+23
+00:00:48,033 --> 00:00:51,200
+it stops writing ordinary prose and
+emits a structured call instead.
+
+24
+00:00:52,500 --> 00:00:53,800
+That output is a suggestion,
+
+25
+00:00:53,967 --> 00:00:54,633
+not an action.
+
+26
+00:00:54,867 --> 00:00:56,533
+Your application receives the call,
+
+27
+00:00:56,700 --> 00:00:57,767
+decides whether to honor it,
+
+28
+00:00:57,900 --> 00:01:00,200
+executes the real code,
+and returns the result.
+
+29
+00:01:00,767 --> 00:01:02,533
+The model never touches your database,
+
+30
+00:01:02,733 --> 00:01:03,967
+your inbox, or your credit card.
+
+31
+00:01:04,100 --> 00:01:07,400
+It only ever sees the schema you shared
+and the output you choose to send back.
+
+32
+00:01:07,633 --> 00:01:09,067
+This boundary is the whole point.
+
+33
+00:01:09,233 --> 00:01:11,167
+The model proposes, and
+your program decides.
+
+34
+00:01:11,600 --> 00:01:12,833
+Once that split is clear,
+
+35
+00:01:12,967 --> 00:01:15,667
+every tool calling feature starts
+to look like the same small pattern.
+
+36
+00:01:17,767 --> 00:01:19,567
+Now open the tool definition itself.
+
+37
+00:01:20,133 --> 00:01:23,033
+Every major provider asks
+for the same core pieces.
+
+38
+00:01:23,500 --> 00:01:26,533
+First, a clear name, like
+get weather for a city.
+
+39
+00:01:26,800 --> 00:01:29,800
+Next, a description that tells
+the model when to use it,
+
+40
+00:01:29,800 --> 00:01:30,533
+and when not to.
+
+41
+00:01:30,833 --> 00:01:33,433
+Then the parameters,
+written as JSON Schema:
+
+42
+00:01:33,700 --> 00:01:35,400
+an object with typed properties,
+
+43
+00:01:35,700 --> 00:01:36,933
+a list of required fields,
+
+44
+00:01:37,100 --> 00:01:38,800
+and fixed choices called enums.
+
+45
+00:01:39,200 --> 00:01:41,533
+Mark additional properties as not allowed,
+
+46
+00:01:41,533 --> 00:01:44,033
+and turn on strict mode when
+the provider supports it.
+
+47
+00:01:44,033 --> 00:01:47,600
+That schema is the contract your
+code will later validate against.
+
+48
+00:01:48,867 --> 00:01:50,167
+When the model picks this tool,
+
+49
+00:01:50,333 --> 00:01:52,167
+the response contains a structured call,
+
+50
+00:01:52,300 --> 00:01:53,833
+not prose: the tool name,
+
+51
+00:01:54,000 --> 00:01:56,500
+a call identifier, and a
+JSON object of arguments.
+
+52
+00:01:56,900 --> 00:01:58,100
+Here is the subtle part.
+
+53
+00:01:58,533 --> 00:02:00,200
+Those values are generated tokens.
+
+54
+00:02:00,533 --> 00:02:02,067
+They can be malformed, incomplete,
+
+55
+00:02:02,433 --> 00:02:05,467
+or confidently wrong, so your code
+validates them before running anything.
+
+56
+00:02:07,400 --> 00:02:10,500
+On the way back, you attach the
+matching identifier to the tool output,
+
+57
+00:02:10,700 --> 00:02:13,167
+which tells the model exactly
+which request it belongs to.
+
+58
+00:02:13,400 --> 00:02:15,533
+If validation fails, do not crash.
+
+59
+00:02:15,900 --> 00:02:17,833
+Return a clear error
+message as the result,
+
+60
+00:02:17,933 --> 00:02:19,833
+so the model can fix the
+call on the next turn.
+
+61
+00:02:21,700 --> 00:02:22,933
+Now put the pieces in motion.
+
+62
+00:02:23,200 --> 00:02:24,400
+The loop has five beats.
+
+63
+00:02:24,733 --> 00:02:26,933
+First, send your prompt
+together with the tool list.
+
+64
+00:02:27,267 --> 00:02:29,067
+Second, receive a tool call,
+
+65
+00:02:29,067 --> 00:02:30,100
+or several at once.
+
+66
+00:02:30,333 --> 00:02:32,600
+Third, run your code
+and collect each output.
+
+67
+00:02:32,933 --> 00:02:34,767
+Fourth, send those outputs back,
+
+68
+00:02:34,933 --> 00:02:36,133
+tied to their call identifiers.
+
+69
+00:02:36,633 --> 00:02:40,167
+Fifth, receive either a final answer
+or another round of tool requests.
+
+70
+00:02:40,667 --> 00:02:42,700
+Every major provider follows this shape.
+
+71
+00:02:43,133 --> 00:02:46,833
+Anthropic stops with a tool use reason
+and expects tool results on the next turn.
+
+72
+00:02:47,267 --> 00:02:49,267
+OpenAI lays out the identical sequence.
+
+73
+00:02:49,967 --> 00:02:51,467
+Gemini calls it function calling,
+
+74
+00:02:51,467 --> 00:02:52,467
+and the rhythm matches.
+
+75
+00:02:53,833 --> 00:02:57,067
+A loop that can call tools repeatedly
+can also run away from you.
+
+76
+00:02:57,200 --> 00:02:59,267
+So treat it like any other
+production dependency.
+
+77
+00:02:59,767 --> 00:03:02,400
+Cap the number of rounds and
+the total time for a task,
+
+78
+00:03:02,567 --> 00:03:04,833
+and put a timeout on every
+individual tool call.
+
+79
+00:03:05,433 --> 00:03:07,067
+Validate arguments before execution,
+
+80
+00:03:07,400 --> 00:03:10,967
+and return failures as structured tool
+results instead of throwing uncaught
+
+81
+00:03:10,967 --> 00:03:11,267
+exceptions.
+
+82
+00:03:11,967 --> 00:03:13,167
+Keep the full conversation,
+
+83
+00:03:13,467 --> 00:03:15,600
+including the assistant
+tool call and your result,
+
+84
+00:03:15,767 --> 00:03:17,400
+so the model always sees what happened.
+
+85
+00:03:17,800 --> 00:03:21,067
+And notice that one response may
+request several calls in parallel.
+
+86
+00:03:21,067 --> 00:03:22,333
+You can run them together,
+
+87
+00:03:22,333 --> 00:03:24,500
+as long as each result
+carries its own identifier.
+
+88
+00:03:26,600 --> 00:03:28,667
+Good tools are designed, not just exposed.
+
+89
+00:03:29,033 --> 00:03:32,500
+Start with names and descriptions a smart
+newcomer could follow without asking
+
+90
+00:03:32,500 --> 00:03:32,833
+questions.
+
+91
+00:03:33,533 --> 00:03:35,167
+Providers call this the intern test.
+
+92
+00:03:35,533 --> 00:03:38,633
+Use strong types and enums so
+invalid states are hard to express,
+
+93
+00:03:38,867 --> 00:03:40,233
+and keep the active tool list small.
+
+94
+00:03:41,000 --> 00:03:44,500
+OpenAI suggests aiming for fewer than
+twenty functions at the start of a turn,
+
+95
+00:03:44,633 --> 00:03:47,033
+and Gemini recommends ten
+to twenty tools maximum.
+
+96
+00:03:47,467 --> 00:03:50,633
+Also, do not make the model fill
+in values your code already knows,
+
+97
+00:03:50,833 --> 00:03:52,533
+like a user identifier from the session.
+
+98
+00:03:52,833 --> 00:03:54,333
+If two calls always happen together,
+
+99
+00:03:54,533 --> 00:03:55,667
+fold them into a single tool.
+
+100
+00:03:57,067 --> 00:03:59,400
+Two more habits keep tool
+calling reliable at scale.
+
+101
+00:03:59,667 --> 00:04:01,833
+First, never trust a tool call blindly.
+
+102
+00:04:02,533 --> 00:04:05,433
+Validate every argument, grant the
+smallest permissions that work,
+
+103
+00:04:05,600 --> 00:04:08,733
+and ask for user consent before side
+effects like payments or deletions.
+
+104
+00:04:09,200 --> 00:04:12,833
+Remember that tool descriptions and
+tool outputs can carry untrusted text,
+
+105
+00:04:13,033 --> 00:04:14,633
+so treat them as data, not instructions.
+
+106
+00:04:15,533 --> 00:04:17,233
+Second, watch the cost of choice.
+
+107
+00:04:17,600 --> 00:04:21,233
+Every tool definition rides along in
+the prompt and consumes input tokens.
+
+108
+00:04:21,567 --> 00:04:23,133
+When your catalog grows large,
+
+109
+00:04:23,333 --> 00:04:27,100
+use tool search to load tools on demand
+instead of exposing hundreds at once.
+
+110
+00:04:28,867 --> 00:04:31,033
+So far, every app wires its own tool list.
+
+111
+00:04:31,367 --> 00:04:32,533
+The Model Context Protocol,
+
+112
+00:04:33,000 --> 00:04:34,833
+or M C P, makes that layer portable.
+
+113
+00:04:35,267 --> 00:04:37,767
+It is an open protocol built on JSON RPC,
+
+114
+00:04:37,767 --> 00:04:40,367
+with three roles: hosts
+are the AI applications,
+
+115
+00:04:40,800 --> 00:04:42,133
+clients sit inside a host,
+
+116
+00:04:42,233 --> 00:04:43,467
+and servers expose capabilities.
+
+117
+00:04:44,033 --> 00:04:46,233
+A server can offer tools
+the model may call,
+
+118
+00:04:46,433 --> 00:04:47,633
+resources the host can read,
+
+119
+00:04:47,733 --> 00:04:49,033
+and prompts for reusable workflows.
+
+120
+00:04:49,700 --> 00:04:50,700
+The payoff is simple.
+
+121
+00:04:51,000 --> 00:04:52,100
+Write a tool server once,
+
+122
+00:04:52,267 --> 00:04:54,200
+and any compatible host
+can discover and use it,
+
+123
+00:04:54,267 --> 00:04:56,200
+much like a language server
+works across editors.
+
+124
+00:04:56,200 --> 00:04:58,633
+The protocol also puts safety first.
+
+125
+00:04:59,000 --> 00:05:00,533
+Users must consent to actions,
+
+126
+00:05:00,633 --> 00:05:02,500
+and tool descriptions
+are treated as untrusted.
+
+127
+00:05:04,233 --> 00:05:06,167
+Here is the whole picture
+in three sentences.
+
+128
+00:05:06,567 --> 00:05:08,900
+A tool call is structured
+output from the model,
+
+129
+00:05:09,000 --> 00:05:10,533
+never an action it performs itself.
+
+130
+00:05:11,100 --> 00:05:12,600
+Your application owns the schema,
+
+131
+00:05:12,700 --> 00:05:14,100
+the validation, the execution,
+
+132
+00:05:14,367 --> 00:05:15,600
+and the guardrails around the loop.
+
+133
+00:05:15,967 --> 00:05:19,700
+And open standards like the Model Context
+Protocol turn those tools into reusable
+
+134
+00:05:19,700 --> 00:05:20,367
+building blocks.
+
+135
+00:05:20,800 --> 00:05:21,933
+If you remember one line,
+
+136
+00:05:22,100 --> 00:05:23,667
+make it this: the model proposes,
+
+137
+00:05:23,667 --> 00:05:24,600
+and your program decides.
+
+138
+00:05:25,167 --> 00:05:27,400
+Design clear tools, validate every call,
+
+139
+00:05:27,567 --> 00:05:28,500
+and keep the loop bounded.
+
+140
+00:05:30,767 --> 00:05:33,567
+That is tool calling, from
+first principles to production.
+
+141
+00:05:35,500 --> 00:05:37,067
+If this helped, hit like,
+
+142
+00:05:37,233 --> 00:05:38,333
+subscribe to Spokio Studio,
+
+143
+00:05:38,633 --> 00:05:39,633
+and drop a comment below.
+
+144
+00:05:40,033 --> 00:05:41,867
 Thanks for watching, and
 see you in the next one.

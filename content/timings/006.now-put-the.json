@@ -1,0 +1,1075 @@
+{
+  "audio": "006.now-put-the.mp3",
+  "paragraph": 6,
+  "text": "Now put the pieces in motion. The loop has five beats. First, send your prompt together with the tool list. Second, receive a tool call, or several at once. Third, run your code and collect each output. Fourth, send those outputs back, tied to their call identifiers. Fifth, receive either a final answer or another round of tool requests. Every major provider follows this shape. Anthropic stops with a tool use reason and expects tool results on the next turn. OpenAI lays out the identical sequence. Gemini calls it function calling, and the rhythm matches.",
+  "transcript": "Now put the pieces in motion. The loop has five beats. First, send your prompt together with the tool list. Second, receive a tool call or several at once. Third, run your code and collect each output. Fourth, send those outputs back, tied to their call identifiers. Fifth, receive either a final answer or another round of tool requests. Every major provider follows this shape. Anthropix stops with a tool use reason and expects tool results on the next turn. OpenAI lays out the identical sequence. Gemini calls it function calling and the rhythm matches.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 1
+    }
+  ],
+  "duration": 31.32,
+  "failed_words": 1,
+  "failures": [
+    {
+      "index": 65,
+      "word": "Anthropic",
+      "match": "approx",
+      "heard": "Anthropix",
+      "start": 21.44
+    }
+  ],
+  "extra_heard": [],
+  "words": [
+    {
+      "word": "Now",
+      "start": 0.0,
+      "end": 0.32,
+      "match": "exact"
+    },
+    {
+      "word": "put",
+      "start": 0.32,
+      "end": 0.44,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 0.44,
+      "end": 0.58,
+      "match": "exact"
+    },
+    {
+      "word": "pieces",
+      "start": 0.58,
+      "end": 0.78,
+      "match": "exact"
+    },
+    {
+      "word": "in",
+      "start": 0.78,
+      "end": 0.98,
+      "match": "exact"
+    },
+    {
+      "word": "motion.",
+      "start": 0.98,
+      "end": 1.22,
+      "match": "exact"
+    },
+    {
+      "word": "The",
+      "start": 1.5,
+      "end": 1.76,
+      "match": "exact"
+    },
+    {
+      "word": "loop",
+      "start": 1.76,
+      "end": 1.96,
+      "match": "exact"
+    },
+    {
+      "word": "has",
+      "start": 1.96,
+      "end": 2.1,
+      "match": "exact"
+    },
+    {
+      "word": "five",
+      "start": 2.1,
+      "end": 2.4,
+      "match": "exact"
+    },
+    {
+      "word": "beats.",
+      "start": 2.4,
+      "end": 2.7,
+      "match": "exact"
+    },
+    {
+      "word": "First,",
+      "start": 3.04,
+      "end": 3.4,
+      "match": "exact"
+    },
+    {
+      "word": "send",
+      "start": 3.6,
+      "end": 3.86,
+      "match": "exact"
+    },
+    {
+      "word": "your",
+      "start": 3.86,
+      "end": 4.0,
+      "match": "exact"
+    },
+    {
+      "word": "prompt",
+      "start": 4.0,
+      "end": 4.22,
+      "match": "exact"
+    },
+    {
+      "word": "together",
+      "start": 4.22,
+      "end": 4.46,
+      "match": "exact"
+    },
+    {
+      "word": "with",
+      "start": 4.46,
+      "end": 4.74,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 4.74,
+      "end": 4.86,
+      "match": "exact"
+    },
+    {
+      "word": "tool",
+      "start": 4.86,
+      "end": 5.02,
+      "match": "exact"
+    },
+    {
+      "word": "list.",
+      "start": 5.02,
+      "end": 5.22,
+      "match": "exact"
+    },
+    {
+      "word": "Second,",
+      "start": 5.58,
+      "end": 6.1,
+      "match": "exact"
+    },
+    {
+      "word": "receive",
+      "start": 6.32,
+      "end": 6.74,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 6.74,
+      "end": 6.92,
+      "match": "exact"
+    },
+    {
+      "word": "tool",
+      "start": 6.92,
+      "end": 7.1,
+      "match": "exact"
+    },
+    {
+      "word": "call,",
+      "start": 7.1,
+      "end": 7.38,
+      "match": "exact"
+    },
+    {
+      "word": "or",
+      "start": 7.38,
+      "end": 7.72,
+      "match": "exact"
+    },
+    {
+      "word": "several",
+      "start": 7.72,
+      "end": 8.04,
+      "match": "exact"
+    },
+    {
+      "word": "at",
+      "start": 8.04,
+      "end": 8.18,
+      "match": "exact"
+    },
+    {
+      "word": "once.",
+      "start": 8.18,
+      "end": 8.4,
+      "match": "exact"
+    },
+    {
+      "word": "Third,",
+      "start": 8.64,
+      "end": 9.02,
+      "match": "exact"
+    },
+    {
+      "word": "run",
+      "start": 9.26,
+      "end": 9.56,
+      "match": "exact"
+    },
+    {
+      "word": "your",
+      "start": 9.56,
+      "end": 9.74,
+      "match": "exact"
+    },
+    {
+      "word": "code",
+      "start": 9.74,
+      "end": 10.02,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 10.02,
+      "end": 10.18,
+      "match": "exact"
+    },
+    {
+      "word": "collect",
+      "start": 10.18,
+      "end": 10.4,
+      "match": "exact"
+    },
+    {
+      "word": "each",
+      "start": 10.4,
+      "end": 10.6,
+      "match": "exact"
+    },
+    {
+      "word": "output.",
+      "start": 10.6,
+      "end": 10.9,
+      "match": "exact"
+    },
+    {
+      "word": "Fourth,",
+      "start": 11.24,
+      "end": 11.74,
+      "match": "exact"
+    },
+    {
+      "word": "send",
+      "start": 11.9,
+      "end": 12.24,
+      "match": "exact"
+    },
+    {
+      "word": "those",
+      "start": 12.24,
+      "end": 12.44,
+      "match": "exact"
+    },
+    {
+      "word": "outputs",
+      "start": 12.44,
+      "end": 12.74,
+      "match": "exact"
+    },
+    {
+      "word": "back,",
+      "start": 12.74,
+      "end": 13.08,
+      "match": "exact"
+    },
+    {
+      "word": "tied",
+      "start": 13.24,
+      "end": 13.46,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 13.46,
+      "end": 13.62,
+      "match": "exact"
+    },
+    {
+      "word": "their",
+      "start": 13.62,
+      "end": 13.74,
+      "match": "exact"
+    },
+    {
+      "word": "call",
+      "start": 13.74,
+      "end": 13.9,
+      "match": "exact"
+    },
+    {
+      "word": "identifiers.",
+      "start": 13.9,
+      "end": 14.44,
+      "match": "exact"
+    },
+    {
+      "word": "Fifth,",
+      "start": 14.92,
+      "end": 15.44,
+      "match": "exact"
+    },
+    {
+      "word": "receive",
+      "start": 15.6,
+      "end": 16.0,
+      "match": "exact"
+    },
+    {
+      "word": "either",
+      "start": 16.0,
+      "end": 16.32,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 16.32,
+      "end": 16.48,
+      "match": "exact"
+    },
+    {
+      "word": "final",
+      "start": 16.48,
+      "end": 16.7,
+      "match": "exact"
+    },
+    {
+      "word": "answer",
+      "start": 16.7,
+      "end": 17.04,
+      "match": "exact"
+    },
+    {
+      "word": "or",
+      "start": 17.04,
+      "end": 17.34,
+      "match": "exact"
+    },
+    {
+      "word": "another",
+      "start": 17.34,
+      "end": 17.54,
+      "match": "exact"
+    },
+    {
+      "word": "round",
+      "start": 17.54,
+      "end": 17.82,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 17.82,
+      "end": 18.0,
+      "match": "exact"
+    },
+    {
+      "word": "tool",
+      "start": 18.0,
+      "end": 18.14,
+      "match": "exact"
+    },
+    {
+      "word": "requests.",
+      "start": 18.14,
+      "end": 18.46,
+      "match": "exact"
+    },
+    {
+      "word": "Every",
+      "start": 18.98,
+      "end": 19.5,
+      "match": "exact"
+    },
+    {
+      "word": "major",
+      "start": 19.5,
+      "end": 19.74,
+      "match": "exact"
+    },
+    {
+      "word": "provider",
+      "start": 19.74,
+      "end": 20.04,
+      "match": "exact"
+    },
+    {
+      "word": "follows",
+      "start": 20.04,
+      "end": 20.5,
+      "match": "exact"
+    },
+    {
+      "word": "this",
+      "start": 20.5,
+      "end": 20.74,
+      "match": "exact"
+    },
+    {
+      "word": "shape.",
+      "start": 20.74,
+      "end": 21.0,
+      "match": "exact"
+    },
+    {
+      "word": "Anthropic",
+      "start": 21.44,
+      "end": 21.96,
+      "match": "approx",
+      "heard": "Anthropix"
+    },
+    {
+      "word": "stops",
+      "start": 21.96,
+      "end": 22.18,
+      "match": "exact"
+    },
+    {
+      "word": "with",
+      "start": 22.18,
+      "end": 22.46,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 22.46,
+      "end": 22.52,
+      "match": "exact"
+    },
+    {
+      "word": "tool",
+      "start": 22.52,
+      "end": 22.76,
+      "match": "exact"
+    },
+    {
+      "word": "use",
+      "start": 22.76,
+      "end": 22.96,
+      "match": "exact"
+    },
+    {
+      "word": "reason",
+      "start": 22.96,
+      "end": 23.26,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 23.26,
+      "end": 23.56,
+      "match": "exact"
+    },
+    {
+      "word": "expects",
+      "start": 23.56,
+      "end": 23.82,
+      "match": "exact"
+    },
+    {
+      "word": "tool",
+      "start": 23.82,
+      "end": 24.1,
+      "match": "exact"
+    },
+    {
+      "word": "results",
+      "start": 24.1,
+      "end": 24.48,
+      "match": "exact"
+    },
+    {
+      "word": "on",
+      "start": 24.48,
+      "end": 24.66,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 24.66,
+      "end": 24.74,
+      "match": "exact"
+    },
+    {
+      "word": "next",
+      "start": 24.74,
+      "end": 24.9,
+      "match": "exact"
+    },
+    {
+      "word": "turn.",
+      "start": 24.9,
+      "end": 25.12,
+      "match": "exact"
+    },
+    {
+      "word": "OpenAI",
+      "start": 25.58,
+      "end": 26.1,
+      "match": "exact"
+    },
+    {
+      "word": "lays",
+      "start": 26.1,
+      "end": 26.48,
+      "match": "exact"
+    },
+    {
+      "word": "out",
+      "start": 26.48,
+      "end": 26.74,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 26.74,
+      "end": 26.84,
+      "match": "exact"
+    },
+    {
+      "word": "identical",
+      "start": 26.84,
+      "end": 27.12,
+      "match": "exact"
+    },
+    {
+      "word": "sequence.",
+      "start": 27.12,
+      "end": 27.56,
+      "match": "exact"
+    },
+    {
+      "word": "Gemini",
+      "start": 28.28,
+      "end": 28.76,
+      "match": "exact"
+    },
+    {
+      "word": "calls",
+      "start": 28.76,
+      "end": 28.96,
+      "match": "exact"
+    },
+    {
+      "word": "it",
+      "start": 28.96,
+      "end": 29.18,
+      "match": "exact"
+    },
+    {
+      "word": "function",
+      "start": 29.18,
+      "end": 29.44,
+      "match": "exact"
+    },
+    {
+      "word": "calling,",
+      "start": 29.44,
+      "end": 29.76,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 29.76,
+      "end": 30.18,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 30.18,
+      "end": 30.3,
+      "match": "exact"
+    },
+    {
+      "word": "rhythm",
+      "start": 30.3,
+      "end": 30.5,
+      "match": "exact"
+    },
+    {
+      "word": "matches.",
+      "start": 30.5,
+      "end": 30.76,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "Now",
+      "start": 0.0,
+      "end": 0.32
+    },
+    {
+      "word": "put",
+      "start": 0.32,
+      "end": 0.44
+    },
+    {
+      "word": "the",
+      "start": 0.44,
+      "end": 0.58
+    },
+    {
+      "word": "pieces",
+      "start": 0.58,
+      "end": 0.78
+    },
+    {
+      "word": "in",
+      "start": 0.78,
+      "end": 0.98
+    },
+    {
+      "word": "motion.",
+      "start": 0.98,
+      "end": 1.22
+    },
+    {
+      "word": "The",
+      "start": 1.5,
+      "end": 1.76
+    },
+    {
+      "word": "loop",
+      "start": 1.76,
+      "end": 1.96
+    },
+    {
+      "word": "has",
+      "start": 1.96,
+      "end": 2.1
+    },
+    {
+      "word": "five",
+      "start": 2.1,
+      "end": 2.4
+    },
+    {
+      "word": "beats.",
+      "start": 2.4,
+      "end": 2.7
+    },
+    {
+      "word": "First,",
+      "start": 3.04,
+      "end": 3.4
+    },
+    {
+      "word": "send",
+      "start": 3.6,
+      "end": 3.86
+    },
+    {
+      "word": "your",
+      "start": 3.86,
+      "end": 4.0
+    },
+    {
+      "word": "prompt",
+      "start": 4.0,
+      "end": 4.22
+    },
+    {
+      "word": "together",
+      "start": 4.22,
+      "end": 4.46
+    },
+    {
+      "word": "with",
+      "start": 4.46,
+      "end": 4.74
+    },
+    {
+      "word": "the",
+      "start": 4.74,
+      "end": 4.86
+    },
+    {
+      "word": "tool",
+      "start": 4.86,
+      "end": 5.02
+    },
+    {
+      "word": "list.",
+      "start": 5.02,
+      "end": 5.22
+    },
+    {
+      "word": "Second,",
+      "start": 5.58,
+      "end": 6.1
+    },
+    {
+      "word": "receive",
+      "start": 6.32,
+      "end": 6.74
+    },
+    {
+      "word": "a",
+      "start": 6.74,
+      "end": 6.92
+    },
+    {
+      "word": "tool",
+      "start": 6.92,
+      "end": 7.1
+    },
+    {
+      "word": "call",
+      "start": 7.1,
+      "end": 7.38
+    },
+    {
+      "word": "or",
+      "start": 7.38,
+      "end": 7.72
+    },
+    {
+      "word": "several",
+      "start": 7.72,
+      "end": 8.04
+    },
+    {
+      "word": "at",
+      "start": 8.04,
+      "end": 8.18
+    },
+    {
+      "word": "once.",
+      "start": 8.18,
+      "end": 8.4
+    },
+    {
+      "word": "Third,",
+      "start": 8.64,
+      "end": 9.02
+    },
+    {
+      "word": "run",
+      "start": 9.26,
+      "end": 9.56
+    },
+    {
+      "word": "your",
+      "start": 9.56,
+      "end": 9.74
+    },
+    {
+      "word": "code",
+      "start": 9.74,
+      "end": 10.02
+    },
+    {
+      "word": "and",
+      "start": 10.02,
+      "end": 10.18
+    },
+    {
+      "word": "collect",
+      "start": 10.18,
+      "end": 10.4
+    },
+    {
+      "word": "each",
+      "start": 10.4,
+      "end": 10.6
+    },
+    {
+      "word": "output.",
+      "start": 10.6,
+      "end": 10.9
+    },
+    {
+      "word": "Fourth,",
+      "start": 11.24,
+      "end": 11.74
+    },
+    {
+      "word": "send",
+      "start": 11.9,
+      "end": 12.24
+    },
+    {
+      "word": "those",
+      "start": 12.24,
+      "end": 12.44
+    },
+    {
+      "word": "outputs",
+      "start": 12.44,
+      "end": 12.74
+    },
+    {
+      "word": "back,",
+      "start": 12.74,
+      "end": 13.08
+    },
+    {
+      "word": "tied",
+      "start": 13.24,
+      "end": 13.46
+    },
+    {
+      "word": "to",
+      "start": 13.46,
+      "end": 13.62
+    },
+    {
+      "word": "their",
+      "start": 13.62,
+      "end": 13.74
+    },
+    {
+      "word": "call",
+      "start": 13.74,
+      "end": 13.9
+    },
+    {
+      "word": "identifiers.",
+      "start": 13.9,
+      "end": 14.44
+    },
+    {
+      "word": "Fifth,",
+      "start": 14.92,
+      "end": 15.44
+    },
+    {
+      "word": "receive",
+      "start": 15.6,
+      "end": 16.0
+    },
+    {
+      "word": "either",
+      "start": 16.0,
+      "end": 16.32
+    },
+    {
+      "word": "a",
+      "start": 16.32,
+      "end": 16.48
+    },
+    {
+      "word": "final",
+      "start": 16.48,
+      "end": 16.7
+    },
+    {
+      "word": "answer",
+      "start": 16.7,
+      "end": 17.04
+    },
+    {
+      "word": "or",
+      "start": 17.04,
+      "end": 17.34
+    },
+    {
+      "word": "another",
+      "start": 17.34,
+      "end": 17.54
+    },
+    {
+      "word": "round",
+      "start": 17.54,
+      "end": 17.82
+    },
+    {
+      "word": "of",
+      "start": 17.82,
+      "end": 18.0
+    },
+    {
+      "word": "tool",
+      "start": 18.0,
+      "end": 18.14
+    },
+    {
+      "word": "requests.",
+      "start": 18.14,
+      "end": 18.46
+    },
+    {
+      "word": "Every",
+      "start": 18.98,
+      "end": 19.5
+    },
+    {
+      "word": "major",
+      "start": 19.5,
+      "end": 19.74
+    },
+    {
+      "word": "provider",
+      "start": 19.74,
+      "end": 20.04
+    },
+    {
+      "word": "follows",
+      "start": 20.04,
+      "end": 20.5
+    },
+    {
+      "word": "this",
+      "start": 20.5,
+      "end": 20.74
+    },
+    {
+      "word": "shape.",
+      "start": 20.74,
+      "end": 21.0
+    },
+    {
+      "word": "Anthropix",
+      "start": 21.44,
+      "end": 21.96
+    },
+    {
+      "word": "stops",
+      "start": 21.96,
+      "end": 22.18
+    },
+    {
+      "word": "with",
+      "start": 22.18,
+      "end": 22.46
+    },
+    {
+      "word": "a",
+      "start": 22.46,
+      "end": 22.52
+    },
+    {
+      "word": "tool",
+      "start": 22.52,
+      "end": 22.76
+    },
+    {
+      "word": "use",
+      "start": 22.76,
+      "end": 22.96
+    },
+    {
+      "word": "reason",
+      "start": 22.96,
+      "end": 23.26
+    },
+    {
+      "word": "and",
+      "start": 23.26,
+      "end": 23.56
+    },
+    {
+      "word": "expects",
+      "start": 23.56,
+      "end": 23.82
+    },
+    {
+      "word": "tool",
+      "start": 23.82,
+      "end": 24.1
+    },
+    {
+      "word": "results",
+      "start": 24.1,
+      "end": 24.48
+    },
+    {
+      "word": "on",
+      "start": 24.48,
+      "end": 24.66
+    },
+    {
+      "word": "the",
+      "start": 24.66,
+      "end": 24.74
+    },
+    {
+      "word": "next",
+      "start": 24.74,
+      "end": 24.9
+    },
+    {
+      "word": "turn.",
+      "start": 24.9,
+      "end": 25.12
+    },
+    {
+      "word": "OpenAI",
+      "start": 25.58,
+      "end": 26.1
+    },
+    {
+      "word": "lays",
+      "start": 26.1,
+      "end": 26.48
+    },
+    {
+      "word": "out",
+      "start": 26.48,
+      "end": 26.74
+    },
+    {
+      "word": "the",
+      "start": 26.74,
+      "end": 26.84
+    },
+    {
+      "word": "identical",
+      "start": 26.84,
+      "end": 27.12
+    },
+    {
+      "word": "sequence.",
+      "start": 27.12,
+      "end": 27.56
+    },
+    {
+      "word": "Gemini",
+      "start": 28.28,
+      "end": 28.76
+    },
+    {
+      "word": "calls",
+      "start": 28.76,
+      "end": 28.96
+    },
+    {
+      "word": "it",
+      "start": 28.96,
+      "end": 29.18
+    },
+    {
+      "word": "function",
+      "start": 29.18,
+      "end": 29.44
+    },
+    {
+      "word": "calling",
+      "start": 29.44,
+      "end": 29.76
+    },
+    {
+      "word": "and",
+      "start": 29.76,
+      "end": 30.18
+    },
+    {
+      "word": "the",
+      "start": 30.18,
+      "end": 30.3
+    },
+    {
+      "word": "rhythm",
+      "start": 30.3,
+      "end": 30.5
+    },
+    {
+      "word": "matches.",
+      "start": 30.5,
+      "end": 30.76
+    }
+  ]
+}

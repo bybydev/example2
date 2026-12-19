@@ -1,0 +1,1143 @@
+{
+  "audio": "007.a-loop-that.mp3",
+  "paragraph": 7,
+  "text": "A loop that can call tools repeatedly can also run away from you. So treat it like any other production dependency. Cap the number of rounds and the total time for a task, and put a timeout on every individual tool call. Validate arguments before execution, and return failures as structured tool results instead of throwing uncaught exceptions. Keep the full conversation, including the assistant tool call and your result, so the model always sees what happened. And notice that one response may request several calls in parallel. You can run them together, as long as each result carries its own identifier.",
+  "transcript": "A loop that can call tools repeatedly can also run away from you, so treat it like any other production dependency. Cap the number of rounds and the total time for a task, and put a timeout on every individual tool call. Validate arguments before execution, and return failures as structured tool results instead of throwing uncaught exceptions. Keep the full conversation, including the assistant tool call and your result, so the model always sees what happened. And notice that one response may request several calls in parallel. You can run them together as long as each result carries its own identifier.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 0
+    }
+  ],
+  "duration": 31.36,
+  "failed_words": 0,
+  "failures": [],
+  "extra_heard": [],
+  "words": [
+    {
+      "word": "A",
+      "start": 0.0,
+      "end": 0.26,
+      "match": "exact"
+    },
+    {
+      "word": "loop",
+      "start": 0.26,
+      "end": 0.5,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 0.5,
+      "end": 0.66,
+      "match": "exact"
+    },
+    {
+      "word": "can",
+      "start": 0.66,
+      "end": 0.78,
+      "match": "exact"
+    },
+    {
+      "word": "call",
+      "start": 0.78,
+      "end": 1.02,
+      "match": "exact"
+    },
+    {
+      "word": "tools",
+      "start": 1.02,
+      "end": 1.24,
+      "match": "exact"
+    },
+    {
+      "word": "repeatedly",
+      "start": 1.24,
+      "end": 1.78,
+      "match": "exact"
+    },
+    {
+      "word": "can",
+      "start": 1.78,
+      "end": 2.14,
+      "match": "exact"
+    },
+    {
+      "word": "also",
+      "start": 2.14,
+      "end": 2.42,
+      "match": "exact"
+    },
+    {
+      "word": "run",
+      "start": 2.42,
+      "end": 2.64,
+      "match": "exact"
+    },
+    {
+      "word": "away",
+      "start": 2.64,
+      "end": 2.82,
+      "match": "exact"
+    },
+    {
+      "word": "from",
+      "start": 2.82,
+      "end": 3.06,
+      "match": "exact"
+    },
+    {
+      "word": "you.",
+      "start": 3.06,
+      "end": 3.22,
+      "match": "exact"
+    },
+    {
+      "word": "So",
+      "start": 3.36,
+      "end": 3.66,
+      "match": "exact"
+    },
+    {
+      "word": "treat",
+      "start": 3.66,
+      "end": 3.98,
+      "match": "exact"
+    },
+    {
+      "word": "it",
+      "start": 3.98,
+      "end": 4.18,
+      "match": "exact"
+    },
+    {
+      "word": "like",
+      "start": 4.18,
+      "end": 4.3,
+      "match": "exact"
+    },
+    {
+      "word": "any",
+      "start": 4.3,
+      "end": 4.5,
+      "match": "exact"
+    },
+    {
+      "word": "other",
+      "start": 4.5,
+      "end": 4.72,
+      "match": "exact"
+    },
+    {
+      "word": "production",
+      "start": 4.72,
+      "end": 5.0,
+      "match": "exact"
+    },
+    {
+      "word": "dependency.",
+      "start": 5.0,
+      "end": 5.44,
+      "match": "exact"
+    },
+    {
+      "word": "Cap",
+      "start": 5.94,
+      "end": 6.24,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 6.24,
+      "end": 6.44,
+      "match": "exact"
+    },
+    {
+      "word": "number",
+      "start": 6.44,
+      "end": 6.64,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 6.64,
+      "end": 6.82,
+      "match": "exact"
+    },
+    {
+      "word": "rounds",
+      "start": 6.82,
+      "end": 7.16,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 7.16,
+      "end": 7.36,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 7.36,
+      "end": 7.46,
+      "match": "exact"
+    },
+    {
+      "word": "total",
+      "start": 7.46,
+      "end": 7.68,
+      "match": "exact"
+    },
+    {
+      "word": "time",
+      "start": 7.68,
+      "end": 7.9,
+      "match": "exact"
+    },
+    {
+      "word": "for",
+      "start": 7.9,
+      "end": 8.14,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 8.14,
+      "end": 8.22,
+      "match": "exact"
+    },
+    {
+      "word": "task,",
+      "start": 8.22,
+      "end": 8.58,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 8.74,
+      "end": 8.98,
+      "match": "exact"
+    },
+    {
+      "word": "put",
+      "start": 8.98,
+      "end": 9.14,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 9.14,
+      "end": 9.26,
+      "match": "exact"
+    },
+    {
+      "word": "timeout",
+      "start": 9.26,
+      "end": 9.64,
+      "match": "exact"
+    },
+    {
+      "word": "on",
+      "start": 9.64,
+      "end": 9.8,
+      "match": "exact"
+    },
+    {
+      "word": "every",
+      "start": 9.8,
+      "end": 10.02,
+      "match": "exact"
+    },
+    {
+      "word": "individual",
+      "start": 10.02,
+      "end": 10.46,
+      "match": "exact"
+    },
+    {
+      "word": "tool",
+      "start": 10.46,
+      "end": 10.74,
+      "match": "exact"
+    },
+    {
+      "word": "call.",
+      "start": 10.74,
+      "end": 11.0,
+      "match": "exact"
+    },
+    {
+      "word": "Validate",
+      "start": 11.6,
+      "end": 12.12,
+      "match": "exact"
+    },
+    {
+      "word": "arguments",
+      "start": 12.12,
+      "end": 12.4,
+      "match": "exact"
+    },
+    {
+      "word": "before",
+      "start": 12.4,
+      "end": 12.72,
+      "match": "exact"
+    },
+    {
+      "word": "execution,",
+      "start": 12.72,
+      "end": 13.24,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 13.56,
+      "end": 13.88,
+      "match": "exact"
+    },
+    {
+      "word": "return",
+      "start": 13.88,
+      "end": 14.08,
+      "match": "exact"
+    },
+    {
+      "word": "failures",
+      "start": 14.08,
+      "end": 14.62,
+      "match": "exact"
+    },
+    {
+      "word": "as",
+      "start": 14.62,
+      "end": 14.88,
+      "match": "exact"
+    },
+    {
+      "word": "structured",
+      "start": 14.88,
+      "end": 15.2,
+      "match": "exact"
+    },
+    {
+      "word": "tool",
+      "start": 15.2,
+      "end": 15.48,
+      "match": "exact"
+    },
+    {
+      "word": "results",
+      "start": 15.48,
+      "end": 15.9,
+      "match": "exact"
+    },
+    {
+      "word": "instead",
+      "start": 15.9,
+      "end": 16.14,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 16.14,
+      "end": 16.44,
+      "match": "exact"
+    },
+    {
+      "word": "throwing",
+      "start": 16.44,
+      "end": 16.66,
+      "match": "exact"
+    },
+    {
+      "word": "uncaught",
+      "start": 16.66,
+      "end": 17.14,
+      "match": "exact"
+    },
+    {
+      "word": "exceptions.",
+      "start": 17.14,
+      "end": 17.42,
+      "match": "exact"
+    },
+    {
+      "word": "Keep",
+      "start": 18.14,
+      "end": 18.5,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 18.5,
+      "end": 18.7,
+      "match": "exact"
+    },
+    {
+      "word": "full",
+      "start": 18.7,
+      "end": 18.82,
+      "match": "exact"
+    },
+    {
+      "word": "conversation,",
+      "start": 18.82,
+      "end": 19.34,
+      "match": "exact"
+    },
+    {
+      "word": "including",
+      "start": 19.62,
+      "end": 20.0,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 20.0,
+      "end": 20.26,
+      "match": "exact"
+    },
+    {
+      "word": "assistant",
+      "start": 20.26,
+      "end": 20.5,
+      "match": "exact"
+    },
+    {
+      "word": "tool",
+      "start": 20.5,
+      "end": 20.8,
+      "match": "exact"
+    },
+    {
+      "word": "call",
+      "start": 20.8,
+      "end": 21.06,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 21.06,
+      "end": 21.32,
+      "match": "exact"
+    },
+    {
+      "word": "your",
+      "start": 21.32,
+      "end": 21.48,
+      "match": "exact"
+    },
+    {
+      "word": "result,",
+      "start": 21.48,
+      "end": 21.78,
+      "match": "exact"
+    },
+    {
+      "word": "so",
+      "start": 21.92,
+      "end": 22.12,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 22.12,
+      "end": 22.26,
+      "match": "exact"
+    },
+    {
+      "word": "model",
+      "start": 22.26,
+      "end": 22.52,
+      "match": "exact"
+    },
+    {
+      "word": "always",
+      "start": 22.52,
+      "end": 22.8,
+      "match": "exact"
+    },
+    {
+      "word": "sees",
+      "start": 22.8,
+      "end": 23.08,
+      "match": "exact"
+    },
+    {
+      "word": "what",
+      "start": 23.08,
+      "end": 23.22,
+      "match": "exact"
+    },
+    {
+      "word": "happened.",
+      "start": 23.22,
+      "end": 23.56,
+      "match": "exact"
+    },
+    {
+      "word": "And",
+      "start": 23.96,
+      "end": 24.48,
+      "match": "exact"
+    },
+    {
+      "word": "notice",
+      "start": 24.48,
+      "end": 24.74,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 24.74,
+      "end": 24.9,
+      "match": "exact"
+    },
+    {
+      "word": "one",
+      "start": 24.9,
+      "end": 25.08,
+      "match": "exact"
+    },
+    {
+      "word": "response",
+      "start": 25.08,
+      "end": 25.4,
+      "match": "exact"
+    },
+    {
+      "word": "may",
+      "start": 25.4,
+      "end": 25.76,
+      "match": "exact"
+    },
+    {
+      "word": "request",
+      "start": 25.76,
+      "end": 26.06,
+      "match": "exact"
+    },
+    {
+      "word": "several",
+      "start": 26.06,
+      "end": 26.46,
+      "match": "exact"
+    },
+    {
+      "word": "calls",
+      "start": 26.46,
+      "end": 26.78,
+      "match": "exact"
+    },
+    {
+      "word": "in",
+      "start": 26.78,
+      "end": 26.92,
+      "match": "exact"
+    },
+    {
+      "word": "parallel.",
+      "start": 26.92,
+      "end": 27.24,
+      "match": "exact"
+    },
+    {
+      "word": "You",
+      "start": 27.24,
+      "end": 27.8,
+      "match": "exact"
+    },
+    {
+      "word": "can",
+      "start": 27.8,
+      "end": 27.98,
+      "match": "exact"
+    },
+    {
+      "word": "run",
+      "start": 27.98,
+      "end": 28.16,
+      "match": "exact"
+    },
+    {
+      "word": "them",
+      "start": 28.16,
+      "end": 28.26,
+      "match": "exact"
+    },
+    {
+      "word": "together,",
+      "start": 28.26,
+      "end": 28.5,
+      "match": "exact"
+    },
+    {
+      "word": "as",
+      "start": 28.5,
+      "end": 28.98,
+      "match": "exact"
+    },
+    {
+      "word": "long",
+      "start": 28.98,
+      "end": 29.12,
+      "match": "exact"
+    },
+    {
+      "word": "as",
+      "start": 29.12,
+      "end": 29.3,
+      "match": "exact"
+    },
+    {
+      "word": "each",
+      "start": 29.3,
+      "end": 29.46,
+      "match": "exact"
+    },
+    {
+      "word": "result",
+      "start": 29.46,
+      "end": 29.74,
+      "match": "exact"
+    },
+    {
+      "word": "carries",
+      "start": 29.74,
+      "end": 30.06,
+      "match": "exact"
+    },
+    {
+      "word": "its",
+      "start": 30.06,
+      "end": 30.26,
+      "match": "exact"
+    },
+    {
+      "word": "own",
+      "start": 30.26,
+      "end": 30.4,
+      "match": "exact"
+    },
+    {
+      "word": "identifier.",
+      "start": 30.4,
+      "end": 30.66,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "A",
+      "start": 0.0,
+      "end": 0.26
+    },
+    {
+      "word": "loop",
+      "start": 0.26,
+      "end": 0.5
+    },
+    {
+      "word": "that",
+      "start": 0.5,
+      "end": 0.66
+    },
+    {
+      "word": "can",
+      "start": 0.66,
+      "end": 0.78
+    },
+    {
+      "word": "call",
+      "start": 0.78,
+      "end": 1.02
+    },
+    {
+      "word": "tools",
+      "start": 1.02,
+      "end": 1.24
+    },
+    {
+      "word": "repeatedly",
+      "start": 1.24,
+      "end": 1.78
+    },
+    {
+      "word": "can",
+      "start": 1.78,
+      "end": 2.14
+    },
+    {
+      "word": "also",
+      "start": 2.14,
+      "end": 2.42
+    },
+    {
+      "word": "run",
+      "start": 2.42,
+      "end": 2.64
+    },
+    {
+      "word": "away",
+      "start": 2.64,
+      "end": 2.82
+    },
+    {
+      "word": "from",
+      "start": 2.82,
+      "end": 3.06
+    },
+    {
+      "word": "you,",
+      "start": 3.06,
+      "end": 3.22
+    },
+    {
+      "word": "so",
+      "start": 3.36,
+      "end": 3.66
+    },
+    {
+      "word": "treat",
+      "start": 3.66,
+      "end": 3.98
+    },
+    {
+      "word": "it",
+      "start": 3.98,
+      "end": 4.18
+    },
+    {
+      "word": "like",
+      "start": 4.18,
+      "end": 4.3
+    },
+    {
+      "word": "any",
+      "start": 4.3,
+      "end": 4.5
+    },
+    {
+      "word": "other",
+      "start": 4.5,
+      "end": 4.72
+    },
+    {
+      "word": "production",
+      "start": 4.72,
+      "end": 5.0
+    },
+    {
+      "word": "dependency.",
+      "start": 5.0,
+      "end": 5.44
+    },
+    {
+      "word": "Cap",
+      "start": 5.94,
+      "end": 6.24
+    },
+    {
+      "word": "the",
+      "start": 6.24,
+      "end": 6.44
+    },
+    {
+      "word": "number",
+      "start": 6.44,
+      "end": 6.64
+    },
+    {
+      "word": "of",
+      "start": 6.64,
+      "end": 6.82
+    },
+    {
+      "word": "rounds",
+      "start": 6.82,
+      "end": 7.16
+    },
+    {
+      "word": "and",
+      "start": 7.16,
+      "end": 7.36
+    },
+    {
+      "word": "the",
+      "start": 7.36,
+      "end": 7.46
+    },
+    {
+      "word": "total",
+      "start": 7.46,
+      "end": 7.68
+    },
+    {
+      "word": "time",
+      "start": 7.68,
+      "end": 7.9
+    },
+    {
+      "word": "for",
+      "start": 7.9,
+      "end": 8.14
+    },
+    {
+      "word": "a",
+      "start": 8.14,
+      "end": 8.22
+    },
+    {
+      "word": "task,",
+      "start": 8.22,
+      "end": 8.58
+    },
+    {
+      "word": "and",
+      "start": 8.74,
+      "end": 8.98
+    },
+    {
+      "word": "put",
+      "start": 8.98,
+      "end": 9.14
+    },
+    {
+      "word": "a",
+      "start": 9.14,
+      "end": 9.26
+    },
+    {
+      "word": "timeout",
+      "start": 9.26,
+      "end": 9.64
+    },
+    {
+      "word": "on",
+      "start": 9.64,
+      "end": 9.8
+    },
+    {
+      "word": "every",
+      "start": 9.8,
+      "end": 10.02
+    },
+    {
+      "word": "individual",
+      "start": 10.02,
+      "end": 10.46
+    },
+    {
+      "word": "tool",
+      "start": 10.46,
+      "end": 10.74
+    },
+    {
+      "word": "call.",
+      "start": 10.74,
+      "end": 11.0
+    },
+    {
+      "word": "Validate",
+      "start": 11.6,
+      "end": 12.12
+    },
+    {
+      "word": "arguments",
+      "start": 12.12,
+      "end": 12.4
+    },
+    {
+      "word": "before",
+      "start": 12.4,
+      "end": 12.72
+    },
+    {
+      "word": "execution,",
+      "start": 12.72,
+      "end": 13.24
+    },
+    {
+      "word": "and",
+      "start": 13.56,
+      "end": 13.88
+    },
+    {
+      "word": "return",
+      "start": 13.88,
+      "end": 14.08
+    },
+    {
+      "word": "failures",
+      "start": 14.08,
+      "end": 14.62
+    },
+    {
+      "word": "as",
+      "start": 14.62,
+      "end": 14.88
+    },
+    {
+      "word": "structured",
+      "start": 14.88,
+      "end": 15.2
+    },
+    {
+      "word": "tool",
+      "start": 15.2,
+      "end": 15.48
+    },
+    {
+      "word": "results",
+      "start": 15.48,
+      "end": 15.9
+    },
+    {
+      "word": "instead",
+      "start": 15.9,
+      "end": 16.14
+    },
+    {
+      "word": "of",
+      "start": 16.14,
+      "end": 16.44
+    },
+    {
+      "word": "throwing",
+      "start": 16.44,
+      "end": 16.66
+    },
+    {
+      "word": "uncaught",
+      "start": 16.66,
+      "end": 17.14
+    },
+    {
+      "word": "exceptions.",
+      "start": 17.14,
+      "end": 17.42
+    },
+    {
+      "word": "Keep",
+      "start": 18.14,
+      "end": 18.5
+    },
+    {
+      "word": "the",
+      "start": 18.5,
+      "end": 18.7
+    },
+    {
+      "word": "full",
+      "start": 18.7,
+      "end": 18.82
+    },
+    {
+      "word": "conversation,",
+      "start": 18.82,
+      "end": 19.34
+    },
+    {
+      "word": "including",
+      "start": 19.62,
+      "end": 20.0
+    },
+    {
+      "word": "the",
+      "start": 20.0,
+      "end": 20.26
+    },
+    {
+      "word": "assistant",
+      "start": 20.26,
+      "end": 20.5
+    },
+    {
+      "word": "tool",
+      "start": 20.5,
+      "end": 20.8
+    },
+    {
+      "word": "call",
+      "start": 20.8,
+      "end": 21.06
+    },
+    {
+      "word": "and",
+      "start": 21.06,
+      "end": 21.32
+    },
+    {
+      "word": "your",
+      "start": 21.32,
+      "end": 21.48
+    },
+    {
+      "word": "result,",
+      "start": 21.48,
+      "end": 21.78
+    },
+    {
+      "word": "so",
+      "start": 21.92,
+      "end": 22.12
+    },
+    {
+      "word": "the",
+      "start": 22.12,
+      "end": 22.26
+    },
+    {
+      "word": "model",
+      "start": 22.26,
+      "end": 22.52
+    },
+    {
+      "word": "always",
+      "start": 22.52,
+      "end": 22.8
+    },
+    {
+      "word": "sees",
+      "start": 22.8,
+      "end": 23.08
+    },
+    {
+      "word": "what",
+      "start": 23.08,
+      "end": 23.22
+    },
+    {
+      "word": "happened.",
+      "start": 23.22,
+      "end": 23.56
+    },
+    {
+      "word": "And",
+      "start": 23.96,
+      "end": 24.48
+    },
+    {
+      "word": "notice",
+      "start": 24.48,
+      "end": 24.74
+    },
+    {
+      "word": "that",
+      "start": 24.74,
+      "end": 24.9
+    },
+    {
+      "word": "one",
+      "start": 24.9,
+      "end": 25.08
+    },
+    {
+      "word": "response",
+      "start": 25.08,
+      "end": 25.4
+    },
+    {
+      "word": "may",
+      "start": 25.4,
+      "end": 25.76
+    },
+    {
+      "word": "request",
+      "start": 25.76,
+      "end": 26.06
+    },
+    {
+      "word": "several",
+      "start": 26.06,
+      "end": 26.46
+    },
+    {
+      "word": "calls",
+      "start": 26.46,
+      "end": 26.78
+    },
+    {
+      "word": "in",
+      "start": 26.78,
+      "end": 26.92
+    },
+    {
+      "word": "parallel.",
+      "start": 26.92,
+      "end": 27.24
+    },
+    {
+      "word": "You",
+      "start": 27.24,
+      "end": 27.8
+    },
+    {
+      "word": "can",
+      "start": 27.8,
+      "end": 27.98
+    },
+    {
+      "word": "run",
+      "start": 27.98,
+      "end": 28.16
+    },
+    {
+      "word": "them",
+      "start": 28.16,
+      "end": 28.26
+    },
+    {
+      "word": "together",
+      "start": 28.26,
+      "end": 28.5
+    },
+    {
+      "word": "as",
+      "start": 28.5,
+      "end": 28.98
+    },
+    {
+      "word": "long",
+      "start": 28.98,
+      "end": 29.12
+    },
+    {
+      "word": "as",
+      "start": 29.12,
+      "end": 29.3
+    },
+    {
+      "word": "each",
+      "start": 29.3,
+      "end": 29.46
+    },
+    {
+      "word": "result",
+      "start": 29.46,
+      "end": 29.74
+    },
+    {
+      "word": "carries",
+      "start": 29.74,
+      "end": 30.06
+    },
+    {
+      "word": "its",
+      "start": 30.06,
+      "end": 30.26
+    },
+    {
+      "word": "own",
+      "start": 30.26,
+      "end": 30.4
+    },
+    {
+      "word": "identifier.",
+      "start": 30.4,
+      "end": 30.66
+    }
+  ]
+}
