@@ -690,7 +690,6 @@ export const PromptingChapter: React.FC<ChapterComponentProps> = ({ chapter, cli
               display: "flex",
               alignItems: "center",
               gap: 8,
-              opacity: fadeIn(frame, worseCue + 4, 10),
               ...appear(frame, fps, worseCue + 4, { y: 10 }),
             }}
           >

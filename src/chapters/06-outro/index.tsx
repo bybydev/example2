@@ -7,6 +7,7 @@ import type { SemanticTone } from "../../theme/tokens";
 import { clipRange, cueFrame, fadeIn, progressBetween, sceneWindow, springAt } from "../../ui/motion";
 import { SceneBeat } from "../../ui/primitives";
 import { OutroScene } from "../../ui/OutroScene";
+import { Stage } from "../../ui/Stage";
 import { BeatCanvas, HandNote, MonoLabel, OverlaySvg, appear, pop } from "../kit";
 import type { ChapterComponentProps } from "../index";
 

@@ -145,9 +145,8 @@ export const LimitsChapter: React.FC<ChapterComponentProps> = ({ chapter, clips 
   }
   const meterTone: SemanticTone =
     frame >= helpsCue ? "emerald" : frame >= downCue + 6 ? "rose" : "emerald";
-  const downMix = fadeIn(frame, downCue, 10) * (1 - fadeIn(frame, helpsCue, 10));
   const answerMark = frame >= helpsCue ? "✓" : frame >= downCue + 4 ? "✗" : "✓";
-  const answerColor =
+  const meterAnswerColor =
     frame >= helpsCue
       ? TOKENS.colors.accentEmerald
       : frame >= downCue + 4
@@ -714,15 +713,15 @@ export const LimitsChapter: React.FC<ChapterComponentProps> = ({ chapter, clips 
                       width: 38,
                       height: 38,
                       borderRadius: "50%",
-                      backgroundColor: `${answerColor}22`,
-                      border: `1.5px solid ${answerColor}`,
+                      backgroundColor: `${meterAnswerColor}22`,
+                      border: `1.5px solid ${meterAnswerColor}`,
                       display: "inline-flex",
                       alignItems: "center",
                       justifyContent: "center",
                       fontFamily: TOKENS.fonts.mono,
                       fontSize: 21,
                       fontWeight: 800,
-                      color: answerColor,
+                      color: meterAnswerColor,
                     }}
                   >
                     {answerMark}
