@@ -1,0 +1,556 @@
+{
+  "audio": "011.sparse-expert-models.mp3",
+  "paragraph": 11,
+  "text": "Sparse expert models store every weight but activate only a fraction per token. Gemma 4 mixture of experts holds twenty five billion parameters, yet runs almost as fast as a four billion model. And labels like E two B describe compute per token, not the full file stored on disk.",
+  "transcript": "Sparse expert models store every weight but activate only a fraction per token. Gemma 4 Mixture of Experts holds 25 billion parameters, yet runs almost as fast as a 4 billion model. And labels like E2B describe compute per token, not the full file stored on disk.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 0
+    }
+  ],
+  "duration": 14.52,
+  "failed_words": 0,
+  "failures": [],
+  "extra_heard": [],
+  "words": [
+    {
+      "word": "Sparse",
+      "start": 0.0,
+      "end": 0.58,
+      "match": "exact"
+    },
+    {
+      "word": "expert",
+      "start": 0.58,
+      "end": 0.78,
+      "match": "exact"
+    },
+    {
+      "word": "models",
+      "start": 0.78,
+      "end": 1.16,
+      "match": "exact"
+    },
+    {
+      "word": "store",
+      "start": 1.16,
+      "end": 1.48,
+      "match": "exact"
+    },
+    {
+      "word": "every",
+      "start": 1.48,
+      "end": 1.74,
+      "match": "exact"
+    },
+    {
+      "word": "weight",
+      "start": 1.74,
+      "end": 2.04,
+      "match": "exact"
+    },
+    {
+      "word": "but",
+      "start": 2.04,
+      "end": 2.22,
+      "match": "exact"
+    },
+    {
+      "word": "activate",
+      "start": 2.22,
+      "end": 2.5,
+      "match": "exact"
+    },
+    {
+      "word": "only",
+      "start": 2.5,
+      "end": 2.78,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 2.78,
+      "end": 2.94,
+      "match": "exact"
+    },
+    {
+      "word": "fraction",
+      "start": 2.94,
+      "end": 3.24,
+      "match": "exact"
+    },
+    {
+      "word": "per",
+      "start": 3.24,
+      "end": 3.46,
+      "match": "exact"
+    },
+    {
+      "word": "token.",
+      "start": 3.46,
+      "end": 3.76,
+      "match": "exact"
+    },
+    {
+      "word": "Gemma",
+      "start": 4.04,
+      "end": 4.58,
+      "match": "exact"
+    },
+    {
+      "word": "4",
+      "start": 4.58,
+      "end": 4.7,
+      "match": "exact"
+    },
+    {
+      "word": "mixture",
+      "start": 4.7,
+      "end": 5.08,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 5.08,
+      "end": 5.2,
+      "match": "exact"
+    },
+    {
+      "word": "experts",
+      "start": 5.2,
+      "end": 5.66,
+      "match": "exact"
+    },
+    {
+      "word": "holds",
+      "start": 5.66,
+      "end": 5.82,
+      "match": "exact"
+    },
+    {
+      "word": "twenty",
+      "start": 5.82,
+      "end": 6.033,
+      "match": "exact"
+    },
+    {
+      "word": "five",
+      "start": 6.033,
+      "end": 6.14,
+      "match": "exact"
+    },
+    {
+      "word": "billion",
+      "start": 6.14,
+      "end": 6.5,
+      "match": "exact"
+    },
+    {
+      "word": "parameters,",
+      "start": 6.5,
+      "end": 6.86,
+      "match": "exact"
+    },
+    {
+      "word": "yet",
+      "start": 7.1,
+      "end": 7.54,
+      "match": "exact"
+    },
+    {
+      "word": "runs",
+      "start": 7.54,
+      "end": 7.7,
+      "match": "exact"
+    },
+    {
+      "word": "almost",
+      "start": 7.7,
+      "end": 8.06,
+      "match": "exact"
+    },
+    {
+      "word": "as",
+      "start": 8.06,
+      "end": 8.28,
+      "match": "exact"
+    },
+    {
+      "word": "fast",
+      "start": 8.28,
+      "end": 8.58,
+      "match": "exact"
+    },
+    {
+      "word": "as",
+      "start": 8.58,
+      "end": 8.74,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 8.74,
+      "end": 8.8,
+      "match": "exact"
+    },
+    {
+      "word": "four",
+      "start": 8.8,
+      "end": 8.94,
+      "match": "exact"
+    },
+    {
+      "word": "billion",
+      "start": 8.94,
+      "end": 9.16,
+      "match": "exact"
+    },
+    {
+      "word": "model.",
+      "start": 9.16,
+      "end": 9.5,
+      "match": "exact"
+    },
+    {
+      "word": "And",
+      "start": 9.68,
+      "end": 10.12,
+      "match": "exact"
+    },
+    {
+      "word": "labels",
+      "start": 10.12,
+      "end": 10.4,
+      "match": "exact"
+    },
+    {
+      "word": "like",
+      "start": 10.4,
+      "end": 10.6,
+      "match": "exact"
+    },
+    {
+      "word": "E",
+      "start": 10.6,
+      "end": 10.753,
+      "match": "exact"
+    },
+    {
+      "word": "two",
+      "start": 10.753,
+      "end": 10.907,
+      "match": "exact"
+    },
+    {
+      "word": "B",
+      "start": 10.907,
+      "end": 11.06,
+      "match": "exact"
+    },
+    {
+      "word": "describe",
+      "start": 11.06,
+      "end": 11.48,
+      "match": "exact"
+    },
+    {
+      "word": "compute",
+      "start": 11.48,
+      "end": 11.88,
+      "match": "exact"
+    },
+    {
+      "word": "per",
+      "start": 11.88,
+      "end": 12.12,
+      "match": "exact"
+    },
+    {
+      "word": "token,",
+      "start": 12.12,
+      "end": 12.48,
+      "match": "exact"
+    },
+    {
+      "word": "not",
+      "start": 12.6,
+      "end": 12.88,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 12.88,
+      "end": 13.04,
+      "match": "exact"
+    },
+    {
+      "word": "full",
+      "start": 13.04,
+      "end": 13.18,
+      "match": "exact"
+    },
+    {
+      "word": "file",
+      "start": 13.18,
+      "end": 13.36,
+      "match": "exact"
+    },
+    {
+      "word": "stored",
+      "start": 13.36,
+      "end": 13.64,
+      "match": "exact"
+    },
+    {
+      "word": "on",
+      "start": 13.64,
+      "end": 13.84,
+      "match": "exact"
+    },
+    {
+      "word": "disk.",
+      "start": 13.84,
+      "end": 14.0,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "Sparse",
+      "start": 0.0,
+      "end": 0.58
+    },
+    {
+      "word": "expert",
+      "start": 0.58,
+      "end": 0.78
+    },
+    {
+      "word": "models",
+      "start": 0.78,
+      "end": 1.16
+    },
+    {
+      "word": "store",
+      "start": 1.16,
+      "end": 1.48
+    },
+    {
+      "word": "every",
+      "start": 1.48,
+      "end": 1.74
+    },
+    {
+      "word": "weight",
+      "start": 1.74,
+      "end": 2.04
+    },
+    {
+      "word": "but",
+      "start": 2.04,
+      "end": 2.22
+    },
+    {
+      "word": "activate",
+      "start": 2.22,
+      "end": 2.5
+    },
+    {
+      "word": "only",
+      "start": 2.5,
+      "end": 2.78
+    },
+    {
+      "word": "a",
+      "start": 2.78,
+      "end": 2.94
+    },
+    {
+      "word": "fraction",
+      "start": 2.94,
+      "end": 3.24
+    },
+    {
+      "word": "per",
+      "start": 3.24,
+      "end": 3.46
+    },
+    {
+      "word": "token.",
+      "start": 3.46,
+      "end": 3.76
+    },
+    {
+      "word": "Gemma",
+      "start": 4.04,
+      "end": 4.58
+    },
+    {
+      "word": "4",
+      "start": 4.58,
+      "end": 4.7
+    },
+    {
+      "word": "Mixture",
+      "start": 4.7,
+      "end": 5.08
+    },
+    {
+      "word": "of",
+      "start": 5.08,
+      "end": 5.2
+    },
+    {
+      "word": "Experts",
+      "start": 5.2,
+      "end": 5.66
+    },
+    {
+      "word": "holds",
+      "start": 5.66,
+      "end": 5.82
+    },
+    {
+      "word": "25",
+      "start": 5.82,
+      "end": 6.14
+    },
+    {
+      "word": "billion",
+      "start": 6.14,
+      "end": 6.5
+    },
+    {
+      "word": "parameters,",
+      "start": 6.5,
+      "end": 6.86
+    },
+    {
+      "word": "yet",
+      "start": 7.1,
+      "end": 7.54
+    },
+    {
+      "word": "runs",
+      "start": 7.54,
+      "end": 7.7
+    },
+    {
+      "word": "almost",
+      "start": 7.7,
+      "end": 8.06
+    },
+    {
+      "word": "as",
+      "start": 8.06,
+      "end": 8.28
+    },
+    {
+      "word": "fast",
+      "start": 8.28,
+      "end": 8.58
+    },
+    {
+      "word": "as",
+      "start": 8.58,
+      "end": 8.74
+    },
+    {
+      "word": "a",
+      "start": 8.74,
+      "end": 8.8
+    },
+    {
+      "word": "4",
+      "start": 8.8,
+      "end": 8.94
+    },
+    {
+      "word": "billion",
+      "start": 8.94,
+      "end": 9.16
+    },
+    {
+      "word": "model.",
+      "start": 9.16,
+      "end": 9.5
+    },
+    {
+      "word": "And",
+      "start": 9.68,
+      "end": 10.12
+    },
+    {
+      "word": "labels",
+      "start": 10.12,
+      "end": 10.4
+    },
+    {
+      "word": "like",
+      "start": 10.4,
+      "end": 10.6
+    },
+    {
+      "word": "E2B",
+      "start": 10.6,
+      "end": 11.06
+    },
+    {
+      "word": "describe",
+      "start": 11.06,
+      "end": 11.48
+    },
+    {
+      "word": "compute",
+      "start": 11.48,
+      "end": 11.88
+    },
+    {
+      "word": "per",
+      "start": 11.88,
+      "end": 12.12
+    },
+    {
+      "word": "token,",
+      "start": 12.12,
+      "end": 12.48
+    },
+    {
+      "word": "not",
+      "start": 12.6,
+      "end": 12.88
+    },
+    {
+      "word": "the",
+      "start": 12.88,
+      "end": 13.04
+    },
+    {
+      "word": "full",
+      "start": 13.04,
+      "end": 13.18
+    },
+    {
+      "word": "file",
+      "start": 13.18,
+      "end": 13.36
+    },
+    {
+      "word": "stored",
+      "start": 13.36,
+      "end": 13.64
+    },
+    {
+      "word": "on",
+      "start": 13.64,
+      "end": 13.84
+    },
+    {
+      "word": "disk.",
+      "start": 13.84,
+      "end": 14.0
+    }
+  ]
+}

@@ -1,0 +1,717 @@
+{
+  "audio": "008.add-a-four.mp3",
+  "paragraph": 8,
+  "text": "Add a four bit weight file, and the total passes nine gigabytes before overhead. Add twenty percent of headroom, and it is closer to eleven. Push the window to 128 thousand tokens and the cache balloons past eighteen gigabytes. That is why context length is really a memory dial, and why modern models use grouped or hybrid attention to shrink it.",
+  "transcript": "Add a 4-bit wait file, and the total passes 9 GB before overhead. Add 20% of headroom, and it is closer to 11. Push the window to 180,000 tokens, and the cache balloons past 18 GB. That is why context length is really a memory dial, and why modern models use grouped or hybrid attention to shrink it.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 3
+    }
+  ],
+  "duration": 18.36,
+  "failed_words": 3,
+  "failures": [
+    {
+      "index": 4,
+      "word": "weight",
+      "match": "approx",
+      "heard": "wait",
+      "start": 0.74
+    },
+    {
+      "index": 29,
+      "word": "128",
+      "match": "approx",
+      "heard": "180 ,000",
+      "start": 8.34
+    },
+    {
+      "index": 30,
+      "word": "thousand",
+      "match": "approx",
+      "heard": "180 ,000",
+      "start": 8.635
+    }
+  ],
+  "extra_heard": [],
+  "words": [
+    {
+      "word": "Add",
+      "start": 0.0,
+      "end": 0.3,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 0.3,
+      "end": 0.4,
+      "match": "exact"
+    },
+    {
+      "word": "four",
+      "start": 0.4,
+      "end": 0.56,
+      "match": "exact"
+    },
+    {
+      "word": "bit",
+      "start": 0.56,
+      "end": 0.74,
+      "match": "exact"
+    },
+    {
+      "word": "weight",
+      "start": 0.74,
+      "end": 0.9,
+      "match": "approx",
+      "heard": "wait"
+    },
+    {
+      "word": "file,",
+      "start": 0.9,
+      "end": 1.16,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 1.38,
+      "end": 1.66,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 1.66,
+      "end": 1.76,
+      "match": "exact"
+    },
+    {
+      "word": "total",
+      "start": 1.76,
+      "end": 1.98,
+      "match": "exact"
+    },
+    {
+      "word": "passes",
+      "start": 1.98,
+      "end": 2.3,
+      "match": "exact"
+    },
+    {
+      "word": "nine",
+      "start": 2.3,
+      "end": 2.58,
+      "match": "exact"
+    },
+    {
+      "word": "gigabytes",
+      "start": 2.58,
+      "end": 2.9,
+      "match": "exact"
+    },
+    {
+      "word": "before",
+      "start": 2.9,
+      "end": 3.36,
+      "match": "exact"
+    },
+    {
+      "word": "overhead.",
+      "start": 3.36,
+      "end": 3.86,
+      "match": "exact"
+    },
+    {
+      "word": "Add",
+      "start": 4.22,
+      "end": 4.7,
+      "match": "exact"
+    },
+    {
+      "word": "twenty",
+      "start": 4.7,
+      "end": 4.94,
+      "match": "exact"
+    },
+    {
+      "word": "percent",
+      "start": 4.94,
+      "end": 5.18,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 5.18,
+      "end": 5.38,
+      "match": "exact"
+    },
+    {
+      "word": "headroom,",
+      "start": 5.38,
+      "end": 5.72,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 5.86,
+      "end": 6.0,
+      "match": "exact"
+    },
+    {
+      "word": "it",
+      "start": 6.0,
+      "end": 6.08,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 6.08,
+      "end": 6.18,
+      "match": "exact"
+    },
+    {
+      "word": "closer",
+      "start": 6.18,
+      "end": 6.4,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 6.4,
+      "end": 6.64,
+      "match": "exact"
+    },
+    {
+      "word": "eleven.",
+      "start": 6.64,
+      "end": 6.82,
+      "match": "exact"
+    },
+    {
+      "word": "Push",
+      "start": 7.28,
+      "end": 7.76,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 7.76,
+      "end": 7.9,
+      "match": "exact"
+    },
+    {
+      "word": "window",
+      "start": 7.9,
+      "end": 8.1,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 8.1,
+      "end": 8.34,
+      "match": "exact"
+    },
+    {
+      "word": "128",
+      "start": 8.34,
+      "end": 8.635,
+      "match": "approx",
+      "heard": "180 ,000"
+    },
+    {
+      "word": "thousand",
+      "start": 8.635,
+      "end": 9.42,
+      "match": "approx",
+      "heard": "180 ,000"
+    },
+    {
+      "word": "tokens",
+      "start": 9.42,
+      "end": 9.74,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 9.86,
+      "end": 10.12,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 10.12,
+      "end": 10.18,
+      "match": "exact"
+    },
+    {
+      "word": "cache",
+      "start": 10.18,
+      "end": 10.38,
+      "match": "exact"
+    },
+    {
+      "word": "balloons",
+      "start": 10.38,
+      "end": 10.68,
+      "match": "exact"
+    },
+    {
+      "word": "past",
+      "start": 10.68,
+      "end": 10.96,
+      "match": "exact"
+    },
+    {
+      "word": "eighteen",
+      "start": 10.96,
+      "end": 11.28,
+      "match": "exact"
+    },
+    {
+      "word": "gigabytes.",
+      "start": 11.28,
+      "end": 11.66,
+      "match": "exact"
+    },
+    {
+      "word": "That",
+      "start": 12.2,
+      "end": 12.68,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 12.68,
+      "end": 12.76,
+      "match": "exact"
+    },
+    {
+      "word": "why",
+      "start": 12.76,
+      "end": 12.88,
+      "match": "exact"
+    },
+    {
+      "word": "context",
+      "start": 12.88,
+      "end": 13.26,
+      "match": "exact"
+    },
+    {
+      "word": "length",
+      "start": 13.26,
+      "end": 13.54,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 13.54,
+      "end": 13.78,
+      "match": "exact"
+    },
+    {
+      "word": "really",
+      "start": 13.78,
+      "end": 13.98,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 13.98,
+      "end": 14.16,
+      "match": "exact"
+    },
+    {
+      "word": "memory",
+      "start": 14.16,
+      "end": 14.4,
+      "match": "exact"
+    },
+    {
+      "word": "dial,",
+      "start": 14.4,
+      "end": 14.7,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 14.88,
+      "end": 15.18,
+      "match": "exact"
+    },
+    {
+      "word": "why",
+      "start": 15.18,
+      "end": 15.28,
+      "match": "exact"
+    },
+    {
+      "word": "modern",
+      "start": 15.28,
+      "end": 15.6,
+      "match": "exact"
+    },
+    {
+      "word": "models",
+      "start": 15.6,
+      "end": 15.92,
+      "match": "exact"
+    },
+    {
+      "word": "use",
+      "start": 15.92,
+      "end": 16.18,
+      "match": "exact"
+    },
+    {
+      "word": "grouped",
+      "start": 16.18,
+      "end": 16.58,
+      "match": "exact"
+    },
+    {
+      "word": "or",
+      "start": 16.58,
+      "end": 16.72,
+      "match": "exact"
+    },
+    {
+      "word": "hybrid",
+      "start": 16.72,
+      "end": 17.02,
+      "match": "exact"
+    },
+    {
+      "word": "attention",
+      "start": 17.02,
+      "end": 17.3,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 17.3,
+      "end": 17.64,
+      "match": "exact"
+    },
+    {
+      "word": "shrink",
+      "start": 17.64,
+      "end": 17.86,
+      "match": "exact"
+    },
+    {
+      "word": "it.",
+      "start": 17.86,
+      "end": 18.02,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "Add",
+      "start": 0.0,
+      "end": 0.3
+    },
+    {
+      "word": "a",
+      "start": 0.3,
+      "end": 0.4
+    },
+    {
+      "word": "4",
+      "start": 0.4,
+      "end": 0.56
+    },
+    {
+      "word": "-bit",
+      "start": 0.56,
+      "end": 0.74
+    },
+    {
+      "word": "wait",
+      "start": 0.74,
+      "end": 0.9
+    },
+    {
+      "word": "file,",
+      "start": 0.9,
+      "end": 1.16
+    },
+    {
+      "word": "and",
+      "start": 1.38,
+      "end": 1.66
+    },
+    {
+      "word": "the",
+      "start": 1.66,
+      "end": 1.76
+    },
+    {
+      "word": "total",
+      "start": 1.76,
+      "end": 1.98
+    },
+    {
+      "word": "passes",
+      "start": 1.98,
+      "end": 2.3
+    },
+    {
+      "word": "9",
+      "start": 2.3,
+      "end": 2.58
+    },
+    {
+      "word": "GB",
+      "start": 2.58,
+      "end": 2.9
+    },
+    {
+      "word": "before",
+      "start": 2.9,
+      "end": 3.36
+    },
+    {
+      "word": "overhead.",
+      "start": 3.36,
+      "end": 3.86
+    },
+    {
+      "word": "Add",
+      "start": 4.22,
+      "end": 4.7
+    },
+    {
+      "word": "20",
+      "start": 4.7,
+      "end": 4.94
+    },
+    {
+      "word": "%",
+      "start": 4.94,
+      "end": 5.18
+    },
+    {
+      "word": "of",
+      "start": 5.18,
+      "end": 5.38
+    },
+    {
+      "word": "headroom,",
+      "start": 5.38,
+      "end": 5.72
+    },
+    {
+      "word": "and",
+      "start": 5.86,
+      "end": 6.0
+    },
+    {
+      "word": "it",
+      "start": 6.0,
+      "end": 6.08
+    },
+    {
+      "word": "is",
+      "start": 6.08,
+      "end": 6.18
+    },
+    {
+      "word": "closer",
+      "start": 6.18,
+      "end": 6.4
+    },
+    {
+      "word": "to",
+      "start": 6.4,
+      "end": 6.64
+    },
+    {
+      "word": "11.",
+      "start": 6.64,
+      "end": 6.82
+    },
+    {
+      "word": "Push",
+      "start": 7.28,
+      "end": 7.76
+    },
+    {
+      "word": "the",
+      "start": 7.76,
+      "end": 7.9
+    },
+    {
+      "word": "window",
+      "start": 7.9,
+      "end": 8.1
+    },
+    {
+      "word": "to",
+      "start": 8.1,
+      "end": 8.34
+    },
+    {
+      "word": "180",
+      "start": 8.34,
+      "end": 8.7
+    },
+    {
+      "word": ",000",
+      "start": 8.7,
+      "end": 9.42
+    },
+    {
+      "word": "tokens,",
+      "start": 9.42,
+      "end": 9.74
+    },
+    {
+      "word": "and",
+      "start": 9.86,
+      "end": 10.12
+    },
+    {
+      "word": "the",
+      "start": 10.12,
+      "end": 10.18
+    },
+    {
+      "word": "cache",
+      "start": 10.18,
+      "end": 10.38
+    },
+    {
+      "word": "balloons",
+      "start": 10.38,
+      "end": 10.68
+    },
+    {
+      "word": "past",
+      "start": 10.68,
+      "end": 10.96
+    },
+    {
+      "word": "18",
+      "start": 10.96,
+      "end": 11.28
+    },
+    {
+      "word": "GB.",
+      "start": 11.28,
+      "end": 11.66
+    },
+    {
+      "word": "That",
+      "start": 12.2,
+      "end": 12.68
+    },
+    {
+      "word": "is",
+      "start": 12.68,
+      "end": 12.76
+    },
+    {
+      "word": "why",
+      "start": 12.76,
+      "end": 12.88
+    },
+    {
+      "word": "context",
+      "start": 12.88,
+      "end": 13.26
+    },
+    {
+      "word": "length",
+      "start": 13.26,
+      "end": 13.54
+    },
+    {
+      "word": "is",
+      "start": 13.54,
+      "end": 13.78
+    },
+    {
+      "word": "really",
+      "start": 13.78,
+      "end": 13.98
+    },
+    {
+      "word": "a",
+      "start": 13.98,
+      "end": 14.16
+    },
+    {
+      "word": "memory",
+      "start": 14.16,
+      "end": 14.4
+    },
+    {
+      "word": "dial,",
+      "start": 14.4,
+      "end": 14.7
+    },
+    {
+      "word": "and",
+      "start": 14.88,
+      "end": 15.18
+    },
+    {
+      "word": "why",
+      "start": 15.18,
+      "end": 15.28
+    },
+    {
+      "word": "modern",
+      "start": 15.28,
+      "end": 15.6
+    },
+    {
+      "word": "models",
+      "start": 15.6,
+      "end": 15.92
+    },
+    {
+      "word": "use",
+      "start": 15.92,
+      "end": 16.18
+    },
+    {
+      "word": "grouped",
+      "start": 16.18,
+      "end": 16.58
+    },
+    {
+      "word": "or",
+      "start": 16.58,
+      "end": 16.72
+    },
+    {
+      "word": "hybrid",
+      "start": 16.72,
+      "end": 17.02
+    },
+    {
+      "word": "attention",
+      "start": 17.02,
+      "end": 17.3
+    },
+    {
+      "word": "to",
+      "start": 17.3,
+      "end": 17.64
+    },
+    {
+      "word": "shrink",
+      "start": 17.64,
+      "end": 17.86
+    },
+    {
+      "word": "it.",
+      "start": 17.86,
+      "end": 18.02
+    }
+  ]
+}

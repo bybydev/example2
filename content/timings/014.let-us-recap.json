@@ -1,0 +1,758 @@
+{
+  "audio": "014.let-us-recap.mp3",
+  "paragraph": 14,
+  "text": "Let us recap the three budgets. Compression, usually a four bit quant, sets the file size. Memory has to hold the weights, the growing key value cache, and about twenty percent of headroom. And bandwidth decides how fast those tokens arrive, with smaller weights and sparse models reading less per step. Know those numbers, and you can size a local model for your own machine with confidence.",
+  "transcript": "Let us recap the three budgets. Compression, usually a 4-bit quant, sets the file size. Memory has to hold the weights, the growing key value cache, and about 20% of headroom. And bandwidth decides how fast those tokens arrive, with smaller weights and sparse models reading less per step. Know those numbers, and you can size a local model for your own machine with confidence.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 0
+    }
+  ],
+  "duration": 19.52,
+  "failed_words": 0,
+  "failures": [],
+  "extra_heard": [],
+  "words": [
+    {
+      "word": "Let",
+      "start": 0.0,
+      "end": 0.28,
+      "match": "exact"
+    },
+    {
+      "word": "us",
+      "start": 0.28,
+      "end": 0.38,
+      "match": "exact"
+    },
+    {
+      "word": "recap",
+      "start": 0.38,
+      "end": 0.66,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 0.66,
+      "end": 0.9,
+      "match": "exact"
+    },
+    {
+      "word": "three",
+      "start": 0.9,
+      "end": 1.06,
+      "match": "exact"
+    },
+    {
+      "word": "budgets.",
+      "start": 1.06,
+      "end": 1.38,
+      "match": "exact"
+    },
+    {
+      "word": "Compression,",
+      "start": 2.16,
+      "end": 2.64,
+      "match": "exact"
+    },
+    {
+      "word": "usually",
+      "start": 2.76,
+      "end": 3.08,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 3.08,
+      "end": 3.3,
+      "match": "exact"
+    },
+    {
+      "word": "four",
+      "start": 3.3,
+      "end": 3.46,
+      "match": "exact"
+    },
+    {
+      "word": "bit",
+      "start": 3.46,
+      "end": 3.62,
+      "match": "exact"
+    },
+    {
+      "word": "quant,",
+      "start": 3.62,
+      "end": 3.84,
+      "match": "exact"
+    },
+    {
+      "word": "sets",
+      "start": 4.08,
+      "end": 4.26,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 4.26,
+      "end": 4.52,
+      "match": "exact"
+    },
+    {
+      "word": "file",
+      "start": 4.52,
+      "end": 4.68,
+      "match": "exact"
+    },
+    {
+      "word": "size.",
+      "start": 4.68,
+      "end": 4.94,
+      "match": "exact"
+    },
+    {
+      "word": "Memory",
+      "start": 5.28,
+      "end": 5.76,
+      "match": "exact"
+    },
+    {
+      "word": "has",
+      "start": 5.76,
+      "end": 6.0,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 6.0,
+      "end": 6.14,
+      "match": "exact"
+    },
+    {
+      "word": "hold",
+      "start": 6.14,
+      "end": 6.34,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 6.34,
+      "end": 6.48,
+      "match": "exact"
+    },
+    {
+      "word": "weights,",
+      "start": 6.48,
+      "end": 6.7,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 6.92,
+      "end": 7.12,
+      "match": "exact"
+    },
+    {
+      "word": "growing",
+      "start": 7.12,
+      "end": 7.36,
+      "match": "exact"
+    },
+    {
+      "word": "key",
+      "start": 7.36,
+      "end": 7.58,
+      "match": "exact"
+    },
+    {
+      "word": "value",
+      "start": 7.58,
+      "end": 7.8,
+      "match": "exact"
+    },
+    {
+      "word": "cache,",
+      "start": 7.8,
+      "end": 8.14,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 8.36,
+      "end": 8.46,
+      "match": "exact"
+    },
+    {
+      "word": "about",
+      "start": 8.46,
+      "end": 8.6,
+      "match": "exact"
+    },
+    {
+      "word": "twenty",
+      "start": 8.6,
+      "end": 8.86,
+      "match": "exact"
+    },
+    {
+      "word": "percent",
+      "start": 8.86,
+      "end": 9.1,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 9.1,
+      "end": 9.28,
+      "match": "exact"
+    },
+    {
+      "word": "headroom.",
+      "start": 9.28,
+      "end": 9.58,
+      "match": "exact"
+    },
+    {
+      "word": "And",
+      "start": 9.76,
+      "end": 10.2,
+      "match": "exact"
+    },
+    {
+      "word": "bandwidth",
+      "start": 10.2,
+      "end": 10.52,
+      "match": "exact"
+    },
+    {
+      "word": "decides",
+      "start": 10.52,
+      "end": 10.82,
+      "match": "exact"
+    },
+    {
+      "word": "how",
+      "start": 10.82,
+      "end": 11.16,
+      "match": "exact"
+    },
+    {
+      "word": "fast",
+      "start": 11.16,
+      "end": 11.46,
+      "match": "exact"
+    },
+    {
+      "word": "those",
+      "start": 11.46,
+      "end": 11.7,
+      "match": "exact"
+    },
+    {
+      "word": "tokens",
+      "start": 11.7,
+      "end": 11.94,
+      "match": "exact"
+    },
+    {
+      "word": "arrive,",
+      "start": 11.94,
+      "end": 12.3,
+      "match": "exact"
+    },
+    {
+      "word": "with",
+      "start": 12.52,
+      "end": 12.66,
+      "match": "exact"
+    },
+    {
+      "word": "smaller",
+      "start": 12.66,
+      "end": 12.94,
+      "match": "exact"
+    },
+    {
+      "word": "weights",
+      "start": 12.94,
+      "end": 13.24,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 13.24,
+      "end": 13.42,
+      "match": "exact"
+    },
+    {
+      "word": "sparse",
+      "start": 13.42,
+      "end": 13.76,
+      "match": "exact"
+    },
+    {
+      "word": "models",
+      "start": 13.76,
+      "end": 14.0,
+      "match": "exact"
+    },
+    {
+      "word": "reading",
+      "start": 14.0,
+      "end": 14.3,
+      "match": "exact"
+    },
+    {
+      "word": "less",
+      "start": 14.3,
+      "end": 14.56,
+      "match": "exact"
+    },
+    {
+      "word": "per",
+      "start": 14.56,
+      "end": 14.72,
+      "match": "exact"
+    },
+    {
+      "word": "step.",
+      "start": 14.72,
+      "end": 14.98,
+      "match": "exact"
+    },
+    {
+      "word": "Know",
+      "start": 15.26,
+      "end": 15.66,
+      "match": "exact"
+    },
+    {
+      "word": "those",
+      "start": 15.66,
+      "end": 15.86,
+      "match": "exact"
+    },
+    {
+      "word": "numbers,",
+      "start": 15.86,
+      "end": 16.18,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 16.32,
+      "end": 16.5,
+      "match": "exact"
+    },
+    {
+      "word": "you",
+      "start": 16.5,
+      "end": 16.62,
+      "match": "exact"
+    },
+    {
+      "word": "can",
+      "start": 16.62,
+      "end": 16.68,
+      "match": "exact"
+    },
+    {
+      "word": "size",
+      "start": 16.68,
+      "end": 16.94,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 16.94,
+      "end": 17.12,
+      "match": "exact"
+    },
+    {
+      "word": "local",
+      "start": 17.12,
+      "end": 17.26,
+      "match": "exact"
+    },
+    {
+      "word": "model",
+      "start": 17.26,
+      "end": 17.58,
+      "match": "exact"
+    },
+    {
+      "word": "for",
+      "start": 17.58,
+      "end": 17.76,
+      "match": "exact"
+    },
+    {
+      "word": "your",
+      "start": 17.76,
+      "end": 17.86,
+      "match": "exact"
+    },
+    {
+      "word": "own",
+      "start": 17.86,
+      "end": 18.06,
+      "match": "exact"
+    },
+    {
+      "word": "machine",
+      "start": 18.06,
+      "end": 18.32,
+      "match": "exact"
+    },
+    {
+      "word": "with",
+      "start": 18.32,
+      "end": 18.54,
+      "match": "exact"
+    },
+    {
+      "word": "confidence.",
+      "start": 18.54,
+      "end": 18.86,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "Let",
+      "start": 0.0,
+      "end": 0.28
+    },
+    {
+      "word": "us",
+      "start": 0.28,
+      "end": 0.38
+    },
+    {
+      "word": "recap",
+      "start": 0.38,
+      "end": 0.66
+    },
+    {
+      "word": "the",
+      "start": 0.66,
+      "end": 0.9
+    },
+    {
+      "word": "three",
+      "start": 0.9,
+      "end": 1.06
+    },
+    {
+      "word": "budgets.",
+      "start": 1.06,
+      "end": 1.38
+    },
+    {
+      "word": "Compression,",
+      "start": 2.16,
+      "end": 2.64
+    },
+    {
+      "word": "usually",
+      "start": 2.76,
+      "end": 3.08
+    },
+    {
+      "word": "a",
+      "start": 3.08,
+      "end": 3.3
+    },
+    {
+      "word": "4",
+      "start": 3.3,
+      "end": 3.46
+    },
+    {
+      "word": "-bit",
+      "start": 3.46,
+      "end": 3.62
+    },
+    {
+      "word": "quant,",
+      "start": 3.62,
+      "end": 3.84
+    },
+    {
+      "word": "sets",
+      "start": 4.08,
+      "end": 4.26
+    },
+    {
+      "word": "the",
+      "start": 4.26,
+      "end": 4.52
+    },
+    {
+      "word": "file",
+      "start": 4.52,
+      "end": 4.68
+    },
+    {
+      "word": "size.",
+      "start": 4.68,
+      "end": 4.94
+    },
+    {
+      "word": "Memory",
+      "start": 5.28,
+      "end": 5.76
+    },
+    {
+      "word": "has",
+      "start": 5.76,
+      "end": 6.0
+    },
+    {
+      "word": "to",
+      "start": 6.0,
+      "end": 6.14
+    },
+    {
+      "word": "hold",
+      "start": 6.14,
+      "end": 6.34
+    },
+    {
+      "word": "the",
+      "start": 6.34,
+      "end": 6.48
+    },
+    {
+      "word": "weights,",
+      "start": 6.48,
+      "end": 6.7
+    },
+    {
+      "word": "the",
+      "start": 6.92,
+      "end": 7.12
+    },
+    {
+      "word": "growing",
+      "start": 7.12,
+      "end": 7.36
+    },
+    {
+      "word": "key",
+      "start": 7.36,
+      "end": 7.58
+    },
+    {
+      "word": "value",
+      "start": 7.58,
+      "end": 7.8
+    },
+    {
+      "word": "cache,",
+      "start": 7.8,
+      "end": 8.14
+    },
+    {
+      "word": "and",
+      "start": 8.36,
+      "end": 8.46
+    },
+    {
+      "word": "about",
+      "start": 8.46,
+      "end": 8.6
+    },
+    {
+      "word": "20",
+      "start": 8.6,
+      "end": 8.86
+    },
+    {
+      "word": "%",
+      "start": 8.86,
+      "end": 9.1
+    },
+    {
+      "word": "of",
+      "start": 9.1,
+      "end": 9.28
+    },
+    {
+      "word": "headroom.",
+      "start": 9.28,
+      "end": 9.58
+    },
+    {
+      "word": "And",
+      "start": 9.76,
+      "end": 10.2
+    },
+    {
+      "word": "bandwidth",
+      "start": 10.2,
+      "end": 10.52
+    },
+    {
+      "word": "decides",
+      "start": 10.52,
+      "end": 10.82
+    },
+    {
+      "word": "how",
+      "start": 10.82,
+      "end": 11.16
+    },
+    {
+      "word": "fast",
+      "start": 11.16,
+      "end": 11.46
+    },
+    {
+      "word": "those",
+      "start": 11.46,
+      "end": 11.7
+    },
+    {
+      "word": "tokens",
+      "start": 11.7,
+      "end": 11.94
+    },
+    {
+      "word": "arrive,",
+      "start": 11.94,
+      "end": 12.3
+    },
+    {
+      "word": "with",
+      "start": 12.52,
+      "end": 12.66
+    },
+    {
+      "word": "smaller",
+      "start": 12.66,
+      "end": 12.94
+    },
+    {
+      "word": "weights",
+      "start": 12.94,
+      "end": 13.24
+    },
+    {
+      "word": "and",
+      "start": 13.24,
+      "end": 13.42
+    },
+    {
+      "word": "sparse",
+      "start": 13.42,
+      "end": 13.76
+    },
+    {
+      "word": "models",
+      "start": 13.76,
+      "end": 14.0
+    },
+    {
+      "word": "reading",
+      "start": 14.0,
+      "end": 14.3
+    },
+    {
+      "word": "less",
+      "start": 14.3,
+      "end": 14.56
+    },
+    {
+      "word": "per",
+      "start": 14.56,
+      "end": 14.72
+    },
+    {
+      "word": "step.",
+      "start": 14.72,
+      "end": 14.98
+    },
+    {
+      "word": "Know",
+      "start": 15.26,
+      "end": 15.66
+    },
+    {
+      "word": "those",
+      "start": 15.66,
+      "end": 15.86
+    },
+    {
+      "word": "numbers,",
+      "start": 15.86,
+      "end": 16.18
+    },
+    {
+      "word": "and",
+      "start": 16.32,
+      "end": 16.5
+    },
+    {
+      "word": "you",
+      "start": 16.5,
+      "end": 16.62
+    },
+    {
+      "word": "can",
+      "start": 16.62,
+      "end": 16.68
+    },
+    {
+      "word": "size",
+      "start": 16.68,
+      "end": 16.94
+    },
+    {
+      "word": "a",
+      "start": 16.94,
+      "end": 17.12
+    },
+    {
+      "word": "local",
+      "start": 17.12,
+      "end": 17.26
+    },
+    {
+      "word": "model",
+      "start": 17.26,
+      "end": 17.58
+    },
+    {
+      "word": "for",
+      "start": 17.58,
+      "end": 17.76
+    },
+    {
+      "word": "your",
+      "start": 17.76,
+      "end": 17.86
+    },
+    {
+      "word": "own",
+      "start": 17.86,
+      "end": 18.06
+    },
+    {
+      "word": "machine",
+      "start": 18.06,
+      "end": 18.32
+    },
+    {
+      "word": "with",
+      "start": 18.32,
+      "end": 18.54
+    },
+    {
+      "word": "confidence.",
+      "start": 18.54,
+      "end": 18.86
+    }
+  ]
+}

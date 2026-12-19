@@ -5,43 +5,99 @@
   "fps": 30,
   "width": 1920,
   "height": 1080,
-  "totalFrames": 734,
-  "totalSeconds": 24.467,
+  "totalFrames": 8334,
+  "totalSeconds": 277.8,
   "chapters": [
     {
       "id": "01-hook",
       "compositionId": "Chapter01Hook",
-      "title": "Hook",
+      "title": "Why a 2B Model Needs 8 GB",
       "startFrame": 0,
-      "durationInFrames": 210,
+      "durationInFrames": 944,
       "startSeconds": 0.0,
-      "durationSeconds": 7.0,
+      "durationSeconds": 31.467,
       "paragraphs": [
-        1
-      ]
-    },
-    {
-      "id": "02-main-point",
-      "compositionId": "Chapter02MainPoint",
-      "title": "Main Point",
-      "startFrame": 210,
-      "durationInFrames": 299,
-      "startSeconds": 7.0,
-      "durationSeconds": 9.967,
-      "paragraphs": [
+        1,
         2
       ]
     },
     {
-      "id": "03-outro",
-      "compositionId": "Chapter03Outro",
-      "title": "Outro",
-      "startFrame": 509,
-      "durationInFrames": 225,
-      "startSeconds": 16.967,
-      "durationSeconds": 7.5,
+      "id": "02-why-local",
+      "compositionId": "Chapter02WhyLocal",
+      "title": "What Local Really Means",
+      "startFrame": 944,
+      "durationInFrames": 1167,
+      "startSeconds": 31.467,
+      "durationSeconds": 38.9,
       "paragraphs": [
-        3
+        3,
+        4
+      ]
+    },
+    {
+      "id": "03-quantization",
+      "compositionId": "Chapter03Quantization",
+      "title": "Bits Per Weight",
+      "startFrame": 2111,
+      "durationInFrames": 1213,
+      "startSeconds": 70.367,
+      "durationSeconds": 40.433,
+      "paragraphs": [
+        5,
+        6
+      ]
+    },
+    {
+      "id": "04-memory",
+      "compositionId": "Chapter04Memory",
+      "title": "The Memory Bill",
+      "startFrame": 3324,
+      "durationInFrames": 1275,
+      "startSeconds": 110.8,
+      "durationSeconds": 42.5,
+      "paragraphs": [
+        7,
+        8
+      ]
+    },
+    {
+      "id": "05-speed",
+      "compositionId": "Chapter05Speed",
+      "title": "Bandwidth, Not Magic",
+      "startFrame": 4599,
+      "durationInFrames": 1541,
+      "startSeconds": 153.3,
+      "durationSeconds": 51.367,
+      "paragraphs": [
+        9,
+        10,
+        11
+      ]
+    },
+    {
+      "id": "06-pick",
+      "compositionId": "Chapter06Pick",
+      "title": "The Fitting Checklist",
+      "startFrame": 6140,
+      "durationInFrames": 1329,
+      "startSeconds": 204.667,
+      "durationSeconds": 44.3,
+      "paragraphs": [
+        12,
+        13
+      ]
+    },
+    {
+      "id": "07-outro",
+      "compositionId": "Chapter07Outro",
+      "title": "Recap & Outro",
+      "startFrame": 7469,
+      "durationInFrames": 865,
+      "startSeconds": 248.967,
+      "durationSeconds": 28.833,
+      "paragraphs": [
+        14,
+        15
       ]
     }
   ],
@@ -50,238 +106,4364 @@
       "paragraph": 1,
       "chapterId": "01-hook",
       "startFrame": 0,
-      "durationInFrames": 162,
+      "durationInFrames": 342,
       "leadFrames": 15,
-      "voiceFrames": 138,
-      "audioFile": "voiceover/001.welcome-to-this.mp3",
+      "voiceFrames": 318,
+      "audioFile": "voiceover/001.here-is-a.mp3",
       "timingSource": "whisper",
-      "text": "Welcome to this video. Replace this hook paragraph with your real opening narration.",
+      "text": "Here is a puzzle. Gemma 4 E two B is a tiny open model with about two billion effective parameters. Yet its download is over seven gigabytes, and it wants eight gigabytes of memory just to start.",
       "words": [
         {
-          "w": "Welcome",
+          "w": "Here",
           "s": 15,
+          "e": 23
+        },
+        {
+          "w": "is",
+          "s": 23,
           "e": 26
         },
         {
-          "w": "to",
+          "w": "a",
           "s": 26,
-          "e": 31
+          "e": 29
         },
         {
-          "w": "this",
-          "s": 31,
-          "e": 34
+          "w": "puzzle.",
+          "s": 29,
+          "e": 35
         },
         {
-          "w": "video.",
-          "s": 34,
-          "e": 41
+          "w": "Gemma",
+          "s": 46,
+          "e": 62
         },
         {
-          "w": "Replace",
-          "s": 59,
-          "e": 73
+          "w": "4",
+          "s": 62,
+          "e": 65
         },
         {
-          "w": "this",
-          "s": 73,
-          "e": 77
+          "w": "E",
+          "s": 65,
+          "e": 70
         },
         {
-          "w": "hook",
-          "s": 77,
-          "e": 82
+          "w": "two",
+          "s": 70,
+          "e": 75
         },
         {
-          "w": "paragraph",
-          "s": 82,
+          "w": "B",
+          "s": 75,
+          "e": 80
+        },
+        {
+          "w": "is",
+          "s": 80,
+          "e": 88
+        },
+        {
+          "w": "a",
+          "s": 88,
           "e": 92
         },
         {
-          "w": "with",
+          "w": "tiny",
           "s": 92,
-          "e": 104
+          "e": 100
         },
         {
-          "w": "your",
-          "s": 104,
+          "w": "open",
+          "s": 100,
           "e": 109
         },
         {
-          "w": "real",
+          "w": "model",
           "s": 109,
-          "e": 116
+          "e": 118
         },
         {
-          "w": "opening",
-          "s": 116,
-          "e": 126
+          "w": "with",
+          "s": 118,
+          "e": 127
         },
         {
-          "w": "narration.",
-          "s": 126,
-          "e": 136
+          "w": "about",
+          "s": 127,
+          "e": 133
+        },
+        {
+          "w": "two",
+          "s": 133,
+          "e": 140
+        },
+        {
+          "w": "billion",
+          "s": 140,
+          "e": 149
+        },
+        {
+          "w": "effective",
+          "s": 149,
+          "e": 159
+        },
+        {
+          "w": "parameters.",
+          "s": 159,
+          "e": 172
+        },
+        {
+          "w": "Yet",
+          "s": 184,
+          "e": 199
+        },
+        {
+          "w": "its",
+          "s": 199,
+          "e": 203
+        },
+        {
+          "w": "download",
+          "s": 203,
+          "e": 212
+        },
+        {
+          "w": "is",
+          "s": 212,
+          "e": 218
+        },
+        {
+          "w": "over",
+          "s": 218,
+          "e": 223
+        },
+        {
+          "w": "seven",
+          "s": 223,
+          "e": 230
+        },
+        {
+          "w": "gigabytes,",
+          "s": 230,
+          "e": 241
+        },
+        {
+          "w": "and",
+          "s": 241,
+          "e": 255
+        },
+        {
+          "w": "it",
+          "s": 255,
+          "e": 258
+        },
+        {
+          "w": "wants",
+          "s": 258,
+          "e": 264
+        },
+        {
+          "w": "eight",
+          "s": 264,
+          "e": 269
+        },
+        {
+          "w": "gigabytes",
+          "s": 269,
+          "e": 278
+        },
+        {
+          "w": "of",
+          "s": 278,
+          "e": 287
+        },
+        {
+          "w": "memory",
+          "s": 287,
+          "e": 295
+        },
+        {
+          "w": "just",
+          "s": 295,
+          "e": 308
+        },
+        {
+          "w": "to",
+          "s": 308,
+          "e": 313
+        },
+        {
+          "w": "start.",
+          "s": 313,
+          "e": 319
         }
       ]
     },
     {
       "paragraph": 2,
-      "chapterId": "02-main-point",
-      "startFrame": 210,
-      "durationInFrames": 281,
+      "chapterId": "01-hook",
+      "startFrame": 342,
+      "durationInFrames": 554,
       "leadFrames": 15,
-      "voiceFrames": 257,
-      "audioFile": "voiceover/002.here-is-the.mp3",
+      "voiceFrames": 530,
+      "audioFile": "voiceover/002.so-why-does.mp3",
       "timingSource": "whisper",
-      "text": "Here is the main point. Split your script into one paragraph per blank line so each paragraph maps to one voiceover clip and one Whisper timing sidecar.",
+      "text": "So why does a two billion parameter model need eight gigabytes? Because a local model is never just a pile of weights. It is three budgets on your own hardware. Compression sets the file size. Memory holds the weights and the growing context. And bandwidth decides how many words come out per second. Read those three budgets, and local models stop being guesswork.",
       "words": [
         {
-          "w": "Here",
+          "w": "So",
           "s": 15,
-          "e": 25
+          "e": 23
         },
         {
-          "w": "is",
-          "s": 25,
-          "e": 29
+          "w": "why",
+          "s": 23,
+          "e": 26
         },
         {
-          "w": "the",
-          "s": 29,
-          "e": 32
+          "w": "does",
+          "s": 26,
+          "e": 31
         },
         {
-          "w": "main",
-          "s": 32,
-          "e": 37
+          "w": "a",
+          "s": 31,
+          "e": 35
         },
         {
-          "w": "point.",
-          "s": 37,
+          "w": "two",
+          "s": 35,
+          "e": 38
+        },
+        {
+          "w": "billion",
+          "s": 38,
           "e": 44
         },
         {
-          "w": "Split",
-          "s": 52,
-          "e": 66
+          "w": "parameter",
+          "s": 44,
+          "e": 52
         },
         {
-          "w": "your",
-          "s": 66,
+          "w": "model",
+          "s": 52,
+          "e": 62
+        },
+        {
+          "w": "need",
+          "s": 62,
           "e": 72
         },
         {
-          "w": "script",
+          "w": "eight",
           "s": 72,
-          "e": 82
+          "e": 77
         },
         {
-          "w": "into",
-          "s": 82,
-          "e": 88
+          "w": "gigabytes?",
+          "s": 77,
+          "e": 86
         },
         {
-          "w": "one",
-          "s": 88,
-          "e": 95
+          "w": "Because",
+          "s": 101,
+          "e": 114
         },
         {
-          "w": "paragraph",
-          "s": 95,
-          "e": 109
-        },
-        {
-          "w": "per",
-          "s": 109,
+          "w": "a",
+          "s": 114,
           "e": 118
         },
         {
-          "w": "blank",
+          "w": "local",
           "s": 118,
-          "e": 125
+          "e": 124
         },
         {
-          "w": "line",
-          "s": 125,
-          "e": 134
+          "w": "model",
+          "s": 124,
+          "e": 132
         },
         {
-          "w": "so",
-          "s": 138,
-          "e": 143
+          "w": "is",
+          "s": 132,
+          "e": 140
         },
         {
-          "w": "each",
-          "s": 143,
-          "e": 149
+          "w": "never",
+          "s": 140,
+          "e": 146
         },
         {
-          "w": "paragraph",
-          "s": 149,
+          "w": "just",
+          "s": 146,
+          "e": 152
+        },
+        {
+          "w": "a",
+          "s": 152,
+          "e": 156
+        },
+        {
+          "w": "pile",
+          "s": 156,
           "e": 162
         },
         {
-          "w": "maps",
+          "w": "of",
           "s": 162,
+          "e": 167
+        },
+        {
+          "w": "weights.",
+          "s": 167,
           "e": 173
         },
         {
-          "w": "to",
-          "s": 173,
-          "e": 181
-        },
-        {
-          "w": "one",
-          "s": 181,
+          "w": "It",
+          "s": 180,
           "e": 188
         },
         {
-          "w": "voiceover",
+          "w": "is",
           "s": 188,
-          "e": 202
+          "e": 191
         },
         {
-          "w": "clip",
-          "s": 202,
-          "e": 209
+          "w": "three",
+          "s": 191,
+          "e": 196
         },
         {
-          "w": "and",
-          "s": 209,
-          "e": 222
+          "w": "budgets",
+          "s": 196,
+          "e": 205
         },
         {
-          "w": "one",
-          "s": 222,
+          "w": "on",
+          "s": 205,
+          "e": 211
+        },
+        {
+          "w": "your",
+          "s": 211,
+          "e": 215
+        },
+        {
+          "w": "own",
+          "s": 215,
+          "e": 220
+        },
+        {
+          "w": "hardware.",
+          "s": 220,
           "e": 229
         },
         {
-          "w": "Whisper",
-          "s": 229,
-          "e": 238
+          "w": "Compression",
+          "s": 240,
+          "e": 253
         },
         {
-          "w": "timing",
-          "s": 238,
-          "e": 248
+          "w": "sets",
+          "s": 253,
+          "e": 259
         },
         {
-          "w": "sidecar.",
-          "s": 248,
-          "e": 263
+          "w": "the",
+          "s": 259,
+          "e": 265
+        },
+        {
+          "w": "file",
+          "s": 265,
+          "e": 271
+        },
+        {
+          "w": "size.",
+          "s": 271,
+          "e": 278
+        },
+        {
+          "w": "Memory",
+          "s": 287,
+          "e": 299
+        },
+        {
+          "w": "holds",
+          "s": 299,
+          "e": 308
+        },
+        {
+          "w": "the",
+          "s": 308,
+          "e": 314
+        },
+        {
+          "w": "weights",
+          "s": 314,
+          "e": 321
+        },
+        {
+          "w": "and",
+          "s": 321,
+          "e": 326
+        },
+        {
+          "w": "the",
+          "s": 326,
+          "e": 329
+        },
+        {
+          "w": "growing",
+          "s": 329,
+          "e": 335
+        },
+        {
+          "w": "context.",
+          "s": 335,
+          "e": 347
+        },
+        {
+          "w": "And",
+          "s": 357,
+          "e": 368
+        },
+        {
+          "w": "bandwidth",
+          "s": 368,
+          "e": 377
+        },
+        {
+          "w": "decides",
+          "s": 377,
+          "e": 388
+        },
+        {
+          "w": "how",
+          "s": 388,
+          "e": 398
+        },
+        {
+          "w": "many",
+          "s": 398,
+          "e": 403
+        },
+        {
+          "w": "words",
+          "s": 403,
+          "e": 411
+        },
+        {
+          "w": "come",
+          "s": 411,
+          "e": 417
+        },
+        {
+          "w": "out",
+          "s": 417,
+          "e": 422
+        },
+        {
+          "w": "per",
+          "s": 422,
+          "e": 427
+        },
+        {
+          "w": "second.",
+          "s": 427,
+          "e": 436
+        },
+        {
+          "w": "Read",
+          "s": 442,
+          "e": 454
+        },
+        {
+          "w": "those",
+          "s": 454,
+          "e": 460
+        },
+        {
+          "w": "three",
+          "s": 460,
+          "e": 466
+        },
+        {
+          "w": "budgets,",
+          "s": 466,
+          "e": 476
+        },
+        {
+          "w": "and",
+          "s": 476,
+          "e": 485
+        },
+        {
+          "w": "local",
+          "s": 485,
+          "e": 490
+        },
+        {
+          "w": "models",
+          "s": 490,
+          "e": 502
+        },
+        {
+          "w": "stop",
+          "s": 502,
+          "e": 509
+        },
+        {
+          "w": "being",
+          "s": 509,
+          "e": 516
+        },
+        {
+          "w": "guesswork.",
+          "s": 516,
+          "e": 530
         }
       ]
     },
     {
       "paragraph": 3,
-      "chapterId": "03-outro",
-      "startFrame": 509,
-      "durationInFrames": 225,
+      "chapterId": "02-why-local",
+      "startFrame": 944,
+      "durationInFrames": 513,
       "leadFrames": 15,
-      "voiceFrames": 201,
-      "audioFile": "voiceover/003.if-this-helped.mp3",
+      "voiceFrames": 489,
+      "audioFile": "voiceover/003.first-what-does.mp3",
       "timingSource": "whisper",
-      "text": "If this helped, hit like, subscribe to Spokio Studio, and drop a comment below. Thanks for watching, and see you in the next one.",
+      "text": "First, what does local actually mean? It means the model weights live on your machine, and the work happens on your own chip. Nothing leaves your laptop unless you send it. That brings real benefits. Your documents stay private, the model keeps working offline, and there is no meter running for every token.",
+      "words": [
+        {
+          "w": "First,",
+          "s": 15,
+          "e": 27
+        },
+        {
+          "w": "what",
+          "s": 31,
+          "e": 38
+        },
+        {
+          "w": "does",
+          "s": 38,
+          "e": 44
+        },
+        {
+          "w": "local",
+          "s": 44,
+          "e": 52
+        },
+        {
+          "w": "actually",
+          "s": 52,
+          "e": 61
+        },
+        {
+          "w": "mean?",
+          "s": 61,
+          "e": 73
+        },
+        {
+          "w": "It",
+          "s": 86,
+          "e": 100
+        },
+        {
+          "w": "means",
+          "s": 100,
+          "e": 107
+        },
+        {
+          "w": "the",
+          "s": 107,
+          "e": 113
+        },
+        {
+          "w": "model",
+          "s": 113,
+          "e": 120
+        },
+        {
+          "w": "weights",
+          "s": 120,
+          "e": 126
+        },
+        {
+          "w": "live",
+          "s": 126,
+          "e": 134
+        },
+        {
+          "w": "on",
+          "s": 134,
+          "e": 142
+        },
+        {
+          "w": "your",
+          "s": 142,
+          "e": 146
+        },
+        {
+          "w": "machine,",
+          "s": 146,
+          "e": 155
+        },
+        {
+          "w": "and",
+          "s": 160,
+          "e": 170
+        },
+        {
+          "w": "the",
+          "s": 170,
+          "e": 172
+        },
+        {
+          "w": "work",
+          "s": 172,
+          "e": 177
+        },
+        {
+          "w": "happens",
+          "s": 177,
+          "e": 187
+        },
+        {
+          "w": "on",
+          "s": 187,
+          "e": 192
+        },
+        {
+          "w": "your",
+          "s": 192,
+          "e": 196
+        },
+        {
+          "w": "own",
+          "s": 196,
+          "e": 202
+        },
+        {
+          "w": "chip.",
+          "s": 202,
+          "e": 209
+        },
+        {
+          "w": "Nothing",
+          "s": 218,
+          "e": 233
+        },
+        {
+          "w": "leaves",
+          "s": 233,
+          "e": 241
+        },
+        {
+          "w": "your",
+          "s": 241,
+          "e": 245
+        },
+        {
+          "w": "laptop",
+          "s": 245,
+          "e": 254
+        },
+        {
+          "w": "unless",
+          "s": 254,
+          "e": 263
+        },
+        {
+          "w": "you",
+          "s": 263,
+          "e": 269
+        },
+        {
+          "w": "send",
+          "s": 269,
+          "e": 276
+        },
+        {
+          "w": "it.",
+          "s": 276,
+          "e": 281
+        },
+        {
+          "w": "That",
+          "s": 284,
+          "e": 298
+        },
+        {
+          "w": "brings",
+          "s": 298,
+          "e": 304
+        },
+        {
+          "w": "real",
+          "s": 304,
+          "e": 311
+        },
+        {
+          "w": "benefits.",
+          "s": 311,
+          "e": 322
+        },
+        {
+          "w": "Your",
+          "s": 333,
+          "e": 347
+        },
+        {
+          "w": "documents",
+          "s": 347,
+          "e": 358
+        },
+        {
+          "w": "stay",
+          "s": 358,
+          "e": 366
+        },
+        {
+          "w": "private,",
+          "s": 366,
+          "e": 377
+        },
+        {
+          "w": "the",
+          "s": 382,
+          "e": 391
+        },
+        {
+          "w": "model",
+          "s": 391,
+          "e": 398
+        },
+        {
+          "w": "keeps",
+          "s": 398,
+          "e": 403
+        },
+        {
+          "w": "working",
+          "s": 403,
+          "e": 412
+        },
+        {
+          "w": "offline,",
+          "s": 412,
+          "e": 423
+        },
+        {
+          "w": "and",
+          "s": 431,
+          "e": 439
+        },
+        {
+          "w": "there",
+          "s": 439,
+          "e": 442
+        },
+        {
+          "w": "is",
+          "s": 442,
+          "e": 445
+        },
+        {
+          "w": "no",
+          "s": 445,
+          "e": 450
+        },
+        {
+          "w": "meter",
+          "s": 450,
+          "e": 457
+        },
+        {
+          "w": "running",
+          "s": 457,
+          "e": 463
+        },
+        {
+          "w": "for",
+          "s": 463,
+          "e": 471
+        },
+        {
+          "w": "every",
+          "s": 471,
+          "e": 477
+        },
+        {
+          "w": "token.",
+          "s": 477,
+          "e": 484
+        }
+      ]
+    },
+    {
+      "paragraph": 4,
+      "chapterId": "02-why-local",
+      "startFrame": 1457,
+      "durationInFrames": 636,
+      "leadFrames": 15,
+      "voiceFrames": 612,
+      "audioFile": "voiceover/004.runners-make-this.mp3",
+      "timingSource": "whisper",
+      "text": "Runners make this easy. Ollama and LM Studio wrap the same core idea, a compressed file format called G G U F running on an engine like llama C P P. And because the model is open, you can inspect it, change the settings, or swap models whenever a better one appears. One caveat: some apps now blend local and cloud models, so check which one answers your prompt.",
+      "words": [
+        {
+          "w": "Runners",
+          "s": 15,
+          "e": 27
+        },
+        {
+          "w": "make",
+          "s": 27,
+          "e": 31
+        },
+        {
+          "w": "this",
+          "s": 31,
+          "e": 37
+        },
+        {
+          "w": "easy.",
+          "s": 37,
+          "e": 47
+        },
+        {
+          "w": "Ollama",
+          "s": 54,
+          "e": 69
+        },
+        {
+          "w": "and",
+          "s": 69,
+          "e": 76
+        },
+        {
+          "w": "LM",
+          "s": 76,
+          "e": 85
+        },
+        {
+          "w": "Studio",
+          "s": 85,
+          "e": 92
+        },
+        {
+          "w": "wrap",
+          "s": 92,
+          "e": 106
+        },
+        {
+          "w": "the",
+          "s": 106,
+          "e": 111
+        },
+        {
+          "w": "same",
+          "s": 111,
+          "e": 119
+        },
+        {
+          "w": "core",
+          "s": 119,
+          "e": 127
+        },
+        {
+          "w": "idea,",
+          "s": 127,
+          "e": 136
+        },
+        {
+          "w": "a",
+          "s": 143,
+          "e": 155
+        },
+        {
+          "w": "compressed",
+          "s": 155,
+          "e": 163
+        },
+        {
+          "w": "file",
+          "s": 163,
+          "e": 172
+        },
+        {
+          "w": "format",
+          "s": 172,
+          "e": 186
+        },
+        {
+          "w": "called",
+          "s": 186,
+          "e": 196
+        },
+        {
+          "w": "G",
+          "s": 196,
+          "e": 202
+        },
+        {
+          "w": "G",
+          "s": 202,
+          "e": 208
+        },
+        {
+          "w": "U",
+          "s": 208,
+          "e": 214
+        },
+        {
+          "w": "F",
+          "s": 214,
+          "e": 220
+        },
+        {
+          "w": "running",
+          "s": 220,
+          "e": 231
+        },
+        {
+          "w": "on",
+          "s": 231,
+          "e": 239
+        },
+        {
+          "w": "an",
+          "s": 239,
+          "e": 243
+        },
+        {
+          "w": "engine",
+          "s": 243,
+          "e": 251
+        },
+        {
+          "w": "like",
+          "s": 251,
+          "e": 258
+        },
+        {
+          "w": "llama",
+          "s": 258,
+          "e": 273
+        },
+        {
+          "w": "C",
+          "s": 273,
+          "e": 276
+        },
+        {
+          "w": "P",
+          "s": 276,
+          "e": 278
+        },
+        {
+          "w": "P.",
+          "s": 278,
+          "e": 281
+        },
+        {
+          "w": "And",
+          "s": 290,
+          "e": 306
+        },
+        {
+          "w": "because",
+          "s": 306,
+          "e": 313
+        },
+        {
+          "w": "the",
+          "s": 313,
+          "e": 320
+        },
+        {
+          "w": "model",
+          "s": 320,
+          "e": 326
+        },
+        {
+          "w": "is",
+          "s": 326,
+          "e": 331
+        },
+        {
+          "w": "open,",
+          "s": 331,
+          "e": 339
+        },
+        {
+          "w": "you",
+          "s": 343,
+          "e": 348
+        },
+        {
+          "w": "can",
+          "s": 348,
+          "e": 352
+        },
+        {
+          "w": "inspect",
+          "s": 352,
+          "e": 364
+        },
+        {
+          "w": "it,",
+          "s": 364,
+          "e": 370
+        },
+        {
+          "w": "change",
+          "s": 371,
+          "e": 379
+        },
+        {
+          "w": "the",
+          "s": 379,
+          "e": 385
+        },
+        {
+          "w": "settings,",
+          "s": 385,
+          "e": 395
+        },
+        {
+          "w": "or",
+          "s": 398,
+          "e": 406
+        },
+        {
+          "w": "swap",
+          "s": 406,
+          "e": 414
+        },
+        {
+          "w": "models",
+          "s": 414,
+          "e": 424
+        },
+        {
+          "w": "whenever",
+          "s": 424,
+          "e": 433
+        },
+        {
+          "w": "a",
+          "s": 433,
+          "e": 440
+        },
+        {
+          "w": "better",
+          "s": 440,
+          "e": 445
+        },
+        {
+          "w": "one",
+          "s": 445,
+          "e": 449
+        },
+        {
+          "w": "appears.",
+          "s": 449,
+          "e": 456
+        },
+        {
+          "w": "One",
+          "s": 470,
+          "e": 482
+        },
+        {
+          "w": "caveat:",
+          "s": 482,
+          "e": 491
+        },
+        {
+          "w": "some",
+          "s": 500,
+          "e": 509
+        },
+        {
+          "w": "apps",
+          "s": 509,
+          "e": 516
+        },
+        {
+          "w": "now",
+          "s": 516,
+          "e": 522
+        },
+        {
+          "w": "blend",
+          "s": 522,
+          "e": 530
+        },
+        {
+          "w": "local",
+          "s": 530,
+          "e": 540
+        },
+        {
+          "w": "and",
+          "s": 540,
+          "e": 545
+        },
+        {
+          "w": "cloud",
+          "s": 545,
+          "e": 551
+        },
+        {
+          "w": "models,",
+          "s": 551,
+          "e": 563
+        },
+        {
+          "w": "so",
+          "s": 566,
+          "e": 574
+        },
+        {
+          "w": "check",
+          "s": 574,
+          "e": 580
+        },
+        {
+          "w": "which",
+          "s": 580,
+          "e": 585
+        },
+        {
+          "w": "one",
+          "s": 585,
+          "e": 591
+        },
+        {
+          "w": "answers",
+          "s": 591,
+          "e": 599
+        },
+        {
+          "w": "your",
+          "s": 599,
+          "e": 604
+        },
+        {
+          "w": "prompt.",
+          "s": 604,
+          "e": 612
+        }
+      ]
+    },
+    {
+      "paragraph": 5,
+      "chapterId": "03-quantization",
+      "startFrame": 2111,
+      "durationInFrames": 645,
+      "leadFrames": 15,
+      "voiceFrames": 621,
+      "audioFile": "voiceover/005.every-local-model.mp3",
+      "timingSource": "whisper",
+      "text": "Every local model starts with a format problem. At full sixteen bit precision, Llama 3.1 eight billion takes almost fifteen gigabytes. So we compress, or quantize, each weight into fewer bits inside a G G U F file. The popular four bit mixed quant is not exactly four bits. It averages about 4.9 bits per weight, which brings that same model down to 4.6 gigabytes.",
+      "words": [
+        {
+          "w": "Every",
+          "s": 15,
+          "e": 25
+        },
+        {
+          "w": "local",
+          "s": 25,
+          "e": 32
+        },
+        {
+          "w": "model",
+          "s": 32,
+          "e": 39
+        },
+        {
+          "w": "starts",
+          "s": 39,
+          "e": 49
+        },
+        {
+          "w": "with",
+          "s": 49,
+          "e": 56
+        },
+        {
+          "w": "a",
+          "s": 56,
+          "e": 58
+        },
+        {
+          "w": "format",
+          "s": 58,
+          "e": 65
+        },
+        {
+          "w": "problem.",
+          "s": 65,
+          "e": 74
+        },
+        {
+          "w": "At",
+          "s": 82,
+          "e": 92
+        },
+        {
+          "w": "full",
+          "s": 92,
+          "e": 98
+        },
+        {
+          "w": "sixteen",
+          "s": 98,
+          "e": 109
+        },
+        {
+          "w": "bit",
+          "s": 109,
+          "e": 118
+        },
+        {
+          "w": "precision,",
+          "s": 118,
+          "e": 126
+        },
+        {
+          "w": "Llama",
+          "s": 136,
+          "e": 150
+        },
+        {
+          "w": "3.1",
+          "s": 150,
+          "e": 155
+        },
+        {
+          "w": "eight",
+          "s": 155,
+          "e": 158
+        },
+        {
+          "w": "billion",
+          "s": 158,
+          "e": 178
+        },
+        {
+          "w": "takes",
+          "s": 178,
+          "e": 190
+        },
+        {
+          "w": "almost",
+          "s": 190,
+          "e": 202
+        },
+        {
+          "w": "fifteen",
+          "s": 202,
+          "e": 212
+        },
+        {
+          "w": "gigabytes.",
+          "s": 212,
+          "e": 221
+        },
+        {
+          "w": "So",
+          "s": 234,
+          "e": 250
+        },
+        {
+          "w": "we",
+          "s": 250,
+          "e": 253
+        },
+        {
+          "w": "compress,",
+          "s": 253,
+          "e": 262
+        },
+        {
+          "w": "or",
+          "s": 271,
+          "e": 276
+        },
+        {
+          "w": "quantize,",
+          "s": 276,
+          "e": 297
+        },
+        {
+          "w": "each",
+          "s": 297,
+          "e": 302
+        },
+        {
+          "w": "weight",
+          "s": 302,
+          "e": 310
+        },
+        {
+          "w": "into",
+          "s": 310,
+          "e": 316
+        },
+        {
+          "w": "fewer",
+          "s": 316,
+          "e": 323
+        },
+        {
+          "w": "bits",
+          "s": 323,
+          "e": 331
+        },
+        {
+          "w": "inside",
+          "s": 331,
+          "e": 340
+        },
+        {
+          "w": "a",
+          "s": 340,
+          "e": 347
+        },
+        {
+          "w": "G",
+          "s": 347,
+          "e": 352
+        },
+        {
+          "w": "G",
+          "s": 352,
+          "e": 358
+        },
+        {
+          "w": "U",
+          "s": 358,
+          "e": 363
+        },
+        {
+          "w": "F",
+          "s": 363,
+          "e": 368
+        },
+        {
+          "w": "file.",
+          "s": 368,
+          "e": 376
+        },
+        {
+          "w": "The",
+          "s": 389,
+          "e": 404
+        },
+        {
+          "w": "popular",
+          "s": 404,
+          "e": 412
+        },
+        {
+          "w": "four",
+          "s": 412,
+          "e": 421
+        },
+        {
+          "w": "bit",
+          "s": 421,
+          "e": 425
+        },
+        {
+          "w": "mixed",
+          "s": 425,
+          "e": 431
+        },
+        {
+          "w": "quant",
+          "s": 431,
+          "e": 439
+        },
+        {
+          "w": "is",
+          "s": 439,
+          "e": 445
+        },
+        {
+          "w": "not",
+          "s": 445,
+          "e": 449
+        },
+        {
+          "w": "exactly",
+          "s": 449,
+          "e": 458
+        },
+        {
+          "w": "four",
+          "s": 458,
+          "e": 465
+        },
+        {
+          "w": "bits.",
+          "s": 465,
+          "e": 473
+        },
+        {
+          "w": "It",
+          "s": 479,
+          "e": 485
+        },
+        {
+          "w": "averages",
+          "s": 485,
+          "e": 494
+        },
+        {
+          "w": "about",
+          "s": 494,
+          "e": 500
+        },
+        {
+          "w": "4.9",
+          "s": 500,
+          "e": 520
+        },
+        {
+          "w": "bits",
+          "s": 520,
+          "e": 525
+        },
+        {
+          "w": "per",
+          "s": 525,
+          "e": 531
+        },
+        {
+          "w": "weight,",
+          "s": 531,
+          "e": 538
+        },
+        {
+          "w": "which",
+          "s": 541,
+          "e": 551
+        },
+        {
+          "w": "brings",
+          "s": 551,
+          "e": 557
+        },
+        {
+          "w": "that",
+          "s": 557,
+          "e": 562
+        },
+        {
+          "w": "same",
+          "s": 562,
+          "e": 569
+        },
+        {
+          "w": "model",
+          "s": 569,
+          "e": 578
+        },
+        {
+          "w": "down",
+          "s": 578,
+          "e": 585
+        },
+        {
+          "w": "to",
+          "s": 585,
+          "e": 590
+        },
+        {
+          "w": "4.6",
+          "s": 590,
+          "e": 608
+        },
+        {
+          "w": "gigabytes.",
+          "s": 608,
+          "e": 613
+        }
+      ]
+    },
+    {
+      "paragraph": 6,
+      "chapterId": "03-quantization",
+      "startFrame": 2756,
+      "durationInFrames": 550,
+      "leadFrames": 15,
+      "voiceFrames": 526,
+      "audioFile": "voiceover/006.an-eight-bit.mp3",
+      "timingSource": "whisper",
+      "text": "An eight bit build lands near eight gigabytes, so the four bit file is roughly half the size again. Less precision costs some accuracy. You can measure that loss with a standard score before trusting a build. For most local chat and coding tasks, that four bit build is the sweet spot between size, quality, and speed.",
+      "words": [
+        {
+          "w": "An",
+          "s": 15,
+          "e": 24
+        },
+        {
+          "w": "eight",
+          "s": 24,
+          "e": 28
+        },
+        {
+          "w": "bit",
+          "s": 28,
+          "e": 34
+        },
+        {
+          "w": "build",
+          "s": 34,
+          "e": 41
+        },
+        {
+          "w": "lands",
+          "s": 41,
+          "e": 50
+        },
+        {
+          "w": "near",
+          "s": 50,
+          "e": 60
+        },
+        {
+          "w": "eight",
+          "s": 60,
+          "e": 64
+        },
+        {
+          "w": "gigabytes,",
+          "s": 64,
+          "e": 73
+        },
+        {
+          "w": "so",
+          "s": 83,
+          "e": 97
+        },
+        {
+          "w": "the",
+          "s": 97,
+          "e": 101
+        },
+        {
+          "w": "four",
+          "s": 101,
+          "e": 107
+        },
+        {
+          "w": "bit",
+          "s": 107,
+          "e": 111
+        },
+        {
+          "w": "file",
+          "s": 111,
+          "e": 119
+        },
+        {
+          "w": "is",
+          "s": 119,
+          "e": 124
+        },
+        {
+          "w": "roughly",
+          "s": 124,
+          "e": 131
+        },
+        {
+          "w": "half",
+          "s": 131,
+          "e": 138
+        },
+        {
+          "w": "the",
+          "s": 138,
+          "e": 145
+        },
+        {
+          "w": "size",
+          "s": 145,
+          "e": 151
+        },
+        {
+          "w": "again.",
+          "s": 151,
+          "e": 158
+        },
+        {
+          "w": "Less",
+          "s": 174,
+          "e": 190
+        },
+        {
+          "w": "precision",
+          "s": 190,
+          "e": 201
+        },
+        {
+          "w": "costs",
+          "s": 201,
+          "e": 210
+        },
+        {
+          "w": "some",
+          "s": 210,
+          "e": 216
+        },
+        {
+          "w": "accuracy.",
+          "s": 216,
+          "e": 226
+        },
+        {
+          "w": "You",
+          "s": 239,
+          "e": 254
+        },
+        {
+          "w": "can",
+          "s": 254,
+          "e": 258
+        },
+        {
+          "w": "measure",
+          "s": 258,
+          "e": 266
+        },
+        {
+          "w": "that",
+          "s": 266,
+          "e": 270
+        },
+        {
+          "w": "loss",
+          "s": 270,
+          "e": 277
+        },
+        {
+          "w": "with",
+          "s": 277,
+          "e": 283
+        },
+        {
+          "w": "a",
+          "s": 283,
+          "e": 285
+        },
+        {
+          "w": "standard",
+          "s": 285,
+          "e": 293
+        },
+        {
+          "w": "score",
+          "s": 293,
+          "e": 302
+        },
+        {
+          "w": "before",
+          "s": 302,
+          "e": 312
+        },
+        {
+          "w": "trusting",
+          "s": 312,
+          "e": 324
+        },
+        {
+          "w": "a",
+          "s": 324,
+          "e": 328
+        },
+        {
+          "w": "build.",
+          "s": 328,
+          "e": 334
+        },
+        {
+          "w": "For",
+          "s": 353,
+          "e": 369
+        },
+        {
+          "w": "most",
+          "s": 369,
+          "e": 374
+        },
+        {
+          "w": "local",
+          "s": 374,
+          "e": 382
+        },
+        {
+          "w": "chat",
+          "s": 382,
+          "e": 390
+        },
+        {
+          "w": "and",
+          "s": 390,
+          "e": 392
+        },
+        {
+          "w": "coding",
+          "s": 392,
+          "e": 395
+        },
+        {
+          "w": "tasks,",
+          "s": 395,
+          "e": 407
+        },
+        {
+          "w": "that",
+          "s": 417,
+          "e": 422
+        },
+        {
+          "w": "four",
+          "s": 422,
+          "e": 430
+        },
+        {
+          "w": "bit",
+          "s": 430,
+          "e": 435
+        },
+        {
+          "w": "build",
+          "s": 435,
+          "e": 443
+        },
+        {
+          "w": "is",
+          "s": 443,
+          "e": 448
+        },
+        {
+          "w": "the",
+          "s": 448,
+          "e": 452
+        },
+        {
+          "w": "sweet",
+          "s": 452,
+          "e": 458
+        },
+        {
+          "w": "spot",
+          "s": 458,
+          "e": 464
+        },
+        {
+          "w": "between",
+          "s": 464,
+          "e": 472
+        },
+        {
+          "w": "size,",
+          "s": 472,
+          "e": 483
+        },
+        {
+          "w": "quality,",
+          "s": 491,
+          "e": 500
+        },
+        {
+          "w": "and",
+          "s": 508,
+          "e": 514
+        },
+        {
+          "w": "speed.",
+          "s": 514,
+          "e": 520
+        }
+      ]
+    },
+    {
+      "paragraph": 7,
+      "chapterId": "04-memory",
+      "startFrame": 3324,
+      "durationInFrames": 682,
+      "leadFrames": 15,
+      "voiceFrames": 658,
+      "audioFile": "voiceover/007.file-size-is.mp3",
+      "timingSource": "whisper",
+      "text": "File size is only half the memory story. To answer, the model keeps a key value cache, one pair of vectors for every token you send. Watch the math on an eight billion parameter model with thirty six layers and eight key value heads. At sixteen bit precision, each token costs about 144 kilobytes of cache. That sounds small, until the chat grows. At thirty two thousand tokens, the cache alone is 4.5 gigabytes.",
+      "words": [
+        {
+          "w": "File",
+          "s": 15,
+          "e": 25
+        },
+        {
+          "w": "size",
+          "s": 25,
+          "e": 32
+        },
+        {
+          "w": "is",
+          "s": 32,
+          "e": 40
+        },
+        {
+          "w": "only",
+          "s": 40,
+          "e": 44
+        },
+        {
+          "w": "half",
+          "s": 44,
+          "e": 52
+        },
+        {
+          "w": "the",
+          "s": 52,
+          "e": 56
+        },
+        {
+          "w": "memory",
+          "s": 56,
+          "e": 62
+        },
+        {
+          "w": "story.",
+          "s": 62,
+          "e": 70
+        },
+        {
+          "w": "To",
+          "s": 77,
+          "e": 88
+        },
+        {
+          "w": "answer,",
+          "s": 88,
+          "e": 98
+        },
+        {
+          "w": "the",
+          "s": 103,
+          "e": 107
+        },
+        {
+          "w": "model",
+          "s": 107,
+          "e": 114
+        },
+        {
+          "w": "keeps",
+          "s": 114,
+          "e": 121
+        },
+        {
+          "w": "a",
+          "s": 121,
+          "e": 125
+        },
+        {
+          "w": "key",
+          "s": 125,
+          "e": 130
+        },
+        {
+          "w": "value",
+          "s": 130,
+          "e": 135
+        },
+        {
+          "w": "cache,",
+          "s": 135,
+          "e": 144
+        },
+        {
+          "w": "one",
+          "s": 153,
+          "e": 164
+        },
+        {
+          "w": "pair",
+          "s": 164,
+          "e": 170
+        },
+        {
+          "w": "of",
+          "s": 170,
+          "e": 173
+        },
+        {
+          "w": "vectors",
+          "s": 173,
+          "e": 182
+        },
+        {
+          "w": "for",
+          "s": 182,
+          "e": 187
+        },
+        {
+          "w": "every",
+          "s": 187,
+          "e": 193
+        },
+        {
+          "w": "token",
+          "s": 193,
+          "e": 201
+        },
+        {
+          "w": "you",
+          "s": 201,
+          "e": 206
+        },
+        {
+          "w": "send.",
+          "s": 206,
+          "e": 214
+        },
+        {
+          "w": "Watch",
+          "s": 222,
+          "e": 236
+        },
+        {
+          "w": "the",
+          "s": 236,
+          "e": 242
+        },
+        {
+          "w": "math",
+          "s": 242,
+          "e": 248
+        },
+        {
+          "w": "on",
+          "s": 248,
+          "e": 254
+        },
+        {
+          "w": "an",
+          "s": 254,
+          "e": 256
+        },
+        {
+          "w": "eight",
+          "s": 256,
+          "e": 261
+        },
+        {
+          "w": "billion",
+          "s": 261,
+          "e": 267
+        },
+        {
+          "w": "parameter",
+          "s": 267,
+          "e": 275
+        },
+        {
+          "w": "model",
+          "s": 275,
+          "e": 286
+        },
+        {
+          "w": "with",
+          "s": 286,
+          "e": 295
+        },
+        {
+          "w": "thirty",
+          "s": 295,
+          "e": 300
+        },
+        {
+          "w": "six",
+          "s": 300,
+          "e": 303
+        },
+        {
+          "w": "layers",
+          "s": 303,
+          "e": 317
+        },
+        {
+          "w": "and",
+          "s": 317,
+          "e": 324
+        },
+        {
+          "w": "eight",
+          "s": 324,
+          "e": 329
+        },
+        {
+          "w": "key",
+          "s": 329,
+          "e": 335
+        },
+        {
+          "w": "value",
+          "s": 335,
+          "e": 341
+        },
+        {
+          "w": "heads.",
+          "s": 341,
+          "e": 350
+        },
+        {
+          "w": "At",
+          "s": 358,
+          "e": 367
+        },
+        {
+          "w": "sixteen",
+          "s": 367,
+          "e": 377
+        },
+        {
+          "w": "bit",
+          "s": 377,
+          "e": 385
+        },
+        {
+          "w": "precision,",
+          "s": 385,
+          "e": 394
+        },
+        {
+          "w": "each",
+          "s": 401,
+          "e": 408
+        },
+        {
+          "w": "token",
+          "s": 408,
+          "e": 416
+        },
+        {
+          "w": "costs",
+          "s": 416,
+          "e": 428
+        },
+        {
+          "w": "about",
+          "s": 428,
+          "e": 434
+        },
+        {
+          "w": "144",
+          "s": 434,
+          "e": 453
+        },
+        {
+          "w": "kilobytes",
+          "s": 453,
+          "e": 475
+        },
+        {
+          "w": "of",
+          "s": 475,
+          "e": 479
+        },
+        {
+          "w": "cache.",
+          "s": 479,
+          "e": 485
+        },
+        {
+          "w": "That",
+          "s": 493,
+          "e": 502
+        },
+        {
+          "w": "sounds",
+          "s": 502,
+          "e": 506
+        },
+        {
+          "w": "small,",
+          "s": 506,
+          "e": 517
+        },
+        {
+          "w": "until",
+          "s": 517,
+          "e": 527
+        },
+        {
+          "w": "the",
+          "s": 527,
+          "e": 532
+        },
+        {
+          "w": "chat",
+          "s": 532,
+          "e": 535
+        },
+        {
+          "w": "grows.",
+          "s": 535,
+          "e": 543
+        },
+        {
+          "w": "At",
+          "s": 554,
+          "e": 568
+        },
+        {
+          "w": "thirty",
+          "s": 568,
+          "e": 572
+        },
+        {
+          "w": "two",
+          "s": 572,
+          "e": 574
+        },
+        {
+          "w": "thousand",
+          "s": 574,
+          "e": 589
+        },
+        {
+          "w": "tokens,",
+          "s": 589,
+          "e": 596
+        },
+        {
+          "w": "the",
+          "s": 604,
+          "e": 608
+        },
+        {
+          "w": "cache",
+          "s": 608,
+          "e": 613
+        },
+        {
+          "w": "alone",
+          "s": 613,
+          "e": 622
+        },
+        {
+          "w": "is",
+          "s": 622,
+          "e": 631
+        },
+        {
+          "w": "4.5",
+          "s": 631,
+          "e": 647
+        },
+        {
+          "w": "gigabytes.",
+          "s": 647,
+          "e": 653
+        }
+      ]
+    },
+    {
+      "paragraph": 8,
+      "chapterId": "04-memory",
+      "startFrame": 4006,
+      "durationInFrames": 575,
+      "leadFrames": 15,
+      "voiceFrames": 551,
+      "audioFile": "voiceover/008.add-a-four.mp3",
+      "timingSource": "whisper",
+      "text": "Add a four bit weight file, and the total passes nine gigabytes before overhead. Add twenty percent of headroom, and it is closer to eleven. Push the window to 128 thousand tokens and the cache balloons past eighteen gigabytes. That is why context length is really a memory dial, and why modern models use grouped or hybrid attention to shrink it.",
+      "words": [
+        {
+          "w": "Add",
+          "s": 15,
+          "e": 24
+        },
+        {
+          "w": "a",
+          "s": 24,
+          "e": 27
+        },
+        {
+          "w": "four",
+          "s": 27,
+          "e": 32
+        },
+        {
+          "w": "bit",
+          "s": 32,
+          "e": 37
+        },
+        {
+          "w": "weight",
+          "s": 37,
+          "e": 42
+        },
+        {
+          "w": "file,",
+          "s": 42,
+          "e": 50
+        },
+        {
+          "w": "and",
+          "s": 56,
+          "e": 65
+        },
+        {
+          "w": "the",
+          "s": 65,
+          "e": 68
+        },
+        {
+          "w": "total",
+          "s": 68,
+          "e": 74
+        },
+        {
+          "w": "passes",
+          "s": 74,
+          "e": 84
+        },
+        {
+          "w": "nine",
+          "s": 84,
+          "e": 92
+        },
+        {
+          "w": "gigabytes",
+          "s": 92,
+          "e": 102
+        },
+        {
+          "w": "before",
+          "s": 102,
+          "e": 116
+        },
+        {
+          "w": "overhead.",
+          "s": 116,
+          "e": 131
+        },
+        {
+          "w": "Add",
+          "s": 142,
+          "e": 156
+        },
+        {
+          "w": "twenty",
+          "s": 156,
+          "e": 163
+        },
+        {
+          "w": "percent",
+          "s": 163,
+          "e": 170
+        },
+        {
+          "w": "of",
+          "s": 170,
+          "e": 176
+        },
+        {
+          "w": "headroom,",
+          "s": 176,
+          "e": 187
+        },
+        {
+          "w": "and",
+          "s": 191,
+          "e": 195
+        },
+        {
+          "w": "it",
+          "s": 195,
+          "e": 197
+        },
+        {
+          "w": "is",
+          "s": 197,
+          "e": 200
+        },
+        {
+          "w": "closer",
+          "s": 200,
+          "e": 207
+        },
+        {
+          "w": "to",
+          "s": 207,
+          "e": 214
+        },
+        {
+          "w": "eleven.",
+          "s": 214,
+          "e": 220
+        },
+        {
+          "w": "Push",
+          "s": 233,
+          "e": 248
+        },
+        {
+          "w": "the",
+          "s": 248,
+          "e": 252
+        },
+        {
+          "w": "window",
+          "s": 252,
+          "e": 258
+        },
+        {
+          "w": "to",
+          "s": 258,
+          "e": 265
+        },
+        {
+          "w": "128",
+          "s": 265,
+          "e": 274
+        },
+        {
+          "w": "thousand",
+          "s": 274,
+          "e": 298
+        },
+        {
+          "w": "tokens",
+          "s": 298,
+          "e": 307
+        },
+        {
+          "w": "and",
+          "s": 311,
+          "e": 319
+        },
+        {
+          "w": "the",
+          "s": 319,
+          "e": 321
+        },
+        {
+          "w": "cache",
+          "s": 320,
+          "e": 326
+        },
+        {
+          "w": "balloons",
+          "s": 326,
+          "e": 335
+        },
+        {
+          "w": "past",
+          "s": 335,
+          "e": 344
+        },
+        {
+          "w": "eighteen",
+          "s": 344,
+          "e": 353
+        },
+        {
+          "w": "gigabytes.",
+          "s": 353,
+          "e": 365
+        },
+        {
+          "w": "That",
+          "s": 381,
+          "e": 395
+        },
+        {
+          "w": "is",
+          "s": 395,
+          "e": 398
+        },
+        {
+          "w": "why",
+          "s": 398,
+          "e": 401
+        },
+        {
+          "w": "context",
+          "s": 401,
+          "e": 413
+        },
+        {
+          "w": "length",
+          "s": 413,
+          "e": 421
+        },
+        {
+          "w": "is",
+          "s": 421,
+          "e": 428
+        },
+        {
+          "w": "really",
+          "s": 428,
+          "e": 434
+        },
+        {
+          "w": "a",
+          "s": 434,
+          "e": 440
+        },
+        {
+          "w": "memory",
+          "s": 440,
+          "e": 447
+        },
+        {
+          "w": "dial,",
+          "s": 447,
+          "e": 456
+        },
+        {
+          "w": "and",
+          "s": 461,
+          "e": 470
+        },
+        {
+          "w": "why",
+          "s": 470,
+          "e": 473
+        },
+        {
+          "w": "modern",
+          "s": 473,
+          "e": 483
+        },
+        {
+          "w": "models",
+          "s": 483,
+          "e": 493
+        },
+        {
+          "w": "use",
+          "s": 493,
+          "e": 500
+        },
+        {
+          "w": "grouped",
+          "s": 500,
+          "e": 512
+        },
+        {
+          "w": "or",
+          "s": 512,
+          "e": 517
+        },
+        {
+          "w": "hybrid",
+          "s": 517,
+          "e": 526
+        },
+        {
+          "w": "attention",
+          "s": 526,
+          "e": 534
+        },
+        {
+          "w": "to",
+          "s": 534,
+          "e": 544
+        },
+        {
+          "w": "shrink",
+          "s": 544,
+          "e": 551
+        },
+        {
+          "w": "it.",
+          "s": 551,
+          "e": 556
+        }
+      ]
+    },
+    {
+      "paragraph": 9,
+      "chapterId": "05-speed",
+      "startFrame": 4599,
+      "durationInFrames": 581,
+      "leadFrames": 15,
+      "voiceFrames": 557,
+      "audioFile": "voiceover/009.now-speed-a.mp3",
+      "timingSource": "whisper",
+      "text": "Now, speed. A model generates each token by streaming its weights through memory, so generation is limited by memory bandwidth, not raw compute. That is why compressing the weights often makes them faster. In the official llama C P P benchmark, Llama 3.1 eight billion at full sixteen bit precision generates about 29 tokens per second.",
+      "words": [
+        {
+          "w": "Now,",
+          "s": 15,
+          "e": 29
+        },
+        {
+          "w": "speed.",
+          "s": 39,
+          "e": 46
+        },
+        {
+          "w": "A",
+          "s": 65,
+          "e": 68
+        },
+        {
+          "w": "model",
+          "s": 68,
+          "e": 75
+        },
+        {
+          "w": "generates",
+          "s": 75,
+          "e": 88
+        },
+        {
+          "w": "each",
+          "s": 88,
+          "e": 96
+        },
+        {
+          "w": "token",
+          "s": 96,
+          "e": 106
+        },
+        {
+          "w": "by",
+          "s": 106,
+          "e": 112
+        },
+        {
+          "w": "streaming",
+          "s": 112,
+          "e": 123
+        },
+        {
+          "w": "its",
+          "s": 123,
+          "e": 128
+        },
+        {
+          "w": "weights",
+          "s": 128,
+          "e": 134
+        },
+        {
+          "w": "through",
+          "s": 134,
+          "e": 140
+        },
+        {
+          "w": "memory,",
+          "s": 140,
+          "e": 150
+        },
+        {
+          "w": "so",
+          "s": 157,
+          "e": 159
+        },
+        {
+          "w": "generation",
+          "s": 159,
+          "e": 172
+        },
+        {
+          "w": "is",
+          "s": 172,
+          "e": 178
+        },
+        {
+          "w": "limited",
+          "s": 178,
+          "e": 187
+        },
+        {
+          "w": "by",
+          "s": 187,
+          "e": 194
+        },
+        {
+          "w": "memory",
+          "s": 194,
+          "e": 202
+        },
+        {
+          "w": "bandwidth,",
+          "s": 202,
+          "e": 215
+        },
+        {
+          "w": "not",
+          "s": 221,
+          "e": 227
+        },
+        {
+          "w": "raw",
+          "s": 227,
+          "e": 233
+        },
+        {
+          "w": "compute.",
+          "s": 233,
+          "e": 245
+        },
+        {
+          "w": "That",
+          "s": 260,
+          "e": 264
+        },
+        {
+          "w": "is",
+          "s": 264,
+          "e": 267
+        },
+        {
+          "w": "why",
+          "s": 267,
+          "e": 271
+        },
+        {
+          "w": "compressing",
+          "s": 271,
+          "e": 284
+        },
+        {
+          "w": "the",
+          "s": 284,
+          "e": 288
+        },
+        {
+          "w": "weights",
+          "s": 288,
+          "e": 293
+        },
+        {
+          "w": "often",
+          "s": 293,
+          "e": 304
+        },
+        {
+          "w": "makes",
+          "s": 304,
+          "e": 311
+        },
+        {
+          "w": "them",
+          "s": 311,
+          "e": 316
+        },
+        {
+          "w": "faster.",
+          "s": 316,
+          "e": 328
+        },
+        {
+          "w": "In",
+          "s": 350,
+          "e": 353
+        },
+        {
+          "w": "the",
+          "s": 353,
+          "e": 356
+        },
+        {
+          "w": "official",
+          "s": 356,
+          "e": 365
+        },
+        {
+          "w": "llama",
+          "s": 365,
+          "e": 373
+        },
+        {
+          "w": "C",
+          "s": 373,
+          "e": 378
+        },
+        {
+          "w": "P",
+          "s": 378,
+          "e": 383
+        },
+        {
+          "w": "P",
+          "s": 383,
+          "e": 388
+        },
+        {
+          "w": "benchmark,",
+          "s": 388,
+          "e": 400
+        },
+        {
+          "w": "Llama",
+          "s": 410,
+          "e": 417
+        },
+        {
+          "w": "3.1",
+          "s": 417,
+          "e": 432
+        },
+        {
+          "w": "eight",
+          "s": 432,
+          "e": 439
+        },
+        {
+          "w": "billion",
+          "s": 439,
+          "e": 450
+        },
+        {
+          "w": "at",
+          "s": 450,
+          "e": 460
+        },
+        {
+          "w": "full",
+          "s": 460,
+          "e": 466
+        },
+        {
+          "w": "sixteen",
+          "s": 466,
+          "e": 480
+        },
+        {
+          "w": "bit",
+          "s": 480,
+          "e": 485
+        },
+        {
+          "w": "precision",
+          "s": 485,
+          "e": 499
+        },
+        {
+          "w": "generates",
+          "s": 499,
+          "e": 516
+        },
+        {
+          "w": "about",
+          "s": 516,
+          "e": 524
+        },
+        {
+          "w": "29",
+          "s": 524,
+          "e": 536
+        },
+        {
+          "w": "tokens",
+          "s": 536,
+          "e": 547
+        },
+        {
+          "w": "per",
+          "s": 547,
+          "e": 553
+        },
+        {
+          "w": "second.",
+          "s": 553,
+          "e": 563
+        }
+      ]
+    },
+    {
+      "paragraph": 10,
+      "chapterId": "05-speed",
+      "startFrame": 5180,
+      "durationInFrames": 482,
+      "leadFrames": 15,
+      "voiceFrames": 458,
+      "audioFile": "voiceover/010.at-eight-bits.mp3",
+      "timingSource": "whisper",
+      "text": "At eight bits it reaches 51. At the four bit mixed quant it hits 72. Notice that prompt processing barely changes, because reading a long input is compute bound, while writing the answer waits on that same pipe. New architectures stretch the same idea in two directions.",
+      "words": [
+        {
+          "w": "At",
+          "s": 15,
+          "e": 23
+        },
+        {
+          "w": "eight",
+          "s": 23,
+          "e": 28
+        },
+        {
+          "w": "bits",
+          "s": 28,
+          "e": 35
+        },
+        {
+          "w": "it",
+          "s": 35,
+          "e": 40
+        },
+        {
+          "w": "reaches",
+          "s": 40,
+          "e": 47
+        },
+        {
+          "w": "51.",
+          "s": 47,
+          "e": 60
+        },
+        {
+          "w": "At",
+          "s": 68,
+          "e": 81
+        },
+        {
+          "w": "the",
+          "s": 81,
+          "e": 84
+        },
+        {
+          "w": "four",
+          "s": 84,
+          "e": 90
+        },
+        {
+          "w": "bit",
+          "s": 90,
+          "e": 95
+        },
+        {
+          "w": "mixed",
+          "s": 95,
+          "e": 102
+        },
+        {
+          "w": "quant",
+          "s": 102,
+          "e": 109
+        },
+        {
+          "w": "it",
+          "s": 109,
+          "e": 118
+        },
+        {
+          "w": "hits",
+          "s": 118,
+          "e": 124
+        },
+        {
+          "w": "72.",
+          "s": 124,
+          "e": 134
+        },
+        {
+          "w": "Notice",
+          "s": 146,
+          "e": 161
+        },
+        {
+          "w": "that",
+          "s": 161,
+          "e": 166
+        },
+        {
+          "w": "prompt",
+          "s": 166,
+          "e": 174
+        },
+        {
+          "w": "processing",
+          "s": 174,
+          "e": 188
+        },
+        {
+          "w": "barely",
+          "s": 188,
+          "e": 201
+        },
+        {
+          "w": "changes,",
+          "s": 201,
+          "e": 217
+        },
+        {
+          "w": "because",
+          "s": 223,
+          "e": 233
+        },
+        {
+          "w": "reading",
+          "s": 233,
+          "e": 241
+        },
+        {
+          "w": "a",
+          "s": 241,
+          "e": 246
+        },
+        {
+          "w": "long",
+          "s": 246,
+          "e": 252
+        },
+        {
+          "w": "input",
+          "s": 252,
+          "e": 262
+        },
+        {
+          "w": "is",
+          "s": 262,
+          "e": 270
+        },
+        {
+          "w": "compute",
+          "s": 270,
+          "e": 277
+        },
+        {
+          "w": "bound,",
+          "s": 277,
+          "e": 286
+        },
+        {
+          "w": "while",
+          "s": 292,
+          "e": 301
+        },
+        {
+          "w": "writing",
+          "s": 301,
+          "e": 308
+        },
+        {
+          "w": "the",
+          "s": 308,
+          "e": 313
+        },
+        {
+          "w": "answer",
+          "s": 313,
+          "e": 320
+        },
+        {
+          "w": "waits",
+          "s": 320,
+          "e": 328
+        },
+        {
+          "w": "on",
+          "s": 328,
+          "e": 333
+        },
+        {
+          "w": "that",
+          "s": 333,
+          "e": 337
+        },
+        {
+          "w": "same",
+          "s": 337,
+          "e": 343
+        },
+        {
+          "w": "pipe.",
+          "s": 343,
+          "e": 352
+        },
+        {
+          "w": "New",
+          "s": 373,
+          "e": 389
+        },
+        {
+          "w": "architectures",
+          "s": 389,
+          "e": 404
+        },
+        {
+          "w": "stretch",
+          "s": 404,
+          "e": 410
+        },
+        {
+          "w": "the",
+          "s": 410,
+          "e": 415
+        },
+        {
+          "w": "same",
+          "s": 415,
+          "e": 420
+        },
+        {
+          "w": "idea",
+          "s": 420,
+          "e": 430
+        },
+        {
+          "w": "in",
+          "s": 430,
+          "e": 437
+        },
+        {
+          "w": "two",
+          "s": 437,
+          "e": 442
+        },
+        {
+          "w": "directions.",
+          "s": 442,
+          "e": 453
+        }
+      ]
+    },
+    {
+      "paragraph": 11,
+      "chapterId": "05-speed",
+      "startFrame": 5662,
+      "durationInFrames": 460,
+      "leadFrames": 15,
+      "voiceFrames": 436,
+      "audioFile": "voiceover/011.sparse-expert-models.mp3",
+      "timingSource": "whisper",
+      "text": "Sparse expert models store every weight but activate only a fraction per token. Gemma 4 mixture of experts holds twenty five billion parameters, yet runs almost as fast as a four billion model. And labels like E two B describe compute per token, not the full file stored on disk.",
+      "words": [
+        {
+          "w": "Sparse",
+          "s": 15,
+          "e": 32
+        },
+        {
+          "w": "expert",
+          "s": 32,
+          "e": 38
+        },
+        {
+          "w": "models",
+          "s": 38,
+          "e": 50
+        },
+        {
+          "w": "store",
+          "s": 50,
+          "e": 59
+        },
+        {
+          "w": "every",
+          "s": 59,
+          "e": 67
+        },
+        {
+          "w": "weight",
+          "s": 67,
+          "e": 76
+        },
+        {
+          "w": "but",
+          "s": 76,
+          "e": 82
+        },
+        {
+          "w": "activate",
+          "s": 82,
+          "e": 90
+        },
+        {
+          "w": "only",
+          "s": 90,
+          "e": 98
+        },
+        {
+          "w": "a",
+          "s": 98,
+          "e": 103
+        },
+        {
+          "w": "fraction",
+          "s": 103,
+          "e": 112
+        },
+        {
+          "w": "per",
+          "s": 112,
+          "e": 119
+        },
+        {
+          "w": "token.",
+          "s": 119,
+          "e": 128
+        },
+        {
+          "w": "Gemma",
+          "s": 136,
+          "e": 152
+        },
+        {
+          "w": "4",
+          "s": 152,
+          "e": 156
+        },
+        {
+          "w": "mixture",
+          "s": 156,
+          "e": 167
+        },
+        {
+          "w": "of",
+          "s": 167,
+          "e": 171
+        },
+        {
+          "w": "experts",
+          "s": 171,
+          "e": 185
+        },
+        {
+          "w": "holds",
+          "s": 185,
+          "e": 190
+        },
+        {
+          "w": "twenty",
+          "s": 190,
+          "e": 196
+        },
+        {
+          "w": "five",
+          "s": 196,
+          "e": 199
+        },
+        {
+          "w": "billion",
+          "s": 199,
+          "e": 210
+        },
+        {
+          "w": "parameters,",
+          "s": 210,
+          "e": 221
+        },
+        {
+          "w": "yet",
+          "s": 228,
+          "e": 241
+        },
+        {
+          "w": "runs",
+          "s": 241,
+          "e": 246
+        },
+        {
+          "w": "almost",
+          "s": 246,
+          "e": 257
+        },
+        {
+          "w": "as",
+          "s": 257,
+          "e": 263
+        },
+        {
+          "w": "fast",
+          "s": 263,
+          "e": 272
+        },
+        {
+          "w": "as",
+          "s": 272,
+          "e": 277
+        },
+        {
+          "w": "a",
+          "s": 277,
+          "e": 279
+        },
+        {
+          "w": "four",
+          "s": 279,
+          "e": 283
+        },
+        {
+          "w": "billion",
+          "s": 283,
+          "e": 290
+        },
+        {
+          "w": "model.",
+          "s": 290,
+          "e": 300
+        },
+        {
+          "w": "And",
+          "s": 305,
+          "e": 319
+        },
+        {
+          "w": "labels",
+          "s": 319,
+          "e": 327
+        },
+        {
+          "w": "like",
+          "s": 327,
+          "e": 333
+        },
+        {
+          "w": "E",
+          "s": 333,
+          "e": 338
+        },
+        {
+          "w": "two",
+          "s": 338,
+          "e": 342
+        },
+        {
+          "w": "B",
+          "s": 342,
+          "e": 347
+        },
+        {
+          "w": "describe",
+          "s": 347,
+          "e": 359
+        },
+        {
+          "w": "compute",
+          "s": 359,
+          "e": 371
+        },
+        {
+          "w": "per",
+          "s": 371,
+          "e": 379
+        },
+        {
+          "w": "token,",
+          "s": 379,
+          "e": 389
+        },
+        {
+          "w": "not",
+          "s": 393,
+          "e": 401
+        },
+        {
+          "w": "the",
+          "s": 401,
+          "e": 406
+        },
+        {
+          "w": "full",
+          "s": 406,
+          "e": 410
+        },
+        {
+          "w": "file",
+          "s": 410,
+          "e": 416
+        },
+        {
+          "w": "stored",
+          "s": 416,
+          "e": 424
+        },
+        {
+          "w": "on",
+          "s": 424,
+          "e": 430
+        },
+        {
+          "w": "disk.",
+          "s": 430,
+          "e": 435
+        }
+      ]
+    },
+    {
+      "paragraph": 12,
+      "chapterId": "06-pick",
+      "startFrame": 6140,
+      "durationInFrames": 544,
+      "leadFrames": 15,
+      "voiceFrames": 520,
+      "audioFile": "voiceover/012.so-how-do.mp3",
+      "timingSource": "whisper",
+      "text": "So how do you choose? Start with the job, not the leaderboard. A small four billion model handles summaries, rewriting, and simple extraction on a laptop. For harder coding or reasoning, look at a larger dense model or a sparse mixture of experts model, but check that all of its weights fit comfortably in memory.",
+      "words": [
+        {
+          "w": "So",
+          "s": 15,
+          "e": 27
+        },
+        {
+          "w": "how",
+          "s": 28,
+          "e": 36
+        },
+        {
+          "w": "do",
+          "s": 36,
+          "e": 39
+        },
+        {
+          "w": "you",
+          "s": 39,
+          "e": 43
+        },
+        {
+          "w": "choose?",
+          "s": 43,
+          "e": 50
+        },
+        {
+          "w": "Start",
+          "s": 60,
+          "e": 76
+        },
+        {
+          "w": "with",
+          "s": 76,
+          "e": 82
+        },
+        {
+          "w": "the",
+          "s": 82,
+          "e": 84
+        },
+        {
+          "w": "job,",
+          "s": 83,
+          "e": 91
+        },
+        {
+          "w": "not",
+          "s": 95,
+          "e": 102
+        },
+        {
+          "w": "the",
+          "s": 102,
+          "e": 106
+        },
+        {
+          "w": "leaderboard.",
+          "s": 106,
+          "e": 117
+        },
+        {
+          "w": "A",
+          "s": 133,
+          "e": 149
+        },
+        {
+          "w": "small",
+          "s": 149,
+          "e": 157
+        },
+        {
+          "w": "four",
+          "s": 157,
+          "e": 164
+        },
+        {
+          "w": "billion",
+          "s": 164,
+          "e": 173
+        },
+        {
+          "w": "model",
+          "s": 173,
+          "e": 184
+        },
+        {
+          "w": "handles",
+          "s": 184,
+          "e": 196
+        },
+        {
+          "w": "summaries,",
+          "s": 196,
+          "e": 212
+        },
+        {
+          "w": "rewriting,",
+          "s": 216,
+          "e": 232
+        },
+        {
+          "w": "and",
+          "s": 236,
+          "e": 244
+        },
+        {
+          "w": "simple",
+          "s": 244,
+          "e": 253
+        },
+        {
+          "w": "extraction",
+          "s": 253,
+          "e": 264
+        },
+        {
+          "w": "on",
+          "s": 264,
+          "e": 273
+        },
+        {
+          "w": "a",
+          "s": 273,
+          "e": 275
+        },
+        {
+          "w": "laptop.",
+          "s": 275,
+          "e": 283
+        },
+        {
+          "w": "For",
+          "s": 292,
+          "e": 308
+        },
+        {
+          "w": "harder",
+          "s": 308,
+          "e": 316
+        },
+        {
+          "w": "coding",
+          "s": 316,
+          "e": 325
+        },
+        {
+          "w": "or",
+          "s": 325,
+          "e": 330
+        },
+        {
+          "w": "reasoning,",
+          "s": 330,
+          "e": 339
+        },
+        {
+          "w": "look",
+          "s": 344,
+          "e": 355
+        },
+        {
+          "w": "at",
+          "s": 355,
+          "e": 360
+        },
+        {
+          "w": "a",
+          "s": 360,
+          "e": 363
+        },
+        {
+          "w": "larger",
+          "s": 363,
+          "e": 371
+        },
+        {
+          "w": "dense",
+          "s": 371,
+          "e": 379
+        },
+        {
+          "w": "model",
+          "s": 379,
+          "e": 389
+        },
+        {
+          "w": "or",
+          "s": 389,
+          "e": 398
+        },
+        {
+          "w": "a",
+          "s": 398,
+          "e": 400
+        },
+        {
+          "w": "sparse",
+          "s": 400,
+          "e": 410
+        },
+        {
+          "w": "mixture",
+          "s": 410,
+          "e": 417
+        },
+        {
+          "w": "of",
+          "s": 417,
+          "e": 425
+        },
+        {
+          "w": "experts",
+          "s": 425,
+          "e": 433
+        },
+        {
+          "w": "model,",
+          "s": 433,
+          "e": 445
+        },
+        {
+          "w": "but",
+          "s": 449,
+          "e": 461
+        },
+        {
+          "w": "check",
+          "s": 461,
+          "e": 466
+        },
+        {
+          "w": "that",
+          "s": 466,
+          "e": 472
+        },
+        {
+          "w": "all",
+          "s": 472,
+          "e": 478
+        },
+        {
+          "w": "of",
+          "s": 478,
+          "e": 481
+        },
+        {
+          "w": "its",
+          "s": 481,
+          "e": 485
+        },
+        {
+          "w": "weights",
+          "s": 485,
+          "e": 493
+        },
+        {
+          "w": "fit",
+          "s": 493,
+          "e": 498
+        },
+        {
+          "w": "comfortably",
+          "s": 498,
+          "e": 509
+        },
+        {
+          "w": "in",
+          "s": 509,
+          "e": 517
+        },
+        {
+          "w": "memory.",
+          "s": 517,
+          "e": 523
+        }
+      ]
+    },
+    {
+      "paragraph": 13,
+      "chapterId": "06-pick",
+      "startFrame": 6684,
+      "durationInFrames": 767,
+      "leadFrames": 15,
+      "voiceFrames": 743,
+      "audioFile": "voiceover/013.next-pick-a.mp3",
+      "timingSource": "whisper",
+      "text": "Next, pick a quant, usually the four bit mixed build, then dial context length to what the task actually needs. Always measure tokens per second on your machine, with your own prompt. Finally, choose a runner. LM Studio is friendly for desktop chat, Ollama is great for a local server and quick tests, and llama C P P gives you direct control. If the model spills out of fast memory into system memory, reduce size or context until it fits.",
+      "words": [
+        {
+          "w": "Next,",
+          "s": 15,
+          "e": 29
+        },
+        {
+          "w": "pick",
+          "s": 34,
+          "e": 40
+        },
+        {
+          "w": "a",
+          "s": 40,
+          "e": 44
+        },
+        {
+          "w": "quant,",
+          "s": 44,
+          "e": 50
+        },
+        {
+          "w": "usually",
+          "s": 55,
+          "e": 68
+        },
+        {
+          "w": "the",
+          "s": 68,
+          "e": 75
+        },
+        {
+          "w": "four",
+          "s": 75,
+          "e": 83
+        },
+        {
+          "w": "bit",
+          "s": 83,
+          "e": 88
+        },
+        {
+          "w": "mixed",
+          "s": 88,
+          "e": 95
+        },
+        {
+          "w": "build,",
+          "s": 95,
+          "e": 104
+        },
+        {
+          "w": "then",
+          "s": 108,
+          "e": 119
+        },
+        {
+          "w": "dial",
+          "s": 119,
+          "e": 127
+        },
+        {
+          "w": "context",
+          "s": 127,
+          "e": 139
+        },
+        {
+          "w": "length",
+          "s": 139,
+          "e": 149
+        },
+        {
+          "w": "to",
+          "s": 149,
+          "e": 155
+        },
+        {
+          "w": "what",
+          "s": 155,
+          "e": 158
+        },
+        {
+          "w": "the",
+          "s": 158,
+          "e": 162
+        },
+        {
+          "w": "task",
+          "s": 162,
+          "e": 169
+        },
+        {
+          "w": "actually",
+          "s": 169,
+          "e": 179
+        },
+        {
+          "w": "needs.",
+          "s": 179,
+          "e": 187
+        },
+        {
+          "w": "Always",
+          "s": 194,
+          "e": 208
+        },
+        {
+          "w": "measure",
+          "s": 208,
+          "e": 217
+        },
+        {
+          "w": "tokens",
+          "s": 217,
+          "e": 226
+        },
+        {
+          "w": "per",
+          "s": 226,
+          "e": 234
+        },
+        {
+          "w": "second",
+          "s": 234,
+          "e": 244
+        },
+        {
+          "w": "on",
+          "s": 244,
+          "e": 248
+        },
+        {
+          "w": "your",
+          "s": 248,
+          "e": 251
+        },
+        {
+          "w": "machine,",
+          "s": 251,
+          "e": 260
+        },
+        {
+          "w": "with",
+          "s": 260,
+          "e": 268
+        },
+        {
+          "w": "your",
+          "s": 268,
+          "e": 271
+        },
+        {
+          "w": "own",
+          "s": 271,
+          "e": 276
+        },
+        {
+          "w": "prompt.",
+          "s": 276,
+          "e": 286
+        },
+        {
+          "w": "Finally,",
+          "s": 295,
+          "e": 310
+        },
+        {
+          "w": "choose",
+          "s": 315,
+          "e": 323
+        },
+        {
+          "w": "a",
+          "s": 323,
+          "e": 328
+        },
+        {
+          "w": "runner.",
+          "s": 328,
+          "e": 334
+        },
+        {
+          "w": "LM",
+          "s": 372,
+          "e": 386
+        },
+        {
+          "w": "Studio",
+          "s": 386,
+          "e": 394
+        },
+        {
+          "w": "is",
+          "s": 394,
+          "e": 405
+        },
+        {
+          "w": "friendly",
+          "s": 405,
+          "e": 413
+        },
+        {
+          "w": "for",
+          "s": 413,
+          "e": 419
+        },
+        {
+          "w": "desktop",
+          "s": 419,
+          "e": 427
+        },
+        {
+          "w": "chat,",
+          "s": 427,
+          "e": 438
+        },
+        {
+          "w": "Ollama",
+          "s": 445,
+          "e": 458
+        },
+        {
+          "w": "is",
+          "s": 458,
+          "e": 464
+        },
+        {
+          "w": "great",
+          "s": 464,
+          "e": 472
+        },
+        {
+          "w": "for",
+          "s": 472,
+          "e": 477
+        },
+        {
+          "w": "a",
+          "s": 477,
+          "e": 481
+        },
+        {
+          "w": "local",
+          "s": 481,
+          "e": 486
+        },
+        {
+          "w": "server",
+          "s": 486,
+          "e": 496
+        },
+        {
+          "w": "and",
+          "s": 496,
+          "e": 502
+        },
+        {
+          "w": "quick",
+          "s": 502,
+          "e": 508
+        },
+        {
+          "w": "tests,",
+          "s": 508,
+          "e": 518
+        },
+        {
+          "w": "and",
+          "s": 524,
+          "e": 533
+        },
+        {
+          "w": "llama",
+          "s": 533,
+          "e": 544
+        },
+        {
+          "w": "C",
+          "s": 544,
+          "e": 546
+        },
+        {
+          "w": "P",
+          "s": 546,
+          "e": 548
+        },
+        {
+          "w": "P",
+          "s": 548,
+          "e": 560
+        },
+        {
+          "w": "gives",
+          "s": 560,
+          "e": 568
+        },
+        {
+          "w": "you",
+          "s": 568,
+          "e": 575
+        },
+        {
+          "w": "direct",
+          "s": 575,
+          "e": 581
+        },
+        {
+          "w": "control.",
+          "s": 581,
+          "e": 592
+        },
+        {
+          "w": "If",
+          "s": 600,
+          "e": 613
+        },
+        {
+          "w": "the",
+          "s": 613,
+          "e": 616
+        },
+        {
+          "w": "model",
+          "s": 616,
+          "e": 622
+        },
+        {
+          "w": "spills",
+          "s": 622,
+          "e": 632
+        },
+        {
+          "w": "out",
+          "s": 632,
+          "e": 635
+        },
+        {
+          "w": "of",
+          "s": 635,
+          "e": 639
+        },
+        {
+          "w": "fast",
+          "s": 639,
+          "e": 644
+        },
+        {
+          "w": "memory",
+          "s": 644,
+          "e": 653
+        },
+        {
+          "w": "into",
+          "s": 653,
+          "e": 661
+        },
+        {
+          "w": "system",
+          "s": 661,
+          "e": 669
+        },
+        {
+          "w": "memory,",
+          "s": 669,
+          "e": 678
+        },
+        {
+          "w": "reduce",
+          "s": 684,
+          "e": 694
+        },
+        {
+          "w": "size",
+          "s": 694,
+          "e": 705
+        },
+        {
+          "w": "or",
+          "s": 705,
+          "e": 713
+        },
+        {
+          "w": "context",
+          "s": 713,
+          "e": 724
+        },
+        {
+          "w": "until",
+          "s": 724,
+          "e": 734
+        },
+        {
+          "w": "it",
+          "s": 734,
+          "e": 739
+        },
+        {
+          "w": "fits.",
+          "s": 739,
+          "e": 745
+        }
+      ]
+    },
+    {
+      "paragraph": 14,
+      "chapterId": "07-outro",
+      "startFrame": 7469,
+      "durationInFrames": 610,
+      "leadFrames": 15,
+      "voiceFrames": 586,
+      "audioFile": "voiceover/014.let-us-recap.mp3",
+      "timingSource": "whisper",
+      "text": "Let us recap the three budgets. Compression, usually a four bit quant, sets the file size. Memory has to hold the weights, the growing key value cache, and about twenty percent of headroom. And bandwidth decides how fast those tokens arrive, with smaller weights and sparse models reading less per step. Know those numbers, and you can size a local model for your own machine with confidence.",
+      "words": [
+        {
+          "w": "Let",
+          "s": 15,
+          "e": 23
+        },
+        {
+          "w": "us",
+          "s": 23,
+          "e": 26
+        },
+        {
+          "w": "recap",
+          "s": 26,
+          "e": 35
+        },
+        {
+          "w": "the",
+          "s": 35,
+          "e": 42
+        },
+        {
+          "w": "three",
+          "s": 42,
+          "e": 47
+        },
+        {
+          "w": "budgets.",
+          "s": 47,
+          "e": 56
+        },
+        {
+          "w": "Compression,",
+          "s": 80,
+          "e": 94
+        },
+        {
+          "w": "usually",
+          "s": 98,
+          "e": 107
+        },
+        {
+          "w": "a",
+          "s": 107,
+          "e": 114
+        },
+        {
+          "w": "four",
+          "s": 114,
+          "e": 119
+        },
+        {
+          "w": "bit",
+          "s": 119,
+          "e": 124
+        },
+        {
+          "w": "quant,",
+          "s": 124,
+          "e": 130
+        },
+        {
+          "w": "sets",
+          "s": 137,
+          "e": 143
+        },
+        {
+          "w": "the",
+          "s": 143,
+          "e": 151
+        },
+        {
+          "w": "file",
+          "s": 151,
+          "e": 155
+        },
+        {
+          "w": "size.",
+          "s": 155,
+          "e": 163
+        },
+        {
+          "w": "Memory",
+          "s": 173,
+          "e": 188
+        },
+        {
+          "w": "has",
+          "s": 188,
+          "e": 195
+        },
+        {
+          "w": "to",
+          "s": 195,
+          "e": 199
+        },
+        {
+          "w": "hold",
+          "s": 199,
+          "e": 205
+        },
+        {
+          "w": "the",
+          "s": 205,
+          "e": 209
+        },
+        {
+          "w": "weights,",
+          "s": 209,
+          "e": 216
+        },
+        {
+          "w": "the",
+          "s": 223,
+          "e": 229
+        },
+        {
+          "w": "growing",
+          "s": 229,
+          "e": 236
+        },
+        {
+          "w": "key",
+          "s": 236,
+          "e": 242
+        },
+        {
+          "w": "value",
+          "s": 242,
+          "e": 249
+        },
+        {
+          "w": "cache,",
+          "s": 249,
+          "e": 259
+        },
+        {
+          "w": "and",
+          "s": 266,
+          "e": 269
+        },
+        {
+          "w": "about",
+          "s": 269,
+          "e": 273
+        },
+        {
+          "w": "twenty",
+          "s": 273,
+          "e": 281
+        },
+        {
+          "w": "percent",
+          "s": 281,
+          "e": 288
+        },
+        {
+          "w": "of",
+          "s": 288,
+          "e": 293
+        },
+        {
+          "w": "headroom.",
+          "s": 293,
+          "e": 302
+        },
+        {
+          "w": "And",
+          "s": 308,
+          "e": 321
+        },
+        {
+          "w": "bandwidth",
+          "s": 321,
+          "e": 331
+        },
+        {
+          "w": "decides",
+          "s": 331,
+          "e": 340
+        },
+        {
+          "w": "how",
+          "s": 340,
+          "e": 350
+        },
+        {
+          "w": "fast",
+          "s": 350,
+          "e": 359
+        },
+        {
+          "w": "those",
+          "s": 359,
+          "e": 366
+        },
+        {
+          "w": "tokens",
+          "s": 366,
+          "e": 373
+        },
+        {
+          "w": "arrive,",
+          "s": 373,
+          "e": 384
+        },
+        {
+          "w": "with",
+          "s": 391,
+          "e": 395
+        },
+        {
+          "w": "smaller",
+          "s": 395,
+          "e": 403
+        },
+        {
+          "w": "weights",
+          "s": 403,
+          "e": 412
+        },
+        {
+          "w": "and",
+          "s": 412,
+          "e": 418
+        },
+        {
+          "w": "sparse",
+          "s": 418,
+          "e": 428
+        },
+        {
+          "w": "models",
+          "s": 428,
+          "e": 435
+        },
+        {
+          "w": "reading",
+          "s": 435,
+          "e": 444
+        },
+        {
+          "w": "less",
+          "s": 444,
+          "e": 452
+        },
+        {
+          "w": "per",
+          "s": 452,
+          "e": 457
+        },
+        {
+          "w": "step.",
+          "s": 457,
+          "e": 464
+        },
+        {
+          "w": "Know",
+          "s": 473,
+          "e": 485
+        },
+        {
+          "w": "those",
+          "s": 485,
+          "e": 491
+        },
+        {
+          "w": "numbers,",
+          "s": 491,
+          "e": 500
+        },
+        {
+          "w": "and",
+          "s": 505,
+          "e": 510
+        },
+        {
+          "w": "you",
+          "s": 510,
+          "e": 514
+        },
+        {
+          "w": "can",
+          "s": 514,
+          "e": 516
+        },
+        {
+          "w": "size",
+          "s": 515,
+          "e": 523
+        },
+        {
+          "w": "a",
+          "s": 523,
+          "e": 529
+        },
+        {
+          "w": "local",
+          "s": 529,
+          "e": 533
+        },
+        {
+          "w": "model",
+          "s": 533,
+          "e": 542
+        },
+        {
+          "w": "for",
+          "s": 542,
+          "e": 548
+        },
+        {
+          "w": "your",
+          "s": 548,
+          "e": 551
+        },
+        {
+          "w": "own",
+          "s": 551,
+          "e": 557
+        },
+        {
+          "w": "machine",
+          "s": 557,
+          "e": 565
+        },
+        {
+          "w": "with",
+          "s": 565,
+          "e": 571
+        },
+        {
+          "w": "confidence.",
+          "s": 571,
+          "e": 581
+        }
+      ]
+    },
+    {
+      "paragraph": 15,
+      "chapterId": "07-outro",
+      "startFrame": 8079,
+      "durationInFrames": 255,
+      "leadFrames": 15,
+      "voiceFrames": 231,
+      "audioFile": "voiceover/015.if-this-helped.mp3",
+      "timingSource": "whisper",
+      "text": "If this helped you understand local models, hit like, subscribe to Spokio Studio, and leave a comment below. Thanks for watching, and see you in the next one.",
       "words": [
         {
           "w": "If",
@@ -291,128 +4473,148 @@
         {
           "w": "this",
           "s": 23,
-          "e": 28
+          "e": 26
         },
         {
-          "w": "helped,",
-          "s": 28,
-          "e": 37
+          "w": "helped",
+          "s": 26,
+          "e": 33
+        },
+        {
+          "w": "you",
+          "s": 33,
+          "e": 35
+        },
+        {
+          "w": "understand",
+          "s": 35,
+          "e": 44
+        },
+        {
+          "w": "local",
+          "s": 44,
+          "e": 54
+        },
+        {
+          "w": "models,",
+          "s": 54,
+          "e": 65
         },
         {
           "w": "hit",
-          "s": 41,
-          "e": 55
+          "s": 71,
+          "e": 77
         },
         {
           "w": "like,",
-          "s": 55,
-          "e": 62
-        },
-        {
-          "w": "subscribe",
-          "s": 67,
-          "e": 78
-        },
-        {
-          "w": "to",
-          "s": 78,
+          "s": 77,
           "e": 85
         },
         {
+          "w": "subscribe",
+          "s": 89,
+          "e": 99
+        },
+        {
+          "w": "to",
+          "s": 99,
+          "e": 107
+        },
+        {
           "w": "Spokio",
-          "s": 85,
-          "e": 95
-        },
-        {
-          "w": "Studio,",
-          "s": 95,
-          "e": 100
-        },
-        {
-          "w": "and",
-          "s": 109,
+          "s": 107,
           "e": 118
         },
         {
-          "w": "drop",
+          "w": "Studio,",
           "s": 118,
           "e": 123
         },
         {
+          "w": "and",
+          "s": 132,
+          "e": 142
+        },
+        {
+          "w": "leave",
+          "s": 142,
+          "e": 146
+        },
+        {
           "w": "a",
-          "s": 123,
-          "e": 126
+          "s": 146,
+          "e": 149
         },
         {
           "w": "comment",
-          "s": 126,
-          "e": 132
+          "s": 149,
+          "e": 156
         },
         {
           "w": "below.",
-          "s": 132,
-          "e": 139
-        },
-        {
-          "w": "Thanks",
-          "s": 151,
-          "e": 161
-        },
-        {
-          "w": "for",
-          "s": 161,
+          "s": 156,
           "e": 164
         },
         {
-          "w": "watching,",
-          "s": 164,
-          "e": 173
+          "w": "Thanks",
+          "s": 179,
+          "e": 192
         },
         {
-          "w": "and",
-          "s": 177,
-          "e": 186
-        },
-        {
-          "w": "see",
-          "s": 186,
-          "e": 189
-        },
-        {
-          "w": "you",
-          "s": 189,
-          "e": 193
-        },
-        {
-          "w": "in",
-          "s": 193,
+          "w": "for",
+          "s": 192,
           "e": 196
         },
         {
-          "w": "the",
+          "w": "watching,",
           "s": 196,
-          "e": 198
+          "e": 205
+        },
+        {
+          "w": "and",
+          "s": 208,
+          "e": 217
+        },
+        {
+          "w": "see",
+          "s": 217,
+          "e": 220
+        },
+        {
+          "w": "you",
+          "s": 220,
+          "e": 223
+        },
+        {
+          "w": "in",
+          "s": 223,
+          "e": 226
+        },
+        {
+          "w": "the",
+          "s": 226,
+          "e": 228
         },
         {
           "w": "next",
-          "s": 197,
-          "e": 201
+          "s": 227,
+          "e": 232
         },
         {
           "w": "one.",
-          "s": 201,
-          "e": 206
+          "s": 232,
+          "e": 237
         }
       ]
     }
   ],
   "brandSting": {
     "afterChapterId": "01-hook",
-    "beforeChapterId": "02-main-point",
-    "startFrame": 162,
+    "beforeChapterId": "02-why-local",
+    "startFrame": 896,
     "durationInFrames": 60,
     "exitOverlapFrames": 12,
-    "startSeconds": 5.4,
+    "startSeconds": 29.867,
     "durationSeconds": 2.0,
     "sound": "bass",
     "volume": 0.32

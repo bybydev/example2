@@ -1,0 +1,929 @@
+{
+  "audio": "013.next-pick-a.mp3",
+  "paragraph": 13,
+  "text": "Next, pick a quant, usually the four bit mixed build, then dial context length to what the task actually needs. Always measure tokens per second on your machine, with your own prompt. Finally, choose a runner. LM Studio is friendly for desktop chat, Ollama is great for a local server and quick tests, and llama C P P gives you direct control. If the model spills out of fast memory into system memory, reduce size or context until it fits.",
+  "transcript": "Next, pick a quant, usually the 4-bit mixed build, then dial context length to what the task actually needs. Always measure tokens per second on your machine with your own prompt. Finally, choose a runner. LM Studio is friendly for desktop chat, Alama is great for a local server and quick tests, and Lama CP P gives you direct control. If the model spills out of fast memory into system memory, reduce size or context until it fits.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 4
+    }
+  ],
+  "duration": 24.76,
+  "failed_words": 4,
+  "failures": [
+    {
+      "index": 43,
+      "word": "Ollama",
+      "match": "approx",
+      "heard": "Alama",
+      "start": 14.32
+    },
+    {
+      "index": 54,
+      "word": "llama",
+      "match": "approx",
+      "heard": "Lama CP",
+      "start": 17.28
+    },
+    {
+      "index": 55,
+      "word": "C",
+      "match": "approx",
+      "heard": "Lama CP",
+      "start": 17.623
+    },
+    {
+      "index": 56,
+      "word": "P",
+      "match": "approx",
+      "heard": "Lama CP",
+      "start": 17.691
+    }
+  ],
+  "extra_heard": [],
+  "words": [
+    {
+      "word": "Next,",
+      "start": 0.0,
+      "end": 0.48,
+      "match": "exact"
+    },
+    {
+      "word": "pick",
+      "start": 0.62,
+      "end": 0.84,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 0.84,
+      "end": 0.98,
+      "match": "exact"
+    },
+    {
+      "word": "quant,",
+      "start": 0.98,
+      "end": 1.18,
+      "match": "exact"
+    },
+    {
+      "word": "usually",
+      "start": 1.34,
+      "end": 1.76,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 1.76,
+      "end": 2.0,
+      "match": "exact"
+    },
+    {
+      "word": "four",
+      "start": 2.0,
+      "end": 2.26,
+      "match": "exact"
+    },
+    {
+      "word": "bit",
+      "start": 2.26,
+      "end": 2.42,
+      "match": "exact"
+    },
+    {
+      "word": "mixed",
+      "start": 2.42,
+      "end": 2.66,
+      "match": "exact"
+    },
+    {
+      "word": "build,",
+      "start": 2.66,
+      "end": 2.98,
+      "match": "exact"
+    },
+    {
+      "word": "then",
+      "start": 3.1,
+      "end": 3.48,
+      "match": "exact"
+    },
+    {
+      "word": "dial",
+      "start": 3.48,
+      "end": 3.74,
+      "match": "exact"
+    },
+    {
+      "word": "context",
+      "start": 3.74,
+      "end": 4.14,
+      "match": "exact"
+    },
+    {
+      "word": "length",
+      "start": 4.14,
+      "end": 4.46,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 4.46,
+      "end": 4.66,
+      "match": "exact"
+    },
+    {
+      "word": "what",
+      "start": 4.66,
+      "end": 4.78,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 4.78,
+      "end": 4.9,
+      "match": "exact"
+    },
+    {
+      "word": "task",
+      "start": 4.9,
+      "end": 5.14,
+      "match": "exact"
+    },
+    {
+      "word": "actually",
+      "start": 5.14,
+      "end": 5.46,
+      "match": "exact"
+    },
+    {
+      "word": "needs.",
+      "start": 5.46,
+      "end": 5.74,
+      "match": "exact"
+    },
+    {
+      "word": "Always",
+      "start": 5.98,
+      "end": 6.44,
+      "match": "exact"
+    },
+    {
+      "word": "measure",
+      "start": 6.44,
+      "end": 6.72,
+      "match": "exact"
+    },
+    {
+      "word": "tokens",
+      "start": 6.72,
+      "end": 7.04,
+      "match": "exact"
+    },
+    {
+      "word": "per",
+      "start": 7.04,
+      "end": 7.3,
+      "match": "exact"
+    },
+    {
+      "word": "second",
+      "start": 7.3,
+      "end": 7.64,
+      "match": "exact"
+    },
+    {
+      "word": "on",
+      "start": 7.64,
+      "end": 7.76,
+      "match": "exact"
+    },
+    {
+      "word": "your",
+      "start": 7.76,
+      "end": 7.88,
+      "match": "exact"
+    },
+    {
+      "word": "machine,",
+      "start": 7.88,
+      "end": 8.16,
+      "match": "exact"
+    },
+    {
+      "word": "with",
+      "start": 8.16,
+      "end": 8.42,
+      "match": "exact"
+    },
+    {
+      "word": "your",
+      "start": 8.42,
+      "end": 8.52,
+      "match": "exact"
+    },
+    {
+      "word": "own",
+      "start": 8.52,
+      "end": 8.7,
+      "match": "exact"
+    },
+    {
+      "word": "prompt.",
+      "start": 8.7,
+      "end": 9.04,
+      "match": "exact"
+    },
+    {
+      "word": "Finally,",
+      "start": 9.34,
+      "end": 9.82,
+      "match": "exact"
+    },
+    {
+      "word": "choose",
+      "start": 10.0,
+      "end": 10.28,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 10.28,
+      "end": 10.44,
+      "match": "exact"
+    },
+    {
+      "word": "runner.",
+      "start": 10.44,
+      "end": 10.64,
+      "match": "exact"
+    },
+    {
+      "word": "LM",
+      "start": 11.9,
+      "end": 12.38,
+      "match": "exact"
+    },
+    {
+      "word": "Studio",
+      "start": 12.38,
+      "end": 12.62,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 12.62,
+      "end": 13.0,
+      "match": "exact"
+    },
+    {
+      "word": "friendly",
+      "start": 13.0,
+      "end": 13.28,
+      "match": "exact"
+    },
+    {
+      "word": "for",
+      "start": 13.28,
+      "end": 13.48,
+      "match": "exact"
+    },
+    {
+      "word": "desktop",
+      "start": 13.48,
+      "end": 13.74,
+      "match": "exact"
+    },
+    {
+      "word": "chat,",
+      "start": 13.74,
+      "end": 14.1,
+      "match": "exact"
+    },
+    {
+      "word": "Ollama",
+      "start": 14.32,
+      "end": 14.78,
+      "match": "approx",
+      "heard": "Alama"
+    },
+    {
+      "word": "is",
+      "start": 14.78,
+      "end": 14.96,
+      "match": "exact"
+    },
+    {
+      "word": "great",
+      "start": 14.96,
+      "end": 15.22,
+      "match": "exact"
+    },
+    {
+      "word": "for",
+      "start": 15.22,
+      "end": 15.4,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 15.4,
+      "end": 15.52,
+      "match": "exact"
+    },
+    {
+      "word": "local",
+      "start": 15.52,
+      "end": 15.7,
+      "match": "exact"
+    },
+    {
+      "word": "server",
+      "start": 15.7,
+      "end": 16.02,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 16.02,
+      "end": 16.24,
+      "match": "exact"
+    },
+    {
+      "word": "quick",
+      "start": 16.24,
+      "end": 16.42,
+      "match": "exact"
+    },
+    {
+      "word": "tests,",
+      "start": 16.42,
+      "end": 16.76,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 16.96,
+      "end": 17.28,
+      "match": "exact"
+    },
+    {
+      "word": "llama",
+      "start": 17.28,
+      "end": 17.623,
+      "match": "approx",
+      "heard": "Lama CP"
+    },
+    {
+      "word": "C",
+      "start": 17.623,
+      "end": 17.691,
+      "match": "approx",
+      "heard": "Lama CP"
+    },
+    {
+      "word": "P",
+      "start": 17.691,
+      "end": 17.76,
+      "match": "approx",
+      "heard": "Lama CP"
+    },
+    {
+      "word": "P",
+      "start": 17.76,
+      "end": 18.18,
+      "match": "exact"
+    },
+    {
+      "word": "gives",
+      "start": 18.18,
+      "end": 18.44,
+      "match": "exact"
+    },
+    {
+      "word": "you",
+      "start": 18.44,
+      "end": 18.68,
+      "match": "exact"
+    },
+    {
+      "word": "direct",
+      "start": 18.68,
+      "end": 18.88,
+      "match": "exact"
+    },
+    {
+      "word": "control.",
+      "start": 18.88,
+      "end": 19.24,
+      "match": "exact"
+    },
+    {
+      "word": "If",
+      "start": 19.5,
+      "end": 19.92,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 19.92,
+      "end": 20.04,
+      "match": "exact"
+    },
+    {
+      "word": "model",
+      "start": 20.04,
+      "end": 20.22,
+      "match": "exact"
+    },
+    {
+      "word": "spills",
+      "start": 20.22,
+      "end": 20.56,
+      "match": "exact"
+    },
+    {
+      "word": "out",
+      "start": 20.56,
+      "end": 20.68,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 20.68,
+      "end": 20.8,
+      "match": "exact"
+    },
+    {
+      "word": "fast",
+      "start": 20.8,
+      "end": 20.96,
+      "match": "exact"
+    },
+    {
+      "word": "memory",
+      "start": 20.96,
+      "end": 21.28,
+      "match": "exact"
+    },
+    {
+      "word": "into",
+      "start": 21.28,
+      "end": 21.52,
+      "match": "exact"
+    },
+    {
+      "word": "system",
+      "start": 21.52,
+      "end": 21.8,
+      "match": "exact"
+    },
+    {
+      "word": "memory,",
+      "start": 21.8,
+      "end": 22.1,
+      "match": "exact"
+    },
+    {
+      "word": "reduce",
+      "start": 22.3,
+      "end": 22.64,
+      "match": "exact"
+    },
+    {
+      "word": "size",
+      "start": 22.64,
+      "end": 23.0,
+      "match": "exact"
+    },
+    {
+      "word": "or",
+      "start": 23.0,
+      "end": 23.28,
+      "match": "exact"
+    },
+    {
+      "word": "context",
+      "start": 23.28,
+      "end": 23.64,
+      "match": "exact"
+    },
+    {
+      "word": "until",
+      "start": 23.64,
+      "end": 23.98,
+      "match": "exact"
+    },
+    {
+      "word": "it",
+      "start": 23.98,
+      "end": 24.12,
+      "match": "exact"
+    },
+    {
+      "word": "fits.",
+      "start": 24.12,
+      "end": 24.34,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "Next,",
+      "start": 0.0,
+      "end": 0.48
+    },
+    {
+      "word": "pick",
+      "start": 0.62,
+      "end": 0.84
+    },
+    {
+      "word": "a",
+      "start": 0.84,
+      "end": 0.98
+    },
+    {
+      "word": "quant,",
+      "start": 0.98,
+      "end": 1.18
+    },
+    {
+      "word": "usually",
+      "start": 1.34,
+      "end": 1.76
+    },
+    {
+      "word": "the",
+      "start": 1.76,
+      "end": 2.0
+    },
+    {
+      "word": "4",
+      "start": 2.0,
+      "end": 2.26
+    },
+    {
+      "word": "-bit",
+      "start": 2.26,
+      "end": 2.42
+    },
+    {
+      "word": "mixed",
+      "start": 2.42,
+      "end": 2.66
+    },
+    {
+      "word": "build,",
+      "start": 2.66,
+      "end": 2.98
+    },
+    {
+      "word": "then",
+      "start": 3.1,
+      "end": 3.48
+    },
+    {
+      "word": "dial",
+      "start": 3.48,
+      "end": 3.74
+    },
+    {
+      "word": "context",
+      "start": 3.74,
+      "end": 4.14
+    },
+    {
+      "word": "length",
+      "start": 4.14,
+      "end": 4.46
+    },
+    {
+      "word": "to",
+      "start": 4.46,
+      "end": 4.66
+    },
+    {
+      "word": "what",
+      "start": 4.66,
+      "end": 4.78
+    },
+    {
+      "word": "the",
+      "start": 4.78,
+      "end": 4.9
+    },
+    {
+      "word": "task",
+      "start": 4.9,
+      "end": 5.14
+    },
+    {
+      "word": "actually",
+      "start": 5.14,
+      "end": 5.46
+    },
+    {
+      "word": "needs.",
+      "start": 5.46,
+      "end": 5.74
+    },
+    {
+      "word": "Always",
+      "start": 5.98,
+      "end": 6.44
+    },
+    {
+      "word": "measure",
+      "start": 6.44,
+      "end": 6.72
+    },
+    {
+      "word": "tokens",
+      "start": 6.72,
+      "end": 7.04
+    },
+    {
+      "word": "per",
+      "start": 7.04,
+      "end": 7.3
+    },
+    {
+      "word": "second",
+      "start": 7.3,
+      "end": 7.64
+    },
+    {
+      "word": "on",
+      "start": 7.64,
+      "end": 7.76
+    },
+    {
+      "word": "your",
+      "start": 7.76,
+      "end": 7.88
+    },
+    {
+      "word": "machine",
+      "start": 7.88,
+      "end": 8.16
+    },
+    {
+      "word": "with",
+      "start": 8.16,
+      "end": 8.42
+    },
+    {
+      "word": "your",
+      "start": 8.42,
+      "end": 8.52
+    },
+    {
+      "word": "own",
+      "start": 8.52,
+      "end": 8.7
+    },
+    {
+      "word": "prompt.",
+      "start": 8.7,
+      "end": 9.04
+    },
+    {
+      "word": "Finally,",
+      "start": 9.34,
+      "end": 9.82
+    },
+    {
+      "word": "choose",
+      "start": 10.0,
+      "end": 10.28
+    },
+    {
+      "word": "a",
+      "start": 10.28,
+      "end": 10.44
+    },
+    {
+      "word": "runner.",
+      "start": 10.44,
+      "end": 10.64
+    },
+    {
+      "word": "LM",
+      "start": 11.9,
+      "end": 12.38
+    },
+    {
+      "word": "Studio",
+      "start": 12.38,
+      "end": 12.62
+    },
+    {
+      "word": "is",
+      "start": 12.62,
+      "end": 13.0
+    },
+    {
+      "word": "friendly",
+      "start": 13.0,
+      "end": 13.28
+    },
+    {
+      "word": "for",
+      "start": 13.28,
+      "end": 13.48
+    },
+    {
+      "word": "desktop",
+      "start": 13.48,
+      "end": 13.74
+    },
+    {
+      "word": "chat,",
+      "start": 13.74,
+      "end": 14.1
+    },
+    {
+      "word": "Alama",
+      "start": 14.32,
+      "end": 14.78
+    },
+    {
+      "word": "is",
+      "start": 14.78,
+      "end": 14.96
+    },
+    {
+      "word": "great",
+      "start": 14.96,
+      "end": 15.22
+    },
+    {
+      "word": "for",
+      "start": 15.22,
+      "end": 15.4
+    },
+    {
+      "word": "a",
+      "start": 15.4,
+      "end": 15.52
+    },
+    {
+      "word": "local",
+      "start": 15.52,
+      "end": 15.7
+    },
+    {
+      "word": "server",
+      "start": 15.7,
+      "end": 16.02
+    },
+    {
+      "word": "and",
+      "start": 16.02,
+      "end": 16.24
+    },
+    {
+      "word": "quick",
+      "start": 16.24,
+      "end": 16.42
+    },
+    {
+      "word": "tests,",
+      "start": 16.42,
+      "end": 16.76
+    },
+    {
+      "word": "and",
+      "start": 16.96,
+      "end": 17.28
+    },
+    {
+      "word": "Lama",
+      "start": 17.28,
+      "end": 17.52
+    },
+    {
+      "word": "CP",
+      "start": 17.52,
+      "end": 17.76
+    },
+    {
+      "word": "P",
+      "start": 17.76,
+      "end": 18.18
+    },
+    {
+      "word": "gives",
+      "start": 18.18,
+      "end": 18.44
+    },
+    {
+      "word": "you",
+      "start": 18.44,
+      "end": 18.68
+    },
+    {
+      "word": "direct",
+      "start": 18.68,
+      "end": 18.88
+    },
+    {
+      "word": "control.",
+      "start": 18.88,
+      "end": 19.24
+    },
+    {
+      "word": "If",
+      "start": 19.5,
+      "end": 19.92
+    },
+    {
+      "word": "the",
+      "start": 19.92,
+      "end": 20.04
+    },
+    {
+      "word": "model",
+      "start": 20.04,
+      "end": 20.22
+    },
+    {
+      "word": "spills",
+      "start": 20.22,
+      "end": 20.56
+    },
+    {
+      "word": "out",
+      "start": 20.56,
+      "end": 20.68
+    },
+    {
+      "word": "of",
+      "start": 20.68,
+      "end": 20.8
+    },
+    {
+      "word": "fast",
+      "start": 20.8,
+      "end": 20.96
+    },
+    {
+      "word": "memory",
+      "start": 20.96,
+      "end": 21.28
+    },
+    {
+      "word": "into",
+      "start": 21.28,
+      "end": 21.52
+    },
+    {
+      "word": "system",
+      "start": 21.52,
+      "end": 21.8
+    },
+    {
+      "word": "memory,",
+      "start": 21.8,
+      "end": 22.1
+    },
+    {
+      "word": "reduce",
+      "start": 22.3,
+      "end": 22.64
+    },
+    {
+      "word": "size",
+      "start": 22.64,
+      "end": 23.0
+    },
+    {
+      "word": "or",
+      "start": 23.0,
+      "end": 23.28
+    },
+    {
+      "word": "context",
+      "start": 23.28,
+      "end": 23.64
+    },
+    {
+      "word": "until",
+      "start": 23.64,
+      "end": 23.98
+    },
+    {
+      "word": "it",
+      "start": 23.98,
+      "end": 24.12
+    },
+    {
+      "word": "fits.",
+      "start": 24.12,
+      "end": 24.34
+    }
+  ]
+}

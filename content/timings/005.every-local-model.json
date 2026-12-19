@@ -1,0 +1,754 @@
+{
+  "audio": "005.every-local-model.mp3",
+  "paragraph": 5,
+  "text": "Every local model starts with a format problem. At full sixteen bit precision, Llama 3.1 eight billion takes almost fifteen gigabytes. So we compress, or quantize, each weight into fewer bits inside a G G U F file. The popular four bit mixed quant is not exactly four bits. It averages about 4.9 bits per weight, which brings that same model down to 4.6 gigabytes.",
+  "transcript": "Every local model starts with a format problem. At full 16-bit precision, LAMA321-8B takes almost 15 GB. So we compress, or quantize, each weight into fewer bits inside a gguf file. The popular 4-bit mixed quant is not exactly 4 bits. It averages about 4.9 bits per weight, which brings that same model down to 4.6 GB.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 4
+    }
+  ],
+  "duration": 20.68,
+  "failed_words": 4,
+  "failures": [
+    {
+      "index": 13,
+      "word": "Llama",
+      "match": "approx",
+      "heard": "LAMA321 -8B",
+      "start": 4.02
+    },
+    {
+      "index": 14,
+      "word": "3.1",
+      "match": "approx",
+      "heard": "LAMA321 -8B",
+      "start": 4.487
+    },
+    {
+      "index": 15,
+      "word": "eight",
+      "match": "approx",
+      "heard": "LAMA321 -8B",
+      "start": 4.673
+    },
+    {
+      "index": 16,
+      "word": "billion",
+      "match": "approx",
+      "heard": "LAMA321 -8B",
+      "start": 4.767
+    }
+  ],
+  "extra_heard": [],
+  "words": [
+    {
+      "word": "Every",
+      "start": 0.0,
+      "end": 0.34,
+      "match": "exact"
+    },
+    {
+      "word": "local",
+      "start": 0.34,
+      "end": 0.56,
+      "match": "exact"
+    },
+    {
+      "word": "model",
+      "start": 0.56,
+      "end": 0.8,
+      "match": "exact"
+    },
+    {
+      "word": "starts",
+      "start": 0.8,
+      "end": 1.12,
+      "match": "exact"
+    },
+    {
+      "word": "with",
+      "start": 1.12,
+      "end": 1.36,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 1.36,
+      "end": 1.42,
+      "match": "exact"
+    },
+    {
+      "word": "format",
+      "start": 1.42,
+      "end": 1.68,
+      "match": "exact"
+    },
+    {
+      "word": "problem.",
+      "start": 1.68,
+      "end": 1.98,
+      "match": "exact"
+    },
+    {
+      "word": "At",
+      "start": 2.24,
+      "end": 2.56,
+      "match": "exact"
+    },
+    {
+      "word": "full",
+      "start": 2.56,
+      "end": 2.76,
+      "match": "exact"
+    },
+    {
+      "word": "sixteen",
+      "start": 2.76,
+      "end": 3.14,
+      "match": "exact"
+    },
+    {
+      "word": "bit",
+      "start": 3.14,
+      "end": 3.42,
+      "match": "exact"
+    },
+    {
+      "word": "precision,",
+      "start": 3.42,
+      "end": 3.7,
+      "match": "exact"
+    },
+    {
+      "word": "Llama",
+      "start": 4.02,
+      "end": 4.487,
+      "match": "approx",
+      "heard": "LAMA321 -8B"
+    },
+    {
+      "word": "3.1",
+      "start": 4.487,
+      "end": 4.673,
+      "match": "approx",
+      "heard": "LAMA321 -8B"
+    },
+    {
+      "word": "eight",
+      "start": 4.673,
+      "end": 4.767,
+      "match": "approx",
+      "heard": "LAMA321 -8B"
+    },
+    {
+      "word": "billion",
+      "start": 4.767,
+      "end": 5.42,
+      "match": "approx",
+      "heard": "LAMA321 -8B"
+    },
+    {
+      "word": "takes",
+      "start": 5.42,
+      "end": 5.82,
+      "match": "exact"
+    },
+    {
+      "word": "almost",
+      "start": 5.82,
+      "end": 6.22,
+      "match": "exact"
+    },
+    {
+      "word": "fifteen",
+      "start": 6.22,
+      "end": 6.58,
+      "match": "exact"
+    },
+    {
+      "word": "gigabytes.",
+      "start": 6.58,
+      "end": 6.86,
+      "match": "exact"
+    },
+    {
+      "word": "So",
+      "start": 7.3,
+      "end": 7.82,
+      "match": "exact"
+    },
+    {
+      "word": "we",
+      "start": 7.82,
+      "end": 7.94,
+      "match": "exact"
+    },
+    {
+      "word": "compress,",
+      "start": 7.94,
+      "end": 8.24,
+      "match": "exact"
+    },
+    {
+      "word": "or",
+      "start": 8.54,
+      "end": 8.7,
+      "match": "exact"
+    },
+    {
+      "word": "quantize,",
+      "start": 8.7,
+      "end": 9.4,
+      "match": "exact"
+    },
+    {
+      "word": "each",
+      "start": 9.4,
+      "end": 9.58,
+      "match": "exact"
+    },
+    {
+      "word": "weight",
+      "start": 9.58,
+      "end": 9.84,
+      "match": "exact"
+    },
+    {
+      "word": "into",
+      "start": 9.84,
+      "end": 10.04,
+      "match": "exact"
+    },
+    {
+      "word": "fewer",
+      "start": 10.04,
+      "end": 10.28,
+      "match": "exact"
+    },
+    {
+      "word": "bits",
+      "start": 10.28,
+      "end": 10.54,
+      "match": "exact"
+    },
+    {
+      "word": "inside",
+      "start": 10.54,
+      "end": 10.82,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 10.82,
+      "end": 11.06,
+      "match": "exact"
+    },
+    {
+      "word": "G",
+      "start": 11.06,
+      "end": 11.24,
+      "match": "exact"
+    },
+    {
+      "word": "G",
+      "start": 11.24,
+      "end": 11.42,
+      "match": "exact"
+    },
+    {
+      "word": "U",
+      "start": 11.42,
+      "end": 11.6,
+      "match": "exact"
+    },
+    {
+      "word": "F",
+      "start": 11.6,
+      "end": 11.78,
+      "match": "exact"
+    },
+    {
+      "word": "file.",
+      "start": 11.78,
+      "end": 12.04,
+      "match": "exact"
+    },
+    {
+      "word": "The",
+      "start": 12.46,
+      "end": 12.98,
+      "match": "exact"
+    },
+    {
+      "word": "popular",
+      "start": 12.98,
+      "end": 13.24,
+      "match": "exact"
+    },
+    {
+      "word": "four",
+      "start": 13.24,
+      "end": 13.52,
+      "match": "exact"
+    },
+    {
+      "word": "bit",
+      "start": 13.52,
+      "end": 13.68,
+      "match": "exact"
+    },
+    {
+      "word": "mixed",
+      "start": 13.68,
+      "end": 13.88,
+      "match": "exact"
+    },
+    {
+      "word": "quant",
+      "start": 13.88,
+      "end": 14.14,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 14.14,
+      "end": 14.32,
+      "match": "exact"
+    },
+    {
+      "word": "not",
+      "start": 14.32,
+      "end": 14.46,
+      "match": "exact"
+    },
+    {
+      "word": "exactly",
+      "start": 14.46,
+      "end": 14.78,
+      "match": "exact"
+    },
+    {
+      "word": "four",
+      "start": 14.78,
+      "end": 15.0,
+      "match": "exact"
+    },
+    {
+      "word": "bits.",
+      "start": 15.0,
+      "end": 15.28,
+      "match": "exact"
+    },
+    {
+      "word": "It",
+      "start": 15.48,
+      "end": 15.66,
+      "match": "exact"
+    },
+    {
+      "word": "averages",
+      "start": 15.66,
+      "end": 15.96,
+      "match": "exact"
+    },
+    {
+      "word": "about",
+      "start": 15.96,
+      "end": 16.18,
+      "match": "exact"
+    },
+    {
+      "word": "4.9",
+      "start": 16.18,
+      "end": 16.84,
+      "match": "exact"
+    },
+    {
+      "word": "bits",
+      "start": 16.84,
+      "end": 17.0,
+      "match": "exact"
+    },
+    {
+      "word": "per",
+      "start": 17.0,
+      "end": 17.2,
+      "match": "exact"
+    },
+    {
+      "word": "weight,",
+      "start": 17.2,
+      "end": 17.42,
+      "match": "exact"
+    },
+    {
+      "word": "which",
+      "start": 17.54,
+      "end": 17.86,
+      "match": "exact"
+    },
+    {
+      "word": "brings",
+      "start": 17.86,
+      "end": 18.06,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 18.06,
+      "end": 18.24,
+      "match": "exact"
+    },
+    {
+      "word": "same",
+      "start": 18.24,
+      "end": 18.46,
+      "match": "exact"
+    },
+    {
+      "word": "model",
+      "start": 18.46,
+      "end": 18.78,
+      "match": "exact"
+    },
+    {
+      "word": "down",
+      "start": 18.78,
+      "end": 19.0,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 19.0,
+      "end": 19.18,
+      "match": "exact"
+    },
+    {
+      "word": "4.6",
+      "start": 19.18,
+      "end": 19.78,
+      "match": "exact"
+    },
+    {
+      "word": "gigabytes.",
+      "start": 19.78,
+      "end": 19.94,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "Every",
+      "start": 0.0,
+      "end": 0.34
+    },
+    {
+      "word": "local",
+      "start": 0.34,
+      "end": 0.56
+    },
+    {
+      "word": "model",
+      "start": 0.56,
+      "end": 0.8
+    },
+    {
+      "word": "starts",
+      "start": 0.8,
+      "end": 1.12
+    },
+    {
+      "word": "with",
+      "start": 1.12,
+      "end": 1.36
+    },
+    {
+      "word": "a",
+      "start": 1.36,
+      "end": 1.42
+    },
+    {
+      "word": "format",
+      "start": 1.42,
+      "end": 1.68
+    },
+    {
+      "word": "problem.",
+      "start": 1.68,
+      "end": 1.98
+    },
+    {
+      "word": "At",
+      "start": 2.24,
+      "end": 2.56
+    },
+    {
+      "word": "full",
+      "start": 2.56,
+      "end": 2.76
+    },
+    {
+      "word": "16",
+      "start": 2.76,
+      "end": 3.14
+    },
+    {
+      "word": "-bit",
+      "start": 3.14,
+      "end": 3.42
+    },
+    {
+      "word": "precision,",
+      "start": 3.42,
+      "end": 3.7
+    },
+    {
+      "word": "LAMA321",
+      "start": 4.02,
+      "end": 4.84
+    },
+    {
+      "word": "-8B",
+      "start": 4.84,
+      "end": 5.42
+    },
+    {
+      "word": "takes",
+      "start": 5.42,
+      "end": 5.82
+    },
+    {
+      "word": "almost",
+      "start": 5.82,
+      "end": 6.22
+    },
+    {
+      "word": "15",
+      "start": 6.22,
+      "end": 6.58
+    },
+    {
+      "word": "GB.",
+      "start": 6.58,
+      "end": 6.86
+    },
+    {
+      "word": "So",
+      "start": 7.3,
+      "end": 7.82
+    },
+    {
+      "word": "we",
+      "start": 7.82,
+      "end": 7.94
+    },
+    {
+      "word": "compress,",
+      "start": 7.94,
+      "end": 8.24
+    },
+    {
+      "word": "or",
+      "start": 8.54,
+      "end": 8.7
+    },
+    {
+      "word": "quantize,",
+      "start": 8.7,
+      "end": 9.4
+    },
+    {
+      "word": "each",
+      "start": 9.4,
+      "end": 9.58
+    },
+    {
+      "word": "weight",
+      "start": 9.58,
+      "end": 9.84
+    },
+    {
+      "word": "into",
+      "start": 9.84,
+      "end": 10.04
+    },
+    {
+      "word": "fewer",
+      "start": 10.04,
+      "end": 10.28
+    },
+    {
+      "word": "bits",
+      "start": 10.28,
+      "end": 10.54
+    },
+    {
+      "word": "inside",
+      "start": 10.54,
+      "end": 10.82
+    },
+    {
+      "word": "a",
+      "start": 10.82,
+      "end": 11.06
+    },
+    {
+      "word": "gguf",
+      "start": 11.06,
+      "end": 11.78
+    },
+    {
+      "word": "file.",
+      "start": 11.78,
+      "end": 12.04
+    },
+    {
+      "word": "The",
+      "start": 12.46,
+      "end": 12.98
+    },
+    {
+      "word": "popular",
+      "start": 12.98,
+      "end": 13.24
+    },
+    {
+      "word": "4",
+      "start": 13.24,
+      "end": 13.52
+    },
+    {
+      "word": "-bit",
+      "start": 13.52,
+      "end": 13.68
+    },
+    {
+      "word": "mixed",
+      "start": 13.68,
+      "end": 13.88
+    },
+    {
+      "word": "quant",
+      "start": 13.88,
+      "end": 14.14
+    },
+    {
+      "word": "is",
+      "start": 14.14,
+      "end": 14.32
+    },
+    {
+      "word": "not",
+      "start": 14.32,
+      "end": 14.46
+    },
+    {
+      "word": "exactly",
+      "start": 14.46,
+      "end": 14.78
+    },
+    {
+      "word": "4",
+      "start": 14.78,
+      "end": 15.0
+    },
+    {
+      "word": "bits.",
+      "start": 15.0,
+      "end": 15.28
+    },
+    {
+      "word": "It",
+      "start": 15.48,
+      "end": 15.66
+    },
+    {
+      "word": "averages",
+      "start": 15.66,
+      "end": 15.96
+    },
+    {
+      "word": "about",
+      "start": 15.96,
+      "end": 16.18
+    },
+    {
+      "word": "4",
+      "start": 16.18,
+      "end": 16.42
+    },
+    {
+      "word": ".9",
+      "start": 16.42,
+      "end": 16.84
+    },
+    {
+      "word": "bits",
+      "start": 16.84,
+      "end": 17.0
+    },
+    {
+      "word": "per",
+      "start": 17.0,
+      "end": 17.2
+    },
+    {
+      "word": "weight,",
+      "start": 17.2,
+      "end": 17.42
+    },
+    {
+      "word": "which",
+      "start": 17.54,
+      "end": 17.86
+    },
+    {
+      "word": "brings",
+      "start": 17.86,
+      "end": 18.06
+    },
+    {
+      "word": "that",
+      "start": 18.06,
+      "end": 18.24
+    },
+    {
+      "word": "same",
+      "start": 18.24,
+      "end": 18.46
+    },
+    {
+      "word": "model",
+      "start": 18.46,
+      "end": 18.78
+    },
+    {
+      "word": "down",
+      "start": 18.78,
+      "end": 19.0
+    },
+    {
+      "word": "to",
+      "start": 19.0,
+      "end": 19.18
+    },
+    {
+      "word": "4",
+      "start": 19.18,
+      "end": 19.3
+    },
+    {
+      "word": ".6",
+      "start": 19.3,
+      "end": 19.78
+    },
+    {
+      "word": "GB.",
+      "start": 19.78,
+      "end": 19.94
+    }
+  ]
+}

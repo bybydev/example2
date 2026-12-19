@@ -1,0 +1,655 @@
+{
+  "audio": "006.an-eight-bit.mp3",
+  "paragraph": 6,
+  "text": "An eight bit build lands near eight gigabytes, so the four bit file is roughly half the size again. Less precision costs some accuracy. You can measure that loss with a standard score before trusting a build. For most local chat and coding tasks, that four bit build is the sweet spot between size, quality, and speed.",
+  "transcript": "An 8-bit build lands near 8GB, so the 4-bit file is roughly half the size again. Less precision costs some accuracy. You can measure that loss with a standard score before trusting a build. For most local chat encoding tasks, that 4-bit build is the sweet spot between size, quality, and speed.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 2
+    }
+  ],
+  "duration": 17.52,
+  "failed_words": 2,
+  "failures": [
+    {
+      "index": 41,
+      "word": "and",
+      "match": "approx",
+      "heard": "encoding",
+      "start": 12.5
+    },
+    {
+      "index": 42,
+      "word": "coding",
+      "match": "approx",
+      "heard": "encoding",
+      "start": 12.553
+    }
+  ],
+  "extra_heard": [],
+  "words": [
+    {
+      "word": "An",
+      "start": 0.0,
+      "end": 0.3,
+      "match": "exact"
+    },
+    {
+      "word": "eight",
+      "start": 0.3,
+      "end": 0.44,
+      "match": "exact"
+    },
+    {
+      "word": "bit",
+      "start": 0.44,
+      "end": 0.62,
+      "match": "exact"
+    },
+    {
+      "word": "build",
+      "start": 0.62,
+      "end": 0.88,
+      "match": "exact"
+    },
+    {
+      "word": "lands",
+      "start": 0.88,
+      "end": 1.16,
+      "match": "exact"
+    },
+    {
+      "word": "near",
+      "start": 1.16,
+      "end": 1.5,
+      "match": "exact"
+    },
+    {
+      "word": "eight",
+      "start": 1.5,
+      "end": 1.647,
+      "match": "exact"
+    },
+    {
+      "word": "gigabytes,",
+      "start": 1.647,
+      "end": 1.94,
+      "match": "exact"
+    },
+    {
+      "word": "so",
+      "start": 2.26,
+      "end": 2.74,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 2.74,
+      "end": 2.86,
+      "match": "exact"
+    },
+    {
+      "word": "four",
+      "start": 2.86,
+      "end": 3.06,
+      "match": "exact"
+    },
+    {
+      "word": "bit",
+      "start": 3.06,
+      "end": 3.2,
+      "match": "exact"
+    },
+    {
+      "word": "file",
+      "start": 3.2,
+      "end": 3.46,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 3.46,
+      "end": 3.64,
+      "match": "exact"
+    },
+    {
+      "word": "roughly",
+      "start": 3.64,
+      "end": 3.88,
+      "match": "exact"
+    },
+    {
+      "word": "half",
+      "start": 3.88,
+      "end": 4.1,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 4.1,
+      "end": 4.32,
+      "match": "exact"
+    },
+    {
+      "word": "size",
+      "start": 4.32,
+      "end": 4.52,
+      "match": "exact"
+    },
+    {
+      "word": "again.",
+      "start": 4.52,
+      "end": 4.78,
+      "match": "exact"
+    },
+    {
+      "word": "Less",
+      "start": 5.3,
+      "end": 5.82,
+      "match": "exact"
+    },
+    {
+      "word": "precision",
+      "start": 5.82,
+      "end": 6.2,
+      "match": "exact"
+    },
+    {
+      "word": "costs",
+      "start": 6.2,
+      "end": 6.5,
+      "match": "exact"
+    },
+    {
+      "word": "some",
+      "start": 6.5,
+      "end": 6.7,
+      "match": "exact"
+    },
+    {
+      "word": "accuracy.",
+      "start": 6.7,
+      "end": 7.04,
+      "match": "exact"
+    },
+    {
+      "word": "You",
+      "start": 7.46,
+      "end": 7.98,
+      "match": "exact"
+    },
+    {
+      "word": "can",
+      "start": 7.98,
+      "end": 8.1,
+      "match": "exact"
+    },
+    {
+      "word": "measure",
+      "start": 8.1,
+      "end": 8.36,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 8.36,
+      "end": 8.5,
+      "match": "exact"
+    },
+    {
+      "word": "loss",
+      "start": 8.5,
+      "end": 8.74,
+      "match": "exact"
+    },
+    {
+      "word": "with",
+      "start": 8.74,
+      "end": 8.94,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 8.94,
+      "end": 9.0,
+      "match": "exact"
+    },
+    {
+      "word": "standard",
+      "start": 9.0,
+      "end": 9.28,
+      "match": "exact"
+    },
+    {
+      "word": "score",
+      "start": 9.28,
+      "end": 9.56,
+      "match": "exact"
+    },
+    {
+      "word": "before",
+      "start": 9.56,
+      "end": 9.9,
+      "match": "exact"
+    },
+    {
+      "word": "trusting",
+      "start": 9.9,
+      "end": 10.3,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 10.3,
+      "end": 10.44,
+      "match": "exact"
+    },
+    {
+      "word": "build.",
+      "start": 10.44,
+      "end": 10.64,
+      "match": "exact"
+    },
+    {
+      "word": "For",
+      "start": 11.28,
+      "end": 11.8,
+      "match": "exact"
+    },
+    {
+      "word": "most",
+      "start": 11.8,
+      "end": 11.98,
+      "match": "exact"
+    },
+    {
+      "word": "local",
+      "start": 11.98,
+      "end": 12.24,
+      "match": "exact"
+    },
+    {
+      "word": "chat",
+      "start": 12.24,
+      "end": 12.5,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 12.5,
+      "end": 12.553,
+      "match": "approx",
+      "heard": "encoding"
+    },
+    {
+      "word": "coding",
+      "start": 12.553,
+      "end": 12.66,
+      "match": "approx",
+      "heard": "encoding"
+    },
+    {
+      "word": "tasks,",
+      "start": 12.66,
+      "end": 13.08,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 13.4,
+      "end": 13.56,
+      "match": "exact"
+    },
+    {
+      "word": "four",
+      "start": 13.56,
+      "end": 13.84,
+      "match": "exact"
+    },
+    {
+      "word": "bit",
+      "start": 13.84,
+      "end": 14.0,
+      "match": "exact"
+    },
+    {
+      "word": "build",
+      "start": 14.0,
+      "end": 14.26,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 14.26,
+      "end": 14.44,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 14.44,
+      "end": 14.56,
+      "match": "exact"
+    },
+    {
+      "word": "sweet",
+      "start": 14.56,
+      "end": 14.76,
+      "match": "exact"
+    },
+    {
+      "word": "spot",
+      "start": 14.76,
+      "end": 14.96,
+      "match": "exact"
+    },
+    {
+      "word": "between",
+      "start": 14.96,
+      "end": 15.24,
+      "match": "exact"
+    },
+    {
+      "word": "size,",
+      "start": 15.24,
+      "end": 15.6,
+      "match": "exact"
+    },
+    {
+      "word": "quality,",
+      "start": 15.88,
+      "end": 16.18,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 16.44,
+      "end": 16.62,
+      "match": "exact"
+    },
+    {
+      "word": "speed.",
+      "start": 16.62,
+      "end": 16.82,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "An",
+      "start": 0.0,
+      "end": 0.3
+    },
+    {
+      "word": "8",
+      "start": 0.3,
+      "end": 0.44
+    },
+    {
+      "word": "-bit",
+      "start": 0.44,
+      "end": 0.62
+    },
+    {
+      "word": "build",
+      "start": 0.62,
+      "end": 0.88
+    },
+    {
+      "word": "lands",
+      "start": 0.88,
+      "end": 1.16
+    },
+    {
+      "word": "near",
+      "start": 1.16,
+      "end": 1.5
+    },
+    {
+      "word": "8GB,",
+      "start": 1.5,
+      "end": 1.94
+    },
+    {
+      "word": "so",
+      "start": 2.26,
+      "end": 2.74
+    },
+    {
+      "word": "the",
+      "start": 2.74,
+      "end": 2.86
+    },
+    {
+      "word": "4",
+      "start": 2.86,
+      "end": 3.06
+    },
+    {
+      "word": "-bit",
+      "start": 3.06,
+      "end": 3.2
+    },
+    {
+      "word": "file",
+      "start": 3.2,
+      "end": 3.46
+    },
+    {
+      "word": "is",
+      "start": 3.46,
+      "end": 3.64
+    },
+    {
+      "word": "roughly",
+      "start": 3.64,
+      "end": 3.88
+    },
+    {
+      "word": "half",
+      "start": 3.88,
+      "end": 4.1
+    },
+    {
+      "word": "the",
+      "start": 4.1,
+      "end": 4.32
+    },
+    {
+      "word": "size",
+      "start": 4.32,
+      "end": 4.52
+    },
+    {
+      "word": "again.",
+      "start": 4.52,
+      "end": 4.78
+    },
+    {
+      "word": "Less",
+      "start": 5.3,
+      "end": 5.82
+    },
+    {
+      "word": "precision",
+      "start": 5.82,
+      "end": 6.2
+    },
+    {
+      "word": "costs",
+      "start": 6.2,
+      "end": 6.5
+    },
+    {
+      "word": "some",
+      "start": 6.5,
+      "end": 6.7
+    },
+    {
+      "word": "accuracy.",
+      "start": 6.7,
+      "end": 7.04
+    },
+    {
+      "word": "You",
+      "start": 7.46,
+      "end": 7.98
+    },
+    {
+      "word": "can",
+      "start": 7.98,
+      "end": 8.1
+    },
+    {
+      "word": "measure",
+      "start": 8.1,
+      "end": 8.36
+    },
+    {
+      "word": "that",
+      "start": 8.36,
+      "end": 8.5
+    },
+    {
+      "word": "loss",
+      "start": 8.5,
+      "end": 8.74
+    },
+    {
+      "word": "with",
+      "start": 8.74,
+      "end": 8.94
+    },
+    {
+      "word": "a",
+      "start": 8.94,
+      "end": 9.0
+    },
+    {
+      "word": "standard",
+      "start": 9.0,
+      "end": 9.28
+    },
+    {
+      "word": "score",
+      "start": 9.28,
+      "end": 9.56
+    },
+    {
+      "word": "before",
+      "start": 9.56,
+      "end": 9.9
+    },
+    {
+      "word": "trusting",
+      "start": 9.9,
+      "end": 10.3
+    },
+    {
+      "word": "a",
+      "start": 10.3,
+      "end": 10.44
+    },
+    {
+      "word": "build.",
+      "start": 10.44,
+      "end": 10.64
+    },
+    {
+      "word": "For",
+      "start": 11.28,
+      "end": 11.8
+    },
+    {
+      "word": "most",
+      "start": 11.8,
+      "end": 11.98
+    },
+    {
+      "word": "local",
+      "start": 11.98,
+      "end": 12.24
+    },
+    {
+      "word": "chat",
+      "start": 12.24,
+      "end": 12.5
+    },
+    {
+      "word": "encoding",
+      "start": 12.5,
+      "end": 12.66
+    },
+    {
+      "word": "tasks,",
+      "start": 12.66,
+      "end": 13.08
+    },
+    {
+      "word": "that",
+      "start": 13.4,
+      "end": 13.56
+    },
+    {
+      "word": "4",
+      "start": 13.56,
+      "end": 13.84
+    },
+    {
+      "word": "-bit",
+      "start": 13.84,
+      "end": 14.0
+    },
+    {
+      "word": "build",
+      "start": 14.0,
+      "end": 14.26
+    },
+    {
+      "word": "is",
+      "start": 14.26,
+      "end": 14.44
+    },
+    {
+      "word": "the",
+      "start": 14.44,
+      "end": 14.56
+    },
+    {
+      "word": "sweet",
+      "start": 14.56,
+      "end": 14.76
+    },
+    {
+      "word": "spot",
+      "start": 14.76,
+      "end": 14.96
+    },
+    {
+      "word": "between",
+      "start": 14.96,
+      "end": 15.24
+    },
+    {
+      "word": "size,",
+      "start": 15.24,
+      "end": 15.6
+    },
+    {
+      "word": "quality,",
+      "start": 15.88,
+      "end": 16.18
+    },
+    {
+      "word": "and",
+      "start": 16.44,
+      "end": 16.62
+    },
+    {
+      "word": "speed.",
+      "start": 16.62,
+      "end": 16.82
+    }
+  ]
+}

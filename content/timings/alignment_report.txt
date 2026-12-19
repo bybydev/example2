@@ -1,7 +1,28 @@
 RESULT: PASS
-Words: 64   Failed: 1 (1.56%)   Limit: 40 total, 25% per file
+Words: 862   Failed: 20 (2.32%)   Limit: 40 total, 25% per file
 
-001.welcome-to-this.mp3: 0/13 failed   [large-v3 (0 failed)]
-002.here-is-the.mp3: 0/27 failed   [large-v3 (0 failed)]
-003.if-this-helped.mp3: 1/24 failed   [large-v3 (1 failed)]
-    word #7 "Spokio" @ 2.32s: heard "Spokeo"
+001.here-is-a.mp3: 0/37 failed   [large-v3 (0 failed)]
+002.so-why-does.mp3: 0/63 failed   [large-v3 (0 failed)]
+003.first-what-does.mp3: 1/53 failed   [large-v3 (1 failed)]
+    word #10 "weights" @ 3.50s: heard "waits"
+004.runners-make-this.mp3: 5/69 failed   [large-v3 (5 failed)]
+    word #4 "Ollama" @ 1.30s: heard "Alama"
+    words #27-30 (4) "llama C P P." @ 8.10s: heard "Alama CPP."
+005.every-local-model.mp3: 4/65 failed   [large-v3 (4 failed)]
+    words #13-16 (4) "Llama 3.1 eight billion" @ 4.02s: heard "LAMA321 -8B"
+006.an-eight-bit.mp3: 2/57 failed   [large-v3 (2 failed)]
+    words #41-42 (2) "and coding" @ 12.50s: heard "encoding"
+007.file-size-is.mp3: 0/74 failed   [large-v3 (0 failed)]
+008.add-a-four.mp3: 3/61 failed   [large-v3 (3 failed)]
+    word #4 "weight" @ 0.74s: heard "wait"
+    words #29-30 (2) "128 thousand" @ 8.34s: heard "180 ,000"
+009.now-speed-a.mp3: 0/56 failed   [large-v3 (7 failed) -> medium.en (0 failed)]
+010.at-eight-bits.mp3: 0/47 failed   [large-v3 (0 failed)]
+011.sparse-expert-models.mp3: 0/50 failed   [large-v3 (0 failed)]
+012.so-how-do.mp3: 0/55 failed   [large-v3 (0 failed)]
+013.next-pick-a.mp3: 4/80 failed   [large-v3 (4 failed)]
+    word #43 "Ollama" @ 14.32s: heard "Alama"
+    words #54-56 (3) "llama C P" @ 17.28s: heard "Lama CP"
+014.let-us-recap.mp3: 0/67 failed   [large-v3 (0 failed)]
+015.if-this-helped.mp3: 1/28 failed   [large-v3 (1 failed)]
+    word #11 "Spokio" @ 3.08s: heard "Spokeo"

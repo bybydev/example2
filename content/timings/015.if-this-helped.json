@@ -1,0 +1,338 @@
+{
+  "audio": "015.if-this-helped.mp3",
+  "paragraph": 15,
+  "text": "If this helped you understand local models, hit like, subscribe to Spokio Studio, and leave a comment below. Thanks for watching, and see you in the next one.",
+  "transcript": "If this helped you understand local models, hit like, subscribe to Spokeo Studio, and leave a comment below. Thanks for watching, and see you in the next one.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 1
+    }
+  ],
+  "duration": 7.68,
+  "failed_words": 1,
+  "failures": [
+    {
+      "index": 11,
+      "word": "Spokio",
+      "match": "approx",
+      "heard": "Spokeo",
+      "start": 3.08
+    }
+  ],
+  "extra_heard": [],
+  "words": [
+    {
+      "word": "If",
+      "start": 0.0,
+      "end": 0.28,
+      "match": "exact"
+    },
+    {
+      "word": "this",
+      "start": 0.28,
+      "end": 0.38,
+      "match": "exact"
+    },
+    {
+      "word": "helped",
+      "start": 0.38,
+      "end": 0.6,
+      "match": "exact"
+    },
+    {
+      "word": "you",
+      "start": 0.6,
+      "end": 0.68,
+      "match": "exact"
+    },
+    {
+      "word": "understand",
+      "start": 0.68,
+      "end": 0.98,
+      "match": "exact"
+    },
+    {
+      "word": "local",
+      "start": 0.98,
+      "end": 1.3,
+      "match": "exact"
+    },
+    {
+      "word": "models,",
+      "start": 1.3,
+      "end": 1.68,
+      "match": "exact"
+    },
+    {
+      "word": "hit",
+      "start": 1.88,
+      "end": 2.06,
+      "match": "exact"
+    },
+    {
+      "word": "like,",
+      "start": 2.06,
+      "end": 2.32,
+      "match": "exact"
+    },
+    {
+      "word": "subscribe",
+      "start": 2.48,
+      "end": 2.8,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 2.8,
+      "end": 3.08,
+      "match": "exact"
+    },
+    {
+      "word": "Spokio",
+      "start": 3.08,
+      "end": 3.42,
+      "match": "approx",
+      "heard": "Spokeo"
+    },
+    {
+      "word": "Studio,",
+      "start": 3.42,
+      "end": 3.6,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 3.9,
+      "end": 4.24,
+      "match": "exact"
+    },
+    {
+      "word": "leave",
+      "start": 4.24,
+      "end": 4.38,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 4.38,
+      "end": 4.48,
+      "match": "exact"
+    },
+    {
+      "word": "comment",
+      "start": 4.48,
+      "end": 4.7,
+      "match": "exact"
+    },
+    {
+      "word": "below.",
+      "start": 4.7,
+      "end": 4.96,
+      "match": "exact"
+    },
+    {
+      "word": "Thanks",
+      "start": 5.48,
+      "end": 5.9,
+      "match": "exact"
+    },
+    {
+      "word": "for",
+      "start": 5.9,
+      "end": 6.02,
+      "match": "exact"
+    },
+    {
+      "word": "watching,",
+      "start": 6.02,
+      "end": 6.34,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 6.44,
+      "end": 6.72,
+      "match": "exact"
+    },
+    {
+      "word": "see",
+      "start": 6.72,
+      "end": 6.82,
+      "match": "exact"
+    },
+    {
+      "word": "you",
+      "start": 6.82,
+      "end": 6.92,
+      "match": "exact"
+    },
+    {
+      "word": "in",
+      "start": 6.92,
+      "end": 7.02,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 7.02,
+      "end": 7.06,
+      "match": "exact"
+    },
+    {
+      "word": "next",
+      "start": 7.06,
+      "end": 7.22,
+      "match": "exact"
+    },
+    {
+      "word": "one.",
+      "start": 7.22,
+      "end": 7.4,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "If",
+      "start": 0.0,
+      "end": 0.28
+    },
+    {
+      "word": "this",
+      "start": 0.28,
+      "end": 0.38
+    },
+    {
+      "word": "helped",
+      "start": 0.38,
+      "end": 0.6
+    },
+    {
+      "word": "you",
+      "start": 0.6,
+      "end": 0.68
+    },
+    {
+      "word": "understand",
+      "start": 0.68,
+      "end": 0.98
+    },
+    {
+      "word": "local",
+      "start": 0.98,
+      "end": 1.3
+    },
+    {
+      "word": "models,",
+      "start": 1.3,
+      "end": 1.68
+    },
+    {
+      "word": "hit",
+      "start": 1.88,
+      "end": 2.06
+    },
+    {
+      "word": "like,",
+      "start": 2.06,
+      "end": 2.32
+    },
+    {
+      "word": "subscribe",
+      "start": 2.48,
+      "end": 2.8
+    },
+    {
+      "word": "to",
+      "start": 2.8,
+      "end": 3.08
+    },
+    {
+      "word": "Spokeo",
+      "start": 3.08,
+      "end": 3.42
+    },
+    {
+      "word": "Studio,",
+      "start": 3.42,
+      "end": 3.6
+    },
+    {
+      "word": "and",
+      "start": 3.9,
+      "end": 4.24
+    },
+    {
+      "word": "leave",
+      "start": 4.24,
+      "end": 4.38
+    },
+    {
+      "word": "a",
+      "start": 4.38,
+      "end": 4.48
+    },
+    {
+      "word": "comment",
+      "start": 4.48,
+      "end": 4.7
+    },
+    {
+      "word": "below.",
+      "start": 4.7,
+      "end": 4.96
+    },
+    {
+      "word": "Thanks",
+      "start": 5.48,
+      "end": 5.9
+    },
+    {
+      "word": "for",
+      "start": 5.9,
+      "end": 6.02
+    },
+    {
+      "word": "watching,",
+      "start": 6.02,
+      "end": 6.34
+    },
+    {
+      "word": "and",
+      "start": 6.44,
+      "end": 6.72
+    },
+    {
+      "word": "see",
+      "start": 6.72,
+      "end": 6.82
+    },
+    {
+      "word": "you",
+      "start": 6.82,
+      "end": 6.92
+    },
+    {
+      "word": "in",
+      "start": 6.92,
+      "end": 7.02
+    },
+    {
+      "word": "the",
+      "start": 7.02,
+      "end": 7.06
+    },
+    {
+      "word": "next",
+      "start": 7.06,
+      "end": 7.22
+    },
+    {
+      "word": "one.",
+      "start": 7.22,
+      "end": 7.4
+    }
+  ]
+}

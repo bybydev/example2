@@ -1,0 +1,714 @@
+{
+  "audio": "002.so-why-does.mp3",
+  "paragraph": 2,
+  "text": "So why does a two billion parameter model need eight gigabytes? Because a local model is never just a pile of weights. It is three budgets on your own hardware. Compression sets the file size. Memory holds the weights and the growing context. And bandwidth decides how many words come out per second. Read those three budgets, and local models stop being guesswork.",
+  "transcript": "So why does a 2 billion parameter model need 8 gigabytes? Because a local model is never just a pile of weights. It is three budgets on your own hardware. Compression sets the file size. Memory holds the weights and the growing context. And bandwidth decides how many words come out per second. Read those three budgets and local models stop being guesswork.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 0
+    }
+  ],
+  "duration": 17.64,
+  "failed_words": 0,
+  "failures": [],
+  "extra_heard": [],
+  "words": [
+    {
+      "word": "So",
+      "start": 0.0,
+      "end": 0.28,
+      "match": "exact"
+    },
+    {
+      "word": "why",
+      "start": 0.28,
+      "end": 0.38,
+      "match": "exact"
+    },
+    {
+      "word": "does",
+      "start": 0.38,
+      "end": 0.54,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 0.54,
+      "end": 0.66,
+      "match": "exact"
+    },
+    {
+      "word": "two",
+      "start": 0.66,
+      "end": 0.76,
+      "match": "exact"
+    },
+    {
+      "word": "billion",
+      "start": 0.76,
+      "end": 0.96,
+      "match": "exact"
+    },
+    {
+      "word": "parameter",
+      "start": 0.96,
+      "end": 1.22,
+      "match": "exact"
+    },
+    {
+      "word": "model",
+      "start": 1.22,
+      "end": 1.56,
+      "match": "exact"
+    },
+    {
+      "word": "need",
+      "start": 1.56,
+      "end": 1.9,
+      "match": "exact"
+    },
+    {
+      "word": "eight",
+      "start": 1.9,
+      "end": 2.08,
+      "match": "exact"
+    },
+    {
+      "word": "gigabytes?",
+      "start": 2.08,
+      "end": 2.36,
+      "match": "exact"
+    },
+    {
+      "word": "Because",
+      "start": 2.86,
+      "end": 3.3,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 3.3,
+      "end": 3.42,
+      "match": "exact"
+    },
+    {
+      "word": "local",
+      "start": 3.42,
+      "end": 3.64,
+      "match": "exact"
+    },
+    {
+      "word": "model",
+      "start": 3.64,
+      "end": 3.9,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 3.9,
+      "end": 4.16,
+      "match": "exact"
+    },
+    {
+      "word": "never",
+      "start": 4.16,
+      "end": 4.36,
+      "match": "exact"
+    },
+    {
+      "word": "just",
+      "start": 4.36,
+      "end": 4.58,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 4.58,
+      "end": 4.7,
+      "match": "exact"
+    },
+    {
+      "word": "pile",
+      "start": 4.7,
+      "end": 4.9,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 4.9,
+      "end": 5.06,
+      "match": "exact"
+    },
+    {
+      "word": "weights.",
+      "start": 5.06,
+      "end": 5.28,
+      "match": "exact"
+    },
+    {
+      "word": "It",
+      "start": 5.5,
+      "end": 5.78,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 5.78,
+      "end": 5.88,
+      "match": "exact"
+    },
+    {
+      "word": "three",
+      "start": 5.88,
+      "end": 6.04,
+      "match": "exact"
+    },
+    {
+      "word": "budgets",
+      "start": 6.04,
+      "end": 6.34,
+      "match": "exact"
+    },
+    {
+      "word": "on",
+      "start": 6.34,
+      "end": 6.54,
+      "match": "exact"
+    },
+    {
+      "word": "your",
+      "start": 6.54,
+      "end": 6.66,
+      "match": "exact"
+    },
+    {
+      "word": "own",
+      "start": 6.66,
+      "end": 6.82,
+      "match": "exact"
+    },
+    {
+      "word": "hardware.",
+      "start": 6.82,
+      "end": 7.12,
+      "match": "exact"
+    },
+    {
+      "word": "Compression",
+      "start": 7.5,
+      "end": 7.94,
+      "match": "exact"
+    },
+    {
+      "word": "sets",
+      "start": 7.94,
+      "end": 8.12,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 8.12,
+      "end": 8.34,
+      "match": "exact"
+    },
+    {
+      "word": "file",
+      "start": 8.34,
+      "end": 8.54,
+      "match": "exact"
+    },
+    {
+      "word": "size.",
+      "start": 8.54,
+      "end": 8.78,
+      "match": "exact"
+    },
+    {
+      "word": "Memory",
+      "start": 9.08,
+      "end": 9.48,
+      "match": "exact"
+    },
+    {
+      "word": "holds",
+      "start": 9.48,
+      "end": 9.78,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 9.78,
+      "end": 9.98,
+      "match": "exact"
+    },
+    {
+      "word": "weights",
+      "start": 9.98,
+      "end": 10.2,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 10.2,
+      "end": 10.36,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 10.36,
+      "end": 10.46,
+      "match": "exact"
+    },
+    {
+      "word": "growing",
+      "start": 10.46,
+      "end": 10.66,
+      "match": "exact"
+    },
+    {
+      "word": "context.",
+      "start": 10.66,
+      "end": 11.06,
+      "match": "exact"
+    },
+    {
+      "word": "And",
+      "start": 11.4,
+      "end": 11.78,
+      "match": "exact"
+    },
+    {
+      "word": "bandwidth",
+      "start": 11.78,
+      "end": 12.06,
+      "match": "exact"
+    },
+    {
+      "word": "decides",
+      "start": 12.06,
+      "end": 12.44,
+      "match": "exact"
+    },
+    {
+      "word": "how",
+      "start": 12.44,
+      "end": 12.78,
+      "match": "exact"
+    },
+    {
+      "word": "many",
+      "start": 12.78,
+      "end": 12.94,
+      "match": "exact"
+    },
+    {
+      "word": "words",
+      "start": 12.94,
+      "end": 13.2,
+      "match": "exact"
+    },
+    {
+      "word": "come",
+      "start": 13.2,
+      "end": 13.4,
+      "match": "exact"
+    },
+    {
+      "word": "out",
+      "start": 13.4,
+      "end": 13.58,
+      "match": "exact"
+    },
+    {
+      "word": "per",
+      "start": 13.58,
+      "end": 13.72,
+      "match": "exact"
+    },
+    {
+      "word": "second.",
+      "start": 13.72,
+      "end": 14.02,
+      "match": "exact"
+    },
+    {
+      "word": "Read",
+      "start": 14.22,
+      "end": 14.62,
+      "match": "exact"
+    },
+    {
+      "word": "those",
+      "start": 14.62,
+      "end": 14.82,
+      "match": "exact"
+    },
+    {
+      "word": "three",
+      "start": 14.82,
+      "end": 15.04,
+      "match": "exact"
+    },
+    {
+      "word": "budgets,",
+      "start": 15.04,
+      "end": 15.36,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 15.36,
+      "end": 15.68,
+      "match": "exact"
+    },
+    {
+      "word": "local",
+      "start": 15.68,
+      "end": 15.82,
+      "match": "exact"
+    },
+    {
+      "word": "models",
+      "start": 15.82,
+      "end": 16.22,
+      "match": "exact"
+    },
+    {
+      "word": "stop",
+      "start": 16.22,
+      "end": 16.48,
+      "match": "exact"
+    },
+    {
+      "word": "being",
+      "start": 16.48,
+      "end": 16.7,
+      "match": "exact"
+    },
+    {
+      "word": "guesswork.",
+      "start": 16.7,
+      "end": 17.16,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "So",
+      "start": 0.0,
+      "end": 0.28
+    },
+    {
+      "word": "why",
+      "start": 0.28,
+      "end": 0.38
+    },
+    {
+      "word": "does",
+      "start": 0.38,
+      "end": 0.54
+    },
+    {
+      "word": "a",
+      "start": 0.54,
+      "end": 0.66
+    },
+    {
+      "word": "2",
+      "start": 0.66,
+      "end": 0.76
+    },
+    {
+      "word": "billion",
+      "start": 0.76,
+      "end": 0.96
+    },
+    {
+      "word": "parameter",
+      "start": 0.96,
+      "end": 1.22
+    },
+    {
+      "word": "model",
+      "start": 1.22,
+      "end": 1.56
+    },
+    {
+      "word": "need",
+      "start": 1.56,
+      "end": 1.9
+    },
+    {
+      "word": "8",
+      "start": 1.9,
+      "end": 2.08
+    },
+    {
+      "word": "gigabytes?",
+      "start": 2.08,
+      "end": 2.36
+    },
+    {
+      "word": "Because",
+      "start": 2.86,
+      "end": 3.3
+    },
+    {
+      "word": "a",
+      "start": 3.3,
+      "end": 3.42
+    },
+    {
+      "word": "local",
+      "start": 3.42,
+      "end": 3.64
+    },
+    {
+      "word": "model",
+      "start": 3.64,
+      "end": 3.9
+    },
+    {
+      "word": "is",
+      "start": 3.9,
+      "end": 4.16
+    },
+    {
+      "word": "never",
+      "start": 4.16,
+      "end": 4.36
+    },
+    {
+      "word": "just",
+      "start": 4.36,
+      "end": 4.58
+    },
+    {
+      "word": "a",
+      "start": 4.58,
+      "end": 4.7
+    },
+    {
+      "word": "pile",
+      "start": 4.7,
+      "end": 4.9
+    },
+    {
+      "word": "of",
+      "start": 4.9,
+      "end": 5.06
+    },
+    {
+      "word": "weights.",
+      "start": 5.06,
+      "end": 5.28
+    },
+    {
+      "word": "It",
+      "start": 5.5,
+      "end": 5.78
+    },
+    {
+      "word": "is",
+      "start": 5.78,
+      "end": 5.88
+    },
+    {
+      "word": "three",
+      "start": 5.88,
+      "end": 6.04
+    },
+    {
+      "word": "budgets",
+      "start": 6.04,
+      "end": 6.34
+    },
+    {
+      "word": "on",
+      "start": 6.34,
+      "end": 6.54
+    },
+    {
+      "word": "your",
+      "start": 6.54,
+      "end": 6.66
+    },
+    {
+      "word": "own",
+      "start": 6.66,
+      "end": 6.82
+    },
+    {
+      "word": "hardware.",
+      "start": 6.82,
+      "end": 7.12
+    },
+    {
+      "word": "Compression",
+      "start": 7.5,
+      "end": 7.94
+    },
+    {
+      "word": "sets",
+      "start": 7.94,
+      "end": 8.12
+    },
+    {
+      "word": "the",
+      "start": 8.12,
+      "end": 8.34
+    },
+    {
+      "word": "file",
+      "start": 8.34,
+      "end": 8.54
+    },
+    {
+      "word": "size.",
+      "start": 8.54,
+      "end": 8.78
+    },
+    {
+      "word": "Memory",
+      "start": 9.08,
+      "end": 9.48
+    },
+    {
+      "word": "holds",
+      "start": 9.48,
+      "end": 9.78
+    },
+    {
+      "word": "the",
+      "start": 9.78,
+      "end": 9.98
+    },
+    {
+      "word": "weights",
+      "start": 9.98,
+      "end": 10.2
+    },
+    {
+      "word": "and",
+      "start": 10.2,
+      "end": 10.36
+    },
+    {
+      "word": "the",
+      "start": 10.36,
+      "end": 10.46
+    },
+    {
+      "word": "growing",
+      "start": 10.46,
+      "end": 10.66
+    },
+    {
+      "word": "context.",
+      "start": 10.66,
+      "end": 11.06
+    },
+    {
+      "word": "And",
+      "start": 11.4,
+      "end": 11.78
+    },
+    {
+      "word": "bandwidth",
+      "start": 11.78,
+      "end": 12.06
+    },
+    {
+      "word": "decides",
+      "start": 12.06,
+      "end": 12.44
+    },
+    {
+      "word": "how",
+      "start": 12.44,
+      "end": 12.78
+    },
+    {
+      "word": "many",
+      "start": 12.78,
+      "end": 12.94
+    },
+    {
+      "word": "words",
+      "start": 12.94,
+      "end": 13.2
+    },
+    {
+      "word": "come",
+      "start": 13.2,
+      "end": 13.4
+    },
+    {
+      "word": "out",
+      "start": 13.4,
+      "end": 13.58
+    },
+    {
+      "word": "per",
+      "start": 13.58,
+      "end": 13.72
+    },
+    {
+      "word": "second.",
+      "start": 13.72,
+      "end": 14.02
+    },
+    {
+      "word": "Read",
+      "start": 14.22,
+      "end": 14.62
+    },
+    {
+      "word": "those",
+      "start": 14.62,
+      "end": 14.82
+    },
+    {
+      "word": "three",
+      "start": 14.82,
+      "end": 15.04
+    },
+    {
+      "word": "budgets",
+      "start": 15.04,
+      "end": 15.36
+    },
+    {
+      "word": "and",
+      "start": 15.36,
+      "end": 15.68
+    },
+    {
+      "word": "local",
+      "start": 15.68,
+      "end": 15.82
+    },
+    {
+      "word": "models",
+      "start": 15.82,
+      "end": 16.22
+    },
+    {
+      "word": "stop",
+      "start": 16.22,
+      "end": 16.48
+    },
+    {
+      "word": "being",
+      "start": 16.48,
+      "end": 16.7
+    },
+    {
+      "word": "guesswork.",
+      "start": 16.7,
+      "end": 17.16
+    }
+  ]
+}

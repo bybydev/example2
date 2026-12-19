@@ -1,0 +1,613 @@
+{
+  "audio": "003.first-what-does.mp3",
+  "paragraph": 3,
+  "text": "First, what does local actually mean? It means the model weights live on your machine, and the work happens on your own chip. Nothing leaves your laptop unless you send it. That brings real benefits. Your documents stay private, the model keeps working offline, and there is no meter running for every token.",
+  "transcript": "First, what does local actually mean? It means the model waits live on your machine, and the work happens on your own chip. Nothing leaves your laptop unless you send it. That brings real benefits. Your documents stay private, the model keeps working offline, and there is no meter running for every token.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 1
+    }
+  ],
+  "duration": 16.28,
+  "failed_words": 1,
+  "failures": [
+    {
+      "index": 10,
+      "word": "weights",
+      "match": "approx",
+      "heard": "waits",
+      "start": 3.5
+    }
+  ],
+  "extra_heard": [],
+  "words": [
+    {
+      "word": "First,",
+      "start": 0.0,
+      "end": 0.4,
+      "match": "exact"
+    },
+    {
+      "word": "what",
+      "start": 0.54,
+      "end": 0.78,
+      "match": "exact"
+    },
+    {
+      "word": "does",
+      "start": 0.78,
+      "end": 0.96,
+      "match": "exact"
+    },
+    {
+      "word": "local",
+      "start": 0.96,
+      "end": 1.24,
+      "match": "exact"
+    },
+    {
+      "word": "actually",
+      "start": 1.24,
+      "end": 1.52,
+      "match": "exact"
+    },
+    {
+      "word": "mean?",
+      "start": 1.52,
+      "end": 1.92,
+      "match": "exact"
+    },
+    {
+      "word": "It",
+      "start": 2.36,
+      "end": 2.84,
+      "match": "exact"
+    },
+    {
+      "word": "means",
+      "start": 2.84,
+      "end": 3.06,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 3.06,
+      "end": 3.26,
+      "match": "exact"
+    },
+    {
+      "word": "model",
+      "start": 3.26,
+      "end": 3.5,
+      "match": "exact"
+    },
+    {
+      "word": "weights",
+      "start": 3.5,
+      "end": 3.7,
+      "match": "approx",
+      "heard": "waits"
+    },
+    {
+      "word": "live",
+      "start": 3.7,
+      "end": 3.96,
+      "match": "exact"
+    },
+    {
+      "word": "on",
+      "start": 3.96,
+      "end": 4.24,
+      "match": "exact"
+    },
+    {
+      "word": "your",
+      "start": 4.24,
+      "end": 4.36,
+      "match": "exact"
+    },
+    {
+      "word": "machine,",
+      "start": 4.36,
+      "end": 4.66,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 4.84,
+      "end": 5.16,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 5.16,
+      "end": 5.24,
+      "match": "exact"
+    },
+    {
+      "word": "work",
+      "start": 5.24,
+      "end": 5.4,
+      "match": "exact"
+    },
+    {
+      "word": "happens",
+      "start": 5.4,
+      "end": 5.74,
+      "match": "exact"
+    },
+    {
+      "word": "on",
+      "start": 5.74,
+      "end": 5.9,
+      "match": "exact"
+    },
+    {
+      "word": "your",
+      "start": 5.9,
+      "end": 6.04,
+      "match": "exact"
+    },
+    {
+      "word": "own",
+      "start": 6.04,
+      "end": 6.22,
+      "match": "exact"
+    },
+    {
+      "word": "chip.",
+      "start": 6.22,
+      "end": 6.48,
+      "match": "exact"
+    },
+    {
+      "word": "Nothing",
+      "start": 6.78,
+      "end": 7.26,
+      "match": "exact"
+    },
+    {
+      "word": "leaves",
+      "start": 7.26,
+      "end": 7.52,
+      "match": "exact"
+    },
+    {
+      "word": "your",
+      "start": 7.52,
+      "end": 7.68,
+      "match": "exact"
+    },
+    {
+      "word": "laptop",
+      "start": 7.68,
+      "end": 7.98,
+      "match": "exact"
+    },
+    {
+      "word": "unless",
+      "start": 7.98,
+      "end": 8.28,
+      "match": "exact"
+    },
+    {
+      "word": "you",
+      "start": 8.28,
+      "end": 8.48,
+      "match": "exact"
+    },
+    {
+      "word": "send",
+      "start": 8.48,
+      "end": 8.7,
+      "match": "exact"
+    },
+    {
+      "word": "it.",
+      "start": 8.7,
+      "end": 8.86,
+      "match": "exact"
+    },
+    {
+      "word": "That",
+      "start": 8.98,
+      "end": 9.44,
+      "match": "exact"
+    },
+    {
+      "word": "brings",
+      "start": 9.44,
+      "end": 9.62,
+      "match": "exact"
+    },
+    {
+      "word": "real",
+      "start": 9.62,
+      "end": 9.88,
+      "match": "exact"
+    },
+    {
+      "word": "benefits.",
+      "start": 9.88,
+      "end": 10.24,
+      "match": "exact"
+    },
+    {
+      "word": "Your",
+      "start": 10.6,
+      "end": 11.06,
+      "match": "exact"
+    },
+    {
+      "word": "documents",
+      "start": 11.06,
+      "end": 11.44,
+      "match": "exact"
+    },
+    {
+      "word": "stay",
+      "start": 11.44,
+      "end": 11.7,
+      "match": "exact"
+    },
+    {
+      "word": "private,",
+      "start": 11.7,
+      "end": 12.08,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 12.24,
+      "end": 12.54,
+      "match": "exact"
+    },
+    {
+      "word": "model",
+      "start": 12.54,
+      "end": 12.78,
+      "match": "exact"
+    },
+    {
+      "word": "keeps",
+      "start": 12.78,
+      "end": 12.94,
+      "match": "exact"
+    },
+    {
+      "word": "working",
+      "start": 12.94,
+      "end": 13.24,
+      "match": "exact"
+    },
+    {
+      "word": "offline,",
+      "start": 13.24,
+      "end": 13.6,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 13.88,
+      "end": 14.12,
+      "match": "exact"
+    },
+    {
+      "word": "there",
+      "start": 14.12,
+      "end": 14.22,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 14.22,
+      "end": 14.32,
+      "match": "exact"
+    },
+    {
+      "word": "no",
+      "start": 14.32,
+      "end": 14.5,
+      "match": "exact"
+    },
+    {
+      "word": "meter",
+      "start": 14.5,
+      "end": 14.72,
+      "match": "exact"
+    },
+    {
+      "word": "running",
+      "start": 14.72,
+      "end": 14.94,
+      "match": "exact"
+    },
+    {
+      "word": "for",
+      "start": 14.94,
+      "end": 15.2,
+      "match": "exact"
+    },
+    {
+      "word": "every",
+      "start": 15.2,
+      "end": 15.4,
+      "match": "exact"
+    },
+    {
+      "word": "token.",
+      "start": 15.4,
+      "end": 15.64,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "First,",
+      "start": 0.0,
+      "end": 0.4
+    },
+    {
+      "word": "what",
+      "start": 0.54,
+      "end": 0.78
+    },
+    {
+      "word": "does",
+      "start": 0.78,
+      "end": 0.96
+    },
+    {
+      "word": "local",
+      "start": 0.96,
+      "end": 1.24
+    },
+    {
+      "word": "actually",
+      "start": 1.24,
+      "end": 1.52
+    },
+    {
+      "word": "mean?",
+      "start": 1.52,
+      "end": 1.92
+    },
+    {
+      "word": "It",
+      "start": 2.36,
+      "end": 2.84
+    },
+    {
+      "word": "means",
+      "start": 2.84,
+      "end": 3.06
+    },
+    {
+      "word": "the",
+      "start": 3.06,
+      "end": 3.26
+    },
+    {
+      "word": "model",
+      "start": 3.26,
+      "end": 3.5
+    },
+    {
+      "word": "waits",
+      "start": 3.5,
+      "end": 3.7
+    },
+    {
+      "word": "live",
+      "start": 3.7,
+      "end": 3.96
+    },
+    {
+      "word": "on",
+      "start": 3.96,
+      "end": 4.24
+    },
+    {
+      "word": "your",
+      "start": 4.24,
+      "end": 4.36
+    },
+    {
+      "word": "machine,",
+      "start": 4.36,
+      "end": 4.66
+    },
+    {
+      "word": "and",
+      "start": 4.84,
+      "end": 5.16
+    },
+    {
+      "word": "the",
+      "start": 5.16,
+      "end": 5.24
+    },
+    {
+      "word": "work",
+      "start": 5.24,
+      "end": 5.4
+    },
+    {
+      "word": "happens",
+      "start": 5.4,
+      "end": 5.74
+    },
+    {
+      "word": "on",
+      "start": 5.74,
+      "end": 5.9
+    },
+    {
+      "word": "your",
+      "start": 5.9,
+      "end": 6.04
+    },
+    {
+      "word": "own",
+      "start": 6.04,
+      "end": 6.22
+    },
+    {
+      "word": "chip.",
+      "start": 6.22,
+      "end": 6.48
+    },
+    {
+      "word": "Nothing",
+      "start": 6.78,
+      "end": 7.26
+    },
+    {
+      "word": "leaves",
+      "start": 7.26,
+      "end": 7.52
+    },
+    {
+      "word": "your",
+      "start": 7.52,
+      "end": 7.68
+    },
+    {
+      "word": "laptop",
+      "start": 7.68,
+      "end": 7.98
+    },
+    {
+      "word": "unless",
+      "start": 7.98,
+      "end": 8.28
+    },
+    {
+      "word": "you",
+      "start": 8.28,
+      "end": 8.48
+    },
+    {
+      "word": "send",
+      "start": 8.48,
+      "end": 8.7
+    },
+    {
+      "word": "it.",
+      "start": 8.7,
+      "end": 8.86
+    },
+    {
+      "word": "That",
+      "start": 8.98,
+      "end": 9.44
+    },
+    {
+      "word": "brings",
+      "start": 9.44,
+      "end": 9.62
+    },
+    {
+      "word": "real",
+      "start": 9.62,
+      "end": 9.88
+    },
+    {
+      "word": "benefits.",
+      "start": 9.88,
+      "end": 10.24
+    },
+    {
+      "word": "Your",
+      "start": 10.6,
+      "end": 11.06
+    },
+    {
+      "word": "documents",
+      "start": 11.06,
+      "end": 11.44
+    },
+    {
+      "word": "stay",
+      "start": 11.44,
+      "end": 11.7
+    },
+    {
+      "word": "private,",
+      "start": 11.7,
+      "end": 12.08
+    },
+    {
+      "word": "the",
+      "start": 12.24,
+      "end": 12.54
+    },
+    {
+      "word": "model",
+      "start": 12.54,
+      "end": 12.78
+    },
+    {
+      "word": "keeps",
+      "start": 12.78,
+      "end": 12.94
+    },
+    {
+      "word": "working",
+      "start": 12.94,
+      "end": 13.24
+    },
+    {
+      "word": "offline,",
+      "start": 13.24,
+      "end": 13.6
+    },
+    {
+      "word": "and",
+      "start": 13.88,
+      "end": 14.12
+    },
+    {
+      "word": "there",
+      "start": 14.12,
+      "end": 14.22
+    },
+    {
+      "word": "is",
+      "start": 14.22,
+      "end": 14.32
+    },
+    {
+      "word": "no",
+      "start": 14.32,
+      "end": 14.5
+    },
+    {
+      "word": "meter",
+      "start": 14.5,
+      "end": 14.72
+    },
+    {
+      "word": "running",
+      "start": 14.72,
+      "end": 14.94
+    },
+    {
+      "word": "for",
+      "start": 14.94,
+      "end": 15.2
+    },
+    {
+      "word": "every",
+      "start": 15.2,
+      "end": 15.4
+    },
+    {
+      "word": "token.",
+      "start": 15.4,
+      "end": 15.64
+    }
+  ]
+}
