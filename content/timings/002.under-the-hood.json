@@ -1,0 +1,1011 @@
+{
+  "audio": "002.under-the-hood.mp3",
+  "paragraph": 2,
+  "text": "Under the hood, a language model is doing one thing, predicting the next token from a probability distribution. Nothing in that objective says the output must be JSON, or that a field named price must be a number. A prompt is a soft constraint. It nudges the distribution, but every token stays available. That is why the same prompt can work in testing and fail in production. The model is not ignoring you. It is sampling from everything it knows, and your format is only one signal in the context.",
+  "transcript": "Under the hood, a language model is doing one thing, predicting the next token from a probability distribution. Nothing in that objective says the output must be JSON, or that a field named price must be a number. A prompt is a soft constraint. It nudges the distribution, but every token stays available. That is why the same prompt can work in testing and fail in production. The model is not ignoring you. It is sampling from everything it knows, and your format is only one signal in the context.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 0
+    }
+  ],
+  "duration": 24.88,
+  "failed_words": 0,
+  "failures": [],
+  "extra_heard": [],
+  "words": [
+    {
+      "word": "Under",
+      "start": 0.0,
+      "end": 0.36,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 0.36,
+      "end": 0.46,
+      "match": "exact"
+    },
+    {
+      "word": "hood,",
+      "start": 0.46,
+      "end": 0.72,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 0.78,
+      "end": 0.96,
+      "match": "exact"
+    },
+    {
+      "word": "language",
+      "start": 0.96,
+      "end": 1.26,
+      "match": "exact"
+    },
+    {
+      "word": "model",
+      "start": 1.26,
+      "end": 1.48,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 1.48,
+      "end": 1.72,
+      "match": "exact"
+    },
+    {
+      "word": "doing",
+      "start": 1.72,
+      "end": 1.88,
+      "match": "exact"
+    },
+    {
+      "word": "one",
+      "start": 1.88,
+      "end": 2.12,
+      "match": "exact"
+    },
+    {
+      "word": "thing,",
+      "start": 2.12,
+      "end": 2.44,
+      "match": "exact"
+    },
+    {
+      "word": "predicting",
+      "start": 2.52,
+      "end": 2.88,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 2.88,
+      "end": 3.1,
+      "match": "exact"
+    },
+    {
+      "word": "next",
+      "start": 3.1,
+      "end": 3.24,
+      "match": "exact"
+    },
+    {
+      "word": "token",
+      "start": 3.24,
+      "end": 3.56,
+      "match": "exact"
+    },
+    {
+      "word": "from",
+      "start": 3.56,
+      "end": 3.8,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 3.8,
+      "end": 3.9,
+      "match": "exact"
+    },
+    {
+      "word": "probability",
+      "start": 3.9,
+      "end": 4.2,
+      "match": "exact"
+    },
+    {
+      "word": "distribution.",
+      "start": 4.2,
+      "end": 4.7,
+      "match": "exact"
+    },
+    {
+      "word": "Nothing",
+      "start": 5.32,
+      "end": 5.8,
+      "match": "exact"
+    },
+    {
+      "word": "in",
+      "start": 5.8,
+      "end": 5.98,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 5.98,
+      "end": 6.08,
+      "match": "exact"
+    },
+    {
+      "word": "objective",
+      "start": 6.08,
+      "end": 6.42,
+      "match": "exact"
+    },
+    {
+      "word": "says",
+      "start": 6.42,
+      "end": 6.74,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 6.74,
+      "end": 6.92,
+      "match": "exact"
+    },
+    {
+      "word": "output",
+      "start": 6.92,
+      "end": 7.22,
+      "match": "exact"
+    },
+    {
+      "word": "must",
+      "start": 7.22,
+      "end": 7.44,
+      "match": "exact"
+    },
+    {
+      "word": "be",
+      "start": 7.44,
+      "end": 7.66,
+      "match": "exact"
+    },
+    {
+      "word": "JSON,",
+      "start": 7.66,
+      "end": 7.96,
+      "match": "exact"
+    },
+    {
+      "word": "or",
+      "start": 8.22,
+      "end": 8.62,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 8.62,
+      "end": 8.68,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 8.68,
+      "end": 8.8,
+      "match": "exact"
+    },
+    {
+      "word": "field",
+      "start": 8.8,
+      "end": 9.02,
+      "match": "exact"
+    },
+    {
+      "word": "named",
+      "start": 9.02,
+      "end": 9.26,
+      "match": "exact"
+    },
+    {
+      "word": "price",
+      "start": 9.26,
+      "end": 9.58,
+      "match": "exact"
+    },
+    {
+      "word": "must",
+      "start": 9.58,
+      "end": 9.96,
+      "match": "exact"
+    },
+    {
+      "word": "be",
+      "start": 9.96,
+      "end": 10.14,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 10.14,
+      "end": 10.2,
+      "match": "exact"
+    },
+    {
+      "word": "number.",
+      "start": 10.2,
+      "end": 10.4,
+      "match": "exact"
+    },
+    {
+      "word": "A",
+      "start": 10.64,
+      "end": 11.12,
+      "match": "exact"
+    },
+    {
+      "word": "prompt",
+      "start": 11.12,
+      "end": 11.44,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 11.44,
+      "end": 11.66,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 11.66,
+      "end": 11.76,
+      "match": "exact"
+    },
+    {
+      "word": "soft",
+      "start": 11.76,
+      "end": 12.0,
+      "match": "exact"
+    },
+    {
+      "word": "constraint.",
+      "start": 12.0,
+      "end": 12.42,
+      "match": "exact"
+    },
+    {
+      "word": "It",
+      "start": 12.62,
+      "end": 13.04,
+      "match": "exact"
+    },
+    {
+      "word": "nudges",
+      "start": 13.04,
+      "end": 13.44,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 13.44,
+      "end": 13.5,
+      "match": "exact"
+    },
+    {
+      "word": "distribution,",
+      "start": 13.5,
+      "end": 13.86,
+      "match": "exact"
+    },
+    {
+      "word": "but",
+      "start": 14.18,
+      "end": 14.34,
+      "match": "exact"
+    },
+    {
+      "word": "every",
+      "start": 14.34,
+      "end": 14.56,
+      "match": "exact"
+    },
+    {
+      "word": "token",
+      "start": 14.56,
+      "end": 14.86,
+      "match": "exact"
+    },
+    {
+      "word": "stays",
+      "start": 14.86,
+      "end": 15.12,
+      "match": "exact"
+    },
+    {
+      "word": "available.",
+      "start": 15.12,
+      "end": 15.48,
+      "match": "exact"
+    },
+    {
+      "word": "That",
+      "start": 15.84,
+      "end": 16.32,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 16.32,
+      "end": 16.42,
+      "match": "exact"
+    },
+    {
+      "word": "why",
+      "start": 16.42,
+      "end": 16.52,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 16.52,
+      "end": 16.66,
+      "match": "exact"
+    },
+    {
+      "word": "same",
+      "start": 16.66,
+      "end": 16.86,
+      "match": "exact"
+    },
+    {
+      "word": "prompt",
+      "start": 16.86,
+      "end": 17.18,
+      "match": "exact"
+    },
+    {
+      "word": "can",
+      "start": 17.18,
+      "end": 17.34,
+      "match": "exact"
+    },
+    {
+      "word": "work",
+      "start": 17.34,
+      "end": 17.52,
+      "match": "exact"
+    },
+    {
+      "word": "in",
+      "start": 17.52,
+      "end": 17.66,
+      "match": "exact"
+    },
+    {
+      "word": "testing",
+      "start": 17.66,
+      "end": 17.96,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 17.96,
+      "end": 18.22,
+      "match": "exact"
+    },
+    {
+      "word": "fail",
+      "start": 18.22,
+      "end": 18.5,
+      "match": "exact"
+    },
+    {
+      "word": "in",
+      "start": 18.5,
+      "end": 18.66,
+      "match": "exact"
+    },
+    {
+      "word": "production.",
+      "start": 18.66,
+      "end": 18.94,
+      "match": "exact"
+    },
+    {
+      "word": "The",
+      "start": 19.22,
+      "end": 19.48,
+      "match": "exact"
+    },
+    {
+      "word": "model",
+      "start": 19.48,
+      "end": 19.72,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 19.72,
+      "end": 19.84,
+      "match": "exact"
+    },
+    {
+      "word": "not",
+      "start": 19.84,
+      "end": 19.98,
+      "match": "exact"
+    },
+    {
+      "word": "ignoring",
+      "start": 19.98,
+      "end": 20.34,
+      "match": "exact"
+    },
+    {
+      "word": "you.",
+      "start": 20.34,
+      "end": 20.5,
+      "match": "exact"
+    },
+    {
+      "word": "It",
+      "start": 20.64,
+      "end": 20.92,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 20.92,
+      "end": 21.0,
+      "match": "exact"
+    },
+    {
+      "word": "sampling",
+      "start": 21.0,
+      "end": 21.32,
+      "match": "exact"
+    },
+    {
+      "word": "from",
+      "start": 21.32,
+      "end": 21.54,
+      "match": "exact"
+    },
+    {
+      "word": "everything",
+      "start": 21.54,
+      "end": 21.8,
+      "match": "exact"
+    },
+    {
+      "word": "it",
+      "start": 21.8,
+      "end": 22.0,
+      "match": "exact"
+    },
+    {
+      "word": "knows,",
+      "start": 22.0,
+      "end": 22.22,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 22.36,
+      "end": 22.62,
+      "match": "exact"
+    },
+    {
+      "word": "your",
+      "start": 22.62,
+      "end": 22.72,
+      "match": "exact"
+    },
+    {
+      "word": "format",
+      "start": 22.72,
+      "end": 23.02,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 23.02,
+      "end": 23.22,
+      "match": "exact"
+    },
+    {
+      "word": "only",
+      "start": 23.22,
+      "end": 23.36,
+      "match": "exact"
+    },
+    {
+      "word": "one",
+      "start": 23.36,
+      "end": 23.54,
+      "match": "exact"
+    },
+    {
+      "word": "signal",
+      "start": 23.54,
+      "end": 23.88,
+      "match": "exact"
+    },
+    {
+      "word": "in",
+      "start": 23.88,
+      "end": 24.04,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 24.04,
+      "end": 24.08,
+      "match": "exact"
+    },
+    {
+      "word": "context.",
+      "start": 24.08,
+      "end": 24.4,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "Under",
+      "start": 0.0,
+      "end": 0.36
+    },
+    {
+      "word": "the",
+      "start": 0.36,
+      "end": 0.46
+    },
+    {
+      "word": "hood,",
+      "start": 0.46,
+      "end": 0.72
+    },
+    {
+      "word": "a",
+      "start": 0.78,
+      "end": 0.96
+    },
+    {
+      "word": "language",
+      "start": 0.96,
+      "end": 1.26
+    },
+    {
+      "word": "model",
+      "start": 1.26,
+      "end": 1.48
+    },
+    {
+      "word": "is",
+      "start": 1.48,
+      "end": 1.72
+    },
+    {
+      "word": "doing",
+      "start": 1.72,
+      "end": 1.88
+    },
+    {
+      "word": "one",
+      "start": 1.88,
+      "end": 2.12
+    },
+    {
+      "word": "thing,",
+      "start": 2.12,
+      "end": 2.44
+    },
+    {
+      "word": "predicting",
+      "start": 2.52,
+      "end": 2.88
+    },
+    {
+      "word": "the",
+      "start": 2.88,
+      "end": 3.1
+    },
+    {
+      "word": "next",
+      "start": 3.1,
+      "end": 3.24
+    },
+    {
+      "word": "token",
+      "start": 3.24,
+      "end": 3.56
+    },
+    {
+      "word": "from",
+      "start": 3.56,
+      "end": 3.8
+    },
+    {
+      "word": "a",
+      "start": 3.8,
+      "end": 3.9
+    },
+    {
+      "word": "probability",
+      "start": 3.9,
+      "end": 4.2
+    },
+    {
+      "word": "distribution.",
+      "start": 4.2,
+      "end": 4.7
+    },
+    {
+      "word": "Nothing",
+      "start": 5.32,
+      "end": 5.8
+    },
+    {
+      "word": "in",
+      "start": 5.8,
+      "end": 5.98
+    },
+    {
+      "word": "that",
+      "start": 5.98,
+      "end": 6.08
+    },
+    {
+      "word": "objective",
+      "start": 6.08,
+      "end": 6.42
+    },
+    {
+      "word": "says",
+      "start": 6.42,
+      "end": 6.74
+    },
+    {
+      "word": "the",
+      "start": 6.74,
+      "end": 6.92
+    },
+    {
+      "word": "output",
+      "start": 6.92,
+      "end": 7.22
+    },
+    {
+      "word": "must",
+      "start": 7.22,
+      "end": 7.44
+    },
+    {
+      "word": "be",
+      "start": 7.44,
+      "end": 7.66
+    },
+    {
+      "word": "JSON,",
+      "start": 7.66,
+      "end": 7.96
+    },
+    {
+      "word": "or",
+      "start": 8.22,
+      "end": 8.62
+    },
+    {
+      "word": "that",
+      "start": 8.62,
+      "end": 8.68
+    },
+    {
+      "word": "a",
+      "start": 8.68,
+      "end": 8.8
+    },
+    {
+      "word": "field",
+      "start": 8.8,
+      "end": 9.02
+    },
+    {
+      "word": "named",
+      "start": 9.02,
+      "end": 9.26
+    },
+    {
+      "word": "price",
+      "start": 9.26,
+      "end": 9.58
+    },
+    {
+      "word": "must",
+      "start": 9.58,
+      "end": 9.96
+    },
+    {
+      "word": "be",
+      "start": 9.96,
+      "end": 10.14
+    },
+    {
+      "word": "a",
+      "start": 10.14,
+      "end": 10.2
+    },
+    {
+      "word": "number.",
+      "start": 10.2,
+      "end": 10.4
+    },
+    {
+      "word": "A",
+      "start": 10.64,
+      "end": 11.12
+    },
+    {
+      "word": "prompt",
+      "start": 11.12,
+      "end": 11.44
+    },
+    {
+      "word": "is",
+      "start": 11.44,
+      "end": 11.66
+    },
+    {
+      "word": "a",
+      "start": 11.66,
+      "end": 11.76
+    },
+    {
+      "word": "soft",
+      "start": 11.76,
+      "end": 12.0
+    },
+    {
+      "word": "constraint.",
+      "start": 12.0,
+      "end": 12.42
+    },
+    {
+      "word": "It",
+      "start": 12.62,
+      "end": 13.04
+    },
+    {
+      "word": "nudges",
+      "start": 13.04,
+      "end": 13.44
+    },
+    {
+      "word": "the",
+      "start": 13.44,
+      "end": 13.5
+    },
+    {
+      "word": "distribution,",
+      "start": 13.5,
+      "end": 13.86
+    },
+    {
+      "word": "but",
+      "start": 14.18,
+      "end": 14.34
+    },
+    {
+      "word": "every",
+      "start": 14.34,
+      "end": 14.56
+    },
+    {
+      "word": "token",
+      "start": 14.56,
+      "end": 14.86
+    },
+    {
+      "word": "stays",
+      "start": 14.86,
+      "end": 15.12
+    },
+    {
+      "word": "available.",
+      "start": 15.12,
+      "end": 15.48
+    },
+    {
+      "word": "That",
+      "start": 15.84,
+      "end": 16.32
+    },
+    {
+      "word": "is",
+      "start": 16.32,
+      "end": 16.42
+    },
+    {
+      "word": "why",
+      "start": 16.42,
+      "end": 16.52
+    },
+    {
+      "word": "the",
+      "start": 16.52,
+      "end": 16.66
+    },
+    {
+      "word": "same",
+      "start": 16.66,
+      "end": 16.86
+    },
+    {
+      "word": "prompt",
+      "start": 16.86,
+      "end": 17.18
+    },
+    {
+      "word": "can",
+      "start": 17.18,
+      "end": 17.34
+    },
+    {
+      "word": "work",
+      "start": 17.34,
+      "end": 17.52
+    },
+    {
+      "word": "in",
+      "start": 17.52,
+      "end": 17.66
+    },
+    {
+      "word": "testing",
+      "start": 17.66,
+      "end": 17.96
+    },
+    {
+      "word": "and",
+      "start": 17.96,
+      "end": 18.22
+    },
+    {
+      "word": "fail",
+      "start": 18.22,
+      "end": 18.5
+    },
+    {
+      "word": "in",
+      "start": 18.5,
+      "end": 18.66
+    },
+    {
+      "word": "production.",
+      "start": 18.66,
+      "end": 18.94
+    },
+    {
+      "word": "The",
+      "start": 19.22,
+      "end": 19.48
+    },
+    {
+      "word": "model",
+      "start": 19.48,
+      "end": 19.72
+    },
+    {
+      "word": "is",
+      "start": 19.72,
+      "end": 19.84
+    },
+    {
+      "word": "not",
+      "start": 19.84,
+      "end": 19.98
+    },
+    {
+      "word": "ignoring",
+      "start": 19.98,
+      "end": 20.34
+    },
+    {
+      "word": "you.",
+      "start": 20.34,
+      "end": 20.5
+    },
+    {
+      "word": "It",
+      "start": 20.64,
+      "end": 20.92
+    },
+    {
+      "word": "is",
+      "start": 20.92,
+      "end": 21.0
+    },
+    {
+      "word": "sampling",
+      "start": 21.0,
+      "end": 21.32
+    },
+    {
+      "word": "from",
+      "start": 21.32,
+      "end": 21.54
+    },
+    {
+      "word": "everything",
+      "start": 21.54,
+      "end": 21.8
+    },
+    {
+      "word": "it",
+      "start": 21.8,
+      "end": 22.0
+    },
+    {
+      "word": "knows,",
+      "start": 22.0,
+      "end": 22.22
+    },
+    {
+      "word": "and",
+      "start": 22.36,
+      "end": 22.62
+    },
+    {
+      "word": "your",
+      "start": 22.62,
+      "end": 22.72
+    },
+    {
+      "word": "format",
+      "start": 22.72,
+      "end": 23.02
+    },
+    {
+      "word": "is",
+      "start": 23.02,
+      "end": 23.22
+    },
+    {
+      "word": "only",
+      "start": 23.22,
+      "end": 23.36
+    },
+    {
+      "word": "one",
+      "start": 23.36,
+      "end": 23.54
+    },
+    {
+      "word": "signal",
+      "start": 23.54,
+      "end": 23.88
+    },
+    {
+      "word": "in",
+      "start": 23.88,
+      "end": 24.04
+    },
+    {
+      "word": "the",
+      "start": 24.04,
+      "end": 24.08
+    },
+    {
+      "word": "context.",
+      "start": 24.08,
+      "end": 24.4
+    }
+  ]
+}

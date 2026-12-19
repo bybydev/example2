@@ -5,43 +5,99 @@
   "fps": 30,
   "width": 1920,
   "height": 1080,
-  "totalFrames": 734,
-  "totalSeconds": 24.467,
+  "totalFrames": 12924,
+  "totalSeconds": 430.8,
   "chapters": [
     {
       "id": "01-hook",
       "compositionId": "Chapter01Hook",
       "title": "Hook",
       "startFrame": 0,
-      "durationInFrames": 210,
+      "durationInFrames": 800,
       "startSeconds": 0.0,
-      "durationSeconds": 7.0,
+      "durationSeconds": 26.667,
       "paragraphs": [
         1
       ]
     },
     {
-      "id": "02-main-point",
-      "compositionId": "Chapter02MainPoint",
-      "title": "Main Point",
-      "startFrame": 210,
-      "durationInFrames": 299,
-      "startSeconds": 7.0,
-      "durationSeconds": 9.967,
+      "id": "02-schema-gap",
+      "compositionId": "Chapter02SchemaGap",
+      "title": "The Schema Gap",
+      "startFrame": 800,
+      "durationInFrames": 2481,
+      "startSeconds": 26.667,
+      "durationSeconds": 82.7,
       "paragraphs": [
-        2
+        2,
+        3,
+        4
       ]
     },
     {
-      "id": "03-outro",
-      "compositionId": "Chapter03Outro",
-      "title": "Outro",
-      "startFrame": 509,
-      "durationInFrames": 225,
-      "startSeconds": 16.967,
-      "durationSeconds": 7.5,
+      "id": "03-grammar-mask",
+      "compositionId": "Chapter03GrammarMask",
+      "title": "Grammar & Mask",
+      "startFrame": 3281,
+      "durationInFrames": 2743,
+      "startSeconds": 109.367,
+      "durationSeconds": 91.433,
       "paragraphs": [
-        3
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": "04-guarantees-limits",
+      "compositionId": "Chapter04GuaranteesLimits",
+      "title": "Guarantees & Limits",
+      "startFrame": 6024,
+      "durationInFrames": 2943,
+      "startSeconds": 200.8,
+      "durationSeconds": 98.1,
+      "paragraphs": [
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "id": "05-production-playbook",
+      "compositionId": "Chapter05ProductionPlaybook",
+      "title": "Production Playbook",
+      "startFrame": 8967,
+      "durationInFrames": 2857,
+      "startSeconds": 298.9,
+      "durationSeconds": 95.233,
+      "paragraphs": [
+        11,
+        12,
+        13
+      ]
+    },
+    {
+      "id": "06-recap",
+      "compositionId": "Chapter06Recap",
+      "title": "Recap",
+      "startFrame": 11824,
+      "durationInFrames": 800,
+      "startSeconds": 394.133,
+      "durationSeconds": 26.667,
+      "paragraphs": [
+        14
+      ]
+    },
+    {
+      "id": "07-outro",
+      "compositionId": "Chapter07Outro",
+      "title": "Outro",
+      "startFrame": 12624,
+      "durationInFrames": 300,
+      "startSeconds": 420.8,
+      "durationSeconds": 10.0,
+      "paragraphs": [
+        15
       ]
     }
   ],
@@ -50,99 +106,1818 @@
       "paragraph": 1,
       "chapterId": "01-hook",
       "startFrame": 0,
-      "durationInFrames": 162,
+      "durationInFrames": 752,
       "leadFrames": 15,
-      "voiceFrames": 138,
-      "audioFile": "voiceover/001.welcome-to-this.mp3",
+      "voiceFrames": 728,
+      "audioFile": "voiceover/001.ask-a-model.mp3",
       "timingSource": "whisper",
-      "text": "Welcome to this video. Replace this hook paragraph with your real opening narration.",
+      "text": "Ask a model for JSON and watch it improvise. It wraps the object in markdown fences, adds a trailing comma, or invents a field you never defined. So you write a stricter prompt, and it still happens. Here is the shift. The fix is not better wording. It is a mask. At every token, the decoder asks which tokens keep your schema valid, and sets the probability of every other token to zero. Valid JSON stops being a request. It becomes the only path.",
       "words": [
         {
-          "w": "Welcome",
+          "w": "Ask",
           "s": 15,
           "e": 26
         },
         {
-          "w": "to",
+          "w": "a",
           "s": 26,
-          "e": 31
+          "e": 29
         },
         {
-          "w": "this",
-          "s": 31,
+          "w": "model",
+          "s": 29,
           "e": 34
         },
         {
-          "w": "video.",
+          "w": "for",
           "s": 34,
-          "e": 41
+          "e": 40
         },
         {
-          "w": "Replace",
-          "s": 59,
-          "e": 73
+          "w": "JSON",
+          "s": 40,
+          "e": 47
         },
         {
-          "w": "this",
-          "s": 73,
-          "e": 77
+          "w": "and",
+          "s": 47,
+          "e": 56
         },
         {
-          "w": "hook",
-          "s": 77,
-          "e": 82
+          "w": "watch",
+          "s": 56,
+          "e": 62
         },
         {
-          "w": "paragraph",
-          "s": 82,
-          "e": 92
+          "w": "it",
+          "s": 62,
+          "e": 67
         },
         {
-          "w": "with",
-          "s": 92,
-          "e": 104
+          "w": "improvise.",
+          "s": 67,
+          "e": 83
+        },
+        {
+          "w": "It",
+          "s": 85,
+          "e": 100
+        },
+        {
+          "w": "wraps",
+          "s": 100,
+          "e": 106
+        },
+        {
+          "w": "the",
+          "s": 106,
+          "e": 112
+        },
+        {
+          "w": "object",
+          "s": 112,
+          "e": 122
+        },
+        {
+          "w": "in",
+          "s": 122,
+          "e": 127
+        },
+        {
+          "w": "markdown",
+          "s": 127,
+          "e": 136
+        },
+        {
+          "w": "fences,",
+          "s": 136,
+          "e": 146
+        },
+        {
+          "w": "adds",
+          "s": 154,
+          "e": 166
+        },
+        {
+          "w": "a",
+          "s": 166,
+          "e": 170
+        },
+        {
+          "w": "trailing",
+          "s": 170,
+          "e": 178
+        },
+        {
+          "w": "comma,",
+          "s": 178,
+          "e": 185
+        },
+        {
+          "w": "or",
+          "s": 191,
+          "e": 200
+        },
+        {
+          "w": "invents",
+          "s": 200,
+          "e": 209
+        },
+        {
+          "w": "a",
+          "s": 209,
+          "e": 211
+        },
+        {
+          "w": "field",
+          "s": 211,
+          "e": 217
+        },
+        {
+          "w": "you",
+          "s": 217,
+          "e": 223
+        },
+        {
+          "w": "never",
+          "s": 223,
+          "e": 227
+        },
+        {
+          "w": "defined.",
+          "s": 227,
+          "e": 237
+        },
+        {
+          "w": "So",
+          "s": 244,
+          "e": 255
+        },
+        {
+          "w": "you",
+          "s": 255,
+          "e": 258
+        },
+        {
+          "w": "write",
+          "s": 258,
+          "e": 263
+        },
+        {
+          "w": "a",
+          "s": 263,
+          "e": 265
+        },
+        {
+          "w": "stricter",
+          "s": 265,
+          "e": 274
+        },
+        {
+          "w": "prompt,",
+          "s": 274,
+          "e": 281
+        },
+        {
+          "w": "and",
+          "s": 286,
+          "e": 292
+        },
+        {
+          "w": "it",
+          "s": 292,
+          "e": 294
+        },
+        {
+          "w": "still",
+          "s": 294,
+          "e": 299
+        },
+        {
+          "w": "happens.",
+          "s": 299,
+          "e": 310
+        },
+        {
+          "w": "Here",
+          "s": 321,
+          "e": 331
+        },
+        {
+          "w": "is",
+          "s": 331,
+          "e": 335
+        },
+        {
+          "w": "the",
+          "s": 335,
+          "e": 338
+        },
+        {
+          "w": "shift.",
+          "s": 338,
+          "e": 346
+        },
+        {
+          "w": "The",
+          "s": 352,
+          "e": 361
+        },
+        {
+          "w": "fix",
+          "s": 361,
+          "e": 367
+        },
+        {
+          "w": "is",
+          "s": 367,
+          "e": 371
+        },
+        {
+          "w": "not",
+          "s": 371,
+          "e": 375
+        },
+        {
+          "w": "better",
+          "s": 375,
+          "e": 382
+        },
+        {
+          "w": "wording.",
+          "s": 382,
+          "e": 389
+        },
+        {
+          "w": "It",
+          "s": 395,
+          "e": 401
+        },
+        {
+          "w": "is",
+          "s": 401,
+          "e": 404
+        },
+        {
+          "w": "a",
+          "s": 404,
+          "e": 406
+        },
+        {
+          "w": "mask.",
+          "s": 406,
+          "e": 413
+        },
+        {
+          "w": "At",
+          "s": 431,
+          "e": 446
+        },
+        {
+          "w": "every",
+          "s": 446,
+          "e": 451
+        },
+        {
+          "w": "token,",
+          "s": 451,
+          "e": 459
+        },
+        {
+          "w": "the",
+          "s": 465,
+          "e": 470
+        },
+        {
+          "w": "decoder",
+          "s": 470,
+          "e": 481
+        },
+        {
+          "w": "asks",
+          "s": 481,
+          "e": 488
+        },
+        {
+          "w": "which",
+          "s": 488,
+          "e": 497
+        },
+        {
+          "w": "tokens",
+          "s": 497,
+          "e": 509
+        },
+        {
+          "w": "keep",
+          "s": 509,
+          "e": 517
         },
         {
           "w": "your",
-          "s": 104,
-          "e": 109
+          "s": 517,
+          "e": 521
         },
         {
-          "w": "real",
-          "s": 109,
-          "e": 116
+          "w": "schema",
+          "s": 521,
+          "e": 528
         },
         {
-          "w": "opening",
-          "s": 116,
-          "e": 126
+          "w": "valid,",
+          "s": 528,
+          "e": 538
         },
         {
-          "w": "narration.",
-          "s": 126,
-          "e": 136
+          "w": "and",
+          "s": 542,
+          "e": 551
+        },
+        {
+          "w": "sets",
+          "s": 551,
+          "e": 553
+        },
+        {
+          "w": "the",
+          "s": 553,
+          "e": 560
+        },
+        {
+          "w": "probability",
+          "s": 560,
+          "e": 569
+        },
+        {
+          "w": "of",
+          "s": 569,
+          "e": 579
+        },
+        {
+          "w": "every",
+          "s": 579,
+          "e": 586
+        },
+        {
+          "w": "other",
+          "s": 586,
+          "e": 590
+        },
+        {
+          "w": "token",
+          "s": 590,
+          "e": 599
+        },
+        {
+          "w": "to",
+          "s": 599,
+          "e": 604
+        },
+        {
+          "w": "zero.",
+          "s": 604,
+          "e": 610
+        },
+        {
+          "w": "Valid",
+          "s": 626,
+          "e": 640
+        },
+        {
+          "w": "JSON",
+          "s": 640,
+          "e": 646
+        },
+        {
+          "w": "stops",
+          "s": 646,
+          "e": 655
+        },
+        {
+          "w": "being",
+          "s": 655,
+          "e": 664
+        },
+        {
+          "w": "a",
+          "s": 664,
+          "e": 668
+        },
+        {
+          "w": "request.",
+          "s": 668,
+          "e": 675
+        },
+        {
+          "w": "It",
+          "s": 684,
+          "e": 692
+        },
+        {
+          "w": "becomes",
+          "s": 692,
+          "e": 698
+        },
+        {
+          "w": "the",
+          "s": 698,
+          "e": 707
+        },
+        {
+          "w": "only",
+          "s": 707,
+          "e": 713
+        },
+        {
+          "w": "path.",
+          "s": 713,
+          "e": 722
         }
       ]
     },
     {
       "paragraph": 2,
-      "chapterId": "02-main-point",
-      "startFrame": 210,
-      "durationInFrames": 281,
+      "chapterId": "02-schema-gap",
+      "startFrame": 800,
+      "durationInFrames": 771,
       "leadFrames": 15,
-      "voiceFrames": 257,
-      "audioFile": "voiceover/002.here-is-the.mp3",
+      "voiceFrames": 747,
+      "audioFile": "voiceover/002.under-the-hood.mp3",
       "timingSource": "whisper",
-      "text": "Here is the main point. Split your script into one paragraph per blank line so each paragraph maps to one voiceover clip and one Whisper timing sidecar.",
+      "text": "Under the hood, a language model is doing one thing, predicting the next token from a probability distribution. Nothing in that objective says the output must be JSON, or that a field named price must be a number. A prompt is a soft constraint. It nudges the distribution, but every token stays available. That is why the same prompt can work in testing and fail in production. The model is not ignoring you. It is sampling from everything it knows, and your format is only one signal in the context.",
+      "words": [
+        {
+          "w": "Under",
+          "s": 15,
+          "e": 26
+        },
+        {
+          "w": "the",
+          "s": 26,
+          "e": 29
+        },
+        {
+          "w": "hood,",
+          "s": 29,
+          "e": 37
+        },
+        {
+          "w": "a",
+          "s": 38,
+          "e": 44
+        },
+        {
+          "w": "language",
+          "s": 44,
+          "e": 53
+        },
+        {
+          "w": "model",
+          "s": 53,
+          "e": 59
+        },
+        {
+          "w": "is",
+          "s": 59,
+          "e": 67
+        },
+        {
+          "w": "doing",
+          "s": 67,
+          "e": 71
+        },
+        {
+          "w": "one",
+          "s": 71,
+          "e": 79
+        },
+        {
+          "w": "thing,",
+          "s": 79,
+          "e": 88
+        },
+        {
+          "w": "predicting",
+          "s": 91,
+          "e": 101
+        },
+        {
+          "w": "the",
+          "s": 101,
+          "e": 108
+        },
+        {
+          "w": "next",
+          "s": 108,
+          "e": 112
+        },
+        {
+          "w": "token",
+          "s": 112,
+          "e": 122
+        },
+        {
+          "w": "from",
+          "s": 122,
+          "e": 129
+        },
+        {
+          "w": "a",
+          "s": 129,
+          "e": 132
+        },
+        {
+          "w": "probability",
+          "s": 132,
+          "e": 141
+        },
+        {
+          "w": "distribution.",
+          "s": 141,
+          "e": 156
+        },
+        {
+          "w": "Nothing",
+          "s": 175,
+          "e": 189
+        },
+        {
+          "w": "in",
+          "s": 189,
+          "e": 194
+        },
+        {
+          "w": "that",
+          "s": 194,
+          "e": 197
+        },
+        {
+          "w": "objective",
+          "s": 197,
+          "e": 208
+        },
+        {
+          "w": "says",
+          "s": 208,
+          "e": 217
+        },
+        {
+          "w": "the",
+          "s": 217,
+          "e": 223
+        },
+        {
+          "w": "output",
+          "s": 223,
+          "e": 232
+        },
+        {
+          "w": "must",
+          "s": 232,
+          "e": 238
+        },
+        {
+          "w": "be",
+          "s": 238,
+          "e": 245
+        },
+        {
+          "w": "JSON,",
+          "s": 245,
+          "e": 254
+        },
+        {
+          "w": "or",
+          "s": 262,
+          "e": 274
+        },
+        {
+          "w": "that",
+          "s": 274,
+          "e": 276
+        },
+        {
+          "w": "a",
+          "s": 275,
+          "e": 279
+        },
+        {
+          "w": "field",
+          "s": 279,
+          "e": 286
+        },
+        {
+          "w": "named",
+          "s": 286,
+          "e": 293
+        },
+        {
+          "w": "price",
+          "s": 293,
+          "e": 302
+        },
+        {
+          "w": "must",
+          "s": 302,
+          "e": 314
+        },
+        {
+          "w": "be",
+          "s": 314,
+          "e": 319
+        },
+        {
+          "w": "a",
+          "s": 319,
+          "e": 321
+        },
+        {
+          "w": "number.",
+          "s": 321,
+          "e": 327
+        },
+        {
+          "w": "A",
+          "s": 334,
+          "e": 349
+        },
+        {
+          "w": "prompt",
+          "s": 349,
+          "e": 358
+        },
+        {
+          "w": "is",
+          "s": 358,
+          "e": 365
+        },
+        {
+          "w": "a",
+          "s": 365,
+          "e": 368
+        },
+        {
+          "w": "soft",
+          "s": 368,
+          "e": 375
+        },
+        {
+          "w": "constraint.",
+          "s": 375,
+          "e": 388
+        },
+        {
+          "w": "It",
+          "s": 394,
+          "e": 406
+        },
+        {
+          "w": "nudges",
+          "s": 406,
+          "e": 418
+        },
+        {
+          "w": "the",
+          "s": 418,
+          "e": 420
+        },
+        {
+          "w": "distribution,",
+          "s": 420,
+          "e": 431
+        },
+        {
+          "w": "but",
+          "s": 440,
+          "e": 445
+        },
+        {
+          "w": "every",
+          "s": 445,
+          "e": 452
+        },
+        {
+          "w": "token",
+          "s": 452,
+          "e": 461
+        },
+        {
+          "w": "stays",
+          "s": 461,
+          "e": 469
+        },
+        {
+          "w": "available.",
+          "s": 469,
+          "e": 479
+        },
+        {
+          "w": "That",
+          "s": 490,
+          "e": 505
+        },
+        {
+          "w": "is",
+          "s": 505,
+          "e": 508
+        },
+        {
+          "w": "why",
+          "s": 508,
+          "e": 511
+        },
+        {
+          "w": "the",
+          "s": 511,
+          "e": 515
+        },
+        {
+          "w": "same",
+          "s": 515,
+          "e": 521
+        },
+        {
+          "w": "prompt",
+          "s": 521,
+          "e": 530
+        },
+        {
+          "w": "can",
+          "s": 530,
+          "e": 535
+        },
+        {
+          "w": "work",
+          "s": 535,
+          "e": 541
+        },
+        {
+          "w": "in",
+          "s": 541,
+          "e": 545
+        },
+        {
+          "w": "testing",
+          "s": 545,
+          "e": 554
+        },
+        {
+          "w": "and",
+          "s": 554,
+          "e": 562
+        },
+        {
+          "w": "fail",
+          "s": 562,
+          "e": 570
+        },
+        {
+          "w": "in",
+          "s": 570,
+          "e": 575
+        },
+        {
+          "w": "production.",
+          "s": 575,
+          "e": 583
+        },
+        {
+          "w": "The",
+          "s": 592,
+          "e": 599
+        },
+        {
+          "w": "model",
+          "s": 599,
+          "e": 607
+        },
+        {
+          "w": "is",
+          "s": 607,
+          "e": 610
+        },
+        {
+          "w": "not",
+          "s": 610,
+          "e": 614
+        },
+        {
+          "w": "ignoring",
+          "s": 614,
+          "e": 625
+        },
+        {
+          "w": "you.",
+          "s": 625,
+          "e": 630
+        },
+        {
+          "w": "It",
+          "s": 634,
+          "e": 643
+        },
+        {
+          "w": "is",
+          "s": 643,
+          "e": 645
+        },
+        {
+          "w": "sampling",
+          "s": 645,
+          "e": 655
+        },
+        {
+          "w": "from",
+          "s": 655,
+          "e": 661
+        },
+        {
+          "w": "everything",
+          "s": 661,
+          "e": 669
+        },
+        {
+          "w": "it",
+          "s": 669,
+          "e": 675
+        },
+        {
+          "w": "knows,",
+          "s": 675,
+          "e": 682
+        },
+        {
+          "w": "and",
+          "s": 686,
+          "e": 694
+        },
+        {
+          "w": "your",
+          "s": 694,
+          "e": 697
+        },
+        {
+          "w": "format",
+          "s": 697,
+          "e": 706
+        },
+        {
+          "w": "is",
+          "s": 706,
+          "e": 712
+        },
+        {
+          "w": "only",
+          "s": 712,
+          "e": 716
+        },
+        {
+          "w": "one",
+          "s": 716,
+          "e": 721
+        },
+        {
+          "w": "signal",
+          "s": 721,
+          "e": 731
+        },
+        {
+          "w": "in",
+          "s": 731,
+          "e": 736
+        },
+        {
+          "w": "the",
+          "s": 736,
+          "e": 738
+        },
+        {
+          "w": "context.",
+          "s": 737,
+          "e": 747
+        }
+      ]
+    },
+    {
+      "paragraph": 3,
+      "chapterId": "02-schema-gap",
+      "startFrame": 1571,
+      "durationInFrames": 848,
+      "leadFrames": 15,
+      "voiceFrames": 824,
+      "audioFile": "voiceover/003.json-mode-looks.mp3",
+      "timingSource": "whisper",
+      "text": "JSON mode looks like the fix, and it is a real improvement. The model is constrained to produce parseable JSON. But parseable is not the same as your schema. OpenAI's own docs put it plainly. JSON mode guarantees valid JSON, not schema adherence. The model can still rename a key, skip a required field, or return a string where you expected a number. You get something your parser accepts and your database rejects. JSON mode handles syntax. It says nothing about your contract.",
+      "words": [
+        {
+          "w": "JSON",
+          "s": 15,
+          "e": 29
+        },
+        {
+          "w": "mode",
+          "s": 29,
+          "e": 35
+        },
+        {
+          "w": "looks",
+          "s": 35,
+          "e": 45
+        },
+        {
+          "w": "like",
+          "s": 45,
+          "e": 51
+        },
+        {
+          "w": "the",
+          "s": 51,
+          "e": 54
+        },
+        {
+          "w": "fix,",
+          "s": 54,
+          "e": 62
+        },
+        {
+          "w": "and",
+          "s": 67,
+          "e": 74
+        },
+        {
+          "w": "it",
+          "s": 74,
+          "e": 76
+        },
+        {
+          "w": "is",
+          "s": 76,
+          "e": 79
+        },
+        {
+          "w": "a",
+          "s": 79,
+          "e": 82
+        },
+        {
+          "w": "real",
+          "s": 82,
+          "e": 87
+        },
+        {
+          "w": "improvement.",
+          "s": 87,
+          "e": 98
+        },
+        {
+          "w": "The",
+          "s": 109,
+          "e": 124
+        },
+        {
+          "w": "model",
+          "s": 124,
+          "e": 131
+        },
+        {
+          "w": "is",
+          "s": 131,
+          "e": 134
+        },
+        {
+          "w": "constrained",
+          "s": 134,
+          "e": 145
+        },
+        {
+          "w": "to",
+          "s": 145,
+          "e": 153
+        },
+        {
+          "w": "produce",
+          "s": 153,
+          "e": 160
+        },
+        {
+          "w": "parseable",
+          "s": 160,
+          "e": 174
+        },
+        {
+          "w": "JSON.",
+          "s": 174,
+          "e": 183
+        },
+        {
+          "w": "But",
+          "s": 199,
+          "e": 214
+        },
+        {
+          "w": "parseable",
+          "s": 214,
+          "e": 224
+        },
+        {
+          "w": "is",
+          "s": 224,
+          "e": 230
+        },
+        {
+          "w": "not",
+          "s": 230,
+          "e": 233
+        },
+        {
+          "w": "the",
+          "s": 233,
+          "e": 237
+        },
+        {
+          "w": "same",
+          "s": 237,
+          "e": 245
+        },
+        {
+          "w": "as",
+          "s": 245,
+          "e": 250
+        },
+        {
+          "w": "your",
+          "s": 250,
+          "e": 253
+        },
+        {
+          "w": "schema.",
+          "s": 253,
+          "e": 261
+        },
+        {
+          "w": "OpenAI's",
+          "s": 291,
+          "e": 306
+        },
+        {
+          "w": "own",
+          "s": 306,
+          "e": 312
+        },
+        {
+          "w": "docs",
+          "s": 312,
+          "e": 322
+        },
+        {
+          "w": "put",
+          "s": 322,
+          "e": 329
+        },
+        {
+          "w": "it",
+          "s": 329,
+          "e": 332
+        },
+        {
+          "w": "plainly.",
+          "s": 332,
+          "e": 345
+        },
+        {
+          "w": "JSON",
+          "s": 353,
+          "e": 367
+        },
+        {
+          "w": "mode",
+          "s": 367,
+          "e": 374
+        },
+        {
+          "w": "guarantees",
+          "s": 374,
+          "e": 389
+        },
+        {
+          "w": "valid",
+          "s": 389,
+          "e": 402
+        },
+        {
+          "w": "JSON,",
+          "s": 402,
+          "e": 413
+        },
+        {
+          "w": "not",
+          "s": 419,
+          "e": 426
+        },
+        {
+          "w": "schema",
+          "s": 426,
+          "e": 436
+        },
+        {
+          "w": "adherence.",
+          "s": 436,
+          "e": 451
+        },
+        {
+          "w": "The",
+          "s": 462,
+          "e": 477
+        },
+        {
+          "w": "model",
+          "s": 477,
+          "e": 484
+        },
+        {
+          "w": "can",
+          "s": 484,
+          "e": 488
+        },
+        {
+          "w": "still",
+          "s": 488,
+          "e": 494
+        },
+        {
+          "w": "rename",
+          "s": 494,
+          "e": 503
+        },
+        {
+          "w": "a",
+          "s": 503,
+          "e": 507
+        },
+        {
+          "w": "key,",
+          "s": 507,
+          "e": 512
+        },
+        {
+          "w": "skip",
+          "s": 518,
+          "e": 528
+        },
+        {
+          "w": "a",
+          "s": 528,
+          "e": 532
+        },
+        {
+          "w": "required",
+          "s": 532,
+          "e": 538
+        },
+        {
+          "w": "field,",
+          "s": 538,
+          "e": 550
+        },
+        {
+          "w": "or",
+          "s": 556,
+          "e": 560
+        },
+        {
+          "w": "return",
+          "s": 560,
+          "e": 566
+        },
+        {
+          "w": "a",
+          "s": 566,
+          "e": 571
+        },
+        {
+          "w": "string",
+          "s": 571,
+          "e": 577
+        },
+        {
+          "w": "where",
+          "s": 577,
+          "e": 585
+        },
+        {
+          "w": "you",
+          "s": 585,
+          "e": 587
+        },
+        {
+          "w": "expected",
+          "s": 587,
+          "e": 596
+        },
+        {
+          "w": "a",
+          "s": 596,
+          "e": 604
+        },
+        {
+          "w": "number.",
+          "s": 604,
+          "e": 609
+        },
+        {
+          "w": "You",
+          "s": 620,
+          "e": 635
+        },
+        {
+          "w": "get",
+          "s": 635,
+          "e": 638
+        },
+        {
+          "w": "something",
+          "s": 638,
+          "e": 646
+        },
+        {
+          "w": "your",
+          "s": 646,
+          "e": 652
+        },
+        {
+          "w": "parser",
+          "s": 652,
+          "e": 662
+        },
+        {
+          "w": "accepts",
+          "s": 662,
+          "e": 670
+        },
+        {
+          "w": "and",
+          "s": 670,
+          "e": 677
+        },
+        {
+          "w": "your",
+          "s": 677,
+          "e": 680
+        },
+        {
+          "w": "database",
+          "s": 680,
+          "e": 689
+        },
+        {
+          "w": "rejects.",
+          "s": 689,
+          "e": 707
+        },
+        {
+          "w": "JSON",
+          "s": 715,
+          "e": 730
+        },
+        {
+          "w": "mode",
+          "s": 730,
+          "e": 738
+        },
+        {
+          "w": "handles",
+          "s": 738,
+          "e": 749
+        },
+        {
+          "w": "syntax.",
+          "s": 749,
+          "e": 758
+        },
+        {
+          "w": "It",
+          "s": 771,
+          "e": 786
+        },
+        {
+          "w": "says",
+          "s": 786,
+          "e": 790
+        },
+        {
+          "w": "nothing",
+          "s": 790,
+          "e": 796
+        },
+        {
+          "w": "about",
+          "s": 796,
+          "e": 804
+        },
+        {
+          "w": "your",
+          "s": 804,
+          "e": 808
+        },
+        {
+          "w": "contract.",
+          "s": 808,
+          "e": 817
+        }
+      ]
+    },
+    {
+      "paragraph": 4,
+      "chapterId": "02-schema-gap",
+      "startFrame": 2419,
+      "durationInFrames": 844,
+      "leadFrames": 15,
+      "voiceFrames": 820,
+      "audioFile": "voiceover/004.structured-outputs-go.mp3",
+      "timingSource": "whisper",
+      "text": "Structured outputs go one layer deeper. You send the schema with the request, and the provider guarantees the response will match it. OpenAI launched this in August, twenty twenty four, and reported a perfect score on their complex schema eval, up from under forty percent for an older model. Anthropic and Gemini now offer the same basic contract. The model still chooses the values, but the shape is enforced during generation. That distinction matters. The output is not cleaned up afterward. Invalid structure is never allowed to exist in the first place.",
+      "words": [
+        {
+          "w": "Structured",
+          "s": 15,
+          "e": 31
+        },
+        {
+          "w": "outputs",
+          "s": 31,
+          "e": 37
+        },
+        {
+          "w": "go",
+          "s": 37,
+          "e": 47
+        },
+        {
+          "w": "one",
+          "s": 47,
+          "e": 53
+        },
+        {
+          "w": "layer",
+          "s": 53,
+          "e": 59
+        },
+        {
+          "w": "deeper.",
+          "s": 59,
+          "e": 69
+        },
+        {
+          "w": "You",
+          "s": 76,
+          "e": 83
+        },
+        {
+          "w": "send",
+          "s": 83,
+          "e": 89
+        },
+        {
+          "w": "the",
+          "s": 89,
+          "e": 93
+        },
+        {
+          "w": "schema",
+          "s": 93,
+          "e": 102
+        },
+        {
+          "w": "with",
+          "s": 102,
+          "e": 108
+        },
+        {
+          "w": "the",
+          "s": 108,
+          "e": 110
+        },
+        {
+          "w": "request,",
+          "s": 110,
+          "e": 120
+        },
+        {
+          "w": "and",
+          "s": 128,
+          "e": 132
+        },
+        {
+          "w": "the",
+          "s": 132,
+          "e": 135
+        },
+        {
+          "w": "provider",
+          "s": 135,
+          "e": 144
+        },
+        {
+          "w": "guarantees",
+          "s": 144,
+          "e": 157
+        },
+        {
+          "w": "the",
+          "s": 157,
+          "e": 165
+        },
+        {
+          "w": "response",
+          "s": 165,
+          "e": 173
+        },
+        {
+          "w": "will",
+          "s": 173,
+          "e": 181
+        },
+        {
+          "w": "match",
+          "s": 181,
+          "e": 187
+        },
+        {
+          "w": "it.",
+          "s": 187,
+          "e": 193
+        },
+        {
+          "w": "OpenAI",
+          "s": 204,
+          "e": 218
+        },
+        {
+          "w": "launched",
+          "s": 218,
+          "e": 228
+        },
+        {
+          "w": "this",
+          "s": 228,
+          "e": 236
+        },
+        {
+          "w": "in",
+          "s": 236,
+          "e": 241
+        },
+        {
+          "w": "August,",
+          "s": 241,
+          "e": 249
+        },
+        {
+          "w": "twenty",
+          "s": 249,
+          "e": 255
+        },
+        {
+          "w": "twenty",
+          "s": 255,
+          "e": 261
+        },
+        {
+          "w": "four,",
+          "s": 261,
+          "e": 263
+        },
+        {
+          "w": "and",
+          "s": 263,
+          "e": 284
+        },
+        {
+          "w": "reported",
+          "s": 284,
+          "e": 294
+        },
+        {
+          "w": "a",
+          "s": 294,
+          "e": 300
+        },
+        {
+          "w": "perfect",
+          "s": 300,
+          "e": 307
+        },
+        {
+          "w": "score",
+          "s": 307,
+          "e": 317
+        },
+        {
+          "w": "on",
+          "s": 317,
+          "e": 322
+        },
+        {
+          "w": "their",
+          "s": 322,
+          "e": 325
+        },
+        {
+          "w": "complex",
+          "s": 325,
+          "e": 334
+        },
+        {
+          "w": "schema",
+          "s": 334,
+          "e": 344
+        },
+        {
+          "w": "eval,",
+          "s": 344,
+          "e": 360
+        },
+        {
+          "w": "up",
+          "s": 361,
+          "e": 373
+        },
+        {
+          "w": "from",
+          "s": 373,
+          "e": 376
+        },
+        {
+          "w": "under",
+          "s": 376,
+          "e": 382
+        },
+        {
+          "w": "forty",
+          "s": 382,
+          "e": 389
+        },
+        {
+          "w": "percent",
+          "s": 389,
+          "e": 400
+        },
+        {
+          "w": "for",
+          "s": 400,
+          "e": 406
+        },
+        {
+          "w": "an",
+          "s": 406,
+          "e": 409
+        },
+        {
+          "w": "older",
+          "s": 409,
+          "e": 415
+        },
+        {
+          "w": "model.",
+          "s": 415,
+          "e": 422
+        },
+        {
+          "w": "Anthropic",
+          "s": 439,
+          "e": 454
+        },
+        {
+          "w": "and",
+          "s": 454,
+          "e": 460
+        },
+        {
+          "w": "Gemini",
+          "s": 460,
+          "e": 469
+        },
+        {
+          "w": "now",
+          "s": 469,
+          "e": 476
+        },
+        {
+          "w": "offer",
+          "s": 476,
+          "e": 484
+        },
+        {
+          "w": "the",
+          "s": 484,
+          "e": 488
+        },
+        {
+          "w": "same",
+          "s": 488,
+          "e": 496
+        },
+        {
+          "w": "basic",
+          "s": 496,
+          "e": 505
+        },
+        {
+          "w": "contract.",
+          "s": 505,
+          "e": 517
+        },
+        {
+          "w": "The",
+          "s": 527,
+          "e": 539
+        },
+        {
+          "w": "model",
+          "s": 539,
+          "e": 547
+        },
+        {
+          "w": "still",
+          "s": 547,
+          "e": 551
+        },
+        {
+          "w": "chooses",
+          "s": 551,
+          "e": 563
+        },
+        {
+          "w": "the",
+          "s": 563,
+          "e": 567
+        },
+        {
+          "w": "values,",
+          "s": 567,
+          "e": 577
+        },
+        {
+          "w": "but",
+          "s": 582,
+          "e": 587
+        },
+        {
+          "w": "the",
+          "s": 587,
+          "e": 590
+        },
+        {
+          "w": "shape",
+          "s": 590,
+          "e": 597
+        },
+        {
+          "w": "is",
+          "s": 597,
+          "e": 601
+        },
+        {
+          "w": "enforced",
+          "s": 601,
+          "e": 607
+        },
+        {
+          "w": "during",
+          "s": 607,
+          "e": 618
+        },
+        {
+          "w": "generation.",
+          "s": 618,
+          "e": 628
+        },
+        {
+          "w": "That",
+          "s": 640,
+          "e": 655
+        },
+        {
+          "w": "distinction",
+          "s": 655,
+          "e": 663
+        },
+        {
+          "w": "matters.",
+          "s": 663,
+          "e": 675
+        },
+        {
+          "w": "The",
+          "s": 683,
+          "e": 692
+        },
+        {
+          "w": "output",
+          "s": 692,
+          "e": 700
+        },
+        {
+          "w": "is",
+          "s": 700,
+          "e": 706
+        },
+        {
+          "w": "not",
+          "s": 706,
+          "e": 712
+        },
+        {
+          "w": "cleaned",
+          "s": 712,
+          "e": 719
+        },
+        {
+          "w": "up",
+          "s": 719,
+          "e": 724
+        },
+        {
+          "w": "afterward.",
+          "s": 724,
+          "e": 733
+        },
+        {
+          "w": "Invalid",
+          "s": 746,
+          "e": 761
+        },
+        {
+          "w": "structure",
+          "s": 761,
+          "e": 768
+        },
+        {
+          "w": "is",
+          "s": 768,
+          "e": 776
+        },
+        {
+          "w": "never",
+          "s": 776,
+          "e": 782
+        },
+        {
+          "w": "allowed",
+          "s": 782,
+          "e": 789
+        },
+        {
+          "w": "to",
+          "s": 789,
+          "e": 795
+        },
+        {
+          "w": "exist",
+          "s": 795,
+          "e": 803
+        },
+        {
+          "w": "in",
+          "s": 803,
+          "e": 808
+        },
+        {
+          "w": "the",
+          "s": 808,
+          "e": 811
+        },
+        {
+          "w": "first",
+          "s": 811,
+          "e": 815
+        },
+        {
+          "w": "place.",
+          "s": 815,
+          "e": 822
+        }
+      ]
+    },
+    {
+      "paragraph": 5,
+      "chapterId": "03-grammar-mask",
+      "startFrame": 3281,
+      "durationInFrames": 878,
+      "leadFrames": 15,
+      "voiceFrames": 854,
+      "audioFile": "voiceover/005.here-is-the.mp3",
+      "timingSource": "whisper",
+      "text": "Here is the mechanism. Your JSON Schema is not sent to the sampler as a checklist. It is compiled into a grammar, a formal set of rules that describes every valid string in your output language. For simple shapes, that grammar can be a finite state machine. For nested or recursive objects, providers like OpenAI use a context-free grammar, which can express recursion that a state machine cannot. Either way, the grammar knows what can legally come next. It turns your schema from documentation into an executable constraint.",
       "words": [
         {
           "w": "Here",
           "s": 15,
-          "e": 25
+          "e": 24
         },
         {
           "w": "is",
-          "s": 25,
+          "s": 24,
           "e": 29
         },
         {
@@ -151,135 +1926,4662 @@
           "e": 32
         },
         {
-          "w": "main",
+          "w": "mechanism.",
           "s": 32,
-          "e": 37
+          "e": 41
         },
         {
-          "w": "point.",
-          "s": 37,
-          "e": 44
-        },
-        {
-          "w": "Split",
+          "w": "Your",
           "s": 52,
-          "e": 66
+          "e": 64
         },
         {
-          "w": "your",
-          "s": 66,
-          "e": 72
+          "w": "JSON",
+          "s": 64,
+          "e": 74
         },
         {
-          "w": "script",
-          "s": 72,
-          "e": 82
+          "w": "Schema",
+          "s": 74,
+          "e": 83
         },
         {
-          "w": "into",
-          "s": 82,
-          "e": 88
+          "w": "is",
+          "s": 83,
+          "e": 93
         },
         {
-          "w": "one",
-          "s": 88,
-          "e": 95
+          "w": "not",
+          "s": 93,
+          "e": 101
         },
         {
-          "w": "paragraph",
-          "s": 95,
+          "w": "sent",
+          "s": 101,
           "e": 109
         },
         {
-          "w": "per",
+          "w": "to",
           "s": 109,
-          "e": 118
+          "e": 113
         },
         {
-          "w": "blank",
-          "s": 118,
-          "e": 125
+          "w": "the",
+          "s": 113,
+          "e": 115
         },
         {
-          "w": "line",
-          "s": 125,
+          "w": "sampler",
+          "s": 115,
+          "e": 127
+        },
+        {
+          "w": "as",
+          "s": 127,
+          "e": 131
+        },
+        {
+          "w": "a",
+          "s": 131,
           "e": 134
         },
         {
-          "w": "so",
-          "s": 138,
+          "w": "checklist.",
+          "s": 134,
           "e": 143
         },
         {
-          "w": "each",
-          "s": 143,
-          "e": 149
+          "w": "It",
+          "s": 152,
+          "e": 167
         },
         {
-          "w": "paragraph",
-          "s": 149,
-          "e": 162
+          "w": "is",
+          "s": 167,
+          "e": 170
         },
         {
-          "w": "maps",
-          "s": 162,
-          "e": 173
+          "w": "compiled",
+          "s": 170,
+          "e": 180
         },
         {
-          "w": "to",
-          "s": 173,
-          "e": 181
+          "w": "into",
+          "s": 180,
+          "e": 190
         },
         {
-          "w": "one",
-          "s": 181,
-          "e": 188
+          "w": "a",
+          "s": 190,
+          "e": 196
         },
         {
-          "w": "voiceover",
-          "s": 188,
-          "e": 202
+          "w": "grammar,",
+          "s": 196,
+          "e": 203
         },
         {
-          "w": "clip",
-          "s": 202,
-          "e": 209
+          "w": "a",
+          "s": 208,
+          "e": 220
         },
         {
-          "w": "and",
-          "s": 209,
-          "e": 222
+          "w": "formal",
+          "s": 220,
+          "e": 230
         },
         {
-          "w": "one",
-          "s": 222,
-          "e": 229
+          "w": "set",
+          "s": 230,
+          "e": 235
         },
         {
-          "w": "Whisper",
-          "s": 229,
-          "e": 238
+          "w": "of",
+          "s": 235,
+          "e": 239
         },
         {
-          "w": "timing",
-          "s": 238,
-          "e": 248
+          "w": "rules",
+          "s": 239,
+          "e": 246
         },
         {
-          "w": "sidecar.",
-          "s": 248,
-          "e": 263
+          "w": "that",
+          "s": 246,
+          "e": 252
+        },
+        {
+          "w": "describes",
+          "s": 252,
+          "e": 260
+        },
+        {
+          "w": "every",
+          "s": 260,
+          "e": 274
+        },
+        {
+          "w": "valid",
+          "s": 274,
+          "e": 283
+        },
+        {
+          "w": "string",
+          "s": 283,
+          "e": 293
+        },
+        {
+          "w": "in",
+          "s": 293,
+          "e": 301
+        },
+        {
+          "w": "your",
+          "s": 301,
+          "e": 304
+        },
+        {
+          "w": "output",
+          "s": 304,
+          "e": 311
+        },
+        {
+          "w": "language.",
+          "s": 311,
+          "e": 321
+        },
+        {
+          "w": "For",
+          "s": 333,
+          "e": 347
+        },
+        {
+          "w": "simple",
+          "s": 347,
+          "e": 355
+        },
+        {
+          "w": "shapes,",
+          "s": 355,
+          "e": 366
+        },
+        {
+          "w": "that",
+          "s": 371,
+          "e": 379
+        },
+        {
+          "w": "grammar",
+          "s": 379,
+          "e": 389
+        },
+        {
+          "w": "can",
+          "s": 389,
+          "e": 394
+        },
+        {
+          "w": "be",
+          "s": 394,
+          "e": 398
+        },
+        {
+          "w": "a",
+          "s": 398,
+          "e": 401
+        },
+        {
+          "w": "finite",
+          "s": 401,
+          "e": 412
+        },
+        {
+          "w": "state",
+          "s": 412,
+          "e": 420
+        },
+        {
+          "w": "machine.",
+          "s": 420,
+          "e": 427
+        },
+        {
+          "w": "For",
+          "s": 438,
+          "e": 455
+        },
+        {
+          "w": "nested",
+          "s": 455,
+          "e": 469
+        },
+        {
+          "w": "or",
+          "s": 469,
+          "e": 471
+        },
+        {
+          "w": "recursive",
+          "s": 471,
+          "e": 484
+        },
+        {
+          "w": "objects,",
+          "s": 484,
+          "e": 493
+        },
+        {
+          "w": "providers",
+          "s": 502,
+          "e": 514
+        },
+        {
+          "w": "like",
+          "s": 514,
+          "e": 524
+        },
+        {
+          "w": "OpenAI",
+          "s": 524,
+          "e": 537
+        },
+        {
+          "w": "use",
+          "s": 537,
+          "e": 548
+        },
+        {
+          "w": "a",
+          "s": 548,
+          "e": 553
+        },
+        {
+          "w": "context-free",
+          "s": 553,
+          "e": 573
+        },
+        {
+          "w": "grammar,",
+          "s": 573,
+          "e": 583
+        },
+        {
+          "w": "which",
+          "s": 587,
+          "e": 599
+        },
+        {
+          "w": "can",
+          "s": 599,
+          "e": 602
+        },
+        {
+          "w": "express",
+          "s": 602,
+          "e": 610
+        },
+        {
+          "w": "recursion",
+          "s": 610,
+          "e": 628
+        },
+        {
+          "w": "that",
+          "s": 628,
+          "e": 631
+        },
+        {
+          "w": "a",
+          "s": 631,
+          "e": 634
+        },
+        {
+          "w": "state",
+          "s": 634,
+          "e": 639
+        },
+        {
+          "w": "machine",
+          "s": 639,
+          "e": 644
+        },
+        {
+          "w": "cannot.",
+          "s": 644,
+          "e": 656
+        },
+        {
+          "w": "Either",
+          "s": 665,
+          "e": 678
+        },
+        {
+          "w": "way,",
+          "s": 678,
+          "e": 685
+        },
+        {
+          "w": "the",
+          "s": 689,
+          "e": 693
+        },
+        {
+          "w": "grammar",
+          "s": 693,
+          "e": 700
+        },
+        {
+          "w": "knows",
+          "s": 700,
+          "e": 707
+        },
+        {
+          "w": "what",
+          "s": 707,
+          "e": 715
+        },
+        {
+          "w": "can",
+          "s": 715,
+          "e": 718
+        },
+        {
+          "w": "legally",
+          "s": 718,
+          "e": 727
+        },
+        {
+          "w": "come",
+          "s": 727,
+          "e": 736
+        },
+        {
+          "w": "next.",
+          "s": 736,
+          "e": 745
+        },
+        {
+          "w": "It",
+          "s": 752,
+          "e": 764
+        },
+        {
+          "w": "turns",
+          "s": 764,
+          "e": 771
+        },
+        {
+          "w": "your",
+          "s": 771,
+          "e": 774
+        },
+        {
+          "w": "schema",
+          "s": 774,
+          "e": 784
+        },
+        {
+          "w": "from",
+          "s": 784,
+          "e": 789
+        },
+        {
+          "w": "documentation",
+          "s": 789,
+          "e": 805
+        },
+        {
+          "w": "into",
+          "s": 805,
+          "e": 824
+        },
+        {
+          "w": "an",
+          "s": 824,
+          "e": 828
+        },
+        {
+          "w": "executable",
+          "s": 828,
+          "e": 845
+        },
+        {
+          "w": "constraint.",
+          "s": 845,
+          "e": 856
         }
       ]
     },
     {
-      "paragraph": 3,
-      "chapterId": "03-outro",
-      "startFrame": 509,
-      "durationInFrames": 225,
+      "paragraph": 6,
+      "chapterId": "03-grammar-mask",
+      "startFrame": 4159,
+      "durationInFrames": 924,
+      "leadFrames": 15,
+      "voiceFrames": 900,
+      "audioFile": "voiceover/006.now-watch-a.mp3",
+      "timingSource": "whisper",
+      "text": "Now watch a single decode step. The model produces a probability for every token in its vocabulary. The engine asks the grammar a simple question. If I append this token to what we have already generated, is the result still a valid prefix? Tokens that fail are masked, their probability set to zero. The ones that pass keep their scores, and the model samples among them. Then the grammar advances, and the check runs again. That loop is the trick. Not one big validation at the end. A constraint applied thousands of times, token by token.",
+      "words": [
+        {
+          "w": "Now",
+          "s": 15,
+          "e": 26
+        },
+        {
+          "w": "watch",
+          "s": 30,
+          "e": 39
+        },
+        {
+          "w": "a",
+          "s": 39,
+          "e": 44
+        },
+        {
+          "w": "single",
+          "s": 44,
+          "e": 54
+        },
+        {
+          "w": "decode",
+          "s": 54,
+          "e": 69
+        },
+        {
+          "w": "step.",
+          "s": 69,
+          "e": 76
+        },
+        {
+          "w": "The",
+          "s": 89,
+          "e": 104
+        },
+        {
+          "w": "model",
+          "s": 104,
+          "e": 110
+        },
+        {
+          "w": "produces",
+          "s": 110,
+          "e": 119
+        },
+        {
+          "w": "a",
+          "s": 119,
+          "e": 127
+        },
+        {
+          "w": "probability",
+          "s": 127,
+          "e": 136
+        },
+        {
+          "w": "for",
+          "s": 136,
+          "e": 148
+        },
+        {
+          "w": "every",
+          "s": 148,
+          "e": 155
+        },
+        {
+          "w": "token",
+          "s": 155,
+          "e": 164
+        },
+        {
+          "w": "in",
+          "s": 164,
+          "e": 172
+        },
+        {
+          "w": "its",
+          "s": 172,
+          "e": 176
+        },
+        {
+          "w": "vocabulary.",
+          "s": 176,
+          "e": 188
+        },
+        {
+          "w": "The",
+          "s": 199,
+          "e": 211
+        },
+        {
+          "w": "engine",
+          "s": 211,
+          "e": 217
+        },
+        {
+          "w": "asks",
+          "s": 217,
+          "e": 226
+        },
+        {
+          "w": "the",
+          "s": 226,
+          "e": 233
+        },
+        {
+          "w": "grammar",
+          "s": 233,
+          "e": 239
+        },
+        {
+          "w": "a",
+          "s": 239,
+          "e": 247
+        },
+        {
+          "w": "simple",
+          "s": 247,
+          "e": 253
+        },
+        {
+          "w": "question.",
+          "s": 253,
+          "e": 264
+        },
+        {
+          "w": "If",
+          "s": 274,
+          "e": 287
+        },
+        {
+          "w": "I",
+          "s": 287,
+          "e": 289
+        },
+        {
+          "w": "append",
+          "s": 289,
+          "e": 298
+        },
+        {
+          "w": "this",
+          "s": 298,
+          "e": 303
+        },
+        {
+          "w": "token",
+          "s": 303,
+          "e": 311
+        },
+        {
+          "w": "to",
+          "s": 311,
+          "e": 318
+        },
+        {
+          "w": "what",
+          "s": 318,
+          "e": 322
+        },
+        {
+          "w": "we",
+          "s": 322,
+          "e": 325
+        },
+        {
+          "w": "have",
+          "s": 325,
+          "e": 327
+        },
+        {
+          "w": "already",
+          "s": 327,
+          "e": 334
+        },
+        {
+          "w": "generated,",
+          "s": 334,
+          "e": 346
+        },
+        {
+          "w": "is",
+          "s": 355,
+          "e": 361
+        },
+        {
+          "w": "the",
+          "s": 361,
+          "e": 365
+        },
+        {
+          "w": "result",
+          "s": 365,
+          "e": 372
+        },
+        {
+          "w": "still",
+          "s": 372,
+          "e": 379
+        },
+        {
+          "w": "a",
+          "s": 379,
+          "e": 386
+        },
+        {
+          "w": "valid",
+          "s": 386,
+          "e": 392
+        },
+        {
+          "w": "prefix?",
+          "s": 392,
+          "e": 402
+        },
+        {
+          "w": "Tokens",
+          "s": 424,
+          "e": 439
+        },
+        {
+          "w": "that",
+          "s": 439,
+          "e": 443
+        },
+        {
+          "w": "fail",
+          "s": 443,
+          "e": 451
+        },
+        {
+          "w": "are",
+          "s": 451,
+          "e": 457
+        },
+        {
+          "w": "masked,",
+          "s": 457,
+          "e": 470
+        },
+        {
+          "w": "their",
+          "s": 475,
+          "e": 481
+        },
+        {
+          "w": "probability",
+          "s": 481,
+          "e": 492
+        },
+        {
+          "w": "set",
+          "s": 492,
+          "e": 503
+        },
+        {
+          "w": "to",
+          "s": 503,
+          "e": 508
+        },
+        {
+          "w": "zero.",
+          "s": 508,
+          "e": 515
+        },
+        {
+          "w": "The",
+          "s": 525,
+          "e": 539
+        },
+        {
+          "w": "ones",
+          "s": 539,
+          "e": 545
+        },
+        {
+          "w": "that",
+          "s": 545,
+          "e": 550
+        },
+        {
+          "w": "pass",
+          "s": 550,
+          "e": 557
+        },
+        {
+          "w": "keep",
+          "s": 557,
+          "e": 563
+        },
+        {
+          "w": "their",
+          "s": 563,
+          "e": 570
+        },
+        {
+          "w": "scores,",
+          "s": 570,
+          "e": 581
+        },
+        {
+          "w": "and",
+          "s": 586,
+          "e": 592
+        },
+        {
+          "w": "the",
+          "s": 592,
+          "e": 594
+        },
+        {
+          "w": "model",
+          "s": 594,
+          "e": 599
+        },
+        {
+          "w": "samples",
+          "s": 599,
+          "e": 606
+        },
+        {
+          "w": "among",
+          "s": 606,
+          "e": 616
+        },
+        {
+          "w": "them.",
+          "s": 616,
+          "e": 623
+        },
+        {
+          "w": "Then",
+          "s": 636,
+          "e": 647
+        },
+        {
+          "w": "the",
+          "s": 647,
+          "e": 652
+        },
+        {
+          "w": "grammar",
+          "s": 652,
+          "e": 659
+        },
+        {
+          "w": "advances,",
+          "s": 659,
+          "e": 671
+        },
+        {
+          "w": "and",
+          "s": 671,
+          "e": 682
+        },
+        {
+          "w": "the",
+          "s": 682,
+          "e": 685
+        },
+        {
+          "w": "check",
+          "s": 685,
+          "e": 690
+        },
+        {
+          "w": "runs",
+          "s": 690,
+          "e": 696
+        },
+        {
+          "w": "again.",
+          "s": 696,
+          "e": 704
+        },
+        {
+          "w": "That",
+          "s": 718,
+          "e": 733
+        },
+        {
+          "w": "loop",
+          "s": 733,
+          "e": 739
+        },
+        {
+          "w": "is",
+          "s": 739,
+          "e": 745
+        },
+        {
+          "w": "the",
+          "s": 745,
+          "e": 749
+        },
+        {
+          "w": "trick.",
+          "s": 749,
+          "e": 756
+        },
+        {
+          "w": "Not",
+          "s": 760,
+          "e": 767
+        },
+        {
+          "w": "one",
+          "s": 767,
+          "e": 773
+        },
+        {
+          "w": "big",
+          "s": 773,
+          "e": 780
+        },
+        {
+          "w": "validation",
+          "s": 780,
+          "e": 791
+        },
+        {
+          "w": "at",
+          "s": 791,
+          "e": 801
+        },
+        {
+          "w": "the",
+          "s": 801,
+          "e": 803
+        },
+        {
+          "w": "end.",
+          "s": 803,
+          "e": 811
+        },
+        {
+          "w": "A",
+          "s": 811,
+          "e": 827
+        },
+        {
+          "w": "constraint",
+          "s": 827,
+          "e": 838
+        },
+        {
+          "w": "applied",
+          "s": 838,
+          "e": 844
+        },
+        {
+          "w": "thousands",
+          "s": 844,
+          "e": 860
+        },
+        {
+          "w": "of",
+          "s": 860,
+          "e": 866
+        },
+        {
+          "w": "times,",
+          "s": 866,
+          "e": 877
+        },
+        {
+          "w": "token",
+          "s": 877,
+          "e": 886
+        },
+        {
+          "w": "by",
+          "s": 886,
+          "e": 895
+        },
+        {
+          "w": "token.",
+          "s": 895,
+          "e": 904
+        }
+      ]
+    },
+    {
+      "paragraph": 7,
+      "chapterId": "03-grammar-mask",
+      "startFrame": 5083,
+      "durationInFrames": 923,
+      "leadFrames": 15,
+      "voiceFrames": 899,
+      "audioFile": "voiceover/007.two-engineering-details.mp3",
+      "timingSource": "whisper",
+      "text": "Two engineering details make this harder than it looks. First, models do not emit characters. They emit tokens, and a single token can span several characters, or half a field name. The grammar has to reason about token boundaries, not just text. Second, compiling a schema costs time. OpenAI says a typical schema takes under ten seconds on the first request, and complex ones can take a minute. After that, the compiled grammar is cached. Anthropic caches schemas for up to a day. So the first call is slow, and the rest are fast.",
+      "words": [
+        {
+          "w": "Two",
+          "s": 15,
+          "e": 23
+        },
+        {
+          "w": "engineering",
+          "s": 23,
+          "e": 37
+        },
+        {
+          "w": "details",
+          "s": 37,
+          "e": 48
+        },
+        {
+          "w": "make",
+          "s": 48,
+          "e": 60
+        },
+        {
+          "w": "this",
+          "s": 60,
+          "e": 65
+        },
+        {
+          "w": "harder",
+          "s": 65,
+          "e": 73
+        },
+        {
+          "w": "than",
+          "s": 73,
+          "e": 79
+        },
+        {
+          "w": "it",
+          "s": 79,
+          "e": 82
+        },
+        {
+          "w": "looks.",
+          "s": 82,
+          "e": 88
+        },
+        {
+          "w": "First,",
+          "s": 107,
+          "e": 122
+        },
+        {
+          "w": "models",
+          "s": 129,
+          "e": 143
+        },
+        {
+          "w": "do",
+          "s": 143,
+          "e": 148
+        },
+        {
+          "w": "not",
+          "s": 148,
+          "e": 154
+        },
+        {
+          "w": "emit",
+          "s": 154,
+          "e": 158
+        },
+        {
+          "w": "characters.",
+          "s": 158,
+          "e": 169
+        },
+        {
+          "w": "They",
+          "s": 180,
+          "e": 192
+        },
+        {
+          "w": "emit",
+          "s": 192,
+          "e": 197
+        },
+        {
+          "w": "tokens,",
+          "s": 197,
+          "e": 211
+        },
+        {
+          "w": "and",
+          "s": 220,
+          "e": 229
+        },
+        {
+          "w": "a",
+          "s": 229,
+          "e": 231
+        },
+        {
+          "w": "single",
+          "s": 231,
+          "e": 238
+        },
+        {
+          "w": "token",
+          "s": 238,
+          "e": 250
+        },
+        {
+          "w": "can",
+          "s": 250,
+          "e": 256
+        },
+        {
+          "w": "span",
+          "s": 256,
+          "e": 262
+        },
+        {
+          "w": "several",
+          "s": 262,
+          "e": 274
+        },
+        {
+          "w": "characters,",
+          "s": 274,
+          "e": 289
+        },
+        {
+          "w": "or",
+          "s": 289,
+          "e": 299
+        },
+        {
+          "w": "half",
+          "s": 299,
+          "e": 306
+        },
+        {
+          "w": "a",
+          "s": 306,
+          "e": 310
+        },
+        {
+          "w": "field",
+          "s": 310,
+          "e": 316
+        },
+        {
+          "w": "name.",
+          "s": 316,
+          "e": 322
+        },
+        {
+          "w": "The",
+          "s": 334,
+          "e": 344
+        },
+        {
+          "w": "grammar",
+          "s": 344,
+          "e": 352
+        },
+        {
+          "w": "has",
+          "s": 352,
+          "e": 358
+        },
+        {
+          "w": "to",
+          "s": 358,
+          "e": 362
+        },
+        {
+          "w": "reason",
+          "s": 362,
+          "e": 371
+        },
+        {
+          "w": "about",
+          "s": 371,
+          "e": 376
+        },
+        {
+          "w": "token",
+          "s": 376,
+          "e": 385
+        },
+        {
+          "w": "boundaries,",
+          "s": 385,
+          "e": 398
+        },
+        {
+          "w": "not",
+          "s": 402,
+          "e": 407
+        },
+        {
+          "w": "just",
+          "s": 407,
+          "e": 413
+        },
+        {
+          "w": "text.",
+          "s": 413,
+          "e": 424
+        },
+        {
+          "w": "Second,",
+          "s": 430,
+          "e": 442
+        },
+        {
+          "w": "compiling",
+          "s": 449,
+          "e": 467
+        },
+        {
+          "w": "a",
+          "s": 467,
+          "e": 471
+        },
+        {
+          "w": "schema",
+          "s": 471,
+          "e": 479
+        },
+        {
+          "w": "costs",
+          "s": 479,
+          "e": 488
+        },
+        {
+          "w": "time.",
+          "s": 488,
+          "e": 501
+        },
+        {
+          "w": "OpenAI",
+          "s": 522,
+          "e": 535
+        },
+        {
+          "w": "says",
+          "s": 535,
+          "e": 545
+        },
+        {
+          "w": "a",
+          "s": 545,
+          "e": 550
+        },
+        {
+          "w": "typical",
+          "s": 550,
+          "e": 556
+        },
+        {
+          "w": "schema",
+          "s": 556,
+          "e": 568
+        },
+        {
+          "w": "takes",
+          "s": 568,
+          "e": 575
+        },
+        {
+          "w": "under",
+          "s": 575,
+          "e": 583
+        },
+        {
+          "w": "ten",
+          "s": 583,
+          "e": 589
+        },
+        {
+          "w": "seconds",
+          "s": 589,
+          "e": 600
+        },
+        {
+          "w": "on",
+          "s": 600,
+          "e": 605
+        },
+        {
+          "w": "the",
+          "s": 605,
+          "e": 608
+        },
+        {
+          "w": "first",
+          "s": 608,
+          "e": 613
+        },
+        {
+          "w": "request,",
+          "s": 613,
+          "e": 622
+        },
+        {
+          "w": "and",
+          "s": 629,
+          "e": 638
+        },
+        {
+          "w": "complex",
+          "s": 638,
+          "e": 649
+        },
+        {
+          "w": "ones",
+          "s": 649,
+          "e": 658
+        },
+        {
+          "w": "can",
+          "s": 658,
+          "e": 663
+        },
+        {
+          "w": "take",
+          "s": 663,
+          "e": 668
+        },
+        {
+          "w": "a",
+          "s": 668,
+          "e": 672
+        },
+        {
+          "w": "minute.",
+          "s": 672,
+          "e": 677
+        },
+        {
+          "w": "After",
+          "s": 686,
+          "e": 700
+        },
+        {
+          "w": "that,",
+          "s": 700,
+          "e": 707
+        },
+        {
+          "w": "the",
+          "s": 711,
+          "e": 714
+        },
+        {
+          "w": "compiled",
+          "s": 714,
+          "e": 722
+        },
+        {
+          "w": "grammar",
+          "s": 722,
+          "e": 733
+        },
+        {
+          "w": "is",
+          "s": 733,
+          "e": 739
+        },
+        {
+          "w": "cached.",
+          "s": 739,
+          "e": 751
+        },
+        {
+          "w": "Anthropic",
+          "s": 755,
+          "e": 780
+        },
+        {
+          "w": "caches",
+          "s": 780,
+          "e": 790
+        },
+        {
+          "w": "schemas",
+          "s": 790,
+          "e": 805
+        },
+        {
+          "w": "for",
+          "s": 805,
+          "e": 808
+        },
+        {
+          "w": "up",
+          "s": 808,
+          "e": 813
+        },
+        {
+          "w": "to",
+          "s": 813,
+          "e": 815
+        },
+        {
+          "w": "a",
+          "s": 815,
+          "e": 818
+        },
+        {
+          "w": "day.",
+          "s": 818,
+          "e": 825
+        },
+        {
+          "w": "So",
+          "s": 825,
+          "e": 839
+        },
+        {
+          "w": "the",
+          "s": 839,
+          "e": 843
+        },
+        {
+          "w": "first",
+          "s": 843,
+          "e": 849
+        },
+        {
+          "w": "call",
+          "s": 849,
+          "e": 855
+        },
+        {
+          "w": "is",
+          "s": 855,
+          "e": 859
+        },
+        {
+          "w": "slow,",
+          "s": 859,
+          "e": 866
+        },
+        {
+          "w": "and",
+          "s": 866,
+          "e": 880
+        },
+        {
+          "w": "the",
+          "s": 880,
+          "e": 885
+        },
+        {
+          "w": "rest",
+          "s": 885,
+          "e": 889
+        },
+        {
+          "w": "are",
+          "s": 889,
+          "e": 893
+        },
+        {
+          "w": "fast.",
+          "s": 893,
+          "e": 899
+        }
+      ]
+    },
+    {
+      "paragraph": 8,
+      "chapterId": "04-guarantees-limits",
+      "startFrame": 6024,
+      "durationInFrames": 927,
+      "leadFrames": 15,
+      "voiceFrames": 903,
+      "audioFile": "voiceover/008.structured-outputs-guarantee.mp3",
+      "timingSource": "whisper",
+      "text": "Structured outputs guarantee shape. They do not guarantee truth. A schema can require an integer between one and five, and the model can still return the wrong integer. It can choose a valid enum value that is factually wrong. A plausible number can land in a field that should have been null. There are also hard stops. If the model refuses, or hits the token limit, you can get an incomplete response that never finishes the grammar. OpenAI tells developers to handle refusals and incomplete responses. Anthropic says only parse when the stop reason is end turn.",
+      "words": [
+        {
+          "w": "Structured",
+          "s": 15,
+          "e": 31
+        },
+        {
+          "w": "outputs",
+          "s": 31,
+          "e": 39
+        },
+        {
+          "w": "guarantee",
+          "s": 39,
+          "e": 52
+        },
+        {
+          "w": "shape.",
+          "s": 52,
+          "e": 67
+        },
+        {
+          "w": "They",
+          "s": 71,
+          "e": 77
+        },
+        {
+          "w": "do",
+          "s": 77,
+          "e": 80
+        },
+        {
+          "w": "not",
+          "s": 80,
+          "e": 85
+        },
+        {
+          "w": "guarantee",
+          "s": 85,
+          "e": 94
+        },
+        {
+          "w": "truth.",
+          "s": 94,
+          "e": 106
+        },
+        {
+          "w": "A",
+          "s": 117,
+          "e": 133
+        },
+        {
+          "w": "schema",
+          "s": 133,
+          "e": 142
+        },
+        {
+          "w": "can",
+          "s": 142,
+          "e": 146
+        },
+        {
+          "w": "require",
+          "s": 146,
+          "e": 152
+        },
+        {
+          "w": "an",
+          "s": 152,
+          "e": 160
+        },
+        {
+          "w": "integer",
+          "s": 160,
+          "e": 168
+        },
+        {
+          "w": "between",
+          "s": 168,
+          "e": 178
+        },
+        {
+          "w": "one",
+          "s": 178,
+          "e": 187
+        },
+        {
+          "w": "and",
+          "s": 187,
+          "e": 190
+        },
+        {
+          "w": "five,",
+          "s": 190,
+          "e": 198
+        },
+        {
+          "w": "and",
+          "s": 205,
+          "e": 214
+        },
+        {
+          "w": "the",
+          "s": 214,
+          "e": 217
+        },
+        {
+          "w": "model",
+          "s": 217,
+          "e": 224
+        },
+        {
+          "w": "can",
+          "s": 224,
+          "e": 228
+        },
+        {
+          "w": "still",
+          "s": 228,
+          "e": 235
+        },
+        {
+          "w": "return",
+          "s": 235,
+          "e": 243
+        },
+        {
+          "w": "the",
+          "s": 243,
+          "e": 249
+        },
+        {
+          "w": "wrong",
+          "s": 249,
+          "e": 253
+        },
+        {
+          "w": "integer.",
+          "s": 253,
+          "e": 263
+        },
+        {
+          "w": "It",
+          "s": 270,
+          "e": 280
+        },
+        {
+          "w": "can",
+          "s": 280,
+          "e": 282
+        },
+        {
+          "w": "choose",
+          "s": 282,
+          "e": 290
+        },
+        {
+          "w": "a",
+          "s": 290,
+          "e": 294
+        },
+        {
+          "w": "valid",
+          "s": 294,
+          "e": 302
+        },
+        {
+          "w": "enum",
+          "s": 302,
+          "e": 313
+        },
+        {
+          "w": "value",
+          "s": 313,
+          "e": 319
+        },
+        {
+          "w": "that",
+          "s": 319,
+          "e": 327
+        },
+        {
+          "w": "is",
+          "s": 327,
+          "e": 330
+        },
+        {
+          "w": "factually",
+          "s": 330,
+          "e": 342
+        },
+        {
+          "w": "wrong.",
+          "s": 342,
+          "e": 350
+        },
+        {
+          "w": "A",
+          "s": 362,
+          "e": 371
+        },
+        {
+          "w": "plausible",
+          "s": 371,
+          "e": 381
+        },
+        {
+          "w": "number",
+          "s": 381,
+          "e": 391
+        },
+        {
+          "w": "can",
+          "s": 391,
+          "e": 398
+        },
+        {
+          "w": "land",
+          "s": 398,
+          "e": 405
+        },
+        {
+          "w": "in",
+          "s": 405,
+          "e": 409
+        },
+        {
+          "w": "a",
+          "s": 409,
+          "e": 412
+        },
+        {
+          "w": "field",
+          "s": 412,
+          "e": 418
+        },
+        {
+          "w": "that",
+          "s": 418,
+          "e": 423
+        },
+        {
+          "w": "should",
+          "s": 423,
+          "e": 428
+        },
+        {
+          "w": "have",
+          "s": 428,
+          "e": 431
+        },
+        {
+          "w": "been",
+          "s": 431,
+          "e": 434
+        },
+        {
+          "w": "null.",
+          "s": 434,
+          "e": 441
+        },
+        {
+          "w": "There",
+          "s": 451,
+          "e": 463
+        },
+        {
+          "w": "are",
+          "s": 463,
+          "e": 466
+        },
+        {
+          "w": "also",
+          "s": 466,
+          "e": 473
+        },
+        {
+          "w": "hard",
+          "s": 473,
+          "e": 479
+        },
+        {
+          "w": "stops.",
+          "s": 479,
+          "e": 490
+        },
+        {
+          "w": "If",
+          "s": 517,
+          "e": 533
+        },
+        {
+          "w": "the",
+          "s": 533,
+          "e": 537
+        },
+        {
+          "w": "model",
+          "s": 537,
+          "e": 543
+        },
+        {
+          "w": "refuses,",
+          "s": 543,
+          "e": 555
+        },
+        {
+          "w": "or",
+          "s": 555,
+          "e": 566
+        },
+        {
+          "w": "hits",
+          "s": 566,
+          "e": 572
+        },
+        {
+          "w": "the",
+          "s": 572,
+          "e": 575
+        },
+        {
+          "w": "token",
+          "s": 575,
+          "e": 581
+        },
+        {
+          "w": "limit,",
+          "s": 581,
+          "e": 589
+        },
+        {
+          "w": "you",
+          "s": 596,
+          "e": 603
+        },
+        {
+          "w": "can",
+          "s": 603,
+          "e": 607
+        },
+        {
+          "w": "get",
+          "s": 607,
+          "e": 611
+        },
+        {
+          "w": "an",
+          "s": 611,
+          "e": 615
+        },
+        {
+          "w": "incomplete",
+          "s": 615,
+          "e": 623
+        },
+        {
+          "w": "response",
+          "s": 623,
+          "e": 635
+        },
+        {
+          "w": "that",
+          "s": 635,
+          "e": 646
+        },
+        {
+          "w": "never",
+          "s": 646,
+          "e": 652
+        },
+        {
+          "w": "finishes",
+          "s": 652,
+          "e": 663
+        },
+        {
+          "w": "the",
+          "s": 663,
+          "e": 668
+        },
+        {
+          "w": "grammar.",
+          "s": 668,
+          "e": 674
+        },
+        {
+          "w": "OpenAI",
+          "s": 694,
+          "e": 709
+        },
+        {
+          "w": "tells",
+          "s": 709,
+          "e": 719
+        },
+        {
+          "w": "developers",
+          "s": 719,
+          "e": 731
+        },
+        {
+          "w": "to",
+          "s": 731,
+          "e": 740
+        },
+        {
+          "w": "handle",
+          "s": 740,
+          "e": 747
+        },
+        {
+          "w": "refusals",
+          "s": 747,
+          "e": 764
+        },
+        {
+          "w": "and",
+          "s": 764,
+          "e": 768
+        },
+        {
+          "w": "incomplete",
+          "s": 768,
+          "e": 777
+        },
+        {
+          "w": "responses.",
+          "s": 777,
+          "e": 790
+        },
+        {
+          "w": "Anthropic",
+          "s": 817,
+          "e": 832
+        },
+        {
+          "w": "says",
+          "s": 832,
+          "e": 838
+        },
+        {
+          "w": "only",
+          "s": 838,
+          "e": 848
+        },
+        {
+          "w": "parse",
+          "s": 848,
+          "e": 859
+        },
+        {
+          "w": "when",
+          "s": 859,
+          "e": 866
+        },
+        {
+          "w": "the",
+          "s": 866,
+          "e": 869
+        },
+        {
+          "w": "stop",
+          "s": 869,
+          "e": 875
+        },
+        {
+          "w": "reason",
+          "s": 875,
+          "e": 883
+        },
+        {
+          "w": "is",
+          "s": 883,
+          "e": 889
+        },
+        {
+          "w": "end",
+          "s": 889,
+          "e": 901
+        },
+        {
+          "w": "turn.",
+          "s": 901,
+          "e": 916
+        }
+      ]
+    },
+    {
+      "paragraph": 9,
+      "chapterId": "04-guarantees-limits",
+      "startFrame": 6951,
+      "durationInFrames": 1014,
+      "leadFrames": 15,
+      "voiceFrames": 990,
+      "audioFile": "voiceover/009.the-second-limit.mp3",
+      "timingSource": "whisper",
+      "text": "The second limit is the schema itself. Every provider supports a subset of JSON Schema, and the subsets do not match. OpenAI's strict mode requires every field to be required and forbids extra properties. Gemini ignores string length limits, property counts, and unique item checks during decoding. Its docs say to validate those in your application. llama dot c p p skips unsupported features silently, so a schema can look stricter than the grammar that actually runs. This is the quiet failure mode. You believe you enforced a rule, but the decoder never saw it.",
+      "words": [
+        {
+          "w": "The",
+          "s": 15,
+          "e": 23
+        },
+        {
+          "w": "second",
+          "s": 23,
+          "e": 28
+        },
+        {
+          "w": "limit",
+          "s": 28,
+          "e": 35
+        },
+        {
+          "w": "is",
+          "s": 35,
+          "e": 41
+        },
+        {
+          "w": "the",
+          "s": 41,
+          "e": 45
+        },
+        {
+          "w": "schema",
+          "s": 45,
+          "e": 53
+        },
+        {
+          "w": "itself.",
+          "s": 53,
+          "e": 61
+        },
+        {
+          "w": "Every",
+          "s": 77,
+          "e": 92
+        },
+        {
+          "w": "provider",
+          "s": 92,
+          "e": 104
+        },
+        {
+          "w": "supports",
+          "s": 104,
+          "e": 114
+        },
+        {
+          "w": "a",
+          "s": 114,
+          "e": 122
+        },
+        {
+          "w": "subset",
+          "s": 122,
+          "e": 131
+        },
+        {
+          "w": "of",
+          "s": 131,
+          "e": 139
+        },
+        {
+          "w": "JSON",
+          "s": 139,
+          "e": 146
+        },
+        {
+          "w": "Schema,",
+          "s": 146,
+          "e": 159
+        },
+        {
+          "w": "and",
+          "s": 163,
+          "e": 174
+        },
+        {
+          "w": "the",
+          "s": 174,
+          "e": 176
+        },
+        {
+          "w": "subsets",
+          "s": 176,
+          "e": 189
+        },
+        {
+          "w": "do",
+          "s": 189,
+          "e": 194
+        },
+        {
+          "w": "not",
+          "s": 194,
+          "e": 199
+        },
+        {
+          "w": "match.",
+          "s": 199,
+          "e": 207
+        },
+        {
+          "w": "OpenAI's",
+          "s": 236,
+          "e": 253
+        },
+        {
+          "w": "strict",
+          "s": 253,
+          "e": 258
+        },
+        {
+          "w": "mode",
+          "s": 258,
+          "e": 267
+        },
+        {
+          "w": "requires",
+          "s": 267,
+          "e": 277
+        },
+        {
+          "w": "every",
+          "s": 277,
+          "e": 290
+        },
+        {
+          "w": "field",
+          "s": 290,
+          "e": 299
+        },
+        {
+          "w": "to",
+          "s": 299,
+          "e": 304
+        },
+        {
+          "w": "be",
+          "s": 304,
+          "e": 306
+        },
+        {
+          "w": "required",
+          "s": 306,
+          "e": 317
+        },
+        {
+          "w": "and",
+          "s": 317,
+          "e": 326
+        },
+        {
+          "w": "forbids",
+          "s": 326,
+          "e": 339
+        },
+        {
+          "w": "extra",
+          "s": 339,
+          "e": 344
+        },
+        {
+          "w": "properties.",
+          "s": 344,
+          "e": 358
+        },
+        {
+          "w": "Gemini",
+          "s": 374,
+          "e": 391
+        },
+        {
+          "w": "ignores",
+          "s": 391,
+          "e": 410
+        },
+        {
+          "w": "string",
+          "s": 410,
+          "e": 417
+        },
+        {
+          "w": "length",
+          "s": 417,
+          "e": 423
+        },
+        {
+          "w": "limits,",
+          "s": 423,
+          "e": 433
+        },
+        {
+          "w": "property",
+          "s": 440,
+          "e": 454
+        },
+        {
+          "w": "counts,",
+          "s": 454,
+          "e": 464
+        },
+        {
+          "w": "and",
+          "s": 470,
+          "e": 478
+        },
+        {
+          "w": "unique",
+          "s": 478,
+          "e": 485
+        },
+        {
+          "w": "item",
+          "s": 485,
+          "e": 494
+        },
+        {
+          "w": "checks",
+          "s": 494,
+          "e": 501
+        },
+        {
+          "w": "during",
+          "s": 501,
+          "e": 510
+        },
+        {
+          "w": "decoding.",
+          "s": 510,
+          "e": 524
+        },
+        {
+          "w": "Its",
+          "s": 535,
+          "e": 551
+        },
+        {
+          "w": "docs",
+          "s": 551,
+          "e": 559
+        },
+        {
+          "w": "say",
+          "s": 559,
+          "e": 566
+        },
+        {
+          "w": "to",
+          "s": 566,
+          "e": 569
+        },
+        {
+          "w": "validate",
+          "s": 569,
+          "e": 577
+        },
+        {
+          "w": "those",
+          "s": 577,
+          "e": 587
+        },
+        {
+          "w": "in",
+          "s": 587,
+          "e": 593
+        },
+        {
+          "w": "your",
+          "s": 593,
+          "e": 597
+        },
+        {
+          "w": "application.",
+          "s": 597,
+          "e": 608
+        },
+        {
+          "w": "llama",
+          "s": 634,
+          "e": 643
+        },
+        {
+          "w": "dot",
+          "s": 643,
+          "e": 655
+        },
+        {
+          "w": "c",
+          "s": 655,
+          "e": 659
+        },
+        {
+          "w": "p",
+          "s": 659,
+          "e": 663
+        },
+        {
+          "w": "p",
+          "s": 663,
+          "e": 667
+        },
+        {
+          "w": "skips",
+          "s": 667,
+          "e": 683
+        },
+        {
+          "w": "unsupported",
+          "s": 683,
+          "e": 698
+        },
+        {
+          "w": "features",
+          "s": 698,
+          "e": 706
+        },
+        {
+          "w": "silently,",
+          "s": 706,
+          "e": 718
+        },
+        {
+          "w": "so",
+          "s": 725,
+          "e": 734
+        },
+        {
+          "w": "a",
+          "s": 734,
+          "e": 738
+        },
+        {
+          "w": "schema",
+          "s": 738,
+          "e": 746
+        },
+        {
+          "w": "can",
+          "s": 746,
+          "e": 751
+        },
+        {
+          "w": "look",
+          "s": 751,
+          "e": 756
+        },
+        {
+          "w": "stricter",
+          "s": 756,
+          "e": 769
+        },
+        {
+          "w": "than",
+          "s": 769,
+          "e": 772
+        },
+        {
+          "w": "the",
+          "s": 772,
+          "e": 776
+        },
+        {
+          "w": "grammar",
+          "s": 776,
+          "e": 783
+        },
+        {
+          "w": "that",
+          "s": 783,
+          "e": 788
+        },
+        {
+          "w": "actually",
+          "s": 788,
+          "e": 796
+        },
+        {
+          "w": "runs.",
+          "s": 796,
+          "e": 805
+        },
+        {
+          "w": "This",
+          "s": 816,
+          "e": 833
+        },
+        {
+          "w": "is",
+          "s": 833,
+          "e": 838
+        },
+        {
+          "w": "the",
+          "s": 838,
+          "e": 843
+        },
+        {
+          "w": "quiet",
+          "s": 843,
+          "e": 848
+        },
+        {
+          "w": "failure",
+          "s": 848,
+          "e": 857
+        },
+        {
+          "w": "mode.",
+          "s": 857,
+          "e": 866
+        },
+        {
+          "w": "You",
+          "s": 889,
+          "e": 902
+        },
+        {
+          "w": "believe",
+          "s": 902,
+          "e": 910
+        },
+        {
+          "w": "you",
+          "s": 910,
+          "e": 917
+        },
+        {
+          "w": "enforced",
+          "s": 917,
+          "e": 924
+        },
+        {
+          "w": "a",
+          "s": 924,
+          "e": 932
+        },
+        {
+          "w": "rule,",
+          "s": 932,
+          "e": 937
+        },
+        {
+          "w": "but",
+          "s": 943,
+          "e": 952
+        },
+        {
+          "w": "the",
+          "s": 952,
+          "e": 956
+        },
+        {
+          "w": "decoder",
+          "s": 956,
+          "e": 969
+        },
+        {
+          "w": "never",
+          "s": 969,
+          "e": 974
+        },
+        {
+          "w": "saw",
+          "s": 974,
+          "e": 982
+        },
+        {
+          "w": "it.",
+          "s": 982,
+          "e": 988
+        }
+      ]
+    },
+    {
+      "paragraph": 10,
+      "chapterId": "04-guarantees-limits",
+      "startFrame": 7965,
+      "durationInFrames": 984,
+      "leadFrames": 15,
+      "voiceFrames": 960,
+      "audioFile": "voiceover/010.then-there-is.mp3",
+      "timingSource": "whisper",
+      "text": "Then there is the reasoning cost. A twenty twenty four study called Let Me Speak Freely tested models on math and logic under different format restrictions. Performance dropped, and stricter formats dropped further. On a grade school math benchmark, Claude 3 Haiku fell from eighty six point five in plain text to twenty three point four with a schema constraint. The older GPT three point five model put the answer key before the reasoning key, so the model answered before it thought. A later paper showed greedy grammar masking can distort the model's distribution, producing grammatical but unlikely outputs.",
+      "words": [
+        {
+          "w": "Then",
+          "s": 15,
+          "e": 26
+        },
+        {
+          "w": "there",
+          "s": 26,
+          "e": 32
+        },
+        {
+          "w": "is",
+          "s": 32,
+          "e": 37
+        },
+        {
+          "w": "the",
+          "s": 37,
+          "e": 41
+        },
+        {
+          "w": "reasoning",
+          "s": 41,
+          "e": 49
+        },
+        {
+          "w": "cost.",
+          "s": 49,
+          "e": 64
+        },
+        {
+          "w": "A",
+          "s": 92,
+          "e": 94
+        },
+        {
+          "w": "twenty",
+          "s": 94,
+          "e": 100
+        },
+        {
+          "w": "twenty",
+          "s": 100,
+          "e": 107
+        },
+        {
+          "w": "four",
+          "s": 107,
+          "e": 110
+        },
+        {
+          "w": "study",
+          "s": 110,
+          "e": 124
+        },
+        {
+          "w": "called",
+          "s": 124,
+          "e": 134
+        },
+        {
+          "w": "Let",
+          "s": 134,
+          "e": 140
+        },
+        {
+          "w": "Me",
+          "s": 140,
+          "e": 146
+        },
+        {
+          "w": "Speak",
+          "s": 146,
+          "e": 152
+        },
+        {
+          "w": "Freely",
+          "s": 152,
+          "e": 167
+        },
+        {
+          "w": "tested",
+          "s": 167,
+          "e": 176
+        },
+        {
+          "w": "models",
+          "s": 176,
+          "e": 187
+        },
+        {
+          "w": "on",
+          "s": 187,
+          "e": 194
+        },
+        {
+          "w": "math",
+          "s": 194,
+          "e": 203
+        },
+        {
+          "w": "and",
+          "s": 203,
+          "e": 210
+        },
+        {
+          "w": "logic",
+          "s": 210,
+          "e": 218
+        },
+        {
+          "w": "under",
+          "s": 218,
+          "e": 227
+        },
+        {
+          "w": "different",
+          "s": 227,
+          "e": 239
+        },
+        {
+          "w": "format",
+          "s": 239,
+          "e": 248
+        },
+        {
+          "w": "restrictions.",
+          "s": 248,
+          "e": 266
+        },
+        {
+          "w": "Performance",
+          "s": 289,
+          "e": 300
+        },
+        {
+          "w": "dropped,",
+          "s": 300,
+          "e": 314
+        },
+        {
+          "w": "and",
+          "s": 314,
+          "e": 327
+        },
+        {
+          "w": "stricter",
+          "s": 327,
+          "e": 334
+        },
+        {
+          "w": "formats",
+          "s": 334,
+          "e": 346
+        },
+        {
+          "w": "dropped",
+          "s": 346,
+          "e": 353
+        },
+        {
+          "w": "further.",
+          "s": 353,
+          "e": 365
+        },
+        {
+          "w": "On",
+          "s": 383,
+          "e": 388
+        },
+        {
+          "w": "a",
+          "s": 388,
+          "e": 393
+        },
+        {
+          "w": "grade",
+          "s": 393,
+          "e": 397
+        },
+        {
+          "w": "school",
+          "s": 397,
+          "e": 403
+        },
+        {
+          "w": "math",
+          "s": 403,
+          "e": 412
+        },
+        {
+          "w": "benchmark,",
+          "s": 412,
+          "e": 427
+        },
+        {
+          "w": "Claude",
+          "s": 437,
+          "e": 442
+        },
+        {
+          "w": "3",
+          "s": 442,
+          "e": 451
+        },
+        {
+          "w": "Haiku",
+          "s": 451,
+          "e": 462
+        },
+        {
+          "w": "fell",
+          "s": 462,
+          "e": 470
+        },
+        {
+          "w": "from",
+          "s": 470,
+          "e": 476
+        },
+        {
+          "w": "eighty",
+          "s": 476,
+          "e": 478
+        },
+        {
+          "w": "six",
+          "s": 478,
+          "e": 480
+        },
+        {
+          "w": "point",
+          "s": 480,
+          "e": 486
+        },
+        {
+          "w": "five",
+          "s": 486,
+          "e": 503
+        },
+        {
+          "w": "in",
+          "s": 503,
+          "e": 508
+        },
+        {
+          "w": "plain",
+          "s": 508,
+          "e": 515
+        },
+        {
+          "w": "text",
+          "s": 515,
+          "e": 526
+        },
+        {
+          "w": "to",
+          "s": 526,
+          "e": 538
+        },
+        {
+          "w": "twenty",
+          "s": 538,
+          "e": 540
+        },
+        {
+          "w": "three",
+          "s": 540,
+          "e": 542
+        },
+        {
+          "w": "point",
+          "s": 542,
+          "e": 548
+        },
+        {
+          "w": "four",
+          "s": 548,
+          "e": 564
+        },
+        {
+          "w": "with",
+          "s": 564,
+          "e": 569
+        },
+        {
+          "w": "a",
+          "s": 569,
+          "e": 574
+        },
+        {
+          "w": "schema",
+          "s": 574,
+          "e": 579
+        },
+        {
+          "w": "constraint.",
+          "s": 579,
+          "e": 593
+        },
+        {
+          "w": "The",
+          "s": 616,
+          "e": 622
+        },
+        {
+          "w": "older",
+          "s": 622,
+          "e": 629
+        },
+        {
+          "w": "GPT",
+          "s": 629,
+          "e": 642
+        },
+        {
+          "w": "three",
+          "s": 642,
+          "e": 649
+        },
+        {
+          "w": "point",
+          "s": 649,
+          "e": 651
+        },
+        {
+          "w": "five",
+          "s": 649,
+          "e": 662
+        },
+        {
+          "w": "model",
+          "s": 662,
+          "e": 671
+        },
+        {
+          "w": "put",
+          "s": 671,
+          "e": 679
+        },
+        {
+          "w": "the",
+          "s": 679,
+          "e": 685
+        },
+        {
+          "w": "answer",
+          "s": 685,
+          "e": 691
+        },
+        {
+          "w": "key",
+          "s": 691,
+          "e": 698
+        },
+        {
+          "w": "before",
+          "s": 698,
+          "e": 706
+        },
+        {
+          "w": "the",
+          "s": 706,
+          "e": 711
+        },
+        {
+          "w": "reasoning",
+          "s": 711,
+          "e": 718
+        },
+        {
+          "w": "key,",
+          "s": 718,
+          "e": 728
+        },
+        {
+          "w": "so",
+          "s": 733,
+          "e": 737
+        },
+        {
+          "w": "the",
+          "s": 737,
+          "e": 741
+        },
+        {
+          "w": "model",
+          "s": 741,
+          "e": 746
+        },
+        {
+          "w": "answered",
+          "s": 746,
+          "e": 757
+        },
+        {
+          "w": "before",
+          "s": 757,
+          "e": 766
+        },
+        {
+          "w": "it",
+          "s": 766,
+          "e": 768
+        },
+        {
+          "w": "thought.",
+          "s": 766,
+          "e": 778
+        },
+        {
+          "w": "A",
+          "s": 795,
+          "e": 801
+        },
+        {
+          "w": "later",
+          "s": 801,
+          "e": 806
+        },
+        {
+          "w": "paper",
+          "s": 806,
+          "e": 817
+        },
+        {
+          "w": "showed",
+          "s": 817,
+          "e": 824
+        },
+        {
+          "w": "greedy",
+          "s": 824,
+          "e": 834
+        },
+        {
+          "w": "grammar",
+          "s": 834,
+          "e": 843
+        },
+        {
+          "w": "masking",
+          "s": 843,
+          "e": 857
+        },
+        {
+          "w": "can",
+          "s": 857,
+          "e": 862
+        },
+        {
+          "w": "distort",
+          "s": 862,
+          "e": 869
+        },
+        {
+          "w": "the",
+          "s": 869,
+          "e": 876
+        },
+        {
+          "w": "model's",
+          "s": 876,
+          "e": 886
+        },
+        {
+          "w": "distribution,",
+          "s": 886,
+          "e": 902
+        },
+        {
+          "w": "producing",
+          "s": 902,
+          "e": 918
+        },
+        {
+          "w": "grammatical",
+          "s": 918,
+          "e": 935
+        },
+        {
+          "w": "but",
+          "s": 935,
+          "e": 941
+        },
+        {
+          "w": "unlikely",
+          "s": 941,
+          "e": 953
+        },
+        {
+          "w": "outputs.",
+          "s": 953,
+          "e": 965
+        }
+      ]
+    },
+    {
+      "paragraph": 11,
+      "chapterId": "05-production-playbook",
+      "startFrame": 8967,
+      "durationInFrames": 911,
+      "leadFrames": 15,
+      "voiceFrames": 887,
+      "audioFile": "voiceover/011.so-the-first.mp3",
+      "timingSource": "whisper",
+      "text": "So the first rule is to design the schema around how the model thinks. Put reasoning before the answer. Give the model room to work in a scratchpad field, or let a reasoning model think outside the grammar and constrain only the final answer. OpenAI's docs show a separate reasoning field for exactly this. Anthropic notes that thinking is not constrained by the output schema. And V L L M applies the grammar only after the reasoning boundary. If your schema forces a verdict in the first token, you are asking the model to skip its own computation.",
+      "words": [
+        {
+          "w": "So",
+          "s": 15,
+          "e": 24
+        },
+        {
+          "w": "the",
+          "s": 24,
+          "e": 26
+        },
+        {
+          "w": "first",
+          "s": 26,
+          "e": 34
+        },
+        {
+          "w": "rule",
+          "s": 34,
+          "e": 42
+        },
+        {
+          "w": "is",
+          "s": 42,
+          "e": 50
+        },
+        {
+          "w": "to",
+          "s": 50,
+          "e": 53
+        },
+        {
+          "w": "design",
+          "s": 53,
+          "e": 64
+        },
+        {
+          "w": "the",
+          "s": 64,
+          "e": 68
+        },
+        {
+          "w": "schema",
+          "s": 68,
+          "e": 77
+        },
+        {
+          "w": "around",
+          "s": 77,
+          "e": 86
+        },
+        {
+          "w": "how",
+          "s": 86,
+          "e": 93
+        },
+        {
+          "w": "the",
+          "s": 93,
+          "e": 99
+        },
+        {
+          "w": "model",
+          "s": 99,
+          "e": 106
+        },
+        {
+          "w": "thinks.",
+          "s": 106,
+          "e": 115
+        },
+        {
+          "w": "Put",
+          "s": 125,
+          "e": 140
+        },
+        {
+          "w": "reasoning",
+          "s": 140,
+          "e": 152
+        },
+        {
+          "w": "before",
+          "s": 152,
+          "e": 161
+        },
+        {
+          "w": "the",
+          "s": 161,
+          "e": 168
+        },
+        {
+          "w": "answer.",
+          "s": 168,
+          "e": 177
+        },
+        {
+          "w": "Give",
+          "s": 189,
+          "e": 205
+        },
+        {
+          "w": "the",
+          "s": 205,
+          "e": 209
+        },
+        {
+          "w": "model",
+          "s": 209,
+          "e": 216
+        },
+        {
+          "w": "room",
+          "s": 216,
+          "e": 223
+        },
+        {
+          "w": "to",
+          "s": 223,
+          "e": 227
+        },
+        {
+          "w": "work",
+          "s": 227,
+          "e": 235
+        },
+        {
+          "w": "in",
+          "s": 235,
+          "e": 240
+        },
+        {
+          "w": "a",
+          "s": 240,
+          "e": 242
+        },
+        {
+          "w": "scratchpad",
+          "s": 242,
+          "e": 254
+        },
+        {
+          "w": "field,",
+          "s": 254,
+          "e": 265
+        },
+        {
+          "w": "or",
+          "s": 270,
+          "e": 281
+        },
+        {
+          "w": "let",
+          "s": 281,
+          "e": 284
+        },
+        {
+          "w": "a",
+          "s": 284,
+          "e": 287
+        },
+        {
+          "w": "reasoning",
+          "s": 287,
+          "e": 296
+        },
+        {
+          "w": "model",
+          "s": 296,
+          "e": 303
+        },
+        {
+          "w": "think",
+          "s": 303,
+          "e": 311
+        },
+        {
+          "w": "outside",
+          "s": 311,
+          "e": 321
+        },
+        {
+          "w": "the",
+          "s": 321,
+          "e": 329
+        },
+        {
+          "w": "grammar",
+          "s": 329,
+          "e": 337
+        },
+        {
+          "w": "and",
+          "s": 337,
+          "e": 344
+        },
+        {
+          "w": "constrain",
+          "s": 344,
+          "e": 356
+        },
+        {
+          "w": "only",
+          "s": 356,
+          "e": 365
+        },
+        {
+          "w": "the",
+          "s": 365,
+          "e": 370
+        },
+        {
+          "w": "final",
+          "s": 370,
+          "e": 375
+        },
+        {
+          "w": "answer.",
+          "s": 375,
+          "e": 387
+        },
+        {
+          "w": "OpenAI's",
+          "s": 410,
+          "e": 426
+        },
+        {
+          "w": "docs",
+          "s": 426,
+          "e": 433
+        },
+        {
+          "w": "show",
+          "s": 433,
+          "e": 441
+        },
+        {
+          "w": "a",
+          "s": 441,
+          "e": 445
+        },
+        {
+          "w": "separate",
+          "s": 445,
+          "e": 452
+        },
+        {
+          "w": "reasoning",
+          "s": 452,
+          "e": 463
+        },
+        {
+          "w": "field",
+          "s": 463,
+          "e": 471
+        },
+        {
+          "w": "for",
+          "s": 471,
+          "e": 477
+        },
+        {
+          "w": "exactly",
+          "s": 477,
+          "e": 486
+        },
+        {
+          "w": "this.",
+          "s": 486,
+          "e": 500
+        },
+        {
+          "w": "Anthropic",
+          "s": 518,
+          "e": 533
+        },
+        {
+          "w": "notes",
+          "s": 533,
+          "e": 544
+        },
+        {
+          "w": "that",
+          "s": 544,
+          "e": 551
+        },
+        {
+          "w": "thinking",
+          "s": 551,
+          "e": 560
+        },
+        {
+          "w": "is",
+          "s": 560,
+          "e": 568
+        },
+        {
+          "w": "not",
+          "s": 568,
+          "e": 574
+        },
+        {
+          "w": "constrained",
+          "s": 574,
+          "e": 586
+        },
+        {
+          "w": "by",
+          "s": 586,
+          "e": 595
+        },
+        {
+          "w": "the",
+          "s": 595,
+          "e": 598
+        },
+        {
+          "w": "output",
+          "s": 598,
+          "e": 604
+        },
+        {
+          "w": "schema.",
+          "s": 604,
+          "e": 615
+        },
+        {
+          "w": "And",
+          "s": 626,
+          "e": 641
+        },
+        {
+          "w": "V",
+          "s": 641,
+          "e": 647
+        },
+        {
+          "w": "L",
+          "s": 647,
+          "e": 652
+        },
+        {
+          "w": "L",
+          "s": 652,
+          "e": 658
+        },
+        {
+          "w": "M",
+          "s": 658,
+          "e": 663
+        },
+        {
+          "w": "applies",
+          "s": 663,
+          "e": 675
+        },
+        {
+          "w": "the",
+          "s": 675,
+          "e": 682
+        },
+        {
+          "w": "grammar",
+          "s": 682,
+          "e": 689
+        },
+        {
+          "w": "only",
+          "s": 689,
+          "e": 698
+        },
+        {
+          "w": "after",
+          "s": 698,
+          "e": 709
+        },
+        {
+          "w": "the",
+          "s": 709,
+          "e": 713
+        },
+        {
+          "w": "reasoning",
+          "s": 713,
+          "e": 722
+        },
+        {
+          "w": "boundary.",
+          "s": 722,
+          "e": 732
+        },
+        {
+          "w": "If",
+          "s": 743,
+          "e": 755
+        },
+        {
+          "w": "your",
+          "s": 755,
+          "e": 758
+        },
+        {
+          "w": "schema",
+          "s": 758,
+          "e": 767
+        },
+        {
+          "w": "forces",
+          "s": 767,
+          "e": 776
+        },
+        {
+          "w": "a",
+          "s": 776,
+          "e": 781
+        },
+        {
+          "w": "verdict",
+          "s": 781,
+          "e": 789
+        },
+        {
+          "w": "in",
+          "s": 789,
+          "e": 794
+        },
+        {
+          "w": "the",
+          "s": 794,
+          "e": 796
+        },
+        {
+          "w": "first",
+          "s": 795,
+          "e": 802
+        },
+        {
+          "w": "token,",
+          "s": 802,
+          "e": 811
+        },
+        {
+          "w": "you",
+          "s": 817,
+          "e": 823
+        },
+        {
+          "w": "are",
+          "s": 823,
+          "e": 826
+        },
+        {
+          "w": "asking",
+          "s": 826,
+          "e": 834
+        },
+        {
+          "w": "the",
+          "s": 834,
+          "e": 839
+        },
+        {
+          "w": "model",
+          "s": 839,
+          "e": 846
+        },
+        {
+          "w": "to",
+          "s": 846,
+          "e": 850
+        },
+        {
+          "w": "skip",
+          "s": 850,
+          "e": 856
+        },
+        {
+          "w": "its",
+          "s": 856,
+          "e": 860
+        },
+        {
+          "w": "own",
+          "s": 860,
+          "e": 864
+        },
+        {
+          "w": "computation.",
+          "s": 864,
+          "e": 875
+        }
+      ]
+    },
+    {
+      "paragraph": 12,
+      "chapterId": "05-production-playbook",
+      "startFrame": 9878,
+      "durationInFrames": 896,
+      "leadFrames": 15,
+      "voiceFrames": 872,
+      "audioFile": "voiceover/012.the-second-rule.mp3",
+      "timingSource": "whisper",
+      "text": "The second rule is to validate what the grammar cannot. Check business rules in code, ranges, cross-field consistency, dates, totals, permissions. Treat a schema-valid response as untrusted input. Handle refusals and truncation explicitly. If validation fails, retry with the specific error, not the same prompt again. Sending the error message back gives the model something concrete to fix. That turns a silent bad record into a recoverable event. The grammar handles syntax. Your application still owns correctness.",
+      "words": [
+        {
+          "w": "The",
+          "s": 15,
+          "e": 23
+        },
+        {
+          "w": "second",
+          "s": 23,
+          "e": 29
+        },
+        {
+          "w": "rule",
+          "s": 29,
+          "e": 36
+        },
+        {
+          "w": "is",
+          "s": 36,
+          "e": 41
+        },
+        {
+          "w": "to",
+          "s": 41,
+          "e": 44
+        },
+        {
+          "w": "validate",
+          "s": 44,
+          "e": 53
+        },
+        {
+          "w": "what",
+          "s": 53,
+          "e": 60
+        },
+        {
+          "w": "the",
+          "s": 60,
+          "e": 64
+        },
+        {
+          "w": "grammar",
+          "s": 64,
+          "e": 71
+        },
+        {
+          "w": "cannot.",
+          "s": 71,
+          "e": 79
+        },
+        {
+          "w": "Check",
+          "s": 89,
+          "e": 106
+        },
+        {
+          "w": "business",
+          "s": 106,
+          "e": 113
+        },
+        {
+          "w": "rules",
+          "s": 113,
+          "e": 124
+        },
+        {
+          "w": "in",
+          "s": 124,
+          "e": 128
+        },
+        {
+          "w": "code,",
+          "s": 128,
+          "e": 135
+        },
+        {
+          "w": "ranges,",
+          "s": 142,
+          "e": 155
+        },
+        {
+          "w": "cross-field",
+          "s": 162,
+          "e": 182
+        },
+        {
+          "w": "consistency,",
+          "s": 182,
+          "e": 193
+        },
+        {
+          "w": "dates,",
+          "s": 208,
+          "e": 219
+        },
+        {
+          "w": "totals,",
+          "s": 224,
+          "e": 238
+        },
+        {
+          "w": "permissions.",
+          "s": 239,
+          "e": 246
+        },
+        {
+          "w": "Treat",
+          "s": 262,
+          "e": 278
+        },
+        {
+          "w": "a",
+          "s": 278,
+          "e": 283
+        },
+        {
+          "w": "schema-valid",
+          "s": 283,
+          "e": 298
+        },
+        {
+          "w": "response",
+          "s": 298,
+          "e": 308
+        },
+        {
+          "w": "as",
+          "s": 308,
+          "e": 320
+        },
+        {
+          "w": "untrusted",
+          "s": 320,
+          "e": 334
+        },
+        {
+          "w": "input.",
+          "s": 334,
+          "e": 342
+        },
+        {
+          "w": "Handle",
+          "s": 352,
+          "e": 368
+        },
+        {
+          "w": "refusals",
+          "s": 368,
+          "e": 384
+        },
+        {
+          "w": "and",
+          "s": 384,
+          "e": 386
+        },
+        {
+          "w": "truncation",
+          "s": 386,
+          "e": 397
+        },
+        {
+          "w": "explicitly.",
+          "s": 397,
+          "e": 411
+        },
+        {
+          "w": "If",
+          "s": 427,
+          "e": 443
+        },
+        {
+          "w": "validation",
+          "s": 443,
+          "e": 454
+        },
+        {
+          "w": "fails,",
+          "s": 454,
+          "e": 468
+        },
+        {
+          "w": "retry",
+          "s": 477,
+          "e": 491
+        },
+        {
+          "w": "with",
+          "s": 491,
+          "e": 497
+        },
+        {
+          "w": "the",
+          "s": 497,
+          "e": 499
+        },
+        {
+          "w": "specific",
+          "s": 499,
+          "e": 506
+        },
+        {
+          "w": "error,",
+          "s": 506,
+          "e": 520
+        },
+        {
+          "w": "not",
+          "s": 523,
+          "e": 529
+        },
+        {
+          "w": "the",
+          "s": 529,
+          "e": 533
+        },
+        {
+          "w": "same",
+          "s": 533,
+          "e": 539
+        },
+        {
+          "w": "prompt",
+          "s": 539,
+          "e": 547
+        },
+        {
+          "w": "again.",
+          "s": 547,
+          "e": 554
+        },
+        {
+          "w": "Sending",
+          "s": 563,
+          "e": 580
+        },
+        {
+          "w": "the",
+          "s": 580,
+          "e": 584
+        },
+        {
+          "w": "error",
+          "s": 584,
+          "e": 589
+        },
+        {
+          "w": "message",
+          "s": 589,
+          "e": 596
+        },
+        {
+          "w": "back",
+          "s": 596,
+          "e": 606
+        },
+        {
+          "w": "gives",
+          "s": 606,
+          "e": 616
+        },
+        {
+          "w": "the",
+          "s": 616,
+          "e": 620
+        },
+        {
+          "w": "model",
+          "s": 620,
+          "e": 625
+        },
+        {
+          "w": "something",
+          "s": 625,
+          "e": 631
+        },
+        {
+          "w": "concrete",
+          "s": 631,
+          "e": 646
+        },
+        {
+          "w": "to",
+          "s": 646,
+          "e": 653
+        },
+        {
+          "w": "fix.",
+          "s": 653,
+          "e": 661
+        },
+        {
+          "w": "That",
+          "s": 667,
+          "e": 683
+        },
+        {
+          "w": "turns",
+          "s": 683,
+          "e": 690
+        },
+        {
+          "w": "a",
+          "s": 690,
+          "e": 694
+        },
+        {
+          "w": "silent",
+          "s": 694,
+          "e": 702
+        },
+        {
+          "w": "bad",
+          "s": 702,
+          "e": 707
+        },
+        {
+          "w": "record",
+          "s": 707,
+          "e": 715
+        },
+        {
+          "w": "into",
+          "s": 715,
+          "e": 724
+        },
+        {
+          "w": "a",
+          "s": 724,
+          "e": 728
+        },
+        {
+          "w": "recoverable",
+          "s": 728,
+          "e": 743
+        },
+        {
+          "w": "event.",
+          "s": 743,
+          "e": 750
+        },
+        {
+          "w": "The",
+          "s": 764,
+          "e": 776
+        },
+        {
+          "w": "grammar",
+          "s": 776,
+          "e": 783
+        },
+        {
+          "w": "handles",
+          "s": 783,
+          "e": 791
+        },
+        {
+          "w": "syntax.",
+          "s": 791,
+          "e": 802
+        },
+        {
+          "w": "Your",
+          "s": 814,
+          "e": 829
+        },
+        {
+          "w": "application",
+          "s": 829,
+          "e": 838
+        },
+        {
+          "w": "still",
+          "s": 838,
+          "e": 850
+        },
+        {
+          "w": "owns",
+          "s": 850,
+          "e": 858
+        },
+        {
+          "w": "correctness.",
+          "s": 858,
+          "e": 874
+        }
+      ]
+    },
+    {
+      "paragraph": 13,
+      "chapterId": "05-production-playbook",
+      "startFrame": 10774,
+      "durationInFrames": 1032,
+      "leadFrames": 15,
+      "voiceFrames": 1008,
+      "audioFile": "voiceover/013.the-third-rule.mp3",
+      "timingSource": "whisper",
+      "text": "The third rule is to pick the right enforcement layer. Hosted APIs give you schema support with no infrastructure, and they cache compiled grammars for you. Open weight stacks give you control. V L L M supports JSON, regex, choices, and full grammars through X grammar or Guidance. llama dot c p p uses its own grammar format. Outlines popularized the guided generation approach with finite state machines. The interfaces differ, but the mental model is the same. Schema in, grammar compiled, invalid tokens masked. Choose based on where the model runs, not on the logo.",
+      "words": [
+        {
+          "w": "The",
+          "s": 15,
+          "e": 23
+        },
+        {
+          "w": "third",
+          "s": 23,
+          "e": 28
+        },
+        {
+          "w": "rule",
+          "s": 28,
+          "e": 34
+        },
+        {
+          "w": "is",
+          "s": 34,
+          "e": 40
+        },
+        {
+          "w": "to",
+          "s": 40,
+          "e": 43
+        },
+        {
+          "w": "pick",
+          "s": 43,
+          "e": 49
+        },
+        {
+          "w": "the",
+          "s": 49,
+          "e": 53
+        },
+        {
+          "w": "right",
+          "s": 53,
+          "e": 57
+        },
+        {
+          "w": "enforcement",
+          "s": 57,
+          "e": 67
+        },
+        {
+          "w": "layer.",
+          "s": 67,
+          "e": 79
+        },
+        {
+          "w": "Hosted",
+          "s": 95,
+          "e": 112
+        },
+        {
+          "w": "APIs",
+          "s": 112,
+          "e": 118
+        },
+        {
+          "w": "give",
+          "s": 118,
+          "e": 133
+        },
+        {
+          "w": "you",
+          "s": 133,
+          "e": 137
+        },
+        {
+          "w": "schema",
+          "s": 137,
+          "e": 146
+        },
+        {
+          "w": "support",
+          "s": 146,
+          "e": 154
+        },
+        {
+          "w": "with",
+          "s": 154,
+          "e": 164
+        },
+        {
+          "w": "no",
+          "s": 164,
+          "e": 169
+        },
+        {
+          "w": "infrastructure,",
+          "s": 169,
+          "e": 182
+        },
+        {
+          "w": "and",
+          "s": 193,
+          "e": 202
+        },
+        {
+          "w": "they",
+          "s": 202,
+          "e": 205
+        },
+        {
+          "w": "cache",
+          "s": 205,
+          "e": 212
+        },
+        {
+          "w": "compiled",
+          "s": 212,
+          "e": 221
+        },
+        {
+          "w": "grammars",
+          "s": 221,
+          "e": 238
+        },
+        {
+          "w": "for",
+          "s": 238,
+          "e": 241
+        },
+        {
+          "w": "you.",
+          "s": 241,
+          "e": 247
+        },
+        {
+          "w": "Open",
+          "s": 262,
+          "e": 270
+        },
+        {
+          "w": "weight",
+          "s": 270,
+          "e": 277
+        },
+        {
+          "w": "stacks",
+          "s": 277,
+          "e": 284
+        },
+        {
+          "w": "give",
+          "s": 284,
+          "e": 295
+        },
+        {
+          "w": "you",
+          "s": 295,
+          "e": 299
+        },
+        {
+          "w": "control.",
+          "s": 299,
+          "e": 305
+        },
+        {
+          "w": "V",
+          "s": 337,
+          "e": 341
+        },
+        {
+          "w": "L",
+          "s": 341,
+          "e": 346
+        },
+        {
+          "w": "L",
+          "s": 346,
+          "e": 350
+        },
+        {
+          "w": "M",
+          "s": 350,
+          "e": 354
+        },
+        {
+          "w": "supports",
+          "s": 354,
+          "e": 364
+        },
+        {
+          "w": "JSON,",
+          "s": 364,
+          "e": 379
+        },
+        {
+          "w": "regex,",
+          "s": 390,
+          "e": 405
+        },
+        {
+          "w": "choices,",
+          "s": 409,
+          "e": 420
+        },
+        {
+          "w": "and",
+          "s": 429,
+          "e": 433
+        },
+        {
+          "w": "full",
+          "s": 433,
+          "e": 440
+        },
+        {
+          "w": "grammars",
+          "s": 440,
+          "e": 454
+        },
+        {
+          "w": "through",
+          "s": 454,
+          "e": 461
+        },
+        {
+          "w": "X",
+          "s": 461,
+          "e": 463
+        },
+        {
+          "w": "grammar",
+          "s": 463,
+          "e": 479
+        },
+        {
+          "w": "or",
+          "s": 479,
+          "e": 483
+        },
+        {
+          "w": "Guidance.",
+          "s": 483,
+          "e": 495
+        },
+        {
+          "w": "llama",
+          "s": 527,
+          "e": 544
+        },
+        {
+          "w": "dot",
+          "s": 544,
+          "e": 552
+        },
+        {
+          "w": "c",
+          "s": 552,
+          "e": 555
+        },
+        {
+          "w": "p",
+          "s": 555,
+          "e": 558
+        },
+        {
+          "w": "p",
+          "s": 558,
+          "e": 560
+        },
+        {
+          "w": "uses",
+          "s": 560,
+          "e": 573
+        },
+        {
+          "w": "its",
+          "s": 573,
+          "e": 581
+        },
+        {
+          "w": "own",
+          "s": 581,
+          "e": 586
+        },
+        {
+          "w": "grammar",
+          "s": 586,
+          "e": 595
+        },
+        {
+          "w": "format.",
+          "s": 595,
+          "e": 604
+        },
+        {
+          "w": "Outlines",
+          "s": 622,
+          "e": 638
+        },
+        {
+          "w": "popularized",
+          "s": 638,
+          "e": 659
+        },
+        {
+          "w": "the",
+          "s": 659,
+          "e": 664
+        },
+        {
+          "w": "guided",
+          "s": 664,
+          "e": 672
+        },
+        {
+          "w": "generation",
+          "s": 672,
+          "e": 680
+        },
+        {
+          "w": "approach",
+          "s": 680,
+          "e": 695
+        },
+        {
+          "w": "with",
+          "s": 695,
+          "e": 703
+        },
+        {
+          "w": "finite",
+          "s": 703,
+          "e": 712
+        },
+        {
+          "w": "state",
+          "s": 712,
+          "e": 719
+        },
+        {
+          "w": "machines.",
+          "s": 719,
+          "e": 725
+        },
+        {
+          "w": "The",
+          "s": 740,
+          "e": 751
+        },
+        {
+          "w": "interfaces",
+          "s": 751,
+          "e": 762
+        },
+        {
+          "w": "differ,",
+          "s": 762,
+          "e": 773
+        },
+        {
+          "w": "but",
+          "s": 778,
+          "e": 787
+        },
+        {
+          "w": "the",
+          "s": 787,
+          "e": 790
+        },
+        {
+          "w": "mental",
+          "s": 790,
+          "e": 796
+        },
+        {
+          "w": "model",
+          "s": 796,
+          "e": 805
+        },
+        {
+          "w": "is",
+          "s": 805,
+          "e": 809
+        },
+        {
+          "w": "the",
+          "s": 809,
+          "e": 812
+        },
+        {
+          "w": "same.",
+          "s": 812,
+          "e": 820
+        },
+        {
+          "w": "Schema",
+          "s": 828,
+          "e": 845
+        },
+        {
+          "w": "in,",
+          "s": 845,
+          "e": 850
+        },
+        {
+          "w": "grammar",
+          "s": 856,
+          "e": 867
+        },
+        {
+          "w": "compiled,",
+          "s": 867,
+          "e": 878
+        },
+        {
+          "w": "invalid",
+          "s": 888,
+          "e": 897
+        },
+        {
+          "w": "tokens",
+          "s": 897,
+          "e": 910
+        },
+        {
+          "w": "masked.",
+          "s": 910,
+          "e": 921
+        },
+        {
+          "w": "Choose",
+          "s": 931,
+          "e": 944
+        },
+        {
+          "w": "based",
+          "s": 944,
+          "e": 952
+        },
+        {
+          "w": "on",
+          "s": 952,
+          "e": 959
+        },
+        {
+          "w": "where",
+          "s": 959,
+          "e": 963
+        },
+        {
+          "w": "the",
+          "s": 963,
+          "e": 967
+        },
+        {
+          "w": "model",
+          "s": 967,
+          "e": 973
+        },
+        {
+          "w": "runs,",
+          "s": 973,
+          "e": 981
+        },
+        {
+          "w": "not",
+          "s": 987,
+          "e": 993
+        },
+        {
+          "w": "on",
+          "s": 993,
+          "e": 998
+        },
+        {
+          "w": "the",
+          "s": 998,
+          "e": 1001
+        },
+        {
+          "w": "logo.",
+          "s": 1001,
+          "e": 1007
+        }
+      ]
+    },
+    {
+      "paragraph": 14,
+      "chapterId": "06-recap",
+      "startFrame": 11824,
+      "durationInFrames": 782,
+      "leadFrames": 15,
+      "voiceFrames": 758,
+      "audioFile": "voiceover/014.let-s-recap-structured.mp3",
+      "timingSource": "whisper",
+      "text": "Let's recap. Structured outputs compile your schema into a grammar, and the decoder masks every token that would break it. That guarantees shape, not truth. JSON mode only guarantees parseable JSON. Schema subsets and silent ignores mean you still check in code. And because strict formats can hurt reasoning, put reasoning before the answer and keep validation outside the model. Three moving parts, one mental model. Grammar, mask, validate.",
+      "words": [
+        {
+          "w": "Let's",
+          "s": 15,
+          "e": 26
+        },
+        {
+          "w": "recap.",
+          "s": 26,
+          "e": 32
+        },
+        {
+          "w": "Structured",
+          "s": 50,
+          "e": 67
+        },
+        {
+          "w": "outputs",
+          "s": 67,
+          "e": 74
+        },
+        {
+          "w": "compile",
+          "s": 74,
+          "e": 87
+        },
+        {
+          "w": "your",
+          "s": 87,
+          "e": 98
+        },
+        {
+          "w": "schema",
+          "s": 98,
+          "e": 107
+        },
+        {
+          "w": "into",
+          "s": 107,
+          "e": 116
+        },
+        {
+          "w": "a",
+          "s": 116,
+          "e": 120
+        },
+        {
+          "w": "grammar,",
+          "s": 120,
+          "e": 127
+        },
+        {
+          "w": "and",
+          "s": 131,
+          "e": 140
+        },
+        {
+          "w": "the",
+          "s": 140,
+          "e": 143
+        },
+        {
+          "w": "decoder",
+          "s": 143,
+          "e": 154
+        },
+        {
+          "w": "masks",
+          "s": 154,
+          "e": 160
+        },
+        {
+          "w": "every",
+          "s": 160,
+          "e": 174
+        },
+        {
+          "w": "token",
+          "s": 174,
+          "e": 184
+        },
+        {
+          "w": "that",
+          "s": 184,
+          "e": 188
+        },
+        {
+          "w": "would",
+          "s": 188,
+          "e": 191
+        },
+        {
+          "w": "break",
+          "s": 191,
+          "e": 197
+        },
+        {
+          "w": "it.",
+          "s": 197,
+          "e": 203
+        },
+        {
+          "w": "That",
+          "s": 206,
+          "e": 216
+        },
+        {
+          "w": "guarantees",
+          "s": 216,
+          "e": 227
+        },
+        {
+          "w": "shape,",
+          "s": 227,
+          "e": 238
+        },
+        {
+          "w": "not",
+          "s": 241,
+          "e": 247
+        },
+        {
+          "w": "truth.",
+          "s": 247,
+          "e": 255
+        },
+        {
+          "w": "JSON",
+          "s": 270,
+          "e": 284
+        },
+        {
+          "w": "mode",
+          "s": 284,
+          "e": 294
+        },
+        {
+          "w": "only",
+          "s": 294,
+          "e": 303
+        },
+        {
+          "w": "guarantees",
+          "s": 303,
+          "e": 317
+        },
+        {
+          "w": "parseable",
+          "s": 317,
+          "e": 331
+        },
+        {
+          "w": "JSON.",
+          "s": 331,
+          "e": 340
+        },
+        {
+          "w": "Schema",
+          "s": 361,
+          "e": 377
+        },
+        {
+          "w": "subsets",
+          "s": 377,
+          "e": 394
+        },
+        {
+          "w": "and",
+          "s": 394,
+          "e": 397
+        },
+        {
+          "w": "silent",
+          "s": 397,
+          "e": 407
+        },
+        {
+          "w": "ignores",
+          "s": 407,
+          "e": 420
+        },
+        {
+          "w": "mean",
+          "s": 420,
+          "e": 425
+        },
+        {
+          "w": "you",
+          "s": 425,
+          "e": 429
+        },
+        {
+          "w": "still",
+          "s": 429,
+          "e": 436
+        },
+        {
+          "w": "check",
+          "s": 436,
+          "e": 445
+        },
+        {
+          "w": "in",
+          "s": 445,
+          "e": 448
+        },
+        {
+          "w": "code.",
+          "s": 448,
+          "e": 454
+        },
+        {
+          "w": "And",
+          "s": 464,
+          "e": 476
+        },
+        {
+          "w": "because",
+          "s": 476,
+          "e": 482
+        },
+        {
+          "w": "strict",
+          "s": 482,
+          "e": 489
+        },
+        {
+          "w": "formats",
+          "s": 489,
+          "e": 501
+        },
+        {
+          "w": "can",
+          "s": 501,
+          "e": 508
+        },
+        {
+          "w": "hurt",
+          "s": 508,
+          "e": 512
+        },
+        {
+          "w": "reasoning,",
+          "s": 512,
+          "e": 521
+        },
+        {
+          "w": "put",
+          "s": 527,
+          "e": 533
+        },
+        {
+          "w": "reasoning",
+          "s": 533,
+          "e": 544
+        },
+        {
+          "w": "before",
+          "s": 544,
+          "e": 550
+        },
+        {
+          "w": "the",
+          "s": 550,
+          "e": 556
+        },
+        {
+          "w": "answer",
+          "s": 556,
+          "e": 565
+        },
+        {
+          "w": "and",
+          "s": 565,
+          "e": 572
+        },
+        {
+          "w": "keep",
+          "s": 572,
+          "e": 577
+        },
+        {
+          "w": "validation",
+          "s": 577,
+          "e": 588
+        },
+        {
+          "w": "outside",
+          "s": 588,
+          "e": 600
+        },
+        {
+          "w": "the",
+          "s": 600,
+          "e": 609
+        },
+        {
+          "w": "model.",
+          "s": 609,
+          "e": 614
+        },
+        {
+          "w": "Three",
+          "s": 636,
+          "e": 653
+        },
+        {
+          "w": "moving",
+          "s": 653,
+          "e": 660
+        },
+        {
+          "w": "parts,",
+          "s": 660,
+          "e": 670
+        },
+        {
+          "w": "one",
+          "s": 676,
+          "e": 684
+        },
+        {
+          "w": "mental",
+          "s": 684,
+          "e": 693
+        },
+        {
+          "w": "model.",
+          "s": 693,
+          "e": 700
+        },
+        {
+          "w": "Grammar,",
+          "s": 710,
+          "e": 727
+        },
+        {
+          "w": "mask,",
+          "s": 727,
+          "e": 738
+        },
+        {
+          "w": "validate.",
+          "s": 746,
+          "e": 756
+        }
+      ]
+    },
+    {
+      "paragraph": 15,
+      "chapterId": "07-outro",
+      "startFrame": 12624,
+      "durationInFrames": 300,
       "leadFrames": 15,
       "voiceFrames": 201,
-      "audioFile": "voiceover/003.if-this-helped.mp3",
+      "audioFile": "voiceover/015.if-this-helped.mp3",
       "timingSource": "whisper",
       "text": "If this helped, hit like, subscribe to Spokio Studio, and drop a comment below. Thanks for watching, and see you in the next one.",
       "words": [
@@ -408,11 +6710,11 @@
   ],
   "brandSting": {
     "afterChapterId": "01-hook",
-    "beforeChapterId": "02-main-point",
-    "startFrame": 162,
+    "beforeChapterId": "02-schema-gap",
+    "startFrame": 752,
     "durationInFrames": 60,
     "exitOverlapFrames": 12,
-    "startSeconds": 5.4,
+    "startSeconds": 25.067,
     "durationSeconds": 2.0,
     "sound": "bass",
     "volume": 0.32

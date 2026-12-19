@@ -1,0 +1,1069 @@
+{
+  "audio": "007.two-engineering-details.mp3",
+  "paragraph": 7,
+  "text": "Two engineering details make this harder than it looks. First, models do not emit characters. They emit tokens, and a single token can span several characters, or half a field name. The grammar has to reason about token boundaries, not just text. Second, compiling a schema costs time. OpenAI says a typical schema takes under ten seconds on the first request, and complex ones can take a minute. After that, the compiled grammar is cached. Anthropic caches schemas for up to a day. So the first call is slow, and the rest are fast.",
+  "transcript": "Two engineering details make this harder than it looks. First, models do not emit characters. They emit tokens, and a single token can span several characters or half a field name. The grammar has to reason about token boundaries, not just text. Second, compiling a schema costs time. OpenAI says a typical schema takes under 10 seconds on the first request, and complex ones can take a minute. After that, the compiled grammar is cached. And Ropic caches schemas for up to a day. So the first call is slow and the rest are fast.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 1
+    }
+  ],
+  "duration": 29.96,
+  "failed_words": 1,
+  "failures": [
+    {
+      "index": 75,
+      "word": "Anthropic",
+      "match": "approx",
+      "heard": "And Ropic",
+      "start": 24.68
+    }
+  ],
+  "extra_heard": [],
+  "words": [
+    {
+      "word": "Two",
+      "start": 0.0,
+      "end": 0.28,
+      "match": "exact"
+    },
+    {
+      "word": "engineering",
+      "start": 0.28,
+      "end": 0.72,
+      "match": "exact"
+    },
+    {
+      "word": "details",
+      "start": 0.72,
+      "end": 1.1,
+      "match": "exact"
+    },
+    {
+      "word": "make",
+      "start": 1.1,
+      "end": 1.5,
+      "match": "exact"
+    },
+    {
+      "word": "this",
+      "start": 1.5,
+      "end": 1.66,
+      "match": "exact"
+    },
+    {
+      "word": "harder",
+      "start": 1.66,
+      "end": 1.92,
+      "match": "exact"
+    },
+    {
+      "word": "than",
+      "start": 1.92,
+      "end": 2.12,
+      "match": "exact"
+    },
+    {
+      "word": "it",
+      "start": 2.12,
+      "end": 2.22,
+      "match": "exact"
+    },
+    {
+      "word": "looks.",
+      "start": 2.22,
+      "end": 2.44,
+      "match": "exact"
+    },
+    {
+      "word": "First,",
+      "start": 3.08,
+      "end": 3.56,
+      "match": "exact"
+    },
+    {
+      "word": "models",
+      "start": 3.8,
+      "end": 4.28,
+      "match": "exact"
+    },
+    {
+      "word": "do",
+      "start": 4.28,
+      "end": 4.44,
+      "match": "exact"
+    },
+    {
+      "word": "not",
+      "start": 4.44,
+      "end": 4.62,
+      "match": "exact"
+    },
+    {
+      "word": "emit",
+      "start": 4.62,
+      "end": 4.76,
+      "match": "exact"
+    },
+    {
+      "word": "characters.",
+      "start": 4.76,
+      "end": 5.14,
+      "match": "exact"
+    },
+    {
+      "word": "They",
+      "start": 5.5,
+      "end": 5.9,
+      "match": "exact"
+    },
+    {
+      "word": "emit",
+      "start": 5.9,
+      "end": 6.08,
+      "match": "exact"
+    },
+    {
+      "word": "tokens,",
+      "start": 6.08,
+      "end": 6.52,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 6.82,
+      "end": 7.12,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 7.12,
+      "end": 7.2,
+      "match": "exact"
+    },
+    {
+      "word": "single",
+      "start": 7.2,
+      "end": 7.44,
+      "match": "exact"
+    },
+    {
+      "word": "token",
+      "start": 7.44,
+      "end": 7.82,
+      "match": "exact"
+    },
+    {
+      "word": "can",
+      "start": 7.82,
+      "end": 8.04,
+      "match": "exact"
+    },
+    {
+      "word": "span",
+      "start": 8.04,
+      "end": 8.24,
+      "match": "exact"
+    },
+    {
+      "word": "several",
+      "start": 8.24,
+      "end": 8.62,
+      "match": "exact"
+    },
+    {
+      "word": "characters,",
+      "start": 8.62,
+      "end": 9.12,
+      "match": "exact"
+    },
+    {
+      "word": "or",
+      "start": 9.12,
+      "end": 9.46,
+      "match": "exact"
+    },
+    {
+      "word": "half",
+      "start": 9.46,
+      "end": 9.7,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 9.7,
+      "end": 9.84,
+      "match": "exact"
+    },
+    {
+      "word": "field",
+      "start": 9.84,
+      "end": 10.02,
+      "match": "exact"
+    },
+    {
+      "word": "name.",
+      "start": 10.02,
+      "end": 10.24,
+      "match": "exact"
+    },
+    {
+      "word": "The",
+      "start": 10.64,
+      "end": 10.96,
+      "match": "exact"
+    },
+    {
+      "word": "grammar",
+      "start": 10.96,
+      "end": 11.22,
+      "match": "exact"
+    },
+    {
+      "word": "has",
+      "start": 11.22,
+      "end": 11.42,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 11.42,
+      "end": 11.58,
+      "match": "exact"
+    },
+    {
+      "word": "reason",
+      "start": 11.58,
+      "end": 11.86,
+      "match": "exact"
+    },
+    {
+      "word": "about",
+      "start": 11.86,
+      "end": 12.04,
+      "match": "exact"
+    },
+    {
+      "word": "token",
+      "start": 12.04,
+      "end": 12.34,
+      "match": "exact"
+    },
+    {
+      "word": "boundaries,",
+      "start": 12.34,
+      "end": 12.78,
+      "match": "exact"
+    },
+    {
+      "word": "not",
+      "start": 12.9,
+      "end": 13.06,
+      "match": "exact"
+    },
+    {
+      "word": "just",
+      "start": 13.06,
+      "end": 13.26,
+      "match": "exact"
+    },
+    {
+      "word": "text.",
+      "start": 13.26,
+      "end": 13.64,
+      "match": "exact"
+    },
+    {
+      "word": "Second,",
+      "start": 13.84,
+      "end": 14.24,
+      "match": "exact"
+    },
+    {
+      "word": "compiling",
+      "start": 14.46,
+      "end": 15.08,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 15.08,
+      "end": 15.2,
+      "match": "exact"
+    },
+    {
+      "word": "schema",
+      "start": 15.2,
+      "end": 15.48,
+      "match": "exact"
+    },
+    {
+      "word": "costs",
+      "start": 15.48,
+      "end": 15.76,
+      "match": "exact"
+    },
+    {
+      "word": "time.",
+      "start": 15.76,
+      "end": 16.2,
+      "match": "exact"
+    },
+    {
+      "word": "OpenAI",
+      "start": 16.9,
+      "end": 17.34,
+      "match": "exact"
+    },
+    {
+      "word": "says",
+      "start": 17.34,
+      "end": 17.68,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 17.68,
+      "end": 17.82,
+      "match": "exact"
+    },
+    {
+      "word": "typical",
+      "start": 17.82,
+      "end": 18.02,
+      "match": "exact"
+    },
+    {
+      "word": "schema",
+      "start": 18.02,
+      "end": 18.44,
+      "match": "exact"
+    },
+    {
+      "word": "takes",
+      "start": 18.44,
+      "end": 18.66,
+      "match": "exact"
+    },
+    {
+      "word": "under",
+      "start": 18.66,
+      "end": 18.94,
+      "match": "exact"
+    },
+    {
+      "word": "ten",
+      "start": 18.94,
+      "end": 19.14,
+      "match": "exact"
+    },
+    {
+      "word": "seconds",
+      "start": 19.14,
+      "end": 19.5,
+      "match": "exact"
+    },
+    {
+      "word": "on",
+      "start": 19.5,
+      "end": 19.68,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 19.68,
+      "end": 19.78,
+      "match": "exact"
+    },
+    {
+      "word": "first",
+      "start": 19.78,
+      "end": 19.94,
+      "match": "exact"
+    },
+    {
+      "word": "request,",
+      "start": 19.94,
+      "end": 20.24,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 20.48,
+      "end": 20.78,
+      "match": "exact"
+    },
+    {
+      "word": "complex",
+      "start": 20.78,
+      "end": 21.12,
+      "match": "exact"
+    },
+    {
+      "word": "ones",
+      "start": 21.12,
+      "end": 21.42,
+      "match": "exact"
+    },
+    {
+      "word": "can",
+      "start": 21.42,
+      "end": 21.6,
+      "match": "exact"
+    },
+    {
+      "word": "take",
+      "start": 21.6,
+      "end": 21.78,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 21.78,
+      "end": 21.9,
+      "match": "exact"
+    },
+    {
+      "word": "minute.",
+      "start": 21.9,
+      "end": 22.08,
+      "match": "exact"
+    },
+    {
+      "word": "After",
+      "start": 22.36,
+      "end": 22.84,
+      "match": "exact"
+    },
+    {
+      "word": "that,",
+      "start": 22.84,
+      "end": 23.08,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 23.2,
+      "end": 23.3,
+      "match": "exact"
+    },
+    {
+      "word": "compiled",
+      "start": 23.3,
+      "end": 23.58,
+      "match": "exact"
+    },
+    {
+      "word": "grammar",
+      "start": 23.58,
+      "end": 23.94,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 23.94,
+      "end": 24.12,
+      "match": "exact"
+    },
+    {
+      "word": "cached.",
+      "start": 24.12,
+      "end": 24.52,
+      "match": "exact"
+    },
+    {
+      "word": "Anthropic",
+      "start": 24.68,
+      "end": 25.5,
+      "match": "approx",
+      "heard": "And Ropic"
+    },
+    {
+      "word": "caches",
+      "start": 25.5,
+      "end": 25.82,
+      "match": "exact"
+    },
+    {
+      "word": "schemas",
+      "start": 25.82,
+      "end": 26.32,
+      "match": "exact"
+    },
+    {
+      "word": "for",
+      "start": 26.32,
+      "end": 26.44,
+      "match": "exact"
+    },
+    {
+      "word": "up",
+      "start": 26.44,
+      "end": 26.6,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 26.6,
+      "end": 26.68,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 26.68,
+      "end": 26.78,
+      "match": "exact"
+    },
+    {
+      "word": "day.",
+      "start": 26.78,
+      "end": 27.0,
+      "match": "exact"
+    },
+    {
+      "word": "So",
+      "start": 27.0,
+      "end": 27.48,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 27.48,
+      "end": 27.6,
+      "match": "exact"
+    },
+    {
+      "word": "first",
+      "start": 27.6,
+      "end": 27.8,
+      "match": "exact"
+    },
+    {
+      "word": "call",
+      "start": 27.8,
+      "end": 28.0,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 28.0,
+      "end": 28.14,
+      "match": "exact"
+    },
+    {
+      "word": "slow,",
+      "start": 28.14,
+      "end": 28.36,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 28.36,
+      "end": 28.82,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 28.82,
+      "end": 29.0,
+      "match": "exact"
+    },
+    {
+      "word": "rest",
+      "start": 29.0,
+      "end": 29.14,
+      "match": "exact"
+    },
+    {
+      "word": "are",
+      "start": 29.14,
+      "end": 29.26,
+      "match": "exact"
+    },
+    {
+      "word": "fast.",
+      "start": 29.26,
+      "end": 29.46,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "Two",
+      "start": 0.0,
+      "end": 0.28
+    },
+    {
+      "word": "engineering",
+      "start": 0.28,
+      "end": 0.72
+    },
+    {
+      "word": "details",
+      "start": 0.72,
+      "end": 1.1
+    },
+    {
+      "word": "make",
+      "start": 1.1,
+      "end": 1.5
+    },
+    {
+      "word": "this",
+      "start": 1.5,
+      "end": 1.66
+    },
+    {
+      "word": "harder",
+      "start": 1.66,
+      "end": 1.92
+    },
+    {
+      "word": "than",
+      "start": 1.92,
+      "end": 2.12
+    },
+    {
+      "word": "it",
+      "start": 2.12,
+      "end": 2.22
+    },
+    {
+      "word": "looks.",
+      "start": 2.22,
+      "end": 2.44
+    },
+    {
+      "word": "First,",
+      "start": 3.08,
+      "end": 3.56
+    },
+    {
+      "word": "models",
+      "start": 3.8,
+      "end": 4.28
+    },
+    {
+      "word": "do",
+      "start": 4.28,
+      "end": 4.44
+    },
+    {
+      "word": "not",
+      "start": 4.44,
+      "end": 4.62
+    },
+    {
+      "word": "emit",
+      "start": 4.62,
+      "end": 4.76
+    },
+    {
+      "word": "characters.",
+      "start": 4.76,
+      "end": 5.14
+    },
+    {
+      "word": "They",
+      "start": 5.5,
+      "end": 5.9
+    },
+    {
+      "word": "emit",
+      "start": 5.9,
+      "end": 6.08
+    },
+    {
+      "word": "tokens,",
+      "start": 6.08,
+      "end": 6.52
+    },
+    {
+      "word": "and",
+      "start": 6.82,
+      "end": 7.12
+    },
+    {
+      "word": "a",
+      "start": 7.12,
+      "end": 7.2
+    },
+    {
+      "word": "single",
+      "start": 7.2,
+      "end": 7.44
+    },
+    {
+      "word": "token",
+      "start": 7.44,
+      "end": 7.82
+    },
+    {
+      "word": "can",
+      "start": 7.82,
+      "end": 8.04
+    },
+    {
+      "word": "span",
+      "start": 8.04,
+      "end": 8.24
+    },
+    {
+      "word": "several",
+      "start": 8.24,
+      "end": 8.62
+    },
+    {
+      "word": "characters",
+      "start": 8.62,
+      "end": 9.12
+    },
+    {
+      "word": "or",
+      "start": 9.12,
+      "end": 9.46
+    },
+    {
+      "word": "half",
+      "start": 9.46,
+      "end": 9.7
+    },
+    {
+      "word": "a",
+      "start": 9.7,
+      "end": 9.84
+    },
+    {
+      "word": "field",
+      "start": 9.84,
+      "end": 10.02
+    },
+    {
+      "word": "name.",
+      "start": 10.02,
+      "end": 10.24
+    },
+    {
+      "word": "The",
+      "start": 10.64,
+      "end": 10.96
+    },
+    {
+      "word": "grammar",
+      "start": 10.96,
+      "end": 11.22
+    },
+    {
+      "word": "has",
+      "start": 11.22,
+      "end": 11.42
+    },
+    {
+      "word": "to",
+      "start": 11.42,
+      "end": 11.58
+    },
+    {
+      "word": "reason",
+      "start": 11.58,
+      "end": 11.86
+    },
+    {
+      "word": "about",
+      "start": 11.86,
+      "end": 12.04
+    },
+    {
+      "word": "token",
+      "start": 12.04,
+      "end": 12.34
+    },
+    {
+      "word": "boundaries,",
+      "start": 12.34,
+      "end": 12.78
+    },
+    {
+      "word": "not",
+      "start": 12.9,
+      "end": 13.06
+    },
+    {
+      "word": "just",
+      "start": 13.06,
+      "end": 13.26
+    },
+    {
+      "word": "text.",
+      "start": 13.26,
+      "end": 13.64
+    },
+    {
+      "word": "Second,",
+      "start": 13.84,
+      "end": 14.24
+    },
+    {
+      "word": "compiling",
+      "start": 14.46,
+      "end": 15.08
+    },
+    {
+      "word": "a",
+      "start": 15.08,
+      "end": 15.2
+    },
+    {
+      "word": "schema",
+      "start": 15.2,
+      "end": 15.48
+    },
+    {
+      "word": "costs",
+      "start": 15.48,
+      "end": 15.76
+    },
+    {
+      "word": "time.",
+      "start": 15.76,
+      "end": 16.2
+    },
+    {
+      "word": "OpenAI",
+      "start": 16.9,
+      "end": 17.34
+    },
+    {
+      "word": "says",
+      "start": 17.34,
+      "end": 17.68
+    },
+    {
+      "word": "a",
+      "start": 17.68,
+      "end": 17.82
+    },
+    {
+      "word": "typical",
+      "start": 17.82,
+      "end": 18.02
+    },
+    {
+      "word": "schema",
+      "start": 18.02,
+      "end": 18.44
+    },
+    {
+      "word": "takes",
+      "start": 18.44,
+      "end": 18.66
+    },
+    {
+      "word": "under",
+      "start": 18.66,
+      "end": 18.94
+    },
+    {
+      "word": "10",
+      "start": 18.94,
+      "end": 19.14
+    },
+    {
+      "word": "seconds",
+      "start": 19.14,
+      "end": 19.5
+    },
+    {
+      "word": "on",
+      "start": 19.5,
+      "end": 19.68
+    },
+    {
+      "word": "the",
+      "start": 19.68,
+      "end": 19.78
+    },
+    {
+      "word": "first",
+      "start": 19.78,
+      "end": 19.94
+    },
+    {
+      "word": "request,",
+      "start": 19.94,
+      "end": 20.24
+    },
+    {
+      "word": "and",
+      "start": 20.48,
+      "end": 20.78
+    },
+    {
+      "word": "complex",
+      "start": 20.78,
+      "end": 21.12
+    },
+    {
+      "word": "ones",
+      "start": 21.12,
+      "end": 21.42
+    },
+    {
+      "word": "can",
+      "start": 21.42,
+      "end": 21.6
+    },
+    {
+      "word": "take",
+      "start": 21.6,
+      "end": 21.78
+    },
+    {
+      "word": "a",
+      "start": 21.78,
+      "end": 21.9
+    },
+    {
+      "word": "minute.",
+      "start": 21.9,
+      "end": 22.08
+    },
+    {
+      "word": "After",
+      "start": 22.36,
+      "end": 22.84
+    },
+    {
+      "word": "that,",
+      "start": 22.84,
+      "end": 23.08
+    },
+    {
+      "word": "the",
+      "start": 23.2,
+      "end": 23.3
+    },
+    {
+      "word": "compiled",
+      "start": 23.3,
+      "end": 23.58
+    },
+    {
+      "word": "grammar",
+      "start": 23.58,
+      "end": 23.94
+    },
+    {
+      "word": "is",
+      "start": 23.94,
+      "end": 24.12
+    },
+    {
+      "word": "cached.",
+      "start": 24.12,
+      "end": 24.52
+    },
+    {
+      "word": "And",
+      "start": 24.68,
+      "end": 25.16
+    },
+    {
+      "word": "Ropic",
+      "start": 25.16,
+      "end": 25.5
+    },
+    {
+      "word": "caches",
+      "start": 25.5,
+      "end": 25.82
+    },
+    {
+      "word": "schemas",
+      "start": 25.82,
+      "end": 26.32
+    },
+    {
+      "word": "for",
+      "start": 26.32,
+      "end": 26.44
+    },
+    {
+      "word": "up",
+      "start": 26.44,
+      "end": 26.6
+    },
+    {
+      "word": "to",
+      "start": 26.6,
+      "end": 26.68
+    },
+    {
+      "word": "a",
+      "start": 26.68,
+      "end": 26.78
+    },
+    {
+      "word": "day.",
+      "start": 26.78,
+      "end": 27.0
+    },
+    {
+      "word": "So",
+      "start": 27.0,
+      "end": 27.48
+    },
+    {
+      "word": "the",
+      "start": 27.48,
+      "end": 27.6
+    },
+    {
+      "word": "first",
+      "start": 27.6,
+      "end": 27.8
+    },
+    {
+      "word": "call",
+      "start": 27.8,
+      "end": 28.0
+    },
+    {
+      "word": "is",
+      "start": 28.0,
+      "end": 28.14
+    },
+    {
+      "word": "slow",
+      "start": 28.14,
+      "end": 28.36
+    },
+    {
+      "word": "and",
+      "start": 28.36,
+      "end": 28.82
+    },
+    {
+      "word": "the",
+      "start": 28.82,
+      "end": 29.0
+    },
+    {
+      "word": "rest",
+      "start": 29.0,
+      "end": 29.14
+    },
+    {
+      "word": "are",
+      "start": 29.14,
+      "end": 29.26
+    },
+    {
+      "word": "fast.",
+      "start": 29.26,
+      "end": 29.46
+    }
+  ]
+}

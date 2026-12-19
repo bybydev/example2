@@ -1,0 +1,1084 @@
+{
+  "audio": "011.so-the-first.mp3",
+  "paragraph": 11,
+  "text": "So the first rule is to design the schema around how the model thinks. Put reasoning before the answer. Give the model room to work in a scratchpad field, or let a reasoning model think outside the grammar and constrain only the final answer. OpenAI's docs show a separate reasoning field for exactly this. Anthropic notes that thinking is not constrained by the output schema. And V L L M applies the grammar only after the reasoning boundary. If your schema forces a verdict in the first token, you are asking the model to skip its own computation.",
+  "transcript": "So the first rule is to design the schema around how the model thinks. Put reasoning before the answer. Give the model room to work in a scratchpad field, or let a reasoning model think outside the grammar and constrain only the final answer. OpenAI's docs show a separate reasoning field for exactly this. Anthropic notes that thinking is not constrained by the output schema. And VLLM applies the grammar only after the reasoning boundary. If your schema forces a verdict in the first token, you are asking the model to skip its own computation.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 0
+    }
+  ],
+  "duration": 29.56,
+  "failed_words": 0,
+  "failures": [],
+  "extra_heard": [],
+  "words": [
+    {
+      "word": "So",
+      "start": 0.0,
+      "end": 0.3,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 0.3,
+      "end": 0.38,
+      "match": "exact"
+    },
+    {
+      "word": "first",
+      "start": 0.38,
+      "end": 0.62,
+      "match": "exact"
+    },
+    {
+      "word": "rule",
+      "start": 0.62,
+      "end": 0.9,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 0.9,
+      "end": 1.16,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 1.16,
+      "end": 1.28,
+      "match": "exact"
+    },
+    {
+      "word": "design",
+      "start": 1.28,
+      "end": 1.62,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 1.62,
+      "end": 1.76,
+      "match": "exact"
+    },
+    {
+      "word": "schema",
+      "start": 1.76,
+      "end": 2.06,
+      "match": "exact"
+    },
+    {
+      "word": "around",
+      "start": 2.06,
+      "end": 2.36,
+      "match": "exact"
+    },
+    {
+      "word": "how",
+      "start": 2.36,
+      "end": 2.6,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 2.6,
+      "end": 2.8,
+      "match": "exact"
+    },
+    {
+      "word": "model",
+      "start": 2.8,
+      "end": 3.04,
+      "match": "exact"
+    },
+    {
+      "word": "thinks.",
+      "start": 3.04,
+      "end": 3.34,
+      "match": "exact"
+    },
+    {
+      "word": "Put",
+      "start": 3.66,
+      "end": 4.18,
+      "match": "exact"
+    },
+    {
+      "word": "reasoning",
+      "start": 4.18,
+      "end": 4.58,
+      "match": "exact"
+    },
+    {
+      "word": "before",
+      "start": 4.58,
+      "end": 4.86,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 4.86,
+      "end": 5.1,
+      "match": "exact"
+    },
+    {
+      "word": "answer.",
+      "start": 5.1,
+      "end": 5.4,
+      "match": "exact"
+    },
+    {
+      "word": "Give",
+      "start": 5.8,
+      "end": 6.32,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 6.32,
+      "end": 6.48,
+      "match": "exact"
+    },
+    {
+      "word": "model",
+      "start": 6.48,
+      "end": 6.7,
+      "match": "exact"
+    },
+    {
+      "word": "room",
+      "start": 6.7,
+      "end": 6.94,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 6.94,
+      "end": 7.08,
+      "match": "exact"
+    },
+    {
+      "word": "work",
+      "start": 7.08,
+      "end": 7.34,
+      "match": "exact"
+    },
+    {
+      "word": "in",
+      "start": 7.34,
+      "end": 7.5,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 7.5,
+      "end": 7.58,
+      "match": "exact"
+    },
+    {
+      "word": "scratchpad",
+      "start": 7.58,
+      "end": 7.96,
+      "match": "exact"
+    },
+    {
+      "word": "field,",
+      "start": 7.96,
+      "end": 8.34,
+      "match": "exact"
+    },
+    {
+      "word": "or",
+      "start": 8.5,
+      "end": 8.86,
+      "match": "exact"
+    },
+    {
+      "word": "let",
+      "start": 8.86,
+      "end": 8.98,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 8.98,
+      "end": 9.08,
+      "match": "exact"
+    },
+    {
+      "word": "reasoning",
+      "start": 9.08,
+      "end": 9.38,
+      "match": "exact"
+    },
+    {
+      "word": "model",
+      "start": 9.38,
+      "end": 9.6,
+      "match": "exact"
+    },
+    {
+      "word": "think",
+      "start": 9.6,
+      "end": 9.86,
+      "match": "exact"
+    },
+    {
+      "word": "outside",
+      "start": 9.86,
+      "end": 10.2,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 10.2,
+      "end": 10.48,
+      "match": "exact"
+    },
+    {
+      "word": "grammar",
+      "start": 10.48,
+      "end": 10.74,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 10.74,
+      "end": 10.96,
+      "match": "exact"
+    },
+    {
+      "word": "constrain",
+      "start": 10.96,
+      "end": 11.38,
+      "match": "exact"
+    },
+    {
+      "word": "only",
+      "start": 11.38,
+      "end": 11.66,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 11.66,
+      "end": 11.82,
+      "match": "exact"
+    },
+    {
+      "word": "final",
+      "start": 11.82,
+      "end": 12.0,
+      "match": "exact"
+    },
+    {
+      "word": "answer.",
+      "start": 12.0,
+      "end": 12.4,
+      "match": "exact"
+    },
+    {
+      "word": "OpenAI's",
+      "start": 13.18,
+      "end": 13.7,
+      "match": "exact"
+    },
+    {
+      "word": "docs",
+      "start": 13.7,
+      "end": 13.92,
+      "match": "exact"
+    },
+    {
+      "word": "show",
+      "start": 13.92,
+      "end": 14.2,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 14.2,
+      "end": 14.34,
+      "match": "exact"
+    },
+    {
+      "word": "separate",
+      "start": 14.34,
+      "end": 14.58,
+      "match": "exact"
+    },
+    {
+      "word": "reasoning",
+      "start": 14.58,
+      "end": 14.92,
+      "match": "exact"
+    },
+    {
+      "word": "field",
+      "start": 14.92,
+      "end": 15.2,
+      "match": "exact"
+    },
+    {
+      "word": "for",
+      "start": 15.2,
+      "end": 15.4,
+      "match": "exact"
+    },
+    {
+      "word": "exactly",
+      "start": 15.4,
+      "end": 15.7,
+      "match": "exact"
+    },
+    {
+      "word": "this.",
+      "start": 15.7,
+      "end": 16.18,
+      "match": "exact"
+    },
+    {
+      "word": "Anthropic",
+      "start": 16.76,
+      "end": 17.28,
+      "match": "exact"
+    },
+    {
+      "word": "notes",
+      "start": 17.28,
+      "end": 17.62,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 17.62,
+      "end": 17.88,
+      "match": "exact"
+    },
+    {
+      "word": "thinking",
+      "start": 17.88,
+      "end": 18.16,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 18.16,
+      "end": 18.42,
+      "match": "exact"
+    },
+    {
+      "word": "not",
+      "start": 18.42,
+      "end": 18.62,
+      "match": "exact"
+    },
+    {
+      "word": "constrained",
+      "start": 18.62,
+      "end": 19.04,
+      "match": "exact"
+    },
+    {
+      "word": "by",
+      "start": 19.04,
+      "end": 19.32,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 19.32,
+      "end": 19.42,
+      "match": "exact"
+    },
+    {
+      "word": "output",
+      "start": 19.42,
+      "end": 19.64,
+      "match": "exact"
+    },
+    {
+      "word": "schema.",
+      "start": 19.64,
+      "end": 20.0,
+      "match": "exact"
+    },
+    {
+      "word": "And",
+      "start": 20.36,
+      "end": 20.88,
+      "match": "exact"
+    },
+    {
+      "word": "V",
+      "start": 20.88,
+      "end": 21.06,
+      "match": "exact"
+    },
+    {
+      "word": "L",
+      "start": 21.06,
+      "end": 21.24,
+      "match": "exact"
+    },
+    {
+      "word": "L",
+      "start": 21.24,
+      "end": 21.42,
+      "match": "exact"
+    },
+    {
+      "word": "M",
+      "start": 21.42,
+      "end": 21.6,
+      "match": "exact"
+    },
+    {
+      "word": "applies",
+      "start": 21.6,
+      "end": 22.0,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 22.0,
+      "end": 22.24,
+      "match": "exact"
+    },
+    {
+      "word": "grammar",
+      "start": 22.24,
+      "end": 22.48,
+      "match": "exact"
+    },
+    {
+      "word": "only",
+      "start": 22.48,
+      "end": 22.78,
+      "match": "exact"
+    },
+    {
+      "word": "after",
+      "start": 22.78,
+      "end": 23.12,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 23.12,
+      "end": 23.28,
+      "match": "exact"
+    },
+    {
+      "word": "reasoning",
+      "start": 23.28,
+      "end": 23.56,
+      "match": "exact"
+    },
+    {
+      "word": "boundary.",
+      "start": 23.56,
+      "end": 23.9,
+      "match": "exact"
+    },
+    {
+      "word": "If",
+      "start": 24.26,
+      "end": 24.68,
+      "match": "exact"
+    },
+    {
+      "word": "your",
+      "start": 24.68,
+      "end": 24.78,
+      "match": "exact"
+    },
+    {
+      "word": "schema",
+      "start": 24.78,
+      "end": 25.08,
+      "match": "exact"
+    },
+    {
+      "word": "forces",
+      "start": 25.08,
+      "end": 25.36,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 25.36,
+      "end": 25.54,
+      "match": "exact"
+    },
+    {
+      "word": "verdict",
+      "start": 25.54,
+      "end": 25.8,
+      "match": "exact"
+    },
+    {
+      "word": "in",
+      "start": 25.8,
+      "end": 25.98,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 25.98,
+      "end": 26.0,
+      "match": "exact"
+    },
+    {
+      "word": "first",
+      "start": 26.0,
+      "end": 26.22,
+      "match": "exact"
+    },
+    {
+      "word": "token,",
+      "start": 26.22,
+      "end": 26.52,
+      "match": "exact"
+    },
+    {
+      "word": "you",
+      "start": 26.72,
+      "end": 26.94,
+      "match": "exact"
+    },
+    {
+      "word": "are",
+      "start": 26.94,
+      "end": 27.02,
+      "match": "exact"
+    },
+    {
+      "word": "asking",
+      "start": 27.02,
+      "end": 27.3,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 27.3,
+      "end": 27.48,
+      "match": "exact"
+    },
+    {
+      "word": "model",
+      "start": 27.48,
+      "end": 27.7,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 27.7,
+      "end": 27.82,
+      "match": "exact"
+    },
+    {
+      "word": "skip",
+      "start": 27.82,
+      "end": 28.02,
+      "match": "exact"
+    },
+    {
+      "word": "its",
+      "start": 28.02,
+      "end": 28.16,
+      "match": "exact"
+    },
+    {
+      "word": "own",
+      "start": 28.16,
+      "end": 28.3,
+      "match": "exact"
+    },
+    {
+      "word": "computation.",
+      "start": 28.3,
+      "end": 28.68,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "So",
+      "start": 0.0,
+      "end": 0.3
+    },
+    {
+      "word": "the",
+      "start": 0.3,
+      "end": 0.38
+    },
+    {
+      "word": "first",
+      "start": 0.38,
+      "end": 0.62
+    },
+    {
+      "word": "rule",
+      "start": 0.62,
+      "end": 0.9
+    },
+    {
+      "word": "is",
+      "start": 0.9,
+      "end": 1.16
+    },
+    {
+      "word": "to",
+      "start": 1.16,
+      "end": 1.28
+    },
+    {
+      "word": "design",
+      "start": 1.28,
+      "end": 1.62
+    },
+    {
+      "word": "the",
+      "start": 1.62,
+      "end": 1.76
+    },
+    {
+      "word": "schema",
+      "start": 1.76,
+      "end": 2.06
+    },
+    {
+      "word": "around",
+      "start": 2.06,
+      "end": 2.36
+    },
+    {
+      "word": "how",
+      "start": 2.36,
+      "end": 2.6
+    },
+    {
+      "word": "the",
+      "start": 2.6,
+      "end": 2.8
+    },
+    {
+      "word": "model",
+      "start": 2.8,
+      "end": 3.04
+    },
+    {
+      "word": "thinks.",
+      "start": 3.04,
+      "end": 3.34
+    },
+    {
+      "word": "Put",
+      "start": 3.66,
+      "end": 4.18
+    },
+    {
+      "word": "reasoning",
+      "start": 4.18,
+      "end": 4.58
+    },
+    {
+      "word": "before",
+      "start": 4.58,
+      "end": 4.86
+    },
+    {
+      "word": "the",
+      "start": 4.86,
+      "end": 5.1
+    },
+    {
+      "word": "answer.",
+      "start": 5.1,
+      "end": 5.4
+    },
+    {
+      "word": "Give",
+      "start": 5.8,
+      "end": 6.32
+    },
+    {
+      "word": "the",
+      "start": 6.32,
+      "end": 6.48
+    },
+    {
+      "word": "model",
+      "start": 6.48,
+      "end": 6.7
+    },
+    {
+      "word": "room",
+      "start": 6.7,
+      "end": 6.94
+    },
+    {
+      "word": "to",
+      "start": 6.94,
+      "end": 7.08
+    },
+    {
+      "word": "work",
+      "start": 7.08,
+      "end": 7.34
+    },
+    {
+      "word": "in",
+      "start": 7.34,
+      "end": 7.5
+    },
+    {
+      "word": "a",
+      "start": 7.5,
+      "end": 7.58
+    },
+    {
+      "word": "scratchpad",
+      "start": 7.58,
+      "end": 7.96
+    },
+    {
+      "word": "field,",
+      "start": 7.96,
+      "end": 8.34
+    },
+    {
+      "word": "or",
+      "start": 8.5,
+      "end": 8.86
+    },
+    {
+      "word": "let",
+      "start": 8.86,
+      "end": 8.98
+    },
+    {
+      "word": "a",
+      "start": 8.98,
+      "end": 9.08
+    },
+    {
+      "word": "reasoning",
+      "start": 9.08,
+      "end": 9.38
+    },
+    {
+      "word": "model",
+      "start": 9.38,
+      "end": 9.6
+    },
+    {
+      "word": "think",
+      "start": 9.6,
+      "end": 9.86
+    },
+    {
+      "word": "outside",
+      "start": 9.86,
+      "end": 10.2
+    },
+    {
+      "word": "the",
+      "start": 10.2,
+      "end": 10.48
+    },
+    {
+      "word": "grammar",
+      "start": 10.48,
+      "end": 10.74
+    },
+    {
+      "word": "and",
+      "start": 10.74,
+      "end": 10.96
+    },
+    {
+      "word": "constrain",
+      "start": 10.96,
+      "end": 11.38
+    },
+    {
+      "word": "only",
+      "start": 11.38,
+      "end": 11.66
+    },
+    {
+      "word": "the",
+      "start": 11.66,
+      "end": 11.82
+    },
+    {
+      "word": "final",
+      "start": 11.82,
+      "end": 12.0
+    },
+    {
+      "word": "answer.",
+      "start": 12.0,
+      "end": 12.4
+    },
+    {
+      "word": "OpenAI's",
+      "start": 13.18,
+      "end": 13.7
+    },
+    {
+      "word": "docs",
+      "start": 13.7,
+      "end": 13.92
+    },
+    {
+      "word": "show",
+      "start": 13.92,
+      "end": 14.2
+    },
+    {
+      "word": "a",
+      "start": 14.2,
+      "end": 14.34
+    },
+    {
+      "word": "separate",
+      "start": 14.34,
+      "end": 14.58
+    },
+    {
+      "word": "reasoning",
+      "start": 14.58,
+      "end": 14.92
+    },
+    {
+      "word": "field",
+      "start": 14.92,
+      "end": 15.2
+    },
+    {
+      "word": "for",
+      "start": 15.2,
+      "end": 15.4
+    },
+    {
+      "word": "exactly",
+      "start": 15.4,
+      "end": 15.7
+    },
+    {
+      "word": "this.",
+      "start": 15.7,
+      "end": 16.18
+    },
+    {
+      "word": "Anthropic",
+      "start": 16.76,
+      "end": 17.28
+    },
+    {
+      "word": "notes",
+      "start": 17.28,
+      "end": 17.62
+    },
+    {
+      "word": "that",
+      "start": 17.62,
+      "end": 17.88
+    },
+    {
+      "word": "thinking",
+      "start": 17.88,
+      "end": 18.16
+    },
+    {
+      "word": "is",
+      "start": 18.16,
+      "end": 18.42
+    },
+    {
+      "word": "not",
+      "start": 18.42,
+      "end": 18.62
+    },
+    {
+      "word": "constrained",
+      "start": 18.62,
+      "end": 19.04
+    },
+    {
+      "word": "by",
+      "start": 19.04,
+      "end": 19.32
+    },
+    {
+      "word": "the",
+      "start": 19.32,
+      "end": 19.42
+    },
+    {
+      "word": "output",
+      "start": 19.42,
+      "end": 19.64
+    },
+    {
+      "word": "schema.",
+      "start": 19.64,
+      "end": 20.0
+    },
+    {
+      "word": "And",
+      "start": 20.36,
+      "end": 20.88
+    },
+    {
+      "word": "VLLM",
+      "start": 20.88,
+      "end": 21.6
+    },
+    {
+      "word": "applies",
+      "start": 21.6,
+      "end": 22.0
+    },
+    {
+      "word": "the",
+      "start": 22.0,
+      "end": 22.24
+    },
+    {
+      "word": "grammar",
+      "start": 22.24,
+      "end": 22.48
+    },
+    {
+      "word": "only",
+      "start": 22.48,
+      "end": 22.78
+    },
+    {
+      "word": "after",
+      "start": 22.78,
+      "end": 23.12
+    },
+    {
+      "word": "the",
+      "start": 23.12,
+      "end": 23.28
+    },
+    {
+      "word": "reasoning",
+      "start": 23.28,
+      "end": 23.56
+    },
+    {
+      "word": "boundary.",
+      "start": 23.56,
+      "end": 23.9
+    },
+    {
+      "word": "If",
+      "start": 24.26,
+      "end": 24.68
+    },
+    {
+      "word": "your",
+      "start": 24.68,
+      "end": 24.78
+    },
+    {
+      "word": "schema",
+      "start": 24.78,
+      "end": 25.08
+    },
+    {
+      "word": "forces",
+      "start": 25.08,
+      "end": 25.36
+    },
+    {
+      "word": "a",
+      "start": 25.36,
+      "end": 25.54
+    },
+    {
+      "word": "verdict",
+      "start": 25.54,
+      "end": 25.8
+    },
+    {
+      "word": "in",
+      "start": 25.8,
+      "end": 25.98
+    },
+    {
+      "word": "the",
+      "start": 25.98,
+      "end": 26.0
+    },
+    {
+      "word": "first",
+      "start": 26.0,
+      "end": 26.22
+    },
+    {
+      "word": "token,",
+      "start": 26.22,
+      "end": 26.52
+    },
+    {
+      "word": "you",
+      "start": 26.72,
+      "end": 26.94
+    },
+    {
+      "word": "are",
+      "start": 26.94,
+      "end": 27.02
+    },
+    {
+      "word": "asking",
+      "start": 27.02,
+      "end": 27.3
+    },
+    {
+      "word": "the",
+      "start": 27.3,
+      "end": 27.48
+    },
+    {
+      "word": "model",
+      "start": 27.48,
+      "end": 27.7
+    },
+    {
+      "word": "to",
+      "start": 27.7,
+      "end": 27.82
+    },
+    {
+      "word": "skip",
+      "start": 27.82,
+      "end": 28.02
+    },
+    {
+      "word": "its",
+      "start": 28.02,
+      "end": 28.16
+    },
+    {
+      "word": "own",
+      "start": 28.16,
+      "end": 28.3
+    },
+    {
+      "word": "computation.",
+      "start": 28.3,
+      "end": 28.68
+    }
+  ]
+}

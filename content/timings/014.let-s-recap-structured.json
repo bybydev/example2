@@ -1,0 +1,789 @@
+{
+  "audio": "014.let-s-recap-structured.mp3",
+  "paragraph": 14,
+  "text": "Let's recap. Structured outputs compile your schema into a grammar, and the decoder masks every token that would break it. That guarantees shape, not truth. JSON mode only guarantees parseable JSON. Schema subsets and silent ignores mean you still check in code. And because strict formats can hurt reasoning, put reasoning before the answer and keep validation outside the model. Three moving parts, one mental model. Grammar, mask, validate.",
+  "transcript": "Let's recap. Structured outputs compile your schema into a grammar, and the decoder masks every token that would break it. That guarantees shape, not truth. JSON mode only guarantees parsable JSON. Schema subsets and silent ignores mean you still check in code. And because strict formats can hurt reasoning, put reasoning before the answer and keep validation outside the model. Three moving parts, one mental model. Grammar, mask, validate.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 1
+    }
+  ],
+  "duration": 25.24,
+  "failed_words": 1,
+  "failures": [
+    {
+      "index": 29,
+      "word": "parseable",
+      "match": "approx",
+      "heard": "parsable",
+      "start": 10.06
+    }
+  ],
+  "extra_heard": [],
+  "words": [
+    {
+      "word": "Let's",
+      "start": 0.0,
+      "end": 0.36,
+      "match": "exact"
+    },
+    {
+      "word": "recap.",
+      "start": 0.36,
+      "end": 0.56,
+      "match": "exact"
+    },
+    {
+      "word": "Structured",
+      "start": 1.16,
+      "end": 1.72,
+      "match": "exact"
+    },
+    {
+      "word": "outputs",
+      "start": 1.72,
+      "end": 1.98,
+      "match": "exact"
+    },
+    {
+      "word": "compile",
+      "start": 1.98,
+      "end": 2.4,
+      "match": "exact"
+    },
+    {
+      "word": "your",
+      "start": 2.4,
+      "end": 2.78,
+      "match": "exact"
+    },
+    {
+      "word": "schema",
+      "start": 2.78,
+      "end": 3.08,
+      "match": "exact"
+    },
+    {
+      "word": "into",
+      "start": 3.08,
+      "end": 3.36,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 3.36,
+      "end": 3.5,
+      "match": "exact"
+    },
+    {
+      "word": "grammar,",
+      "start": 3.5,
+      "end": 3.74,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 3.88,
+      "end": 4.16,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 4.16,
+      "end": 4.26,
+      "match": "exact"
+    },
+    {
+      "word": "decoder",
+      "start": 4.26,
+      "end": 4.62,
+      "match": "exact"
+    },
+    {
+      "word": "masks",
+      "start": 4.62,
+      "end": 4.84,
+      "match": "exact"
+    },
+    {
+      "word": "every",
+      "start": 4.84,
+      "end": 5.3,
+      "match": "exact"
+    },
+    {
+      "word": "token",
+      "start": 5.3,
+      "end": 5.62,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 5.62,
+      "end": 5.78,
+      "match": "exact"
+    },
+    {
+      "word": "would",
+      "start": 5.78,
+      "end": 5.88,
+      "match": "exact"
+    },
+    {
+      "word": "break",
+      "start": 5.88,
+      "end": 6.08,
+      "match": "exact"
+    },
+    {
+      "word": "it.",
+      "start": 6.08,
+      "end": 6.26,
+      "match": "exact"
+    },
+    {
+      "word": "That",
+      "start": 6.36,
+      "end": 6.7,
+      "match": "exact"
+    },
+    {
+      "word": "guarantees",
+      "start": 6.7,
+      "end": 7.06,
+      "match": "exact"
+    },
+    {
+      "word": "shape,",
+      "start": 7.06,
+      "end": 7.42,
+      "match": "exact"
+    },
+    {
+      "word": "not",
+      "start": 7.52,
+      "end": 7.74,
+      "match": "exact"
+    },
+    {
+      "word": "truth.",
+      "start": 7.74,
+      "end": 8.0,
+      "match": "exact"
+    },
+    {
+      "word": "JSON",
+      "start": 8.5,
+      "end": 8.96,
+      "match": "exact"
+    },
+    {
+      "word": "mode",
+      "start": 8.96,
+      "end": 9.3,
+      "match": "exact"
+    },
+    {
+      "word": "only",
+      "start": 9.3,
+      "end": 9.6,
+      "match": "exact"
+    },
+    {
+      "word": "guarantees",
+      "start": 9.6,
+      "end": 10.06,
+      "match": "exact"
+    },
+    {
+      "word": "parseable",
+      "start": 10.06,
+      "end": 10.54,
+      "match": "approx",
+      "heard": "parsable"
+    },
+    {
+      "word": "JSON.",
+      "start": 10.54,
+      "end": 10.84,
+      "match": "exact"
+    },
+    {
+      "word": "Schema",
+      "start": 11.52,
+      "end": 12.08,
+      "match": "exact"
+    },
+    {
+      "word": "subsets",
+      "start": 12.08,
+      "end": 12.64,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 12.64,
+      "end": 12.74,
+      "match": "exact"
+    },
+    {
+      "word": "silent",
+      "start": 12.74,
+      "end": 13.08,
+      "match": "exact"
+    },
+    {
+      "word": "ignores",
+      "start": 13.08,
+      "end": 13.5,
+      "match": "exact"
+    },
+    {
+      "word": "mean",
+      "start": 13.5,
+      "end": 13.68,
+      "match": "exact"
+    },
+    {
+      "word": "you",
+      "start": 13.68,
+      "end": 13.8,
+      "match": "exact"
+    },
+    {
+      "word": "still",
+      "start": 13.8,
+      "end": 14.04,
+      "match": "exact"
+    },
+    {
+      "word": "check",
+      "start": 14.04,
+      "end": 14.32,
+      "match": "exact"
+    },
+    {
+      "word": "in",
+      "start": 14.32,
+      "end": 14.44,
+      "match": "exact"
+    },
+    {
+      "word": "code.",
+      "start": 14.44,
+      "end": 14.62,
+      "match": "exact"
+    },
+    {
+      "word": "And",
+      "start": 14.96,
+      "end": 15.38,
+      "match": "exact"
+    },
+    {
+      "word": "because",
+      "start": 15.38,
+      "end": 15.58,
+      "match": "exact"
+    },
+    {
+      "word": "strict",
+      "start": 15.58,
+      "end": 15.8,
+      "match": "exact"
+    },
+    {
+      "word": "formats",
+      "start": 15.8,
+      "end": 16.2,
+      "match": "exact"
+    },
+    {
+      "word": "can",
+      "start": 16.2,
+      "end": 16.42,
+      "match": "exact"
+    },
+    {
+      "word": "hurt",
+      "start": 16.42,
+      "end": 16.56,
+      "match": "exact"
+    },
+    {
+      "word": "reasoning,",
+      "start": 16.56,
+      "end": 16.88,
+      "match": "exact"
+    },
+    {
+      "word": "put",
+      "start": 17.06,
+      "end": 17.28,
+      "match": "exact"
+    },
+    {
+      "word": "reasoning",
+      "start": 17.28,
+      "end": 17.62,
+      "match": "exact"
+    },
+    {
+      "word": "before",
+      "start": 17.62,
+      "end": 17.84,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 17.84,
+      "end": 18.04,
+      "match": "exact"
+    },
+    {
+      "word": "answer",
+      "start": 18.04,
+      "end": 18.34,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 18.34,
+      "end": 18.56,
+      "match": "exact"
+    },
+    {
+      "word": "keep",
+      "start": 18.56,
+      "end": 18.72,
+      "match": "exact"
+    },
+    {
+      "word": "validation",
+      "start": 18.72,
+      "end": 19.1,
+      "match": "exact"
+    },
+    {
+      "word": "outside",
+      "start": 19.1,
+      "end": 19.5,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 19.5,
+      "end": 19.8,
+      "match": "exact"
+    },
+    {
+      "word": "model.",
+      "start": 19.8,
+      "end": 19.96,
+      "match": "exact"
+    },
+    {
+      "word": "Three",
+      "start": 20.7,
+      "end": 21.26,
+      "match": "exact"
+    },
+    {
+      "word": "moving",
+      "start": 21.26,
+      "end": 21.5,
+      "match": "exact"
+    },
+    {
+      "word": "parts,",
+      "start": 21.5,
+      "end": 21.82,
+      "match": "exact"
+    },
+    {
+      "word": "one",
+      "start": 22.02,
+      "end": 22.3,
+      "match": "exact"
+    },
+    {
+      "word": "mental",
+      "start": 22.3,
+      "end": 22.6,
+      "match": "exact"
+    },
+    {
+      "word": "model.",
+      "start": 22.6,
+      "end": 22.84,
+      "match": "exact"
+    },
+    {
+      "word": "Grammar,",
+      "start": 23.16,
+      "end": 23.72,
+      "match": "exact"
+    },
+    {
+      "word": "mask,",
+      "start": 23.72,
+      "end": 24.1,
+      "match": "exact"
+    },
+    {
+      "word": "validate.",
+      "start": 24.36,
+      "end": 24.7,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "Let's",
+      "start": 0.0,
+      "end": 0.36
+    },
+    {
+      "word": "recap.",
+      "start": 0.36,
+      "end": 0.56
+    },
+    {
+      "word": "Structured",
+      "start": 1.16,
+      "end": 1.72
+    },
+    {
+      "word": "outputs",
+      "start": 1.72,
+      "end": 1.98
+    },
+    {
+      "word": "compile",
+      "start": 1.98,
+      "end": 2.4
+    },
+    {
+      "word": "your",
+      "start": 2.4,
+      "end": 2.78
+    },
+    {
+      "word": "schema",
+      "start": 2.78,
+      "end": 3.08
+    },
+    {
+      "word": "into",
+      "start": 3.08,
+      "end": 3.36
+    },
+    {
+      "word": "a",
+      "start": 3.36,
+      "end": 3.5
+    },
+    {
+      "word": "grammar,",
+      "start": 3.5,
+      "end": 3.74
+    },
+    {
+      "word": "and",
+      "start": 3.88,
+      "end": 4.16
+    },
+    {
+      "word": "the",
+      "start": 4.16,
+      "end": 4.26
+    },
+    {
+      "word": "decoder",
+      "start": 4.26,
+      "end": 4.62
+    },
+    {
+      "word": "masks",
+      "start": 4.62,
+      "end": 4.84
+    },
+    {
+      "word": "every",
+      "start": 4.84,
+      "end": 5.3
+    },
+    {
+      "word": "token",
+      "start": 5.3,
+      "end": 5.62
+    },
+    {
+      "word": "that",
+      "start": 5.62,
+      "end": 5.78
+    },
+    {
+      "word": "would",
+      "start": 5.78,
+      "end": 5.88
+    },
+    {
+      "word": "break",
+      "start": 5.88,
+      "end": 6.08
+    },
+    {
+      "word": "it.",
+      "start": 6.08,
+      "end": 6.26
+    },
+    {
+      "word": "That",
+      "start": 6.36,
+      "end": 6.7
+    },
+    {
+      "word": "guarantees",
+      "start": 6.7,
+      "end": 7.06
+    },
+    {
+      "word": "shape,",
+      "start": 7.06,
+      "end": 7.42
+    },
+    {
+      "word": "not",
+      "start": 7.52,
+      "end": 7.74
+    },
+    {
+      "word": "truth.",
+      "start": 7.74,
+      "end": 8.0
+    },
+    {
+      "word": "JSON",
+      "start": 8.5,
+      "end": 8.96
+    },
+    {
+      "word": "mode",
+      "start": 8.96,
+      "end": 9.3
+    },
+    {
+      "word": "only",
+      "start": 9.3,
+      "end": 9.6
+    },
+    {
+      "word": "guarantees",
+      "start": 9.6,
+      "end": 10.06
+    },
+    {
+      "word": "parsable",
+      "start": 10.06,
+      "end": 10.54
+    },
+    {
+      "word": "JSON.",
+      "start": 10.54,
+      "end": 10.84
+    },
+    {
+      "word": "Schema",
+      "start": 11.52,
+      "end": 12.08
+    },
+    {
+      "word": "subsets",
+      "start": 12.08,
+      "end": 12.64
+    },
+    {
+      "word": "and",
+      "start": 12.64,
+      "end": 12.74
+    },
+    {
+      "word": "silent",
+      "start": 12.74,
+      "end": 13.08
+    },
+    {
+      "word": "ignores",
+      "start": 13.08,
+      "end": 13.5
+    },
+    {
+      "word": "mean",
+      "start": 13.5,
+      "end": 13.68
+    },
+    {
+      "word": "you",
+      "start": 13.68,
+      "end": 13.8
+    },
+    {
+      "word": "still",
+      "start": 13.8,
+      "end": 14.04
+    },
+    {
+      "word": "check",
+      "start": 14.04,
+      "end": 14.32
+    },
+    {
+      "word": "in",
+      "start": 14.32,
+      "end": 14.44
+    },
+    {
+      "word": "code.",
+      "start": 14.44,
+      "end": 14.62
+    },
+    {
+      "word": "And",
+      "start": 14.96,
+      "end": 15.38
+    },
+    {
+      "word": "because",
+      "start": 15.38,
+      "end": 15.58
+    },
+    {
+      "word": "strict",
+      "start": 15.58,
+      "end": 15.8
+    },
+    {
+      "word": "formats",
+      "start": 15.8,
+      "end": 16.2
+    },
+    {
+      "word": "can",
+      "start": 16.2,
+      "end": 16.42
+    },
+    {
+      "word": "hurt",
+      "start": 16.42,
+      "end": 16.56
+    },
+    {
+      "word": "reasoning,",
+      "start": 16.56,
+      "end": 16.88
+    },
+    {
+      "word": "put",
+      "start": 17.06,
+      "end": 17.28
+    },
+    {
+      "word": "reasoning",
+      "start": 17.28,
+      "end": 17.62
+    },
+    {
+      "word": "before",
+      "start": 17.62,
+      "end": 17.84
+    },
+    {
+      "word": "the",
+      "start": 17.84,
+      "end": 18.04
+    },
+    {
+      "word": "answer",
+      "start": 18.04,
+      "end": 18.34
+    },
+    {
+      "word": "and",
+      "start": 18.34,
+      "end": 18.56
+    },
+    {
+      "word": "keep",
+      "start": 18.56,
+      "end": 18.72
+    },
+    {
+      "word": "validation",
+      "start": 18.72,
+      "end": 19.1
+    },
+    {
+      "word": "outside",
+      "start": 19.1,
+      "end": 19.5
+    },
+    {
+      "word": "the",
+      "start": 19.5,
+      "end": 19.8
+    },
+    {
+      "word": "model.",
+      "start": 19.8,
+      "end": 19.96
+    },
+    {
+      "word": "Three",
+      "start": 20.7,
+      "end": 21.26
+    },
+    {
+      "word": "moving",
+      "start": 21.26,
+      "end": 21.5
+    },
+    {
+      "word": "parts,",
+      "start": 21.5,
+      "end": 21.82
+    },
+    {
+      "word": "one",
+      "start": 22.02,
+      "end": 22.3
+    },
+    {
+      "word": "mental",
+      "start": 22.3,
+      "end": 22.6
+    },
+    {
+      "word": "model.",
+      "start": 22.6,
+      "end": 22.84
+    },
+    {
+      "word": "Grammar,",
+      "start": 23.16,
+      "end": 23.72
+    },
+    {
+      "word": "mask,",
+      "start": 23.72,
+      "end": 24.1
+    },
+    {
+      "word": "validate.",
+      "start": 24.36,
+      "end": 24.7
+    }
+  ]
+}

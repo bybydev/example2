@@ -1,39 +1,755 @@
 1
-00:00:00,500 --> 00:00:01,367
-Welcome to this video.
+00:00:00,500 --> 00:00:02,767
+Ask a model for JSON
+and watch it improvise.
 
 2
-00:00:01,967 --> 00:00:04,533
-Replace this hook paragraph with
-your real opening narration.
+00:00:02,833 --> 00:00:04,867
+It wraps the object in markdown fences,
 
 3
-00:00:07,500 --> 00:00:08,467
-Here is the main point.
+00:00:05,133 --> 00:00:07,900
+adds a trailing comma, or invents
+a field you never defined.
 
 4
-00:00:08,733 --> 00:00:13,033
-Split your script into one paragraph
-per blank line so each paragraph maps to
+00:00:08,133 --> 00:00:09,367
+So you write a stricter prompt,
 
 5
-00:00:13,033 --> 00:00:15,767
-one voiceover clip and one
-Whisper timing sidecar.
+00:00:09,533 --> 00:00:10,333
+and it still happens.
 
 6
-00:00:17,467 --> 00:00:19,033
-If this helped, hit like,
+00:00:10,700 --> 00:00:11,533
+Here is the shift.
 
 7
-00:00:19,200 --> 00:00:20,300
-subscribe to Spokio Studio,
+00:00:11,733 --> 00:00:12,967
+The fix is not better wording.
 
 8
-00:00:20,600 --> 00:00:21,600
-and drop a comment below.
+00:00:13,167 --> 00:00:13,767
+It is a mask.
 
 9
-00:00:22,000 --> 00:00:23,833
+00:00:14,367 --> 00:00:17,933
+At every token, the decoder asks
+which tokens keep your schema valid,
+
+10
+00:00:18,067 --> 00:00:20,333
+and sets the probability of
+every other token to zero.
+
+11
+00:00:20,867 --> 00:00:22,500
+Valid JSON stops being a request.
+
+12
+00:00:22,800 --> 00:00:24,067
+It becomes the only path.
+
+13
+00:00:27,167 --> 00:00:29,600
+Under the hood, a language
+model is doing one thing,
+
+14
+00:00:29,700 --> 00:00:31,867
+predicting the next token from
+a probability distribution.
+
+15
+00:00:32,500 --> 00:00:35,133
+Nothing in that objective
+says the output must be JSON,
+
+16
+00:00:35,400 --> 00:00:37,567
+or that a field named
+price must be a number.
+
+17
+00:00:37,800 --> 00:00:39,600
+A prompt is a soft constraint.
+
+18
+00:00:39,800 --> 00:00:41,033
+It nudges the distribution,
+
+19
+00:00:41,333 --> 00:00:42,633
+but every token stays available.
+
+20
+00:00:43,000 --> 00:00:46,100
+That is why the same prompt can work
+in testing and fail in production.
+
+21
+00:00:46,400 --> 00:00:47,667
+The model is not ignoring you.
+
+22
+00:00:47,800 --> 00:00:49,400
+It is sampling from everything it knows,
+
+23
+00:00:49,533 --> 00:00:51,567
+and your format is only
+one signal in the context.
+
+24
+00:00:52,867 --> 00:00:54,433
+JSON mode looks like the fix,
+
+25
+00:00:54,600 --> 00:00:55,633
+and it is a real improvement.
+
+26
+00:00:56,000 --> 00:00:58,467
+The model is constrained
+to produce parseable JSON.
+
+27
+00:00:59,000 --> 00:01:01,067
+But parseable is not
+the same as your schema.
+
+28
+00:01:02,067 --> 00:01:03,867
+OpenAI's own docs put it plainly.
+
+29
+00:01:04,133 --> 00:01:06,133
+JSON mode guarantees valid JSON,
+
+30
+00:01:06,333 --> 00:01:07,400
+not schema adherence.
+
+31
+00:01:07,767 --> 00:01:09,433
+The model can still rename a key,
+
+32
+00:01:09,633 --> 00:01:12,667
+skip a required field, or return a
+string where you expected a number.
+
+33
+00:01:13,033 --> 00:01:15,933
+You get something your parser
+accepts and your database rejects.
+
+34
+00:01:16,200 --> 00:01:17,633
+JSON mode handles syntax.
+
+35
+00:01:18,067 --> 00:01:19,600
+It says nothing about your contract.
+
+36
+00:01:21,133 --> 00:01:22,933
+Structured outputs go one layer deeper.
+
+37
+00:01:23,167 --> 00:01:24,633
+You send the schema with the request,
+
+38
+00:01:24,900 --> 00:01:27,067
+and the provider guarantees
+the response will match it.
+
+39
+00:01:27,433 --> 00:01:28,933
+OpenAI launched this in August,
+
+40
+00:01:28,933 --> 00:01:32,633
+2024, and reported a perfect
+score on their complex schema eval,
+
+41
+00:01:32,667 --> 00:01:34,700
+up from under 40%
+for an older model.
+
+42
+00:01:35,267 --> 00:01:37,867
+Anthropic and Gemini now
+offer the same basic contract.
+
+43
+00:01:38,200 --> 00:01:39,867
+The model still chooses the values,
+
+44
+00:01:40,033 --> 00:01:41,567
+but the shape is enforced
+during generation.
+
+45
+00:01:41,967 --> 00:01:43,133
+That distinction matters.
+
+46
+00:01:43,400 --> 00:01:45,067
+The output is not cleaned up afterward.
+
+47
+00:01:45,500 --> 00:01:48,033
+Invalid structure is never allowed
+to exist in the first place.
+
+48
+00:01:49,867 --> 00:01:50,733
+Here is the mechanism.
+
+49
+00:01:51,100 --> 00:01:54,133
+Your JSON Schema is not sent
+to the sampler as a checklist.
+
+50
+00:01:54,433 --> 00:01:56,133
+It is compiled into a grammar,
+
+51
+00:01:56,300 --> 00:02:00,067
+a formal set of rules that describes every
+valid string in your output language.
+
+52
+00:02:00,467 --> 00:02:03,600
+For simple shapes, that grammar
+can be a finite state machine.
+
+53
+00:02:03,967 --> 00:02:05,800
+For nested or recursive objects,
+
+54
+00:02:06,100 --> 00:02:08,800
+providers like OpenAI use
+a context-free grammar,
+
+55
+00:02:08,933 --> 00:02:11,233
+which can express recursion
+that a state machine cannot.
+
+56
+00:02:11,533 --> 00:02:14,200
+Either way, the grammar knows
+what can legally come next.
+
+57
+00:02:14,433 --> 00:02:17,900
+It turns your schema from documentation
+into an executable constraint.
+
+58
+00:02:19,133 --> 00:02:21,167
+Now watch a single decode step.
+
+59
+00:02:21,600 --> 00:02:24,900
+The model produces a probability
+for every token in its vocabulary.
+
+60
+00:02:25,267 --> 00:02:27,433
+The engine asks the
+grammar a simple question.
+
+61
+00:02:27,767 --> 00:02:30,167
+If I append this token to what
+we have already generated,
+
+62
+00:02:30,467 --> 00:02:32,033
+is the result still a valid prefix?
+
+63
+00:02:32,767 --> 00:02:34,300
+Tokens that fail are masked,
+
+64
+00:02:34,467 --> 00:02:35,800
+their probability set to zero.
+
+65
+00:02:36,133 --> 00:02:38,000
+The ones that pass keep their scores,
+
+66
+00:02:38,167 --> 00:02:39,400
+and the model samples among them.
+
+67
+00:02:39,833 --> 00:02:41,000
+Then the grammar advances,
+
+68
+00:02:41,000 --> 00:02:42,100
+and the check runs again.
+
+69
+00:02:42,567 --> 00:02:43,833
+That loop is the trick.
+
+70
+00:02:43,967 --> 00:02:45,667
+Not one big validation at the end.
+
+71
+00:02:45,667 --> 00:02:47,867
+A constraint applied thousands of times,
+
+72
+00:02:47,867 --> 00:02:48,767
+token by token.
+
+73
+00:02:49,933 --> 00:02:52,367
+Two engineering details make
+this harder than it looks.
+
+74
+00:02:53,000 --> 00:02:55,067
+First, models do not emit characters.
+
+75
+00:02:55,433 --> 00:02:59,067
+They emit tokens, and a single
+token can span several characters,
+
+76
+00:02:59,067 --> 00:03:00,167
+or half a field name.
+
+77
+00:03:00,567 --> 00:03:02,700
+The grammar has to reason
+about token boundaries,
+
+78
+00:03:02,833 --> 00:03:03,567
+not just text.
+
+79
+00:03:03,767 --> 00:03:06,133
+Second, compiling a schema costs time.
+
+80
+00:03:06,833 --> 00:03:10,167
+OpenAI says a typical schema takes
+under 10s on the first request,
+
+81
+00:03:10,400 --> 00:03:12,000
+and complex ones can take a minute.
+
+82
+00:03:12,300 --> 00:03:14,467
+After that, the compiled
+grammar is cached.
+
+83
+00:03:14,600 --> 00:03:16,933
+Anthropic caches schemas for up to 24h.
+
+84
+00:03:16,933 --> 00:03:18,300
+So the first call is slow,
+
+85
+00:03:18,300 --> 00:03:19,400
+and the rest are fast.
+
+86
+00:03:21,300 --> 00:03:23,033
+Structured outputs guarantee shape.
+
+87
+00:03:23,167 --> 00:03:24,333
+They do not guarantee truth.
+
+88
+00:03:24,700 --> 00:03:27,400
+A schema can require an
+integer between 1 and 5,
+
+89
+00:03:27,633 --> 00:03:29,567
+and the model can still
+return the wrong integer.
+
+90
+00:03:29,800 --> 00:03:32,467
+It can choose a valid enum
+value that is factually wrong.
+
+91
+00:03:32,867 --> 00:03:35,500
+A plausible number can land in a
+field that should have been null.
+
+92
+00:03:35,833 --> 00:03:37,133
+There are also hard stops.
+
+93
+00:03:38,033 --> 00:03:40,433
+If the model refuses,
+or hits the token limit,
+
+94
+00:03:40,667 --> 00:03:43,267
+you can get an incomplete response
+that never finishes the grammar.
+
+95
+00:03:43,933 --> 00:03:47,133
+OpenAI tells developers to handle
+refusals and incomplete responses.
+
+96
+00:03:48,033 --> 00:03:51,333
+Anthropic says only parse when
+the stop reason is end_turn.
+
+97
+00:03:52,200 --> 00:03:53,733
+The second limit is the schema itself.
+
+98
+00:03:54,267 --> 00:03:57,000
+Every provider supports
+a subset of JSON Schema,
+
+99
+00:03:57,133 --> 00:03:58,600
+and the subsets do not match.
+
+100
+00:03:59,567 --> 00:04:03,167
+OpenAI's strict mode requires every
+field to be required and forbids extra
+
+101
+00:04:03,167 --> 00:04:03,633
+properties.
+
+102
+00:04:04,167 --> 00:04:06,133
+Gemini ignores string length limits,
+
+103
+00:04:06,367 --> 00:04:09,167
+property counts, and uniqueItems
+checks during decoding.
+
+104
+00:04:09,533 --> 00:04:11,967
+Its docs say to validate
+those in your application.
+
+105
+00:04:12,833 --> 00:04:15,633
+llama.cpp skips
+unsupported features silently,
+
+106
+00:04:15,867 --> 00:04:18,533
+so a schema can look stricter than
+the grammar that actually runs.
+
+107
+00:04:18,900 --> 00:04:20,567
+This is the quiet failure mode.
+
+108
+00:04:21,333 --> 00:04:22,933
+You believe you enforced a rule,
+
+109
+00:04:23,133 --> 00:04:24,633
+but the decoder never saw it.
+
+110
+00:04:26,000 --> 00:04:27,633
+Then there is the reasoning cost.
+
+111
+00:04:28,567 --> 00:04:32,500
+A 2024 study called Let Me Speak Freely
+tested models on math and
+
+112
+00:04:32,500 --> 00:04:34,367
+logic under different format restrictions.
+
+113
+00:04:35,133 --> 00:04:37,667
+Performance dropped, and
+stricter formats dropped further.
+
+114
+00:04:38,267 --> 00:04:39,733
+On a grade school math benchmark,
+
+115
+00:04:40,067 --> 00:04:43,767
+Claude 3 Haiku fell from 86.5 in
+plain text to 23.4
+
+116
+00:04:43,767 --> 00:04:45,267
+with a schema constraint.
+
+117
+00:04:46,033 --> 00:04:49,767
+The older GPT-3.5 model put
+the answer key before the reasoning key,
+
+118
+00:04:49,933 --> 00:04:51,433
+so the model answered before it thought.
+
+119
+00:04:52,000 --> 00:04:55,567
+A later paper showed greedy grammar masking
+can distort the model's distribution,
+
+120
+00:04:55,567 --> 00:04:57,667
+producing grammatical
+but unlikely outputs.
+
+121
+00:04:59,400 --> 00:05:02,733
+So the first rule is to design the
+schema around how the model thinks.
+
+122
+00:05:03,067 --> 00:05:04,800
+Put reasoning before the answer.
+
+123
+00:05:05,200 --> 00:05:07,733
+Give the model room to
+work in a scratchpad field,
+
+124
+00:05:07,900 --> 00:05:11,400
+or let a reasoning model think outside
+the grammar and constrain only the final
+
+125
+00:05:11,400 --> 00:05:11,800
+answer.
+
+126
+00:05:12,567 --> 00:05:15,567
+OpenAI's docs show a separate
+reasoning field for exactly this.
+
+127
+00:05:16,167 --> 00:05:19,400
+Anthropic notes that thinking is not
+constrained by the output schema.
+
+128
+00:05:19,767 --> 00:05:23,300
+And vLLM applies the grammar
+only after the reasoning boundary.
+
+129
+00:05:23,667 --> 00:05:25,933
+If your schema forces a
+verdict in the first token,
+
+130
+00:05:26,133 --> 00:05:28,067
+you are asking the model to
+skip its own computation.
+
+131
+00:05:29,767 --> 00:05:31,900
+The second rule is to validate
+what the grammar cannot.
+
+132
+00:05:32,233 --> 00:05:33,767
+Check business rules in code,
+
+133
+00:05:34,000 --> 00:05:35,700
+ranges, cross-field consistency,
+
+134
+00:05:36,200 --> 00:05:37,467
+dates, totals, permissions.
+
+135
+00:05:38,000 --> 00:05:40,667
+Treat a schema-valid
+response as untrusted input.
+
+136
+00:05:41,000 --> 00:05:42,967
+Handle refusals and truncation explicitly.
+
+137
+00:05:43,500 --> 00:05:46,600
+If validation fails, retry
+with the specific error,
+
+138
+00:05:46,700 --> 00:05:47,733
+not the same prompt again.
+
+139
+00:05:48,033 --> 00:05:51,300
+Sending the error message back gives
+the model something concrete to fix.
+
+140
+00:05:51,500 --> 00:05:54,267
+That turns a silent bad record
+into a recoverable event.
+
+141
+00:05:54,733 --> 00:05:56,000
+The grammar handles syntax.
+
+142
+00:05:56,400 --> 00:05:58,400
+Your application still owns correctness.
+
+143
+00:05:59,633 --> 00:06:01,767
+The third rule is to pick
+the right enforcement layer.
+
+144
+00:06:02,300 --> 00:06:05,200
+Hosted APIs give you schema
+support with no infrastructure,
+
+145
+00:06:05,567 --> 00:06:07,367
+and they cache compiled grammars for you.
+
+146
+00:06:07,867 --> 00:06:09,300
+Open weight stacks give you control.
+
+147
+00:06:10,367 --> 00:06:12,633
+vLLM supports JSON, regex,
+
+148
+00:06:12,767 --> 00:06:15,633
+choices, and full grammars
+through XGrammar or Guidance.
+
+149
+00:06:16,700 --> 00:06:19,267
+llama.cpp uses
+its own grammar format.
+
+150
+00:06:19,867 --> 00:06:23,300
+Outlines popularized the guided generation
+approach with finite state machines.
+
+151
+00:06:23,800 --> 00:06:26,467
+The interfaces differ, but
+the mental model is the same.
+
+152
+00:06:26,733 --> 00:06:28,400
+Schema in, grammar compiled,
+
+153
+00:06:28,733 --> 00:06:29,833
+invalid tokens masked.
+
+154
+00:06:30,167 --> 00:06:31,833
+Choose based on where the model runs,
+
+155
+00:06:32,033 --> 00:06:32,700
+not on the logo.
+
+156
+00:06:34,633 --> 00:06:35,200
+Let's recap.
+
+157
+00:06:35,800 --> 00:06:38,367
+Structured outputs compile
+your schema into a grammar,
+
+158
+00:06:38,500 --> 00:06:40,900
+and the decoder masks every
+token that would break it.
+
+159
+00:06:41,000 --> 00:06:42,633
+That guarantees shape, not truth.
+
+160
+00:06:43,133 --> 00:06:45,467
+JSON mode only guarantees parseable JSON.
+
+161
+00:06:46,167 --> 00:06:49,267
+Schema subsets and silent ignores
+mean you still check in code.
+
+162
+00:06:49,600 --> 00:06:51,500
+And because strict formats
+can hurt reasoning,
+
+163
+00:06:51,700 --> 00:06:54,600
+put reasoning before the answer and
+keep validation outside the model.
+
+164
+00:06:55,333 --> 00:06:57,467
+Three moving parts, one mental model.
+
+165
+00:06:57,800 --> 00:06:59,333
+Grammar, mask, validate.
+
+166
+00:07:01,300 --> 00:07:02,867
+If this helped, hit like,
+
+167
+00:07:03,033 --> 00:07:04,133
+subscribe to Spokio Studio,
+
+168
+00:07:04,433 --> 00:07:05,433
+and drop a comment below.
+
+169
+00:07:05,833 --> 00:07:07,667
 Thanks for watching, and
 see you in the next one.

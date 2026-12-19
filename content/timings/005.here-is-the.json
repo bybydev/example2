@@ -1,0 +1,994 @@
+{
+  "audio": "005.here-is-the.mp3",
+  "paragraph": 5,
+  "text": "Here is the mechanism. Your JSON Schema is not sent to the sampler as a checklist. It is compiled into a grammar, a formal set of rules that describes every valid string in your output language. For simple shapes, that grammar can be a finite state machine. For nested or recursive objects, providers like OpenAI use a context-free grammar, which can express recursion that a state machine cannot. Either way, the grammar knows what can legally come next. It turns your schema from documentation into an executable constraint.",
+  "transcript": "Here is the mechanism. Your JSON schema is not sent to the sampler as a checklist. It is compiled into a grammar, a formal set of rules that describes every valid string in your output language. For simple shapes, that grammar can be a finite state machine. For nested or recursive objects, providers like OpenAI use a context-free grammar, which can express recursion that a state machine cannot. Either way, the grammar knows what can legally come next. It turns your schema from documentation into an executable constraint.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 0
+    }
+  ],
+  "duration": 28.44,
+  "failed_words": 0,
+  "failures": [],
+  "extra_heard": [],
+  "words": [
+    {
+      "word": "Here",
+      "start": 0.0,
+      "end": 0.3,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 0.3,
+      "end": 0.48,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 0.48,
+      "end": 0.58,
+      "match": "exact"
+    },
+    {
+      "word": "mechanism.",
+      "start": 0.58,
+      "end": 0.88,
+      "match": "exact"
+    },
+    {
+      "word": "Your",
+      "start": 1.24,
+      "end": 1.64,
+      "match": "exact"
+    },
+    {
+      "word": "JSON",
+      "start": 1.64,
+      "end": 1.96,
+      "match": "exact"
+    },
+    {
+      "word": "Schema",
+      "start": 1.96,
+      "end": 2.28,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 2.28,
+      "end": 2.6,
+      "match": "exact"
+    },
+    {
+      "word": "not",
+      "start": 2.6,
+      "end": 2.86,
+      "match": "exact"
+    },
+    {
+      "word": "sent",
+      "start": 2.86,
+      "end": 3.14,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 3.14,
+      "end": 3.28,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 3.28,
+      "end": 3.34,
+      "match": "exact"
+    },
+    {
+      "word": "sampler",
+      "start": 3.34,
+      "end": 3.72,
+      "match": "exact"
+    },
+    {
+      "word": "as",
+      "start": 3.72,
+      "end": 3.88,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 3.88,
+      "end": 3.98,
+      "match": "exact"
+    },
+    {
+      "word": "checklist.",
+      "start": 3.98,
+      "end": 4.26,
+      "match": "exact"
+    },
+    {
+      "word": "It",
+      "start": 4.56,
+      "end": 5.08,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 5.08,
+      "end": 5.18,
+      "match": "exact"
+    },
+    {
+      "word": "compiled",
+      "start": 5.18,
+      "end": 5.5,
+      "match": "exact"
+    },
+    {
+      "word": "into",
+      "start": 5.5,
+      "end": 5.84,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 5.84,
+      "end": 6.04,
+      "match": "exact"
+    },
+    {
+      "word": "grammar,",
+      "start": 6.04,
+      "end": 6.28,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 6.44,
+      "end": 6.84,
+      "match": "exact"
+    },
+    {
+      "word": "formal",
+      "start": 6.84,
+      "end": 7.16,
+      "match": "exact"
+    },
+    {
+      "word": "set",
+      "start": 7.16,
+      "end": 7.34,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 7.34,
+      "end": 7.48,
+      "match": "exact"
+    },
+    {
+      "word": "rules",
+      "start": 7.48,
+      "end": 7.7,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 7.7,
+      "end": 7.9,
+      "match": "exact"
+    },
+    {
+      "word": "describes",
+      "start": 7.9,
+      "end": 8.16,
+      "match": "exact"
+    },
+    {
+      "word": "every",
+      "start": 8.16,
+      "end": 8.62,
+      "match": "exact"
+    },
+    {
+      "word": "valid",
+      "start": 8.62,
+      "end": 8.92,
+      "match": "exact"
+    },
+    {
+      "word": "string",
+      "start": 8.92,
+      "end": 9.26,
+      "match": "exact"
+    },
+    {
+      "word": "in",
+      "start": 9.26,
+      "end": 9.52,
+      "match": "exact"
+    },
+    {
+      "word": "your",
+      "start": 9.52,
+      "end": 9.64,
+      "match": "exact"
+    },
+    {
+      "word": "output",
+      "start": 9.64,
+      "end": 9.86,
+      "match": "exact"
+    },
+    {
+      "word": "language.",
+      "start": 9.86,
+      "end": 10.2,
+      "match": "exact"
+    },
+    {
+      "word": "For",
+      "start": 10.6,
+      "end": 11.06,
+      "match": "exact"
+    },
+    {
+      "word": "simple",
+      "start": 11.06,
+      "end": 11.32,
+      "match": "exact"
+    },
+    {
+      "word": "shapes,",
+      "start": 11.32,
+      "end": 11.7,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 11.86,
+      "end": 12.14,
+      "match": "exact"
+    },
+    {
+      "word": "grammar",
+      "start": 12.14,
+      "end": 12.46,
+      "match": "exact"
+    },
+    {
+      "word": "can",
+      "start": 12.46,
+      "end": 12.64,
+      "match": "exact"
+    },
+    {
+      "word": "be",
+      "start": 12.64,
+      "end": 12.78,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 12.78,
+      "end": 12.88,
+      "match": "exact"
+    },
+    {
+      "word": "finite",
+      "start": 12.88,
+      "end": 13.22,
+      "match": "exact"
+    },
+    {
+      "word": "state",
+      "start": 13.22,
+      "end": 13.5,
+      "match": "exact"
+    },
+    {
+      "word": "machine.",
+      "start": 13.5,
+      "end": 13.72,
+      "match": "exact"
+    },
+    {
+      "word": "For",
+      "start": 14.1,
+      "end": 14.66,
+      "match": "exact"
+    },
+    {
+      "word": "nested",
+      "start": 14.66,
+      "end": 15.12,
+      "match": "exact"
+    },
+    {
+      "word": "or",
+      "start": 15.12,
+      "end": 15.2,
+      "match": "exact"
+    },
+    {
+      "word": "recursive",
+      "start": 15.2,
+      "end": 15.64,
+      "match": "exact"
+    },
+    {
+      "word": "objects,",
+      "start": 15.64,
+      "end": 15.92,
+      "match": "exact"
+    },
+    {
+      "word": "providers",
+      "start": 16.22,
+      "end": 16.64,
+      "match": "exact"
+    },
+    {
+      "word": "like",
+      "start": 16.64,
+      "end": 16.98,
+      "match": "exact"
+    },
+    {
+      "word": "OpenAI",
+      "start": 16.98,
+      "end": 17.4,
+      "match": "exact"
+    },
+    {
+      "word": "use",
+      "start": 17.4,
+      "end": 17.78,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 17.78,
+      "end": 17.94,
+      "match": "exact"
+    },
+    {
+      "word": "context-free",
+      "start": 17.94,
+      "end": 18.6,
+      "match": "exact"
+    },
+    {
+      "word": "grammar,",
+      "start": 18.6,
+      "end": 18.94,
+      "match": "exact"
+    },
+    {
+      "word": "which",
+      "start": 19.08,
+      "end": 19.46,
+      "match": "exact"
+    },
+    {
+      "word": "can",
+      "start": 19.46,
+      "end": 19.56,
+      "match": "exact"
+    },
+    {
+      "word": "express",
+      "start": 19.56,
+      "end": 19.82,
+      "match": "exact"
+    },
+    {
+      "word": "recursion",
+      "start": 19.82,
+      "end": 20.44,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 20.44,
+      "end": 20.54,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 20.54,
+      "end": 20.62,
+      "match": "exact"
+    },
+    {
+      "word": "state",
+      "start": 20.62,
+      "end": 20.8,
+      "match": "exact"
+    },
+    {
+      "word": "machine",
+      "start": 20.8,
+      "end": 20.98,
+      "match": "exact"
+    },
+    {
+      "word": "cannot.",
+      "start": 20.98,
+      "end": 21.36,
+      "match": "exact"
+    },
+    {
+      "word": "Either",
+      "start": 21.66,
+      "end": 22.1,
+      "match": "exact"
+    },
+    {
+      "word": "way,",
+      "start": 22.1,
+      "end": 22.34,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 22.46,
+      "end": 22.6,
+      "match": "exact"
+    },
+    {
+      "word": "grammar",
+      "start": 22.6,
+      "end": 22.82,
+      "match": "exact"
+    },
+    {
+      "word": "knows",
+      "start": 22.82,
+      "end": 23.06,
+      "match": "exact"
+    },
+    {
+      "word": "what",
+      "start": 23.06,
+      "end": 23.34,
+      "match": "exact"
+    },
+    {
+      "word": "can",
+      "start": 23.34,
+      "end": 23.44,
+      "match": "exact"
+    },
+    {
+      "word": "legally",
+      "start": 23.44,
+      "end": 23.74,
+      "match": "exact"
+    },
+    {
+      "word": "come",
+      "start": 23.74,
+      "end": 24.02,
+      "match": "exact"
+    },
+    {
+      "word": "next.",
+      "start": 24.02,
+      "end": 24.34,
+      "match": "exact"
+    },
+    {
+      "word": "It",
+      "start": 24.56,
+      "end": 24.96,
+      "match": "exact"
+    },
+    {
+      "word": "turns",
+      "start": 24.96,
+      "end": 25.2,
+      "match": "exact"
+    },
+    {
+      "word": "your",
+      "start": 25.2,
+      "end": 25.3,
+      "match": "exact"
+    },
+    {
+      "word": "schema",
+      "start": 25.3,
+      "end": 25.64,
+      "match": "exact"
+    },
+    {
+      "word": "from",
+      "start": 25.64,
+      "end": 25.8,
+      "match": "exact"
+    },
+    {
+      "word": "documentation",
+      "start": 25.8,
+      "end": 26.32,
+      "match": "exact"
+    },
+    {
+      "word": "into",
+      "start": 26.32,
+      "end": 26.98,
+      "match": "exact"
+    },
+    {
+      "word": "an",
+      "start": 26.98,
+      "end": 27.1,
+      "match": "exact"
+    },
+    {
+      "word": "executable",
+      "start": 27.1,
+      "end": 27.66,
+      "match": "exact"
+    },
+    {
+      "word": "constraint.",
+      "start": 27.66,
+      "end": 28.02,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "Here",
+      "start": 0.0,
+      "end": 0.3
+    },
+    {
+      "word": "is",
+      "start": 0.3,
+      "end": 0.48
+    },
+    {
+      "word": "the",
+      "start": 0.48,
+      "end": 0.58
+    },
+    {
+      "word": "mechanism.",
+      "start": 0.58,
+      "end": 0.88
+    },
+    {
+      "word": "Your",
+      "start": 1.24,
+      "end": 1.64
+    },
+    {
+      "word": "JSON",
+      "start": 1.64,
+      "end": 1.96
+    },
+    {
+      "word": "schema",
+      "start": 1.96,
+      "end": 2.28
+    },
+    {
+      "word": "is",
+      "start": 2.28,
+      "end": 2.6
+    },
+    {
+      "word": "not",
+      "start": 2.6,
+      "end": 2.86
+    },
+    {
+      "word": "sent",
+      "start": 2.86,
+      "end": 3.14
+    },
+    {
+      "word": "to",
+      "start": 3.14,
+      "end": 3.28
+    },
+    {
+      "word": "the",
+      "start": 3.28,
+      "end": 3.34
+    },
+    {
+      "word": "sampler",
+      "start": 3.34,
+      "end": 3.72
+    },
+    {
+      "word": "as",
+      "start": 3.72,
+      "end": 3.88
+    },
+    {
+      "word": "a",
+      "start": 3.88,
+      "end": 3.98
+    },
+    {
+      "word": "checklist.",
+      "start": 3.98,
+      "end": 4.26
+    },
+    {
+      "word": "It",
+      "start": 4.56,
+      "end": 5.08
+    },
+    {
+      "word": "is",
+      "start": 5.08,
+      "end": 5.18
+    },
+    {
+      "word": "compiled",
+      "start": 5.18,
+      "end": 5.5
+    },
+    {
+      "word": "into",
+      "start": 5.5,
+      "end": 5.84
+    },
+    {
+      "word": "a",
+      "start": 5.84,
+      "end": 6.04
+    },
+    {
+      "word": "grammar,",
+      "start": 6.04,
+      "end": 6.28
+    },
+    {
+      "word": "a",
+      "start": 6.44,
+      "end": 6.84
+    },
+    {
+      "word": "formal",
+      "start": 6.84,
+      "end": 7.16
+    },
+    {
+      "word": "set",
+      "start": 7.16,
+      "end": 7.34
+    },
+    {
+      "word": "of",
+      "start": 7.34,
+      "end": 7.48
+    },
+    {
+      "word": "rules",
+      "start": 7.48,
+      "end": 7.7
+    },
+    {
+      "word": "that",
+      "start": 7.7,
+      "end": 7.9
+    },
+    {
+      "word": "describes",
+      "start": 7.9,
+      "end": 8.16
+    },
+    {
+      "word": "every",
+      "start": 8.16,
+      "end": 8.62
+    },
+    {
+      "word": "valid",
+      "start": 8.62,
+      "end": 8.92
+    },
+    {
+      "word": "string",
+      "start": 8.92,
+      "end": 9.26
+    },
+    {
+      "word": "in",
+      "start": 9.26,
+      "end": 9.52
+    },
+    {
+      "word": "your",
+      "start": 9.52,
+      "end": 9.64
+    },
+    {
+      "word": "output",
+      "start": 9.64,
+      "end": 9.86
+    },
+    {
+      "word": "language.",
+      "start": 9.86,
+      "end": 10.2
+    },
+    {
+      "word": "For",
+      "start": 10.6,
+      "end": 11.06
+    },
+    {
+      "word": "simple",
+      "start": 11.06,
+      "end": 11.32
+    },
+    {
+      "word": "shapes,",
+      "start": 11.32,
+      "end": 11.7
+    },
+    {
+      "word": "that",
+      "start": 11.86,
+      "end": 12.14
+    },
+    {
+      "word": "grammar",
+      "start": 12.14,
+      "end": 12.46
+    },
+    {
+      "word": "can",
+      "start": 12.46,
+      "end": 12.64
+    },
+    {
+      "word": "be",
+      "start": 12.64,
+      "end": 12.78
+    },
+    {
+      "word": "a",
+      "start": 12.78,
+      "end": 12.88
+    },
+    {
+      "word": "finite",
+      "start": 12.88,
+      "end": 13.22
+    },
+    {
+      "word": "state",
+      "start": 13.22,
+      "end": 13.5
+    },
+    {
+      "word": "machine.",
+      "start": 13.5,
+      "end": 13.72
+    },
+    {
+      "word": "For",
+      "start": 14.1,
+      "end": 14.66
+    },
+    {
+      "word": "nested",
+      "start": 14.66,
+      "end": 15.12
+    },
+    {
+      "word": "or",
+      "start": 15.12,
+      "end": 15.2
+    },
+    {
+      "word": "recursive",
+      "start": 15.2,
+      "end": 15.64
+    },
+    {
+      "word": "objects,",
+      "start": 15.64,
+      "end": 15.92
+    },
+    {
+      "word": "providers",
+      "start": 16.22,
+      "end": 16.64
+    },
+    {
+      "word": "like",
+      "start": 16.64,
+      "end": 16.98
+    },
+    {
+      "word": "OpenAI",
+      "start": 16.98,
+      "end": 17.4
+    },
+    {
+      "word": "use",
+      "start": 17.4,
+      "end": 17.78
+    },
+    {
+      "word": "a",
+      "start": 17.78,
+      "end": 17.94
+    },
+    {
+      "word": "context",
+      "start": 17.94,
+      "end": 18.28
+    },
+    {
+      "word": "-free",
+      "start": 18.28,
+      "end": 18.6
+    },
+    {
+      "word": "grammar,",
+      "start": 18.6,
+      "end": 18.94
+    },
+    {
+      "word": "which",
+      "start": 19.08,
+      "end": 19.46
+    },
+    {
+      "word": "can",
+      "start": 19.46,
+      "end": 19.56
+    },
+    {
+      "word": "express",
+      "start": 19.56,
+      "end": 19.82
+    },
+    {
+      "word": "recursion",
+      "start": 19.82,
+      "end": 20.44
+    },
+    {
+      "word": "that",
+      "start": 20.44,
+      "end": 20.54
+    },
+    {
+      "word": "a",
+      "start": 20.54,
+      "end": 20.62
+    },
+    {
+      "word": "state",
+      "start": 20.62,
+      "end": 20.8
+    },
+    {
+      "word": "machine",
+      "start": 20.8,
+      "end": 20.98
+    },
+    {
+      "word": "cannot.",
+      "start": 20.98,
+      "end": 21.36
+    },
+    {
+      "word": "Either",
+      "start": 21.66,
+      "end": 22.1
+    },
+    {
+      "word": "way,",
+      "start": 22.1,
+      "end": 22.34
+    },
+    {
+      "word": "the",
+      "start": 22.46,
+      "end": 22.6
+    },
+    {
+      "word": "grammar",
+      "start": 22.6,
+      "end": 22.82
+    },
+    {
+      "word": "knows",
+      "start": 22.82,
+      "end": 23.06
+    },
+    {
+      "word": "what",
+      "start": 23.06,
+      "end": 23.34
+    },
+    {
+      "word": "can",
+      "start": 23.34,
+      "end": 23.44
+    },
+    {
+      "word": "legally",
+      "start": 23.44,
+      "end": 23.74
+    },
+    {
+      "word": "come",
+      "start": 23.74,
+      "end": 24.02
+    },
+    {
+      "word": "next.",
+      "start": 24.02,
+      "end": 24.34
+    },
+    {
+      "word": "It",
+      "start": 24.56,
+      "end": 24.96
+    },
+    {
+      "word": "turns",
+      "start": 24.96,
+      "end": 25.2
+    },
+    {
+      "word": "your",
+      "start": 25.2,
+      "end": 25.3
+    },
+    {
+      "word": "schema",
+      "start": 25.3,
+      "end": 25.64
+    },
+    {
+      "word": "from",
+      "start": 25.64,
+      "end": 25.8
+    },
+    {
+      "word": "documentation",
+      "start": 25.8,
+      "end": 26.32
+    },
+    {
+      "word": "into",
+      "start": 26.32,
+      "end": 26.98
+    },
+    {
+      "word": "an",
+      "start": 26.98,
+      "end": 27.1
+    },
+    {
+      "word": "executable",
+      "start": 27.1,
+      "end": 27.66
+    },
+    {
+      "word": "constraint.",
+      "start": 27.66,
+      "end": 28.02
+    }
+  ]
+}

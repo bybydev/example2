@@ -1,7 +1,36 @@
 RESULT: PASS
-Words: 64   Failed: 1 (1.56%)   Limit: 40 total, 25% per file
+Words: 1282   Failed: 29 (2.26%)   Limit: 40 total, 25% per file
 
-001.welcome-to-this.mp3: 0/13 failed   [large-v3 (0 failed)]
-002.here-is-the.mp3: 0/27 failed   [large-v3 (0 failed)]
-003.if-this-helped.mp3: 1/24 failed   [large-v3 (1 failed)]
+001.ask-a-model.mp3: 3/84 failed   [large-v3 (3 failed)]
+    word #13 "in" @ 3.56s: heard "and"
+    words #37-38 (2) "Here is" @ 10.20s: heard "Here's"
+002.under-the-hood.mp3: 0/90 failed   [large-v3 (0 failed)]
+003.json-mode-looks.mp3: 2/83 failed   [large-v3 (2 failed)]
+    word #18 "parseable" @ 4.84s: heard "parsable"
+    word #21 "parseable" @ 6.64s: heard "parsable"
+004.structured-outputs-go.mp3: 0/92 failed   [large-v3 (0 failed)]
+005.here-is-the.mp3: 0/88 failed   [large-v3 (0 failed)]
+006.now-watch-a.mp3: 0/96 failed   [large-v3 (0 failed)]
+007.two-engineering-details.mp3: 1/94 failed   [large-v3 (1 failed)]
+    word #75 "Anthropic" @ 24.68s: heard "And Ropic"
+008.structured-outputs-guarantee.mp3: 3/97 failed   [large-v3 (3 failed)]
+    word #86 "Anthropic" @ 26.72s: heard "Anthropix"
+    words #95-96 (2) "end turn." @ 29.14s: heard "nturn. Thank you."
+009.the-second-limit.mp3: 4/95 failed   [large-v3 (4 failed)]
+    words #57-60 (4) "dot c p p" @ 20.94s: heard ".cpp"
+010.then-there-is.mp3: 8/99 failed   [large-v3 (10 failed) -> medium.en (8 failed)]
+    words #44-46 (3) "eighty six point" @ 15.36s: heard "86"
+    words #52-54 (3) "twenty three point" @ 17.42s: heard "23"
+    word #64 "point" @ 21.12s: not heard (timing estimated)
+    word #80 "it" @ 25.04s: not heard (timing estimated)
+011.so-the-first.mp3: 0/98 failed   [large-v3 (0 failed)]
+012.the-second-rule.mp3: 1/77 failed   [large-v3 (1 failed)]
+    word #13 "in" @ 3.62s: heard "and"
+013.the-third-rule.mp3: 5/96 failed   [large-v3 (5 failed)]
+    words #49-52 (4) "dot c p p" @ 17.62s: heard ".cpp"
+    word #59 "popularized" @ 20.78s: heard "popularize"
+    extra words heard, not in script: NIN,
+014.let-s-recap-structured.mp3: 1/69 failed   [large-v3 (1 failed)]
+    word #29 "parseable" @ 10.06s: heard "parsable"
+015.if-this-helped.mp3: 1/24 failed   [large-v3 (1 failed)]
     word #7 "Spokio" @ 2.32s: heard "Spokeo"

@@ -1,0 +1,887 @@
+{
+  "audio": "012.the-second-rule.mp3",
+  "paragraph": 12,
+  "text": "The second rule is to validate what the grammar cannot. Check business rules in code, ranges, cross-field consistency, dates, totals, permissions. Treat a schema-valid response as untrusted input. Handle refusals and truncation explicitly. If validation fails, retry with the specific error, not the same prompt again. Sending the error message back gives the model something concrete to fix. That turns a silent bad record into a recoverable event. The grammar handles syntax. Your application still owns correctness.",
+  "transcript": "The second rule is to validate what the grammar cannot. Check business rules and code, ranges, cross-field consistency, dates, totals, permissions. Treat a schema valid response as untrusted input. Handle refusals and truncation explicitly. If validation fails, retry with the specific error, not the same prompt again. Sending the error message back gives the model something concrete to fix. That turns a silent bad record into a recoverable event. The grammar handles syntax. Your application still owns correctness.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 1
+    }
+  ],
+  "duration": 29.04,
+  "failed_words": 1,
+  "failures": [
+    {
+      "index": 13,
+      "word": "in",
+      "match": "approx",
+      "heard": "and",
+      "start": 3.62
+    }
+  ],
+  "extra_heard": [],
+  "words": [
+    {
+      "word": "The",
+      "start": 0.0,
+      "end": 0.28,
+      "match": "exact"
+    },
+    {
+      "word": "second",
+      "start": 0.28,
+      "end": 0.48,
+      "match": "exact"
+    },
+    {
+      "word": "rule",
+      "start": 0.48,
+      "end": 0.7,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 0.7,
+      "end": 0.86,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 0.86,
+      "end": 0.98,
+      "match": "exact"
+    },
+    {
+      "word": "validate",
+      "start": 0.98,
+      "end": 1.28,
+      "match": "exact"
+    },
+    {
+      "word": "what",
+      "start": 1.28,
+      "end": 1.5,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 1.5,
+      "end": 1.62,
+      "match": "exact"
+    },
+    {
+      "word": "grammar",
+      "start": 1.62,
+      "end": 1.86,
+      "match": "exact"
+    },
+    {
+      "word": "cannot.",
+      "start": 1.86,
+      "end": 2.14,
+      "match": "exact"
+    },
+    {
+      "word": "Check",
+      "start": 2.46,
+      "end": 3.02,
+      "match": "exact"
+    },
+    {
+      "word": "business",
+      "start": 3.02,
+      "end": 3.28,
+      "match": "exact"
+    },
+    {
+      "word": "rules",
+      "start": 3.28,
+      "end": 3.62,
+      "match": "exact"
+    },
+    {
+      "word": "in",
+      "start": 3.62,
+      "end": 3.76,
+      "match": "approx",
+      "heard": "and"
+    },
+    {
+      "word": "code,",
+      "start": 3.76,
+      "end": 4.0,
+      "match": "exact"
+    },
+    {
+      "word": "ranges,",
+      "start": 4.24,
+      "end": 4.68,
+      "match": "exact"
+    },
+    {
+      "word": "cross-field",
+      "start": 4.9,
+      "end": 5.56,
+      "match": "exact"
+    },
+    {
+      "word": "consistency,",
+      "start": 5.56,
+      "end": 5.94,
+      "match": "exact"
+    },
+    {
+      "word": "dates,",
+      "start": 6.42,
+      "end": 6.8,
+      "match": "exact"
+    },
+    {
+      "word": "totals,",
+      "start": 6.98,
+      "end": 7.44,
+      "match": "exact"
+    },
+    {
+      "word": "permissions.",
+      "start": 7.46,
+      "end": 7.7,
+      "match": "exact"
+    },
+    {
+      "word": "Treat",
+      "start": 8.22,
+      "end": 8.76,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 8.76,
+      "end": 8.94,
+      "match": "exact"
+    },
+    {
+      "word": "schema-valid",
+      "start": 8.94,
+      "end": 9.44,
+      "match": "exact"
+    },
+    {
+      "word": "response",
+      "start": 9.44,
+      "end": 9.78,
+      "match": "exact"
+    },
+    {
+      "word": "as",
+      "start": 9.78,
+      "end": 10.16,
+      "match": "exact"
+    },
+    {
+      "word": "untrusted",
+      "start": 10.16,
+      "end": 10.62,
+      "match": "exact"
+    },
+    {
+      "word": "input.",
+      "start": 10.62,
+      "end": 10.9,
+      "match": "exact"
+    },
+    {
+      "word": "Handle",
+      "start": 11.22,
+      "end": 11.78,
+      "match": "exact"
+    },
+    {
+      "word": "refusals",
+      "start": 11.78,
+      "end": 12.3,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 12.3,
+      "end": 12.38,
+      "match": "exact"
+    },
+    {
+      "word": "truncation",
+      "start": 12.38,
+      "end": 12.74,
+      "match": "exact"
+    },
+    {
+      "word": "explicitly.",
+      "start": 12.74,
+      "end": 13.2,
+      "match": "exact"
+    },
+    {
+      "word": "If",
+      "start": 13.72,
+      "end": 14.28,
+      "match": "exact"
+    },
+    {
+      "word": "validation",
+      "start": 14.28,
+      "end": 14.62,
+      "match": "exact"
+    },
+    {
+      "word": "fails,",
+      "start": 14.62,
+      "end": 15.1,
+      "match": "exact"
+    },
+    {
+      "word": "retry",
+      "start": 15.4,
+      "end": 15.86,
+      "match": "exact"
+    },
+    {
+      "word": "with",
+      "start": 15.86,
+      "end": 16.06,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 16.06,
+      "end": 16.12,
+      "match": "exact"
+    },
+    {
+      "word": "specific",
+      "start": 16.12,
+      "end": 16.38,
+      "match": "exact"
+    },
+    {
+      "word": "error,",
+      "start": 16.38,
+      "end": 16.82,
+      "match": "exact"
+    },
+    {
+      "word": "not",
+      "start": 16.94,
+      "end": 17.14,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 17.14,
+      "end": 17.28,
+      "match": "exact"
+    },
+    {
+      "word": "same",
+      "start": 17.28,
+      "end": 17.48,
+      "match": "exact"
+    },
+    {
+      "word": "prompt",
+      "start": 17.48,
+      "end": 17.72,
+      "match": "exact"
+    },
+    {
+      "word": "again.",
+      "start": 17.72,
+      "end": 17.98,
+      "match": "exact"
+    },
+    {
+      "word": "Sending",
+      "start": 18.28,
+      "end": 18.82,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 18.82,
+      "end": 18.98,
+      "match": "exact"
+    },
+    {
+      "word": "error",
+      "start": 18.98,
+      "end": 19.14,
+      "match": "exact"
+    },
+    {
+      "word": "message",
+      "start": 19.14,
+      "end": 19.36,
+      "match": "exact"
+    },
+    {
+      "word": "back",
+      "start": 19.36,
+      "end": 19.7,
+      "match": "exact"
+    },
+    {
+      "word": "gives",
+      "start": 19.7,
+      "end": 20.04,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 20.04,
+      "end": 20.16,
+      "match": "exact"
+    },
+    {
+      "word": "model",
+      "start": 20.16,
+      "end": 20.34,
+      "match": "exact"
+    },
+    {
+      "word": "something",
+      "start": 20.34,
+      "end": 20.54,
+      "match": "exact"
+    },
+    {
+      "word": "concrete",
+      "start": 20.54,
+      "end": 21.04,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 21.04,
+      "end": 21.26,
+      "match": "exact"
+    },
+    {
+      "word": "fix.",
+      "start": 21.26,
+      "end": 21.54,
+      "match": "exact"
+    },
+    {
+      "word": "That",
+      "start": 21.72,
+      "end": 22.26,
+      "match": "exact"
+    },
+    {
+      "word": "turns",
+      "start": 22.26,
+      "end": 22.5,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 22.5,
+      "end": 22.62,
+      "match": "exact"
+    },
+    {
+      "word": "silent",
+      "start": 22.62,
+      "end": 22.9,
+      "match": "exact"
+    },
+    {
+      "word": "bad",
+      "start": 22.9,
+      "end": 23.06,
+      "match": "exact"
+    },
+    {
+      "word": "record",
+      "start": 23.06,
+      "end": 23.32,
+      "match": "exact"
+    },
+    {
+      "word": "into",
+      "start": 23.32,
+      "end": 23.62,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 23.62,
+      "end": 23.78,
+      "match": "exact"
+    },
+    {
+      "word": "recoverable",
+      "start": 23.78,
+      "end": 24.28,
+      "match": "exact"
+    },
+    {
+      "word": "event.",
+      "start": 24.28,
+      "end": 24.5,
+      "match": "exact"
+    },
+    {
+      "word": "The",
+      "start": 24.98,
+      "end": 25.38,
+      "match": "exact"
+    },
+    {
+      "word": "grammar",
+      "start": 25.38,
+      "end": 25.6,
+      "match": "exact"
+    },
+    {
+      "word": "handles",
+      "start": 25.6,
+      "end": 25.88,
+      "match": "exact"
+    },
+    {
+      "word": "syntax.",
+      "start": 25.88,
+      "end": 26.24,
+      "match": "exact"
+    },
+    {
+      "word": "Your",
+      "start": 26.62,
+      "end": 27.12,
+      "match": "exact"
+    },
+    {
+      "word": "application",
+      "start": 27.12,
+      "end": 27.44,
+      "match": "exact"
+    },
+    {
+      "word": "still",
+      "start": 27.44,
+      "end": 27.84,
+      "match": "exact"
+    },
+    {
+      "word": "owns",
+      "start": 27.84,
+      "end": 28.1,
+      "match": "exact"
+    },
+    {
+      "word": "correctness.",
+      "start": 28.1,
+      "end": 28.64,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "The",
+      "start": 0.0,
+      "end": 0.28
+    },
+    {
+      "word": "second",
+      "start": 0.28,
+      "end": 0.48
+    },
+    {
+      "word": "rule",
+      "start": 0.48,
+      "end": 0.7
+    },
+    {
+      "word": "is",
+      "start": 0.7,
+      "end": 0.86
+    },
+    {
+      "word": "to",
+      "start": 0.86,
+      "end": 0.98
+    },
+    {
+      "word": "validate",
+      "start": 0.98,
+      "end": 1.28
+    },
+    {
+      "word": "what",
+      "start": 1.28,
+      "end": 1.5
+    },
+    {
+      "word": "the",
+      "start": 1.5,
+      "end": 1.62
+    },
+    {
+      "word": "grammar",
+      "start": 1.62,
+      "end": 1.86
+    },
+    {
+      "word": "cannot.",
+      "start": 1.86,
+      "end": 2.14
+    },
+    {
+      "word": "Check",
+      "start": 2.46,
+      "end": 3.02
+    },
+    {
+      "word": "business",
+      "start": 3.02,
+      "end": 3.28
+    },
+    {
+      "word": "rules",
+      "start": 3.28,
+      "end": 3.62
+    },
+    {
+      "word": "and",
+      "start": 3.62,
+      "end": 3.76
+    },
+    {
+      "word": "code,",
+      "start": 3.76,
+      "end": 4.0
+    },
+    {
+      "word": "ranges,",
+      "start": 4.24,
+      "end": 4.68
+    },
+    {
+      "word": "cross",
+      "start": 4.9,
+      "end": 5.3
+    },
+    {
+      "word": "-field",
+      "start": 5.3,
+      "end": 5.56
+    },
+    {
+      "word": "consistency,",
+      "start": 5.56,
+      "end": 5.94
+    },
+    {
+      "word": "dates,",
+      "start": 6.42,
+      "end": 6.8
+    },
+    {
+      "word": "totals,",
+      "start": 6.98,
+      "end": 7.44
+    },
+    {
+      "word": "permissions.",
+      "start": 7.46,
+      "end": 7.7
+    },
+    {
+      "word": "Treat",
+      "start": 8.22,
+      "end": 8.76
+    },
+    {
+      "word": "a",
+      "start": 8.76,
+      "end": 8.94
+    },
+    {
+      "word": "schema",
+      "start": 8.94,
+      "end": 9.24
+    },
+    {
+      "word": "valid",
+      "start": 9.24,
+      "end": 9.44
+    },
+    {
+      "word": "response",
+      "start": 9.44,
+      "end": 9.78
+    },
+    {
+      "word": "as",
+      "start": 9.78,
+      "end": 10.16
+    },
+    {
+      "word": "untrusted",
+      "start": 10.16,
+      "end": 10.62
+    },
+    {
+      "word": "input.",
+      "start": 10.62,
+      "end": 10.9
+    },
+    {
+      "word": "Handle",
+      "start": 11.22,
+      "end": 11.78
+    },
+    {
+      "word": "refusals",
+      "start": 11.78,
+      "end": 12.3
+    },
+    {
+      "word": "and",
+      "start": 12.3,
+      "end": 12.38
+    },
+    {
+      "word": "truncation",
+      "start": 12.38,
+      "end": 12.74
+    },
+    {
+      "word": "explicitly.",
+      "start": 12.74,
+      "end": 13.2
+    },
+    {
+      "word": "If",
+      "start": 13.72,
+      "end": 14.28
+    },
+    {
+      "word": "validation",
+      "start": 14.28,
+      "end": 14.62
+    },
+    {
+      "word": "fails,",
+      "start": 14.62,
+      "end": 15.1
+    },
+    {
+      "word": "retry",
+      "start": 15.4,
+      "end": 15.86
+    },
+    {
+      "word": "with",
+      "start": 15.86,
+      "end": 16.06
+    },
+    {
+      "word": "the",
+      "start": 16.06,
+      "end": 16.12
+    },
+    {
+      "word": "specific",
+      "start": 16.12,
+      "end": 16.38
+    },
+    {
+      "word": "error,",
+      "start": 16.38,
+      "end": 16.82
+    },
+    {
+      "word": "not",
+      "start": 16.94,
+      "end": 17.14
+    },
+    {
+      "word": "the",
+      "start": 17.14,
+      "end": 17.28
+    },
+    {
+      "word": "same",
+      "start": 17.28,
+      "end": 17.48
+    },
+    {
+      "word": "prompt",
+      "start": 17.48,
+      "end": 17.72
+    },
+    {
+      "word": "again.",
+      "start": 17.72,
+      "end": 17.98
+    },
+    {
+      "word": "Sending",
+      "start": 18.28,
+      "end": 18.82
+    },
+    {
+      "word": "the",
+      "start": 18.82,
+      "end": 18.98
+    },
+    {
+      "word": "error",
+      "start": 18.98,
+      "end": 19.14
+    },
+    {
+      "word": "message",
+      "start": 19.14,
+      "end": 19.36
+    },
+    {
+      "word": "back",
+      "start": 19.36,
+      "end": 19.7
+    },
+    {
+      "word": "gives",
+      "start": 19.7,
+      "end": 20.04
+    },
+    {
+      "word": "the",
+      "start": 20.04,
+      "end": 20.16
+    },
+    {
+      "word": "model",
+      "start": 20.16,
+      "end": 20.34
+    },
+    {
+      "word": "something",
+      "start": 20.34,
+      "end": 20.54
+    },
+    {
+      "word": "concrete",
+      "start": 20.54,
+      "end": 21.04
+    },
+    {
+      "word": "to",
+      "start": 21.04,
+      "end": 21.26
+    },
+    {
+      "word": "fix.",
+      "start": 21.26,
+      "end": 21.54
+    },
+    {
+      "word": "That",
+      "start": 21.72,
+      "end": 22.26
+    },
+    {
+      "word": "turns",
+      "start": 22.26,
+      "end": 22.5
+    },
+    {
+      "word": "a",
+      "start": 22.5,
+      "end": 22.62
+    },
+    {
+      "word": "silent",
+      "start": 22.62,
+      "end": 22.9
+    },
+    {
+      "word": "bad",
+      "start": 22.9,
+      "end": 23.06
+    },
+    {
+      "word": "record",
+      "start": 23.06,
+      "end": 23.32
+    },
+    {
+      "word": "into",
+      "start": 23.32,
+      "end": 23.62
+    },
+    {
+      "word": "a",
+      "start": 23.62,
+      "end": 23.78
+    },
+    {
+      "word": "recoverable",
+      "start": 23.78,
+      "end": 24.28
+    },
+    {
+      "word": "event.",
+      "start": 24.28,
+      "end": 24.5
+    },
+    {
+      "word": "The",
+      "start": 24.98,
+      "end": 25.38
+    },
+    {
+      "word": "grammar",
+      "start": 25.38,
+      "end": 25.6
+    },
+    {
+      "word": "handles",
+      "start": 25.6,
+      "end": 25.88
+    },
+    {
+      "word": "syntax.",
+      "start": 25.88,
+      "end": 26.24
+    },
+    {
+      "word": "Your",
+      "start": 26.62,
+      "end": 27.12
+    },
+    {
+      "word": "application",
+      "start": 27.12,
+      "end": 27.44
+    },
+    {
+      "word": "still",
+      "start": 27.44,
+      "end": 27.84
+    },
+    {
+      "word": "owns",
+      "start": 27.84,
+      "end": 28.1
+    },
+    {
+      "word": "correctness.",
+      "start": 28.1,
+      "end": 28.64
+    }
+  ]
+}

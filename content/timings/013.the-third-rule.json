@@ -1,0 +1,1090 @@
+{
+  "audio": "013.the-third-rule.mp3",
+  "paragraph": 13,
+  "text": "The third rule is to pick the right enforcement layer. Hosted APIs give you schema support with no infrastructure, and they cache compiled grammars for you. Open weight stacks give you control. V L L M supports JSON, regex, choices, and full grammars through X grammar or Guidance. llama dot c p p uses its own grammar format. Outlines popularized the guided generation approach with finite state machines. The interfaces differ, but the mental model is the same. Schema in, grammar compiled, invalid tokens masked. Choose based on where the model runs, not on the logo.",
+  "transcript": "The third rule is to pick the right enforcement layer. Hosted APIs give you schema support with no infrastructure, and they cache compiled grammars for you. Open weight stacks give you control. VLLM supports JSON, regex, choices, and full grammars through XGrammar or Guidance. Llama.cpp uses its own grammar format. Outlines popularize the guided generation approach with finite state machines. The interfaces differ, but the mental model is the same. Schema in, NIN, grammar compiled, invalid tokens masked. Choose based on where the model runs, not on the logo.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 5
+    }
+  ],
+  "duration": 33.6,
+  "failed_words": 5,
+  "failures": [
+    {
+      "index": 49,
+      "word": "dot",
+      "match": "approx",
+      "heard": ".cpp",
+      "start": 17.62
+    },
+    {
+      "index": 50,
+      "word": "c",
+      "match": "approx",
+      "heard": ".cpp",
+      "start": 17.9
+    },
+    {
+      "index": 51,
+      "word": "p",
+      "match": "approx",
+      "heard": ".cpp",
+      "start": 17.993
+    },
+    {
+      "index": 52,
+      "word": "p",
+      "match": "approx",
+      "heard": ".cpp",
+      "start": 18.087
+    },
+    {
+      "index": 59,
+      "word": "popularized",
+      "match": "approx",
+      "heard": "popularize",
+      "start": 20.78
+    }
+  ],
+  "extra_heard": [
+    "NIN,"
+  ],
+  "words": [
+    {
+      "word": "The",
+      "start": 0.0,
+      "end": 0.26,
+      "match": "exact"
+    },
+    {
+      "word": "third",
+      "start": 0.26,
+      "end": 0.42,
+      "match": "exact"
+    },
+    {
+      "word": "rule",
+      "start": 0.42,
+      "end": 0.64,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 0.64,
+      "end": 0.82,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 0.82,
+      "end": 0.92,
+      "match": "exact"
+    },
+    {
+      "word": "pick",
+      "start": 0.92,
+      "end": 1.12,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 1.12,
+      "end": 1.26,
+      "match": "exact"
+    },
+    {
+      "word": "right",
+      "start": 1.26,
+      "end": 1.4,
+      "match": "exact"
+    },
+    {
+      "word": "enforcement",
+      "start": 1.4,
+      "end": 1.72,
+      "match": "exact"
+    },
+    {
+      "word": "layer.",
+      "start": 1.72,
+      "end": 2.12,
+      "match": "exact"
+    },
+    {
+      "word": "Hosted",
+      "start": 2.66,
+      "end": 3.22,
+      "match": "exact"
+    },
+    {
+      "word": "APIs",
+      "start": 3.22,
+      "end": 3.44,
+      "match": "exact"
+    },
+    {
+      "word": "give",
+      "start": 3.44,
+      "end": 3.92,
+      "match": "exact"
+    },
+    {
+      "word": "you",
+      "start": 3.92,
+      "end": 4.08,
+      "match": "exact"
+    },
+    {
+      "word": "schema",
+      "start": 4.08,
+      "end": 4.36,
+      "match": "exact"
+    },
+    {
+      "word": "support",
+      "start": 4.36,
+      "end": 4.62,
+      "match": "exact"
+    },
+    {
+      "word": "with",
+      "start": 4.62,
+      "end": 4.96,
+      "match": "exact"
+    },
+    {
+      "word": "no",
+      "start": 4.96,
+      "end": 5.12,
+      "match": "exact"
+    },
+    {
+      "word": "infrastructure,",
+      "start": 5.12,
+      "end": 5.58,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 5.92,
+      "end": 6.24,
+      "match": "exact"
+    },
+    {
+      "word": "they",
+      "start": 6.24,
+      "end": 6.32,
+      "match": "exact"
+    },
+    {
+      "word": "cache",
+      "start": 6.32,
+      "end": 6.58,
+      "match": "exact"
+    },
+    {
+      "word": "compiled",
+      "start": 6.58,
+      "end": 6.88,
+      "match": "exact"
+    },
+    {
+      "word": "grammars",
+      "start": 6.88,
+      "end": 7.42,
+      "match": "exact"
+    },
+    {
+      "word": "for",
+      "start": 7.42,
+      "end": 7.54,
+      "match": "exact"
+    },
+    {
+      "word": "you.",
+      "start": 7.54,
+      "end": 7.74,
+      "match": "exact"
+    },
+    {
+      "word": "Open",
+      "start": 8.22,
+      "end": 8.5,
+      "match": "exact"
+    },
+    {
+      "word": "weight",
+      "start": 8.5,
+      "end": 8.74,
+      "match": "exact"
+    },
+    {
+      "word": "stacks",
+      "start": 8.74,
+      "end": 8.98,
+      "match": "exact"
+    },
+    {
+      "word": "give",
+      "start": 8.98,
+      "end": 9.32,
+      "match": "exact"
+    },
+    {
+      "word": "you",
+      "start": 9.32,
+      "end": 9.46,
+      "match": "exact"
+    },
+    {
+      "word": "control.",
+      "start": 9.46,
+      "end": 9.68,
+      "match": "exact"
+    },
+    {
+      "word": "V",
+      "start": 10.74,
+      "end": 10.88,
+      "match": "exact"
+    },
+    {
+      "word": "L",
+      "start": 10.88,
+      "end": 11.02,
+      "match": "exact"
+    },
+    {
+      "word": "L",
+      "start": 11.02,
+      "end": 11.16,
+      "match": "exact"
+    },
+    {
+      "word": "M",
+      "start": 11.16,
+      "end": 11.3,
+      "match": "exact"
+    },
+    {
+      "word": "supports",
+      "start": 11.3,
+      "end": 11.64,
+      "match": "exact"
+    },
+    {
+      "word": "JSON,",
+      "start": 11.64,
+      "end": 12.14,
+      "match": "exact"
+    },
+    {
+      "word": "regex,",
+      "start": 12.5,
+      "end": 13.0,
+      "match": "exact"
+    },
+    {
+      "word": "choices,",
+      "start": 13.14,
+      "end": 13.5,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 13.8,
+      "end": 13.94,
+      "match": "exact"
+    },
+    {
+      "word": "full",
+      "start": 13.94,
+      "end": 14.16,
+      "match": "exact"
+    },
+    {
+      "word": "grammars",
+      "start": 14.16,
+      "end": 14.64,
+      "match": "exact"
+    },
+    {
+      "word": "through",
+      "start": 14.64,
+      "end": 14.86,
+      "match": "exact"
+    },
+    {
+      "word": "X",
+      "start": 14.86,
+      "end": 14.938,
+      "match": "exact"
+    },
+    {
+      "word": "grammar",
+      "start": 14.938,
+      "end": 15.48,
+      "match": "exact"
+    },
+    {
+      "word": "or",
+      "start": 15.48,
+      "end": 15.6,
+      "match": "exact"
+    },
+    {
+      "word": "Guidance.",
+      "start": 15.6,
+      "end": 16.0,
+      "match": "exact"
+    },
+    {
+      "word": "llama",
+      "start": 17.06,
+      "end": 17.62,
+      "match": "exact"
+    },
+    {
+      "word": "dot",
+      "start": 17.62,
+      "end": 17.9,
+      "match": "approx",
+      "heard": ".cpp"
+    },
+    {
+      "word": "c",
+      "start": 17.9,
+      "end": 17.993,
+      "match": "approx",
+      "heard": ".cpp"
+    },
+    {
+      "word": "p",
+      "start": 17.993,
+      "end": 18.087,
+      "match": "approx",
+      "heard": ".cpp"
+    },
+    {
+      "word": "p",
+      "start": 18.087,
+      "end": 18.18,
+      "match": "approx",
+      "heard": ".cpp"
+    },
+    {
+      "word": "uses",
+      "start": 18.18,
+      "end": 18.6,
+      "match": "exact"
+    },
+    {
+      "word": "its",
+      "start": 18.6,
+      "end": 18.86,
+      "match": "exact"
+    },
+    {
+      "word": "own",
+      "start": 18.86,
+      "end": 19.04,
+      "match": "exact"
+    },
+    {
+      "word": "grammar",
+      "start": 19.04,
+      "end": 19.32,
+      "match": "exact"
+    },
+    {
+      "word": "format.",
+      "start": 19.32,
+      "end": 19.64,
+      "match": "exact"
+    },
+    {
+      "word": "Outlines",
+      "start": 20.22,
+      "end": 20.78,
+      "match": "exact"
+    },
+    {
+      "word": "popularized",
+      "start": 20.78,
+      "end": 21.48,
+      "match": "approx",
+      "heard": "popularize"
+    },
+    {
+      "word": "the",
+      "start": 21.48,
+      "end": 21.64,
+      "match": "exact"
+    },
+    {
+      "word": "guided",
+      "start": 21.64,
+      "end": 21.9,
+      "match": "exact"
+    },
+    {
+      "word": "generation",
+      "start": 21.9,
+      "end": 22.16,
+      "match": "exact"
+    },
+    {
+      "word": "approach",
+      "start": 22.16,
+      "end": 22.66,
+      "match": "exact"
+    },
+    {
+      "word": "with",
+      "start": 22.66,
+      "end": 22.94,
+      "match": "exact"
+    },
+    {
+      "word": "finite",
+      "start": 22.94,
+      "end": 23.22,
+      "match": "exact"
+    },
+    {
+      "word": "state",
+      "start": 23.22,
+      "end": 23.46,
+      "match": "exact"
+    },
+    {
+      "word": "machines.",
+      "start": 23.46,
+      "end": 23.68,
+      "match": "exact"
+    },
+    {
+      "word": "The",
+      "start": 24.16,
+      "end": 24.52,
+      "match": "exact"
+    },
+    {
+      "word": "interfaces",
+      "start": 24.52,
+      "end": 24.9,
+      "match": "exact"
+    },
+    {
+      "word": "differ,",
+      "start": 24.9,
+      "end": 25.26,
+      "match": "exact"
+    },
+    {
+      "word": "but",
+      "start": 25.44,
+      "end": 25.72,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 25.72,
+      "end": 25.84,
+      "match": "exact"
+    },
+    {
+      "word": "mental",
+      "start": 25.84,
+      "end": 26.02,
+      "match": "exact"
+    },
+    {
+      "word": "model",
+      "start": 26.02,
+      "end": 26.32,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 26.32,
+      "end": 26.48,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 26.48,
+      "end": 26.58,
+      "match": "exact"
+    },
+    {
+      "word": "same.",
+      "start": 26.58,
+      "end": 26.84,
+      "match": "exact"
+    },
+    {
+      "word": "Schema",
+      "start": 27.1,
+      "end": 27.66,
+      "match": "exact"
+    },
+    {
+      "word": "in,",
+      "start": 27.66,
+      "end": 27.82,
+      "match": "exact"
+    },
+    {
+      "word": "grammar",
+      "start": 28.02,
+      "end": 28.4,
+      "match": "exact"
+    },
+    {
+      "word": "compiled,",
+      "start": 28.4,
+      "end": 28.76,
+      "match": "exact"
+    },
+    {
+      "word": "invalid",
+      "start": 29.1,
+      "end": 29.4,
+      "match": "exact"
+    },
+    {
+      "word": "tokens",
+      "start": 29.4,
+      "end": 29.82,
+      "match": "exact"
+    },
+    {
+      "word": "masked.",
+      "start": 29.82,
+      "end": 30.2,
+      "match": "exact"
+    },
+    {
+      "word": "Choose",
+      "start": 30.52,
+      "end": 30.98,
+      "match": "exact"
+    },
+    {
+      "word": "based",
+      "start": 30.98,
+      "end": 31.24,
+      "match": "exact"
+    },
+    {
+      "word": "on",
+      "start": 31.24,
+      "end": 31.48,
+      "match": "exact"
+    },
+    {
+      "word": "where",
+      "start": 31.48,
+      "end": 31.6,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 31.6,
+      "end": 31.72,
+      "match": "exact"
+    },
+    {
+      "word": "model",
+      "start": 31.72,
+      "end": 31.92,
+      "match": "exact"
+    },
+    {
+      "word": "runs,",
+      "start": 31.92,
+      "end": 32.2,
+      "match": "exact"
+    },
+    {
+      "word": "not",
+      "start": 32.4,
+      "end": 32.6,
+      "match": "exact"
+    },
+    {
+      "word": "on",
+      "start": 32.6,
+      "end": 32.76,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 32.76,
+      "end": 32.86,
+      "match": "exact"
+    },
+    {
+      "word": "logo.",
+      "start": 32.86,
+      "end": 33.08,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "The",
+      "start": 0.0,
+      "end": 0.26
+    },
+    {
+      "word": "third",
+      "start": 0.26,
+      "end": 0.42
+    },
+    {
+      "word": "rule",
+      "start": 0.42,
+      "end": 0.64
+    },
+    {
+      "word": "is",
+      "start": 0.64,
+      "end": 0.82
+    },
+    {
+      "word": "to",
+      "start": 0.82,
+      "end": 0.92
+    },
+    {
+      "word": "pick",
+      "start": 0.92,
+      "end": 1.12
+    },
+    {
+      "word": "the",
+      "start": 1.12,
+      "end": 1.26
+    },
+    {
+      "word": "right",
+      "start": 1.26,
+      "end": 1.4
+    },
+    {
+      "word": "enforcement",
+      "start": 1.4,
+      "end": 1.72
+    },
+    {
+      "word": "layer.",
+      "start": 1.72,
+      "end": 2.12
+    },
+    {
+      "word": "Hosted",
+      "start": 2.66,
+      "end": 3.22
+    },
+    {
+      "word": "APIs",
+      "start": 3.22,
+      "end": 3.44
+    },
+    {
+      "word": "give",
+      "start": 3.44,
+      "end": 3.92
+    },
+    {
+      "word": "you",
+      "start": 3.92,
+      "end": 4.08
+    },
+    {
+      "word": "schema",
+      "start": 4.08,
+      "end": 4.36
+    },
+    {
+      "word": "support",
+      "start": 4.36,
+      "end": 4.62
+    },
+    {
+      "word": "with",
+      "start": 4.62,
+      "end": 4.96
+    },
+    {
+      "word": "no",
+      "start": 4.96,
+      "end": 5.12
+    },
+    {
+      "word": "infrastructure,",
+      "start": 5.12,
+      "end": 5.58
+    },
+    {
+      "word": "and",
+      "start": 5.92,
+      "end": 6.24
+    },
+    {
+      "word": "they",
+      "start": 6.24,
+      "end": 6.32
+    },
+    {
+      "word": "cache",
+      "start": 6.32,
+      "end": 6.58
+    },
+    {
+      "word": "compiled",
+      "start": 6.58,
+      "end": 6.88
+    },
+    {
+      "word": "grammars",
+      "start": 6.88,
+      "end": 7.42
+    },
+    {
+      "word": "for",
+      "start": 7.42,
+      "end": 7.54
+    },
+    {
+      "word": "you.",
+      "start": 7.54,
+      "end": 7.74
+    },
+    {
+      "word": "Open",
+      "start": 8.22,
+      "end": 8.5
+    },
+    {
+      "word": "weight",
+      "start": 8.5,
+      "end": 8.74
+    },
+    {
+      "word": "stacks",
+      "start": 8.74,
+      "end": 8.98
+    },
+    {
+      "word": "give",
+      "start": 8.98,
+      "end": 9.32
+    },
+    {
+      "word": "you",
+      "start": 9.32,
+      "end": 9.46
+    },
+    {
+      "word": "control.",
+      "start": 9.46,
+      "end": 9.68
+    },
+    {
+      "word": "VLLM",
+      "start": 10.74,
+      "end": 11.3
+    },
+    {
+      "word": "supports",
+      "start": 11.3,
+      "end": 11.64
+    },
+    {
+      "word": "JSON,",
+      "start": 11.64,
+      "end": 12.14
+    },
+    {
+      "word": "regex,",
+      "start": 12.5,
+      "end": 13.0
+    },
+    {
+      "word": "choices,",
+      "start": 13.14,
+      "end": 13.5
+    },
+    {
+      "word": "and",
+      "start": 13.8,
+      "end": 13.94
+    },
+    {
+      "word": "full",
+      "start": 13.94,
+      "end": 14.16
+    },
+    {
+      "word": "grammars",
+      "start": 14.16,
+      "end": 14.64
+    },
+    {
+      "word": "through",
+      "start": 14.64,
+      "end": 14.86
+    },
+    {
+      "word": "XGrammar",
+      "start": 14.86,
+      "end": 15.48
+    },
+    {
+      "word": "or",
+      "start": 15.48,
+      "end": 15.6
+    },
+    {
+      "word": "Guidance.",
+      "start": 15.6,
+      "end": 16.0
+    },
+    {
+      "word": "Llama",
+      "start": 17.06,
+      "end": 17.62
+    },
+    {
+      "word": ".cpp",
+      "start": 17.62,
+      "end": 18.18
+    },
+    {
+      "word": "uses",
+      "start": 18.18,
+      "end": 18.6
+    },
+    {
+      "word": "its",
+      "start": 18.6,
+      "end": 18.86
+    },
+    {
+      "word": "own",
+      "start": 18.86,
+      "end": 19.04
+    },
+    {
+      "word": "grammar",
+      "start": 19.04,
+      "end": 19.32
+    },
+    {
+      "word": "format.",
+      "start": 19.32,
+      "end": 19.64
+    },
+    {
+      "word": "Outlines",
+      "start": 20.22,
+      "end": 20.78
+    },
+    {
+      "word": "popularize",
+      "start": 20.78,
+      "end": 21.48
+    },
+    {
+      "word": "the",
+      "start": 21.48,
+      "end": 21.64
+    },
+    {
+      "word": "guided",
+      "start": 21.64,
+      "end": 21.9
+    },
+    {
+      "word": "generation",
+      "start": 21.9,
+      "end": 22.16
+    },
+    {
+      "word": "approach",
+      "start": 22.16,
+      "end": 22.66
+    },
+    {
+      "word": "with",
+      "start": 22.66,
+      "end": 22.94
+    },
+    {
+      "word": "finite",
+      "start": 22.94,
+      "end": 23.22
+    },
+    {
+      "word": "state",
+      "start": 23.22,
+      "end": 23.46
+    },
+    {
+      "word": "machines.",
+      "start": 23.46,
+      "end": 23.68
+    },
+    {
+      "word": "The",
+      "start": 24.16,
+      "end": 24.52
+    },
+    {
+      "word": "interfaces",
+      "start": 24.52,
+      "end": 24.9
+    },
+    {
+      "word": "differ,",
+      "start": 24.9,
+      "end": 25.26
+    },
+    {
+      "word": "but",
+      "start": 25.44,
+      "end": 25.72
+    },
+    {
+      "word": "the",
+      "start": 25.72,
+      "end": 25.84
+    },
+    {
+      "word": "mental",
+      "start": 25.84,
+      "end": 26.02
+    },
+    {
+      "word": "model",
+      "start": 26.02,
+      "end": 26.32
+    },
+    {
+      "word": "is",
+      "start": 26.32,
+      "end": 26.48
+    },
+    {
+      "word": "the",
+      "start": 26.48,
+      "end": 26.58
+    },
+    {
+      "word": "same.",
+      "start": 26.58,
+      "end": 26.84
+    },
+    {
+      "word": "Schema",
+      "start": 27.1,
+      "end": 27.66
+    },
+    {
+      "word": "in,",
+      "start": 27.66,
+      "end": 27.82
+    },
+    {
+      "word": "NIN,",
+      "start": 27.82,
+      "end": 28.02
+    },
+    {
+      "word": "grammar",
+      "start": 28.02,
+      "end": 28.4
+    },
+    {
+      "word": "compiled,",
+      "start": 28.4,
+      "end": 28.76
+    },
+    {
+      "word": "invalid",
+      "start": 29.1,
+      "end": 29.4
+    },
+    {
+      "word": "tokens",
+      "start": 29.4,
+      "end": 29.82
+    },
+    {
+      "word": "masked.",
+      "start": 29.82,
+      "end": 30.2
+    },
+    {
+      "word": "Choose",
+      "start": 30.52,
+      "end": 30.98
+    },
+    {
+      "word": "based",
+      "start": 30.98,
+      "end": 31.24
+    },
+    {
+      "word": "on",
+      "start": 31.24,
+      "end": 31.48
+    },
+    {
+      "word": "where",
+      "start": 31.48,
+      "end": 31.6
+    },
+    {
+      "word": "the",
+      "start": 31.6,
+      "end": 31.72
+    },
+    {
+      "word": "model",
+      "start": 31.72,
+      "end": 31.92
+    },
+    {
+      "word": "runs,",
+      "start": 31.92,
+      "end": 32.2
+    },
+    {
+      "word": "not",
+      "start": 32.4,
+      "end": 32.6
+    },
+    {
+      "word": "on",
+      "start": 32.6,
+      "end": 32.76
+    },
+    {
+      "word": "the",
+      "start": 32.76,
+      "end": 32.86
+    },
+    {
+      "word": "logo.",
+      "start": 32.86,
+      "end": 33.08
+    }
+  ]
+}
