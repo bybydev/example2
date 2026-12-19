@@ -1,7 +1,36 @@
 RESULT: PASS
-Words: 64   Failed: 1 (1.56%)   Limit: 40 total, 25% per file
+Words: 1211   Failed: 22 (1.82%)   Limit: 40 total, 25% per file
 
-001.welcome-to-this.mp3: 0/13 failed   [large-v3 (0 failed)]
-002.here-is-the.mp3: 0/27 failed   [large-v3 (0 failed)]
-003.if-this-helped.mp3: 1/24 failed   [large-v3 (1 failed)]
-    word #7 "Spokio" @ 2.32s: heard "Spokeo"
+001.september-2026-openai.mp3: 1/80 failed   [large-v3 (1 failed)]
+    word #15 "point" @ 7.38s: not heard (timing estimated)
+002.start-with-the.mp3: 1/90 failed   [large-v3 (1 failed)]
+    word #73 "and" @ 25.88s: heard "in"
+003.capability-jumped-from.mp3: 2/77 failed   [large-v3 (2 failed)]
+    words #18-19 (2) "Fable 5.2" @ 8.78s: heard "Fabel 5 .2"
+004.at-the-same.mp3: 3/76 failed   [large-v3 (3 failed)]
+    words #10-11 (2) "GPT-6.1 Sol" @ 3.24s: heard "GPT -621 sole"
+    word #26 "GPT-6.1" @ 9.14s: heard "GPT -621"
+005.the-biggest-claims.mp3: 1/87 failed   [large-v3 (1 failed)]
+    word #56 "Anthropic" @ 18.56s: heard "Andropic"
+006.but-the-stranger.mp3: 1/84 failed   [large-v3 (1 failed)]
+    word #17 "Claude" @ 5.08s: heard "COD"
+007.outside-of-math.mp3: 3/88 failed   [large-v3 (3 failed)]
+    words #24-26 (3) "Alpha Fold Kinome" @ 10.36s: heard "AlphaFoldcanome"
+008.then-there-is.mp3: 1/93 failed   [large-v3 (1 failed)]
+    word #79 "at" @ 25.16s: heard "of"
+009.the-response-was.mp3: 1/94 failed   [large-v3 (1 failed)]
+    word #23 "thousand" @ 8.64s: heard ",000"
+010.accountability-arrived-in.mp3: 0/81 failed   [large-v3 (0 failed)]
+011.the-money-was.mp3: 7/80 failed   [large-v3 (7 failed)]
+    word #13 "dollars" @ 4.30s: not heard (timing estimated)
+    word #19 "point" @ 6.26s: not heard (timing estimated)
+    word #22 "dollars," @ 7.06s: not heard (timing estimated)
+    word #34 "point" @ 10.30s: not heard (timing estimated)
+    word #37 "dollars." @ 11.00s: not heard (timing estimated)
+    word #58 "point" @ 18.56s: not heard (timing estimated)
+    word #61 "dollar" @ 19.26s: not heard (timing estimated)
+012.underneath-the-tickers.mp3: 1/89 failed   [large-v3 (1 failed)]
+    word #14 "dollars" @ 5.50s: not heard (timing estimated)
+013.yet-people-are.mp3: 0/87 failed   [large-v3 (0 failed)]
+014.so-what-changed.mp3: 0/71 failed   [large-v3 (0 failed)]
+015.thanks-for-watching.mp3: 0/34 failed   [large-v3 (0 failed)]

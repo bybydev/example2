@@ -1,0 +1,969 @@
+{
+  "audio": "007.outside-of-math.mp3",
+  "paragraph": 7,
+  "text": "Outside of math, the science kept compounding. Researchers used generative models to design novel bacteriophage genomes that attacked bacteria resistant to natural viruses. Google's Alpha Fold Kinome mapped the internal wiring of cells, while Alpha Genome Atlas predicted the impact of nine billion genetic changes. In a breast cancer study with Imperial College and the N H S, AI caught twenty-five percent of interval cancers that standard mammograms missed across one hundred and twenty-five thousand women. These are the stories that rarely trend, but they may matter most.",
+  "transcript": "Outside of math, the science kept compounding. Researchers used generative models to design novel bacteriophage genomes that attacked bacteria resistant to natural viruses. Google's AlphaFoldcanome mapped the internal wiring of cells, while AlphaGenomeAtlas predicted the impact of 9 billion genetic changes. In a breast cancer study with Imperial College and the NHS, AI caught 25% of interval cancers that standard mammograms missed across 125,000 women. These are the stories that rarely trend, but they may matter most.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 3
+    }
+  ],
+  "duration": 30.0,
+  "failed_words": 3,
+  "failures": [
+    {
+      "index": 24,
+      "word": "Alpha",
+      "match": "approx",
+      "heard": "AlphaFoldcanome",
+      "start": 10.36
+    },
+    {
+      "index": 25,
+      "word": "Fold",
+      "match": "approx",
+      "heard": "AlphaFoldcanome",
+      "start": 10.633
+    },
+    {
+      "index": 26,
+      "word": "Kinome",
+      "match": "approx",
+      "heard": "AlphaFoldcanome",
+      "start": 10.852
+    }
+  ],
+  "extra_heard": [],
+  "words": [
+    {
+      "word": "Outside",
+      "start": 0.0,
+      "end": 0.42,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 0.42,
+      "end": 0.66,
+      "match": "exact"
+    },
+    {
+      "word": "math,",
+      "start": 0.66,
+      "end": 0.86,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 1.06,
+      "end": 1.26,
+      "match": "exact"
+    },
+    {
+      "word": "science",
+      "start": 1.26,
+      "end": 1.52,
+      "match": "exact"
+    },
+    {
+      "word": "kept",
+      "start": 1.52,
+      "end": 1.76,
+      "match": "exact"
+    },
+    {
+      "word": "compounding.",
+      "start": 1.76,
+      "end": 2.38,
+      "match": "exact"
+    },
+    {
+      "word": "Researchers",
+      "start": 2.62,
+      "end": 3.26,
+      "match": "exact"
+    },
+    {
+      "word": "used",
+      "start": 3.26,
+      "end": 3.8,
+      "match": "exact"
+    },
+    {
+      "word": "generative",
+      "start": 3.8,
+      "end": 4.38,
+      "match": "exact"
+    },
+    {
+      "word": "models",
+      "start": 4.38,
+      "end": 4.6,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 4.6,
+      "end": 4.96,
+      "match": "exact"
+    },
+    {
+      "word": "design",
+      "start": 4.96,
+      "end": 5.2,
+      "match": "exact"
+    },
+    {
+      "word": "novel",
+      "start": 5.2,
+      "end": 5.6,
+      "match": "exact"
+    },
+    {
+      "word": "bacteriophage",
+      "start": 5.6,
+      "end": 6.32,
+      "match": "exact"
+    },
+    {
+      "word": "genomes",
+      "start": 6.32,
+      "end": 6.84,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 6.84,
+      "end": 7.0,
+      "match": "exact"
+    },
+    {
+      "word": "attacked",
+      "start": 7.0,
+      "end": 7.28,
+      "match": "exact"
+    },
+    {
+      "word": "bacteria",
+      "start": 7.28,
+      "end": 7.72,
+      "match": "exact"
+    },
+    {
+      "word": "resistant",
+      "start": 7.72,
+      "end": 8.12,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 8.12,
+      "end": 8.44,
+      "match": "exact"
+    },
+    {
+      "word": "natural",
+      "start": 8.44,
+      "end": 8.62,
+      "match": "exact"
+    },
+    {
+      "word": "viruses.",
+      "start": 8.62,
+      "end": 9.12,
+      "match": "exact"
+    },
+    {
+      "word": "Google's",
+      "start": 9.72,
+      "end": 10.36,
+      "match": "exact"
+    },
+    {
+      "word": "Alpha",
+      "start": 10.36,
+      "end": 10.633,
+      "match": "approx",
+      "heard": "AlphaFoldcanome"
+    },
+    {
+      "word": "Fold",
+      "start": 10.633,
+      "end": 10.852,
+      "match": "approx",
+      "heard": "AlphaFoldcanome"
+    },
+    {
+      "word": "Kinome",
+      "start": 10.852,
+      "end": 11.18,
+      "match": "approx",
+      "heard": "AlphaFoldcanome"
+    },
+    {
+      "word": "mapped",
+      "start": 11.18,
+      "end": 11.5,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 11.5,
+      "end": 11.7,
+      "match": "exact"
+    },
+    {
+      "word": "internal",
+      "start": 11.7,
+      "end": 11.96,
+      "match": "exact"
+    },
+    {
+      "word": "wiring",
+      "start": 11.96,
+      "end": 12.32,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 12.32,
+      "end": 12.5,
+      "match": "exact"
+    },
+    {
+      "word": "cells,",
+      "start": 12.5,
+      "end": 12.76,
+      "match": "exact"
+    },
+    {
+      "word": "while",
+      "start": 12.96,
+      "end": 13.36,
+      "match": "exact"
+    },
+    {
+      "word": "Alpha",
+      "start": 13.36,
+      "end": 13.61,
+      "match": "exact"
+    },
+    {
+      "word": "Genome",
+      "start": 13.61,
+      "end": 13.91,
+      "match": "exact"
+    },
+    {
+      "word": "Atlas",
+      "start": 13.91,
+      "end": 14.16,
+      "match": "exact"
+    },
+    {
+      "word": "predicted",
+      "start": 14.16,
+      "end": 14.42,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 14.42,
+      "end": 14.74,
+      "match": "exact"
+    },
+    {
+      "word": "impact",
+      "start": 14.74,
+      "end": 15.0,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 15.0,
+      "end": 15.26,
+      "match": "exact"
+    },
+    {
+      "word": "nine",
+      "start": 15.26,
+      "end": 15.42,
+      "match": "exact"
+    },
+    {
+      "word": "billion",
+      "start": 15.42,
+      "end": 15.8,
+      "match": "exact"
+    },
+    {
+      "word": "genetic",
+      "start": 15.8,
+      "end": 16.16,
+      "match": "exact"
+    },
+    {
+      "word": "changes.",
+      "start": 16.16,
+      "end": 16.66,
+      "match": "exact"
+    },
+    {
+      "word": "In",
+      "start": 17.5,
+      "end": 17.72,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 17.72,
+      "end": 17.8,
+      "match": "exact"
+    },
+    {
+      "word": "breast",
+      "start": 17.8,
+      "end": 17.96,
+      "match": "exact"
+    },
+    {
+      "word": "cancer",
+      "start": 17.96,
+      "end": 18.12,
+      "match": "exact"
+    },
+    {
+      "word": "study",
+      "start": 18.12,
+      "end": 18.54,
+      "match": "exact"
+    },
+    {
+      "word": "with",
+      "start": 18.54,
+      "end": 18.78,
+      "match": "exact"
+    },
+    {
+      "word": "Imperial",
+      "start": 18.78,
+      "end": 19.04,
+      "match": "exact"
+    },
+    {
+      "word": "College",
+      "start": 19.04,
+      "end": 19.46,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 19.46,
+      "end": 19.7,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 19.7,
+      "end": 19.8,
+      "match": "exact"
+    },
+    {
+      "word": "N",
+      "start": 19.8,
+      "end": 19.927,
+      "match": "exact"
+    },
+    {
+      "word": "H",
+      "start": 19.927,
+      "end": 20.053,
+      "match": "exact"
+    },
+    {
+      "word": "S,",
+      "start": 20.053,
+      "end": 20.18,
+      "match": "exact"
+    },
+    {
+      "word": "AI",
+      "start": 20.54,
+      "end": 21.02,
+      "match": "exact"
+    },
+    {
+      "word": "caught",
+      "start": 21.02,
+      "end": 21.34,
+      "match": "exact"
+    },
+    {
+      "word": "twenty-five",
+      "start": 21.34,
+      "end": 21.68,
+      "match": "exact"
+    },
+    {
+      "word": "percent",
+      "start": 21.68,
+      "end": 22.1,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 22.1,
+      "end": 22.32,
+      "match": "exact"
+    },
+    {
+      "word": "interval",
+      "start": 22.32,
+      "end": 22.56,
+      "match": "exact"
+    },
+    {
+      "word": "cancers",
+      "start": 22.56,
+      "end": 22.96,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 22.96,
+      "end": 23.2,
+      "match": "exact"
+    },
+    {
+      "word": "standard",
+      "start": 23.2,
+      "end": 23.52,
+      "match": "exact"
+    },
+    {
+      "word": "mammograms",
+      "start": 23.52,
+      "end": 24.18,
+      "match": "exact"
+    },
+    {
+      "word": "missed",
+      "start": 24.18,
+      "end": 24.38,
+      "match": "exact"
+    },
+    {
+      "word": "across",
+      "start": 24.38,
+      "end": 24.62,
+      "match": "exact"
+    },
+    {
+      "word": "one",
+      "start": 24.62,
+      "end": 24.685,
+      "match": "exact"
+    },
+    {
+      "word": "hundred",
+      "start": 24.685,
+      "end": 25.138,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 25.138,
+      "end": 25.332,
+      "match": "exact"
+    },
+    {
+      "word": "twenty-five",
+      "start": 25.332,
+      "end": 25.462,
+      "match": "exact"
+    },
+    {
+      "word": "thousand",
+      "start": 25.462,
+      "end": 25.98,
+      "match": "exact"
+    },
+    {
+      "word": "women.",
+      "start": 25.98,
+      "end": 26.24,
+      "match": "exact"
+    },
+    {
+      "word": "These",
+      "start": 26.9,
+      "end": 27.24,
+      "match": "exact"
+    },
+    {
+      "word": "are",
+      "start": 27.24,
+      "end": 27.4,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 27.4,
+      "end": 27.48,
+      "match": "exact"
+    },
+    {
+      "word": "stories",
+      "start": 27.48,
+      "end": 27.8,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 27.8,
+      "end": 27.94,
+      "match": "exact"
+    },
+    {
+      "word": "rarely",
+      "start": 27.94,
+      "end": 28.18,
+      "match": "exact"
+    },
+    {
+      "word": "trend,",
+      "start": 28.18,
+      "end": 28.54,
+      "match": "exact"
+    },
+    {
+      "word": "but",
+      "start": 28.7,
+      "end": 28.92,
+      "match": "exact"
+    },
+    {
+      "word": "they",
+      "start": 28.92,
+      "end": 29.0,
+      "match": "exact"
+    },
+    {
+      "word": "may",
+      "start": 29.0,
+      "end": 29.16,
+      "match": "exact"
+    },
+    {
+      "word": "matter",
+      "start": 29.16,
+      "end": 29.4,
+      "match": "exact"
+    },
+    {
+      "word": "most.",
+      "start": 29.4,
+      "end": 29.58,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "Outside",
+      "start": 0.0,
+      "end": 0.42
+    },
+    {
+      "word": "of",
+      "start": 0.42,
+      "end": 0.66
+    },
+    {
+      "word": "math,",
+      "start": 0.66,
+      "end": 0.86
+    },
+    {
+      "word": "the",
+      "start": 1.06,
+      "end": 1.26
+    },
+    {
+      "word": "science",
+      "start": 1.26,
+      "end": 1.52
+    },
+    {
+      "word": "kept",
+      "start": 1.52,
+      "end": 1.76
+    },
+    {
+      "word": "compounding.",
+      "start": 1.76,
+      "end": 2.38
+    },
+    {
+      "word": "Researchers",
+      "start": 2.62,
+      "end": 3.26
+    },
+    {
+      "word": "used",
+      "start": 3.26,
+      "end": 3.8
+    },
+    {
+      "word": "generative",
+      "start": 3.8,
+      "end": 4.38
+    },
+    {
+      "word": "models",
+      "start": 4.38,
+      "end": 4.6
+    },
+    {
+      "word": "to",
+      "start": 4.6,
+      "end": 4.96
+    },
+    {
+      "word": "design",
+      "start": 4.96,
+      "end": 5.2
+    },
+    {
+      "word": "novel",
+      "start": 5.2,
+      "end": 5.6
+    },
+    {
+      "word": "bacteriophage",
+      "start": 5.6,
+      "end": 6.32
+    },
+    {
+      "word": "genomes",
+      "start": 6.32,
+      "end": 6.84
+    },
+    {
+      "word": "that",
+      "start": 6.84,
+      "end": 7.0
+    },
+    {
+      "word": "attacked",
+      "start": 7.0,
+      "end": 7.28
+    },
+    {
+      "word": "bacteria",
+      "start": 7.28,
+      "end": 7.72
+    },
+    {
+      "word": "resistant",
+      "start": 7.72,
+      "end": 8.12
+    },
+    {
+      "word": "to",
+      "start": 8.12,
+      "end": 8.44
+    },
+    {
+      "word": "natural",
+      "start": 8.44,
+      "end": 8.62
+    },
+    {
+      "word": "viruses.",
+      "start": 8.62,
+      "end": 9.12
+    },
+    {
+      "word": "Google's",
+      "start": 9.72,
+      "end": 10.36
+    },
+    {
+      "word": "AlphaFoldcanome",
+      "start": 10.36,
+      "end": 11.18
+    },
+    {
+      "word": "mapped",
+      "start": 11.18,
+      "end": 11.5
+    },
+    {
+      "word": "the",
+      "start": 11.5,
+      "end": 11.7
+    },
+    {
+      "word": "internal",
+      "start": 11.7,
+      "end": 11.96
+    },
+    {
+      "word": "wiring",
+      "start": 11.96,
+      "end": 12.32
+    },
+    {
+      "word": "of",
+      "start": 12.32,
+      "end": 12.5
+    },
+    {
+      "word": "cells,",
+      "start": 12.5,
+      "end": 12.76
+    },
+    {
+      "word": "while",
+      "start": 12.96,
+      "end": 13.36
+    },
+    {
+      "word": "AlphaGenomeAtlas",
+      "start": 13.36,
+      "end": 14.16
+    },
+    {
+      "word": "predicted",
+      "start": 14.16,
+      "end": 14.42
+    },
+    {
+      "word": "the",
+      "start": 14.42,
+      "end": 14.74
+    },
+    {
+      "word": "impact",
+      "start": 14.74,
+      "end": 15.0
+    },
+    {
+      "word": "of",
+      "start": 15.0,
+      "end": 15.26
+    },
+    {
+      "word": "9",
+      "start": 15.26,
+      "end": 15.42
+    },
+    {
+      "word": "billion",
+      "start": 15.42,
+      "end": 15.8
+    },
+    {
+      "word": "genetic",
+      "start": 15.8,
+      "end": 16.16
+    },
+    {
+      "word": "changes.",
+      "start": 16.16,
+      "end": 16.66
+    },
+    {
+      "word": "In",
+      "start": 17.5,
+      "end": 17.72
+    },
+    {
+      "word": "a",
+      "start": 17.72,
+      "end": 17.8
+    },
+    {
+      "word": "breast",
+      "start": 17.8,
+      "end": 17.96
+    },
+    {
+      "word": "cancer",
+      "start": 17.96,
+      "end": 18.12
+    },
+    {
+      "word": "study",
+      "start": 18.12,
+      "end": 18.54
+    },
+    {
+      "word": "with",
+      "start": 18.54,
+      "end": 18.78
+    },
+    {
+      "word": "Imperial",
+      "start": 18.78,
+      "end": 19.04
+    },
+    {
+      "word": "College",
+      "start": 19.04,
+      "end": 19.46
+    },
+    {
+      "word": "and",
+      "start": 19.46,
+      "end": 19.7
+    },
+    {
+      "word": "the",
+      "start": 19.7,
+      "end": 19.8
+    },
+    {
+      "word": "NHS,",
+      "start": 19.8,
+      "end": 20.18
+    },
+    {
+      "word": "AI",
+      "start": 20.54,
+      "end": 21.02
+    },
+    {
+      "word": "caught",
+      "start": 21.02,
+      "end": 21.34
+    },
+    {
+      "word": "25",
+      "start": 21.34,
+      "end": 21.68
+    },
+    {
+      "word": "%",
+      "start": 21.68,
+      "end": 22.1
+    },
+    {
+      "word": "of",
+      "start": 22.1,
+      "end": 22.32
+    },
+    {
+      "word": "interval",
+      "start": 22.32,
+      "end": 22.56
+    },
+    {
+      "word": "cancers",
+      "start": 22.56,
+      "end": 22.96
+    },
+    {
+      "word": "that",
+      "start": 22.96,
+      "end": 23.2
+    },
+    {
+      "word": "standard",
+      "start": 23.2,
+      "end": 23.52
+    },
+    {
+      "word": "mammograms",
+      "start": 23.52,
+      "end": 24.18
+    },
+    {
+      "word": "missed",
+      "start": 24.18,
+      "end": 24.38
+    },
+    {
+      "word": "across",
+      "start": 24.38,
+      "end": 24.62
+    },
+    {
+      "word": "125",
+      "start": 24.62,
+      "end": 25.18
+    },
+    {
+      "word": ",000",
+      "start": 25.18,
+      "end": 25.98
+    },
+    {
+      "word": "women.",
+      "start": 25.98,
+      "end": 26.24
+    },
+    {
+      "word": "These",
+      "start": 26.9,
+      "end": 27.24
+    },
+    {
+      "word": "are",
+      "start": 27.24,
+      "end": 27.4
+    },
+    {
+      "word": "the",
+      "start": 27.4,
+      "end": 27.48
+    },
+    {
+      "word": "stories",
+      "start": 27.48,
+      "end": 27.8
+    },
+    {
+      "word": "that",
+      "start": 27.8,
+      "end": 27.94
+    },
+    {
+      "word": "rarely",
+      "start": 27.94,
+      "end": 28.18
+    },
+    {
+      "word": "trend,",
+      "start": 28.18,
+      "end": 28.54
+    },
+    {
+      "word": "but",
+      "start": 28.7,
+      "end": 28.92
+    },
+    {
+      "word": "they",
+      "start": 28.92,
+      "end": 29.0
+    },
+    {
+      "word": "may",
+      "start": 29.0,
+      "end": 29.16
+    },
+    {
+      "word": "matter",
+      "start": 29.16,
+      "end": 29.4
+    },
+    {
+      "word": "most.",
+      "start": 29.4,
+      "end": 29.58
+    }
+  ]
+}

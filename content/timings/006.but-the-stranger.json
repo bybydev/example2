@@ -1,0 +1,939 @@
+{
+  "audio": "006.but-the-stranger.mp3",
+  "paragraph": 6,
+  "text": "But the stranger story is who is doing the work. In June, the Anthropic Institute reported that Claude had written more than eighty percent of the company's code, and that its engineers now ship eight times as much code per quarter as their historical average. In November, the independent evaluator M E T R found Anthropic's models improving on well specified tasks at roughly twice the earlier rate. More than a thousand industry insiders had already signed an open letter called Pacing the Frontier.",
+  "transcript": "But the stranger story is, who is doing the work? In June, the Anthropic Institute reported that COD had written more than 80% of the company's code, and that its engineers now ship eight times as much code per quarter as their historical average. In November, the independent evaluator METR found Anthropic's models improving on well-specified tasks at roughly twice the earlier rate. More than a thousand industry insiders had already signed an open letter called Pacing the Frontier.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 1
+    }
+  ],
+  "duration": 24.88,
+  "failed_words": 1,
+  "failures": [
+    {
+      "index": 17,
+      "word": "Claude",
+      "match": "approx",
+      "heard": "COD",
+      "start": 5.08
+    }
+  ],
+  "extra_heard": [],
+  "words": [
+    {
+      "word": "But",
+      "start": 0.0,
+      "end": 0.28,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 0.28,
+      "end": 0.38,
+      "match": "exact"
+    },
+    {
+      "word": "stranger",
+      "start": 0.38,
+      "end": 0.7,
+      "match": "exact"
+    },
+    {
+      "word": "story",
+      "start": 0.7,
+      "end": 0.9,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 0.9,
+      "end": 1.32,
+      "match": "exact"
+    },
+    {
+      "word": "who",
+      "start": 1.46,
+      "end": 1.72,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 1.72,
+      "end": 1.86,
+      "match": "exact"
+    },
+    {
+      "word": "doing",
+      "start": 1.86,
+      "end": 2.06,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 2.06,
+      "end": 2.24,
+      "match": "exact"
+    },
+    {
+      "word": "work.",
+      "start": 2.24,
+      "end": 2.42,
+      "match": "exact"
+    },
+    {
+      "word": "In",
+      "start": 2.76,
+      "end": 3.28,
+      "match": "exact"
+    },
+    {
+      "word": "June,",
+      "start": 3.28,
+      "end": 3.62,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 3.68,
+      "end": 3.76,
+      "match": "exact"
+    },
+    {
+      "word": "Anthropic",
+      "start": 3.76,
+      "end": 4.06,
+      "match": "exact"
+    },
+    {
+      "word": "Institute",
+      "start": 4.06,
+      "end": 4.36,
+      "match": "exact"
+    },
+    {
+      "word": "reported",
+      "start": 4.36,
+      "end": 4.8,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 4.8,
+      "end": 5.08,
+      "match": "exact"
+    },
+    {
+      "word": "Claude",
+      "start": 5.08,
+      "end": 5.3,
+      "match": "approx",
+      "heard": "COD"
+    },
+    {
+      "word": "had",
+      "start": 5.3,
+      "end": 5.38,
+      "match": "exact"
+    },
+    {
+      "word": "written",
+      "start": 5.38,
+      "end": 5.62,
+      "match": "exact"
+    },
+    {
+      "word": "more",
+      "start": 5.62,
+      "end": 5.8,
+      "match": "exact"
+    },
+    {
+      "word": "than",
+      "start": 5.8,
+      "end": 5.94,
+      "match": "exact"
+    },
+    {
+      "word": "eighty",
+      "start": 5.94,
+      "end": 6.16,
+      "match": "exact"
+    },
+    {
+      "word": "percent",
+      "start": 6.16,
+      "end": 6.4,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 6.4,
+      "end": 6.68,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 6.68,
+      "end": 6.74,
+      "match": "exact"
+    },
+    {
+      "word": "company's",
+      "start": 6.74,
+      "end": 7.12,
+      "match": "exact"
+    },
+    {
+      "word": "code,",
+      "start": 7.12,
+      "end": 7.36,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 7.46,
+      "end": 7.78,
+      "match": "exact"
+    },
+    {
+      "word": "that",
+      "start": 7.78,
+      "end": 7.88,
+      "match": "exact"
+    },
+    {
+      "word": "its",
+      "start": 7.88,
+      "end": 8.02,
+      "match": "exact"
+    },
+    {
+      "word": "engineers",
+      "start": 8.02,
+      "end": 8.4,
+      "match": "exact"
+    },
+    {
+      "word": "now",
+      "start": 8.4,
+      "end": 8.68,
+      "match": "exact"
+    },
+    {
+      "word": "ship",
+      "start": 8.68,
+      "end": 8.9,
+      "match": "exact"
+    },
+    {
+      "word": "eight",
+      "start": 8.9,
+      "end": 9.14,
+      "match": "exact"
+    },
+    {
+      "word": "times",
+      "start": 9.14,
+      "end": 9.38,
+      "match": "exact"
+    },
+    {
+      "word": "as",
+      "start": 9.38,
+      "end": 9.62,
+      "match": "exact"
+    },
+    {
+      "word": "much",
+      "start": 9.62,
+      "end": 9.72,
+      "match": "exact"
+    },
+    {
+      "word": "code",
+      "start": 9.72,
+      "end": 10.02,
+      "match": "exact"
+    },
+    {
+      "word": "per",
+      "start": 10.02,
+      "end": 10.16,
+      "match": "exact"
+    },
+    {
+      "word": "quarter",
+      "start": 10.16,
+      "end": 10.44,
+      "match": "exact"
+    },
+    {
+      "word": "as",
+      "start": 10.44,
+      "end": 10.66,
+      "match": "exact"
+    },
+    {
+      "word": "their",
+      "start": 10.66,
+      "end": 10.8,
+      "match": "exact"
+    },
+    {
+      "word": "historical",
+      "start": 10.8,
+      "end": 11.08,
+      "match": "exact"
+    },
+    {
+      "word": "average.",
+      "start": 11.08,
+      "end": 11.5,
+      "match": "exact"
+    },
+    {
+      "word": "In",
+      "start": 11.84,
+      "end": 12.36,
+      "match": "exact"
+    },
+    {
+      "word": "November,",
+      "start": 12.36,
+      "end": 12.74,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 12.92,
+      "end": 13.06,
+      "match": "exact"
+    },
+    {
+      "word": "independent",
+      "start": 13.06,
+      "end": 13.36,
+      "match": "exact"
+    },
+    {
+      "word": "evaluator",
+      "start": 13.36,
+      "end": 14.16,
+      "match": "exact"
+    },
+    {
+      "word": "M",
+      "start": 14.16,
+      "end": 14.34,
+      "match": "exact"
+    },
+    {
+      "word": "E",
+      "start": 14.34,
+      "end": 14.52,
+      "match": "exact"
+    },
+    {
+      "word": "T",
+      "start": 14.52,
+      "end": 14.7,
+      "match": "exact"
+    },
+    {
+      "word": "R",
+      "start": 14.7,
+      "end": 14.88,
+      "match": "exact"
+    },
+    {
+      "word": "found",
+      "start": 14.88,
+      "end": 15.28,
+      "match": "exact"
+    },
+    {
+      "word": "Anthropic's",
+      "start": 15.28,
+      "end": 15.86,
+      "match": "exact"
+    },
+    {
+      "word": "models",
+      "start": 15.86,
+      "end": 16.12,
+      "match": "exact"
+    },
+    {
+      "word": "improving",
+      "start": 16.12,
+      "end": 16.44,
+      "match": "exact"
+    },
+    {
+      "word": "on",
+      "start": 16.44,
+      "end": 16.82,
+      "match": "exact"
+    },
+    {
+      "word": "well",
+      "start": 16.82,
+      "end": 17.02,
+      "match": "exact"
+    },
+    {
+      "word": "specified",
+      "start": 17.02,
+      "end": 17.5,
+      "match": "exact"
+    },
+    {
+      "word": "tasks",
+      "start": 17.5,
+      "end": 17.86,
+      "match": "exact"
+    },
+    {
+      "word": "at",
+      "start": 17.86,
+      "end": 18.4,
+      "match": "exact"
+    },
+    {
+      "word": "roughly",
+      "start": 18.4,
+      "end": 18.56,
+      "match": "exact"
+    },
+    {
+      "word": "twice",
+      "start": 18.56,
+      "end": 18.86,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 18.86,
+      "end": 19.14,
+      "match": "exact"
+    },
+    {
+      "word": "earlier",
+      "start": 19.14,
+      "end": 19.32,
+      "match": "exact"
+    },
+    {
+      "word": "rate.",
+      "start": 19.32,
+      "end": 19.66,
+      "match": "exact"
+    },
+    {
+      "word": "More",
+      "start": 19.88,
+      "end": 20.4,
+      "match": "exact"
+    },
+    {
+      "word": "than",
+      "start": 20.4,
+      "end": 20.56,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 20.56,
+      "end": 20.64,
+      "match": "exact"
+    },
+    {
+      "word": "thousand",
+      "start": 20.64,
+      "end": 20.96,
+      "match": "exact"
+    },
+    {
+      "word": "industry",
+      "start": 20.96,
+      "end": 21.34,
+      "match": "exact"
+    },
+    {
+      "word": "insiders",
+      "start": 21.34,
+      "end": 21.96,
+      "match": "exact"
+    },
+    {
+      "word": "had",
+      "start": 21.96,
+      "end": 22.16,
+      "match": "exact"
+    },
+    {
+      "word": "already",
+      "start": 22.16,
+      "end": 22.4,
+      "match": "exact"
+    },
+    {
+      "word": "signed",
+      "start": 22.4,
+      "end": 22.7,
+      "match": "exact"
+    },
+    {
+      "word": "an",
+      "start": 22.7,
+      "end": 22.86,
+      "match": "exact"
+    },
+    {
+      "word": "open",
+      "start": 22.86,
+      "end": 23.06,
+      "match": "exact"
+    },
+    {
+      "word": "letter",
+      "start": 23.06,
+      "end": 23.32,
+      "match": "exact"
+    },
+    {
+      "word": "called",
+      "start": 23.32,
+      "end": 23.56,
+      "match": "exact"
+    },
+    {
+      "word": "Pacing",
+      "start": 23.56,
+      "end": 23.94,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 23.94,
+      "end": 24.06,
+      "match": "exact"
+    },
+    {
+      "word": "Frontier.",
+      "start": 24.06,
+      "end": 24.5,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "But",
+      "start": 0.0,
+      "end": 0.28
+    },
+    {
+      "word": "the",
+      "start": 0.28,
+      "end": 0.38
+    },
+    {
+      "word": "stranger",
+      "start": 0.38,
+      "end": 0.7
+    },
+    {
+      "word": "story",
+      "start": 0.7,
+      "end": 0.9
+    },
+    {
+      "word": "is,",
+      "start": 0.9,
+      "end": 1.32
+    },
+    {
+      "word": "who",
+      "start": 1.46,
+      "end": 1.72
+    },
+    {
+      "word": "is",
+      "start": 1.72,
+      "end": 1.86
+    },
+    {
+      "word": "doing",
+      "start": 1.86,
+      "end": 2.06
+    },
+    {
+      "word": "the",
+      "start": 2.06,
+      "end": 2.24
+    },
+    {
+      "word": "work?",
+      "start": 2.24,
+      "end": 2.42
+    },
+    {
+      "word": "In",
+      "start": 2.76,
+      "end": 3.28
+    },
+    {
+      "word": "June,",
+      "start": 3.28,
+      "end": 3.62
+    },
+    {
+      "word": "the",
+      "start": 3.68,
+      "end": 3.76
+    },
+    {
+      "word": "Anthropic",
+      "start": 3.76,
+      "end": 4.06
+    },
+    {
+      "word": "Institute",
+      "start": 4.06,
+      "end": 4.36
+    },
+    {
+      "word": "reported",
+      "start": 4.36,
+      "end": 4.8
+    },
+    {
+      "word": "that",
+      "start": 4.8,
+      "end": 5.08
+    },
+    {
+      "word": "COD",
+      "start": 5.08,
+      "end": 5.3
+    },
+    {
+      "word": "had",
+      "start": 5.3,
+      "end": 5.38
+    },
+    {
+      "word": "written",
+      "start": 5.38,
+      "end": 5.62
+    },
+    {
+      "word": "more",
+      "start": 5.62,
+      "end": 5.8
+    },
+    {
+      "word": "than",
+      "start": 5.8,
+      "end": 5.94
+    },
+    {
+      "word": "80",
+      "start": 5.94,
+      "end": 6.16
+    },
+    {
+      "word": "%",
+      "start": 6.16,
+      "end": 6.4
+    },
+    {
+      "word": "of",
+      "start": 6.4,
+      "end": 6.68
+    },
+    {
+      "word": "the",
+      "start": 6.68,
+      "end": 6.74
+    },
+    {
+      "word": "company's",
+      "start": 6.74,
+      "end": 7.12
+    },
+    {
+      "word": "code,",
+      "start": 7.12,
+      "end": 7.36
+    },
+    {
+      "word": "and",
+      "start": 7.46,
+      "end": 7.78
+    },
+    {
+      "word": "that",
+      "start": 7.78,
+      "end": 7.88
+    },
+    {
+      "word": "its",
+      "start": 7.88,
+      "end": 8.02
+    },
+    {
+      "word": "engineers",
+      "start": 8.02,
+      "end": 8.4
+    },
+    {
+      "word": "now",
+      "start": 8.4,
+      "end": 8.68
+    },
+    {
+      "word": "ship",
+      "start": 8.68,
+      "end": 8.9
+    },
+    {
+      "word": "eight",
+      "start": 8.9,
+      "end": 9.14
+    },
+    {
+      "word": "times",
+      "start": 9.14,
+      "end": 9.38
+    },
+    {
+      "word": "as",
+      "start": 9.38,
+      "end": 9.62
+    },
+    {
+      "word": "much",
+      "start": 9.62,
+      "end": 9.72
+    },
+    {
+      "word": "code",
+      "start": 9.72,
+      "end": 10.02
+    },
+    {
+      "word": "per",
+      "start": 10.02,
+      "end": 10.16
+    },
+    {
+      "word": "quarter",
+      "start": 10.16,
+      "end": 10.44
+    },
+    {
+      "word": "as",
+      "start": 10.44,
+      "end": 10.66
+    },
+    {
+      "word": "their",
+      "start": 10.66,
+      "end": 10.8
+    },
+    {
+      "word": "historical",
+      "start": 10.8,
+      "end": 11.08
+    },
+    {
+      "word": "average.",
+      "start": 11.08,
+      "end": 11.5
+    },
+    {
+      "word": "In",
+      "start": 11.84,
+      "end": 12.36
+    },
+    {
+      "word": "November,",
+      "start": 12.36,
+      "end": 12.74
+    },
+    {
+      "word": "the",
+      "start": 12.92,
+      "end": 13.06
+    },
+    {
+      "word": "independent",
+      "start": 13.06,
+      "end": 13.36
+    },
+    {
+      "word": "evaluator",
+      "start": 13.36,
+      "end": 14.16
+    },
+    {
+      "word": "METR",
+      "start": 14.16,
+      "end": 14.88
+    },
+    {
+      "word": "found",
+      "start": 14.88,
+      "end": 15.28
+    },
+    {
+      "word": "Anthropic's",
+      "start": 15.28,
+      "end": 15.86
+    },
+    {
+      "word": "models",
+      "start": 15.86,
+      "end": 16.12
+    },
+    {
+      "word": "improving",
+      "start": 16.12,
+      "end": 16.44
+    },
+    {
+      "word": "on",
+      "start": 16.44,
+      "end": 16.82
+    },
+    {
+      "word": "well",
+      "start": 16.82,
+      "end": 17.02
+    },
+    {
+      "word": "-specified",
+      "start": 17.02,
+      "end": 17.5
+    },
+    {
+      "word": "tasks",
+      "start": 17.5,
+      "end": 17.86
+    },
+    {
+      "word": "at",
+      "start": 17.86,
+      "end": 18.4
+    },
+    {
+      "word": "roughly",
+      "start": 18.4,
+      "end": 18.56
+    },
+    {
+      "word": "twice",
+      "start": 18.56,
+      "end": 18.86
+    },
+    {
+      "word": "the",
+      "start": 18.86,
+      "end": 19.14
+    },
+    {
+      "word": "earlier",
+      "start": 19.14,
+      "end": 19.32
+    },
+    {
+      "word": "rate.",
+      "start": 19.32,
+      "end": 19.66
+    },
+    {
+      "word": "More",
+      "start": 19.88,
+      "end": 20.4
+    },
+    {
+      "word": "than",
+      "start": 20.4,
+      "end": 20.56
+    },
+    {
+      "word": "a",
+      "start": 20.56,
+      "end": 20.64
+    },
+    {
+      "word": "thousand",
+      "start": 20.64,
+      "end": 20.96
+    },
+    {
+      "word": "industry",
+      "start": 20.96,
+      "end": 21.34
+    },
+    {
+      "word": "insiders",
+      "start": 21.34,
+      "end": 21.96
+    },
+    {
+      "word": "had",
+      "start": 21.96,
+      "end": 22.16
+    },
+    {
+      "word": "already",
+      "start": 22.16,
+      "end": 22.4
+    },
+    {
+      "word": "signed",
+      "start": 22.4,
+      "end": 22.7
+    },
+    {
+      "word": "an",
+      "start": 22.7,
+      "end": 22.86
+    },
+    {
+      "word": "open",
+      "start": 22.86,
+      "end": 23.06
+    },
+    {
+      "word": "letter",
+      "start": 23.06,
+      "end": 23.32
+    },
+    {
+      "word": "called",
+      "start": 23.32,
+      "end": 23.56
+    },
+    {
+      "word": "Pacing",
+      "start": 23.56,
+      "end": 23.94
+    },
+    {
+      "word": "the",
+      "start": 23.94,
+      "end": 24.06
+    },
+    {
+      "word": "Frontier.",
+      "start": 24.06,
+      "end": 24.5
+    }
+  ]
+}

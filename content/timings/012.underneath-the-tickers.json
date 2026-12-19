@@ -1,0 +1,969 @@
+{
+  "audio": "012.underneath-the-tickers.mp3",
+  "paragraph": 12,
+  "text": "Underneath the tickers sits concrete and copper. Data centers drew five hundred sixty-five billion dollars of investment last year, and the International Energy Agency expects four trillion more by twenty thirty. Their electricity use should double from twenty twenty to twenty thirty, with AI driving about three quarters of the growth, and data center emissions are on track to rise seventy percent. Local governments in America adopted nearly five times as many data center moratoriums in the first seven months of this year as across all of twenty twenty-five.",
+  "transcript": "Underneath the tickers sits concrete and copper. Data centers drew $565 billion of investment last year, and the International Energy Agency expects $4 trillion more by 2030. Their electricity use should double from 2020 to 2030, with AI driving about three-quarters of the growth, and data center emissions are on track to rise 70%. Local governments in America adopted nearly five times as many data center moratoriums in the first seven months of this year as across all of 2025.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 1
+    }
+  ],
+  "duration": 27.92,
+  "failed_words": 1,
+  "failures": [
+    {
+      "index": 14,
+      "word": "dollars",
+      "match": "interpolated",
+      "heard": "",
+      "start": 5.5
+    }
+  ],
+  "extra_heard": [],
+  "words": [
+    {
+      "word": "Underneath",
+      "start": 0.0,
+      "end": 0.56,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 0.56,
+      "end": 0.64,
+      "match": "exact"
+    },
+    {
+      "word": "tickers",
+      "start": 0.64,
+      "end": 1.02,
+      "match": "exact"
+    },
+    {
+      "word": "sits",
+      "start": 1.02,
+      "end": 1.2,
+      "match": "exact"
+    },
+    {
+      "word": "concrete",
+      "start": 1.2,
+      "end": 1.66,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 1.66,
+      "end": 2.0,
+      "match": "exact"
+    },
+    {
+      "word": "copper.",
+      "start": 2.0,
+      "end": 2.36,
+      "match": "exact"
+    },
+    {
+      "word": "Data",
+      "start": 2.68,
+      "end": 3.24,
+      "match": "exact"
+    },
+    {
+      "word": "centers",
+      "start": 3.24,
+      "end": 3.48,
+      "match": "exact"
+    },
+    {
+      "word": "drew",
+      "start": 3.48,
+      "end": 3.8,
+      "match": "exact"
+    },
+    {
+      "word": "five",
+      "start": 3.8,
+      "end": 3.906,
+      "match": "exact"
+    },
+    {
+      "word": "hundred",
+      "start": 3.906,
+      "end": 4.648,
+      "match": "exact"
+    },
+    {
+      "word": "sixty-five",
+      "start": 4.648,
+      "end": 4.86,
+      "match": "exact"
+    },
+    {
+      "word": "billion",
+      "start": 4.86,
+      "end": 5.5,
+      "match": "exact"
+    },
+    {
+      "word": "dollars",
+      "start": 5.5,
+      "end": 5.5,
+      "match": "interpolated",
+      "heard": ""
+    },
+    {
+      "word": "of",
+      "start": 5.5,
+      "end": 6.1,
+      "match": "exact"
+    },
+    {
+      "word": "investment",
+      "start": 6.1,
+      "end": 6.48,
+      "match": "exact"
+    },
+    {
+      "word": "last",
+      "start": 6.48,
+      "end": 6.78,
+      "match": "exact"
+    },
+    {
+      "word": "year,",
+      "start": 6.78,
+      "end": 7.1,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 7.2,
+      "end": 7.54,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 7.54,
+      "end": 7.62,
+      "match": "exact"
+    },
+    {
+      "word": "International",
+      "start": 7.62,
+      "end": 7.88,
+      "match": "exact"
+    },
+    {
+      "word": "Energy",
+      "start": 7.88,
+      "end": 8.28,
+      "match": "exact"
+    },
+    {
+      "word": "Agency",
+      "start": 8.28,
+      "end": 8.7,
+      "match": "exact"
+    },
+    {
+      "word": "expects",
+      "start": 8.7,
+      "end": 9.22,
+      "match": "exact"
+    },
+    {
+      "word": "four",
+      "start": 9.22,
+      "end": 9.74,
+      "match": "exact"
+    },
+    {
+      "word": "trillion",
+      "start": 9.74,
+      "end": 9.98,
+      "match": "exact"
+    },
+    {
+      "word": "more",
+      "start": 9.98,
+      "end": 10.34,
+      "match": "exact"
+    },
+    {
+      "word": "by",
+      "start": 10.34,
+      "end": 10.6,
+      "match": "exact"
+    },
+    {
+      "word": "twenty",
+      "start": 10.6,
+      "end": 10.76,
+      "match": "exact"
+    },
+    {
+      "word": "thirty.",
+      "start": 10.76,
+      "end": 10.92,
+      "match": "exact"
+    },
+    {
+      "word": "Their",
+      "start": 11.34,
+      "end": 11.86,
+      "match": "exact"
+    },
+    {
+      "word": "electricity",
+      "start": 11.86,
+      "end": 12.22,
+      "match": "exact"
+    },
+    {
+      "word": "use",
+      "start": 12.22,
+      "end": 12.56,
+      "match": "exact"
+    },
+    {
+      "word": "should",
+      "start": 12.56,
+      "end": 12.74,
+      "match": "exact"
+    },
+    {
+      "word": "double",
+      "start": 12.74,
+      "end": 13.04,
+      "match": "exact"
+    },
+    {
+      "word": "from",
+      "start": 13.04,
+      "end": 13.2,
+      "match": "exact"
+    },
+    {
+      "word": "twenty",
+      "start": 13.2,
+      "end": 13.37,
+      "match": "exact"
+    },
+    {
+      "word": "twenty",
+      "start": 13.37,
+      "end": 13.54,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 13.54,
+      "end": 13.82,
+      "match": "exact"
+    },
+    {
+      "word": "twenty",
+      "start": 13.82,
+      "end": 14.0,
+      "match": "exact"
+    },
+    {
+      "word": "thirty,",
+      "start": 14.0,
+      "end": 14.18,
+      "match": "exact"
+    },
+    {
+      "word": "with",
+      "start": 14.36,
+      "end": 14.66,
+      "match": "exact"
+    },
+    {
+      "word": "AI",
+      "start": 14.66,
+      "end": 14.9,
+      "match": "exact"
+    },
+    {
+      "word": "driving",
+      "start": 14.9,
+      "end": 15.24,
+      "match": "exact"
+    },
+    {
+      "word": "about",
+      "start": 15.24,
+      "end": 15.52,
+      "match": "exact"
+    },
+    {
+      "word": "three",
+      "start": 15.52,
+      "end": 15.78,
+      "match": "exact"
+    },
+    {
+      "word": "quarters",
+      "start": 15.78,
+      "end": 16.04,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 16.04,
+      "end": 16.22,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 16.22,
+      "end": 16.26,
+      "match": "exact"
+    },
+    {
+      "word": "growth,",
+      "start": 16.26,
+      "end": 16.58,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 16.68,
+      "end": 17.08,
+      "match": "exact"
+    },
+    {
+      "word": "data",
+      "start": 17.08,
+      "end": 17.26,
+      "match": "exact"
+    },
+    {
+      "word": "center",
+      "start": 17.26,
+      "end": 17.48,
+      "match": "exact"
+    },
+    {
+      "word": "emissions",
+      "start": 17.48,
+      "end": 17.68,
+      "match": "exact"
+    },
+    {
+      "word": "are",
+      "start": 17.68,
+      "end": 18.0,
+      "match": "exact"
+    },
+    {
+      "word": "on",
+      "start": 18.0,
+      "end": 18.12,
+      "match": "exact"
+    },
+    {
+      "word": "track",
+      "start": 18.12,
+      "end": 18.38,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 18.38,
+      "end": 18.58,
+      "match": "exact"
+    },
+    {
+      "word": "rise",
+      "start": 18.58,
+      "end": 18.82,
+      "match": "exact"
+    },
+    {
+      "word": "seventy",
+      "start": 18.82,
+      "end": 19.132,
+      "match": "exact"
+    },
+    {
+      "word": "percent.",
+      "start": 19.132,
+      "end": 19.6,
+      "match": "exact"
+    },
+    {
+      "word": "Local",
+      "start": 19.6,
+      "end": 20.58,
+      "match": "exact"
+    },
+    {
+      "word": "governments",
+      "start": 20.58,
+      "end": 20.98,
+      "match": "exact"
+    },
+    {
+      "word": "in",
+      "start": 20.98,
+      "end": 21.18,
+      "match": "exact"
+    },
+    {
+      "word": "America",
+      "start": 21.18,
+      "end": 21.46,
+      "match": "exact"
+    },
+    {
+      "word": "adopted",
+      "start": 21.46,
+      "end": 21.82,
+      "match": "exact"
+    },
+    {
+      "word": "nearly",
+      "start": 21.82,
+      "end": 22.12,
+      "match": "exact"
+    },
+    {
+      "word": "five",
+      "start": 22.12,
+      "end": 22.46,
+      "match": "exact"
+    },
+    {
+      "word": "times",
+      "start": 22.46,
+      "end": 22.8,
+      "match": "exact"
+    },
+    {
+      "word": "as",
+      "start": 22.8,
+      "end": 23.08,
+      "match": "exact"
+    },
+    {
+      "word": "many",
+      "start": 23.08,
+      "end": 23.2,
+      "match": "exact"
+    },
+    {
+      "word": "data",
+      "start": 23.2,
+      "end": 23.44,
+      "match": "exact"
+    },
+    {
+      "word": "center",
+      "start": 23.44,
+      "end": 23.68,
+      "match": "exact"
+    },
+    {
+      "word": "moratoriums",
+      "start": 23.68,
+      "end": 24.46,
+      "match": "exact"
+    },
+    {
+      "word": "in",
+      "start": 24.46,
+      "end": 24.52,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 24.52,
+      "end": 24.58,
+      "match": "exact"
+    },
+    {
+      "word": "first",
+      "start": 24.58,
+      "end": 24.78,
+      "match": "exact"
+    },
+    {
+      "word": "seven",
+      "start": 24.78,
+      "end": 25.02,
+      "match": "exact"
+    },
+    {
+      "word": "months",
+      "start": 25.02,
+      "end": 25.3,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 25.3,
+      "end": 25.44,
+      "match": "exact"
+    },
+    {
+      "word": "this",
+      "start": 25.44,
+      "end": 25.54,
+      "match": "exact"
+    },
+    {
+      "word": "year",
+      "start": 25.54,
+      "end": 25.82,
+      "match": "exact"
+    },
+    {
+      "word": "as",
+      "start": 25.82,
+      "end": 26.02,
+      "match": "exact"
+    },
+    {
+      "word": "across",
+      "start": 26.02,
+      "end": 26.24,
+      "match": "exact"
+    },
+    {
+      "word": "all",
+      "start": 26.24,
+      "end": 26.56,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 26.56,
+      "end": 26.74,
+      "match": "exact"
+    },
+    {
+      "word": "twenty",
+      "start": 26.74,
+      "end": 26.9,
+      "match": "exact"
+    },
+    {
+      "word": "twenty-five.",
+      "start": 26.9,
+      "end": 27.06,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "Underneath",
+      "start": 0.0,
+      "end": 0.56
+    },
+    {
+      "word": "the",
+      "start": 0.56,
+      "end": 0.64
+    },
+    {
+      "word": "tickers",
+      "start": 0.64,
+      "end": 1.02
+    },
+    {
+      "word": "sits",
+      "start": 1.02,
+      "end": 1.2
+    },
+    {
+      "word": "concrete",
+      "start": 1.2,
+      "end": 1.66
+    },
+    {
+      "word": "and",
+      "start": 1.66,
+      "end": 2.0
+    },
+    {
+      "word": "copper.",
+      "start": 2.0,
+      "end": 2.36
+    },
+    {
+      "word": "Data",
+      "start": 2.68,
+      "end": 3.24
+    },
+    {
+      "word": "centers",
+      "start": 3.24,
+      "end": 3.48
+    },
+    {
+      "word": "drew",
+      "start": 3.48,
+      "end": 3.8
+    },
+    {
+      "word": "$565",
+      "start": 3.8,
+      "end": 4.86
+    },
+    {
+      "word": "billion",
+      "start": 4.86,
+      "end": 5.5
+    },
+    {
+      "word": "of",
+      "start": 5.5,
+      "end": 6.1
+    },
+    {
+      "word": "investment",
+      "start": 6.1,
+      "end": 6.48
+    },
+    {
+      "word": "last",
+      "start": 6.48,
+      "end": 6.78
+    },
+    {
+      "word": "year,",
+      "start": 6.78,
+      "end": 7.1
+    },
+    {
+      "word": "and",
+      "start": 7.2,
+      "end": 7.54
+    },
+    {
+      "word": "the",
+      "start": 7.54,
+      "end": 7.62
+    },
+    {
+      "word": "International",
+      "start": 7.62,
+      "end": 7.88
+    },
+    {
+      "word": "Energy",
+      "start": 7.88,
+      "end": 8.28
+    },
+    {
+      "word": "Agency",
+      "start": 8.28,
+      "end": 8.7
+    },
+    {
+      "word": "expects",
+      "start": 8.7,
+      "end": 9.22
+    },
+    {
+      "word": "$4",
+      "start": 9.22,
+      "end": 9.74
+    },
+    {
+      "word": "trillion",
+      "start": 9.74,
+      "end": 9.98
+    },
+    {
+      "word": "more",
+      "start": 9.98,
+      "end": 10.34
+    },
+    {
+      "word": "by",
+      "start": 10.34,
+      "end": 10.6
+    },
+    {
+      "word": "2030.",
+      "start": 10.6,
+      "end": 10.92
+    },
+    {
+      "word": "Their",
+      "start": 11.34,
+      "end": 11.86
+    },
+    {
+      "word": "electricity",
+      "start": 11.86,
+      "end": 12.22
+    },
+    {
+      "word": "use",
+      "start": 12.22,
+      "end": 12.56
+    },
+    {
+      "word": "should",
+      "start": 12.56,
+      "end": 12.74
+    },
+    {
+      "word": "double",
+      "start": 12.74,
+      "end": 13.04
+    },
+    {
+      "word": "from",
+      "start": 13.04,
+      "end": 13.2
+    },
+    {
+      "word": "2020",
+      "start": 13.2,
+      "end": 13.54
+    },
+    {
+      "word": "to",
+      "start": 13.54,
+      "end": 13.82
+    },
+    {
+      "word": "2030,",
+      "start": 13.82,
+      "end": 14.18
+    },
+    {
+      "word": "with",
+      "start": 14.36,
+      "end": 14.66
+    },
+    {
+      "word": "AI",
+      "start": 14.66,
+      "end": 14.9
+    },
+    {
+      "word": "driving",
+      "start": 14.9,
+      "end": 15.24
+    },
+    {
+      "word": "about",
+      "start": 15.24,
+      "end": 15.52
+    },
+    {
+      "word": "three",
+      "start": 15.52,
+      "end": 15.78
+    },
+    {
+      "word": "-quarters",
+      "start": 15.78,
+      "end": 16.04
+    },
+    {
+      "word": "of",
+      "start": 16.04,
+      "end": 16.22
+    },
+    {
+      "word": "the",
+      "start": 16.22,
+      "end": 16.26
+    },
+    {
+      "word": "growth,",
+      "start": 16.26,
+      "end": 16.58
+    },
+    {
+      "word": "and",
+      "start": 16.68,
+      "end": 17.08
+    },
+    {
+      "word": "data",
+      "start": 17.08,
+      "end": 17.26
+    },
+    {
+      "word": "center",
+      "start": 17.26,
+      "end": 17.48
+    },
+    {
+      "word": "emissions",
+      "start": 17.48,
+      "end": 17.68
+    },
+    {
+      "word": "are",
+      "start": 17.68,
+      "end": 18.0
+    },
+    {
+      "word": "on",
+      "start": 18.0,
+      "end": 18.12
+    },
+    {
+      "word": "track",
+      "start": 18.12,
+      "end": 18.38
+    },
+    {
+      "word": "to",
+      "start": 18.38,
+      "end": 18.58
+    },
+    {
+      "word": "rise",
+      "start": 18.58,
+      "end": 18.82
+    },
+    {
+      "word": "70%.",
+      "start": 18.82,
+      "end": 19.6
+    },
+    {
+      "word": "Local",
+      "start": 19.6,
+      "end": 20.58
+    },
+    {
+      "word": "governments",
+      "start": 20.58,
+      "end": 20.98
+    },
+    {
+      "word": "in",
+      "start": 20.98,
+      "end": 21.18
+    },
+    {
+      "word": "America",
+      "start": 21.18,
+      "end": 21.46
+    },
+    {
+      "word": "adopted",
+      "start": 21.46,
+      "end": 21.82
+    },
+    {
+      "word": "nearly",
+      "start": 21.82,
+      "end": 22.12
+    },
+    {
+      "word": "five",
+      "start": 22.12,
+      "end": 22.46
+    },
+    {
+      "word": "times",
+      "start": 22.46,
+      "end": 22.8
+    },
+    {
+      "word": "as",
+      "start": 22.8,
+      "end": 23.08
+    },
+    {
+      "word": "many",
+      "start": 23.08,
+      "end": 23.2
+    },
+    {
+      "word": "data",
+      "start": 23.2,
+      "end": 23.44
+    },
+    {
+      "word": "center",
+      "start": 23.44,
+      "end": 23.68
+    },
+    {
+      "word": "moratoriums",
+      "start": 23.68,
+      "end": 24.46
+    },
+    {
+      "word": "in",
+      "start": 24.46,
+      "end": 24.52
+    },
+    {
+      "word": "the",
+      "start": 24.52,
+      "end": 24.58
+    },
+    {
+      "word": "first",
+      "start": 24.58,
+      "end": 24.78
+    },
+    {
+      "word": "seven",
+      "start": 24.78,
+      "end": 25.02
+    },
+    {
+      "word": "months",
+      "start": 25.02,
+      "end": 25.3
+    },
+    {
+      "word": "of",
+      "start": 25.3,
+      "end": 25.44
+    },
+    {
+      "word": "this",
+      "start": 25.44,
+      "end": 25.54
+    },
+    {
+      "word": "year",
+      "start": 25.54,
+      "end": 25.82
+    },
+    {
+      "word": "as",
+      "start": 25.82,
+      "end": 26.02
+    },
+    {
+      "word": "across",
+      "start": 26.02,
+      "end": 26.24
+    },
+    {
+      "word": "all",
+      "start": 26.24,
+      "end": 26.56
+    },
+    {
+      "word": "of",
+      "start": 26.56,
+      "end": 26.74
+    },
+    {
+      "word": "2025.",
+      "start": 26.74,
+      "end": 27.06
+    }
+  ]
+}

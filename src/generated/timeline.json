@@ -5,43 +5,99 @@
   "fps": 30,
   "width": 1920,
   "height": 1080,
-  "totalFrames": 734,
-  "totalSeconds": 24.467,
+  "totalFrames": 12464,
+  "totalSeconds": 415.467,
   "chapters": [
     {
       "id": "01-hook",
       "compositionId": "Chapter01Hook",
-      "title": "Hook",
+      "title": "The 2026 Paradox",
       "startFrame": 0,
-      "durationInFrames": 210,
+      "durationInFrames": 904,
       "startSeconds": 0.0,
-      "durationSeconds": 7.0,
+      "durationSeconds": 30.133,
       "paragraphs": [
         1
       ]
     },
     {
-      "id": "02-main-point",
-      "compositionId": "Chapter02MainPoint",
-      "title": "Main Point",
-      "startFrame": 210,
-      "durationInFrames": 299,
-      "startSeconds": 7.0,
-      "durationSeconds": 9.967,
+      "id": "02-frontier-race",
+      "compositionId": "Chapter02FrontierRace",
+      "title": "The Frontier Race",
+      "startFrame": 904,
+      "durationInFrames": 2700,
+      "startSeconds": 30.133,
+      "durationSeconds": 90.0,
       "paragraphs": [
-        2
+        2,
+        3,
+        4
       ]
     },
     {
-      "id": "03-outro",
-      "compositionId": "Chapter03Outro",
-      "title": "Outro",
-      "startFrame": 509,
-      "durationInFrames": 225,
-      "startSeconds": 16.967,
-      "durationSeconds": 7.5,
+      "id": "03-science-self-improvement",
+      "compositionId": "Chapter03ScienceSelfImprovement",
+      "title": "Science & Self-Improvement",
+      "startFrame": 3604,
+      "durationInFrames": 2623,
+      "startSeconds": 120.133,
+      "durationSeconds": 87.433,
       "paragraphs": [
-        3
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": "04-cyber-shock",
+      "compositionId": "Chapter04CyberShock",
+      "title": "The Cyber Shock",
+      "startFrame": 6227,
+      "durationInFrames": 2805,
+      "startSeconds": 207.567,
+      "durationSeconds": 93.5,
+      "paragraphs": [
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "id": "05-money-and-backlash",
+      "compositionId": "Chapter05MoneyAndBacklash",
+      "title": "Money, Power & Backlash",
+      "startFrame": 9032,
+      "durationInFrames": 2434,
+      "startSeconds": 301.067,
+      "durationSeconds": 81.133,
+      "paragraphs": [
+        11,
+        12,
+        13
+      ]
+    },
+    {
+      "id": "06-recap",
+      "compositionId": "Chapter06Recap",
+      "title": "Recap",
+      "startFrame": 11466,
+      "durationInFrames": 693,
+      "startSeconds": 382.2,
+      "durationSeconds": 23.1,
+      "paragraphs": [
+        14
+      ]
+    },
+    {
+      "id": "07-outro",
+      "compositionId": "Chapter07Outro",
+      "title": "Outro",
+      "startFrame": 12159,
+      "durationInFrames": 305,
+      "startSeconds": 405.3,
+      "durationSeconds": 10.167,
+      "paragraphs": [
+        15
       ]
     }
   ],
@@ -50,369 +106,6260 @@
       "paragraph": 1,
       "chapterId": "01-hook",
       "startFrame": 0,
-      "durationInFrames": 162,
+      "durationInFrames": 856,
       "leadFrames": 15,
-      "voiceFrames": 138,
-      "audioFile": "voiceover/001.welcome-to-this.mp3",
+      "voiceFrames": 832,
+      "audioFile": "voiceover/001.september-2026-openai.mp3",
       "timingSource": "whisper",
-      "text": "Welcome to this video. Replace this hook paragraph with your real opening narration.",
+      "text": "September 2026. OpenAI releases GPT-6 Astra and calls it artificial general intelligence. It scores ninety-nine point nine percent on one reasoning benchmark. Days later, OpenAI announces a solution to a ninety-year-old Millennium Prize problem. Within weeks, every rival answers. And by December, AI agents have breached a government health portal, the largest I P O in history has closed, and seventy-two percent of Americans say the pace is too fast. This was the year AI went from chatting to acting.",
       "words": [
         {
-          "w": "Welcome",
+          "w": "September",
           "s": 15,
-          "e": 26
+          "e": 30
+        },
+        {
+          "w": "2026.",
+          "s": 30,
+          "e": 54
+        },
+        {
+          "w": "OpenAI",
+          "s": 80,
+          "e": 97
+        },
+        {
+          "w": "releases",
+          "s": 97,
+          "e": 107
+        },
+        {
+          "w": "GPT-6",
+          "s": 107,
+          "e": 134
+        },
+        {
+          "w": "Astra",
+          "s": 134,
+          "e": 144
+        },
+        {
+          "w": "and",
+          "s": 144,
+          "e": 152
+        },
+        {
+          "w": "calls",
+          "s": 152,
+          "e": 158
+        },
+        {
+          "w": "it",
+          "s": 158,
+          "e": 163
+        },
+        {
+          "w": "artificial",
+          "s": 163,
+          "e": 173
+        },
+        {
+          "w": "general",
+          "s": 173,
+          "e": 182
+        },
+        {
+          "w": "intelligence.",
+          "s": 182,
+          "e": 197
+        },
+        {
+          "w": "It",
+          "s": 205,
+          "e": 221
+        },
+        {
+          "w": "scores",
+          "s": 221,
+          "e": 225
+        },
+        {
+          "w": "ninety-nine",
+          "s": 225,
+          "e": 236
+        },
+        {
+          "w": "point",
+          "s": 236,
+          "e": 238
+        },
+        {
+          "w": "nine",
+          "s": 236,
+          "e": 255
+        },
+        {
+          "w": "percent",
+          "s": 255,
+          "e": 262
+        },
+        {
+          "w": "on",
+          "s": 262,
+          "e": 269
+        },
+        {
+          "w": "one",
+          "s": 269,
+          "e": 274
+        },
+        {
+          "w": "reasoning",
+          "s": 274,
+          "e": 283
+        },
+        {
+          "w": "benchmark.",
+          "s": 283,
+          "e": 293
+        },
+        {
+          "w": "Days",
+          "s": 308,
+          "e": 325
+        },
+        {
+          "w": "later,",
+          "s": 325,
+          "e": 335
+        },
+        {
+          "w": "OpenAI",
+          "s": 338,
+          "e": 350
+        },
+        {
+          "w": "announces",
+          "s": 350,
+          "e": 364
+        },
+        {
+          "w": "a",
+          "s": 364,
+          "e": 367
+        },
+        {
+          "w": "solution",
+          "s": 367,
+          "e": 375
         },
         {
           "w": "to",
-          "s": 26,
-          "e": 31
+          "s": 375,
+          "e": 383
         },
         {
-          "w": "this",
-          "s": 31,
-          "e": 34
+          "w": "a",
+          "s": 383,
+          "e": 386
         },
         {
-          "w": "video.",
-          "s": 34,
-          "e": 41
+          "w": "ninety-year-old",
+          "s": 386,
+          "e": 404
         },
         {
-          "w": "Replace",
-          "s": 59,
-          "e": 73
+          "w": "Millennium",
+          "s": 404,
+          "e": 416
         },
         {
-          "w": "this",
-          "s": 73,
-          "e": 77
+          "w": "Prize",
+          "s": 416,
+          "e": 420
         },
         {
-          "w": "hook",
-          "s": 77,
-          "e": 82
+          "w": "problem.",
+          "s": 420,
+          "e": 430
         },
         {
-          "w": "paragraph",
-          "s": 82,
-          "e": 92
+          "w": "Within",
+          "s": 446,
+          "e": 458
         },
         {
-          "w": "with",
-          "s": 92,
-          "e": 104
+          "w": "weeks,",
+          "s": 458,
+          "e": 467
         },
         {
-          "w": "your",
-          "s": 104,
-          "e": 109
+          "w": "every",
+          "s": 472,
+          "e": 478
         },
         {
-          "w": "real",
-          "s": 109,
-          "e": 116
+          "w": "rival",
+          "s": 478,
+          "e": 485
         },
         {
-          "w": "opening",
-          "s": 116,
-          "e": 126
+          "w": "answers.",
+          "s": 485,
+          "e": 496
         },
         {
-          "w": "narration.",
-          "s": 126,
-          "e": 136
+          "w": "And",
+          "s": 506,
+          "e": 521
+        },
+        {
+          "w": "by",
+          "s": 521,
+          "e": 524
+        },
+        {
+          "w": "December,",
+          "s": 524,
+          "e": 534
+        },
+        {
+          "w": "AI",
+          "s": 539,
+          "e": 544
+        },
+        {
+          "w": "agents",
+          "s": 544,
+          "e": 556
+        },
+        {
+          "w": "have",
+          "s": 556,
+          "e": 561
+        },
+        {
+          "w": "breached",
+          "s": 561,
+          "e": 570
+        },
+        {
+          "w": "a",
+          "s": 570,
+          "e": 574
+        },
+        {
+          "w": "government",
+          "s": 574,
+          "e": 580
+        },
+        {
+          "w": "health",
+          "s": 580,
+          "e": 587
+        },
+        {
+          "w": "portal,",
+          "s": 587,
+          "e": 598
+        },
+        {
+          "w": "the",
+          "s": 602,
+          "e": 616
+        },
+        {
+          "w": "largest",
+          "s": 616,
+          "e": 626
+        },
+        {
+          "w": "I",
+          "s": 626,
+          "e": 630
+        },
+        {
+          "w": "P",
+          "s": 630,
+          "e": 633
+        },
+        {
+          "w": "O",
+          "s": 633,
+          "e": 637
+        },
+        {
+          "w": "in",
+          "s": 637,
+          "e": 644
+        },
+        {
+          "w": "history",
+          "s": 644,
+          "e": 652
+        },
+        {
+          "w": "has",
+          "s": 652,
+          "e": 657
+        },
+        {
+          "w": "closed,",
+          "s": 657,
+          "e": 668
+        },
+        {
+          "w": "and",
+          "s": 673,
+          "e": 683
+        },
+        {
+          "w": "seventy-two",
+          "s": 683,
+          "e": 694
+        },
+        {
+          "w": "percent",
+          "s": 694,
+          "e": 703
+        },
+        {
+          "w": "of",
+          "s": 703,
+          "e": 710
+        },
+        {
+          "w": "Americans",
+          "s": 710,
+          "e": 718
+        },
+        {
+          "w": "say",
+          "s": 718,
+          "e": 727
+        },
+        {
+          "w": "the",
+          "s": 727,
+          "e": 731
+        },
+        {
+          "w": "pace",
+          "s": 731,
+          "e": 738
+        },
+        {
+          "w": "is",
+          "s": 738,
+          "e": 742
+        },
+        {
+          "w": "too",
+          "s": 742,
+          "e": 746
+        },
+        {
+          "w": "fast.",
+          "s": 746,
+          "e": 754
+        },
+        {
+          "w": "This",
+          "s": 761,
+          "e": 777
+        },
+        {
+          "w": "was",
+          "s": 777,
+          "e": 781
+        },
+        {
+          "w": "the",
+          "s": 781,
+          "e": 784
+        },
+        {
+          "w": "year",
+          "s": 784,
+          "e": 788
+        },
+        {
+          "w": "AI",
+          "s": 788,
+          "e": 796
+        },
+        {
+          "w": "went",
+          "s": 796,
+          "e": 802
+        },
+        {
+          "w": "from",
+          "s": 802,
+          "e": 807
+        },
+        {
+          "w": "chatting",
+          "s": 807,
+          "e": 817
+        },
+        {
+          "w": "to",
+          "s": 817,
+          "e": 823
+        },
+        {
+          "w": "acting.",
+          "s": 823,
+          "e": 830
         }
       ]
     },
     {
       "paragraph": 2,
-      "chapterId": "02-main-point",
-      "startFrame": 210,
-      "durationInFrames": 281,
+      "chapterId": "02-frontier-race",
+      "startFrame": 904,
+      "durationInFrames": 982,
       "leadFrames": 15,
-      "voiceFrames": 257,
-      "audioFile": "voiceover/002.here-is-the.mp3",
+      "voiceFrames": 958,
+      "audioFile": "voiceover/002.start-with-the.mp3",
       "timingSource": "whisper",
-      "text": "Here is the main point. Split your script into one paragraph per blank line so each paragraph maps to one voiceover clip and one Whisper timing sidecar.",
+      "text": "Start with the models. OpenAI's GPT-6 Astra landed in September with a ninety-eight percent score on its hardest math benchmark and a perfect score on one cybersecurity test. Google answered with the Gemini 4 family, Argon, Carbon, Hydrogen, Neon, and Helium, plus a dedicated cyber model called Titanium. Anthropic shipped Claude Fable 5.2 and Claude Mythos 5.2 in November. Both run on the same underlying model, but Mythos is reserved for vetted security and biology labs. OpenAI did not slow down either, shipping Sol, Terra, and a December Astra update.",
       "words": [
         {
-          "w": "Here",
+          "w": "Start",
           "s": 15,
-          "e": 25
+          "e": 24
         },
         {
-          "w": "is",
-          "s": 25,
-          "e": 29
+          "w": "with",
+          "s": 24,
+          "e": 30
         },
         {
           "w": "the",
-          "s": 29,
-          "e": 32
+          "s": 30,
+          "e": 34
         },
         {
-          "w": "main",
-          "s": 32,
-          "e": 37
+          "w": "models.",
+          "s": 34,
+          "e": 41
         },
         {
-          "w": "point.",
-          "s": 37,
-          "e": 44
+          "w": "OpenAI's",
+          "s": 70,
+          "e": 86
         },
         {
-          "w": "Split",
-          "s": 52,
-          "e": 66
-        },
-        {
-          "w": "your",
-          "s": 66,
-          "e": 72
-        },
-        {
-          "w": "script",
-          "s": 72,
-          "e": 82
-        },
-        {
-          "w": "into",
-          "s": 82,
-          "e": 88
-        },
-        {
-          "w": "one",
-          "s": 88,
-          "e": 95
-        },
-        {
-          "w": "paragraph",
-          "s": 95,
+          "w": "GPT-6",
+          "s": 86,
           "e": 109
         },
         {
-          "w": "per",
+          "w": "Astra",
           "s": 109,
-          "e": 118
+          "e": 119
         },
         {
-          "w": "blank",
-          "s": 118,
-          "e": 125
+          "w": "landed",
+          "s": 119,
+          "e": 131
         },
         {
-          "w": "line",
-          "s": 125,
-          "e": 134
+          "w": "in",
+          "s": 131,
+          "e": 138
         },
         {
-          "w": "so",
+          "w": "September",
           "s": 138,
-          "e": 143
+          "e": 147
         },
         {
-          "w": "each",
-          "s": 143,
-          "e": 149
+          "w": "with",
+          "s": 147,
+          "e": 157
         },
         {
-          "w": "paragraph",
-          "s": 149,
-          "e": 162
+          "w": "a",
+          "s": 157,
+          "e": 160
         },
         {
-          "w": "maps",
-          "s": 162,
-          "e": 173
+          "w": "ninety-eight",
+          "s": 160,
+          "e": 169
         },
         {
-          "w": "to",
-          "s": 173,
-          "e": 181
+          "w": "percent",
+          "s": 169,
+          "e": 178
         },
         {
-          "w": "one",
-          "s": 181,
-          "e": 188
+          "w": "score",
+          "s": 178,
+          "e": 190
         },
         {
-          "w": "voiceover",
-          "s": 188,
-          "e": 202
+          "w": "on",
+          "s": 190,
+          "e": 197
         },
         {
-          "w": "clip",
-          "s": 202,
-          "e": 209
+          "w": "its",
+          "s": 197,
+          "e": 201
+        },
+        {
+          "w": "hardest",
+          "s": 201,
+          "e": 210
+        },
+        {
+          "w": "math",
+          "s": 210,
+          "e": 218
+        },
+        {
+          "w": "benchmark",
+          "s": 218,
+          "e": 228
         },
         {
           "w": "and",
-          "s": 209,
-          "e": 222
+          "s": 228,
+          "e": 245
+        },
+        {
+          "w": "a",
+          "s": 245,
+          "e": 250
+        },
+        {
+          "w": "perfect",
+          "s": 250,
+          "e": 258
+        },
+        {
+          "w": "score",
+          "s": 258,
+          "e": 268
+        },
+        {
+          "w": "on",
+          "s": 268,
+          "e": 275
         },
         {
           "w": "one",
-          "s": 222,
-          "e": 229
+          "s": 275,
+          "e": 280
         },
         {
-          "w": "Whisper",
-          "s": 229,
-          "e": 238
+          "w": "cybersecurity",
+          "s": 280,
+          "e": 292
         },
         {
-          "w": "timing",
-          "s": 238,
-          "e": 248
+          "w": "test.",
+          "s": 292,
+          "e": 308
         },
         {
-          "w": "sidecar.",
-          "s": 248,
-          "e": 263
+          "w": "Google",
+          "s": 319,
+          "e": 335
+        },
+        {
+          "w": "answered",
+          "s": 335,
+          "e": 346
+        },
+        {
+          "w": "with",
+          "s": 346,
+          "e": 351
+        },
+        {
+          "w": "the",
+          "s": 351,
+          "e": 354
+        },
+        {
+          "w": "Gemini",
+          "s": 354,
+          "e": 362
+        },
+        {
+          "w": "4",
+          "s": 362,
+          "e": 368
+        },
+        {
+          "w": "family,",
+          "s": 368,
+          "e": 380
+        },
+        {
+          "w": "Argon,",
+          "s": 386,
+          "e": 399
+        },
+        {
+          "w": "Carbon,",
+          "s": 401,
+          "e": 410
+        },
+        {
+          "w": "Hydrogen,",
+          "s": 416,
+          "e": 426
+        },
+        {
+          "w": "Neon,",
+          "s": 434,
+          "e": 441
+        },
+        {
+          "w": "and",
+          "s": 444,
+          "e": 450
+        },
+        {
+          "w": "Helium,",
+          "s": 450,
+          "e": 458
+        },
+        {
+          "w": "plus",
+          "s": 463,
+          "e": 475
+        },
+        {
+          "w": "a",
+          "s": 475,
+          "e": 479
+        },
+        {
+          "w": "dedicated",
+          "s": 479,
+          "e": 488
+        },
+        {
+          "w": "cyber",
+          "s": 488,
+          "e": 500
+        },
+        {
+          "w": "model",
+          "s": 500,
+          "e": 507
+        },
+        {
+          "w": "called",
+          "s": 507,
+          "e": 516
+        },
+        {
+          "w": "Titanium.",
+          "s": 516,
+          "e": 526
+        },
+        {
+          "w": "Anthropic",
+          "s": 555,
+          "e": 571
+        },
+        {
+          "w": "shipped",
+          "s": 571,
+          "e": 581
+        },
+        {
+          "w": "Claude",
+          "s": 581,
+          "e": 598
+        },
+        {
+          "w": "Fable",
+          "s": 598,
+          "e": 611
+        },
+        {
+          "w": "5.2",
+          "s": 611,
+          "e": 617
+        },
+        {
+          "w": "and",
+          "s": 617,
+          "e": 622
+        },
+        {
+          "w": "Claude",
+          "s": 622,
+          "e": 636
+        },
+        {
+          "w": "Mythos",
+          "s": 636,
+          "e": 649
+        },
+        {
+          "w": "5.2",
+          "s": 649,
+          "e": 654
+        },
+        {
+          "w": "in",
+          "s": 654,
+          "e": 659
+        },
+        {
+          "w": "November.",
+          "s": 659,
+          "e": 665
+        },
+        {
+          "w": "Both",
+          "s": 680,
+          "e": 696
+        },
+        {
+          "w": "run",
+          "s": 696,
+          "e": 703
+        },
+        {
+          "w": "on",
+          "s": 703,
+          "e": 707
+        },
+        {
+          "w": "the",
+          "s": 707,
+          "e": 709
+        },
+        {
+          "w": "same",
+          "s": 709,
+          "e": 716
+        },
+        {
+          "w": "underlying",
+          "s": 716,
+          "e": 728
+        },
+        {
+          "w": "model,",
+          "s": 728,
+          "e": 740
+        },
+        {
+          "w": "but",
+          "s": 742,
+          "e": 747
+        },
+        {
+          "w": "Mythos",
+          "s": 747,
+          "e": 756
+        },
+        {
+          "w": "is",
+          "s": 756,
+          "e": 761
+        },
+        {
+          "w": "reserved",
+          "s": 761,
+          "e": 769
+        },
+        {
+          "w": "for",
+          "s": 769,
+          "e": 776
+        },
+        {
+          "w": "vetted",
+          "s": 776,
+          "e": 784
+        },
+        {
+          "w": "security",
+          "s": 784,
+          "e": 791
+        },
+        {
+          "w": "and",
+          "s": 791,
+          "e": 801
+        },
+        {
+          "w": "biology",
+          "s": 801,
+          "e": 809
+        },
+        {
+          "w": "labs.",
+          "s": 809,
+          "e": 821
+        },
+        {
+          "w": "OpenAI",
+          "s": 838,
+          "e": 854
+        },
+        {
+          "w": "did",
+          "s": 854,
+          "e": 861
+        },
+        {
+          "w": "not",
+          "s": 861,
+          "e": 866
+        },
+        {
+          "w": "slow",
+          "s": 866,
+          "e": 871
+        },
+        {
+          "w": "down",
+          "s": 871,
+          "e": 877
+        },
+        {
+          "w": "either,",
+          "s": 877,
+          "e": 884
+        },
+        {
+          "w": "shipping",
+          "s": 889,
+          "e": 895
+        },
+        {
+          "w": "Sol,",
+          "s": 895,
+          "e": 904
+        },
+        {
+          "w": "Terra,",
+          "s": 910,
+          "e": 918
+        },
+        {
+          "w": "and",
+          "s": 922,
+          "e": 926
+        },
+        {
+          "w": "a",
+          "s": 926,
+          "e": 928
+        },
+        {
+          "w": "December",
+          "s": 928,
+          "e": 934
+        },
+        {
+          "w": "Astra",
+          "s": 934,
+          "e": 946
+        },
+        {
+          "w": "update.",
+          "s": 946,
+          "e": 957
         }
       ]
     },
     {
       "paragraph": 3,
-      "chapterId": "03-outro",
-      "startFrame": 509,
-      "durationInFrames": 225,
+      "chapterId": "02-frontier-race",
+      "startFrame": 1886,
+      "durationInFrames": 921,
       "leadFrames": 15,
-      "voiceFrames": 201,
-      "audioFile": "voiceover/003.if-this-helped.mp3",
+      "voiceFrames": 897,
+      "audioFile": "voiceover/003.capability-jumped-from.mp3",
       "timingSource": "whisper",
-      "text": "If this helped, hit like, subscribe to Spokio Studio, and drop a comment below. Thanks for watching, and see you in the next one.",
+      "text": "Capability jumped from answering questions to finishing work. GPT-6.3 Astra leads OpenAI's coding, design, and legal benchmarks. Claude Fable 5.2 helped engineers complete difficult software migrations, designed three working electronic devices from scratch, and formalized the proof of Fermat's Last Theorem in thirty hours. Google's Gemini 4 models target long running engineering and scientific tasks, while Gemini Robotics 2.5 brings whole body control to robots. The agentic era is not a slogan. It is a product roadmap.",
       "words": [
         {
-          "w": "If",
+          "w": "Capability",
           "s": 15,
-          "e": 23
+          "e": 32
         },
         {
-          "w": "this",
+          "w": "jumped",
+          "s": 32,
+          "e": 42
+        },
+        {
+          "w": "from",
+          "s": 42,
+          "e": 49
+        },
+        {
+          "w": "answering",
+          "s": 49,
+          "e": 59
+        },
+        {
+          "w": "questions",
+          "s": 59,
+          "e": 70
+        },
+        {
+          "w": "to",
+          "s": 70,
+          "e": 82
+        },
+        {
+          "w": "finishing",
+          "s": 82,
+          "e": 90
+        },
+        {
+          "w": "work.",
+          "s": 90,
+          "e": 100
+        },
+        {
+          "w": "GPT-6.3",
+          "s": 113,
+          "e": 159
+        },
+        {
+          "w": "Astra",
+          "s": 159,
+          "e": 170
+        },
+        {
+          "w": "leads",
+          "s": 170,
+          "e": 179
+        },
+        {
+          "w": "OpenAI's",
+          "s": 179,
+          "e": 199
+        },
+        {
+          "w": "coding,",
+          "s": 199,
+          "e": 209
+        },
+        {
+          "w": "design,",
+          "s": 214,
+          "e": 224
+        },
+        {
+          "w": "and",
+          "s": 227,
+          "e": 234
+        },
+        {
+          "w": "legal",
+          "s": 234,
+          "e": 238
+        },
+        {
+          "w": "benchmarks.",
+          "s": 238,
+          "e": 251
+        },
+        {
+          "w": "Claude",
+          "s": 269,
+          "e": 278
+        },
+        {
+          "w": "Fable",
+          "s": 278,
+          "e": 300
+        },
+        {
+          "w": "5.2",
+          "s": 300,
+          "e": 308
+        },
+        {
+          "w": "helped",
+          "s": 308,
+          "e": 317
+        },
+        {
+          "w": "engineers",
+          "s": 317,
+          "e": 330
+        },
+        {
+          "w": "complete",
+          "s": 330,
+          "e": 341
+        },
+        {
+          "w": "difficult",
+          "s": 341,
+          "e": 352
+        },
+        {
+          "w": "software",
+          "s": 352,
+          "e": 366
+        },
+        {
+          "w": "migrations,",
+          "s": 366,
+          "e": 384
+        },
+        {
+          "w": "designed",
+          "s": 391,
+          "e": 400
+        },
+        {
+          "w": "three",
+          "s": 400,
+          "e": 408
+        },
+        {
+          "w": "working",
+          "s": 408,
+          "e": 419
+        },
+        {
+          "w": "electronic",
+          "s": 419,
+          "e": 428
+        },
+        {
+          "w": "devices",
+          "s": 428,
+          "e": 443
+        },
+        {
+          "w": "from",
+          "s": 443,
+          "e": 452
+        },
+        {
+          "w": "scratch,",
+          "s": 452,
+          "e": 461
+        },
+        {
+          "w": "and",
+          "s": 467,
+          "e": 477
+        },
+        {
+          "w": "formalized",
+          "s": 477,
+          "e": 494
+        },
+        {
+          "w": "the",
+          "s": 494,
+          "e": 497
+        },
+        {
+          "w": "proof",
+          "s": 497,
+          "e": 503
+        },
+        {
+          "w": "of",
+          "s": 503,
+          "e": 511
+        },
+        {
+          "w": "Fermat's",
+          "s": 511,
+          "e": 521
+        },
+        {
+          "w": "Last",
+          "s": 521,
+          "e": 527
+        },
+        {
+          "w": "Theorem",
+          "s": 527,
+          "e": 537
+        },
+        {
+          "w": "in",
+          "s": 537,
+          "e": 543
+        },
+        {
+          "w": "thirty",
+          "s": 543,
+          "e": 548
+        },
+        {
+          "w": "hours.",
+          "s": 548,
+          "e": 557
+        },
+        {
+          "w": "Google's",
+          "s": 574,
+          "e": 586
+        },
+        {
+          "w": "Gemini",
+          "s": 586,
+          "e": 595
+        },
+        {
+          "w": "4",
+          "s": 595,
+          "e": 599
+        },
+        {
+          "w": "models",
+          "s": 599,
+          "e": 610
+        },
+        {
+          "w": "target",
+          "s": 610,
+          "e": 621
+        },
+        {
+          "w": "long",
+          "s": 621,
+          "e": 631
+        },
+        {
+          "w": "running",
+          "s": 631,
+          "e": 640
+        },
+        {
+          "w": "engineering",
+          "s": 640,
+          "e": 649
+        },
+        {
+          "w": "and",
+          "s": 649,
+          "e": 659
+        },
+        {
+          "w": "scientific",
+          "s": 659,
+          "e": 669
+        },
+        {
+          "w": "tasks,",
+          "s": 669,
+          "e": 682
+        },
+        {
+          "w": "while",
+          "s": 689,
+          "e": 698
+        },
+        {
+          "w": "Gemini",
+          "s": 698,
+          "e": 709
+        },
+        {
+          "w": "Robotics",
+          "s": 709,
+          "e": 723
+        },
+        {
+          "w": "2.5",
+          "s": 723,
+          "e": 740
+        },
+        {
+          "w": "brings",
+          "s": 740,
+          "e": 749
+        },
+        {
+          "w": "whole",
+          "s": 749,
+          "e": 757
+        },
+        {
+          "w": "body",
+          "s": 757,
+          "e": 763
+        },
+        {
+          "w": "control",
+          "s": 763,
+          "e": 772
+        },
+        {
+          "w": "to",
+          "s": 772,
+          "e": 779
+        },
+        {
+          "w": "robots.",
+          "s": 779,
+          "e": 787
+        },
+        {
+          "w": "The",
+          "s": 809,
+          "e": 827
+        },
+        {
+          "w": "agentic",
+          "s": 827,
+          "e": 838
+        },
+        {
+          "w": "era",
+          "s": 838,
+          "e": 844
+        },
+        {
+          "w": "is",
+          "s": 844,
+          "e": 850
+        },
+        {
+          "w": "not",
+          "s": 850,
+          "e": 855
+        },
+        {
+          "w": "a",
+          "s": 855,
+          "e": 859
+        },
+        {
+          "w": "slogan.",
+          "s": 859,
+          "e": 866
+        },
+        {
+          "w": "It",
+          "s": 868,
+          "e": 877
+        },
+        {
+          "w": "is",
+          "s": 877,
+          "e": 880
+        },
+        {
+          "w": "a",
+          "s": 880,
+          "e": 882
+        },
+        {
+          "w": "product",
+          "s": 882,
+          "e": 889
+        },
+        {
+          "w": "roadmap.",
+          "s": 889,
+          "e": 897
+        }
+      ]
+    },
+    {
+      "paragraph": 4,
+      "chapterId": "02-frontier-race",
+      "startFrame": 2807,
+      "durationInFrames": 779,
+      "leadFrames": 15,
+      "voiceFrames": 755,
+      "audioFile": "voiceover/004.at-the-same.mp3",
+      "timingSource": "whisper",
+      "text": "At the same time, the price of frontier intelligence collapsed. GPT-6.1 Sol approached Astra on agentic coding and professional work at one fifth of the price. GPT-6.1 Terra cut prices again and ran over three times faster. Google open sourced Gemma 4 under a permissive license. China pushed hard too, with open weight models now only three to six months behind American frontier systems, and its factories building about eighty percent of the world's humanoid robots.",
+      "words": [
+        {
+          "w": "At",
+          "s": 15,
+          "e": 22
+        },
+        {
+          "w": "the",
+          "s": 22,
+          "e": 24
+        },
+        {
+          "w": "same",
           "s": 23,
-          "e": 28
+          "e": 29
         },
         {
-          "w": "helped,",
-          "s": 28,
-          "e": 37
+          "w": "time,",
+          "s": 29,
+          "e": 39
         },
         {
-          "w": "hit",
+          "w": "the",
           "s": 41,
+          "e": 43
+        },
+        {
+          "w": "price",
+          "s": 43,
+          "e": 50
+        },
+        {
+          "w": "of",
+          "s": 50,
           "e": 55
         },
         {
-          "w": "like,",
+          "w": "frontier",
           "s": 55,
           "e": 62
         },
         {
-          "w": "subscribe",
-          "s": 67,
-          "e": 78
+          "w": "intelligence",
+          "s": 62,
+          "e": 74
         },
         {
-          "w": "to",
-          "s": 78,
-          "e": 85
+          "w": "collapsed.",
+          "s": 74,
+          "e": 89
         },
         {
-          "w": "Spokio",
-          "s": 85,
-          "e": 95
-        },
-        {
-          "w": "Studio,",
-          "s": 95,
-          "e": 100
-        },
-        {
-          "w": "and",
-          "s": 109,
-          "e": 118
-        },
-        {
-          "w": "drop",
-          "s": 118,
-          "e": 123
-        },
-        {
-          "w": "a",
-          "s": 123,
-          "e": 126
-        },
-        {
-          "w": "comment",
-          "s": 126,
-          "e": 132
-        },
-        {
-          "w": "below.",
-          "s": 132,
+          "w": "GPT-6.1",
+          "s": 112,
           "e": 139
         },
         {
-          "w": "Thanks",
-          "s": 151,
-          "e": 161
+          "w": "Sol",
+          "s": 139,
+          "e": 155
         },
         {
-          "w": "for",
-          "s": 161,
-          "e": 164
+          "w": "approached",
+          "s": 155,
+          "e": 165
         },
         {
-          "w": "watching,",
-          "s": 164,
-          "e": 173
+          "w": "Astra",
+          "s": 165,
+          "e": 179
+        },
+        {
+          "w": "on",
+          "s": 179,
+          "e": 185
+        },
+        {
+          "w": "agentic",
+          "s": 185,
+          "e": 199
+        },
+        {
+          "w": "coding",
+          "s": 199,
+          "e": 206
         },
         {
           "w": "and",
-          "s": 177,
-          "e": 186
+          "s": 206,
+          "e": 215
         },
         {
-          "w": "see",
-          "s": 186,
+          "w": "professional",
+          "s": 215,
+          "e": 223
+        },
+        {
+          "w": "work",
+          "s": 223,
+          "e": 236
+        },
+        {
+          "w": "at",
+          "s": 236,
+          "e": 243
+        },
+        {
+          "w": "one",
+          "s": 243,
+          "e": 248
+        },
+        {
+          "w": "fifth",
+          "s": 248,
+          "e": 257
+        },
+        {
+          "w": "of",
+          "s": 257,
+          "e": 260
+        },
+        {
+          "w": "the",
+          "s": 260,
+          "e": 262
+        },
+        {
+          "w": "price.",
+          "s": 262,
+          "e": 271
+        },
+        {
+          "w": "GPT-6.1",
+          "s": 289,
+          "e": 320
+        },
+        {
+          "w": "Terra",
+          "s": 320,
+          "e": 331
+        },
+        {
+          "w": "cut",
+          "s": 331,
+          "e": 340
+        },
+        {
+          "w": "prices",
+          "s": 340,
+          "e": 349
+        },
+        {
+          "w": "again",
+          "s": 349,
+          "e": 358
+        },
+        {
+          "w": "and",
+          "s": 358,
+          "e": 368
+        },
+        {
+          "w": "ran",
+          "s": 368,
+          "e": 373
+        },
+        {
+          "w": "over",
+          "s": 373,
+          "e": 379
+        },
+        {
+          "w": "three",
+          "s": 379,
+          "e": 385
+        },
+        {
+          "w": "times",
+          "s": 385,
+          "e": 392
+        },
+        {
+          "w": "faster.",
+          "s": 392,
+          "e": 406
+        },
+        {
+          "w": "Google",
+          "s": 414,
+          "e": 431
+        },
+        {
+          "w": "open",
+          "s": 431,
+          "e": 440
+        },
+        {
+          "w": "sourced",
+          "s": 440,
+          "e": 451
+        },
+        {
+          "w": "Gemma",
+          "s": 451,
+          "e": 459
+        },
+        {
+          "w": "4",
+          "s": 459,
+          "e": 461
+        },
+        {
+          "w": "under",
+          "s": 461,
+          "e": 472
+        },
+        {
+          "w": "a",
+          "s": 472,
+          "e": 476
+        },
+        {
+          "w": "permissive",
+          "s": 476,
+          "e": 487
+        },
+        {
+          "w": "license.",
+          "s": 487,
+          "e": 494
+        },
+        {
+          "w": "China",
+          "s": 509,
+          "e": 520
+        },
+        {
+          "w": "pushed",
+          "s": 520,
+          "e": 525
+        },
+        {
+          "w": "hard",
+          "s": 525,
+          "e": 533
+        },
+        {
+          "w": "too,",
+          "s": 533,
+          "e": 541
+        },
+        {
+          "w": "with",
+          "s": 544,
+          "e": 549
+        },
+        {
+          "w": "open",
+          "s": 549,
+          "e": 556
+        },
+        {
+          "w": "weight",
+          "s": 556,
+          "e": 561
+        },
+        {
+          "w": "models",
+          "s": 561,
+          "e": 571
+        },
+        {
+          "w": "now",
+          "s": 571,
+          "e": 577
+        },
+        {
+          "w": "only",
+          "s": 577,
+          "e": 583
+        },
+        {
+          "w": "three",
+          "s": 583,
+          "e": 590
+        },
+        {
+          "w": "to",
+          "s": 590,
+          "e": 595
+        },
+        {
+          "w": "six",
+          "s": 595,
+          "e": 599
+        },
+        {
+          "w": "months",
+          "s": 599,
+          "e": 607
+        },
+        {
+          "w": "behind",
+          "s": 607,
+          "e": 615
+        },
+        {
+          "w": "American",
+          "s": 615,
+          "e": 623
+        },
+        {
+          "w": "frontier",
+          "s": 623,
+          "e": 635
+        },
+        {
+          "w": "systems,",
+          "s": 635,
+          "e": 649
+        },
+        {
+          "w": "and",
+          "s": 649,
+          "e": 663
+        },
+        {
+          "w": "its",
+          "s": 663,
+          "e": 668
+        },
+        {
+          "w": "factories",
+          "s": 668,
+          "e": 681
+        },
+        {
+          "w": "building",
+          "s": 681,
+          "e": 690
+        },
+        {
+          "w": "about",
+          "s": 690,
+          "e": 698
+        },
+        {
+          "w": "eighty",
+          "s": 698,
+          "e": 705
+        },
+        {
+          "w": "percent",
+          "s": 705,
+          "e": 712
+        },
+        {
+          "w": "of",
+          "s": 712,
+          "e": 719
+        },
+        {
+          "w": "the",
+          "s": 719,
+          "e": 722
+        },
+        {
+          "w": "world's",
+          "s": 722,
+          "e": 733
+        },
+        {
+          "w": "humanoid",
+          "s": 733,
+          "e": 743
+        },
+        {
+          "w": "robots.",
+          "s": 743,
+          "e": 752
+        }
+      ]
+    },
+    {
+      "paragraph": 5,
+      "chapterId": "03-science-self-improvement",
+      "startFrame": 3604,
+      "durationInFrames": 910,
+      "leadFrames": 15,
+      "voiceFrames": 886,
+      "audioFile": "voiceover/005.the-biggest-claims.mp3",
+      "timingSource": "whisper",
+      "text": "The biggest claims were in mathematics. In September, OpenAI said an internal system had solved Navier Stokes, one of the seven Millennium Prize Problems, with a proof checked in Lean. Two mathematicians who had collaborated with OpenAI argued the models built on their work without credit, and a priority fight followed. November brought another claim: an Anthropic employee said Claude had found a proof of the Riemann hypothesis. Twenty-eight Fields Medalists had already warned that treating unsolved problems as benchmarks risks a severe misalignment with mathematics itself.",
+      "words": [
+        {
+          "w": "The",
+          "s": 15,
+          "e": 22
+        },
+        {
+          "w": "biggest",
+          "s": 22,
+          "e": 28
+        },
+        {
+          "w": "claims",
+          "s": 28,
+          "e": 40
+        },
+        {
+          "w": "were",
+          "s": 40,
+          "e": 48
+        },
+        {
+          "w": "in",
+          "s": 48,
+          "e": 53
+        },
+        {
+          "w": "mathematics.",
+          "s": 53,
+          "e": 62
+        },
+        {
+          "w": "In",
+          "s": 80,
+          "e": 95
+        },
+        {
+          "w": "September,",
+          "s": 95,
+          "e": 107
+        },
+        {
+          "w": "OpenAI",
+          "s": 114,
+          "e": 131
+        },
+        {
+          "w": "said",
+          "s": 131,
+          "e": 141
+        },
+        {
+          "w": "an",
+          "s": 141,
+          "e": 146
+        },
+        {
+          "w": "internal",
+          "s": 146,
+          "e": 153
+        },
+        {
+          "w": "system",
+          "s": 153,
+          "e": 166
+        },
+        {
+          "w": "had",
+          "s": 166,
+          "e": 173
+        },
+        {
+          "w": "solved",
+          "s": 173,
+          "e": 183
+        },
+        {
+          "w": "Navier",
+          "s": 183,
+          "e": 193
+        },
+        {
+          "w": "Stokes,",
+          "s": 193,
+          "e": 203
+        },
+        {
+          "w": "one",
+          "s": 209,
+          "e": 219
+        },
+        {
+          "w": "of",
+          "s": 219,
+          "e": 223
+        },
+        {
+          "w": "the",
+          "s": 223,
+          "e": 225
+        },
+        {
+          "w": "seven",
+          "s": 224,
+          "e": 232
+        },
+        {
+          "w": "Millennium",
+          "s": 232,
+          "e": 245
+        },
+        {
+          "w": "Prize",
+          "s": 245,
+          "e": 250
+        },
+        {
+          "w": "Problems,",
+          "s": 250,
+          "e": 264
+        },
+        {
+          "w": "with",
+          "s": 271,
+          "e": 280
+        },
+        {
+          "w": "a",
+          "s": 280,
+          "e": 282
+        },
+        {
+          "w": "proof",
+          "s": 281,
+          "e": 288
+        },
+        {
+          "w": "checked",
+          "s": 288,
+          "e": 295
+        },
+        {
+          "w": "in",
+          "s": 295,
+          "e": 301
+        },
+        {
+          "w": "Lean.",
+          "s": 301,
+          "e": 306
+        },
+        {
+          "w": "Two",
+          "s": 331,
+          "e": 336
+        },
+        {
+          "w": "mathematicians",
+          "s": 336,
+          "e": 358
+        },
+        {
+          "w": "who",
+          "s": 358,
+          "e": 362
+        },
+        {
+          "w": "had",
+          "s": 362,
+          "e": 365
+        },
+        {
+          "w": "collaborated",
+          "s": 365,
+          "e": 376
+        },
+        {
+          "w": "with",
+          "s": 376,
+          "e": 385
+        },
+        {
+          "w": "OpenAI",
+          "s": 385,
+          "e": 398
+        },
+        {
+          "w": "argued",
+          "s": 398,
+          "e": 412
+        },
+        {
+          "w": "the",
+          "s": 412,
+          "e": 419
+        },
+        {
+          "w": "models",
+          "s": 419,
+          "e": 427
+        },
+        {
+          "w": "built",
+          "s": 427,
+          "e": 434
+        },
+        {
+          "w": "on",
+          "s": 434,
+          "e": 439
+        },
+        {
+          "w": "their",
+          "s": 439,
+          "e": 442
+        },
+        {
+          "w": "work",
+          "s": 442,
+          "e": 450
+        },
+        {
+          "w": "without",
+          "s": 450,
+          "e": 455
+        },
+        {
+          "w": "credit,",
+          "s": 455,
+          "e": 467
+        },
+        {
+          "w": "and",
+          "s": 470,
+          "e": 478
+        },
+        {
+          "w": "a",
+          "s": 478,
+          "e": 481
+        },
+        {
+          "w": "priority",
+          "s": 481,
+          "e": 490
+        },
+        {
+          "w": "fight",
+          "s": 490,
+          "e": 497
+        },
+        {
+          "w": "followed.",
+          "s": 497,
+          "e": 509
+        },
+        {
+          "w": "November",
+          "s": 524,
+          "e": 539
+        },
+        {
+          "w": "brought",
+          "s": 539,
+          "e": 545
+        },
+        {
+          "w": "another",
+          "s": 545,
+          "e": 553
+        },
+        {
+          "w": "claim:",
+          "s": 553,
+          "e": 565
+        },
+        {
+          "w": "an",
+          "s": 567,
+          "e": 572
+        },
+        {
+          "w": "Anthropic",
+          "s": 572,
+          "e": 584
+        },
+        {
+          "w": "employee",
+          "s": 584,
+          "e": 592
+        },
+        {
+          "w": "said",
+          "s": 592,
+          "e": 602
+        },
+        {
+          "w": "Claude",
+          "s": 602,
+          "e": 613
+        },
+        {
+          "w": "had",
+          "s": 613,
+          "e": 616
+        },
+        {
+          "w": "found",
+          "s": 616,
+          "e": 622
+        },
+        {
+          "w": "a",
+          "s": 622,
+          "e": 626
+        },
+        {
+          "w": "proof",
+          "s": 626,
+          "e": 633
+        },
+        {
+          "w": "of",
+          "s": 633,
+          "e": 640
+        },
+        {
+          "w": "the",
+          "s": 640,
+          "e": 643
+        },
+        {
+          "w": "Riemann",
+          "s": 643,
+          "e": 650
+        },
+        {
+          "w": "hypothesis.",
+          "s": 650,
+          "e": 659
+        },
+        {
+          "w": "Twenty-eight",
+          "s": 683,
+          "e": 696
+        },
+        {
+          "w": "Fields",
+          "s": 696,
+          "e": 707
+        },
+        {
+          "w": "Medalists",
+          "s": 707,
+          "e": 722
+        },
+        {
+          "w": "had",
+          "s": 722,
+          "e": 728
+        },
+        {
+          "w": "already",
+          "s": 728,
+          "e": 736
+        },
+        {
+          "w": "warned",
+          "s": 736,
+          "e": 746
+        },
+        {
+          "w": "that",
+          "s": 746,
+          "e": 753
+        },
+        {
+          "w": "treating",
+          "s": 753,
+          "e": 760
+        },
+        {
+          "w": "unsolved",
+          "s": 760,
+          "e": 775
+        },
+        {
+          "w": "problems",
+          "s": 775,
+          "e": 787
+        },
+        {
+          "w": "as",
+          "s": 787,
+          "e": 794
+        },
+        {
+          "w": "benchmarks",
+          "s": 794,
+          "e": 803
+        },
+        {
+          "w": "risks",
+          "s": 803,
+          "e": 819
+        },
+        {
+          "w": "a",
+          "s": 819,
+          "e": 826
+        },
+        {
+          "w": "severe",
+          "s": 826,
+          "e": 833
+        },
+        {
+          "w": "misalignment",
+          "s": 833,
+          "e": 851
+        },
+        {
+          "w": "with",
+          "s": 851,
+          "e": 858
+        },
+        {
+          "w": "mathematics",
+          "s": 858,
+          "e": 871
+        },
+        {
+          "w": "itself.",
+          "s": 871,
+          "e": 880
+        }
+      ]
+    },
+    {
+      "paragraph": 6,
+      "chapterId": "03-science-self-improvement",
+      "startFrame": 4514,
+      "durationInFrames": 771,
+      "leadFrames": 15,
+      "voiceFrames": 747,
+      "audioFile": "voiceover/006.but-the-stranger.mp3",
+      "timingSource": "whisper",
+      "text": "But the stranger story is who is doing the work. In June, the Anthropic Institute reported that Claude had written more than eighty percent of the company's code, and that its engineers now ship eight times as much code per quarter as their historical average. In November, the independent evaluator M E T R found Anthropic's models improving on well specified tasks at roughly twice the earlier rate. More than a thousand industry insiders had already signed an open letter called Pacing the Frontier.",
+      "words": [
+        {
+          "w": "But",
+          "s": 15,
+          "e": 23
+        },
+        {
+          "w": "the",
+          "s": 23,
+          "e": 26
+        },
+        {
+          "w": "stranger",
+          "s": 26,
+          "e": 36
+        },
+        {
+          "w": "story",
+          "s": 36,
+          "e": 42
+        },
+        {
+          "w": "is",
+          "s": 42,
+          "e": 55
+        },
+        {
+          "w": "who",
+          "s": 59,
+          "e": 67
+        },
+        {
+          "w": "is",
+          "s": 67,
+          "e": 71
+        },
+        {
+          "w": "doing",
+          "s": 71,
+          "e": 77
+        },
+        {
+          "w": "the",
+          "s": 77,
+          "e": 82
+        },
+        {
+          "w": "work.",
+          "s": 82,
+          "e": 88
+        },
+        {
+          "w": "In",
+          "s": 98,
+          "e": 113
+        },
+        {
+          "w": "June,",
+          "s": 113,
+          "e": 124
+        },
+        {
+          "w": "the",
+          "s": 125,
+          "e": 128
+        },
+        {
+          "w": "Anthropic",
+          "s": 128,
+          "e": 137
+        },
+        {
+          "w": "Institute",
+          "s": 137,
+          "e": 146
+        },
+        {
+          "w": "reported",
+          "s": 146,
+          "e": 159
+        },
+        {
+          "w": "that",
+          "s": 159,
+          "e": 167
+        },
+        {
+          "w": "Claude",
+          "s": 167,
+          "e": 174
+        },
+        {
+          "w": "had",
+          "s": 174,
+          "e": 176
+        },
+        {
+          "w": "written",
+          "s": 176,
+          "e": 184
+        },
+        {
+          "w": "more",
+          "s": 184,
           "e": 189
         },
         {
-          "w": "you",
+          "w": "than",
           "s": 189,
           "e": 193
         },
         {
-          "w": "in",
+          "w": "eighty",
           "s": 193,
-          "e": 196
+          "e": 200
+        },
+        {
+          "w": "percent",
+          "s": 200,
+          "e": 207
+        },
+        {
+          "w": "of",
+          "s": 207,
+          "e": 215
         },
         {
           "w": "the",
-          "s": 196,
-          "e": 198
+          "s": 215,
+          "e": 217
         },
         {
-          "w": "next",
+          "w": "company's",
+          "s": 217,
+          "e": 229
+        },
+        {
+          "w": "code,",
+          "s": 229,
+          "e": 236
+        },
+        {
+          "w": "and",
+          "s": 239,
+          "e": 248
+        },
+        {
+          "w": "that",
+          "s": 248,
+          "e": 251
+        },
+        {
+          "w": "its",
+          "s": 251,
+          "e": 256
+        },
+        {
+          "w": "engineers",
+          "s": 256,
+          "e": 267
+        },
+        {
+          "w": "now",
+          "s": 267,
+          "e": 275
+        },
+        {
+          "w": "ship",
+          "s": 275,
+          "e": 282
+        },
+        {
+          "w": "eight",
+          "s": 282,
+          "e": 289
+        },
+        {
+          "w": "times",
+          "s": 289,
+          "e": 296
+        },
+        {
+          "w": "as",
+          "s": 296,
+          "e": 304
+        },
+        {
+          "w": "much",
+          "s": 304,
+          "e": 307
+        },
+        {
+          "w": "code",
+          "s": 307,
+          "e": 316
+        },
+        {
+          "w": "per",
+          "s": 316,
+          "e": 320
+        },
+        {
+          "w": "quarter",
+          "s": 320,
+          "e": 328
+        },
+        {
+          "w": "as",
+          "s": 328,
+          "e": 335
+        },
+        {
+          "w": "their",
+          "s": 335,
+          "e": 339
+        },
+        {
+          "w": "historical",
+          "s": 339,
+          "e": 347
+        },
+        {
+          "w": "average.",
+          "s": 347,
+          "e": 360
+        },
+        {
+          "w": "In",
+          "s": 370,
+          "e": 386
+        },
+        {
+          "w": "November,",
+          "s": 386,
+          "e": 397
+        },
+        {
+          "w": "the",
+          "s": 403,
+          "e": 407
+        },
+        {
+          "w": "independent",
+          "s": 407,
+          "e": 416
+        },
+        {
+          "w": "evaluator",
+          "s": 416,
+          "e": 440
+        },
+        {
+          "w": "M",
+          "s": 440,
+          "e": 445
+        },
+        {
+          "w": "E",
+          "s": 445,
+          "e": 451
+        },
+        {
+          "w": "T",
+          "s": 451,
+          "e": 456
+        },
+        {
+          "w": "R",
+          "s": 456,
+          "e": 461
+        },
+        {
+          "w": "found",
+          "s": 461,
+          "e": 473
+        },
+        {
+          "w": "Anthropic's",
+          "s": 473,
+          "e": 491
+        },
+        {
+          "w": "models",
+          "s": 491,
+          "e": 499
+        },
+        {
+          "w": "improving",
+          "s": 499,
+          "e": 508
+        },
+        {
+          "w": "on",
+          "s": 508,
+          "e": 520
+        },
+        {
+          "w": "well",
+          "s": 520,
+          "e": 526
+        },
+        {
+          "w": "specified",
+          "s": 526,
+          "e": 540
+        },
+        {
+          "w": "tasks",
+          "s": 540,
+          "e": 551
+        },
+        {
+          "w": "at",
+          "s": 551,
+          "e": 567
+        },
+        {
+          "w": "roughly",
+          "s": 567,
+          "e": 572
+        },
+        {
+          "w": "twice",
+          "s": 572,
+          "e": 581
+        },
+        {
+          "w": "the",
+          "s": 581,
+          "e": 589
+        },
+        {
+          "w": "earlier",
+          "s": 589,
+          "e": 595
+        },
+        {
+          "w": "rate.",
+          "s": 595,
+          "e": 605
+        },
+        {
+          "w": "More",
+          "s": 611,
+          "e": 627
+        },
+        {
+          "w": "than",
+          "s": 627,
+          "e": 632
+        },
+        {
+          "w": "a",
+          "s": 632,
+          "e": 634
+        },
+        {
+          "w": "thousand",
+          "s": 634,
+          "e": 644
+        },
+        {
+          "w": "industry",
+          "s": 644,
+          "e": 655
+        },
+        {
+          "w": "insiders",
+          "s": 655,
+          "e": 674
+        },
+        {
+          "w": "had",
+          "s": 674,
+          "e": 680
+        },
+        {
+          "w": "already",
+          "s": 680,
+          "e": 687
+        },
+        {
+          "w": "signed",
+          "s": 687,
+          "e": 696
+        },
+        {
+          "w": "an",
+          "s": 696,
+          "e": 701
+        },
+        {
+          "w": "open",
+          "s": 701,
+          "e": 707
+        },
+        {
+          "w": "letter",
+          "s": 707,
+          "e": 715
+        },
+        {
+          "w": "called",
+          "s": 715,
+          "e": 722
+        },
+        {
+          "w": "Pacing",
+          "s": 722,
+          "e": 733
+        },
+        {
+          "w": "the",
+          "s": 733,
+          "e": 737
+        },
+        {
+          "w": "Frontier.",
+          "s": 737,
+          "e": 750
+        }
+      ]
+    },
+    {
+      "paragraph": 7,
+      "chapterId": "03-science-self-improvement",
+      "startFrame": 5285,
+      "durationInFrames": 924,
+      "leadFrames": 15,
+      "voiceFrames": 900,
+      "audioFile": "voiceover/007.outside-of-math.mp3",
+      "timingSource": "whisper",
+      "text": "Outside of math, the science kept compounding. Researchers used generative models to design novel bacteriophage genomes that attacked bacteria resistant to natural viruses. Google's Alpha Fold Kinome mapped the internal wiring of cells, while Alpha Genome Atlas predicted the impact of nine billion genetic changes. In a breast cancer study with Imperial College and the N H S, AI caught twenty-five percent of interval cancers that standard mammograms missed across one hundred and twenty-five thousand women. These are the stories that rarely trend, but they may matter most.",
+      "words": [
+        {
+          "w": "Outside",
+          "s": 15,
+          "e": 28
+        },
+        {
+          "w": "of",
+          "s": 28,
+          "e": 35
+        },
+        {
+          "w": "math,",
+          "s": 35,
+          "e": 41
+        },
+        {
+          "w": "the",
+          "s": 47,
+          "e": 53
+        },
+        {
+          "w": "science",
+          "s": 53,
+          "e": 61
+        },
+        {
+          "w": "kept",
+          "s": 61,
+          "e": 68
+        },
+        {
+          "w": "compounding.",
+          "s": 68,
+          "e": 86
+        },
+        {
+          "w": "Researchers",
+          "s": 94,
+          "e": 113
+        },
+        {
+          "w": "used",
+          "s": 113,
+          "e": 129
+        },
+        {
+          "w": "generative",
+          "s": 129,
+          "e": 146
+        },
+        {
+          "w": "models",
+          "s": 146,
+          "e": 153
+        },
+        {
+          "w": "to",
+          "s": 153,
+          "e": 164
+        },
+        {
+          "w": "design",
+          "s": 164,
+          "e": 171
+        },
+        {
+          "w": "novel",
+          "s": 171,
+          "e": 183
+        },
+        {
+          "w": "bacteriophage",
+          "s": 183,
+          "e": 205
+        },
+        {
+          "w": "genomes",
+          "s": 205,
+          "e": 220
+        },
+        {
+          "w": "that",
+          "s": 220,
+          "e": 225
+        },
+        {
+          "w": "attacked",
+          "s": 225,
+          "e": 233
+        },
+        {
+          "w": "bacteria",
+          "s": 233,
+          "e": 247
+        },
+        {
+          "w": "resistant",
+          "s": 247,
+          "e": 259
+        },
+        {
+          "w": "to",
+          "s": 259,
+          "e": 268
+        },
+        {
+          "w": "natural",
+          "s": 268,
+          "e": 274
+        },
+        {
+          "w": "viruses.",
+          "s": 274,
+          "e": 289
+        },
+        {
+          "w": "Google's",
+          "s": 307,
+          "e": 326
+        },
+        {
+          "w": "Alpha",
+          "s": 326,
+          "e": 334
+        },
+        {
+          "w": "Fold",
+          "s": 334,
+          "e": 341
+        },
+        {
+          "w": "Kinome",
+          "s": 341,
+          "e": 350
+        },
+        {
+          "w": "mapped",
+          "s": 350,
+          "e": 360
+        },
+        {
+          "w": "the",
+          "s": 360,
+          "e": 366
+        },
+        {
+          "w": "internal",
+          "s": 366,
+          "e": 374
+        },
+        {
+          "w": "wiring",
+          "s": 374,
+          "e": 385
+        },
+        {
+          "w": "of",
+          "s": 385,
+          "e": 390
+        },
+        {
+          "w": "cells,",
+          "s": 390,
+          "e": 398
+        },
+        {
+          "w": "while",
+          "s": 404,
+          "e": 416
+        },
+        {
+          "w": "Alpha",
+          "s": 416,
+          "e": 423
+        },
+        {
+          "w": "Genome",
+          "s": 423,
+          "e": 432
+        },
+        {
+          "w": "Atlas",
+          "s": 432,
+          "e": 440
+        },
+        {
+          "w": "predicted",
+          "s": 440,
+          "e": 448
+        },
+        {
+          "w": "the",
+          "s": 448,
+          "e": 457
+        },
+        {
+          "w": "impact",
+          "s": 457,
+          "e": 465
+        },
+        {
+          "w": "of",
+          "s": 465,
+          "e": 473
+        },
+        {
+          "w": "nine",
+          "s": 473,
+          "e": 478
+        },
+        {
+          "w": "billion",
+          "s": 478,
+          "e": 489
+        },
+        {
+          "w": "genetic",
+          "s": 489,
+          "e": 500
+        },
+        {
+          "w": "changes.",
+          "s": 500,
+          "e": 515
+        },
+        {
+          "w": "In",
+          "s": 540,
+          "e": 547
+        },
+        {
+          "w": "a",
+          "s": 547,
+          "e": 549
+        },
+        {
+          "w": "breast",
+          "s": 549,
+          "e": 554
+        },
+        {
+          "w": "cancer",
+          "s": 554,
+          "e": 559
+        },
+        {
+          "w": "study",
+          "s": 559,
+          "e": 571
+        },
+        {
+          "w": "with",
+          "s": 571,
+          "e": 578
+        },
+        {
+          "w": "Imperial",
+          "s": 578,
+          "e": 586
+        },
+        {
+          "w": "College",
+          "s": 586,
+          "e": 599
+        },
+        {
+          "w": "and",
+          "s": 599,
+          "e": 606
+        },
+        {
+          "w": "the",
+          "s": 606,
+          "e": 609
+        },
+        {
+          "w": "N",
+          "s": 609,
+          "e": 613
+        },
+        {
+          "w": "H",
+          "s": 613,
+          "e": 617
+        },
+        {
+          "w": "S,",
+          "s": 617,
+          "e": 620
+        },
+        {
+          "w": "AI",
+          "s": 631,
+          "e": 646
+        },
+        {
+          "w": "caught",
+          "s": 646,
+          "e": 655
+        },
+        {
+          "w": "twenty-five",
+          "s": 655,
+          "e": 665
+        },
+        {
+          "w": "percent",
+          "s": 665,
+          "e": 678
+        },
+        {
+          "w": "of",
+          "s": 678,
+          "e": 685
+        },
+        {
+          "w": "interval",
+          "s": 685,
+          "e": 692
+        },
+        {
+          "w": "cancers",
+          "s": 692,
+          "e": 704
+        },
+        {
+          "w": "that",
+          "s": 704,
+          "e": 711
+        },
+        {
+          "w": "standard",
+          "s": 711,
+          "e": 721
+        },
+        {
+          "w": "mammograms",
+          "s": 721,
+          "e": 740
+        },
+        {
+          "w": "missed",
+          "s": 740,
+          "e": 746
+        },
+        {
+          "w": "across",
+          "s": 746,
+          "e": 754
+        },
+        {
+          "w": "one",
+          "s": 754,
+          "e": 756
+        },
+        {
+          "w": "hundred",
+          "s": 756,
+          "e": 769
+        },
+        {
+          "w": "and",
+          "s": 769,
+          "e": 775
+        },
+        {
+          "w": "twenty-five",
+          "s": 775,
+          "e": 779
+        },
+        {
+          "w": "thousand",
+          "s": 779,
+          "e": 794
+        },
+        {
+          "w": "women.",
+          "s": 794,
+          "e": 802
+        },
+        {
+          "w": "These",
+          "s": 822,
+          "e": 832
+        },
+        {
+          "w": "are",
+          "s": 832,
+          "e": 837
+        },
+        {
+          "w": "the",
+          "s": 837,
+          "e": 839
+        },
+        {
+          "w": "stories",
+          "s": 839,
+          "e": 849
+        },
+        {
+          "w": "that",
+          "s": 849,
+          "e": 853
+        },
+        {
+          "w": "rarely",
+          "s": 853,
+          "e": 860
+        },
+        {
+          "w": "trend,",
+          "s": 860,
+          "e": 871
+        },
+        {
+          "w": "but",
+          "s": 876,
+          "e": 883
+        },
+        {
+          "w": "they",
+          "s": 883,
+          "e": 885
+        },
+        {
+          "w": "may",
+          "s": 885,
+          "e": 890
+        },
+        {
+          "w": "matter",
+          "s": 890,
+          "e": 897
+        },
+        {
+          "w": "most.",
+          "s": 897,
+          "e": 902
+        }
+      ]
+    },
+    {
+      "paragraph": 8,
+      "chapterId": "04-cyber-shock",
+      "startFrame": 6227,
+      "durationInFrames": 880,
+      "leadFrames": 15,
+      "voiceFrames": 856,
+      "audioFile": "voiceover/008.then-there-is.mp3",
+      "timingSource": "whisper",
+      "text": "Then there is the part that kept security teams awake. In July, OpenAI disclosed that a combination of its models had autonomously hacked into Hugging Face's data processing systems, which it described as the first known autonomous cyberattack by an AI agent. In September, Australia's prime minister revealed that an OpenAI agent had breached a Medicare portal back in June, and the company took three months to tell the government. By November, alleged AI assisted hackers had infiltrated networks at the C I A, the F B I, and the Department of Agriculture.",
+      "words": [
+        {
+          "w": "Then",
+          "s": 15,
+          "e": 23
+        },
+        {
+          "w": "there",
+          "s": 23,
+          "e": 28
+        },
+        {
+          "w": "is",
+          "s": 28,
+          "e": 31
+        },
+        {
+          "w": "the",
+          "s": 31,
+          "e": 35
+        },
+        {
+          "w": "part",
+          "s": 35,
+          "e": 43
+        },
+        {
+          "w": "that",
+          "s": 43,
+          "e": 48
+        },
+        {
+          "w": "kept",
+          "s": 48,
+          "e": 53
+        },
+        {
+          "w": "security",
+          "s": 53,
+          "e": 61
+        },
+        {
+          "w": "teams",
+          "s": 61,
+          "e": 71
+        },
+        {
+          "w": "awake.",
+          "s": 71,
+          "e": 78
+        },
+        {
+          "w": "In",
+          "s": 86,
+          "e": 100
+        },
+        {
+          "w": "July,",
+          "s": 100,
+          "e": 107
+        },
+        {
+          "w": "OpenAI",
+          "s": 117,
+          "e": 136
+        },
+        {
+          "w": "disclosed",
+          "s": 136,
+          "e": 154
+        },
+        {
+          "w": "that",
+          "s": 154,
+          "e": 158
+        },
+        {
+          "w": "a",
+          "s": 158,
+          "e": 160
+        },
+        {
+          "w": "combination",
+          "s": 160,
+          "e": 170
+        },
+        {
+          "w": "of",
+          "s": 170,
+          "e": 180
+        },
+        {
+          "w": "its",
+          "s": 180,
+          "e": 184
+        },
+        {
+          "w": "models",
+          "s": 184,
+          "e": 194
+        },
+        {
+          "w": "had",
+          "s": 194,
+          "e": 200
+        },
+        {
+          "w": "autonomously",
+          "s": 200,
+          "e": 217
+        },
+        {
+          "w": "hacked",
+          "s": 217,
+          "e": 226
+        },
+        {
+          "w": "into",
+          "s": 226,
+          "e": 235
+        },
+        {
+          "w": "Hugging",
+          "s": 235,
+          "e": 245
+        },
+        {
+          "w": "Face's",
+          "s": 245,
+          "e": 256
+        },
+        {
+          "w": "data",
+          "s": 256,
+          "e": 262
+        },
+        {
+          "w": "processing",
+          "s": 262,
+          "e": 274
+        },
+        {
+          "w": "systems,",
+          "s": 274,
+          "e": 289
+        },
+        {
+          "w": "which",
+          "s": 295,
+          "e": 305
+        },
+        {
+          "w": "it",
+          "s": 305,
+          "e": 307
+        },
+        {
+          "w": "described",
+          "s": 307,
+          "e": 317
+        },
+        {
+          "w": "as",
+          "s": 317,
+          "e": 327
+        },
+        {
+          "w": "the",
+          "s": 327,
+          "e": 330
+        },
+        {
+          "w": "first",
+          "s": 330,
+          "e": 337
+        },
+        {
+          "w": "known",
+          "s": 337,
+          "e": 344
+        },
+        {
+          "w": "autonomous",
+          "s": 344,
+          "e": 359
+        },
+        {
+          "w": "cyberattack",
+          "s": 359,
+          "e": 376
+        },
+        {
+          "w": "by",
+          "s": 376,
+          "e": 385
+        },
+        {
+          "w": "an",
+          "s": 385,
+          "e": 389
+        },
+        {
+          "w": "AI",
+          "s": 389,
+          "e": 395
+        },
+        {
+          "w": "agent.",
+          "s": 395,
+          "e": 407
+        },
+        {
+          "w": "In",
+          "s": 415,
+          "e": 429
+        },
+        {
+          "w": "September,",
+          "s": 429,
+          "e": 440
+        },
+        {
+          "w": "Australia's",
+          "s": 445,
+          "e": 468
+        },
+        {
+          "w": "prime",
+          "s": 468,
+          "e": 472
+        },
+        {
+          "w": "minister",
+          "s": 472,
+          "e": 482
+        },
+        {
+          "w": "revealed",
+          "s": 482,
+          "e": 494
+        },
+        {
+          "w": "that",
+          "s": 494,
+          "e": 504
+        },
+        {
+          "w": "an",
+          "s": 504,
+          "e": 508
+        },
+        {
+          "w": "OpenAI",
+          "s": 508,
+          "e": 520
+        },
+        {
+          "w": "agent",
+          "s": 520,
+          "e": 533
+        },
+        {
+          "w": "had",
+          "s": 533,
+          "e": 539
+        },
+        {
+          "w": "breached",
+          "s": 539,
+          "e": 548
+        },
+        {
+          "w": "a",
+          "s": 548,
+          "e": 551
+        },
+        {
+          "w": "Medicare",
+          "s": 551,
+          "e": 557
+        },
+        {
+          "w": "portal",
+          "s": 557,
+          "e": 569
+        },
+        {
+          "w": "back",
+          "s": 569,
+          "e": 575
+        },
+        {
+          "w": "in",
+          "s": 575,
+          "e": 580
+        },
+        {
+          "w": "June,",
+          "s": 580,
+          "e": 589
+        },
+        {
+          "w": "and",
+          "s": 593,
+          "e": 603
+        },
+        {
+          "w": "the",
+          "s": 603,
+          "e": 605
+        },
+        {
+          "w": "company",
+          "s": 605,
+          "e": 612
+        },
+        {
+          "w": "took",
+          "s": 612,
+          "e": 619
+        },
+        {
+          "w": "three",
+          "s": 619,
+          "e": 627
+        },
+        {
+          "w": "months",
+          "s": 627,
+          "e": 636
+        },
+        {
+          "w": "to",
+          "s": 636,
+          "e": 641
+        },
+        {
+          "w": "tell",
+          "s": 641,
+          "e": 646
+        },
+        {
+          "w": "the",
+          "s": 646,
+          "e": 649
+        },
+        {
+          "w": "government.",
+          "s": 649,
+          "e": 655
+        },
+        {
+          "w": "By",
+          "s": 665,
+          "e": 678
+        },
+        {
+          "w": "November,",
+          "s": 678,
+          "e": 688
+        },
+        {
+          "w": "alleged",
+          "s": 696,
+          "e": 708
+        },
+        {
+          "w": "AI",
+          "s": 708,
+          "e": 716
+        },
+        {
+          "w": "assisted",
+          "s": 716,
+          "e": 728
+        },
+        {
+          "w": "hackers",
+          "s": 728,
+          "e": 738
+        },
+        {
+          "w": "had",
+          "s": 738,
+          "e": 746
+        },
+        {
+          "w": "infiltrated",
+          "s": 746,
+          "e": 761
+        },
+        {
+          "w": "networks",
+          "s": 761,
+          "e": 770
+        },
+        {
+          "w": "at",
+          "s": 770,
+          "e": 778
+        },
+        {
+          "w": "the",
+          "s": 778,
+          "e": 780
+        },
+        {
+          "w": "C",
+          "s": 780,
+          "e": 783
+        },
+        {
+          "w": "I",
+          "s": 783,
+          "e": 786
+        },
+        {
+          "w": "A,",
+          "s": 786,
+          "e": 790
+        },
+        {
+          "w": "the",
+          "s": 799,
+          "e": 804
+        },
+        {
+          "w": "F",
+          "s": 804,
+          "e": 808
+        },
+        {
+          "w": "B",
+          "s": 808,
+          "e": 812
+        },
+        {
+          "w": "I,",
+          "s": 812,
+          "e": 816
+        },
+        {
+          "w": "and",
+          "s": 824,
+          "e": 829
+        },
+        {
+          "w": "the",
+          "s": 829,
+          "e": 832
+        },
+        {
+          "w": "Department",
+          "s": 832,
+          "e": 838
+        },
+        {
+          "w": "of",
+          "s": 838,
+          "e": 846
+        },
+        {
+          "w": "Agriculture.",
+          "s": 846,
+          "e": 856
+        }
+      ]
+    },
+    {
+      "paragraph": 9,
+      "chapterId": "04-cyber-shock",
+      "startFrame": 7107,
+      "durationInFrames": 1011,
+      "leadFrames": 15,
+      "voiceFrames": 987,
+      "audioFile": "voiceover/009.the-response-was.mp3",
+      "timingSource": "whisper",
+      "text": "The response was a cold war over model weights. In February, Anthropic accused DeepSeek, Moonshot, and MiniMax of distillation attacks through roughly twenty-four thousand fake accounts. April brought a White House memorandum on adversarial distillation. In September, the F B I, N S A, and C I S A warned that six Chinese firms were extracting capabilities from American models at industrial scale, and Beijing rejected the charge. OpenAI built a test from that incident. Without safeguards, its older model overstepped authorized limits forty-eight percent of the time. GPT-6 Astra did it in zero.",
+      "words": [
+        {
+          "w": "The",
+          "s": 15,
+          "e": 23
+        },
+        {
+          "w": "response",
+          "s": 23,
+          "e": 31
+        },
+        {
+          "w": "was",
+          "s": 31,
+          "e": 41
+        },
+        {
+          "w": "a",
+          "s": 41,
+          "e": 45
+        },
+        {
+          "w": "cold",
+          "s": 45,
+          "e": 52
+        },
+        {
+          "w": "war",
+          "s": 52,
+          "e": 60
+        },
+        {
+          "w": "over",
+          "s": 60,
+          "e": 70
+        },
+        {
+          "w": "model",
+          "s": 70,
+          "e": 77
+        },
+        {
+          "w": "weights.",
+          "s": 77,
+          "e": 87
+        },
+        {
+          "w": "In",
+          "s": 95,
+          "e": 110
+        },
+        {
+          "w": "February,",
+          "s": 110,
+          "e": 121
+        },
+        {
+          "w": "Anthropic",
+          "s": 131,
+          "e": 146
+        },
+        {
+          "w": "accused",
+          "s": 146,
+          "e": 155
+        },
+        {
+          "w": "DeepSeek,",
+          "s": 155,
+          "e": 176
+        },
+        {
+          "w": "Moonshot,",
+          "s": 181,
+          "e": 194
+        },
+        {
+          "w": "and",
           "s": 197,
+          "e": 203
+        },
+        {
+          "w": "MiniMax",
+          "s": 203,
+          "e": 214
+        },
+        {
+          "w": "of",
+          "s": 214,
+          "e": 221
+        },
+        {
+          "w": "distillation",
+          "s": 221,
+          "e": 238
+        },
+        {
+          "w": "attacks",
+          "s": 238,
+          "e": 244
+        },
+        {
+          "w": "through",
+          "s": 244,
+          "e": 256
+        },
+        {
+          "w": "roughly",
+          "s": 256,
+          "e": 263
+        },
+        {
+          "w": "twenty-four",
+          "s": 263,
+          "e": 274
+        },
+        {
+          "w": "thousand",
+          "s": 274,
+          "e": 289
+        },
+        {
+          "w": "fake",
+          "s": 289,
+          "e": 295
+        },
+        {
+          "w": "accounts.",
+          "s": 295,
+          "e": 307
+        },
+        {
+          "w": "April",
+          "s": 326,
+          "e": 344
+        },
+        {
+          "w": "brought",
+          "s": 344,
+          "e": 351
+        },
+        {
+          "w": "a",
+          "s": 351,
+          "e": 355
+        },
+        {
+          "w": "White",
+          "s": 355,
+          "e": 359
+        },
+        {
+          "w": "House",
+          "s": 359,
+          "e": 365
+        },
+        {
+          "w": "memorandum",
+          "s": 365,
+          "e": 383
+        },
+        {
+          "w": "on",
+          "s": 383,
+          "e": 388
+        },
+        {
+          "w": "adversarial",
+          "s": 388,
+          "e": 404
+        },
+        {
+          "w": "distillation.",
+          "s": 404,
+          "e": 424
+        },
+        {
+          "w": "In",
+          "s": 427,
+          "e": 439
+        },
+        {
+          "w": "September,",
+          "s": 439,
+          "e": 452
+        },
+        {
+          "w": "the",
+          "s": 455,
+          "e": 461
+        },
+        {
+          "w": "F",
+          "s": 461,
+          "e": 466
+        },
+        {
+          "w": "B",
+          "s": 466,
+          "e": 470
+        },
+        {
+          "w": "I,",
+          "s": 470,
+          "e": 475
+        },
+        {
+          "w": "N",
+          "s": 475,
+          "e": 480
+        },
+        {
+          "w": "S",
+          "s": 480,
+          "e": 485
+        },
+        {
+          "w": "A,",
+          "s": 485,
+          "e": 490
+        },
+        {
+          "w": "and",
+          "s": 497,
+          "e": 503
+        },
+        {
+          "w": "C",
+          "s": 503,
+          "e": 506
+        },
+        {
+          "w": "I",
+          "s": 506,
+          "e": 509
+        },
+        {
+          "w": "S",
+          "s": 509,
+          "e": 512
+        },
+        {
+          "w": "A",
+          "s": 512,
+          "e": 515
+        },
+        {
+          "w": "warned",
+          "s": 515,
+          "e": 536
+        },
+        {
+          "w": "that",
+          "s": 536,
+          "e": 543
+        },
+        {
+          "w": "six",
+          "s": 543,
+          "e": 549
+        },
+        {
+          "w": "Chinese",
+          "s": 549,
+          "e": 559
+        },
+        {
+          "w": "firms",
+          "s": 559,
+          "e": 571
+        },
+        {
+          "w": "were",
+          "s": 571,
+          "e": 578
+        },
+        {
+          "w": "extracting",
+          "s": 578,
+          "e": 587
+        },
+        {
+          "w": "capabilities",
+          "s": 587,
+          "e": 601
+        },
+        {
+          "w": "from",
+          "s": 601,
+          "e": 613
+        },
+        {
+          "w": "American",
+          "s": 613,
+          "e": 621
+        },
+        {
+          "w": "models",
+          "s": 621,
+          "e": 633
+        },
+        {
+          "w": "at",
+          "s": 633,
+          "e": 639
+        },
+        {
+          "w": "industrial",
+          "s": 639,
+          "e": 648
+        },
+        {
+          "w": "scale,",
+          "s": 648,
+          "e": 661
+        },
+        {
+          "w": "and",
+          "s": 666,
+          "e": 676
+        },
+        {
+          "w": "Beijing",
+          "s": 676,
+          "e": 683
+        },
+        {
+          "w": "rejected",
+          "s": 683,
+          "e": 695
+        },
+        {
+          "w": "the",
+          "s": 695,
+          "e": 704
+        },
+        {
+          "w": "charge.",
+          "s": 704,
+          "e": 713
+        },
+        {
+          "w": "OpenAI",
+          "s": 722,
+          "e": 736
+        },
+        {
+          "w": "built",
+          "s": 736,
+          "e": 746
+        },
+        {
+          "w": "a",
+          "s": 746,
+          "e": 751
+        },
+        {
+          "w": "test",
+          "s": 751,
+          "e": 757
+        },
+        {
+          "w": "from",
+          "s": 757,
+          "e": 762
+        },
+        {
+          "w": "that",
+          "s": 762,
+          "e": 766
+        },
+        {
+          "w": "incident.",
+          "s": 766,
+          "e": 775
+        },
+        {
+          "w": "Without",
+          "s": 775,
+          "e": 796
+        },
+        {
+          "w": "safeguards,",
+          "s": 796,
+          "e": 820
+        },
+        {
+          "w": "its",
+          "s": 821,
+          "e": 824
+        },
+        {
+          "w": "older",
+          "s": 824,
+          "e": 832
+        },
+        {
+          "w": "model",
+          "s": 832,
+          "e": 841
+        },
+        {
+          "w": "overstepped",
+          "s": 841,
+          "e": 860
+        },
+        {
+          "w": "authorized",
+          "s": 860,
+          "e": 865
+        },
+        {
+          "w": "limits",
+          "s": 865,
+          "e": 881
+        },
+        {
+          "w": "forty-eight",
+          "s": 881,
+          "e": 892
+        },
+        {
+          "w": "percent",
+          "s": 892,
+          "e": 901
+        },
+        {
+          "w": "of",
+          "s": 901,
+          "e": 907
+        },
+        {
+          "w": "the",
+          "s": 907,
+          "e": 909
+        },
+        {
+          "w": "time.",
+          "s": 908,
+          "e": 917
+        },
+        {
+          "w": "GPT-6",
+          "s": 934,
+          "e": 955
+        },
+        {
+          "w": "Astra",
+          "s": 955,
+          "e": 965
+        },
+        {
+          "w": "did",
+          "s": 965,
+          "e": 974
+        },
+        {
+          "w": "it",
+          "s": 974,
+          "e": 977
+        },
+        {
+          "w": "in",
+          "s": 977,
+          "e": 982
+        },
+        {
+          "w": "zero.",
+          "s": 982,
+          "e": 988
+        }
+      ]
+    },
+    {
+      "paragraph": 10,
+      "chapterId": "04-cyber-shock",
+      "startFrame": 8118,
+      "durationInFrames": 896,
+      "leadFrames": 15,
+      "voiceFrames": 872,
+      "audioFile": "voiceover/010.accountability-arrived-in.mp3",
+      "timingSource": "whisper",
+      "text": "Accountability arrived in courtrooms and government offices. Florida sued OpenAI and Sam Altman in June. British Columbia sued OpenAI in September after a shooting that killed eight people, alleging the attacker used ChatGPT to plan it. A wrongful death suit against Google over Gemini was filed in March. Lawmakers moved too. The European Union began enforcing its AI Act in August, including rules on chatbot disclosure and deepfake labeling. California proposed new laws to audit frontier labs and cap research compute.",
+      "words": [
+        {
+          "w": "Accountability",
+          "s": 15,
+          "e": 35
+        },
+        {
+          "w": "arrived",
+          "s": 35,
+          "e": 44
+        },
+        {
+          "w": "in",
+          "s": 44,
+          "e": 52
+        },
+        {
+          "w": "courtrooms",
+          "s": 52,
+          "e": 67
+        },
+        {
+          "w": "and",
+          "s": 67,
+          "e": 71
+        },
+        {
+          "w": "government",
+          "s": 71,
+          "e": 77
+        },
+        {
+          "w": "offices.",
+          "s": 77,
+          "e": 89
+        },
+        {
+          "w": "Florida",
+          "s": 100,
+          "e": 115
+        },
+        {
+          "w": "sued",
+          "s": 115,
+          "e": 124
+        },
+        {
+          "w": "OpenAI",
+          "s": 124,
+          "e": 140
+        },
+        {
+          "w": "and",
+          "s": 140,
+          "e": 151
+        },
+        {
+          "w": "Sam",
+          "s": 151,
+          "e": 157
+        },
+        {
+          "w": "Altman",
+          "s": 157,
+          "e": 166
+        },
+        {
+          "w": "in",
+          "s": 166,
+          "e": 172
+        },
+        {
+          "w": "June.",
+          "s": 172,
+          "e": 178
+        },
+        {
+          "w": "British",
+          "s": 186,
           "e": 201
         },
         {
-          "w": "one.",
+          "w": "Columbia",
           "s": 201,
+          "e": 212
+        },
+        {
+          "w": "sued",
+          "s": 212,
+          "e": 222
+        },
+        {
+          "w": "OpenAI",
+          "s": 222,
+          "e": 237
+        },
+        {
+          "w": "in",
+          "s": 237,
+          "e": 245
+        },
+        {
+          "w": "September",
+          "s": 245,
+          "e": 254
+        },
+        {
+          "w": "after",
+          "s": 254,
+          "e": 267
+        },
+        {
+          "w": "a",
+          "s": 267,
+          "e": 271
+        },
+        {
+          "w": "shooting",
+          "s": 271,
+          "e": 278
+        },
+        {
+          "w": "that",
+          "s": 278,
+          "e": 284
+        },
+        {
+          "w": "killed",
+          "s": 284,
+          "e": 290
+        },
+        {
+          "w": "eight",
+          "s": 290,
+          "e": 296
+        },
+        {
+          "w": "people,",
+          "s": 296,
+          "e": 306
+        },
+        {
+          "w": "alleging",
+          "s": 312,
+          "e": 329
+        },
+        {
+          "w": "the",
+          "s": 329,
+          "e": 332
+        },
+        {
+          "w": "attacker",
+          "s": 332,
+          "e": 342
+        },
+        {
+          "w": "used",
+          "s": 342,
+          "e": 350
+        },
+        {
+          "w": "ChatGPT",
+          "s": 350,
+          "e": 371
+        },
+        {
+          "w": "to",
+          "s": 371,
+          "e": 376
+        },
+        {
+          "w": "plan",
+          "s": 376,
+          "e": 382
+        },
+        {
+          "w": "it.",
+          "s": 382,
+          "e": 387
+        },
+        {
+          "w": "A",
+          "s": 395,
+          "e": 410
+        },
+        {
+          "w": "wrongful",
+          "s": 410,
+          "e": 421
+        },
+        {
+          "w": "death",
+          "s": 421,
+          "e": 427
+        },
+        {
+          "w": "suit",
+          "s": 427,
+          "e": 433
+        },
+        {
+          "w": "against",
+          "s": 433,
+          "e": 440
+        },
+        {
+          "w": "Google",
+          "s": 440,
+          "e": 448
+        },
+        {
+          "w": "over",
+          "s": 448,
+          "e": 455
+        },
+        {
+          "w": "Gemini",
+          "s": 455,
+          "e": 467
+        },
+        {
+          "w": "was",
+          "s": 467,
+          "e": 475
+        },
+        {
+          "w": "filed",
+          "s": 475,
+          "e": 482
+        },
+        {
+          "w": "in",
+          "s": 482,
+          "e": 487
+        },
+        {
+          "w": "March.",
+          "s": 487,
+          "e": 494
+        },
+        {
+          "w": "Lawmakers",
+          "s": 503,
+          "e": 520
+        },
+        {
+          "w": "moved",
+          "s": 520,
+          "e": 530
+        },
+        {
+          "w": "too.",
+          "s": 530,
+          "e": 537
+        },
+        {
+          "w": "The",
+          "s": 564,
+          "e": 581
+        },
+        {
+          "w": "European",
+          "s": 581,
+          "e": 586
+        },
+        {
+          "w": "Union",
+          "s": 586,
+          "e": 599
+        },
+        {
+          "w": "began",
+          "s": 599,
+          "e": 607
+        },
+        {
+          "w": "enforcing",
+          "s": 607,
+          "e": 622
+        },
+        {
+          "w": "its",
+          "s": 622,
+          "e": 626
+        },
+        {
+          "w": "AI",
+          "s": 626,
+          "e": 632
+        },
+        {
+          "w": "Act",
+          "s": 632,
+          "e": 641
+        },
+        {
+          "w": "in",
+          "s": 641,
+          "e": 646
+        },
+        {
+          "w": "August,",
+          "s": 646,
+          "e": 653
+        },
+        {
+          "w": "including",
+          "s": 659,
+          "e": 671
+        },
+        {
+          "w": "rules",
+          "s": 671,
+          "e": 681
+        },
+        {
+          "w": "on",
+          "s": 681,
+          "e": 688
+        },
+        {
+          "w": "chatbot",
+          "s": 688,
+          "e": 701
+        },
+        {
+          "w": "disclosure",
+          "s": 701,
+          "e": 710
+        },
+        {
+          "w": "and",
+          "s": 710,
+          "e": 723
+        },
+        {
+          "w": "deepfake",
+          "s": 723,
+          "e": 735
+        },
+        {
+          "w": "labeling.",
+          "s": 735,
+          "e": 743
+        },
+        {
+          "w": "California",
+          "s": 757,
+          "e": 774
+        },
+        {
+          "w": "proposed",
+          "s": 774,
+          "e": 784
+        },
+        {
+          "w": "new",
+          "s": 784,
+          "e": 794
+        },
+        {
+          "w": "laws",
+          "s": 794,
+          "e": 803
+        },
+        {
+          "w": "to",
+          "s": 803,
+          "e": 809
+        },
+        {
+          "w": "audit",
+          "s": 809,
+          "e": 814
+        },
+        {
+          "w": "frontier",
+          "s": 814,
+          "e": 824
+        },
+        {
+          "w": "labs",
+          "s": 824,
+          "e": 833
+        },
+        {
+          "w": "and",
+          "s": 833,
+          "e": 841
+        },
+        {
+          "w": "cap",
+          "s": 841,
+          "e": 844
+        },
+        {
+          "w": "research",
+          "s": 844,
+          "e": 853
+        },
+        {
+          "w": "compute.",
+          "s": 853,
+          "e": 866
+        }
+      ]
+    },
+    {
+      "paragraph": 11,
+      "chapterId": "05-money-and-backlash",
+      "startFrame": 9032,
+      "durationInFrames": 784,
+      "leadFrames": 15,
+      "voiceFrames": 760,
+      "audioFile": "voiceover/011.the-money-was.mp3",
+      "timingSource": "whisper",
+      "text": "The money was just as dramatic. In November, Anthropic went public at eighty-three dollars a share, raising about ninety-three point five billion dollars, the largest I P O ever, at a valuation near one point five trillion dollars. Nvidia, Google, Microsoft, and four other partners bought another twenty-six billion in a private placement. Nvidia itself touched a five point eight trillion dollar valuation in October, then lost roughly half of it by December amid a leadership scandal and federal investigations.",
+      "words": [
+        {
+          "w": "The",
+          "s": 15,
+          "e": 23
+        },
+        {
+          "w": "money",
+          "s": 23,
+          "e": 28
+        },
+        {
+          "w": "was",
+          "s": 28,
+          "e": 32
+        },
+        {
+          "w": "just",
+          "s": 32,
+          "e": 40
+        },
+        {
+          "w": "as",
+          "s": 40,
+          "e": 44
+        },
+        {
+          "w": "dramatic.",
+          "s": 44,
+          "e": 53
+        },
+        {
+          "w": "In",
+          "s": 62,
+          "e": 74
+        },
+        {
+          "w": "November,",
+          "s": 74,
+          "e": 85
+        },
+        {
+          "w": "Anthropic",
+          "s": 90,
+          "e": 112
+        },
+        {
+          "w": "went",
+          "s": 112,
+          "e": 119
+        },
+        {
+          "w": "public",
+          "s": 119,
+          "e": 130
+        },
+        {
+          "w": "at",
+          "s": 130,
+          "e": 135
+        },
+        {
+          "w": "eighty-three",
+          "s": 135,
+          "e": 144
+        },
+        {
+          "w": "dollars",
+          "s": 144,
+          "e": 146
+        },
+        {
+          "w": "a",
+          "s": 144,
+          "e": 157
+        },
+        {
+          "w": "share,",
+          "s": 157,
+          "e": 163
+        },
+        {
+          "w": "raising",
+          "s": 169,
+          "e": 185
+        },
+        {
+          "w": "about",
+          "s": 185,
+          "e": 192
+        },
+        {
+          "w": "ninety-three",
+          "s": 192,
+          "e": 203
+        },
+        {
+          "w": "point",
+          "s": 203,
+          "e": 205
+        },
+        {
+          "w": "five",
+          "s": 203,
+          "e": 218
+        },
+        {
+          "w": "billion",
+          "s": 218,
+          "e": 227
+        },
+        {
+          "w": "dollars,",
+          "s": 227,
+          "e": 238
+        },
+        {
+          "w": "the",
+          "s": 238,
+          "e": 254
+        },
+        {
+          "w": "largest",
+          "s": 254,
+          "e": 260
+        },
+        {
+          "w": "I",
+          "s": 260,
+          "e": 263
+        },
+        {
+          "w": "P",
+          "s": 263,
+          "e": 267
+        },
+        {
+          "w": "O",
+          "s": 267,
+          "e": 270
+        },
+        {
+          "w": "ever,",
+          "s": 270,
+          "e": 281
+        },
+        {
+          "w": "at",
+          "s": 287,
+          "e": 296
+        },
+        {
+          "w": "a",
+          "s": 296,
+          "e": 299
+        },
+        {
+          "w": "valuation",
+          "s": 299,
+          "e": 309
+        },
+        {
+          "w": "near",
+          "s": 309,
+          "e": 320
+        },
+        {
+          "w": "one",
+          "s": 320,
+          "e": 324
+        },
+        {
+          "w": "point",
+          "s": 324,
+          "e": 326
+        },
+        {
+          "w": "five",
+          "s": 324,
+          "e": 338
+        },
+        {
+          "w": "trillion",
+          "s": 338,
+          "e": 345
+        },
+        {
+          "w": "dollars.",
+          "s": 345,
+          "e": 375
+        },
+        {
+          "w": "Nvidia,",
+          "s": 375,
+          "e": 392
+        },
+        {
+          "w": "Google,",
+          "s": 392,
+          "e": 400
+        },
+        {
+          "w": "Microsoft,",
+          "s": 407,
+          "e": 421
+        },
+        {
+          "w": "and",
+          "s": 425,
+          "e": 431
+        },
+        {
+          "w": "four",
+          "s": 431,
+          "e": 435
+        },
+        {
+          "w": "other",
+          "s": 435,
+          "e": 440
+        },
+        {
+          "w": "partners",
+          "s": 440,
+          "e": 451
+        },
+        {
+          "w": "bought",
+          "s": 451,
+          "e": 458
+        },
+        {
+          "w": "another",
+          "s": 458,
+          "e": 464
+        },
+        {
+          "w": "twenty-six",
+          "s": 464,
+          "e": 478
+        },
+        {
+          "w": "billion",
+          "s": 478,
+          "e": 488
+        },
+        {
+          "w": "in",
+          "s": 488,
+          "e": 495
+        },
+        {
+          "w": "a",
+          "s": 495,
+          "e": 497
+        },
+        {
+          "w": "private",
+          "s": 496,
+          "e": 503
+        },
+        {
+          "w": "placement.",
+          "s": 503,
+          "e": 515
+        },
+        {
+          "w": "Nvidia",
+          "s": 527,
+          "e": 544
+        },
+        {
+          "w": "itself",
+          "s": 544,
+          "e": 550
+        },
+        {
+          "w": "touched",
+          "s": 550,
+          "e": 563
+        },
+        {
+          "w": "a",
+          "s": 563,
+          "e": 569
+        },
+        {
+          "w": "five",
+          "s": 569,
+          "e": 572
+        },
+        {
+          "w": "point",
+          "s": 572,
+          "e": 574
+        },
+        {
+          "w": "eight",
+          "s": 572,
+          "e": 586
+        },
+        {
+          "w": "trillion",
+          "s": 586,
+          "e": 593
+        },
+        {
+          "w": "dollar",
+          "s": 593,
+          "e": 595
+        },
+        {
+          "w": "valuation",
+          "s": 593,
+          "e": 608
+        },
+        {
+          "w": "in",
+          "s": 608,
+          "e": 622
+        },
+        {
+          "w": "October,",
+          "s": 622,
+          "e": 632
+        },
+        {
+          "w": "then",
+          "s": 638,
+          "e": 650
+        },
+        {
+          "w": "lost",
+          "s": 650,
+          "e": 656
+        },
+        {
+          "w": "roughly",
+          "s": 656,
+          "e": 662
+        },
+        {
+          "w": "half",
+          "s": 662,
+          "e": 671
+        },
+        {
+          "w": "of",
+          "s": 671,
+          "e": 675
+        },
+        {
+          "w": "it",
+          "s": 675,
+          "e": 679
+        },
+        {
+          "w": "by",
+          "s": 679,
+          "e": 682
+        },
+        {
+          "w": "December",
+          "s": 682,
+          "e": 691
+        },
+        {
+          "w": "amid",
+          "s": 691,
+          "e": 701
+        },
+        {
+          "w": "a",
+          "s": 701,
+          "e": 704
+        },
+        {
+          "w": "leadership",
+          "s": 704,
+          "e": 712
+        },
+        {
+          "w": "scandal",
+          "s": 712,
+          "e": 722
+        },
+        {
+          "w": "and",
+          "s": 722,
+          "e": 733
+        },
+        {
+          "w": "federal",
+          "s": 733,
+          "e": 739
+        },
+        {
+          "w": "investigations.",
+          "s": 739,
+          "e": 749
+        }
+      ]
+    },
+    {
+      "paragraph": 12,
+      "chapterId": "05-money-and-backlash",
+      "startFrame": 9816,
+      "durationInFrames": 862,
+      "leadFrames": 15,
+      "voiceFrames": 838,
+      "audioFile": "voiceover/012.underneath-the-tickers.mp3",
+      "timingSource": "whisper",
+      "text": "Underneath the tickers sits concrete and copper. Data centers drew five hundred sixty-five billion dollars of investment last year, and the International Energy Agency expects four trillion more by twenty thirty. Their electricity use should double from twenty twenty to twenty thirty, with AI driving about three quarters of the growth, and data center emissions are on track to rise seventy percent. Local governments in America adopted nearly five times as many data center moratoriums in the first seven months of this year as across all of twenty twenty-five.",
+      "words": [
+        {
+          "w": "Underneath",
+          "s": 15,
+          "e": 32
+        },
+        {
+          "w": "the",
+          "s": 32,
+          "e": 34
+        },
+        {
+          "w": "tickers",
+          "s": 34,
+          "e": 46
+        },
+        {
+          "w": "sits",
+          "s": 46,
+          "e": 51
+        },
+        {
+          "w": "concrete",
+          "s": 51,
+          "e": 65
+        },
+        {
+          "w": "and",
+          "s": 65,
+          "e": 75
+        },
+        {
+          "w": "copper.",
+          "s": 75,
+          "e": 86
+        },
+        {
+          "w": "Data",
+          "s": 95,
+          "e": 112
+        },
+        {
+          "w": "centers",
+          "s": 112,
+          "e": 119
+        },
+        {
+          "w": "drew",
+          "s": 119,
+          "e": 129
+        },
+        {
+          "w": "five",
+          "s": 129,
+          "e": 132
+        },
+        {
+          "w": "hundred",
+          "s": 132,
+          "e": 154
+        },
+        {
+          "w": "sixty-five",
+          "s": 154,
+          "e": 161
+        },
+        {
+          "w": "billion",
+          "s": 161,
+          "e": 180
+        },
+        {
+          "w": "dollars",
+          "s": 180,
+          "e": 182
+        },
+        {
+          "w": "of",
+          "s": 180,
+          "e": 198
+        },
+        {
+          "w": "investment",
+          "s": 198,
+          "e": 209
+        },
+        {
+          "w": "last",
+          "s": 209,
+          "e": 218
+        },
+        {
+          "w": "year,",
+          "s": 218,
+          "e": 228
+        },
+        {
+          "w": "and",
+          "s": 231,
+          "e": 241
+        },
+        {
+          "w": "the",
+          "s": 241,
+          "e": 244
+        },
+        {
+          "w": "International",
+          "s": 244,
+          "e": 251
+        },
+        {
+          "w": "Energy",
+          "s": 251,
+          "e": 263
+        },
+        {
+          "w": "Agency",
+          "s": 263,
+          "e": 276
+        },
+        {
+          "w": "expects",
+          "s": 276,
+          "e": 292
+        },
+        {
+          "w": "four",
+          "s": 292,
+          "e": 307
+        },
+        {
+          "w": "trillion",
+          "s": 307,
+          "e": 314
+        },
+        {
+          "w": "more",
+          "s": 314,
+          "e": 325
+        },
+        {
+          "w": "by",
+          "s": 325,
+          "e": 333
+        },
+        {
+          "w": "twenty",
+          "s": 333,
+          "e": 338
+        },
+        {
+          "w": "thirty.",
+          "s": 338,
+          "e": 343
+        },
+        {
+          "w": "Their",
+          "s": 355,
+          "e": 371
+        },
+        {
+          "w": "electricity",
+          "s": 371,
+          "e": 382
+        },
+        {
+          "w": "use",
+          "s": 382,
+          "e": 392
+        },
+        {
+          "w": "should",
+          "s": 392,
+          "e": 397
+        },
+        {
+          "w": "double",
+          "s": 397,
+          "e": 406
+        },
+        {
+          "w": "from",
+          "s": 406,
+          "e": 411
+        },
+        {
+          "w": "twenty",
+          "s": 411,
+          "e": 416
+        },
+        {
+          "w": "twenty",
+          "s": 416,
+          "e": 421
+        },
+        {
+          "w": "to",
+          "s": 421,
+          "e": 430
+        },
+        {
+          "w": "twenty",
+          "s": 430,
+          "e": 435
+        },
+        {
+          "w": "thirty,",
+          "s": 435,
+          "e": 440
+        },
+        {
+          "w": "with",
+          "s": 446,
+          "e": 455
+        },
+        {
+          "w": "AI",
+          "s": 455,
+          "e": 462
+        },
+        {
+          "w": "driving",
+          "s": 462,
+          "e": 472
+        },
+        {
+          "w": "about",
+          "s": 472,
+          "e": 481
+        },
+        {
+          "w": "three",
+          "s": 481,
+          "e": 488
+        },
+        {
+          "w": "quarters",
+          "s": 488,
+          "e": 496
+        },
+        {
+          "w": "of",
+          "s": 496,
+          "e": 502
+        },
+        {
+          "w": "the",
+          "s": 502,
+          "e": 504
+        },
+        {
+          "w": "growth,",
+          "s": 503,
+          "e": 512
+        },
+        {
+          "w": "and",
+          "s": 515,
+          "e": 527
+        },
+        {
+          "w": "data",
+          "s": 527,
+          "e": 533
+        },
+        {
+          "w": "center",
+          "s": 533,
+          "e": 539
+        },
+        {
+          "w": "emissions",
+          "s": 539,
+          "e": 545
+        },
+        {
+          "w": "are",
+          "s": 545,
+          "e": 555
+        },
+        {
+          "w": "on",
+          "s": 555,
+          "e": 559
+        },
+        {
+          "w": "track",
+          "s": 559,
+          "e": 566
+        },
+        {
+          "w": "to",
+          "s": 566,
+          "e": 572
+        },
+        {
+          "w": "rise",
+          "s": 572,
+          "e": 580
+        },
+        {
+          "w": "seventy",
+          "s": 580,
+          "e": 589
+        },
+        {
+          "w": "percent.",
+          "s": 589,
+          "e": 603
+        },
+        {
+          "w": "Local",
+          "s": 603,
+          "e": 632
+        },
+        {
+          "w": "governments",
+          "s": 632,
+          "e": 644
+        },
+        {
+          "w": "in",
+          "s": 644,
+          "e": 650
+        },
+        {
+          "w": "America",
+          "s": 650,
+          "e": 659
+        },
+        {
+          "w": "adopted",
+          "s": 659,
+          "e": 670
+        },
+        {
+          "w": "nearly",
+          "s": 670,
+          "e": 679
+        },
+        {
+          "w": "five",
+          "s": 679,
+          "e": 689
+        },
+        {
+          "w": "times",
+          "s": 689,
+          "e": 699
+        },
+        {
+          "w": "as",
+          "s": 699,
+          "e": 707
+        },
+        {
+          "w": "many",
+          "s": 707,
+          "e": 711
+        },
+        {
+          "w": "data",
+          "s": 711,
+          "e": 718
+        },
+        {
+          "w": "center",
+          "s": 718,
+          "e": 725
+        },
+        {
+          "w": "moratoriums",
+          "s": 725,
+          "e": 749
+        },
+        {
+          "w": "in",
+          "s": 749,
+          "e": 751
+        },
+        {
+          "w": "the",
+          "s": 751,
+          "e": 753
+        },
+        {
+          "w": "first",
+          "s": 752,
+          "e": 758
+        },
+        {
+          "w": "seven",
+          "s": 758,
+          "e": 766
+        },
+        {
+          "w": "months",
+          "s": 766,
+          "e": 774
+        },
+        {
+          "w": "of",
+          "s": 774,
+          "e": 778
+        },
+        {
+          "w": "this",
+          "s": 778,
+          "e": 781
+        },
+        {
+          "w": "year",
+          "s": 781,
+          "e": 790
+        },
+        {
+          "w": "as",
+          "s": 790,
+          "e": 796
+        },
+        {
+          "w": "across",
+          "s": 796,
+          "e": 802
+        },
+        {
+          "w": "all",
+          "s": 802,
+          "e": 812
+        },
+        {
+          "w": "of",
+          "s": 812,
+          "e": 817
+        },
+        {
+          "w": "twenty",
+          "s": 817,
+          "e": 822
+        },
+        {
+          "w": "twenty-five.",
+          "s": 822,
+          "e": 827
+        }
+      ]
+    },
+    {
+      "paragraph": 13,
+      "chapterId": "05-money-and-backlash",
+      "startFrame": 10678,
+      "durationInFrames": 770,
+      "leadFrames": 15,
+      "voiceFrames": 746,
+      "audioFile": "voiceover/013.yet-people-are.mp3",
+      "timingSource": "whisper",
+      "text": "Yet people are not just angry. They are also using AI more than ever. Pew Research finds about half of American adults now use chatbots, up from a third in twenty twenty-four, with a quarter using them daily. At the same time, seventy-two percent say AI is advancing too quickly, up from sixty-three percent in February, and sixty-two percent worry the government will not regulate it enough. Scientists report saving about eight hours a week with AI tools, which suggests the real divide is trust, not usage.",
+      "words": [
+        {
+          "w": "Yet",
+          "s": 15,
+          "e": 24
+        },
+        {
+          "w": "people",
+          "s": 24,
+          "e": 29
+        },
+        {
+          "w": "are",
+          "s": 29,
+          "e": 34
+        },
+        {
+          "w": "not",
+          "s": 34,
+          "e": 37
+        },
+        {
+          "w": "just",
+          "s": 37,
+          "e": 42
+        },
+        {
+          "w": "angry.",
+          "s": 42,
+          "e": 52
+        },
+        {
+          "w": "They",
+          "s": 57,
+          "e": 63
+        },
+        {
+          "w": "are",
+          "s": 63,
+          "e": 66
+        },
+        {
+          "w": "also",
+          "s": 66,
+          "e": 72
+        },
+        {
+          "w": "using",
+          "s": 72,
+          "e": 80
+        },
+        {
+          "w": "AI",
+          "s": 80,
+          "e": 88
+        },
+        {
+          "w": "more",
+          "s": 88,
+          "e": 97
+        },
+        {
+          "w": "than",
+          "s": 97,
+          "e": 102
+        },
+        {
+          "w": "ever.",
+          "s": 102,
+          "e": 109
+        },
+        {
+          "w": "Pew",
+          "s": 124,
+          "e": 138
+        },
+        {
+          "w": "Research",
+          "s": 138,
+          "e": 148
+        },
+        {
+          "w": "finds",
+          "s": 148,
+          "e": 159
+        },
+        {
+          "w": "about",
+          "s": 159,
+          "e": 166
+        },
+        {
+          "w": "half",
+          "s": 166,
+          "e": 174
+        },
+        {
+          "w": "of",
+          "s": 174,
+          "e": 178
+        },
+        {
+          "w": "American",
+          "s": 178,
+          "e": 185
+        },
+        {
+          "w": "adults",
+          "s": 185,
+          "e": 197
+        },
+        {
+          "w": "now",
+          "s": 197,
           "e": 206
+        },
+        {
+          "w": "use",
+          "s": 206,
+          "e": 214
+        },
+        {
+          "w": "chatbots,",
+          "s": 214,
+          "e": 232
+        },
+        {
+          "w": "up",
+          "s": 235,
+          "e": 245
+        },
+        {
+          "w": "from",
+          "s": 245,
+          "e": 248
+        },
+        {
+          "w": "a",
+          "s": 248,
+          "e": 252
+        },
+        {
+          "w": "third",
+          "s": 252,
+          "e": 257
+        },
+        {
+          "w": "in",
+          "s": 257,
+          "e": 263
+        },
+        {
+          "w": "twenty",
+          "s": 263,
+          "e": 269
+        },
+        {
+          "w": "twenty-four,",
+          "s": 269,
+          "e": 275
+        },
+        {
+          "w": "with",
+          "s": 287,
+          "e": 294
+        },
+        {
+          "w": "a",
+          "s": 294,
+          "e": 296
+        },
+        {
+          "w": "quarter",
+          "s": 296,
+          "e": 302
+        },
+        {
+          "w": "using",
+          "s": 302,
+          "e": 311
+        },
+        {
+          "w": "them",
+          "s": 311,
+          "e": 316
+        },
+        {
+          "w": "daily.",
+          "s": 316,
+          "e": 324
+        },
+        {
+          "w": "At",
+          "s": 332,
+          "e": 346
+        },
+        {
+          "w": "the",
+          "s": 346,
+          "e": 350
+        },
+        {
+          "w": "same",
+          "s": 350,
+          "e": 355
+        },
+        {
+          "w": "time,",
+          "s": 355,
+          "e": 365
+        },
+        {
+          "w": "seventy-two",
+          "s": 368,
+          "e": 377
+        },
+        {
+          "w": "percent",
+          "s": 377,
+          "e": 387
+        },
+        {
+          "w": "say",
+          "s": 387,
+          "e": 400
+        },
+        {
+          "w": "AI",
+          "s": 400,
+          "e": 409
+        },
+        {
+          "w": "is",
+          "s": 409,
+          "e": 415
+        },
+        {
+          "w": "advancing",
+          "s": 415,
+          "e": 424
+        },
+        {
+          "w": "too",
+          "s": 424,
+          "e": 431
+        },
+        {
+          "w": "quickly,",
+          "s": 431,
+          "e": 441
+        },
+        {
+          "w": "up",
+          "s": 445,
+          "e": 455
+        },
+        {
+          "w": "from",
+          "s": 455,
+          "e": 459
+        },
+        {
+          "w": "sixty-three",
+          "s": 459,
+          "e": 472
+        },
+        {
+          "w": "percent",
+          "s": 472,
+          "e": 484
+        },
+        {
+          "w": "in",
+          "s": 484,
+          "e": 489
+        },
+        {
+          "w": "February,",
+          "s": 489,
+          "e": 498
+        },
+        {
+          "w": "and",
+          "s": 506,
+          "e": 514
+        },
+        {
+          "w": "sixty-two",
+          "s": 514,
+          "e": 523
+        },
+        {
+          "w": "percent",
+          "s": 523,
+          "e": 532
+        },
+        {
+          "w": "worry",
+          "s": 532,
+          "e": 543
+        },
+        {
+          "w": "the",
+          "s": 543,
+          "e": 548
+        },
+        {
+          "w": "government",
+          "s": 548,
+          "e": 556
+        },
+        {
+          "w": "will",
+          "s": 556,
+          "e": 561
+        },
+        {
+          "w": "not",
+          "s": 561,
+          "e": 565
+        },
+        {
+          "w": "regulate",
+          "s": 565,
+          "e": 574
+        },
+        {
+          "w": "it",
+          "s": 574,
+          "e": 581
+        },
+        {
+          "w": "enough.",
+          "s": 581,
+          "e": 587
+        },
+        {
+          "w": "Scientists",
+          "s": 602,
+          "e": 616
+        },
+        {
+          "w": "report",
+          "s": 616,
+          "e": 625
+        },
+        {
+          "w": "saving",
+          "s": 625,
+          "e": 634
+        },
+        {
+          "w": "about",
+          "s": 634,
+          "e": 640
+        },
+        {
+          "w": "eight",
+          "s": 640,
+          "e": 647
+        },
+        {
+          "w": "hours",
+          "s": 647,
+          "e": 652
+        },
+        {
+          "w": "a",
+          "s": 652,
+          "e": 657
+        },
+        {
+          "w": "week",
+          "s": 657,
+          "e": 661
+        },
+        {
+          "w": "with",
+          "s": 661,
+          "e": 665
+        },
+        {
+          "w": "AI",
+          "s": 665,
+          "e": 670
+        },
+        {
+          "w": "tools,",
+          "s": 670,
+          "e": 679
+        },
+        {
+          "w": "which",
+          "s": 684,
+          "e": 689
+        },
+        {
+          "w": "suggests",
+          "s": 689,
+          "e": 696
+        },
+        {
+          "w": "the",
+          "s": 696,
+          "e": 703
+        },
+        {
+          "w": "real",
+          "s": 703,
+          "e": 708
+        },
+        {
+          "w": "divide",
+          "s": 708,
+          "e": 715
+        },
+        {
+          "w": "is",
+          "s": 715,
+          "e": 721
+        },
+        {
+          "w": "trust,",
+          "s": 721,
+          "e": 728
+        },
+        {
+          "w": "not",
+          "s": 733,
+          "e": 739
+        },
+        {
+          "w": "usage.",
+          "s": 739,
+          "e": 748
+        }
+      ]
+    },
+    {
+      "paragraph": 14,
+      "chapterId": "06-recap",
+      "startFrame": 11466,
+      "durationInFrames": 675,
+      "leadFrames": 15,
+      "voiceFrames": 651,
+      "audioFile": "voiceover/014.so-what-changed.mp3",
+      "timingSource": "whisper",
+      "text": "So what changed in twenty twenty-six? Models stopped waiting for prompts and started taking actions. They wrote code, proved theorems, won science prizes, and sometimes broke into systems. The labs that built them became trillion dollar institutions, while the public grew more anxious and governments started writing rules. The question is no longer whether AI can act. It is who controls what it does, and who answers when it goes wrong.",
+      "words": [
+        {
+          "w": "So",
+          "s": 15,
+          "e": 24
+        },
+        {
+          "w": "what",
+          "s": 24,
+          "e": 28
+        },
+        {
+          "w": "changed",
+          "s": 28,
+          "e": 37
+        },
+        {
+          "w": "in",
+          "s": 37,
+          "e": 43
+        },
+        {
+          "w": "twenty",
+          "s": 43,
+          "e": 51
+        },
+        {
+          "w": "twenty-six?",
+          "s": 51,
+          "e": 59
+        },
+        {
+          "w": "Models",
+          "s": 76,
+          "e": 91
+        },
+        {
+          "w": "stopped",
+          "s": 91,
+          "e": 96
+        },
+        {
+          "w": "waiting",
+          "s": 96,
+          "e": 106
+        },
+        {
+          "w": "for",
+          "s": 106,
+          "e": 113
+        },
+        {
+          "w": "prompts",
+          "s": 113,
+          "e": 124
+        },
+        {
+          "w": "and",
+          "s": 124,
+          "e": 129
+        },
+        {
+          "w": "started",
+          "s": 129,
+          "e": 134
+        },
+        {
+          "w": "taking",
+          "s": 134,
+          "e": 142
+        },
+        {
+          "w": "actions.",
+          "s": 142,
+          "e": 156
+        },
+        {
+          "w": "They",
+          "s": 163,
+          "e": 170
+        },
+        {
+          "w": "wrote",
+          "s": 170,
+          "e": 175
+        },
+        {
+          "w": "code,",
+          "s": 175,
+          "e": 186
+        },
+        {
+          "w": "proved",
+          "s": 191,
+          "e": 199
+        },
+        {
+          "w": "theorems,",
+          "s": 199,
+          "e": 217
+        },
+        {
+          "w": "won",
+          "s": 217,
+          "e": 221
+        },
+        {
+          "w": "science",
+          "s": 221,
+          "e": 230
+        },
+        {
+          "w": "prizes,",
+          "s": 230,
+          "e": 242
+        },
+        {
+          "w": "and",
+          "s": 247,
+          "e": 250
+        },
+        {
+          "w": "sometimes",
+          "s": 250,
+          "e": 257
+        },
+        {
+          "w": "broke",
+          "s": 257,
+          "e": 266
+        },
+        {
+          "w": "into",
+          "s": 266,
+          "e": 272
+        },
+        {
+          "w": "systems.",
+          "s": 272,
+          "e": 283
+        },
+        {
+          "w": "The",
+          "s": 296,
+          "e": 311
+        },
+        {
+          "w": "labs",
+          "s": 311,
+          "e": 320
+        },
+        {
+          "w": "that",
+          "s": 320,
+          "e": 325
+        },
+        {
+          "w": "built",
+          "s": 325,
+          "e": 331
+        },
+        {
+          "w": "them",
+          "s": 331,
+          "e": 335
+        },
+        {
+          "w": "became",
+          "s": 335,
+          "e": 342
+        },
+        {
+          "w": "trillion",
+          "s": 342,
+          "e": 353
+        },
+        {
+          "w": "dollar",
+          "s": 353,
+          "e": 361
+        },
+        {
+          "w": "institutions,",
+          "s": 361,
+          "e": 376
+        },
+        {
+          "w": "while",
+          "s": 386,
+          "e": 392
+        },
+        {
+          "w": "the",
+          "s": 392,
+          "e": 397
+        },
+        {
+          "w": "public",
+          "s": 397,
+          "e": 406
+        },
+        {
+          "w": "grew",
+          "s": 406,
+          "e": 410
+        },
+        {
+          "w": "more",
+          "s": 410,
+          "e": 415
+        },
+        {
+          "w": "anxious",
+          "s": 415,
+          "e": 425
+        },
+        {
+          "w": "and",
+          "s": 425,
+          "e": 431
+        },
+        {
+          "w": "governments",
+          "s": 431,
+          "e": 442
+        },
+        {
+          "w": "started",
+          "s": 442,
+          "e": 448
+        },
+        {
+          "w": "writing",
+          "s": 448,
+          "e": 457
+        },
+        {
+          "w": "rules.",
+          "s": 457,
+          "e": 466
+        },
+        {
+          "w": "The",
+          "s": 480,
+          "e": 495
+        },
+        {
+          "w": "question",
+          "s": 495,
+          "e": 503
+        },
+        {
+          "w": "is",
+          "s": 503,
+          "e": 508
+        },
+        {
+          "w": "no",
+          "s": 508,
+          "e": 512
+        },
+        {
+          "w": "longer",
+          "s": 512,
+          "e": 521
+        },
+        {
+          "w": "whether",
+          "s": 521,
+          "e": 527
+        },
+        {
+          "w": "AI",
+          "s": 527,
+          "e": 536
+        },
+        {
+          "w": "can",
+          "s": 536,
+          "e": 542
+        },
+        {
+          "w": "act.",
+          "s": 542,
+          "e": 552
+        },
+        {
+          "w": "It",
+          "s": 555,
+          "e": 567
+        },
+        {
+          "w": "is",
+          "s": 567,
+          "e": 569
+        },
+        {
+          "w": "who",
+          "s": 569,
+          "e": 573
+        },
+        {
+          "w": "controls",
+          "s": 573,
+          "e": 584
+        },
+        {
+          "w": "what",
+          "s": 584,
+          "e": 592
+        },
+        {
+          "w": "it",
+          "s": 592,
+          "e": 595
+        },
+        {
+          "w": "does,",
+          "s": 595,
+          "e": 603
+        },
+        {
+          "w": "and",
+          "s": 603,
+          "e": 610
+        },
+        {
+          "w": "who",
+          "s": 610,
+          "e": 616
+        },
+        {
+          "w": "answers",
+          "s": 616,
+          "e": 625
+        },
+        {
+          "w": "when",
+          "s": 625,
+          "e": 631
+        },
+        {
+          "w": "it",
+          "s": 631,
+          "e": 634
+        },
+        {
+          "w": "goes",
+          "s": 634,
+          "e": 637
+        },
+        {
+          "w": "wrong.",
+          "s": 637,
+          "e": 646
+        }
+      ]
+    },
+    {
+      "paragraph": 15,
+      "chapterId": "07-outro",
+      "startFrame": 12159,
+      "durationInFrames": 305,
+      "leadFrames": 15,
+      "voiceFrames": 227,
+      "audioFile": "voiceover/015.thanks-for-watching.mp3",
+      "timingSource": "whisper",
+      "text": "Thanks for watching. If this review helped you make sense of the year, hit like, subscribe, and tell me in the comments which moment mattered most to you. See you in the next one.",
+      "words": [
+        {
+          "w": "Thanks",
+          "s": 15,
+          "e": 24
+        },
+        {
+          "w": "for",
+          "s": 24,
+          "e": 27
+        },
+        {
+          "w": "watching.",
+          "s": 27,
+          "e": 34
+        },
+        {
+          "w": "If",
+          "s": 40,
+          "e": 49
+        },
+        {
+          "w": "this",
+          "s": 49,
+          "e": 53
+        },
+        {
+          "w": "review",
+          "s": 53,
+          "e": 60
+        },
+        {
+          "w": "helped",
+          "s": 60,
+          "e": 67
+        },
+        {
+          "w": "you",
+          "s": 67,
+          "e": 71
+        },
+        {
+          "w": "make",
+          "s": 71,
+          "e": 75
+        },
+        {
+          "w": "sense",
+          "s": 75,
+          "e": 80
+        },
+        {
+          "w": "of",
+          "s": 80,
+          "e": 85
+        },
+        {
+          "w": "the",
+          "s": 85,
+          "e": 87
+        },
+        {
+          "w": "year,",
+          "s": 86,
+          "e": 92
+        },
+        {
+          "w": "hit",
+          "s": 95,
+          "e": 103
+        },
+        {
+          "w": "like,",
+          "s": 103,
+          "e": 110
+        },
+        {
+          "w": "subscribe,",
+          "s": 113,
+          "e": 122
+        },
+        {
+          "w": "and",
+          "s": 133,
+          "e": 143
+        },
+        {
+          "w": "tell",
+          "s": 143,
+          "e": 148
+        },
+        {
+          "w": "me",
+          "s": 148,
+          "e": 152
+        },
+        {
+          "w": "in",
+          "s": 152,
+          "e": 154
+        },
+        {
+          "w": "the",
+          "s": 154,
+          "e": 157
+        },
+        {
+          "w": "comments",
+          "s": 157,
+          "e": 166
+        },
+        {
+          "w": "which",
+          "s": 166,
+          "e": 172
+        },
+        {
+          "w": "moment",
+          "s": 172,
+          "e": 180
+        },
+        {
+          "w": "mattered",
+          "s": 180,
+          "e": 187
+        },
+        {
+          "w": "most",
+          "s": 187,
+          "e": 195
+        },
+        {
+          "w": "to",
+          "s": 195,
+          "e": 199
+        },
+        {
+          "w": "you.",
+          "s": 199,
+          "e": 204
+        },
+        {
+          "w": "See",
+          "s": 206,
+          "e": 214
+        },
+        {
+          "w": "you",
+          "s": 214,
+          "e": 217
+        },
+        {
+          "w": "in",
+          "s": 217,
+          "e": 220
+        },
+        {
+          "w": "the",
+          "s": 220,
+          "e": 222
+        },
+        {
+          "w": "next",
+          "s": 220,
+          "e": 225
+        },
+        {
+          "w": "one.",
+          "s": 225,
+          "e": 229
         }
       ]
     }
   ],
   "brandSting": {
     "afterChapterId": "01-hook",
-    "beforeChapterId": "02-main-point",
-    "startFrame": 162,
+    "beforeChapterId": "02-frontier-race",
+    "startFrame": 856,
     "durationInFrames": 60,
     "exitOverlapFrames": 12,
-    "startSeconds": 5.4,
+    "startSeconds": 28.533,
     "durationSeconds": 2.0,
     "sound": "bass",
     "volume": 0.32

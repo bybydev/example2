@@ -1,0 +1,905 @@
+{
+  "audio": "003.capability-jumped-from.mp3",
+  "paragraph": 3,
+  "text": "Capability jumped from answering questions to finishing work. GPT-6.3 Astra leads OpenAI's coding, design, and legal benchmarks. Claude Fable 5.2 helped engineers complete difficult software migrations, designed three working electronic devices from scratch, and formalized the proof of Fermat's Last Theorem in thirty hours. Google's Gemini 4 models target long running engineering and scientific tasks, while Gemini Robotics 2.5 brings whole body control to robots. The agentic era is not a slogan. It is a product roadmap.",
+  "transcript": "Capability jumped from answering questions to finishing work. GPT 6.3 Astra leads OpenAI's coding, design, and legal benchmarks. Claude Fabel 5.2 helped engineers complete difficult software migrations, designed three working electronic devices from scratch, and formalized the proof of Fermat's last theorem in 30 hours. Google's Gemini 4 models target long-running engineering and scientific tasks, while Gemini Robotics 2.5 brings whole-body control to robots. The agentic era is not a slogan. It is a product roadmap.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 2
+    }
+  ],
+  "duration": 29.88,
+  "failed_words": 2,
+  "failures": [
+    {
+      "index": 18,
+      "word": "Fable",
+      "match": "approx",
+      "heard": "Fabel 5 .2",
+      "start": 8.78
+    },
+    {
+      "index": 19,
+      "word": "5.2",
+      "match": "approx",
+      "heard": "Fabel 5 .2",
+      "start": 9.494
+    }
+  ],
+  "extra_heard": [],
+  "words": [
+    {
+      "word": "Capability",
+      "start": 0.0,
+      "end": 0.58,
+      "match": "exact"
+    },
+    {
+      "word": "jumped",
+      "start": 0.58,
+      "end": 0.9,
+      "match": "exact"
+    },
+    {
+      "word": "from",
+      "start": 0.9,
+      "end": 1.14,
+      "match": "exact"
+    },
+    {
+      "word": "answering",
+      "start": 1.14,
+      "end": 1.46,
+      "match": "exact"
+    },
+    {
+      "word": "questions",
+      "start": 1.46,
+      "end": 1.84,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 1.84,
+      "end": 2.22,
+      "match": "exact"
+    },
+    {
+      "word": "finishing",
+      "start": 2.22,
+      "end": 2.5,
+      "match": "exact"
+    },
+    {
+      "word": "work.",
+      "start": 2.5,
+      "end": 2.82,
+      "match": "exact"
+    },
+    {
+      "word": "GPT-6.3",
+      "start": 3.28,
+      "end": 4.8,
+      "match": "exact"
+    },
+    {
+      "word": "Astra",
+      "start": 4.8,
+      "end": 5.18,
+      "match": "exact"
+    },
+    {
+      "word": "leads",
+      "start": 5.18,
+      "end": 5.46,
+      "match": "exact"
+    },
+    {
+      "word": "OpenAI's",
+      "start": 5.46,
+      "end": 6.14,
+      "match": "exact"
+    },
+    {
+      "word": "coding,",
+      "start": 6.14,
+      "end": 6.46,
+      "match": "exact"
+    },
+    {
+      "word": "design,",
+      "start": 6.62,
+      "end": 6.96,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 7.08,
+      "end": 7.3,
+      "match": "exact"
+    },
+    {
+      "word": "legal",
+      "start": 7.3,
+      "end": 7.42,
+      "match": "exact"
+    },
+    {
+      "word": "benchmarks.",
+      "start": 7.42,
+      "end": 7.86,
+      "match": "exact"
+    },
+    {
+      "word": "Claude",
+      "start": 8.46,
+      "end": 8.78,
+      "match": "exact"
+    },
+    {
+      "word": "Fable",
+      "start": 8.78,
+      "end": 9.494,
+      "match": "approx",
+      "heard": "Fabel 5 .2"
+    },
+    {
+      "word": "5.2",
+      "start": 9.494,
+      "end": 9.78,
+      "match": "approx",
+      "heard": "Fabel 5 .2"
+    },
+    {
+      "word": "helped",
+      "start": 9.78,
+      "end": 10.08,
+      "match": "exact"
+    },
+    {
+      "word": "engineers",
+      "start": 10.08,
+      "end": 10.5,
+      "match": "exact"
+    },
+    {
+      "word": "complete",
+      "start": 10.5,
+      "end": 10.86,
+      "match": "exact"
+    },
+    {
+      "word": "difficult",
+      "start": 10.86,
+      "end": 11.24,
+      "match": "exact"
+    },
+    {
+      "word": "software",
+      "start": 11.24,
+      "end": 11.7,
+      "match": "exact"
+    },
+    {
+      "word": "migrations,",
+      "start": 11.7,
+      "end": 12.3,
+      "match": "exact"
+    },
+    {
+      "word": "designed",
+      "start": 12.52,
+      "end": 12.82,
+      "match": "exact"
+    },
+    {
+      "word": "three",
+      "start": 12.82,
+      "end": 13.1,
+      "match": "exact"
+    },
+    {
+      "word": "working",
+      "start": 13.1,
+      "end": 13.48,
+      "match": "exact"
+    },
+    {
+      "word": "electronic",
+      "start": 13.48,
+      "end": 13.76,
+      "match": "exact"
+    },
+    {
+      "word": "devices",
+      "start": 13.76,
+      "end": 14.28,
+      "match": "exact"
+    },
+    {
+      "word": "from",
+      "start": 14.28,
+      "end": 14.56,
+      "match": "exact"
+    },
+    {
+      "word": "scratch,",
+      "start": 14.56,
+      "end": 14.86,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 15.06,
+      "end": 15.4,
+      "match": "exact"
+    },
+    {
+      "word": "formalized",
+      "start": 15.4,
+      "end": 15.96,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 15.96,
+      "end": 16.08,
+      "match": "exact"
+    },
+    {
+      "word": "proof",
+      "start": 16.08,
+      "end": 16.28,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 16.28,
+      "end": 16.52,
+      "match": "exact"
+    },
+    {
+      "word": "Fermat's",
+      "start": 16.52,
+      "end": 16.86,
+      "match": "exact"
+    },
+    {
+      "word": "Last",
+      "start": 16.86,
+      "end": 17.08,
+      "match": "exact"
+    },
+    {
+      "word": "Theorem",
+      "start": 17.08,
+      "end": 17.4,
+      "match": "exact"
+    },
+    {
+      "word": "in",
+      "start": 17.4,
+      "end": 17.6,
+      "match": "exact"
+    },
+    {
+      "word": "thirty",
+      "start": 17.6,
+      "end": 17.76,
+      "match": "exact"
+    },
+    {
+      "word": "hours.",
+      "start": 17.76,
+      "end": 18.06,
+      "match": "exact"
+    },
+    {
+      "word": "Google's",
+      "start": 18.62,
+      "end": 19.04,
+      "match": "exact"
+    },
+    {
+      "word": "Gemini",
+      "start": 19.04,
+      "end": 19.34,
+      "match": "exact"
+    },
+    {
+      "word": "4",
+      "start": 19.34,
+      "end": 19.48,
+      "match": "exact"
+    },
+    {
+      "word": "models",
+      "start": 19.48,
+      "end": 19.84,
+      "match": "exact"
+    },
+    {
+      "word": "target",
+      "start": 19.84,
+      "end": 20.2,
+      "match": "exact"
+    },
+    {
+      "word": "long",
+      "start": 20.2,
+      "end": 20.54,
+      "match": "exact"
+    },
+    {
+      "word": "running",
+      "start": 20.54,
+      "end": 20.82,
+      "match": "exact"
+    },
+    {
+      "word": "engineering",
+      "start": 20.82,
+      "end": 21.14,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 21.14,
+      "end": 21.48,
+      "match": "exact"
+    },
+    {
+      "word": "scientific",
+      "start": 21.48,
+      "end": 21.8,
+      "match": "exact"
+    },
+    {
+      "word": "tasks,",
+      "start": 21.8,
+      "end": 22.24,
+      "match": "exact"
+    },
+    {
+      "word": "while",
+      "start": 22.46,
+      "end": 22.76,
+      "match": "exact"
+    },
+    {
+      "word": "Gemini",
+      "start": 22.76,
+      "end": 23.12,
+      "match": "exact"
+    },
+    {
+      "word": "Robotics",
+      "start": 23.12,
+      "end": 23.6,
+      "match": "exact"
+    },
+    {
+      "word": "2.5",
+      "start": 23.6,
+      "end": 24.18,
+      "match": "exact"
+    },
+    {
+      "word": "brings",
+      "start": 24.18,
+      "end": 24.48,
+      "match": "exact"
+    },
+    {
+      "word": "whole",
+      "start": 24.48,
+      "end": 24.74,
+      "match": "exact"
+    },
+    {
+      "word": "body",
+      "start": 24.74,
+      "end": 24.94,
+      "match": "exact"
+    },
+    {
+      "word": "control",
+      "start": 24.94,
+      "end": 25.24,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 25.24,
+      "end": 25.48,
+      "match": "exact"
+    },
+    {
+      "word": "robots.",
+      "start": 25.48,
+      "end": 25.72,
+      "match": "exact"
+    },
+    {
+      "word": "The",
+      "start": 26.48,
+      "end": 27.08,
+      "match": "exact"
+    },
+    {
+      "word": "agentic",
+      "start": 27.08,
+      "end": 27.44,
+      "match": "exact"
+    },
+    {
+      "word": "era",
+      "start": 27.44,
+      "end": 27.62,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 27.62,
+      "end": 27.84,
+      "match": "exact"
+    },
+    {
+      "word": "not",
+      "start": 27.84,
+      "end": 28.0,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 28.0,
+      "end": 28.12,
+      "match": "exact"
+    },
+    {
+      "word": "slogan.",
+      "start": 28.12,
+      "end": 28.36,
+      "match": "exact"
+    },
+    {
+      "word": "It",
+      "start": 28.44,
+      "end": 28.72,
+      "match": "exact"
+    },
+    {
+      "word": "is",
+      "start": 28.72,
+      "end": 28.82,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 28.82,
+      "end": 28.9,
+      "match": "exact"
+    },
+    {
+      "word": "product",
+      "start": 28.9,
+      "end": 29.14,
+      "match": "exact"
+    },
+    {
+      "word": "roadmap.",
+      "start": 29.14,
+      "end": 29.4,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "Capability",
+      "start": 0.0,
+      "end": 0.58
+    },
+    {
+      "word": "jumped",
+      "start": 0.58,
+      "end": 0.9
+    },
+    {
+      "word": "from",
+      "start": 0.9,
+      "end": 1.14
+    },
+    {
+      "word": "answering",
+      "start": 1.14,
+      "end": 1.46
+    },
+    {
+      "word": "questions",
+      "start": 1.46,
+      "end": 1.84
+    },
+    {
+      "word": "to",
+      "start": 1.84,
+      "end": 2.22
+    },
+    {
+      "word": "finishing",
+      "start": 2.22,
+      "end": 2.5
+    },
+    {
+      "word": "work.",
+      "start": 2.5,
+      "end": 2.82
+    },
+    {
+      "word": "GPT",
+      "start": 3.28,
+      "end": 3.88
+    },
+    {
+      "word": "6",
+      "start": 3.88,
+      "end": 4.2
+    },
+    {
+      "word": ".3",
+      "start": 4.2,
+      "end": 4.8
+    },
+    {
+      "word": "Astra",
+      "start": 4.8,
+      "end": 5.18
+    },
+    {
+      "word": "leads",
+      "start": 5.18,
+      "end": 5.46
+    },
+    {
+      "word": "OpenAI's",
+      "start": 5.46,
+      "end": 6.14
+    },
+    {
+      "word": "coding,",
+      "start": 6.14,
+      "end": 6.46
+    },
+    {
+      "word": "design,",
+      "start": 6.62,
+      "end": 6.96
+    },
+    {
+      "word": "and",
+      "start": 7.08,
+      "end": 7.3
+    },
+    {
+      "word": "legal",
+      "start": 7.3,
+      "end": 7.42
+    },
+    {
+      "word": "benchmarks.",
+      "start": 7.42,
+      "end": 7.86
+    },
+    {
+      "word": "Claude",
+      "start": 8.46,
+      "end": 8.78
+    },
+    {
+      "word": "Fabel",
+      "start": 8.78,
+      "end": 9.1
+    },
+    {
+      "word": "5",
+      "start": 9.1,
+      "end": 9.22
+    },
+    {
+      "word": ".2",
+      "start": 9.22,
+      "end": 9.78
+    },
+    {
+      "word": "helped",
+      "start": 9.78,
+      "end": 10.08
+    },
+    {
+      "word": "engineers",
+      "start": 10.08,
+      "end": 10.5
+    },
+    {
+      "word": "complete",
+      "start": 10.5,
+      "end": 10.86
+    },
+    {
+      "word": "difficult",
+      "start": 10.86,
+      "end": 11.24
+    },
+    {
+      "word": "software",
+      "start": 11.24,
+      "end": 11.7
+    },
+    {
+      "word": "migrations,",
+      "start": 11.7,
+      "end": 12.3
+    },
+    {
+      "word": "designed",
+      "start": 12.52,
+      "end": 12.82
+    },
+    {
+      "word": "three",
+      "start": 12.82,
+      "end": 13.1
+    },
+    {
+      "word": "working",
+      "start": 13.1,
+      "end": 13.48
+    },
+    {
+      "word": "electronic",
+      "start": 13.48,
+      "end": 13.76
+    },
+    {
+      "word": "devices",
+      "start": 13.76,
+      "end": 14.28
+    },
+    {
+      "word": "from",
+      "start": 14.28,
+      "end": 14.56
+    },
+    {
+      "word": "scratch,",
+      "start": 14.56,
+      "end": 14.86
+    },
+    {
+      "word": "and",
+      "start": 15.06,
+      "end": 15.4
+    },
+    {
+      "word": "formalized",
+      "start": 15.4,
+      "end": 15.96
+    },
+    {
+      "word": "the",
+      "start": 15.96,
+      "end": 16.08
+    },
+    {
+      "word": "proof",
+      "start": 16.08,
+      "end": 16.28
+    },
+    {
+      "word": "of",
+      "start": 16.28,
+      "end": 16.52
+    },
+    {
+      "word": "Fermat's",
+      "start": 16.52,
+      "end": 16.86
+    },
+    {
+      "word": "last",
+      "start": 16.86,
+      "end": 17.08
+    },
+    {
+      "word": "theorem",
+      "start": 17.08,
+      "end": 17.4
+    },
+    {
+      "word": "in",
+      "start": 17.4,
+      "end": 17.6
+    },
+    {
+      "word": "30",
+      "start": 17.6,
+      "end": 17.76
+    },
+    {
+      "word": "hours.",
+      "start": 17.76,
+      "end": 18.06
+    },
+    {
+      "word": "Google's",
+      "start": 18.62,
+      "end": 19.04
+    },
+    {
+      "word": "Gemini",
+      "start": 19.04,
+      "end": 19.34
+    },
+    {
+      "word": "4",
+      "start": 19.34,
+      "end": 19.48
+    },
+    {
+      "word": "models",
+      "start": 19.48,
+      "end": 19.84
+    },
+    {
+      "word": "target",
+      "start": 19.84,
+      "end": 20.2
+    },
+    {
+      "word": "long",
+      "start": 20.2,
+      "end": 20.54
+    },
+    {
+      "word": "-running",
+      "start": 20.54,
+      "end": 20.82
+    },
+    {
+      "word": "engineering",
+      "start": 20.82,
+      "end": 21.14
+    },
+    {
+      "word": "and",
+      "start": 21.14,
+      "end": 21.48
+    },
+    {
+      "word": "scientific",
+      "start": 21.48,
+      "end": 21.8
+    },
+    {
+      "word": "tasks,",
+      "start": 21.8,
+      "end": 22.24
+    },
+    {
+      "word": "while",
+      "start": 22.46,
+      "end": 22.76
+    },
+    {
+      "word": "Gemini",
+      "start": 22.76,
+      "end": 23.12
+    },
+    {
+      "word": "Robotics",
+      "start": 23.12,
+      "end": 23.6
+    },
+    {
+      "word": "2",
+      "start": 23.6,
+      "end": 23.72
+    },
+    {
+      "word": ".5",
+      "start": 23.72,
+      "end": 24.18
+    },
+    {
+      "word": "brings",
+      "start": 24.18,
+      "end": 24.48
+    },
+    {
+      "word": "whole",
+      "start": 24.48,
+      "end": 24.74
+    },
+    {
+      "word": "-body",
+      "start": 24.74,
+      "end": 24.94
+    },
+    {
+      "word": "control",
+      "start": 24.94,
+      "end": 25.24
+    },
+    {
+      "word": "to",
+      "start": 25.24,
+      "end": 25.48
+    },
+    {
+      "word": "robots.",
+      "start": 25.48,
+      "end": 25.72
+    },
+    {
+      "word": "The",
+      "start": 26.48,
+      "end": 27.08
+    },
+    {
+      "word": "agentic",
+      "start": 27.08,
+      "end": 27.44
+    },
+    {
+      "word": "era",
+      "start": 27.44,
+      "end": 27.62
+    },
+    {
+      "word": "is",
+      "start": 27.62,
+      "end": 27.84
+    },
+    {
+      "word": "not",
+      "start": 27.84,
+      "end": 28.0
+    },
+    {
+      "word": "a",
+      "start": 28.0,
+      "end": 28.12
+    },
+    {
+      "word": "slogan.",
+      "start": 28.12,
+      "end": 28.36
+    },
+    {
+      "word": "It",
+      "start": 28.44,
+      "end": 28.72
+    },
+    {
+      "word": "is",
+      "start": 28.72,
+      "end": 28.82
+    },
+    {
+      "word": "a",
+      "start": 28.82,
+      "end": 28.9
+    },
+    {
+      "word": "product",
+      "start": 28.9,
+      "end": 29.14
+    },
+    {
+      "word": "roadmap.",
+      "start": 29.14,
+      "end": 29.4
+    }
+  ]
+}

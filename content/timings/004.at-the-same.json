@@ -1,0 +1,892 @@
+{
+  "audio": "004.at-the-same.mp3",
+  "paragraph": 4,
+  "text": "At the same time, the price of frontier intelligence collapsed. GPT-6.1 Sol approached Astra on agentic coding and professional work at one fifth of the price. GPT-6.1 Terra cut prices again and ran over three times faster. Google open sourced Gemma 4 under a permissive license. China pushed hard too, with open weight models now only three to six months behind American frontier systems, and its factories building about eighty percent of the world's humanoid robots.",
+  "transcript": "At the same time, the price of frontier intelligence collapsed. GPT-621 sole approached Astra on agentic coding and professional work at one-fifth of the price. GPT-621 Terra cut prices again and ran over three times faster. Google open-sourced Gemma 4 under a permissive license. China pushed hard too, with open-weight models now only three to six months behind American frontier systems and its factories building about 80% of the world's humanoid robots.",
+  "model": "large-v3",
+  "attempts": [
+    {
+      "model": "large-v3",
+      "failed": 3
+    }
+  ],
+  "duration": 25.16,
+  "failed_words": 3,
+  "failures": [
+    {
+      "index": 10,
+      "word": "GPT-6.1",
+      "match": "approx",
+      "heard": "GPT -621 sole",
+      "start": 3.24
+    },
+    {
+      "index": 11,
+      "word": "Sol",
+      "match": "approx",
+      "heard": "GPT -621 sole",
+      "start": 4.14
+    },
+    {
+      "index": 26,
+      "word": "GPT-6.1",
+      "match": "approx",
+      "heard": "GPT -621",
+      "start": 9.14
+    }
+  ],
+  "extra_heard": [],
+  "words": [
+    {
+      "word": "At",
+      "start": 0.0,
+      "end": 0.22,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 0.22,
+      "end": 0.28,
+      "match": "exact"
+    },
+    {
+      "word": "same",
+      "start": 0.28,
+      "end": 0.46,
+      "match": "exact"
+    },
+    {
+      "word": "time,",
+      "start": 0.46,
+      "end": 0.8,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 0.86,
+      "end": 0.94,
+      "match": "exact"
+    },
+    {
+      "word": "price",
+      "start": 0.94,
+      "end": 1.16,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 1.16,
+      "end": 1.32,
+      "match": "exact"
+    },
+    {
+      "word": "frontier",
+      "start": 1.32,
+      "end": 1.58,
+      "match": "exact"
+    },
+    {
+      "word": "intelligence",
+      "start": 1.58,
+      "end": 1.96,
+      "match": "exact"
+    },
+    {
+      "word": "collapsed.",
+      "start": 1.96,
+      "end": 2.48,
+      "match": "exact"
+    },
+    {
+      "word": "GPT-6.1",
+      "start": 3.24,
+      "end": 4.14,
+      "match": "approx",
+      "heard": "GPT -621 sole"
+    },
+    {
+      "word": "Sol",
+      "start": 4.14,
+      "end": 4.68,
+      "match": "approx",
+      "heard": "GPT -621 sole"
+    },
+    {
+      "word": "approached",
+      "start": 4.68,
+      "end": 5.0,
+      "match": "exact"
+    },
+    {
+      "word": "Astra",
+      "start": 5.0,
+      "end": 5.48,
+      "match": "exact"
+    },
+    {
+      "word": "on",
+      "start": 5.48,
+      "end": 5.68,
+      "match": "exact"
+    },
+    {
+      "word": "agentic",
+      "start": 5.68,
+      "end": 6.14,
+      "match": "exact"
+    },
+    {
+      "word": "coding",
+      "start": 6.14,
+      "end": 6.38,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 6.38,
+      "end": 6.66,
+      "match": "exact"
+    },
+    {
+      "word": "professional",
+      "start": 6.66,
+      "end": 6.94,
+      "match": "exact"
+    },
+    {
+      "word": "work",
+      "start": 6.94,
+      "end": 7.38,
+      "match": "exact"
+    },
+    {
+      "word": "at",
+      "start": 7.38,
+      "end": 7.6,
+      "match": "exact"
+    },
+    {
+      "word": "one",
+      "start": 7.6,
+      "end": 7.78,
+      "match": "exact"
+    },
+    {
+      "word": "fifth",
+      "start": 7.78,
+      "end": 8.06,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 8.06,
+      "end": 8.16,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 8.16,
+      "end": 8.24,
+      "match": "exact"
+    },
+    {
+      "word": "price.",
+      "start": 8.24,
+      "end": 8.54,
+      "match": "exact"
+    },
+    {
+      "word": "GPT-6.1",
+      "start": 9.14,
+      "end": 10.18,
+      "match": "approx",
+      "heard": "GPT -621"
+    },
+    {
+      "word": "Terra",
+      "start": 10.18,
+      "end": 10.54,
+      "match": "exact"
+    },
+    {
+      "word": "cut",
+      "start": 10.54,
+      "end": 10.82,
+      "match": "exact"
+    },
+    {
+      "word": "prices",
+      "start": 10.82,
+      "end": 11.14,
+      "match": "exact"
+    },
+    {
+      "word": "again",
+      "start": 11.14,
+      "end": 11.44,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 11.44,
+      "end": 11.78,
+      "match": "exact"
+    },
+    {
+      "word": "ran",
+      "start": 11.78,
+      "end": 11.92,
+      "match": "exact"
+    },
+    {
+      "word": "over",
+      "start": 11.92,
+      "end": 12.12,
+      "match": "exact"
+    },
+    {
+      "word": "three",
+      "start": 12.12,
+      "end": 12.34,
+      "match": "exact"
+    },
+    {
+      "word": "times",
+      "start": 12.34,
+      "end": 12.56,
+      "match": "exact"
+    },
+    {
+      "word": "faster.",
+      "start": 12.56,
+      "end": 13.02,
+      "match": "exact"
+    },
+    {
+      "word": "Google",
+      "start": 13.3,
+      "end": 13.86,
+      "match": "exact"
+    },
+    {
+      "word": "open",
+      "start": 13.86,
+      "end": 14.16,
+      "match": "exact"
+    },
+    {
+      "word": "sourced",
+      "start": 14.16,
+      "end": 14.52,
+      "match": "exact"
+    },
+    {
+      "word": "Gemma",
+      "start": 14.52,
+      "end": 14.8,
+      "match": "exact"
+    },
+    {
+      "word": "4",
+      "start": 14.8,
+      "end": 14.86,
+      "match": "exact"
+    },
+    {
+      "word": "under",
+      "start": 14.86,
+      "end": 15.24,
+      "match": "exact"
+    },
+    {
+      "word": "a",
+      "start": 15.24,
+      "end": 15.38,
+      "match": "exact"
+    },
+    {
+      "word": "permissive",
+      "start": 15.38,
+      "end": 15.74,
+      "match": "exact"
+    },
+    {
+      "word": "license.",
+      "start": 15.74,
+      "end": 15.98,
+      "match": "exact"
+    },
+    {
+      "word": "China",
+      "start": 16.48,
+      "end": 16.82,
+      "match": "exact"
+    },
+    {
+      "word": "pushed",
+      "start": 16.82,
+      "end": 17.0,
+      "match": "exact"
+    },
+    {
+      "word": "hard",
+      "start": 17.0,
+      "end": 17.28,
+      "match": "exact"
+    },
+    {
+      "word": "too,",
+      "start": 17.28,
+      "end": 17.52,
+      "match": "exact"
+    },
+    {
+      "word": "with",
+      "start": 17.62,
+      "end": 17.8,
+      "match": "exact"
+    },
+    {
+      "word": "open",
+      "start": 17.8,
+      "end": 18.04,
+      "match": "exact"
+    },
+    {
+      "word": "weight",
+      "start": 18.04,
+      "end": 18.2,
+      "match": "exact"
+    },
+    {
+      "word": "models",
+      "start": 18.2,
+      "end": 18.52,
+      "match": "exact"
+    },
+    {
+      "word": "now",
+      "start": 18.52,
+      "end": 18.72,
+      "match": "exact"
+    },
+    {
+      "word": "only",
+      "start": 18.72,
+      "end": 18.94,
+      "match": "exact"
+    },
+    {
+      "word": "three",
+      "start": 18.94,
+      "end": 19.16,
+      "match": "exact"
+    },
+    {
+      "word": "to",
+      "start": 19.16,
+      "end": 19.32,
+      "match": "exact"
+    },
+    {
+      "word": "six",
+      "start": 19.32,
+      "end": 19.48,
+      "match": "exact"
+    },
+    {
+      "word": "months",
+      "start": 19.48,
+      "end": 19.72,
+      "match": "exact"
+    },
+    {
+      "word": "behind",
+      "start": 19.72,
+      "end": 20.0,
+      "match": "exact"
+    },
+    {
+      "word": "American",
+      "start": 20.0,
+      "end": 20.26,
+      "match": "exact"
+    },
+    {
+      "word": "frontier",
+      "start": 20.26,
+      "end": 20.68,
+      "match": "exact"
+    },
+    {
+      "word": "systems,",
+      "start": 20.68,
+      "end": 21.14,
+      "match": "exact"
+    },
+    {
+      "word": "and",
+      "start": 21.14,
+      "end": 21.6,
+      "match": "exact"
+    },
+    {
+      "word": "its",
+      "start": 21.6,
+      "end": 21.78,
+      "match": "exact"
+    },
+    {
+      "word": "factories",
+      "start": 21.78,
+      "end": 22.2,
+      "match": "exact"
+    },
+    {
+      "word": "building",
+      "start": 22.2,
+      "end": 22.5,
+      "match": "exact"
+    },
+    {
+      "word": "about",
+      "start": 22.5,
+      "end": 22.76,
+      "match": "exact"
+    },
+    {
+      "word": "eighty",
+      "start": 22.76,
+      "end": 23.0,
+      "match": "exact"
+    },
+    {
+      "word": "percent",
+      "start": 23.0,
+      "end": 23.24,
+      "match": "exact"
+    },
+    {
+      "word": "of",
+      "start": 23.24,
+      "end": 23.48,
+      "match": "exact"
+    },
+    {
+      "word": "the",
+      "start": 23.48,
+      "end": 23.56,
+      "match": "exact"
+    },
+    {
+      "word": "world's",
+      "start": 23.56,
+      "end": 23.92,
+      "match": "exact"
+    },
+    {
+      "word": "humanoid",
+      "start": 23.92,
+      "end": 24.26,
+      "match": "exact"
+    },
+    {
+      "word": "robots.",
+      "start": 24.26,
+      "end": 24.58,
+      "match": "exact"
+    }
+  ],
+  "whisper_words": [
+    {
+      "word": "At",
+      "start": 0.0,
+      "end": 0.22
+    },
+    {
+      "word": "the",
+      "start": 0.22,
+      "end": 0.28
+    },
+    {
+      "word": "same",
+      "start": 0.28,
+      "end": 0.46
+    },
+    {
+      "word": "time,",
+      "start": 0.46,
+      "end": 0.8
+    },
+    {
+      "word": "the",
+      "start": 0.86,
+      "end": 0.94
+    },
+    {
+      "word": "price",
+      "start": 0.94,
+      "end": 1.16
+    },
+    {
+      "word": "of",
+      "start": 1.16,
+      "end": 1.32
+    },
+    {
+      "word": "frontier",
+      "start": 1.32,
+      "end": 1.58
+    },
+    {
+      "word": "intelligence",
+      "start": 1.58,
+      "end": 1.96
+    },
+    {
+      "word": "collapsed.",
+      "start": 1.96,
+      "end": 2.48
+    },
+    {
+      "word": "GPT",
+      "start": 3.24,
+      "end": 3.8
+    },
+    {
+      "word": "-621",
+      "start": 3.8,
+      "end": 4.3
+    },
+    {
+      "word": "sole",
+      "start": 4.3,
+      "end": 4.68
+    },
+    {
+      "word": "approached",
+      "start": 4.68,
+      "end": 5.0
+    },
+    {
+      "word": "Astra",
+      "start": 5.0,
+      "end": 5.48
+    },
+    {
+      "word": "on",
+      "start": 5.48,
+      "end": 5.68
+    },
+    {
+      "word": "agentic",
+      "start": 5.68,
+      "end": 6.14
+    },
+    {
+      "word": "coding",
+      "start": 6.14,
+      "end": 6.38
+    },
+    {
+      "word": "and",
+      "start": 6.38,
+      "end": 6.66
+    },
+    {
+      "word": "professional",
+      "start": 6.66,
+      "end": 6.94
+    },
+    {
+      "word": "work",
+      "start": 6.94,
+      "end": 7.38
+    },
+    {
+      "word": "at",
+      "start": 7.38,
+      "end": 7.6
+    },
+    {
+      "word": "one",
+      "start": 7.6,
+      "end": 7.78
+    },
+    {
+      "word": "-fifth",
+      "start": 7.78,
+      "end": 8.06
+    },
+    {
+      "word": "of",
+      "start": 8.06,
+      "end": 8.16
+    },
+    {
+      "word": "the",
+      "start": 8.16,
+      "end": 8.24
+    },
+    {
+      "word": "price.",
+      "start": 8.24,
+      "end": 8.54
+    },
+    {
+      "word": "GPT",
+      "start": 9.14,
+      "end": 9.7
+    },
+    {
+      "word": "-621",
+      "start": 9.7,
+      "end": 10.18
+    },
+    {
+      "word": "Terra",
+      "start": 10.18,
+      "end": 10.54
+    },
+    {
+      "word": "cut",
+      "start": 10.54,
+      "end": 10.82
+    },
+    {
+      "word": "prices",
+      "start": 10.82,
+      "end": 11.14
+    },
+    {
+      "word": "again",
+      "start": 11.14,
+      "end": 11.44
+    },
+    {
+      "word": "and",
+      "start": 11.44,
+      "end": 11.78
+    },
+    {
+      "word": "ran",
+      "start": 11.78,
+      "end": 11.92
+    },
+    {
+      "word": "over",
+      "start": 11.92,
+      "end": 12.12
+    },
+    {
+      "word": "three",
+      "start": 12.12,
+      "end": 12.34
+    },
+    {
+      "word": "times",
+      "start": 12.34,
+      "end": 12.56
+    },
+    {
+      "word": "faster.",
+      "start": 12.56,
+      "end": 13.02
+    },
+    {
+      "word": "Google",
+      "start": 13.3,
+      "end": 13.86
+    },
+    {
+      "word": "open",
+      "start": 13.86,
+      "end": 14.16
+    },
+    {
+      "word": "-sourced",
+      "start": 14.16,
+      "end": 14.52
+    },
+    {
+      "word": "Gemma",
+      "start": 14.52,
+      "end": 14.8
+    },
+    {
+      "word": "4",
+      "start": 14.8,
+      "end": 14.86
+    },
+    {
+      "word": "under",
+      "start": 14.86,
+      "end": 15.24
+    },
+    {
+      "word": "a",
+      "start": 15.24,
+      "end": 15.38
+    },
+    {
+      "word": "permissive",
+      "start": 15.38,
+      "end": 15.74
+    },
+    {
+      "word": "license.",
+      "start": 15.74,
+      "end": 15.98
+    },
+    {
+      "word": "China",
+      "start": 16.48,
+      "end": 16.82
+    },
+    {
+      "word": "pushed",
+      "start": 16.82,
+      "end": 17.0
+    },
+    {
+      "word": "hard",
+      "start": 17.0,
+      "end": 17.28
+    },
+    {
+      "word": "too,",
+      "start": 17.28,
+      "end": 17.52
+    },
+    {
+      "word": "with",
+      "start": 17.62,
+      "end": 17.8
+    },
+    {
+      "word": "open",
+      "start": 17.8,
+      "end": 18.04
+    },
+    {
+      "word": "-weight",
+      "start": 18.04,
+      "end": 18.2
+    },
+    {
+      "word": "models",
+      "start": 18.2,
+      "end": 18.52
+    },
+    {
+      "word": "now",
+      "start": 18.52,
+      "end": 18.72
+    },
+    {
+      "word": "only",
+      "start": 18.72,
+      "end": 18.94
+    },
+    {
+      "word": "three",
+      "start": 18.94,
+      "end": 19.16
+    },
+    {
+      "word": "to",
+      "start": 19.16,
+      "end": 19.32
+    },
+    {
+      "word": "six",
+      "start": 19.32,
+      "end": 19.48
+    },
+    {
+      "word": "months",
+      "start": 19.48,
+      "end": 19.72
+    },
+    {
+      "word": "behind",
+      "start": 19.72,
+      "end": 20.0
+    },
+    {
+      "word": "American",
+      "start": 20.0,
+      "end": 20.26
+    },
+    {
+      "word": "frontier",
+      "start": 20.26,
+      "end": 20.68
+    },
+    {
+      "word": "systems",
+      "start": 20.68,
+      "end": 21.14
+    },
+    {
+      "word": "and",
+      "start": 21.14,
+      "end": 21.6
+    },
+    {
+      "word": "its",
+      "start": 21.6,
+      "end": 21.78
+    },
+    {
+      "word": "factories",
+      "start": 21.78,
+      "end": 22.2
+    },
+    {
+      "word": "building",
+      "start": 22.2,
+      "end": 22.5
+    },
+    {
+      "word": "about",
+      "start": 22.5,
+      "end": 22.76
+    },
+    {
+      "word": "80",
+      "start": 22.76,
+      "end": 23.0
+    },
+    {
+      "word": "%",
+      "start": 23.0,
+      "end": 23.24
+    },
+    {
+      "word": "of",
+      "start": 23.24,
+      "end": 23.48
+    },
+    {
+      "word": "the",
+      "start": 23.48,
+      "end": 23.56
+    },
+    {
+      "word": "world's",
+      "start": 23.56,
+      "end": 23.92
+    },
+    {
+      "word": "humanoid",
+      "start": 23.92,
+      "end": 24.26
+    },
+    {
+      "word": "robots.",
+      "start": 24.26,
+      "end": 24.58
+    }
+  ]
+}
